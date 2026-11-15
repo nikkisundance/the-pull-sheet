@@ -11,7 +11,12 @@ class SetListView(ListView):
     paginate_by = 50
 
     def get_queryset(self):
-        qs = super().get_queryset().select_related('sport', 'manufacturer').annotate(card_count=Count('cards'))
+        qs = (
+            super().get_queryset()
+            .select_related('sport', 'manufacturer')
+            .annotate(card_count=Count('cards'))
+            .order_by('-year', 'name')
+        )
         sport = self.request.GET.get('sport')
         manufacturer = self.request.GET.get('manufacturer')
         year = self.request.GET.get('year')
