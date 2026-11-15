@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}{{ card }} - Trading Card Checklists{% endblock %}
+
+{% block content %}
+<p><a href="{% url 'cards:set_detail' card.set.pk %}">&larr; {{ card.set }}</a></p>
+<h2>{{ card.set }} #{{ card.card_number }}</h2>
+<p><strong>Subset:</strong> {{ card.subset }}</p>
+<p><strong>Player(s):</strong> {% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% empty %}<span class="muted">Unknown</span>{% endfor %}</p>
+<p><strong>Team:</strong> {{ card.team|default:"—" }}</p>
+<p><strong>Rookie card:</strong> {{ card.is_rookie|yesno:"Yes,No" }}</p>
+{% if card.notes %}<p><strong>Notes:</strong> {{ card.notes }}</p>{% endif %}
+
+<h3 class="subset-heading">Variations</h3>
+{% if card.variations.all %}
+<table>
+    <thead>
+        <tr><th>Name</th><th>Print run</th><th>Autograph</th><th>Relic</th></tr>
+    </thead>
+    <tbody>
+        {% for variation in card.variations.all %}
+        <tr>
+            <td>{{ variation.name }}</td>
+            <td>{% if variation.print_run %}/{{ variation.print_run }}{% else %}—{% endif %}</td>
+            <td>{{ variation.is_autograph|yesno:"Yes,No" }}</td>
+            <td>{{ variation.is_relic|yesno:"Yes,No" }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% else %}
+<p class="muted">No variations listed for this card.</p>
+{% endif %}
+{% endblock %}

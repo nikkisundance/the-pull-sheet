@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}{{ set }} - Trading Card Checklists{% endblock %}
+
+{% block content %}
+<p><a href="{% url 'cards:set_list' %}">&larr; All sets</a></p>
+<h2>{{ set }}</h2>
+
+{% for subset, cards in subsets.items %}
+<h3 class="subset-heading">{{ subset }}</h3>
+<table>
+    <thead>
+        <tr><th>#</th><th>Player(s)</th><th>Team</th><th>Rookie</th><th>Variations</th></tr>
+    </thead>
+    <tbody>
+        {% for card in cards %}
+        <tr>
+            <td><a href="{% url 'cards:card_detail' card.pk %}">{{ card.card_number }}</a></td>
+            <td>{% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% endfor %}</td>
+            <td>{{ card.team|default:"" }}</td>
+            <td>{% if card.is_rookie %}RC{% endif %}</td>
+            <td>
+                {% if card.variations.all %}
+                <ul class="variation-list">
+                    {% for variation in card.variations.all %}
+                    <li>{{ variation.name }}{% if variation.print_run %} /{{ variation.print_run }}{% endif %}{% if variation.is_autograph %} (Auto){% endif %}{% if variation.is_relic %} (Relic){% endif %}</li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% empty %}
+<p class="muted">No cards in this set yet.</p>
+{% endfor %}
+{% endblock %}

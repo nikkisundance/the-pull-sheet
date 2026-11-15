@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block title %}Sets - Trading Card Checklists{% endblock %}
+
+{% block content %}
+<form class="filters" method="get">
+    <select name="sport">
+        <option value="">All sports</option>
+        {% for sport in sports %}
+            <option value="{{ sport.id }}" {% if selected_sport == sport.id|stringformat:"s" %}selected{% endif %}>{{ sport.name }}</option>
+        {% endfor %}
+    </select>
+    <select name="manufacturer">
+        <option value="">All manufacturers</option>
+        {% for manufacturer in manufacturers %}
+            <option value="{{ manufacturer.id }}" {% if selected_manufacturer == manufacturer.id|stringformat:"s" %}selected{% endif %}>{{ manufacturer.name }}</option>
+        {% endfor %}
+    </select>
+    <input type="text" name="year" placeholder="Year, e.g. 2026" value="{{ selected_year }}">
+    <button type="submit">Filter</button>
+    <a href="{% url 'cards:set_list' %}">Clear</a>
+</form>
+
+<table>
+    <thead>
+        <tr><th>Set</th><th>Sport</th><th>Manufacturer</th><th>Year</th></tr>
+    </thead>
+    <tbody>
+        {% for set in sets %}
+        <tr>
+            <td><a href="{% url 'cards:set_detail' set.pk %}">{{ set.name }}</a></td>
+            <td>{{ set.sport }}</td>
+            <td>{{ set.manufacturer }}</td>
+            <td>{{ set.year }}</td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="4" class="muted">No sets found.</td></tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{% if is_paginated %}
+<p>
+    {% if page_obj.has_previous %}<a href="?{{ querystring }}&page={{ page_obj.previous_page_number }}">Previous</a>{% endif %}
+    Page {{ page_obj.number }} of {{ paginator.num_pages }}
+    {% if page_obj.has_next %}<a href="?{{ querystring }}&page={{ page_obj.next_page_number }}">Next</a>{% endif %}
+</p>
+{% endif %}
+{% endblock %}
