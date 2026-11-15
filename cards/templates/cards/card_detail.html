@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load cards_extras %}
 
 {% block title %}{{ card }} - Trading Card Checklists{% endblock %}
 
@@ -39,7 +40,7 @@
     <tbody>
         {% for variation in card.variations.all %}
         <tr>
-            <td>{{ variation.name }}</td>
+            <td><span class="dot {{ variation.name|dot_class }}"></span>{{ variation.name }}</td>
             <td>{% if variation.print_run %}/{{ variation.print_run }}{% else %}&mdash;{% endif %}</td>
             <td>
                 {% if variation.is_autograph %}<span class="chip chip-auto">Autograph</span>{% endif %}

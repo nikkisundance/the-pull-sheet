@@ -27,7 +27,7 @@
 {% if sets %}
 <div class="set-grid">
     {% for set in sets %}
-    <a class="set-tile" href="{% url 'cards:set_detail' set.pk %}">
+    <a class="set-tile" data-sport="{{ set.sport.name }}" href="{% url 'cards:set_detail' set.pk %}">
         <span class="sport-tag">{{ set.sport }}</span>
         <p class="set-name">{{ set.year }} {{ set.manufacturer }} {{ set.name }}</p>
         <p class="set-meta">{{ set.card_count }} card{{ set.card_count|pluralize }}</p>
