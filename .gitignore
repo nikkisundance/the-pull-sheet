@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 *.pyo
 db.sqlite3
+preview.sqlite3
 .env
 .DS_Store
 staticfiles/
