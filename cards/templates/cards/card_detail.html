@@ -3,32 +3,53 @@
 {% block title %}{{ card }} - Trading Card Checklists{% endblock %}
 
 {% block content %}
-<p><a href="{% url 'cards:set_detail' card.set.pk %}">&larr; {{ card.set }}</a></p>
-<h2>{{ card.set }} #{{ card.card_number }}</h2>
-<p><strong>Subset:</strong> {{ card.subset }}</p>
-<p><strong>Player(s):</strong> {% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% empty %}<span class="muted">Unknown</span>{% endfor %}</p>
-<p><strong>Team:</strong> {{ card.team|default:"—" }}</p>
-<p><strong>Rookie card:</strong> {{ card.is_rookie|yesno:"Yes,No" }}</p>
-{% if card.notes %}<p><strong>Notes:</strong> {{ card.notes }}</p>{% endif %}
+<a class="back-link" href="{% url 'cards:set_detail' card.set.pk %}">&larr; {{ card.set.year }} {{ card.set.manufacturer }} {{ card.set.name }}</a>
+
+<div class="card-detail-header">
+    <h2 class="page-title">
+        #{{ card.card_number }}
+        {% if card.is_rookie %}<span class="chip chip-rookie">RC</span>{% endif %}
+    </h2>
+    <p class="subtitle">{{ card.set.year }} {{ card.set.manufacturer }} {{ card.set.name }} &middot; {{ card.subset }}</p>
+
+    <dl class="detail-grid">
+        <div>
+            <dt>Player(s)</dt>
+            <dd>{% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% empty %}&mdash;{% endfor %}</dd>
+        </div>
+        <div>
+            <dt>Team</dt>
+            <dd>{{ card.team|default:"—" }}</dd>
+        </div>
+        {% if card.notes %}
+        <div>
+            <dt>Notes</dt>
+            <dd>{{ card.notes }}</dd>
+        </div>
+        {% endif %}
+    </dl>
+</div>
 
 <h3 class="subset-heading">Variations</h3>
 {% if card.variations.all %}
-<table>
+<table class="checklist">
     <thead>
-        <tr><th>Name</th><th>Print run</th><th>Autograph</th><th>Relic</th></tr>
+        <tr><th>Name</th><th>Print run</th><th>Type</th></tr>
     </thead>
     <tbody>
         {% for variation in card.variations.all %}
         <tr>
             <td>{{ variation.name }}</td>
-            <td>{% if variation.print_run %}/{{ variation.print_run }}{% else %}—{% endif %}</td>
-            <td>{{ variation.is_autograph|yesno:"Yes,No" }}</td>
-            <td>{{ variation.is_relic|yesno:"Yes,No" }}</td>
+            <td>{% if variation.print_run %}/{{ variation.print_run }}{% else %}&mdash;{% endif %}</td>
+            <td>
+                {% if variation.is_autograph %}<span class="chip chip-auto">Autograph</span>{% endif %}
+                {% if variation.is_relic %}<span class="chip chip-relic">Relic</span>{% endif %}
+            </td>
         </tr>
         {% endfor %}
     </tbody>
 </table>
 {% else %}
-<p class="muted">No variations listed for this card.</p>
+<p class="empty-state">No variations listed for this card.</p>
 {% endif %}
 {% endblock %}

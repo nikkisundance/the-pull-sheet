@@ -1,0 +1,249 @@
+:root {
+    --bg: #f7f7f5;
+    --surface: #ffffff;
+    --border: #e5e3df;
+    --text: #15161a;
+    --text-muted: #6b6f76;
+    --navy: #121b33;
+    --accent: #2b5cce;
+    --gold: #a9720c;
+    --gold-bg: #fbf1dc;
+    --blue-bg: #e9eefb;
+    --gray-bg: #f0f0ee;
+    --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+}
+
+.page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1.5rem 3rem;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+header.site-header {
+    background: var(--navy);
+    border-bottom: 3px solid var(--gold);
+    margin-bottom: 2rem;
+}
+
+header.site-header .page {
+    padding-top: 1.1rem;
+    padding-bottom: 1.1rem;
+}
+
+header.site-header a.brand {
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+h1, h2, h3 { letter-spacing: -0.01em; }
+
+h2.page-title {
+    font-size: 1.6rem;
+    margin: 0 0 0.25rem;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    margin: 0 0 1.5rem;
+}
+
+/* Filter bar */
+form.filters {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.75rem;
+}
+
+form.filters select,
+form.filters input[type="text"] {
+    font: inherit;
+    padding: 0.45rem 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: #fff;
+}
+
+form.filters button {
+    font: inherit;
+    padding: 0.45rem 0.9rem;
+    border: none;
+    border-radius: 6px;
+    background: var(--navy);
+    color: #fff;
+    cursor: pointer;
+}
+
+form.filters button:hover { background: #222d4d; }
+
+/* Set tile grid */
+.set-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 1rem;
+}
+
+.set-tile {
+    display: block;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.1rem 1.2rem;
+    transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.set-tile:hover {
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+}
+
+.set-tile .sport-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    background: var(--blue-bg);
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+    margin-bottom: 0.6rem;
+}
+
+.set-tile .set-name {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text);
+    margin: 0 0 0.2rem;
+}
+
+.set-tile .set-meta {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+}
+
+.empty-state {
+    color: var(--text-muted);
+    padding: 2rem 0;
+    text-align: center;
+}
+
+/* Checklist tables */
+table.checklist {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    margin-bottom: 0.5rem;
+}
+
+table.checklist th {
+    text-align: left;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    background: var(--gray-bg);
+    padding: 0.6rem 0.8rem;
+}
+
+table.checklist td {
+    padding: 0.65rem 0.8rem;
+    border-top: 1px solid var(--border);
+    vertical-align: top;
+}
+
+table.checklist tr:hover td { background: #fbfbfa; }
+
+.card-number {
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+h3.subset-heading {
+    margin-top: 2.2rem;
+    margin-bottom: 0.6rem;
+    font-size: 1.05rem;
+}
+
+/* Badges / chips */
+.chip {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    margin: 0 0.25rem 0.25rem 0;
+    white-space: nowrap;
+}
+
+.chip-rookie { background: var(--gold-bg); color: var(--gold); }
+.chip-variation { background: var(--gray-bg); color: var(--text); }
+.chip-auto { background: var(--blue-bg); color: var(--accent); }
+.chip-relic { background: #f3e8f7; color: #7c3aed; }
+
+/* Card detail */
+.card-detail-header {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.3rem 1.4rem;
+    margin-bottom: 1.5rem;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 0.9rem;
+    margin-top: 0.8rem;
+}
+
+.detail-grid dt {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    margin-bottom: 0.15rem;
+}
+
+.detail-grid dd {
+    margin: 0;
+    font-weight: 600;
+}
+
+/* Pagination */
+.pagination {
+    margin-top: 1.2rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
