@@ -277,6 +277,14 @@ h3.subset-heading {
 
 .variation .print-run { color: var(--text-muted); margin-left: 0.3rem; }
 
+.more-link {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+.more-link:hover { color: var(--accent); }
+
 /* Badges / chips */
 .chip {
     display: inline-block;

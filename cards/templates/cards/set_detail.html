@@ -24,9 +24,14 @@
             </td>
             <td>{{ card.team|default:"—" }}</td>
             <td>
-                {% for variation in card.variations.all %}
+                {% with variations=card.variations.all %}
+                {% for variation in variations|slice:":4" %}
                 <span class="variation"><span class="dot {{ variation.name|dot_class }}"></span>{{ variation.name }}{% if variation.print_run %}<span class="print-run">/{{ variation.print_run }}</span>{% endif %}</span>
                 {% endfor %}
+                {% if variations|length > 4 %}
+                <a class="more-link" href="{% url 'cards:card_detail' card.pk %}">+{{ variations|length|add:"-4" }} more</a>
+                {% endif %}
+                {% endwith %}
             </td>
         </tr>
         {% endfor %}

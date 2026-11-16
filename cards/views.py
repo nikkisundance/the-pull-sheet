@@ -55,7 +55,7 @@ class SetDetailView(DetailView):
             self.object.cards
             .select_related('team')
             .prefetch_related('players', 'variations')
-            .order_by('subset', 'card_number')
+            .order_by('subset', 'sort_key', 'card_number')
         )
         subsets = {}
         for card in cards:

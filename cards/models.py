@@ -1,4 +1,11 @@
+import re
+
 from django.db import models
+
+
+def leading_number(value):
+    match = re.match(r'\d+', value)
+    return int(match.group()) if match else 999999
 
 
 class Sport(models.Model):
@@ -68,9 +75,14 @@ class Card(models.Model):
     team = models.ForeignKey(Team, on_delete=models.SET_NULL, null=True, blank=True, related_name='cards')
     is_rookie = models.BooleanField(default=False)
     notes = models.CharField(max_length=255, blank=True)
+    sort_key = models.IntegerField(default=0, editable=False)
 
     class Meta:
-        ordering = ['set', 'subset', 'card_number']
+        ordering = ['set', 'subset', 'sort_key', 'card_number']
+
+    def save(self, *args, **kwargs):
+        self.sort_key = leading_number(self.card_number)
+        super().save(*args, **kwargs)
 
     def __str__(self):
         return f'{self.set} #{self.card_number}'
