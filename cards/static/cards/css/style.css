@@ -1,20 +1,27 @@
 :root {
-    --bg: #000000;
-    --surface: #17171a;
-    --surface-hover: #1e1e22;
-    --border: #2a2a2e;
-    --text: #f5f5f3;
-    --text-muted: #8e8e96;
-    --header-bg: #0c0c0e;
+    --bg: #1b1c1f;
+    --surface: #242529;
+    --surface-hover: #2b2c31;
+    --border: #38393e;
+    --text: #eef1f6;
+    --text-muted: #96969c;
+    --header-bg: #141518;
 
-    --gold: #f3c33c;
+    --primary: #3451a3;
+    --primary-ink: #ffffff;
+    --primary-light: #8fa8e8;
+    --primary-soft: rgba(52, 81, 163, 0.18);
+    --primary-border: rgba(52, 81, 163, 0.45);
+
+    /* Reserved for the literal "Gold" parallel dot/color — not the theme accent */
+    --gold: #e8b84b;
     --gold-ink: #1a1304;
-    --gold-soft: rgba(243, 195, 60, 0.14);
-    --gold-border: rgba(243, 195, 60, 0.35);
+    --gold-soft: rgba(232, 184, 75, 0.14);
+    --gold-border: rgba(232, 184, 75, 0.35);
 
-    --accent: #5b8def;
-    --accent-soft: rgba(91, 141, 239, 0.14);
-    --accent-border: rgba(91, 141, 239, 0.35);
+    --accent: #6ba3f5;
+    --accent-soft: rgba(107, 163, 245, 0.14);
+    --accent-border: rgba(107, 163, 245, 0.35);
 
     --relic: #c084fc;
     --relic-soft: rgba(192, 132, 252, 0.14);
@@ -60,8 +67,7 @@ a:hover { text-decoration: underline; }
 
 header.site-header {
     background: var(--header-bg);
-    border-bottom: 2px solid transparent;
-    border-image: linear-gradient(90deg, var(--gold), var(--rose), var(--accent), var(--teal)) 1;
+    border-bottom: 2px solid var(--primary-light);
     margin-bottom: 2rem;
 }
 
@@ -71,7 +77,7 @@ header.site-header .page {
 }
 
 header.site-header a.brand {
-    color: var(--gold);
+    color: var(--primary-light);
     font-size: 1.25rem;
     font-weight: 700;
     letter-spacing: 0.02em;
@@ -129,12 +135,12 @@ form.filters button {
     padding: 0.45rem 0.9rem;
     border: none;
     border-radius: 6px;
-    background: var(--gold);
-    color: var(--gold-ink);
+    background: var(--primary);
+    color: var(--primary-ink);
     cursor: pointer;
 }
 
-form.filters button:hover { background: #f8d35e; }
+form.filters button:hover { background: #4361b8; }
 
 /* Set tile grid */
 .set-grid {
@@ -154,8 +160,8 @@ form.filters button:hover { background: #f8d35e; }
 
 .set-tile:hover {
     text-decoration: none;
-    border-color: var(--gold-border);
-    box-shadow: 0 6px 20px rgba(243, 195, 60, 0.1);
+    border-color: var(--primary-border);
+    box-shadow: 0 6px 20px rgba(52, 81, 163, 0.18);
     transform: translateY(-2px);
 }
 
@@ -282,7 +288,7 @@ h3.subset-heading {
     white-space: nowrap;
 }
 
-.chip-rookie { background: var(--gold); color: var(--gold-ink); }
+.chip-rookie { background: var(--primary); color: var(--primary-ink); }
 .chip-auto { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border); font-weight: 600; }
 .chip-relic { background: var(--relic-soft); color: var(--relic); border: 1px solid var(--relic-border); font-weight: 600; }
 
