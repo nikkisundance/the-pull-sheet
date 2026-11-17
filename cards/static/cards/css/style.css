@@ -241,6 +241,14 @@ table.checklist tr:hover td { background: var(--surface-hover); }
     font-variant-numeric: tabular-nums;
 }
 
+h2.category-heading {
+    margin-top: 3rem;
+    margin-bottom: 0;
+    padding-bottom: 0.5rem;
+    font-size: 1.4rem;
+    border-bottom: 2px solid var(--primary-border);
+}
+
 h3.subset-heading {
     margin-top: 2.2rem;
     margin-bottom: 0.6rem;

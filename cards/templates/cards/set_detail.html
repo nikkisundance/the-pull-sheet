@@ -8,7 +8,11 @@
 <h2 class="page-title">{{ set.year }} {{ set.manufacturer }} {{ set.name }}</h2>
 <p class="subtitle">{{ set.sport }}</p>
 
-{% for subset, data in subsets.items %}
+{% for category in categories %}
+{% if category.name != 'Base' %}
+<h2 class="category-heading">{{ category.name }}</h2>
+{% endif %}
+{% for subset, data in category.subsets %}
 <h3 class="subset-heading">{{ subset }}</h3>
 {% if data.key %}
 <div class="parallel-key">
@@ -37,6 +41,7 @@
         {% endfor %}
     </tbody>
 </table>
+{% endfor %}
 {% empty %}
 <p class="empty-state">No cards in this set yet.</p>
 {% endfor %}

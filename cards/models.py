@@ -3,9 +3,15 @@ import re
 from django.db import models
 
 
-def leading_number(value):
-    match = re.search(r'\d+', value)
-    return int(match.group()) if match else 999999
+def sequence_number(value):
+    """The trailing run of digits, e.g. 20 for "90CB-20" or 1 for "LL-1".
+
+    Uses the last digit run rather than the first so a brand-prefix number
+    shared by every card in a subset (the "90" in "90CB-*") doesn't dominate
+    the real, distinguishing sequence number that follows it.
+    """
+    matches = re.findall(r'\d+', value)
+    return int(matches[-1]) if matches else 999999
 
 
 class Sport(models.Model):
@@ -83,7 +89,7 @@ class Card(models.Model):
         ordering = ['set', 'subset', 'sort_key', 'card_number']
 
     def save(self, *args, **kwargs):
-        self.sort_key = leading_number(self.card_number)
+        self.sort_key = sequence_number(self.card_number)
         super().save(*args, **kwargs)
 
     def __str__(self):
@@ -98,7 +104,7 @@ class Variation(models.Model):
     is_relic = models.BooleanField(default=False)
 
     class Meta:
-        ordering = ['card', 'name']
+        ordering = ['card', '-print_run', 'name']
 
     def __str__(self):
         suffix = f'/{self.print_run}' if self.print_run else ''

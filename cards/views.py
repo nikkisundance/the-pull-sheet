@@ -41,6 +41,15 @@ class SetListView(ListView):
         return context
 
 
+CATEGORY_ORDER = ['Base', 'Inserts', 'Autographs']
+
+
+def category_for(subset, card):
+    if subset == 'Base':
+        return 'Base'
+    return 'Autographs' if card.is_autograph else 'Inserts'
+
+
 class SetDetailView(DetailView):
     model = Set
     template_name = 'cards/set_detail.html'
@@ -58,14 +67,27 @@ class SetDetailView(DetailView):
             .order_by('subset', 'sort_key', 'card_number')
         )
         subsets = {}
+        subset_category = {}
         for card in cards:
             entry = subsets.setdefault(card.subset, {'cards': [], 'key': None})
             entry['cards'].append(card)
             if entry['key'] is None:
                 entry['key'] = list(card.variations.all())
-        context['subsets'] = dict(
-            sorted(subsets.items(), key=lambda item: (item[0] != 'Base', item[0]))
-        )
+            subset_category.setdefault(card.subset, category_for(card.subset, card))
+
+        sorted_subset_names = sorted(subsets, key=lambda name: (name != 'Base', name))
+        context['categories'] = [
+            {
+                'name': category,
+                'subsets': [
+                    (name, subsets[name])
+                    for name in sorted_subset_names
+                    if subset_category[name] == category
+                ],
+            }
+            for category in CATEGORY_ORDER
+            if any(subset_category[name] == category for name in sorted_subset_names)
+        ]
         return context
 
 
