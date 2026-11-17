@@ -21,6 +21,8 @@
             <td>
                 {% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% endfor %}
                 {% if card.is_rookie %}<span class="chip chip-rookie">RC</span>{% endif %}
+                {% if card.is_autograph %}<span class="chip chip-auto">Auto</span>{% endif %}
+                {% if card.is_relic %}<span class="chip chip-relic">Relic</span>{% endif %}
             </td>
             <td>{{ card.team|default:"—" }}</td>
             <td>

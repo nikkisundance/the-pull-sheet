@@ -74,6 +74,8 @@ class Card(models.Model):
     players = models.ManyToManyField(Player, related_name='cards', blank=True)
     team = models.ForeignKey(Team, on_delete=models.SET_NULL, null=True, blank=True, related_name='cards')
     is_rookie = models.BooleanField(default=False)
+    is_autograph = models.BooleanField(default=False)
+    is_relic = models.BooleanField(default=False)
     notes = models.CharField(max_length=255, blank=True)
     sort_key = models.IntegerField(default=0, editable=False)
 

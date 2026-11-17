@@ -22,7 +22,8 @@ class Command(BaseCommand):
     help = (
         'Bulk-import a set checklist from a CSV file. Expected columns: '
         'card_number, subset (optional, default "Base"), players (optional, ";"-separated), '
-        'team (optional), is_rookie (optional), notes (optional). '
+        'team (optional), is_rookie (optional), is_autograph (optional), is_relic (optional), '
+        'notes (optional). '
         'Use --parallels for a second CSV that applies a shared parallel list to every card '
         'in a subset, with columns: subset (blank = every subset in the set), name, '
         'print_run (optional), is_autograph (optional), is_relic (optional).'
@@ -88,6 +89,8 @@ class Command(BaseCommand):
                     defaults={
                         'team': team,
                         'is_rookie': parse_bool(row.get('is_rookie', '')),
+                        'is_autograph': parse_bool(row.get('is_autograph', '')),
+                        'is_relic': parse_bool(row.get('is_relic', '')),
                         'notes': (row.get('notes') or '').strip(),
                     },
                 )

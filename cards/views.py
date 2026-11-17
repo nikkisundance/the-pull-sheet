@@ -60,7 +60,9 @@ class SetDetailView(DetailView):
         subsets = {}
         for card in cards:
             subsets.setdefault(card.subset, []).append(card)
-        context['subsets'] = subsets
+        context['subsets'] = dict(
+            sorted(subsets.items(), key=lambda item: (item[0] != 'Base', item[0]))
+        )
         return context
 
 
