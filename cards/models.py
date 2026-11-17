@@ -4,7 +4,7 @@ from django.db import models
 
 
 def leading_number(value):
-    match = re.match(r'\d+', value)
+    match = re.search(r'\d+', value)
     return int(match.group()) if match else 999999
 
 

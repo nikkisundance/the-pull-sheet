@@ -247,6 +247,27 @@ h3.subset-heading {
     font-size: 1.05rem;
 }
 
+.parallel-key {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.2rem 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.6rem 0.9rem;
+    margin-bottom: 0.6rem;
+}
+
+.parallel-key-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    margin-right: 0.9rem;
+}
+
 /* Color dots, used to mark parallels/variations */
 .dot {
     display: inline-block;
@@ -276,14 +297,6 @@ h3.subset-heading {
 }
 
 .variation .print-run { color: var(--text-muted); margin-left: 0.3rem; }
-
-.more-link {
-    font-size: 0.8rem;
-    font-weight: 600;
-    color: var(--text-muted);
-}
-
-.more-link:hover { color: var(--accent); }
 
 /* Badges / chips */
 .chip {
