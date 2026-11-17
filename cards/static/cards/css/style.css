@@ -241,18 +241,121 @@ table.checklist tr:hover td { background: var(--surface-hover); }
     font-variant-numeric: tabular-nums;
 }
 
+/* Sticky category jump bar */
+.jump-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    gap: 0.5rem;
+    background: var(--header-bg);
+    border-bottom: 1px solid var(--border);
+    padding: 0.6rem 0;
+    margin: 0 -1.5rem 1.5rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.jump-nav-category {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.3rem 0.8rem;
+    text-decoration: none;
+}
+
+.jump-nav-category:hover {
+    text-decoration: none;
+    border-color: var(--primary-border);
+    color: var(--primary-light);
+}
+
+/* "On this page" index */
+.toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.9rem 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.toc-label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    margin-bottom: 0.6rem;
+}
+
+.toc-group {
+    margin-bottom: 0.5rem;
+}
+
+.toc-group:last-child { margin-bottom: 0; }
+
+.toc-category {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--primary-light);
+    margin-right: 0.6rem;
+}
+
+.toc-group a {
+    font-size: 0.85rem;
+    margin-right: 0.9rem;
+    line-height: 1.9;
+    white-space: nowrap;
+}
+
+.toc-count {
+    color: var(--text-muted);
+    font-size: 0.8em;
+}
+
 h2.category-heading {
     margin-top: 3rem;
     margin-bottom: 0;
     padding-bottom: 0.5rem;
     font-size: 1.4rem;
     border-bottom: 2px solid var(--primary-border);
+    scroll-margin-top: 4.5rem;
 }
 
-h3.subset-heading {
-    margin-top: 2.2rem;
+details.subset-section {
+    margin-top: 1.4rem;
+}
+
+summary.subset-heading {
     margin-bottom: 0.6rem;
     font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+    scroll-margin-top: 4.5rem;
+}
+
+summary.subset-heading::-webkit-details-marker { display: none; }
+
+summary.subset-heading::before {
+    content: '▸';
+    display: inline-block;
+    color: var(--text-muted);
+    margin-right: 0.5rem;
+    transition: transform 0.1s ease;
+}
+
+details[open] > summary.subset-heading::before {
+    transform: rotate(90deg);
+}
+
+summary.subset-heading:hover {
+    color: var(--primary-light);
 }
 
 .parallel-key {
