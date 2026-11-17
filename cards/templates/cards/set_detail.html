@@ -8,61 +8,39 @@
 <h2 class="page-title">{{ set.year }} {{ set.manufacturer }} {{ set.name }}</h2>
 <p class="subtitle">{{ set.sport }}</p>
 
-{% if categories %}
-<nav class="jump-nav">
-    {% for category in categories %}
-    <a class="jump-nav-category" href="{% if category.name == 'Base' %}#subset-base{% else %}#cat-{{ category.name|slugify }}{% endif %}">{{ category.name }}</a>
-    {% endfor %}
-</nav>
-
-<div class="toc">
-    <span class="toc-label">On this page</span>
-    {% for category in categories %}
-    <div class="toc-group">
-        <span class="toc-category">{{ category.name }}</span>
-        {% for subset, data in category.subsets %}
-        <a href="#subset-{{ subset|slugify }}">{{ subset }} <span class="toc-count">{{ data.cards|length }}</span></a>
-        {% endfor %}
-    </div>
+{% for category in categories %}
+{% if category.name != 'Base' %}
+<h2 class="category-heading">{{ category.name }}</h2>
+{% endif %}
+{% for subset, data in category.subsets %}
+<h3 class="subset-heading">{{ subset }}</h3>
+{% if data.key %}
+<div class="parallel-key">
+    <span class="parallel-key-label">Parallels</span>
+    {% for variation in data.key %}
+    <span class="variation"><span class="dot {{ variation.name|dot_class }}"></span>{{ variation.name }}{% if variation.print_run %}<span class="print-run">/{{ variation.print_run }}</span>{% endif %}</span>
     {% endfor %}
 </div>
 {% endif %}
-
-{% for category in categories %}
-{% if category.name != 'Base' %}
-<h2 class="category-heading" id="cat-{{ category.name|slugify }}">{{ category.name }}</h2>
-{% endif %}
-{% for subset, data in category.subsets %}
-<details class="subset-section" id="subset-{{ subset|slugify }}" {% if category.name == 'Base' %}open{% endif %}>
-    <summary class="subset-heading">{{ subset }} <span class="toc-count">{{ data.cards|length }}</span></summary>
-    {% if data.key %}
-    <div class="parallel-key">
-        <span class="parallel-key-label">Parallels</span>
-        {% for variation in data.key %}
-        <span class="variation"><span class="dot {{ variation.name|dot_class }}"></span>{{ variation.name }}{% if variation.print_run %}<span class="print-run">/{{ variation.print_run }}</span>{% endif %}</span>
+<table class="checklist">
+    <thead>
+        <tr><th>#</th><th>Player(s)</th><th>Team</th></tr>
+    </thead>
+    <tbody>
+        {% for card in data.cards %}
+        <tr>
+            <td><a class="card-number" href="{% url 'cards:card_detail' card.pk %}">{{ card.card_number }}</a></td>
+            <td>
+                {% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% endfor %}
+                {% if card.is_rookie %}<span class="chip chip-rookie">RC</span>{% endif %}
+                {% if card.is_autograph %}<span class="chip chip-auto">Auto</span>{% endif %}
+                {% if card.is_relic %}<span class="chip chip-relic">Relic</span>{% endif %}
+            </td>
+            <td>{{ card.team|default:"—" }}</td>
+        </tr>
         {% endfor %}
-    </div>
-    {% endif %}
-    <table class="checklist">
-        <thead>
-            <tr><th>#</th><th>Player(s)</th><th>Team</th></tr>
-        </thead>
-        <tbody>
-            {% for card in data.cards %}
-            <tr>
-                <td><a class="card-number" href="{% url 'cards:card_detail' card.pk %}">{{ card.card_number }}</a></td>
-                <td>
-                    {% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% endfor %}
-                    {% if card.is_rookie %}<span class="chip chip-rookie">RC</span>{% endif %}
-                    {% if card.is_autograph %}<span class="chip chip-auto">Auto</span>{% endif %}
-                    {% if card.is_relic %}<span class="chip chip-relic">Relic</span>{% endif %}
-                </td>
-                <td>{{ card.team|default:"—" }}</td>
-            </tr>
-            {% endfor %}
-        </tbody>
-    </table>
-</details>
+    </tbody>
+</table>
 {% endfor %}
 {% empty %}
 <p class="empty-state">No cards in this set yet.</p>
