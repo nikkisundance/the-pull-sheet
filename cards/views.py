@@ -65,6 +65,7 @@ class SetDetailView(DetailView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
+        context['box_types'] = self.object.box_types.prefetch_related('hits')
         cards = (
             self.object.cards
             .select_related('team')

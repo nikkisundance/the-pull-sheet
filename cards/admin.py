@@ -1,6 +1,6 @@
 from django.contrib import admin
 
-from .models import Sport, Manufacturer, Team, Player, Set, Card, Variation
+from .models import Sport, Manufacturer, Team, Player, Set, Card, Variation, BoxType, BoxHit
 
 
 @admin.register(Sport)
@@ -52,3 +52,21 @@ class CardAdmin(admin.ModelAdmin):
 class VariationAdmin(admin.ModelAdmin):
     list_display = ['card', 'name', 'print_run', 'is_autograph', 'is_relic']
     list_filter = ['is_autograph', 'is_relic']
+
+
+class BoxHitInline(admin.TabularInline):
+    model = BoxHit
+    extra = 1
+
+
+@admin.register(BoxType)
+class BoxTypeAdmin(admin.ModelAdmin):
+    list_display = ['set', 'name', 'packs_per_box', 'cards_per_pack', 'msrp']
+    list_filter = ['set']
+    inlines = [BoxHitInline]
+
+
+@admin.register(BoxHit)
+class BoxHitAdmin(admin.ModelAdmin):
+    list_display = ['box_type', 'description', 'per_box', 'odds']
+    list_filter = ['box_type']
