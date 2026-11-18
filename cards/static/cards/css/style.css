@@ -188,6 +188,7 @@ form.filters button:hover { background: #4361b8; }
 .set-tile[data-sport="Football"]:hover { border-color: var(--rose-border); box-shadow: 0 6px 20px rgba(225, 29, 72, 0.12); }
 .set-tile[data-sport="Soccer"]:hover { border-color: var(--teal-border); box-shadow: 0 6px 20px rgba(13, 148, 136, 0.12); }
 .set-tile[data-sport="Baseball"]:hover { border-color: var(--accent-border); box-shadow: 0 6px 20px rgba(47, 111, 214, 0.12); }
+.set-tile[data-sport="Basketball"]:hover { border-color: rgba(234, 88, 12, 0.32); box-shadow: 0 6px 20px rgba(234, 88, 12, 0.12); }
 
 .set-tile .set-name {
     font-size: 1.05rem;
