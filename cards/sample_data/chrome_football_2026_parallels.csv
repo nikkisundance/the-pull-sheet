@@ -1,6 +1,542 @@
 subset,name,print_run,is_autograph,is_relic
 Base,Refractor,,no,no
+Base,Prism Refractor,,no,no
+Base,Neon Burst,,no,no
+Base,Wave Refractor,,no,no
+Base,Pulsar Refractor,,no,no
+Base,Geometric Refractor,,no,no
+Base,X-Fractor Refractor,,no,no
+Base,Hot Pink X-Fractor Refractor,,no,no
+Base,Lime Green X-Fractor Refractor,,no,no
+Base,Ray Wave Refractor,,no,no
+Base,Red White and Blue Refractor,,no,no
+Base,Football Leather Refractor,,no,no
+Base,Lavender Refractor,299,no,no
+Base,Yellow Refractor,275,no,no
+Base,Pink Refractor,250,no,no
+Base,Aqua Refractor,199,no,no
+Base,Aqua Lava Refractor,199,no,no
+Base,Aqua Wave Refractor,199,no,no
+Base,Aqua X-Fractor Refractor,199,no,no
+Base,Blue Refractor,150,no,no
+Base,Blue Lava Refractor,150,no,no
+Base,Blue Wave Refractor,150,no,no
+Base,Blue X-Fractor Refractor,150,no,no
+Base,Blue Ray Wave Refractor,150,no,no
+Base,Football Leather Blue,150,no,no
+Base,Green Refractor,99,no,no
+Base,Green Lava Refractor,99,no,no
+Base,Green Wave Refractor,99,no,no
+Base,Green Pulsar Refractor,99,no,no
+Base,Green X-Fractor Refractor,99,no,no
+Base,Green Ray Wave Refractor,99,no,no
+Base,Football Leather Green,99,no,no
+Base,Purple Refractor,75,no,no
+Base,Purple Lava Refractor,75,no,no
+Base,Purple Wave Refractor,75,no,no
+Base,Purple Pulsar Refractor,75,no,no
+Base,Purple Geometric Refractor,75,no,no
+Base,Purple X-Fractor Refractor,75,no,no
+Base,Purple Ray Wave Refractor,75,no,no
+Base,Football Leather Purple,75,no,no
 Base,Gold Refractor,50,no,no
-Base,Superfractor,1,no,no
-Rookie Autographs,Base Autograph,,yes,no
-Rookie Autographs,Gold Refractor Autograph,50,yes,no
+Base,Gold Lava Refractor,50,no,no
+Base,Gold Wave Refractor,50,no,no
+Base,Gold Pulsar Refractor,50,no,no
+Base,Gold Geometric Refractor,50,no,no
+Base,Gold X-Fractor Refractor,50,no,no
+Base,Gold Ray Wave Refractor,50,no,no
+Base,Football Leather Gold,50,no,no
+Base,White Refractor,30,no,no
+Base,White Lava Refractor,30,no,no
+Base,White Wave Refractor,30,no,no
+Base,White Pulsar Refractor,30,no,no
+Base,White Geometric Refractor,30,no,no
+Base,White X-Fractor Refractor,30,no,no
+Base,White Ray Wave Refractor,30,no,no
+Base,Football Leather White,30,no,no
+Base,Orange Refractor,25,no,no
+Base,Orange Lava Refractor,25,no,no
+Base,Orange Wave Refractor,25,no,no
+Base,Orange Pulsar Refractor,25,no,no
+Base,Orange Geometric Refractor,25,no,no
+Base,Orange X-Fractor Refractor,25,no,no
+Base,Orange Ray Wave Refractor,25,no,no
+Base,Football Leather Orange,25,no,no
+Base,Black Refractor,10,no,no
+Base,Black Lava Refractor,10,no,no
+Base,Black Wave Refractor,10,no,no
+Base,Black Geometric Refractor,10,no,no
+Base,Black X-Fractor Refractor,10,no,no
+Base,Black Ray Wave Refractor,10,no,no
+Base,Football Leather Black,10,no,no
+Base,Molten Mercury,6,no,no
+Base,Red Refractor,5,no,no
+Base,Frozenfractor,5,no,no
+Base,Red Lava Refractor,5,no,no
+Base,Red Wave Refractor,5,no,no
+Base,Red Geometric Refractor,5,no,no
+Base,Red X-Fractor Refractor,5,no,no
+Base,Red Ray Wave Refractor,5,no,no
+Base,Football Leather Red,5,no,no
+Base,Tie Dye Geometric Refractor,2,no,no
+Base,SuperFractor,1,no,no
+Rookie,Refractor,,no,no
+Rookie,Prism Refractor,,no,no
+Rookie,Neon Burst,,no,no
+Rookie,Wave Refractor,,no,no
+Rookie,Pulsar Refractor,,no,no
+Rookie,Geometric Refractor,,no,no
+Rookie,X-Fractor Refractor,,no,no
+Rookie,Hot Pink X-Fractor Refractor,,no,no
+Rookie,Lime Green X-Fractor Refractor,,no,no
+Rookie,Ray Wave Refractor,,no,no
+Rookie,Red White and Blue Refractor,,no,no
+Rookie,Football Leather Refractor,,no,no
+Rookie,Lavender Refractor,299,no,no
+Rookie,Yellow Refractor,275,no,no
+Rookie,Pink Refractor,250,no,no
+Rookie,Aqua Refractor,199,no,no
+Rookie,Aqua Lava Refractor,199,no,no
+Rookie,Aqua Wave Refractor,199,no,no
+Rookie,Aqua X-Fractor Refractor,199,no,no
+Rookie,Blue Refractor,150,no,no
+Rookie,Blue Lava Refractor,150,no,no
+Rookie,Blue Wave Refractor,150,no,no
+Rookie,Blue X-Fractor Refractor,150,no,no
+Rookie,Blue Ray Wave Refractor,150,no,no
+Rookie,Football Leather Blue,150,no,no
+Rookie,Green Refractor,99,no,no
+Rookie,Green Lava Refractor,99,no,no
+Rookie,Green Wave Refractor,99,no,no
+Rookie,Green Pulsar Refractor,99,no,no
+Rookie,Green X-Fractor Refractor,99,no,no
+Rookie,Green Ray Wave Refractor,99,no,no
+Rookie,Football Leather Green,99,no,no
+Rookie,Purple Refractor,75,no,no
+Rookie,Purple Lava Refractor,75,no,no
+Rookie,Purple Wave Refractor,75,no,no
+Rookie,Purple Pulsar Refractor,75,no,no
+Rookie,Purple Geometric Refractor,75,no,no
+Rookie,Purple X-Fractor Refractor,75,no,no
+Rookie,Purple Ray Wave Refractor,75,no,no
+Rookie,Football Leather Purple,75,no,no
+Rookie,Gold Refractor,50,no,no
+Rookie,Gold Lava Refractor,50,no,no
+Rookie,Gold Wave Refractor,50,no,no
+Rookie,Gold Pulsar Refractor,50,no,no
+Rookie,Gold Geometric Refractor,50,no,no
+Rookie,Gold X-Fractor Refractor,50,no,no
+Rookie,Gold Ray Wave Refractor,50,no,no
+Rookie,Football Leather Gold,50,no,no
+Rookie,White Refractor,30,no,no
+Rookie,White Lava Refractor,30,no,no
+Rookie,White Wave Refractor,30,no,no
+Rookie,White Pulsar Refractor,30,no,no
+Rookie,White Geometric Refractor,30,no,no
+Rookie,White X-Fractor Refractor,30,no,no
+Rookie,White Ray Wave Refractor,30,no,no
+Rookie,Football Leather White,30,no,no
+Rookie,Orange Refractor,25,no,no
+Rookie,Orange Lava Refractor,25,no,no
+Rookie,Orange Wave Refractor,25,no,no
+Rookie,Orange Pulsar Refractor,25,no,no
+Rookie,Orange Geometric Refractor,25,no,no
+Rookie,Orange X-Fractor Refractor,25,no,no
+Rookie,Orange Ray Wave Refractor,25,no,no
+Rookie,Football Leather Orange,25,no,no
+Rookie,Black Refractor,10,no,no
+Rookie,Black Lava Refractor,10,no,no
+Rookie,Black Wave Refractor,10,no,no
+Rookie,Black Geometric Refractor,10,no,no
+Rookie,Black X-Fractor Refractor,10,no,no
+Rookie,Black Ray Wave Refractor,10,no,no
+Rookie,Football Leather Black,10,no,no
+Rookie,Molten Mercury,6,no,no
+Rookie,Red Refractor,5,no,no
+Rookie,Frozenfractor,5,no,no
+Rookie,Red Lava Refractor,5,no,no
+Rookie,Red Wave Refractor,5,no,no
+Rookie,Red Geometric Refractor,5,no,no
+Rookie,Red X-Fractor Refractor,5,no,no
+Rookie,Red Ray Wave Refractor,5,no,no
+Rookie,Football Leather Red,5,no,no
+Rookie,Tie Dye Geometric Refractor,2,no,no
+Rookie,SuperFractor,1,no,no
+1991 Topps Football,Refractor,,no,no
+1991 Topps Football,Yellow Refractor,275,no,no
+1991 Topps Football,Pink Refractor,250,no,no
+1991 Topps Football,Aqua Refractor,199,no,no
+1991 Topps Football,Blue Refractor,150,no,no
+1991 Topps Football,Green Refractor,99,no,no
+1991 Topps Football,Purple Refractor,75,no,no
+1991 Topps Football,Gold Refractor,50,no,no
+1991 Topps Football,Orange Refractor,25,no,no
+1991 Topps Football,Black Refractor,10,no,no
+1991 Topps Football,Red Refractor,5,no,no
+1991 Topps Football,SuperFractor,1,no,no
+Activators,Refractor,,no,no
+Activators,X-Fractor,,no,no
+Activators,RayWave,,no,no
+Activators,Yellow Refractor,275,no,no
+Activators,Pink Refractor,250,no,no
+Activators,Aqua Refractor,199,no,no
+Activators,Blue Refractor,150,no,no
+Activators,Green Refractor,99,no,no
+Activators,Gold Refractor,50,no,no
+Activators,Orange Refractor,25,no,no
+Activators,Red Refractor,5,no,no
+Activators,SuperFractor,1,no,no
+Ball of Duty,Refractor,,no,no
+Ball of Duty,X-Fractor,,no,no
+Ball of Duty,RayWave,,no,no
+Ball of Duty,Yellow Refractor,275,no,no
+Ball of Duty,Pink Refractor,250,no,no
+Ball of Duty,Aqua Refractor,199,no,no
+Ball of Duty,Blue Refractor,150,no,no
+Ball of Duty,Green Refractor,99,no,no
+Ball of Duty,Gold Refractor,50,no,no
+Ball of Duty,Orange Refractor,25,no,no
+Ball of Duty,Red Refractor,5,no,no
+Ball of Duty,SuperFractor,1,no,no
+Chrome Radiating Rookies,SuperFractor,1,no,no
+Day 1,SuperFractor,1,no,no
+Destiny,Refractor,,no,no
+Destiny,X-Fractor,,no,no
+Destiny,Yellow Refractor,275,no,no
+Destiny,Pink Refractor,250,no,no
+Destiny,Aqua Refractor,199,no,no
+Destiny,Blue Refractor,150,no,no
+Destiny,Green Refractor,99,no,no
+Destiny,Gold Refractor,50,no,no
+Destiny,Orange Refractor,25,no,no
+Destiny,Red Refractor,5,no,no
+Destiny,SuperFractor,1,no,no
+Game Genies,SuperFractor,1,no,no
+Glass Canvas,SuperFractor,1,no,no
+Gridlock,Refractor,,no,no
+Gridlock,Yellow Refractor,275,no,no
+Gridlock,Pink Refractor,250,no,no
+Gridlock,Aqua Refractor,199,no,no
+Gridlock,Blue Refractor,150,no,no
+Gridlock,Green Refractor,99,no,no
+Gridlock,Purple Refractor,75,no,no
+Gridlock,Gold Refractor,50,no,no
+Gridlock,Orange Refractor,25,no,no
+Gridlock,Black Refractor,10,no,no
+Gridlock,Red Refractor,5,no,no
+Gridlock,SuperFractor,1,no,no
+Instinct,Refractor,,no,no
+Instinct,X-Fractor,,no,no
+Instinct,Yellow Refractor,275,no,no
+Instinct,Pink Refractor,250,no,no
+Instinct,Aqua Refractor,199,no,no
+Instinct,Blue Refractor,150,no,no
+Instinct,Green Refractor,99,no,no
+Instinct,Gold Refractor,50,no,no
+Instinct,Orange Refractor,25,no,no
+Instinct,Red Refractor,5,no,no
+Instinct,SuperFractor,1,no,no
+Kaiju,SuperFractor,1,no,no
+Serenity,Refractor,,no,no
+Serenity,X-Fractor,,no,no
+Serenity,RayWave,,no,no
+Serenity,Yellow Refractor,275,no,no
+Serenity,Pink Refractor,250,no,no
+Serenity,Aqua Refractor,199,no,no
+Serenity,Blue Refractor,150,no,no
+Serenity,Green Refractor,99,no,no
+Serenity,Gold Refractor,50,no,no
+Serenity,Orange Refractor,25,no,no
+Serenity,Red Refractor,5,no,no
+Serenity,SuperFractor,1,no,no
+Shadow Etch,Gold Refractor,50,no,no
+Shadow Etch,Orange Refractor,25,no,no
+Shadow Etch,Black Refractor,10,no,no
+Shadow Etch,Red Refractor,5,no,no
+Shadow Etch,SuperFractor,1,no,no
+Touchdown Theory,Refractor,,no,no
+Touchdown Theory,X-Fractor,,no,no
+Touchdown Theory,RayWave,,no,no
+Touchdown Theory,Yellow Refractor,275,no,no
+Touchdown Theory,Pink Refractor,250,no,no
+Touchdown Theory,Aqua Refractor,199,no,no
+Touchdown Theory,Blue Refractor,150,no,no
+Touchdown Theory,Green Refractor,99,no,no
+Touchdown Theory,Gold Refractor,50,no,no
+Touchdown Theory,Orange Refractor,25,no,no
+Touchdown Theory,Red Refractor,5,no,no
+Touchdown Theory,SuperFractor,1,no,no
+Ultra Violet,SuperFractor,1,no,no
+Vibes,SuperFractor,1,no,no
+All Chrome Team,Refractor,,no,no
+All Chrome Team,X-Fractor,,no,no
+All Chrome Team,Yellow Refractor,275,no,no
+All Chrome Team,Pink Refractor,250,no,no
+All Chrome Team,Aqua Refractor,199,no,no
+All Chrome Team,Blue Refractor,150,no,no
+All Chrome Team,Green Refractor,99,no,no
+All Chrome Team,Gold Refractor,50,no,no
+All Chrome Team,Orange Refractor,25,no,no
+All Chrome Team,Red Refractor,5,no,no
+All Chrome Team,SuperFractor,1,no,no
+Helix,SuperFractor,1,no,no
+Lightning Leaders,SuperFractor,1,no,no
+Power Players,Refractor,,no,no
+Power Players,Yellow Refractor,275,no,no
+Power Players,Pink Refractor,250,no,no
+Power Players,Aqua Refractor,199,no,no
+Power Players,Blue Refractor,150,no,no
+Power Players,Green Refractor,99,no,no
+Power Players,Purple Refractor,75,no,no
+Power Players,Gold Refractor,50,no,no
+Power Players,Orange Refractor,25,no,no
+Power Players,Black Refractor,10,no,no
+Power Players,Red Refractor,5,no,no
+Power Players,SuperFractor,1,no,no
+Tecmo,SuperFractor,1,no,no
+Fanatical,SuperFractor,1,no,no
+Madden 99 Club,Base,99,no,no
+Madden 99 Club,SuperFractor,1,no,no
+2018 Chrome Football,Green Refractor,99,no,no
+2018 Chrome Football,Gold Refractor,50,no,no
+2018 Chrome Football,White Refractor,30,no,no
+2018 Chrome Football,Orange Refractor,25,no,no
+2018 Chrome Football,Black Refractor,10,no,no
+2018 Chrome Football,Red Refractor,5,no,no
+2018 Chrome Football,SuperFractor,1,no,no
+Future Stars,Refractor,,no,no
+Future Stars,Yellow Refractor,275,no,no
+Future Stars,Pink Refractor,250,no,no
+Future Stars,Aqua Refractor,199,no,no
+Future Stars,Blue Refractor,150,no,no
+Future Stars,Green Refractor,99,no,no
+Future Stars,Purple Refractor,75,no,no
+Future Stars,Gold Refractor,50,no,no
+Future Stars,Orange Refractor,25,no,no
+Future Stars,Black Refractor,10,no,no
+Future Stars,Red Refractor,5,no,no
+Future Stars,SuperFractor,1,no,no
+2016 Chrome Football,Green Refractor,99,no,no
+2016 Chrome Football,Gold Refractor,50,no,no
+2016 Chrome Football,White Refractor,30,no,no
+2016 Chrome Football,Orange Refractor,25,no,no
+2016 Chrome Football,Black Refractor,10,no,no
+2016 Chrome Football,Red Refractor,5,no,no
+2016 Chrome Football,SuperFractor,1,no,no
+2017 Chrome Football,Green Refractor,99,no,no
+2017 Chrome Football,Gold Refractor,50,no,no
+2017 Chrome Football,White Refractor,30,no,no
+2017 Chrome Football,Orange Refractor,25,no,no
+2017 Chrome Football,Black Refractor,10,no,no
+2017 Chrome Football,Red Refractor,5,no,no
+2017 Chrome Football,SuperFractor,1,no,no
+Base Image Variation,Green Refractor,99,no,no
+Base Image Variation,Green Geometric Refractor,99,no,no
+Base Image Variation,Purple Refractor,75,no,no
+Base Image Variation,Purple Geometric Refractor,75,no,no
+Base Image Variation,Gold Refractor,50,no,no
+Base Image Variation,Gold Geometric Refractor,50,no,no
+Base Image Variation,White Refractor,30,no,no
+Base Image Variation,Orange Refractor,25,no,no
+Base Image Variation,Orange Geometric Refractor,25,no,no
+Base Image Variation,Black Refractor,10,no,no
+Base Image Variation,Black Geometric Refractor,10,no,no
+Base Image Variation,Molten Mercury,6,no,no
+Base Image Variation,Red Refractor,5,no,no
+Base Image Variation,Red Geometric Refractor,5,no,no
+Base Image Variation,Tie Dye Geometric Refractor,2,no,no
+Base Image Variation,SuperFractor,1,no,no
+Chrome Base Etch Variation,Gold,50,no,no
+Chrome Base Etch Variation,Orange,25,no,no
+Chrome Base Etch Variation,Black,10,no,no
+Chrome Base Etch Variation,Red,5,no,no
+Award Winners Base Variation,SuperFractor,1,no,no
+Chrome Rookies Etch Variation,Gold,50,no,no
+Chrome Rookies Etch Variation,Orange,25,no,no
+Chrome Rookies Etch Variation,Black,10,no,no
+Chrome Rookies Etch Variation,Red,5,no,no
+Rookie Image Variation,Green Refractor,99,no,no
+Rookie Image Variation,Green Geometric Refractor,99,no,no
+Rookie Image Variation,Purple Refractor,75,no,no
+Rookie Image Variation,Purple Geometric Refractor,75,no,no
+Rookie Image Variation,Gold Refractor,50,no,no
+Rookie Image Variation,Gold Geometric Refractor,50,no,no
+Rookie Image Variation,White Refractor,30,no,no
+Rookie Image Variation,Orange Refractor,25,no,no
+Rookie Image Variation,Orange Geometric Refractor,25,no,no
+Rookie Image Variation,Black Refractor,10,no,no
+Rookie Image Variation,Black Geometric Refractor,10,no,no
+Rookie Image Variation,Molten Mercury,6,no,no
+Rookie Image Variation,Red Refractor,5,no,no
+Rookie Image Variation,Red Geometric Refractor,5,no,no
+Rookie Image Variation,Tie Dye Geometric Refractor,2,no,no
+Rookie Image Variation,SuperFractor,1,no,no
+Gold Shield,Base,3,no,no
+Chromographs,Base,50,no,no
+Chromographs,Gold Refractor,50,no,no
+Chromographs,Orange Refractor,25,no,no
+Chromographs,Orange Geometric Refractor,25,no,no
+Chromographs,Black Refractor,10,no,no
+Chromographs,Black Geometric Refractor,10,no,no
+Chromographs,Red Refractor,5,no,no
+Chromographs,Red Geometric Refractor,5,no,no
+Chromographs,Tie Dye Geometric Refractor,2,no,no
+Chromographs,SuperFractor,1,no,no
+Dual Autographs,Base,99,no,no
+Dual Autographs,Gold Refractor,50,no,no
+Dual Autographs,Orange Refractor,25,no,no
+Dual Autographs,Orange Geometric Refractor,25,no,no
+Dual Autographs,Black Refractor,10,no,no
+Dual Autographs,Black Geometric Refractor,10,no,no
+Dual Autographs,Red Refractor,5,no,no
+Dual Autographs,Red Geometric Refractor,5,no,no
+Dual Autographs,Tie Dye Geometric Refractor,2,no,no
+Dual Autographs,SuperFractor,1,no,no
+Rookie Variation Autographs,Refractor,499,no,no
+Rookie Variation Autographs,Magenta Refractor,399,no,no
+Rookie Variation Autographs,Magenta Lava Refractor,399,no,no
+Rookie Variation Autographs,Magenta Wave Refractor,399,no,no
+Rookie Variation Autographs,Lavender Refractor,299,no,no
+Rookie Variation Autographs,Lavender Lava Refractor,299,no,no
+Rookie Variation Autographs,Lavender Wave Refractor,299,no,no
+Rookie Variation Autographs,Yellow Refractor,275,no,no
+Rookie Variation Autographs,Yellow Lava Refractor,275,no,no
+Rookie Variation Autographs,Yellow Wave Refractor,275,no,no
+Rookie Variation Autographs,Pink Refractor,250,no,no
+Rookie Variation Autographs,Pink Lava Refractor,250,no,no
+Rookie Variation Autographs,Pink Wave Refractor,250,no,no
+Rookie Variation Autographs,Aqua Refractor,199,no,no
+Rookie Variation Autographs,Aqua Lava Refractor,199,no,no
+Rookie Variation Autographs,Aqua Wave Refractor,199,no,no
+Rookie Variation Autographs,Blue Refractor,150,no,no
+Rookie Variation Autographs,Blue Lava Refractor,150,no,no
+Rookie Variation Autographs,Blue Wave Refractor,150,no,no
+Rookie Variation Autographs,Green Refractor,99,no,no
+Rookie Variation Autographs,Green Lava Refractor,99,no,no
+Rookie Variation Autographs,Green Wave Refractor,99,no,no
+Rookie Variation Autographs,Green Ray Wave Refractor,99,no,no
+Rookie Variation Autographs,Green Geometric Refractor,99,no,no
+Rookie Variation Autographs,Purple Refractor,75,no,no
+Rookie Variation Autographs,Purple Lava Refractor,75,no,no
+Rookie Variation Autographs,Purple Wave Refractor,75,no,no
+Rookie Variation Autographs,Purple Ray Wave Refractor,75,no,no
+Rookie Variation Autographs,Purple Geometric Refractor,75,no,no
+Rookie Variation Autographs,Gold Refractor,50,no,no
+Rookie Variation Autographs,Gold Lava Refractor,50,no,no
+Rookie Variation Autographs,Gold Wave Refractor,50,no,no
+Rookie Variation Autographs,Gold Ray Wave Refractor,50,no,no
+Rookie Variation Autographs,Gold Geometric Refractor,50,no,no
+Rookie Variation Autographs,White Refractor,30,no,no
+Rookie Variation Autographs,Orange Refractor,25,no,no
+Rookie Variation Autographs,Orange Lava Refractor,25,no,no
+Rookie Variation Autographs,Orange Wave Refractor,25,no,no
+Rookie Variation Autographs,Orange Ray Wave Refractor,25,no,no
+Rookie Variation Autographs,Orange Geometric Refractor,25,no,no
+Rookie Variation Autographs,Molten Mercury,14,no,no
+Rookie Variation Autographs,Black Refractor,10,no,no
+Rookie Variation Autographs,Black Lava Refractor,10,no,no
+Rookie Variation Autographs,Black Wave Refractor,10,no,no
+Rookie Variation Autographs,Black Ray Wave Refractor,10,no,no
+Rookie Variation Autographs,Black Geometric Refractor,10,no,no
+Rookie Variation Autographs,Red Refractor,5,no,no
+Rookie Variation Autographs,Red Lava Refractor,5,no,no
+Rookie Variation Autographs,Red Wave Refractor,5,no,no
+Rookie Variation Autographs,Red Ray Wave Refractor,5,no,no
+Rookie Variation Autographs,Red Geometric Refractor,5,no,no
+Rookie Variation Autographs,Tie Dye Geometric Refractor,2,no,no
+Rookie Variation Autographs,SuperFractor,1,no,no
+Base Variation Autographs,Refractor,499,no,no
+Base Variation Autographs,Magenta Refractor,399,no,no
+Base Variation Autographs,Magenta Lava Refractor,399,no,no
+Base Variation Autographs,Magenta Wave Refractor,399,no,no
+Base Variation Autographs,Lavender Refractor,299,no,no
+Base Variation Autographs,Lavender Lava Refractor,299,no,no
+Base Variation Autographs,Lavender Wave Refractor,299,no,no
+Base Variation Autographs,Yellow Refractor,275,no,no
+Base Variation Autographs,Yellow Lava Refractor,275,no,no
+Base Variation Autographs,Yellow Wave Refractor,275,no,no
+Base Variation Autographs,Pink Refractor,250,no,no
+Base Variation Autographs,Pink Lava Refractor,250,no,no
+Base Variation Autographs,Pink Wave Refractor,250,no,no
+Base Variation Autographs,Aqua Refractor,199,no,no
+Base Variation Autographs,Aqua Lava Refractor,199,no,no
+Base Variation Autographs,Aqua Wave Refractor,199,no,no
+Base Variation Autographs,Blue Refractor,150,no,no
+Base Variation Autographs,Blue Lava Refractor,150,no,no
+Base Variation Autographs,Blue Wave Refractor,150,no,no
+Base Variation Autographs,Green Refractor,99,no,no
+Base Variation Autographs,Green Lava Refractor,99,no,no
+Base Variation Autographs,Green Wave Refractor,99,no,no
+Base Variation Autographs,Green Geometric Refractor,99,no,no
+Base Variation Autographs,Purple Refractor,75,no,no
+Base Variation Autographs,Purple Lava Refractor,75,no,no
+Base Variation Autographs,Purple Wave Refractor,75,no,no
+Base Variation Autographs,Purple Geometric Refractor,75,no,no
+Base Variation Autographs,Gold Refractor,50,no,no
+Base Variation Autographs,Gold Lava Refractor,50,no,no
+Base Variation Autographs,Gold Wave Refractor,50,no,no
+Base Variation Autographs,Gold Geometric Refractor,50,no,no
+Base Variation Autographs,White Refractor,30,no,no
+Base Variation Autographs,Orange Refractor,25,no,no
+Base Variation Autographs,Orange Lava Refractor,25,no,no
+Base Variation Autographs,Orange Wave Refractor,25,no,no
+Base Variation Autographs,Orange Geometric Refractor,25,no,no
+Base Variation Autographs,Molten Mercury,14,no,no
+Base Variation Autographs,Black Refractor,10,no,no
+Base Variation Autographs,Black Lava Refractor,10,no,no
+Base Variation Autographs,Black Wave Refractor,10,no,no
+Base Variation Autographs,Black Geometric Refractor,10,no,no
+Base Variation Autographs,Red Refractor,5,no,no
+Base Variation Autographs,Red Lava Refractor,5,no,no
+Base Variation Autographs,Red Wave Refractor,5,no,no
+Base Variation Autographs,Red Geometric Refractor,5,no,no
+Base Variation Autographs,Tie Dye Geometric Refractor,2,no,no
+Base Variation Autographs,SuperFractor,1,no,no
+Tecmo Autographs,Base,10,no,no
+Tecmo Autographs,SuperFractor,1,no,no
+Gold Shield Autograph,Base,1,no,no
+Future Stars Autographs,Base,99,no,no
+Future Stars Autographs,Gold Refractor,50,no,no
+Future Stars Autographs,Orange Refractor,25,no,no
+Future Stars Autographs,Orange Geometric Refractor,25,no,no
+Future Stars Autographs,Black Refractor,10,no,no
+Future Stars Autographs,Black Geometric Refractor,10,no,no
+Future Stars Autographs,Red Refractor,5,no,no
+Future Stars Autographs,Red Geometric Refractor,5,no,no
+Future Stars Autographs,Tie Dye Geometric Refractor,2,no,no
+Future Stars Autographs,SuperFractor,1,no,no
+Chrome Legends Autographs,Base,99,no,no
+Chrome Legends Autographs,Gold Refractor,50,no,no
+Chrome Legends Autographs,Orange Refractor,25,no,no
+Chrome Legends Autographs,Orange Geometric Refractor,25,no,no
+Chrome Legends Autographs,Black Refractor,10,no,no
+Chrome Legends Autographs,Black Geometric Refractor,10,no,no
+Chrome Legends Autographs,Red Refractor,5,no,no
+Chrome Legends Autographs,Red Geometric Refractor,5,no,no
+Chrome Legends Autographs,Tie Dye Geometric Refractor,2,no,no
+Chrome Legends Autographs,SuperFractor,1,no,no
+Ring of Honor Autographs,Base,50,no,no
+Ring of Honor Autographs,SuperFractor,1,no,no
+Hall of Chrome Autographs,Base,99,no,no
+Hall of Chrome Autographs,Gold Refractor,50,no,no
+Hall of Chrome Autographs,Orange Refractor,25,no,no
+Hall of Chrome Autographs,Orange Geometric Refractor,25,no,no
+Hall of Chrome Autographs,Black Refractor,10,no,no
+Hall of Chrome Autographs,Black Geometric Refractor,10,no,no
+Hall of Chrome Autographs,Red Refractor,5,no,no
+Hall of Chrome Autographs,Red Geometric Refractor,5,no,no
+Hall of Chrome Autographs,Tie Dye Geometric Refractor,2,no,no
+Hall of Chrome Autographs,SuperFractor,1,no,no
+Class of 26 Autographs,Base,50,no,no
+Class of 26 Autographs,SuperFractor,1,no,no
+1991 Topps Football Autographs,Base,99,no,no
+1991 Topps Football Autographs,Gold Refractor,50,no,no
+1991 Topps Football Autographs,Orange Refractor,25,no,no
+1991 Topps Football Autographs,Orange Geometric Refractor,25,no,no
+1991 Topps Football Autographs,Black Refractor,10,no,no
+1991 Topps Football Autographs,Black Geometric Refractor,10,no,no
+1991 Topps Football Autographs,Red Refractor,5,no,no
+1991 Topps Football Autographs,Red Geometric Refractor,5,no,no
+1991 Topps Football Autographs,Tie Dye Geometric Refractor,2,no,no
+1991 Topps Football Autographs,SuperFractor,1,no,no
