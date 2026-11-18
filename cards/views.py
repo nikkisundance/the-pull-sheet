@@ -43,9 +43,14 @@ class SetListView(ListView):
 
 CATEGORY_ORDER = ['Base', 'Inserts', 'Autographs']
 
+# Subsets that are really just a continuation of the base checklist (e.g. a
+# separately-numbered rookie block sharing the base design/parallels) rather
+# than a themed insert, and so belong in the Base category alongside 'Base'.
+BASE_SUBSETS = {'Base', 'Rookie'}
+
 
 def category_for(subset, card):
-    if subset == 'Base':
+    if subset in BASE_SUBSETS:
         return 'Base'
     return 'Autographs' if card.is_autograph else 'Inserts'
 
@@ -75,7 +80,8 @@ class SetDetailView(DetailView):
                 entry['key'] = list(card.variations.all())
             subset_category.setdefault(card.subset, category_for(card.subset, card))
 
-        sorted_subset_names = sorted(subsets, key=lambda name: (name != 'Base', name))
+        base_order = {'Base': 0, 'Rookie': 1}
+        sorted_subset_names = sorted(subsets, key=lambda name: (base_order.get(name, 2), name))
         context['categories'] = [
             {
                 'name': category,
