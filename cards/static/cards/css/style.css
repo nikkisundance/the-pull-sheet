@@ -241,50 +241,18 @@ table.checklist tr:hover td { background: var(--surface-hover); }
     font-variant-numeric: tabular-nums;
 }
 
-/* Sticky category jump bar */
-.jump-nav {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    display: flex;
-    gap: 0.5rem;
-    background: var(--header-bg);
-    border-bottom: 1px solid var(--border);
-    padding: 0.6rem 1.5rem;
-    margin: 0 -1.5rem 1.5rem;
-}
-
-.jump-nav-category {
-    font-size: 0.82rem;
-    font-weight: 700;
-    color: var(--text);
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    padding: 0.3rem 0.8rem;
-    text-decoration: none;
-}
-
-.jump-nav-category:hover {
-    text-decoration: none;
-    border-color: var(--primary-border);
-    color: var(--primary-light);
-}
-
 h2.category-heading {
     margin-top: 3rem;
     margin-bottom: 0;
     padding-bottom: 0.5rem;
     font-size: 1.4rem;
     border-bottom: 2px solid var(--primary-border);
-    scroll-margin-top: 4.5rem;
 }
 
 h3.subset-heading {
     margin-top: 2.2rem;
     margin-bottom: 0.6rem;
     font-size: 1.05rem;
-    scroll-margin-top: 4.5rem;
 }
 
 .parallel-key {
