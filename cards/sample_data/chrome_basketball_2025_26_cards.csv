@@ -1,0 +1,1300 @@
+card_number,subset,players,team,is_rookie,is_autograph
+1,Base Cards,Pascal Siakam,Indiana Pacers,False,False
+2,Base Cards,Zaccharie Risacher,Atlanta Hawks,False,False
+3,Base Cards,Tyrese Haliburton,Indiana Pacers,False,False
+4,Base Cards,Ty Jerome,Cleveland Cavaliers,False,False
+5,Base Cards,Trae Young,Atlanta Hawks,False,False
+6,Base Cards,Tobias Harris,Detroit Pistons,False,False
+7,Base Cards,Tim Hardaway Jr.,Detroit Pistons,False,False
+8,Base Cards,Tidjane Salaün,Charlotte Hornets,False,False
+9,Base Cards,Terance Mann,Atlanta Hawks,False,False
+10,Base Cards,Talen Horton-Tucker,Chicago Bulls,False,False
+11,Base Cards,T.J. McConnell,Indiana Pacers,False,False
+12,Base Cards,Steven Adams,Houston Rockets,False,False
+13,Base Cards,Spencer Dinwiddie,Dallas Mavericks,False,False
+14,Base Cards,Sam Hauser,Boston Celtics,False,False
+15,Base Cards,Russell Westbrook,Denver Nuggets,False,False
+16,Base Cards,Ron Holland II,Detroit Pistons,False,False
+17,Base Cards,Amen Thompson,Houston Rockets,False,False
+18,Base Cards,Payton Pritchard,Boston Celtics,False,False
+19,Base Cards,P.J. Washington,Dallas Mavericks,False,False
+20,Base Cards,Oshae Brissett,Philadelphia 76ers,False,False
+21,Base Cards,Onyeka Okongwu,Atlanta Hawks,False,False
+22,Base Cards,Norman Powell,Los Angeles Clippers,False,False
+23,Base Cards,Noah Clowney,Brooklyn Nets,False,False
+24,Base Cards,Nikola Vučević,Chicago Bulls,False,False
+25,Base Cards,Nikola Jokić,Denver Nuggets,False,False
+26,Base Cards,Nick Smith Jr.,Charlotte Hornets,False,False
+27,Base Cards,Nic Claxton,Brooklyn Nets,False,False
+28,Base Cards,Naji Marshall,Dallas Mavericks,False,False
+29,Base Cards,Myles Turner,Indiana Pacers,False,False
+30,Base Cards,Miles Bridges,Charlotte Hornets,False,False
+31,Base Cards,Michael Porter Jr.,Denver Nuggets,False,False
+32,Base Cards,Max Strus,Cleveland Cavaliers,False,False
+33,Base Cards,Max Christie,Dallas Mavericks,False,False
+34,Base Cards,Mark Williams,Charlotte Hornets,False,False
+35,Base Cards,Marcus Sasser,Detroit Pistons,False,False
+36,Base Cards,Malik Beasley,Detroit Pistons,False,False
+37,Base Cards,Luke Kornet,Boston Celtics,False,False
+38,Base Cards,Lonzo Ball,Chicago Bulls,False,False
+39,Base Cards,LaMelo Ball,Charlotte Hornets,False,False
+40,Base Cards,Kyrie Irving,Dallas Mavericks,False,False
+41,Base Cards,Kristaps Porzingis,Boston Celtics,False,False
+42,Base Cards,Klay Thompson,Dallas Mavericks,False,False
+43,Base Cards,Kevin Huerter,Chicago Bulls,False,False
+44,Base Cards,Kawhi Leonard,Los Angeles Clippers,False,False
+45,Base Cards,K.J. Simpson Jr.,Charlotte Hornets,False,False
+46,Base Cards,Jrue Holiday,Boston Celtics,False,False
+47,Base Cards,Josh Green,Charlotte Hornets,False,False
+48,Base Cards,Josh Giddey,Chicago Bulls,False,False
+49,Base Cards,Jayson Tatum,Boston Celtics,False,False
+50,Base Cards,Jaylon Tyson,Cleveland Cavaliers,False,False
+51,Base Cards,Jaylen Brown,Boston Celtics,False,False
+52,Base Cards,Jarrett Allen,Cleveland Cavaliers,False,False
+53,Base Cards,Jarace Walker,Indiana Pacers,False,False
+54,Base Cards,James Harden,Los Angeles Clippers,False,False
+55,Base Cards,Jamal Murray,Denver Nuggets,False,False
+56,Base Cards,Jalen Johnson,Atlanta Hawks,False,False
+57,Base Cards,Jalen Duren,Detroit Pistons,False,False
+58,Base Cards,Jalen Green,Houston Rockets,False,False
+59,Base Cards,Jae'Sean Tate,Houston Rockets,False,False
+60,Base Cards,Jaden Hardy,Dallas Mavericks,False,False
+61,Base Cards,Jaden Ivey,Detroit Pistons,False,False
+62,Base Cards,Jabari Smith Jr.,Houston Rockets,False,False
+63,Base Cards,Ivica Zubac,Los Angeles Clippers,False,False
+64,Base Cards,Ausar Thompson,Detroit Pistons,False,False
+65,Base Cards,Grant Williams,Charlotte Hornets,False,False
+66,Base Cards,Fred VanVleet,Houston Rockets,False,False
+67,Base Cards,Evan Mobley,Cleveland Cavaliers,False,False
+68,Base Cards,Dyson Daniels,Atlanta Hawks,False,False
+69,Base Cards,Donovan Mitchell,Cleveland Cavaliers,False,False
+70,Base Cards,Dillon Brooks,Houston Rockets,False,False
+71,Base Cards,Derrick White,Boston Celtics,False,False
+72,Base Cards,Dereck Lively II,Dallas Mavericks,False,False
+73,Base Cards,De'Andre Hunter,Cleveland Cavaliers,False,False
+74,Base Cards,Day'Ron Sharpe,Brooklyn Nets,False,False
+75,Base Cards,DaRon Holmes II,Denver Nuggets,False,False
+76,Base Cards,Darius Garland,Cleveland Cavaliers,False,False
+77,Base Cards,Dario Šarić,Denver Nuggets,False,False
+78,Base Cards,Daniel Gafford,Dallas Mavericks,False,False
+79,Base Cards,D'Angelo Russell,Brooklyn Nets,False,False
+80,Base Cards,Coby White,Chicago Bulls,False,False
+81,Base Cards,Clint Capela,Atlanta Hawks,False,False
+82,Base Cards,Christian Braun,Denver Nuggets,False,False
+83,Base Cards,Chris Duarte,Chicago Bulls,False,False
+84,Base Cards,Cameron Johnson,Brooklyn Nets,False,False
+85,Base Cards,Cam Thomas,Brooklyn Nets,False,False
+86,Base Cards,Cam Whitmore,Houston Rockets,False,False
+87,Base Cards,Caleb Martin,Dallas Mavericks,False,False
+88,Base Cards,Cade Cunningham,Detroit Pistons,False,False
+89,Base Cards,Brandon Miller,Charlotte Hornets,False,False
+90,Base Cards,Bones Hyland,Minnesota Timberwolves,False,False
+91,Base Cards,Dariq Whitehead,Brooklyn Nets,False,False
+92,Base Cards,Bogdan Bogdanović,Los Angeles Clippers,False,False
+93,Base Cards,Bennedict Mathurin,Indiana Pacers,False,False
+94,Base Cards,Ben Sheppard,Indiana Pacers,False,False
+95,Base Cards,Ayo Dosunmu,Chicago Bulls,False,False
+96,Base Cards,Anthony Davis,Dallas Mavericks,False,False
+97,Base Cards,Andrew Nembhard,Indiana Pacers,False,False
+98,Base Cards,Alperen Sengun,Houston Rockets,False,False
+99,Base Cards,Al Horford,Boston Celtics,False,False
+100,Base Cards,Aaron Gordon,Denver Nuggets,False,False
+101,Base Cards,Jalen Brunson,New York Knicks,False,False
+102,Base Cards,Yves Missi,New Orleans Pelicans,False,False
+103,Base Cards,Anthony Black,Orlando Magic,False,False
+104,Base Cards,Trey Murphy III,New Orleans Pelicans,False,False
+105,Base Cards,Jaylin Williams,Oklahoma City Thunder,False,False
+106,Base Cards,Mason Plumlee,Phoenix Suns,False,False
+107,Base Cards,Grayson Allen,Phoenix Suns,False,False
+108,Base Cards,Antonio Reeves,New Orleans Pelicans,False,False
+109,Base Cards,Oso Ighodaro,Phoenix Suns,False,False
+110,Base Cards,Gary Trent Jr.,Milwaukee Bucks,False,False
+111,Base Cards,Pacôme Dadiet,New York Knicks,False,False
+112,Base Cards,Terry Rozier III,Miami Heat,False,False
+113,Base Cards,Wendell Carter Jr.,Orlando Magic,False,False
+114,Base Cards,Kelly Oubre Jr.,Philadelphia 76ers,False,False
+115,Base Cards,Jalen Suggs,Orlando Magic,False,False
+116,Base Cards,Franz Wagner,Orlando Magic,False,False
+117,Base Cards,Luke Kennard,Memphis Grizzlies,False,False
+118,Base Cards,Kyle Kuzma,Milwaukee Bucks,False,False
+119,Base Cards,Gabe Vincent,Los Angeles Lakers,False,False
+120,Base Cards,Herbert Jones,New Orleans Pelicans,False,False
+121,Base Cards,Isaiah Joe,Oklahoma City Thunder,False,False
+122,Base Cards,Anfernee Simons,Portland Trail Blazers,False,False
+123,Base Cards,Julius Randle,Minnesota Timberwolves,False,False
+124,Base Cards,Bobby Portis,Milwaukee Bucks,False,False
+125,Base Cards,Jaxson Hayes,Los Angeles Lakers,False,False
+126,Base Cards,Austin Reaves,Los Angeles Lakers,False,False
+127,Base Cards,LeBron James,Los Angeles Lakers,False,False
+128,Base Cards,Zach Edey,Memphis Grizzlies,False,False
+129,Base Cards,Kel'el Ware,Miami Heat,False,False
+130,Base Cards,Dalton Knecht,Los Angeles Lakers,False,False
+131,Base Cards,OG Anunoby,New York Knicks,False,False
+132,Base Cards,Mike Conley,Minnesota Timberwolves,False,False
+133,Base Cards,Brandon Clarke,Memphis Grizzlies,False,False
+134,Base Cards,Chet Holmgren,Oklahoma City Thunder,False,False
+135,Base Cards,Thaddeus Young,Phoenix Suns,False,False
+136,Base Cards,CJ McCollum,New Orleans Pelicans,False,False
+137,Base Cards,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+138,Base Cards,Bam Adebayo,Miami Heat,False,False
+139,Base Cards,Tyler Kolek,New York Knicks,False,False
+140,Base Cards,Paolo Banchero,Orlando Magic,False,False
+141,Base Cards,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+142,Base Cards,Joe Ingles,Minnesota Timberwolves,False,False
+143,Base Cards,Kentavious Caldwell-Pope,Orlando Magic,False,False
+144,Base Cards,Jose Alvarado,New Orleans Pelicans,False,False
+145,Base Cards,Donte DiVincenzo,Minnesota Timberwolves,False,False
+146,Base Cards,Tyus Jones,Phoenix Suns,False,False
+147,Base Cards,Taurean Prince,Milwaukee Bucks,False,False
+148,Base Cards,Rui Hachimura,Los Angeles Lakers,False,False
+149,Base Cards,Joel Embiid,Philadelphia 76ers,False,False
+150,Base Cards,Shaedon Sharpe,Portland Trail Blazers,False,False
+151,Base Cards,Anthony Edwards,Minnesota Timberwolves,False,False
+152,Base Cards,Kyle Lowry,Philadelphia 76ers,False,False
+153,Base Cards,Damian Lillard,Milwaukee Bucks,False,False
+154,Base Cards,Jarred Vanderbilt,Los Angeles Lakers,False,False
+155,Base Cards,Kevin Durant,Houston Rockets,False,False
+156,Base Cards,Naz Reid,Minnesota Timberwolves,False,False
+157,Base Cards,Maxi Kleber,Los Angeles Lakers,False,False
+158,Base Cards,Ja Morant,Memphis Grizzlies,False,False
+159,Base Cards,Brook Lopez,Milwaukee Bucks,False,False
+160,Base Cards,Josh Hart,New York Knicks,False,False
+161,Base Cards,Jaime Jaquez Jr.,Miami Heat,False,False
+162,Base Cards,Rob Dillingham,Minnesota Timberwolves,False,False
+163,Base Cards,Jaren Jackson Jr.,Memphis Grizzlies,False,False
+164,Base Cards,Bol Bol,Phoenix Suns,False,False
+165,Base Cards,Rudy Gobert,Minnesota Timberwolves,False,False
+166,Base Cards,Scoot Henderson,Portland Trail Blazers,False,False
+167,Base Cards,Jonathan Isaac,Orlando Magic,False,False
+168,Base Cards,Deandre Ayton,Portland Trail Blazers,False,False
+169,Base Cards,Matisse Thybulle,Portland Trail Blazers,False,False
+170,Base Cards,Alex Caruso,Oklahoma City Thunder,False,False
+171,Base Cards,Paul George,Philadelphia 76ers,False,False
+172,Base Cards,Nikola Jović,Miami Heat,False,False
+173,Base Cards,Tristan da Silva,Orlando Magic,False,False
+174,Base Cards,Desmond Bane,Memphis Grizzlies,False,False
+175,Base Cards,Cole Anthony,Orlando Magic,False,False
+176,Base Cards,Jaden McDaniels,Minnesota Timberwolves,False,False
+177,Base Cards,Luguentz Dort,Oklahoma City Thunder,False,False
+178,Base Cards,Ryan Dunn,Phoenix Suns,False,False
+179,Base Cards,Karl-Anthony Towns,New York Knicks,False,False
+180,Base Cards,Andrew Wiggins,Miami Heat,False,False
+181,Base Cards,Isaiah Hartenstein,Oklahoma City Thunder,False,False
+182,Base Cards,Bronny James Jr.,Los Angeles Lakers,False,False
+183,Base Cards,Adem Bona,Philadelphia 76ers,False,False
+184,Base Cards,Eric Gordon,Philadelphia 76ers,False,False
+185,Base Cards,Tyrese Maxey,Philadelphia 76ers,False,False
+186,Base Cards,Dejounte Murray,New Orleans Pelicans,False,False
+187,Base Cards,Jalen Williams,Oklahoma City Thunder,False,False
+188,Base Cards,Tyler Herro,Miami Heat,False,False
+189,Base Cards,Pelle Larsson,Miami Heat,False,False
+190,Base Cards,Pat Connaughton,Milwaukee Bucks,False,False
+191,Base Cards,Cason Wallace,Oklahoma City Thunder,False,False
+192,Base Cards,Dorian Finney-Smith,Los Angeles Lakers,False,False
+193,Base Cards,Nickeil Alexander-Walker,Minnesota Timberwolves,False,False
+194,Base Cards,Bradley Beal,Phoenix Suns,False,False
+195,Base Cards,Devin Booker,Phoenix Suns,False,False
+196,Base Cards,Aaron Wiggins,Oklahoma City Thunder,False,False
+197,Base Cards,Quentin Grimes,Philadelphia 76ers,False,False
+198,Base Cards,Terrence Shannon Jr.,Minnesota Timberwolves,False,False
+199,Base Cards,GG Jackson II,Memphis Grizzlies,False,False
+200,Base Cards,Jaylen Wells,Memphis Grizzlies,False,False
+201,Base Cards,Stephen Curry,Golden State Warriors,False,False
+202,Base Cards,Devin Vassell,San Antonio Spurs,False,False
+203,Base Cards,Scottie Barnes,Toronto Raptors,False,False
+204,Base Cards,Khris Middleton,Washington Wizards,False,False
+205,Base Cards,Walker Kessler,Utah Jazz,False,False
+206,Base Cards,Jonas Valančiūnas,Sacramento Kings,False,False
+207,Base Cards,Jordan Poole,Washington Wizards,False,False
+208,Base Cards,Bilal Coulibaly,Washington Wizards,False,False
+209,Base Cards,Jimmy Butler III,Golden State Warriors,False,False
+210,Base Cards,Collin Sexton,Utah Jazz,False,False
+211,Base Cards,Jonathan Kuminga,Golden State Warriors,False,False
+212,Base Cards,Immanuel Quickley,Toronto Raptors,False,False
+213,Base Cards,Kyle Filipowski,Utah Jazz,False,False
+214,Base Cards,Gradey Dick,Toronto Raptors,False,False
+215,Base Cards,Buddy Hield,Golden State Warriors,False,False
+216,Base Cards,Harrison Barnes,San Antonio Spurs,False,False
+217,Base Cards,Kris Murray,Portland Trail Blazers,False,False
+218,Base Cards,Alex Sarr,Washington Wizards,False,False
+219,Base Cards,Chris Paul,San Antonio Spurs,False,False
+220,Base Cards,Keldon Johnson,San Antonio Spurs,False,False
+221,Base Cards,Victor Wembanyama,San Antonio Spurs,False,False
+222,Base Cards,Harrison Ingram,San Antonio Spurs,False,False
+223,Base Cards,Dwight Powell,Dallas Mavericks,False,False
+224,Base Cards,Marcus Smart,Washington Wizards,False,False
+225,Base Cards,RJ Barrett,Toronto Raptors,False,False
+227,Base Cards,Keegan Murray,Sacramento Kings,False,False
+228,Base Cards,Stephon Castle,San Antonio Spurs,False,False
+229,Base Cards,Domantas Sabonis,Sacramento Kings,False,False
+230,Base Cards,Jake LaRavia,Sacramento Kings,False,False
+231,Base Cards,Matas Buzelis,Chicago Bulls,False,False
+232,Base Cards,Zach LaVine,Sacramento Kings,False,False
+233,Base Cards,De'Aaron Fox,San Antonio Spurs,False,False
+234,Base Cards,Draymond Green,Golden State Warriors,False,False
+235,Base Cards,Keyonte George,Utah Jazz,False,False
+236,Base Cards,Richaun Holmes,Washington Wizards,False,False
+237,Base Cards,Kyshawn George,Washington Wizards,False,False
+238,Base Cards,Lauri Markkanen,Utah Jazz,False,False
+239,Base Cards,Jeremy Sochan,San Antonio Spurs,False,False
+240,Base Cards,DeMar DeRozan,Sacramento Kings,False,False
+241,Base Cards,Dwyane Wade,Miami Heat,False,False
+242,Base Cards,Shaquille O'Neal,Los Angeles Lakers,False,False
+243,Base Cards,Larry Bird,Boston Celtics,False,False
+244,Base Cards,Magic Johnson,Los Angeles Lakers,False,False
+245,Base Cards,Tracy McGrady,Orlando Magic,False,False
+246,Base Cards,Dirk Nowitzki,Dallas Mavericks,False,False
+247,Base Cards,Kevin Garnett,Boston Celtics,False,False
+248,Base Cards,Carmelo Anthony,New York Knicks,False,False
+249,Base Cards,Rick Barry,Golden State Warriors,False,False
+250,Base Cards,John Stockton,Utah Jazz,False,False
+251,Base Cards,Cooper Flagg,Dallas Mavericks,True,False
+252,Base Cards,Dylan Harper,San Antonio Spurs,True,False
+253,Base Cards,VJ Edgecombe,Philadelphia 76ers,True,False
+254,Base Cards,Kon Knueppel,Charlotte Hornets,True,False
+255,Base Cards,Ace Bailey,Utah Jazz,True,False
+256,Base Cards,Tre Johnson III,Washington Wizards,True,False
+257,Base Cards,Jeremiah Fears,New Orleans Pelicans,True,False
+258,Base Cards,Egor Dëmin,Brooklyn Nets,True,False
+259,Base Cards,Collin Murray-Boyles,Toronto Raptors,True,False
+260,Base Cards,Khaman Maluach,Phoenix Suns,True,False
+261,Base Cards,Cedric Coward,Memphis Grizzlies,True,False
+262,Base Cards,Noa Essengue,Chicago Bulls,True,False
+263,Base Cards,Derik Queen,New Orleans Pelicans,True,False
+264,Base Cards,Carter Bryant,San Antonio Spurs,True,False
+265,Base Cards,Thomas Sorber,Oklahoma City Thunder,True,False
+266,Base Cards,Yang Hansen,Portland Trail Blazers,True,False
+267,Base Cards,Joan Beringer,Minnesota Timberwolves,True,False
+268,Base Cards,Walter Clayton Jr.,Utah Jazz,True,False
+269,Base Cards,Nolan Traore,Brooklyn Nets,True,False
+270,Base Cards,Kasparas Jakučionis,Miami Heat,True,False
+271,Base Cards,Will Riley,Washington Wizards,True,False
+272,Base Cards,Drake Powell,Brooklyn Nets,True,False
+273,Base Cards,Asa Newell,Atlanta Hawks,True,False
+274,Base Cards,Nique Clifford,Sacramento Kings,True,False
+275,Base Cards,Jase Richardson,Orlando Magic,True,False
+276,Base Cards,Ben Saraf,Brooklyn Nets,True,False
+277,Base Cards,Danny Wolf,Brooklyn Nets,True,False
+278,Base Cards,Hugo González,Boston Celtics,True,False
+279,Base Cards,Liam McNeeley,Charlotte Hornets,True,False
+280,Base Cards,Yanic Konan-Niederhäuser,Los Angeles Clippers,True,False
+281,Base Cards,Rasheer Fleming,Phoenix Suns,True,False
+282,Base Cards,Noah Penda,Orlando Magic,True,False
+283,Base Cards,Sion James,Charlotte Hornets,True,False
+284,Base Cards,Ryan Kalkbrenner,Charlotte Hornets,True,False
+285,Base Cards,Johni Broome,Philadelphia 76ers,True,False
+286,Base Cards,Adou Thiero,Los Angeles Lakers,True,False
+287,Base Cards,Will Richard,Golden State Warriors,True,False
+288,Base Cards,Chaz Lanier,Detroit Pistons,True,False
+289,Base Cards,Kam Jones,Indiana Pacers,True,False
+290,Base Cards,Alijah Martin,Toronto Raptors,True,False
+291,Base Cards,Micah Peavy,New Orleans Pelicans,True,False
+292,Base Cards,Koby Brea,Phoenix Suns,True,False
+293,Base Cards,Maxime Raynaud,Sacramento Kings,True,False
+294,Base Cards,Jamir Watkins,Washington Wizards,True,False
+295,Base Cards,Brooks Barnhizer,Oklahoma City Thunder,True,False
+296,Base Cards,Rocco Zikarsky,Minnesota Timberwolves,True,False
+297,Base Cards,Amari Williams,Boston Celtics,True,False
+298,Base Cards,Alex Toohey,Golden State Warriors,True,False
+299,Base Cards,Javon Small,Memphis Grizzlies,True,False
+300,Base Cards,Tyrese Proctor,Cleveland Cavaliers,True,False
+AC-1,Activators,Kawhi Leonard,Los Angeles Clippers,False,False
+AC-2,Activators,Jimmy Butler III,Golden State Warriors,False,False
+AC-3,Activators,Jaylen Brown,Boston Celtics,False,False
+AC-4,Activators,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+AC-5,Activators,Trae Young,Atlanta Hawks,False,False
+AC-6,Activators,Tyrese Maxey,Philadelphia 76ers,False,False
+AC-7,Activators,LaMelo Ball,Charlotte Hornets,False,False
+AC-8,Activators,James Harden,Los Angeles Clippers,False,False
+AC-9,Activators,Damian Lillard,Milwaukee Bucks,False,False
+AC-10,Activators,Kyrie Irving,Dallas Mavericks,False,False
+AC-11,Activators,Cooper Flagg,Dallas Mavericks,True,False
+AC-12,Activators,Dylan Harper,San Antonio Spurs,True,False
+AC-13,Activators,VJ Edgecombe,Philadelphia 76ers,True,False
+AC-14,Activators,Kon Knueppel,Charlotte Hornets,True,False
+AC-15,Activators,Ace Bailey,Utah Jazz,True,False
+AD-1,Advisory,Cooper Flagg,Dallas Mavericks,True,False
+AD-2,Advisory,Dylan Harper,San Antonio Spurs,True,False
+AD-3,Advisory,VJ Edgecombe,Philadelphia 76ers,True,False
+AD-4,Advisory,Kon Knueppel,Charlotte Hornets,True,False
+AD-5,Advisory,Ace Bailey,Utah Jazz,True,False
+AD-6,Advisory,Tre Johnson III,Washington Wizards,True,False
+AD-7,Advisory,Jeremiah Fears,New Orleans Pelicans,True,False
+AD-8,Advisory,Egor Dëmin,Brooklyn Nets,True,False
+AD-9,Advisory,Collin Murray-Boyles,Toronto Raptors,True,False
+AD-10,Advisory,Khaman Maluach,Phoenix Suns,True,False
+AD-11,Advisory,Carter Bryant,San Antonio Spurs,True,False
+AD-12,Advisory,Walter Clayton Jr.,Utah Jazz,True,False
+AD-13,Advisory,Kasparas Jakučionis,Miami Heat,True,False
+AD-14,Advisory,Asa Newell,Atlanta Hawks,True,False
+AD-15,Advisory,Jase Richardson,Orlando Magic,True,False
+AD-16,Advisory,Hugo González,Boston Celtics,True,False
+AD-17,Advisory,Liam McNeeley,Charlotte Hornets,True,False
+AD-18,Advisory,Danny Wolf,Brooklyn Nets,True,False
+AD-19,Advisory,Noa Essengue,Chicago Bulls,True,False
+AD-20,Advisory,Yang Hansen,Portland Trail Blazers,True,False
+BD-1,Ball of Duty,Austin Reaves,Los Angeles Lakers,False,False
+BD-2,Ball of Duty,Anthony Davis,Dallas Mavericks,False,False
+BD-3,Ball of Duty,Nikola Jokić,Denver Nuggets,False,False
+BD-4,Ball of Duty,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+BD-5,Ball of Duty,Jaylen Brown,Boston Celtics,False,False
+BD-6,Ball of Duty,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+BD-7,Ball of Duty,Donovan Mitchell,Cleveland Cavaliers,False,False
+BD-8,Ball of Duty,Jalen Green,Houston Rockets,False,False
+BD-9,Ball of Duty,Stephen Curry,Golden State Warriors,False,False
+BD-10,Ball of Duty,Tyrese Maxey,Philadelphia 76ers,False,False
+BD-11,Ball of Duty,Cade Cunningham,Detroit Pistons,False,False
+BD-12,Ball of Duty,Tyrese Haliburton,Indiana Pacers,False,False
+BD-13,Ball of Duty,LaMelo Ball,Charlotte Hornets,False,False
+BD-14,Ball of Duty,Paolo Banchero,Orlando Magic,False,False
+BD-15,Ball of Duty,Bam Adebayo,Miami Heat,False,False
+BD-16,Ball of Duty,Dwyane Wade,Miami Heat,False,False
+BD-17,Ball of Duty,Dirk Nowitzki,Dallas Mavericks,False,False
+BD-18,Ball of Duty,Shaquille O'Neal,Los Angeles Lakers,False,False
+BD-19,Ball of Duty,Paul Pierce,Boston Celtics,False,False
+BD-20,Ball of Duty,Vince Carter,Toronto Raptors,False,False
+BD-21,Ball of Duty,Cooper Flagg,Dallas Mavericks,True,False
+BD-22,Ball of Duty,Dylan Harper,San Antonio Spurs,True,False
+BD-23,Ball of Duty,Kon Knueppel,Charlotte Hornets,True,False
+BD-24,Ball of Duty,Ace Bailey,Utah Jazz,True,False
+BD-25,Ball of Duty,Khaman Maluach,Phoenix Suns,True,False
+D-1,Destiny,Cooper Flagg,Dallas Mavericks,True,False
+D-2,Destiny,Dylan Harper,San Antonio Spurs,True,False
+D-3,Destiny,VJ Edgecombe,Philadelphia 76ers,True,False
+D-4,Destiny,Kon Knueppel,Charlotte Hornets,True,False
+D-5,Destiny,Ace Bailey,Utah Jazz,True,False
+D-6,Destiny,Tre Johnson III,Washington Wizards,True,False
+D-7,Destiny,Jeremiah Fears,New Orleans Pelicans,True,False
+D-8,Destiny,Collin Murray-Boyles,Toronto Raptors,True,False
+D-9,Destiny,Khaman Maluach,Phoenix Suns,True,False
+D-10,Destiny,Cedric Coward,Memphis Grizzlies,True,False
+D-11,Destiny,Noa Essengue,Chicago Bulls,True,False
+D-12,Destiny,Carter Bryant,San Antonio Spurs,True,False
+D-13,Destiny,Thomas Sorber,Oklahoma City Thunder,True,False
+D-14,Destiny,Joan Beringer,Minnesota Timberwolves,True,False
+D-15,Destiny,Walter Clayton Jr.,Utah Jazz,True,False
+D-16,Destiny,Nolan Traore,Brooklyn Nets,True,False
+D-17,Destiny,Kasparas Jakučionis,Miami Heat,True,False
+D-18,Destiny,Drake Powell,Brooklyn Nets,True,False
+D-19,Destiny,Asa Newell,Atlanta Hawks,True,False
+D-20,Destiny,Nique Clifford,Sacramento Kings,True,False
+D-21,Destiny,Jase Richardson,Orlando Magic,True,False
+D-22,Destiny,Liam McNeeley,Charlotte Hornets,True,False
+D-23,Destiny,Hugo González,Boston Celtics,True,False
+D-24,Destiny,Ben Saraf,Brooklyn Nets,True,False
+D-25,Destiny,Derik Queen,New Orleans Pelicans,True,False
+FAN-1,Fanatical,Victor Wembanyama,San Antonio Spurs,False,False
+FAN-2,Fanatical,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+FAN-3,Fanatical,Brandon Miller,Charlotte Hornets,False,False
+FAN-4,Fanatical,Ja Morant,Memphis Grizzlies,False,False
+FAN-5,Fanatical,LaMelo Ball,Charlotte Hornets,False,False
+FAN-6,Fanatical,Jaylen Brown,Boston Celtics,False,False
+FAN-7,Fanatical,Cade Cunningham,Detroit Pistons,False,False
+FAN-8,Fanatical,Kyrie Irving,Dallas Mavericks,False,False
+FAN-9,Fanatical,Scoot Henderson,Portland Trail Blazers,False,False
+FAN-10,Fanatical,Tyler Herro,Miami Heat,False,False
+FAN-11,Fanatical,Jamal Murray,Denver Nuggets,False,False
+FAN-12,Fanatical,Trae Young,Atlanta Hawks,False,False
+FAN-13,Fanatical,Paolo Banchero,Orlando Magic,False,False
+FAN-14,Fanatical,Stephen Curry,Golden State Warriors,False,False
+FAN-15,Fanatical,Jimmy Butler III,Golden State Warriors,False,False
+FAN-16,Fanatical,Shaquille O'Neal,Los Angeles Lakers,False,False
+FAN-17,Fanatical,Larry Bird,Boston Celtics,False,False
+FAN-18,Fanatical,Ray Allen,Seattle Supersonics,False,False
+FAN-19,Fanatical,David Robinson,San Antonio Spurs,False,False
+FAN-20,Fanatical,Allen Iverson,Philadelphia 76ers,False,False
+FAN-21,Fanatical,Cooper Flagg,Dallas Mavericks,True,False
+FAN-22,Fanatical,Dylan Harper,San Antonio Spurs,True,False
+FAN-23,Fanatical,VJ Edgecombe,Philadelphia 76ers,True,False
+FAN-24,Fanatical,Kon Knueppel,Charlotte Hornets,True,False
+FAN-25,Fanatical,Ace Bailey,Utah Jazz,True,False
+GR-1,Generation Rising,Cooper Flagg,Dallas Mavericks,True,False
+GR-2,Generation Rising,Dylan Harper,San Antonio Spurs,True,False
+GR-3,Generation Rising,VJ Edgecombe,Philadelphia 76ers,True,False
+GR-4,Generation Rising,Kon Knueppel,Charlotte Hornets,True,False
+GR-5,Generation Rising,Ace Bailey,Utah Jazz,True,False
+GR-6,Generation Rising,Tre Johnson III,Washington Wizards,True,False
+GR-7,Generation Rising,Jeremiah Fears,New Orleans Pelicans,True,False
+GR-8,Generation Rising,Collin Murray-Boyles,Toronto Raptors,True,False
+GR-9,Generation Rising,Khaman Maluach,Phoenix Suns,True,False
+GR-10,Generation Rising,Yang Hansen,Portland Trail Blazers,True,False
+GR-11,Generation Rising,Will Riley,Washington Wizards,True,False
+GR-12,Generation Rising,Jase Richardson,Orlando Magic,True,False
+GR-13,Generation Rising,Danny Wolf,Brooklyn Nets,True,False
+GR-14,Generation Rising,Liam McNeeley,Charlotte Hornets,True,False
+GR-15,Generation Rising,Egor Dëmin,Brooklyn Nets,True,False
+GR-16,Generation Rising,Nique Clifford,Sacramento Kings,True,False
+GR-17,Generation Rising,Drake Powell,Brooklyn Nets,True,False
+GR-18,Generation Rising,Walter Clayton Jr.,Utah Jazz,True,False
+GR-19,Generation Rising,Cedric Coward,Memphis Grizzlies,True,False
+GR-20,Generation Rising,Yanic Konan-Niederhäuser,Los Angeles Clippers,True,False
+GT-1,Go Time,LaMelo Ball,Charlotte Hornets,False,False
+GT-2,Go Time,Jimmy Butler III,Golden State Warriors,False,False
+GT-3,Go Time,Jayson Tatum,Boston Celtics,False,False
+GT-4,Go Time,Devin Booker,Phoenix Suns,False,False
+GT-5,Go Time,Tyrese Haliburton,Indiana Pacers,False,False
+GT-6,Go Time,Tyler Herro,Miami Heat,False,False
+GT-7,Go Time,Kyrie Irving,Dallas Mavericks,False,False
+GT-8,Go Time,Jalen Green,Houston Rockets,False,False
+GT-9,Go Time,Nikola Jokić,Denver Nuggets,False,False
+GT-10,Go Time,Damian Lillard,Milwaukee Bucks,False,False
+GT-11,Go Time,Victor Wembanyama,San Antonio Spurs,False,False
+GT-12,Go Time,Jalen Brunson,New York Knicks,False,False
+GT-13,Go Time,Cade Cunningham,Detroit Pistons,False,False
+GT-14,Go Time,Ja Morant,Memphis Grizzlies,False,False
+GT-15,Go Time,Paul George,Philadelphia 76ers,False,False
+GT-16,Go Time,Cooper Flagg,Dallas Mavericks,True,False
+GT-17,Go Time,Dylan Harper,San Antonio Spurs,True,False
+GT-18,Go Time,VJ Edgecombe,Philadelphia 76ers,True,False
+GT-19,Go Time,Kon Knueppel,Charlotte Hornets,True,False
+GT-20,Go Time,Ace Bailey,Utah Jazz,True,False
+GT-21,Go Time,Tre Johnson III,Washington Wizards,True,False
+GT-22,Go Time,Egor Dëmin,Brooklyn Nets,True,False
+GT-23,Go Time,Collin Murray-Boyles,Toronto Raptors,True,False
+GT-24,Go Time,Cedric Coward,Memphis Grizzlies,True,False
+GT-25,Go Time,Derik Queen,New Orleans Pelicans,True,False
+H-1,Helix,LeBron James,Los Angeles Lakers,False,False
+H-2,Helix,Anthony Edwards,Minnesota Timberwolves,False,False
+H-3,Helix,Stephen Curry,Golden State Warriors,False,False
+H-4,Helix,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+H-5,Helix,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+H-6,Helix,Kyrie Irving,Dallas Mavericks,False,False
+H-7,Helix,Jayson Tatum,Boston Celtics,False,False
+H-8,Helix,Magic Johnson,Los Angeles Lakers,False,False
+H-9,Helix,Larry Bird,Boston Celtics,False,False
+H-10,Helix,Shaquille O'Neal,Los Angeles Lakers,False,False
+H-11,Helix,Cooper Flagg,Dallas Mavericks,True,False
+H-12,Helix,Dylan Harper,San Antonio Spurs,True,False
+H-13,Helix,VJ Edgecombe,Philadelphia 76ers,True,False
+H-14,Helix,Kon Knueppel,Charlotte Hornets,True,False
+H-15,Helix,Ace Bailey,Utah Jazz,True,False
+H-16,Helix,Tre Johnson III,Washington Wizards,True,False
+H-17,Helix,Khaman Maluach,Phoenix Suns,True,False
+H-18,Helix,Jeremiah Fears,New Orleans Pelicans,True,False
+H-19,Helix,Noa Essengue,Chicago Bulls,True,False
+H-20,Helix,Walter Clayton Jr.,Utah Jazz,True,False
+IS-1,Infinite Sapphire,LeBron James,Los Angeles Lakers,False,False
+IS-2,Infinite Sapphire,Nikola Jokić,Denver Nuggets,False,False
+IS-3,Infinite Sapphire,Tyrese Haliburton,Indiana Pacers,False,False
+IS-4,Infinite Sapphire,Anthony Edwards,Minnesota Timberwolves,False,False
+IS-5,Infinite Sapphire,Victor Wembanyama,San Antonio Spurs,False,False
+IS-6,Infinite Sapphire,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+IS-7,Infinite Sapphire,Jayson Tatum,Boston Celtics,False,False
+IS-8,Infinite Sapphire,LaMelo Ball,Charlotte Hornets,False,False
+IS-9,Infinite Sapphire,Kevin Durant,Phoenix Suns,False,False
+IS-10,Infinite Sapphire,Stephen Curry,Golden State Warriors,False,False
+IS-11,Infinite Sapphire,Cooper Flagg,Dallas Mavericks,True,False
+IS-12,Infinite Sapphire,Dylan Harper,San Antonio Spurs,True,False
+IS-13,Infinite Sapphire,VJ Edgecombe,Philadelphia 76ers,True,False
+IS-14,Infinite Sapphire,Kon Knueppel,Charlotte Hornets,True,False
+IS-15,Infinite Sapphire,Ace Bailey,Utah Jazz,True,False
+IS-16,Infinite Sapphire,Jeremiah Fears,New Orleans Pelicans,True,False
+IS-17,Infinite Sapphire,Khaman Maluach,Phoenix Suns,True,False
+IS-18,Infinite Sapphire,Carter Bryant,San Antonio Spurs,True,False
+IS-19,Infinite Sapphire,Kasparas Jakučionis,Miami Heat,True,False
+IS-20,Infinite Sapphire,Asa Newell,Atlanta Hawks,True,False
+INS-1,Instinct,Nikola Jokić,Denver Nuggets,False,False
+INS-2,Instinct,Kawhi Leonard,Los Angeles Clippers,False,False
+INS-3,Instinct,Jimmy Butler III,Golden State Warriors,False,False
+INS-4,Instinct,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+INS-5,Instinct,James Harden,Los Angeles Clippers,False,False
+INS-6,Instinct,Tyrese Maxey,Philadelphia 76ers,False,False
+INS-7,Instinct,Anthony Edwards,Minnesota Timberwolves,False,False
+INS-8,Instinct,DeMar DeRozan,Sacramento Kings,False,False
+INS-9,Instinct,Victor Wembanyama,San Antonio Spurs,False,False
+INS-10,Instinct,Joel Embiid,Philadelphia 76ers,False,False
+INS-11,Instinct,Cooper Flagg,Dallas Mavericks,True,False
+INS-12,Instinct,Dylan Harper,San Antonio Spurs,True,False
+INS-13,Instinct,VJ Edgecombe,Philadelphia 76ers,True,False
+INS-14,Instinct,Kon Knueppel,Charlotte Hornets,True,False
+INS-15,Instinct,Ace Bailey,Utah Jazz,True,False
+INS-16,Instinct,Tre Johnson III,Washington Wizards,True,False
+INS-17,Instinct,Jeremiah Fears,New Orleans Pelicans,True,False
+INS-18,Instinct,Collin Murray-Boyles,Toronto Raptors,True,False
+INS-19,Instinct,Khaman Maluach,Phoenix Suns,True,False
+INS-20,Instinct,Noa Essengue,Chicago Bulls,True,False
+LG-1,Lets Go,Stephen Curry,Golden State Warriors,False,False
+LG-2,Lets Go,Anthony Edwards,Minnesota Timberwolves,False,False
+LG-3,Lets Go,LeBron James,Los Angeles Lakers,False,False
+LG-4,Lets Go,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+LG-5,Lets Go,Kyrie Irving,Dallas Mavericks,False,False
+LG-6,Lets Go,Jayson Tatum,Boston Celtics,False,False
+LG-7,Lets Go,James Harden,Los Angeles Clippers,False,False
+LG-8,Lets Go,Nikola Jokić,Denver Nuggets,False,False
+LG-9,Lets Go,Paolo Banchero,Orlando Magic,False,False
+LG-10,Lets Go,Cade Cunningham,Detroit Pistons,False,False
+LG-11,Lets Go,Cooper Flagg,Dallas Mavericks,True,False
+LG-12,Lets Go,Dylan Harper,San Antonio Spurs,True,False
+LG-13,Lets Go,VJ Edgecombe,Philadelphia 76ers,True,False
+LG-14,Lets Go,Kon Knueppel,Charlotte Hornets,True,False
+LG-15,Lets Go,Ace Bailey,Utah Jazz,True,False
+LD-1,Loading,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+LD-2,Loading,Victor Wembanyama,San Antonio Spurs,False,False
+LD-3,Loading,Anthony Edwards,Minnesota Timberwolves,False,False
+LD-4,Loading,Stephen Curry,Golden State Warriors,False,False
+LD-5,Loading,Kyrie Irving,Dallas Mavericks,False,False
+LD-6,Loading,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+LD-7,Loading,Cade Cunningham,Detroit Pistons,False,False
+LD-8,Loading,LaMelo Ball,Charlotte Hornets,False,False
+LD-9,Loading,Donovan Mitchell,Cleveland Cavaliers,False,False
+LD-10,Loading,Tyrese Haliburton,Indiana Pacers,False,False
+LD-11,Loading,Cooper Flagg,Dallas Mavericks,True,False
+LD-12,Loading,Dylan Harper,San Antonio Spurs,True,False
+LD-13,Loading,Kon Knueppel,Charlotte Hornets,True,False
+LD-14,Loading,Ace Bailey,Utah Jazz,True,False
+LD-15,Loading,Walter Clayton Jr.,Utah Jazz,True,False
+PX-1,Paradox,Victor Wembanyama,San Antonio Spurs,False,False
+PX-2,Paradox,Anthony Edwards,Minnesota Timberwolves,False,False
+PX-3,Paradox,Austin Reaves,Los Angeles Lakers,False,False
+PX-4,Paradox,Jayson Tatum,Boston Celtics,False,False
+PX-5,Paradox,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+PX-6,Paradox,Nikola Jokić,Denver Nuggets,False,False
+PX-7,Paradox,Donovan Mitchell,Cleveland Cavaliers,False,False
+PX-8,Paradox,Stephen Curry,Golden State Warriors,False,False
+PX-9,Paradox,LeBron James,Los Angeles Lakers,False,False
+PX-10,Paradox,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+PX-11,Paradox,Jalen Brunson,New York Knicks,False,False
+PX-12,Paradox,Tyrese Haliburton,Indiana Pacers,False,False
+PX-13,Paradox,Chet Holmgren,Oklahoma City Thunder,False,False
+PX-14,Paradox,Paolo Banchero,Orlando Magic,False,False
+PX-15,Paradox,Cade Cunningham,Detroit Pistons,False,False
+PX-16,Paradox,LaMelo Ball,Charlotte Hornets,False,False
+PX-17,Paradox,Kevin Durant,Phoenix Suns,False,False
+PX-18,Paradox,Kyrie Irving,Dallas Mavericks,False,False
+PX-19,Paradox,Scoot Henderson,Portland Trail Blazers,False,False
+PX-20,Paradox,Ja Morant,Memphis Grizzlies,False,False
+PX-21,Paradox,Cooper Flagg,Dallas Mavericks,True,False
+PX-22,Paradox,Dylan Harper,San Antonio Spurs,True,False
+PX-23,Paradox,VJ Edgecombe,Philadelphia 76ers,True,False
+PX-24,Paradox,Kon Knueppel,Charlotte Hornets,True,False
+PX-25,Paradox,Ace Bailey,Utah Jazz,True,False
+PX-26,Paradox,Tre Johnson III,Washington Wizards,True,False
+PX-27,Paradox,Jeremiah Fears,New Orleans Pelicans,True,False
+PX-28,Paradox,Khaman Maluach,Phoenix Suns,True,False
+PX-29,Paradox,Walter Clayton Jr.,Utah Jazz,True,False
+PX-30,Paradox,Jase Richardson,Orlando Magic,True,False
+PD-1,Patented,Tyrese Haliburton,Indiana Pacers,False,False
+PD-2,Patented,Stephen Curry,Golden State Warriors,False,False
+PD-3,Patented,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+PD-4,Patented,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+PD-5,Patented,Nikola Jokić,Denver Nuggets,False,False
+PD-6,Patented,Paolo Banchero,Orlando Magic,False,False
+PD-7,Patented,Jayson Tatum,Boston Celtics,False,False
+PD-8,Patented,Kevin Durant,Phoenix Suns,False,False
+PD-9,Patented,Victor Wembanyama,San Antonio Spurs,False,False
+PD-10,Patented,Anthony Davis,Dallas Mavericks,False,False
+PD-11,Patented,LaMelo Ball,Charlotte Hornets,False,False
+PD-12,Patented,Cade Cunningham,Detroit Pistons,False,False
+PD-13,Patented,Jalen Brunson,New York Knicks,False,False
+PD-14,Patented,Trae Young,Atlanta Hawks,False,False
+PD-15,Patented,Anthony Edwards,Minnesota Timberwolves,False,False
+PD-16,Patented,Cooper Flagg,Dallas Mavericks,True,False
+PD-17,Patented,Dylan Harper,San Antonio Spurs,True,False
+PD-18,Patented,VJ Edgecombe,Philadelphia 76ers,True,False
+PD-19,Patented,Kon Knueppel,Charlotte Hornets,True,False
+PD-20,Patented,Ace Bailey,Utah Jazz,True,False
+PD-21,Patented,Tre Johnson III,Washington Wizards,True,False
+PD-22,Patented,Jeremiah Fears,New Orleans Pelicans,True,False
+PD-23,Patented,Egor Dëmin,Brooklyn Nets,True,False
+PD-24,Patented,Collin Murray-Boyles,Toronto Raptors,True,False
+PD-25,Patented,Khaman Maluach,Phoenix Suns,True,False
+PD-26,Patented,Yang Hansen,Portland Trail Blazers,True,False
+PD-27,Patented,Walter Clayton Jr.,Utah Jazz,True,False
+PD-28,Patented,Asa Newell,Atlanta Hawks,True,False
+PD-29,Patented,Jase Richardson,Orlando Magic,True,False
+PD-30,Patented,Liam McNeeley,Charlotte Hornets,True,False
+RR-1,Radiating Rookies,Cooper Flagg,Dallas Mavericks,True,False
+RR-2,Radiating Rookies,Dylan Harper,San Antonio Spurs,True,False
+RR-3,Radiating Rookies,VJ Edgecombe,Philadelphia 76ers,True,False
+RR-4,Radiating Rookies,Kon Knueppel,Charlotte Hornets,True,False
+RR-5,Radiating Rookies,Ace Bailey,Utah Jazz,True,False
+RR-6,Radiating Rookies,Jeremiah Fears,New Orleans Pelicans,True,False
+RR-7,Radiating Rookies,Collin Murray-Boyles,Toronto Raptors,True,False
+RR-8,Radiating Rookies,Khaman Maluach,Phoenix Suns,True,False
+RR-9,Radiating Rookies,Walter Clayton Jr.,Utah Jazz,True,False
+RR-10,Radiating Rookies,Asa Newell,Atlanta Hawks,True,False
+RS-1,Rock Stars,Jayson Tatum,Boston Celtics,False,False
+RS-2,Rock Stars,Victor Wembanyama,San Antonio Spurs,False,False
+RS-3,Rock Stars,LeBron James,Los Angeles Lakers,False,False
+RS-4,Rock Stars,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+RS-5,Rock Stars,Cade Cunningham,Detroit Pistons,False,False
+RS-6,Rock Stars,Anthony Davis,Dallas Mavericks,False,False
+RS-7,Rock Stars,Nikola Jokić,Denver Nuggets,False,False
+RS-8,Rock Stars,Jaylen Brown,Boston Celtics,False,False
+RS-9,Rock Stars,Paolo Banchero,Orlando Magic,False,False
+RS-10,Rock Stars,Ja Morant,Memphis Grizzlies,False,False
+RS-11,Rock Stars,Magic Johnson,Los Angeles Lakers,False,False
+RS-12,Rock Stars,Dennis Rodman,Chicago Bulls,False,False
+RS-13,Rock Stars,Tracy McGrady,Orlando Magic,False,False
+RS-14,Rock Stars,Ben Wallace,Detroit Pistons,False,False
+RS-15,Rock Stars,Paul Pierce,Boston Celtics,False,False
+RS-16,Rock Stars,Cooper Flagg,Dallas Mavericks,True,False
+RS-17,Rock Stars,Dylan Harper,San Antonio Spurs,True,False
+RS-18,Rock Stars,VJ Edgecombe,Philadelphia 76ers,True,False
+RS-19,Rock Stars,Kon Knueppel,Charlotte Hornets,True,False
+RS-20,Rock Stars,Ace Bailey,Utah Jazz,True,False
+SS-1,Sapphire Selections,Cooper Flagg,Dallas Mavericks,True,False
+SS-2,Sapphire Selections,Dylan Harper,San Antonio Spurs,True,False
+SS-3,Sapphire Selections,VJ Edgecombe,Philadelphia 76ers,True,False
+SS-4,Sapphire Selections,Kon Knueppel,Charlotte Hornets,True,False
+SS-5,Sapphire Selections,Ace Bailey,Utah Jazz,True,False
+SS-6,Sapphire Selections,Tre Johnson III,Washington Wizards,True,False
+SS-7,Sapphire Selections,Jeremiah Fears,New Orleans Pelicans,True,False
+SS-8,Sapphire Selections,Egor Dëmin,Brooklyn Nets,True,False
+SS-9,Sapphire Selections,Collin Murray-Boyles,Toronto Raptors,True,False
+SS-10,Sapphire Selections,Khaman Maluach,Phoenix Suns,True,False
+SS-11,Sapphire Selections,Noa Essengue,Chicago Bulls,True,False
+SS-12,Sapphire Selections,Carter Bryant,San Antonio Spurs,True,False
+SS-13,Sapphire Selections,Yang Hansen,Portland Trail Blazers,True,False
+SS-14,Sapphire Selections,Joan Beringer,Minnesota Timberwolves,True,False
+SS-15,Sapphire Selections,Walter Clayton Jr.,Utah Jazz,True,False
+SS-16,Sapphire Selections,Kasparas Jakučionis,Miami Heat,True,False
+SS-17,Sapphire Selections,Asa Newell,Atlanta Hawks,True,False
+SS-18,Sapphire Selections,Jase Richardson,Orlando Magic,True,False
+SS-19,Sapphire Selections,Danny Wolf,Brooklyn Nets,True,False
+SS-20,Sapphire Selections,Liam McNeeley,Charlotte Hornets,True,False
+SF-1,Sleek Finishers,Stephen Curry,Golden State Warriors,False,False
+SF-2,Sleek Finishers,Ja Morant,Memphis Grizzlies,False,False
+SF-3,Sleek Finishers,Paolo Banchero,Orlando Magic,False,False
+SF-4,Sleek Finishers,Kyrie Irving,Dallas Mavericks,False,False
+SF-5,Sleek Finishers,Jayson Tatum,Boston Celtics,False,False
+SF-6,Sleek Finishers,Jalen Green,Houston Rockets,False,False
+SF-7,Sleek Finishers,Donovan Mitchell,Cleveland Cavaliers,False,False
+SF-8,Sleek Finishers,Austin Reaves,Los Angeles Lakers,False,False
+SF-9,Sleek Finishers,Damian Lillard,Milwaukee Bucks,False,False
+SF-10,Sleek Finishers,Vince Carter,Toronto Raptors,False,False
+SF-11,Sleek Finishers,Jalen Brunson,New York Knicks,False,False
+SF-12,Sleek Finishers,Dwyane Wade,Miami Heat,False,False
+SF-13,Sleek Finishers,Allen Iverson,Philadelphia 76ers,False,False
+SF-14,Sleek Finishers,Cade Cunningham,Detroit Pistons,False,False
+SF-15,Sleek Finishers,Tyrese Haliburton,Indiana Pacers,False,False
+SF-16,Sleek Finishers,Paul George,Philadelphia 76ers,False,False
+SF-17,Sleek Finishers,De'Aaron Fox,San Antonio Spurs,False,False
+SF-18,Sleek Finishers,Jamal Murray,Denver Nuggets,False,False
+SF-19,Sleek Finishers,Devin Booker,Phoenix Suns,False,False
+SF-20,Sleek Finishers,Trae Young,Atlanta Hawks,False,False
+SF-21,Sleek Finishers,Cooper Flagg,Dallas Mavericks,True,False
+SF-22,Sleek Finishers,Dylan Harper,San Antonio Spurs,True,False
+SF-23,Sleek Finishers,VJ Edgecombe,Philadelphia 76ers,True,False
+SF-24,Sleek Finishers,Kon Knueppel,Charlotte Hornets,True,False
+SF-25,Sleek Finishers,Ace Bailey,Utah Jazz,True,False
+SF-26,Sleek Finishers,Tre Johnson III,Washington Wizards,True,False
+SF-27,Sleek Finishers,Jeremiah Fears,New Orleans Pelicans,True,False
+SF-28,Sleek Finishers,Walter Clayton Jr.,Utah Jazz,True,False
+SF-29,Sleek Finishers,Egor Dëmin,Brooklyn Nets,True,False
+SF-30,Sleek Finishers,Kasparas Jakučionis,Miami Heat,True,False
+UV-1,Ultra Violet,LeBron James,Los Angeles Lakers,False,False
+UV-2,Ultra Violet,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+UV-3,Ultra Violet,Kevin Durant,Houston Rockets,False,False
+UV-4,Ultra Violet,Jalen Brunson,New York Knicks,False,False
+UV-5,Ultra Violet,Stephen Curry,Golden State Warriors,False,False
+UV-6,Ultra Violet,Jayson Tatum,Boston Celtics,False,False
+UV-7,Ultra Violet,Anthony Edwards,Minnesota Timberwolves,False,False
+UV-8,Ultra Violet,Victor Wembanyama,San Antonio Spurs,False,False
+UV-9,Ultra Violet,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+UV-10,Ultra Violet,Nikola Jokić,Denver Nuggets,False,False
+UV-11,Ultra Violet,Cooper Flagg,Dallas Mavericks,True,False
+UV-12,Ultra Violet,Dylan Harper,San Antonio Spurs,True,False
+UV-13,Ultra Violet,VJ Edgecombe,Philadelphia 76ers,True,False
+UV-14,Ultra Violet,Kon Knueppel,Charlotte Hornets,True,False
+UV-15,Ultra Violet,Ace Bailey,Utah Jazz,True,False
+VS-1,Voices,Victor Wembanyama,San Antonio Spurs,False,False
+VS-2,Voices,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+VS-3,Voices,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+VS-4,Voices,Anthony Edwards,Minnesota Timberwolves,False,False
+VS-5,Voices,Stephen Curry,Golden State Warriors,False,False
+VS-6,Voices,Cooper Flagg,Dallas Mavericks,True,False
+VS-7,Voices,Dylan Harper,San Antonio Spurs,True,False
+VS-8,Voices,VJ Edgecombe,Philadelphia 76ers,True,False
+VS-9,Voices,Kon Knueppel,Charlotte Hornets,True,False
+VS-10,Voices,Ace Bailey,Utah Jazz,True,False
+XW-1,X's and Whoa's!,Donovan Mitchell,Cleveland Cavaliers,False,False
+XW-2,X's and Whoa's!,Jalen Brunson,New York Knicks,False,False
+XW-3,X's and Whoa's!,Nikola Jokić,Denver Nuggets,False,False
+XW-4,X's and Whoa's!,Ja Morant,Memphis Grizzlies,False,False
+XW-5,X's and Whoa's!,Stephen Curry,Golden State Warriors,False,False
+XW-6,X's and Whoa's!,Jayson Tatum,Boston Celtics,False,False
+XW-7,X's and Whoa's!,LaMelo Ball,Charlotte Hornets,False,False
+XW-8,X's and Whoa's!,Cooper Flagg,Dallas Mavericks,True,False
+XW-9,X's and Whoa's!,Dylan Harper,San Antonio Spurs,True,False
+XW-10,X's and Whoa's!,Kon Knueppel,Charlotte Hornets,True,False
+YQ-1,Youthquake,Cooper Flagg,Dallas Mavericks,True,False
+YQ-2,Youthquake,Dylan Harper,San Antonio Spurs,True,False
+YQ-3,Youthquake,VJ Edgecombe,Philadelphia 76ers,True,False
+YQ-4,Youthquake,Kon Knueppel,Charlotte Hornets,True,False
+YQ-5,Youthquake,Ace Bailey,Utah Jazz,True,False
+YQ-6,Youthquake,Tre Johnson III,Washington Wizards,True,False
+YQ-7,Youthquake,Jeremiah Fears,New Orleans Pelicans,True,False
+YQ-8,Youthquake,Danny Wolf,Brooklyn Nets,True,False
+YQ-9,Youthquake,Collin Murray-Boyles,Toronto Raptors,True,False
+YQ-10,Youthquake,Khaman Maluach,Phoenix Suns,True,False
+YQ-11,Youthquake,Kasparas Jakučionis,Miami Heat,True,False
+YQ-12,Youthquake,Noa Essengue,Chicago Bulls,True,False
+YQ-13,Youthquake,Walter Clayton Jr.,Utah Jazz,True,False
+YQ-14,Youthquake,Asa Newell,Atlanta Hawks,True,False
+YQ-15,Youthquake,Carter Bryant,San Antonio Spurs,True,False
+IP-1,Inspirational,LeBron James,Los Angeles Lakers,False,False
+IP-2,Inspirational,Stephen Curry,Golden State Warriors,False,False
+IP-3,Inspirational,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+IP-4,Inspirational,Kevin Durant,Phoenix Suns,False,False
+IP-5,Inspirational,Anthony Edwards,Minnesota Timberwolves,False,False
+IP-6,Inspirational,Victor Wembanyama,San Antonio Spurs,False,False
+IP-7,Inspirational,Donovan Mitchell,Cleveland Cavaliers,False,False
+IP-8,Inspirational,Nikola Jokić,Denver Nuggets,False,False
+IP-9,Inspirational,Jayson Tatum,Boston Celtics,False,False
+IP-10,Inspirational,Joel Embiid,Philadelphia 76ers,False,False
+IP-11,Inspirational,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+IP-12,Inspirational,Jalen Brunson,New York Knicks,False,False
+IP-13,Inspirational,Anthony Davis,Dallas Mavericks,False,False
+IP-14,Inspirational,Tyrese Haliburton,Indiana Pacers,False,False
+IP-15,Inspirational,Ja Morant,Memphis Grizzlies,False,False
+IP-16,Inspirational,Paolo Banchero,Orlando Magic,False,False
+IP-17,Inspirational,James Harden,Los Angeles Clippers,False,False
+IP-18,Inspirational,Cooper Flagg,Dallas Mavericks,True,False
+IP-19,Inspirational,Dylan Harper,San Antonio Spurs,True,False
+IP-20,Inspirational,Ace Bailey,Utah Jazz,True,False
+SY-1,Serenity,Victor Wembanyama,San Antonio Spurs,False,False
+SY-2,Serenity,LeBron James,Los Angeles Lakers,False,False
+SY-3,Serenity,Stephen Curry,Golden State Warriors,False,False
+SY-4,Serenity,Anthony Edwards,Minnesota Timberwolves,False,False
+SY-5,Serenity,Paolo Banchero,Orlando Magic,False,False
+SY-6,Serenity,Kyrie Irving,Dallas Mavericks,False,False
+SY-7,Serenity,Jayson Tatum,Boston Celtics,False,False
+SY-8,Serenity,LaMelo Ball,Charlotte Hornets,False,False
+SY-9,Serenity,Magic Johnson,Los Angeles Lakers,False,False
+SY-10,Serenity,Dirk Nowitzki,Dallas Mavericks,False,False
+SY-11,Serenity,Cooper Flagg,Dallas Mavericks,True,False
+SY-12,Serenity,Dylan Harper,San Antonio Spurs,True,False
+SY-13,Serenity,VJ Edgecombe,Philadelphia 76ers,True,False
+SY-14,Serenity,Walter Clayton Jr.,Utah Jazz,True,False
+SY-15,Serenity,Noa Essengue,Chicago Bulls,True,False
+TT-1,Tall Tales,Nikola Jokić,Denver Nuggets,False,False
+TT-2,Tall Tales,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+TT-3,Tall Tales,Joel Embiid,Philadelphia 76ers,False,False
+TT-4,Tall Tales,Victor Wembanyama,San Antonio Spurs,False,False
+TT-5,Tall Tales,Anthony Davis,Dallas Mavericks,False,False
+TT-6,Tall Tales,Kevin Durant,Phoenix Suns,False,False
+TT-7,Tall Tales,LeBron James,Los Angeles Lakers,False,False
+TT-8,Tall Tales,Kawhi Leonard,Los Angeles Clippers,False,False
+TT-9,Tall Tales,Jayson Tatum,Boston Celtics,False,False
+TT-10,Tall Tales,Karl-Anthony Towns,New York Knicks,False,False
+TT-11,Tall Tales,Shaquille O'Neal,Los Angeles Lakers,False,False
+TT-12,Tall Tales,Hakeem Olajuwon,Houston Rockets,False,False
+TT-13,Tall Tales,Dirk Nowitzki,Dallas Mavericks,False,False
+TT-14,Tall Tales,Kevin Garnett,Minnesota Timberwolves,False,False
+TT-15,Tall Tales,Larry Bird,Boston Celtics,False,False
+TT-16,Tall Tales,Cooper Flagg,Dallas Mavericks,True,False
+TT-17,Tall Tales,Khaman Maluach,Phoenix Suns,True,False
+TT-18,Tall Tales,Derik Queen,New Orleans Pelicans,True,False
+TT-19,Tall Tales,Carter Bryant,San Antonio Spurs,True,False
+TT-20,Tall Tales,Asa Newell,Atlanta Hawks,True,False
+TT-21,Tall Tales,Yang Hansen,Portland Trail Blazers,True,False
+TT-22,Tall Tales,Yanic Konan-Niederhäuser,Los Angeles Clippers,True,False
+TT-23,Tall Tales,Ace Bailey,Utah Jazz,True,False
+TT-24,Tall Tales,Kasparas Jakučionis,Miami Heat,True,False
+TT-25,Tall Tales,Joan Beringer,Minnesota Timberwolves,True,False
+CG-1,Clutch Gene,Kawhi Leonard,Los Angeles Clippers,False,False
+CG-2,Clutch Gene,Stephen Curry,Golden State Warriors,False,False
+CG-3,Clutch Gene,Jayson Tatum,Boston Celtics,False,False
+CG-4,Clutch Gene,Anthony Edwards,Minnesota Timberwolves,False,False
+CG-5,Clutch Gene,Damian Lillard,Milwaukee Bucks,False,False
+CG-6,Clutch Gene,Kyrie Irving,Dallas Mavericks,False,False
+CG-7,Clutch Gene,Tyrese Haliburton,Indiana Pacers,False,False
+CG-8,Clutch Gene,Anthony Davis,Dallas Mavericks,False,False
+CG-9,Clutch Gene,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+CG-10,Clutch Gene,Donovan Mitchell,Cleveland Cavaliers,False,False
+CG-11,Clutch Gene,Devin Booker,Phoenix Suns,False,False
+CG-12,Clutch Gene,Jalen Brunson,New York Knicks,False,False
+CG-13,Clutch Gene,Klay Thompson,Dallas Mavericks,False,False
+CG-14,Clutch Gene,Trae Young,Atlanta Hawks,False,False
+CG-15,Clutch Gene,James Harden,Los Angeles Clippers,False,False
+CG-16,Clutch Gene,Ja Morant,Memphis Grizzlies,False,False
+CG-17,Clutch Gene,Victor Wembanyama,San Antonio Spurs,False,False
+CG-18,Clutch Gene,Cade Cunningham,Detroit Pistons,False,False
+CG-19,Clutch Gene,Paolo Banchero,Orlando Magic,False,False
+CG-20,Clutch Gene,Jalen Green,Houston Rockets,False,False
+CG-21,Clutch Gene,Dwyane Wade,Miami Heat,False,False
+CG-22,Clutch Gene,Dirk Nowitzki,Dallas Mavericks,False,False
+CG-23,Clutch Gene,Ray Allen,Miami Heat,False,False
+CG-24,Clutch Gene,Tracy McGrady,Orlando Magic,False,False
+CG-25,Clutch Gene,Robert Horry,San Antonio Spurs,False,False
+CG-26,Clutch Gene,John Stockton,Utah Jazz,False,False
+CG-27,Clutch Gene,Shaquille O'Neal,Los Angeles Lakers,False,False
+CG-28,Clutch Gene,Magic Johnson,Los Angeles Lakers,False,False
+CG-29,Clutch Gene,Allen Iverson,Philadelphia 76ers,False,False
+CG-30,Clutch Gene,Larry Bird,Boston Celtics,False,False
+FIN-1,Finals,LeBron James,Los Angeles Lakers,False,False
+FIN-2,Finals,Stephen Curry,Golden State Warriors,False,False
+FIN-3,Finals,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+FIN-4,Finals,Nikola Jokić,Denver Nuggets,False,False
+FIN-5,Finals,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+FIN-6,Finals,Bill Russell,Boston Celtics,False,False
+FIN-7,Finals,Larry Bird,Boston Celtics,False,False
+FIN-8,Finals,Magic Johnson,Los Angeles Lakers,False,False
+FIN-9,Finals,Hakeem Olajuwon,Houston Rockets,False,False
+FIN-10,Finals,Shaquille O'Neal,Los Angeles Lakers,False,False
+GC-1,Glass Canvas,LeBron James,Los Angeles Lakers,False,False
+GC-2,Glass Canvas,Nikola Jokić,Denver Nuggets,False,False
+GC-3,Glass Canvas,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+GC-4,Glass Canvas,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+GC-5,Glass Canvas,Anthony Edwards,Minnesota Timberwolves,False,False
+GC-6,Glass Canvas,Stephen Curry,Golden State Warriors,False,False
+GC-7,Glass Canvas,Jayson Tatum,Boston Celtics,False,False
+GC-8,Glass Canvas,Kevin Durant,Phoenix Suns,False,False
+GC-9,Glass Canvas,LaMelo Ball,Charlotte Hornets,False,False
+GC-10,Glass Canvas,Victor Wembanyama,San Antonio Spurs,False,False
+GC-11,Glass Canvas,Shaquille O'Neal,Los Angeles Lakers,False,False
+GC-12,Glass Canvas,Allen Iverson,Philadelphia 76ers,False,False
+GC-13,Glass Canvas,Dirk Nowitzki,Dallas Mavericks,False,False
+GC-14,Glass Canvas,Magic Johnson,Los Angeles Lakers,False,False
+GC-15,Glass Canvas,Larry Bird,Boston Celtics,False,False
+GC-16,Glass Canvas,Pascal Siakam,Indiana Pacers,False,False
+GC-17,Glass Canvas,Jalen Brunson,New York Knicks,False,False
+GC-18,Glass Canvas,Paolo Banchero,Orlando Magic,False,False
+GC-19,Glass Canvas,Cade Cunningham,Detroit Pistons,False,False
+GC-20,Glass Canvas,Donovan Mitchell,Cleveland Cavaliers,False,False
+2,Base Card Variations,Zaccharie Risacher,Atlanta Hawks,False,False
+3,Base Card Variations,Tyrese Haliburton,Indiana Pacers,False,False
+25,Base Card Variations,Nikola Jokić,Denver Nuggets,False,False
+39,Base Card Variations,LaMelo Ball,Charlotte Hornets,False,False
+44,Base Card Variations,Kawhi Leonard,Los Angeles Clippers,False,False
+49,Base Card Variations,Jayson Tatum,Boston Celtics,False,False
+51,Base Card Variations,Jaylen Brown,Boston Celtics,False,False
+54,Base Card Variations,James Harden,Los Angeles Clippers,False,False
+58,Base Card Variations,Jalen Green,Houston Rockets,False,False
+69,Base Card Variations,Donovan Mitchell,Cleveland Cavaliers,False,False
+88,Base Card Variations,Cade Cunningham,Detroit Pistons,False,False
+96,Base Card Variations,Anthony Davis,Dallas Mavericks,False,False
+101,Base Card Variations,Jalen Brunson,New York Knicks,False,False
+127,Base Card Variations,LeBron James,Los Angeles Lakers,False,False
+137,Base Card Variations,Giannis Antetokounmpo,Milwaukee Bucks,False,False
+140,Base Card Variations,Paolo Banchero,Orlando Magic,False,False
+141,Base Card Variations,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+151,Base Card Variations,Anthony Edwards,Minnesota Timberwolves,False,False
+155,Base Card Variations,Kevin Durant,Houston Rockets,False,False
+185,Base Card Variations,Tyrese Maxey,Philadelphia 76ers,False,False
+195,Base Card Variations,Devin Booker,Phoenix Suns,False,False
+201,Base Card Variations,Stephen Curry,Golden State Warriors,False,False
+218,Base Card Variations,Alex Sarr,Washington Wizards,False,False
+221,Base Card Variations,Victor Wembanyama,San Antonio Spurs,False,False
+228,Base Card Variations,Stephon Castle,San Antonio Spurs,False,False
+251,Base Card Variations,Cooper Flagg,Dallas Mavericks,True,False
+252,Base Card Variations,Dylan Harper,San Antonio Spurs,True,False
+253,Base Card Variations,VJ Edgecombe,Philadelphia 76ers,True,False
+254,Base Card Variations,Kon Knueppel,Charlotte Hornets,True,False
+255,Base Card Variations,Ace Bailey,Utah Jazz,True,False
+256,Base Card Variations,Tre Johnson III,Washington Wizards,True,False
+257,Base Card Variations,Jeremiah Fears,New Orleans Pelicans,True,False
+258,Base Card Variations,Egor Dëmin,Brooklyn Nets,True,False
+259,Base Card Variations,Collin Murray-Boyles,Toronto Raptors,True,False
+260,Base Card Variations,Khaman Maluach,Phoenix Suns,True,False
+261,Base Card Variations,Cedric Coward,Memphis Grizzlies,True,False
+262,Base Card Variations,Noa Essengue,Chicago Bulls,True,False
+263,Base Card Variations,Derik Queen,New Orleans Pelicans,True,False
+266,Base Card Variations,Yang Hansen,Portland Trail Blazers,True,False
+268,Base Card Variations,Walter Clayton Jr.,Utah Jazz,True,False
+269,Base Card Variations,Nolan Traore,Brooklyn Nets,True,False
+270,Base Card Variations,Kasparas Jakučionis,Miami Heat,True,False
+271,Base Card Variations,Will Riley,Washington Wizards,True,False
+272,Base Card Variations,Drake Powell,Brooklyn Nets,True,False
+273,Base Card Variations,Asa Newell,Atlanta Hawks,True,False
+274,Base Card Variations,Nique Clifford,Sacramento Kings,True,False
+275,Base Card Variations,Jase Richardson,Orlando Magic,True,False
+277,Base Card Variations,Danny Wolf,Brooklyn Nets,True,False
+278,Base Card Variations,Hugo González,Boston Celtics,True,False
+279,Base Card Variations,Liam McNeeley,Charlotte Hornets,True,False
+TCGL-1,Topps Chrome Gold Logoman,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+TCGL-2,Topps Chrome Gold Logoman,Stephon Castle,San Antonio Spurs,False,False
+TCGL-3,Topps Chrome Gold Logoman,Evan Mobley,Cleveland Cavaliers,False,False
+TCGR-1,Topps Chrome Gold Logoman Relics Redemption Card,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False
+TCGR-2,Topps Chrome Gold Logoman Relics Redemption Card,Stephon Castle,San Antonio Spurs,False,False
+TCGR-3,Topps Chrome Gold Logoman Relics Redemption Card,Evan Mobley,Cleveland Cavaliers,False,False
+CHR-ASA,Chromographs Rookie,Asa Newell,Atlanta Hawks,True,True
+CHR-AT,Chromographs Rookie,Adou Thiero,Los Angeles Lakers,True,True
+CHR-BSA,Chromographs Rookie,Ben Saraf,Brooklyn Nets,True,True
+CHR-CC,Chromographs Rookie,Cedric Coward,Memphis Grizzlies,True,True
+CHR-CMB,Chromographs Rookie,Collin Murray-Boyles,Toronto Raptors,True,True
+CHR-DP,Chromographs Rookie,Drake Powell,Brooklyn Nets,True,True
+CHR-DQ,Chromographs Rookie,Derik Queen,New Orleans Pelicans,True,True
+CHR-ED,Chromographs Rookie,Egor Dëmin,Brooklyn Nets,True,True
+CHR-JB,Chromographs Rookie,Joan Beringer,Minnesota Timberwolves,True,True
+CHR-JR,Chromographs Rookie,Jase Richardson,Orlando Magic,True,True
+CHR-KAJ,Chromographs Rookie,Kasparas Jakučionis,Miami Heat,True,True
+CHR-KK,Chromographs Rookie,Kon Knueppel,Charlotte Hornets,True,True
+CHR-KM,Chromographs Rookie,Khaman Maluach,Phoenix Suns,True,True
+CHR-NC,Chromographs Rookie,Nique Clifford,Sacramento Kings,True,True
+CHR-NE,Chromographs Rookie,Noa Essengue,Chicago Bulls,True,True
+CHR-NT,Chromographs Rookie,Nolan Traore,Brooklyn Nets,True,True
+CHR-TB,Chromographs Rookie,Thomas Sorber,Oklahoma City Thunder,True,True
+CHR-WCJ,Chromographs Rookie,Walter Clayton Jr.,Utah Jazz,True,True
+CHR-WR,Chromographs Rookie,Will Riley,Washington Wizards,True,True
+CHR-YH,Chromographs Rookie,Yang Hansen,Portland Trail Blazers,True,True
+FS-AB,Future Stars Autographs,Ace Bailey,Utah Jazz,True,True
+FS-AN,Future Stars Autographs,Asa Newell,Atlanta Hawks,True,True
+FS-AT,Future Stars Autographs,Adou Thiero,Los Angeles Lakers,True,True
+FS-BS,Future Stars Autographs,Ben Saraf,Brooklyn Nets,True,True
+FS-CC,Future Stars Autographs,Cedric Coward,Memphis Grizzlies,True,True
+FS-CF,Future Stars Autographs,Cooper Flagg,Dallas Mavericks,True,True
+FS-CMB,Future Stars Autographs,Collin Murray-Boyles,Toronto Raptors,True,True
+FS-DH,Future Stars Autographs,Dylan Harper,San Antonio Spurs,True,True
+FS-DP,Future Stars Autographs,Drake Powell,Brooklyn Nets,True,True
+FS-DQ,Future Stars Autographs,Derik Queen,New Orleans Pelicans,True,True
+FS-DW,Future Stars Autographs,Danny Wolf,Brooklyn Nets,True,True
+FS-ED,Future Stars Autographs,Egor Dëmin,Brooklyn Nets,True,True
+FS-JB,Future Stars Autographs,Joan Beringer,Minnesota Timberwolves,True,True
+FS-JR,Future Stars Autographs,Jase Richardson,Orlando Magic,True,True
+FS-KAM,Future Stars Autographs,Kam Jones,Indiana Pacers,True,True
+FS-KJ,Future Stars Autographs,Kasparas Jakučionis,Miami Heat,True,True
+FS-KK,Future Stars Autographs,Kon Knueppel,Charlotte Hornets,True,True
+FS-KM,Future Stars Autographs,Khaman Maluach,Phoenix Suns,True,True
+FS-LMC,Future Stars Autographs,Liam McNeeley,Charlotte Hornets,True,True
+FS-MP,Future Stars Autographs,Micah Peavy,New Orleans Pelicans,True,True
+FS-NC,Future Stars Autographs,Nique Clifford,Sacramento Kings,True,True
+FS-NE,Future Stars Autographs,Noa Essengue,Chicago Bulls,True,True
+FS-NP,Future Stars Autographs,Noah Penda,Orlando Magic,True,True
+FS-NT,Future Stars Autographs,Nolan Traore,Brooklyn Nets,True,True
+FS-RF,Future Stars Autographs,Rasheer Fleming,Phoenix Suns,True,True
+FS-TS,Future Stars Autographs,Thomas Sorber,Oklahoma City Thunder,True,True
+FS-WCJ,Future Stars Autographs,Walter Clayton Jr.,Utah Jazz,True,True
+FS-WR,Future Stars Autographs,Will Riley,Washington Wizards,True,True
+FS-YH,Future Stars Autographs,Yang Hansen,Portland Trail Blazers,True,True
+FS-YKN,Future Stars Autographs,Yanic Konan-Niederhäuser,Los Angeles Clippers,True,True
+NS-AB,Next Stop Signatures,Ace Bailey,Utah Jazz,True,True
+NS-AN,Next Stop Signatures,Asa Newell,Atlanta Hawks,True,True
+NS-AT,Next Stop Signatures,Adou Thiero,Los Angeles Lakers,True,True
+NS-BS,Next Stop Signatures,Ben Saraf,Brooklyn Nets,True,True
+NS-CC,Next Stop Signatures,Cedric Coward,Memphis Grizzlies,True,True
+NS-CF,Next Stop Signatures,Cooper Flagg,Dallas Mavericks,True,True
+NS-CMB,Next Stop Signatures,Collin Murray-Boyles,Toronto Raptors,True,True
+NS-DH,Next Stop Signatures,Dylan Harper,San Antonio Spurs,True,True
+NS-DP,Next Stop Signatures,Drake Powell,Brooklyn Nets,True,True
+NS-DQ,Next Stop Signatures,Derik Queen,New Orleans Pelicans,True,True
+NS-DW,Next Stop Signatures,Danny Wolf,Brooklyn Nets,True,True
+NS-ED,Next Stop Signatures,Egor Dëmin,Brooklyn Nets,True,True
+NS-JB,Next Stop Signatures,Joan Beringer,Minnesota Timberwolves,True,True
+NS-JR,Next Stop Signatures,Jase Richardson,Orlando Magic,True,True
+NS-JW,Next Stop Signatures,Jamir Watkins,Washington Wizards,True,True
+NS-KJ,Next Stop Signatures,Kasparas Jakučionis,Miami Heat,True,True
+NS-KK,Next Stop Signatures,Kon Knueppel,Charlotte Hornets,True,True
+NS-KM,Next Stop Signatures,Khaman Maluach,Phoenix Suns,True,True
+NS-LMC,Next Stop Signatures,Liam McNeeley,Charlotte Hornets,True,True
+NS-NC,Next Stop Signatures,Nique Clifford,Sacramento Kings,True,True
+NS-NE,Next Stop Signatures,Noa Essengue,Chicago Bulls,True,True
+NS-NP,Next Stop Signatures,Noah Penda,Orlando Magic,True,True
+NS-NT,Next Stop Signatures,Nolan Traore,Brooklyn Nets,True,True
+NS-RF,Next Stop Signatures,Rasheer Fleming,Phoenix Suns,True,True
+NS-TP,Next Stop Signatures,Tyrese Proctor,Cleveland Cavaliers,True,True
+NS-TS,Next Stop Signatures,Thomas Sorber,Oklahoma City Thunder,True,True
+NS-WCJ,Next Stop Signatures,Walter Clayton Jr.,Utah Jazz,True,True
+NS-WIR,Next Stop Signatures,Will Richard,Golden State Warriors,True,True
+NS-WR,Next Stop Signatures,Will Riley,Washington Wizards,True,True
+NS-YH,Next Stop Signatures,Yang Hansen,Portland Trail Blazers,True,True
+SMR-AN,Stratospheric Signatures Rookies,Asa Newell,Atlanta Hawks,True,True
+SMR-AT,Stratospheric Signatures Rookies,Adou Thiero,Los Angeles Lakers,True,True
+SMR-BS,Stratospheric Signatures Rookies,Ben Saraf,Brooklyn Nets,True,True
+SMR-CC,Stratospheric Signatures Rookies,Cedric Coward,Memphis Grizzlies,True,True
+SMR-CMB,Stratospheric Signatures Rookies,Collin Murray-Boyles,Toronto Raptors,True,True
+SMR-DP,Stratospheric Signatures Rookies,Drake Powell,Brooklyn Nets,True,True
+SMR-DQ,Stratospheric Signatures Rookies,Derik Queen,New Orleans Pelicans,True,True
+SMR-DW,Stratospheric Signatures Rookies,Danny Wolf,Brooklyn Nets,True,True
+SMR-ED,Stratospheric Signatures Rookies,Egor Dëmin,Brooklyn Nets,True,True
+SMR-JB,Stratospheric Signatures Rookies,Joan Beringer,Minnesota Timberwolves,True,True
+SMR-JR,Stratospheric Signatures Rookies,Jase Richardson,Orlando Magic,True,True
+SMR-KJ,Stratospheric Signatures Rookies,Kasparas Jakučionis,Miami Heat,True,True
+SMR-KK,Stratospheric Signatures Rookies,Kon Knueppel,Charlotte Hornets,True,True
+SMR-KM,Stratospheric Signatures Rookies,Khaman Maluach,Phoenix Suns,True,True
+SMR-LMC,Stratospheric Signatures Rookies,Liam McNeeley,Charlotte Hornets,True,True
+SMR-NC,Stratospheric Signatures Rookies,Nique Clifford,Sacramento Kings,True,True
+SMR-NE,Stratospheric Signatures Rookies,Noa Essengue,Chicago Bulls,True,True
+SMR-NP,Stratospheric Signatures Rookies,Noah Penda,Orlando Magic,True,True
+SMR-NT,Stratospheric Signatures Rookies,Nolan Traore,Brooklyn Nets,True,True
+SMR-RF,Stratospheric Signatures Rookies,Rasheer Fleming,Phoenix Suns,True,True
+SMR-TS,Stratospheric Signatures Rookies,Thomas Sorber,Oklahoma City Thunder,True,True
+SMR-WCJ,Stratospheric Signatures Rookies,Walter Clayton Jr.,Utah Jazz,True,True
+SMR-WR,Stratospheric Signatures Rookies,Will Riley,Washington Wizards,True,True
+SMR-YH,Stratospheric Signatures Rookies,Yang Hansen,Portland Trail Blazers,True,True
+SMR-YKN,Stratospheric Signatures Rookies,Yanic Konan-Niederhäuser,Los Angeles Clippers,True,True
+TAIR-AB,Topps Autograph Issue Rookies,Ace Bailey,Utah Jazz,True,True
+TAIR-AN,Topps Autograph Issue Rookies,Asa Newell,Atlanta Hawks,True,True
+TAIR-BS,Topps Autograph Issue Rookies,Ben Saraf,Brooklyn Nets,True,True
+TAIR-CC,Topps Autograph Issue Rookies,Cedric Coward,Memphis Grizzlies,True,True
+TAIR-CF,Topps Autograph Issue Rookies,Cooper Flagg,Dallas Mavericks,True,True
+TAIR-CMB,Topps Autograph Issue Rookies,Collin Murray-Boyles,Toronto Raptors,True,True
+TAIR-DH,Topps Autograph Issue Rookies,Dylan Harper,San Antonio Spurs,True,True
+TAIR-DP,Topps Autograph Issue Rookies,Drake Powell,Brooklyn Nets,True,True
+TAIR-DQ,Topps Autograph Issue Rookies,Derik Queen,New Orleans Pelicans,True,True
+TAIR-DW,Topps Autograph Issue Rookies,Danny Wolf,Brooklyn Nets,True,True
+TAIR-ED,Topps Autograph Issue Rookies,Egor Dëmin,Brooklyn Nets,True,True
+TAIR-JB,Topps Autograph Issue Rookies,Joan Beringer,Minnesota Timberwolves,True,True
+TAIR-JR,Topps Autograph Issue Rookies,Jase Richardson,Orlando Magic,True,True
+TAIR-KJ,Topps Autograph Issue Rookies,Kasparas Jakučionis,Miami Heat,True,True
+TAIR-KK,Topps Autograph Issue Rookies,Kon Knueppel,Charlotte Hornets,True,True
+TAIR-KM,Topps Autograph Issue Rookies,Khaman Maluach,Phoenix Suns,True,True
+TAIR-KS,Topps Autograph Issue Rookies,Kobe Sanders,Los Angeles Clippers,True,True
+TAIR-LMC,Topps Autograph Issue Rookies,Liam McNeeley,Charlotte Hornets,True,True
+TAIR-NC,Topps Autograph Issue Rookies,Nique Clifford,Sacramento Kings,True,True
+TAIR-NE,Topps Autograph Issue Rookies,Noa Essengue,Chicago Bulls,True,True
+TAIR-NP,Topps Autograph Issue Rookies,Noah Penda,Orlando Magic,True,True
+TAIR-NT,Topps Autograph Issue Rookies,Nolan Traore,Brooklyn Nets,True,True
+TAIR-RF,Topps Autograph Issue Rookies,Rasheer Fleming,Phoenix Suns,True,True
+TAIR-TP,Topps Autograph Issue Rookies,Tyrese Proctor,Cleveland Cavaliers,True,True
+TAIR-TS,Topps Autograph Issue Rookies,Thomas Sorber,Oklahoma City Thunder,True,True
+TAIR-WCJ,Topps Autograph Issue Rookies,Walter Clayton Jr.,Utah Jazz,True,True
+TAIR-WIR,Topps Autograph Issue Rookies,Will Richard,Golden State Warriors,True,True
+TAIR-WR,Topps Autograph Issue Rookies,Will Riley,Washington Wizards,True,True
+TAIR-YH,Topps Autograph Issue Rookies,Yang Hansen,Portland Trail Blazers,True,True
+TAIR-YKN,Topps Autograph Issue Rookies,Yanic Konan-Niederhäuser,Los Angeles Clippers,True,True
+TCAR-AB,Topps Chrome Autographs Rookies,Ace Bailey,Utah Jazz,True,True
+TCAR-AM,Topps Chrome Autographs Rookies,Alijah Martin,Toronto Raptors,True,True
+TCAR-AN,Topps Chrome Autographs Rookies,Asa Newell,Atlanta Hawks,True,True
+TCAR-AT,Topps Chrome Autographs Rookies,Adou Thiero,Los Angeles Lakers,True,True
+TCAR-BS,Topps Chrome Autographs Rookies,Ben Saraf,Brooklyn Nets,True,True
+TCAR-CC,Topps Chrome Autographs Rookies,Cedric Coward,Memphis Grizzlies,True,True
+TCAR-CF,Topps Chrome Autographs Rookies,Cooper Flagg,Dallas Mavericks,True,True
+TCAR-CL,Topps Chrome Autographs Rookies,Chaz Lanier,Detroit Pistons,True,True
+TCAR-CMB,Topps Chrome Autographs Rookies,Collin Murray-Boyles,Toronto Raptors,True,True
+TCAR-DH,Topps Chrome Autographs Rookies,Dylan Harper,San Antonio Spurs,True,True
+TCAR-DP,Topps Chrome Autographs Rookies,Drake Powell,Brooklyn Nets,True,True
+TCAR-DQ,Topps Chrome Autographs Rookies,Derik Queen,New Orleans Pelicans,True,True
+TCAR-DW,Topps Chrome Autographs Rookies,Danny Wolf,Brooklyn Nets,True,True
+TCAR-ED,Topps Chrome Autographs Rookies,Egor Dëmin,Brooklyn Nets,True,True
+TCAR-JB,Topps Chrome Autographs Rookies,Joan Beringer,Minnesota Timberwolves,True,True
+TCAR-JBE,Topps Chrome Autographs Rookies,Johni Broome,Philadelphia 76ers,True,True
+TCAR-JR,Topps Chrome Autographs Rookies,Jase Richardson,Orlando Magic,True,True
+TCAR-KAJ,Topps Chrome Autographs Rookies,Kasparas Jakučionis,Miami Heat,True,True
+TCAR-KB,Topps Chrome Autographs Rookies,Koby Brea,Phoenix Suns,True,True
+TCAR-KJ,Topps Chrome Autographs Rookies,Kam Jones,Indiana Pacers,True,True
+TCAR-KK,Topps Chrome Autographs Rookies,Kon Knueppel,Charlotte Hornets,True,True
+TCAR-KM,Topps Chrome Autographs Rookies,Khaman Maluach,Phoenix Suns,True,True
+TCAR-KS,Topps Chrome Autographs Rookies,Kobe Sanders,Los Angeles Clippers,True,True
+TCAR-LM,Topps Chrome Autographs Rookies,Liam McNeeley,Charlotte Hornets,True,True
+TCAR-MP,Topps Chrome Autographs Rookies,Micah Peavy,New Orleans Pelicans,True,True
+TCAR-MR,Topps Chrome Autographs Rookies,Maxime Raynaud,Sacramento Kings,True,True
+TCAR-NC,Topps Chrome Autographs Rookies,Nique Clifford,Sacramento Kings,True,True
+TCAR-NE,Topps Chrome Autographs Rookies,Noa Essengue,Chicago Bulls,True,True
+TCAR-NP,Topps Chrome Autographs Rookies,Noah Penda,Orlando Magic,True,True
+TCAR-NT,Topps Chrome Autographs Rookies,Nolan Traore,Brooklyn Nets,True,True
+TCAR-RF,Topps Chrome Autographs Rookies,Rasheer Fleming,Phoenix Suns,True,True
+TCAR-RK,Topps Chrome Autographs Rookies,Ryan Kalkbrenner,Charlotte Hornets,True,True
+TCAR-SJ,Topps Chrome Autographs Rookies,Sion James,Charlotte Hornets,True,True
+TCAR-TP,Topps Chrome Autographs Rookies,Tyrese Proctor,Cleveland Cavaliers,True,True
+TCAR-TS,Topps Chrome Autographs Rookies,Thomas Sorber,Oklahoma City Thunder,True,True
+TCAR-WCJ,Topps Chrome Autographs Rookies,Walter Clayton Jr.,Utah Jazz,True,True
+TCAR-WIR,Topps Chrome Autographs Rookies,Will Richard,Golden State Warriors,True,True
+TCAR-WR,Topps Chrome Autographs Rookies,Will Riley,Washington Wizards,True,True
+TCAR-YH,Topps Chrome Autographs Rookies,Yang Hansen,Portland Trail Blazers,True,True
+TCAR-YKN,Topps Chrome Autographs Rookies,Yanic Konan-Niederhäuser,Los Angeles Clippers,True,True
+TCA-AI,Topps Chrome Autographs,Allen Iverson,Philadelphia 76ers,False,True
+TCA-AS,Topps Chrome Autographs,Alex Sarr,Washington Wizards,False,True
+TCA-CH,Topps Chrome Autographs,Chet Holmgren,Oklahoma City Thunder,False,True
+TCA-DM,Topps Chrome Autographs,Donovan Mitchell,Cleveland Cavaliers,False,True
+TCA-DN,Topps Chrome Autographs,Dirk Nowitzki,Dallas Mavericks,False,True
+TCA-DW,Topps Chrome Autographs,Dwyane Wade,Miami Heat,False,True
+TCA-JB,Topps Chrome Autographs,Jalen Brunson,New York Knicks,False,True
+TCA-JG,Topps Chrome Autographs,Jalen Green,Houston Rockets,False,True
+TCA-JH,Topps Chrome Autographs,James Harden,Los Angeles Clippers,False,True
+TCA-JM,Topps Chrome Autographs,Jamal Murray,Denver Nuggets,False,True
+TCA-JT,Topps Chrome Autographs,Jayson Tatum,Boston Celtics,False,True
+TCA-KD,Topps Chrome Autographs,Kevin Durant,Houston Rockets,False,True
+TCA-KG,Topps Chrome Autographs,Kevin Garnett,Boston Celtics,False,True
+TCA-LB,Topps Chrome Autographs,Larry Bird,Boston Celtics,False,True
+TCA-LBJ,Topps Chrome Autographs,LeBron James,Los Angeles Lakers,False,True
+TCA-MJ,Topps Chrome Autographs,Magic Johnson,Los Angeles Lakers,False,True
+TCA-PB,Topps Chrome Autographs,Paolo Banchero,Orlando Magic,False,True
+TCA-SC,Topps Chrome Autographs,Stephen Curry,Golden State Warriors,False,True
+TCA-SGA,Topps Chrome Autographs,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,True
+TCA-SO,Topps Chrome Autographs,Shaquille O'Neal,Los Angeles Lakers,False,True
+TCA-TH,Topps Chrome Autographs,Tyrese Haliburton,Indiana Pacers,False,True
+TCA-TM,Topps Chrome Autographs,Tracy McGrady,Orlando Magic,False,True
+TCA-VC,Topps Chrome Autographs,Vince Carter,Toronto Raptors,False,True
+TCA-VW,Topps Chrome Autographs,Victor Wembanyama,San Antonio Spurs,False,True
+TAU-AB,Topps Autograph Issue,Anthony Black,Orlando Magic,False,True
+TAU-AC,Topps Autograph Issue,Alex Caruso,Oklahoma City Thunder,False,True
+TAU-AG,Topps Autograph Issue,Aaron Gordon,Denver Nuggets,False,True
+TAU-AJJ,Topps Autograph Issue,AJ Johnson,Washington Wizards,False,True
+TAU-BSC,Topps Autograph Issue,Baylor Scheierman,Boston Celtics,False,True
+TAU-CA,Topps Autograph Issue,Cole Anthony,Orlando Magic,False,True
+TAU-CC,Topps Autograph Issue,Clint Capela,Atlanta Hawks,False,True
+TAU-CJM,Topps Autograph Issue,CJ McCollum,New Orleans Pelicans,False,True
+TAU-CL,Topps Autograph Issue,Christian Laettner,Atlanta Hawks,False,True
+TAU-CW,Topps Autograph Issue,Cam Whitmore,Houston Rockets,False,True
+TAU-DH,Topps Autograph Issue,Dwight Howard,Orlando Magic,False,True
+TAU-DJM,Topps Autograph Issue,Dejounte Murray,New Orleans Pelicans,False,True
+TAU-DL,Topps Autograph Issue,Dereck Lively II,Dallas Mavericks,False,True
+TAU-DM,Topps Autograph Issue,Davion Mitchell,Miami Heat,False,True
+TAU-DT,Topps Autograph Issue,David Thompson,Denver Nuggets,False,True
+TAU-DW,Topps Autograph Issue,Derrick White,Boston Celtics,False,True
+TAU-FVV,Topps Autograph Issue,Fred VanVleet,Houston Rockets,False,True
+TAU-GD,Topps Autograph Issue,Gradey Dick,Toronto Raptors,False,True
+TAU-JC,Topps Autograph Issue,Jaylen Clark,Minnesota Timberwolves,False,True
+TAU-JF,Topps Autograph Issue,Johnny Furphy,Indiana Pacers,False,True
+TAU-JH,Topps Autograph Issue,Jordan Hawkins,New Orleans Pelicans,False,True
+TAU-JS,Topps Autograph Issue,Jamal Shead,Toronto Raptors,False,True
+TAU-JSO,Topps Autograph Issue,Jeremy Sochan,San Antonio Spurs,False,True
+TAU-JT,Topps Autograph Issue,Jaylon Tyson,Cleveland Cavaliers,False,True
+TAU-JTM,Topps Autograph Issue,Jayson Tatum,Boston Celtics,False,True
+TAU-KK,Topps Autograph Issue,Kyle Kuzma,Milwaukee Bucks,False,True
+TAU-KYG,Topps Autograph Issue,Kyshawn George,Washington Wizards,False,True
+TAU-OBI,Topps Autograph Issue,Obi Toppin,Indiana Pacers,False,True
+TAU-PG,Topps Autograph Issue,Pau Gasol,Los Angeles Lakers,False,True
+TAU-PPR,Topps Autograph Issue,Payton Pritchard,Boston Celtics,False,True
+TAU-PS,Topps Autograph Issue,Peja Stojaković,Sacramento Kings,False,True
+TAU-RD,Topps Autograph Issue,Ryan Dunn,Phoenix Suns,False,True
+TAU-RHA,Topps Autograph Issue,Rui Hachimura,Los Angeles Lakers,False,True
+TAU-SC,Topps Autograph Issue,Stephen Curry,Golden State Warriors,False,True
+TAU-SH,Topps Autograph Issue,Scoot Henderson,Portland Trail Blazers,False,True
+TAU-TSJ,Topps Autograph Issue,Terrence Shannon Jr.,Minnesota Timberwolves,False,True
+TAU-WK,Topps Autograph Issue,Walker Kessler,Utah Jazz,False,True
+TAU-ZL,Topps Autograph Issue,Zach LaVine,Sacramento Kings,False,True
+SWS-AD,Sky Write Signatures,Ayo Dosunmu,Chicago Bulls,False,True
+SWS-AM,Sky Write Signatures,Ajay Mitchell,Oklahoma City Thunder,False,True
+SWS-AN,Sky Write Signatures,Aaron Nesmith,Indiana Pacers,False,True
+SWS-BS,Sky Write Signatures,Ben Sheppard,Indiana Pacers,False,True
+SWS-BW,Sky Write Signatures,Ben Wallace,Detroit Pistons,False,True
+SWS-CP,Sky Write Signatures,Chris Paul,San Antonio Spurs,False,True
+SWS-DD,Sky Write Signatures,Donte DiVincenzo,Minnesota Timberwolves,False,True
+SWS-DH,Sky Write Signatures,DaRon Holmes II,Denver Nuggets,False,True
+SWS-DJ,Sky Write Signatures,Dillon Jones,Oklahoma City Thunder,False,True
+SWS-DR,Sky Write Signatures,David Robinson,San Antonio Spurs,False,True
+SWS-DRM,Sky Write Signatures,Dennis Rodman,Chicago Bulls,False,True
+SWS-JST,Sky Write Signatures,Jae'Sean Tate,Houston Rockets,False,True
+SWS-JW,Sky Write Signatures,Jarace Walker,Indiana Pacers,False,True
+SWS-KB,Sky Write Signatures,Kobe Brown,Los Angeles Clippers,False,True
+SWS-KH,Sky Write Signatures,Kevin Huerter,Chicago Bulls,False,True
+SWS-KL,Sky Write Signatures,Kevin Love,Miami Heat,False,True
+SWS-KM,Sky Write Signatures,Kris Murray,Portland Trail Blazers,False,True
+SWS-KP,Sky Write Signatures,Kristaps Porzingis,Boston Celtics,False,True
+SWS-LBJ,Sky Write Signatures,LeBron James,Los Angeles Lakers,False,True
+SWS-MPJ,Sky Write Signatures,Michael Porter Jr.,Denver Nuggets,False,True
+SWS-MT,Sky Write Signatures,Myles Turner,Indiana Pacers,False,True
+SWS-MW,Sky Write Signatures,Mark Williams,Charlotte Hornets,False,True
+SWS-NB,Sky Write Signatures,Nicolas Batum,Los Angeles Clippers,False,True
+SWS-OI,Sky Write Signatures,Oso Ighodaro,Phoenix Suns,False,True
+SWS-OO,Sky Write Signatures,Onyeka Okongwu,Atlanta Hawks,False,True
+SWS-RD,Sky Write Signatures,Rob Dillingham,Minnesota Timberwolves,False,True
+SWS-RH,Sky Write Signatures,Ron Holland II,Detroit Pistons,False,True
+SWS-RIP,Sky Write Signatures,Rip Hamilton,Detroit Pistons,False,True
+SWS-RW,Sky Write Signatures,Rasheed Wallace,Detroit Pistons,False,True
+SWS-SO,Sky Write Signatures,Shaquille O'Neal,Los Angeles Lakers,False,True
+SWS-TH,Sky Write Signatures,Taylor Hendricks,Utah Jazz,False,True
+SWS-TS,Sky Write Signatures,Tidjane Salaün,Charlotte Hornets,False,True
+SWS-VW,Sky Write Signatures,Victor Wembanyama,San Antonio Spurs,False,True
+SS-AM,Signature Style,Alonzo Mourning,Miami Heat,False,True
+SS-ANS,Signature Style,Anfernee Simons,Portland Trail Blazers,False,True
+SS-AS,Signature Style,Alperen Sengun,Houston Rockets,False,True
+SS-BB,Signature Style,Bradley Beal,Phoenix Suns,False,True
+SS-BOG,Signature Style,Bogdan Bogdanović,Los Angeles Clippers,False,True
+SS-DB,Signature Style,Desmond Bane,Memphis Grizzlies,False,True
+SS-DC,Signature Style,Devin Carter,Sacramento Kings,False,True
+SS-DV,Signature Style,Devin Vassell,San Antonio Spurs,False,True
+SS-FW,Signature Style,Franz Wagner,Orlando Magic,False,True
+SS-GG,Signature Style,George Gervin,San Antonio Spurs,False,True
+SS-GGJ,Signature Style,GG Jackson II,Memphis Grizzlies,False,True
+SS-GH,Signature Style,Grant Hill,Detroit Pistons,False,True
+SS-GW,Signature Style,Grant Williams,Charlotte Hornets,False,True
+SS-JJ,Signature Style,Jaime Jaquez Jr.,Miami Heat,False,True
+SS-JS,Signature Style,John Stockton,Utah Jazz,False,True
+SS-JSH,Signature Style,Jerry Stackhouse,Dallas Mavericks,False,True
+SS-JW,Signature Style,Jason Williams,Sacramento Kings,False,True
+SS-KAT,Signature Style,Karl-Anthony Towns,New York Knicks,False,True
+SS-KD,Signature Style,Kevin Durant,Phoenix Suns,False,True
+SS-KF,Signature Style,Kyle Filipowski,Utah Jazz,False,True
+SS-LM,Signature Style,Lauri Markkanen,Utah Jazz,False,True
+SS-MJ,Signature Style,Magic Johnson,Los Angeles Lakers,False,True
+SS-MS,Signature Style,Marcus Smart,Washington Wizards,False,True
+SS-NSJ,Signature Style,Nick Smith Jr.,Charlotte Hornets,False,True
+SS-NT,Signature Style,Nikola Topić,Oklahoma City Thunder,False,True
+SS-PP,Signature Style,Paul Pierce,Boston Celtics,False,True
+SS-QP,Signature Style,Quinten Post,Golden State Warriors,False,True
+SS-RA,Signature Style,Ray Allen,Seattle Supersonics,False,True
+SS-RP,Signature Style,Robert Parish,Boston Celtics,False,True
+SS-SC,Signature Style,Stephon Castle,San Antonio Spurs,False,True
+SS-SD,Signature Style,Spencer Dinwiddie,Dallas Mavericks,False,True
+SS-SPJ,Signature Style,Scotty Pippen Jr.,Memphis Grizzlies,False,True
+SS-TDS,Signature Style,Tristan da Silva,Orlando Magic,False,True
+SS-TM,Signature Style,Trey Murphy III,New Orleans Pelicans,False,True
+SS-TS,Signature Style,Tyler Smith,Milwaukee Bucks,False,True
+SS-YM,Signature Style,Yves Missi,New Orleans Pelicans,False,True
+SS-ZR,Signature Style,Zaccharie Risacher,Atlanta Hawks,False,True
+SM-AH,Stratospheric Signatures,Anfernee Hardaway,Orlando Magic,False,True
+SM-AN,Stratospheric Signatures,Andrew Nembhard,Indiana Pacers,False,True
+SM-BC,Stratospheric Signatures,Bilal Coulibaly,Washington Wizards,False,True
+SM-BJJ,Stratospheric Signatures,Bronny James Jr.,Los Angeles Lakers,False,True
+SM-BS,Stratospheric Signatures,Brice Sensabaugh,Utah Jazz,False,True
+SM-CA,Stratospheric Signatures,Carmelo Anthony,New York Knicks,False,True
+SM-CJ,Stratospheric Signatures,Cameron Johnson,Brooklyn Nets,False,True
+SM-CS,Stratospheric Signatures,Collin Sexton,Utah Jazz,False,True
+SM-CW,Stratospheric Signatures,Cody Williams,Utah Jazz,False,True
+SM-DH,Stratospheric Signatures,De'Andre Hunter,Cleveland Cavaliers,False,True
+SM-DR,Stratospheric Signatures,D'Angelo Russell,Brooklyn Nets,False,True
+SM-DS,Stratospheric Signatures,Domantas Sabonis,Sacramento Kings,False,True
+SM-HO,Stratospheric Signatures,Hakeem Olajuwon,Houston Rockets,False,True
+SM-IC,Stratospheric Signatures,Isaiah Collier,Utah Jazz,False,True
+SM-JC,Stratospheric Signatures,Jordan Clarkson,Utah Jazz,False,True
+SM-JH,Stratospheric Signatures,James Harden,Los Angeles Clippers,False,True
+SM-JK,Stratospheric Signatures,Jason Kidd,New Jersey Nets,False,True
+SM-JRH,Stratospheric Signatures,Jrue Holiday,Boston Celtics,False,True
+SM-KM,Stratospheric Signatures,Khris Middleton,Washington Wizards,False,True
+SM-LB,Stratospheric Signatures,Larry Bird,Boston Celtics,False,True
+SM-MG,Stratospheric Signatures,Manu Ginobili,San Antonio Spurs,False,True
+SM-PA,Stratospheric Signatures,Precious Achiuwa,New York Knicks,False,True
+SM-TP,Stratospheric Signatures,Tony Parker,San Antonio Spurs,False,True
+CH-AH,Chromographs,Al Horford,Boston Celtics,False,True
+CH-AI,Chromographs,Allen Iverson,Philadelphia 76ers,False,True
+CH-AW,Chromographs,Andrew Wiggins,Miami Heat,False,True
+CH-CD,Chromographs,Clyde Drexler,Portland Trail Blazers,False,True
+CH-DF,Chromographs,De'Aaron Fox,San Antonio Spurs,False,True
+CH-DN,Chromographs,Dirk Nowitzki,Dallas Mavericks,False,True
+CH-DW,Chromographs,Dominique Wilkins,Atlanta Hawks,False,True
+CH-GH,Chromographs,Gordon Hayward,Utah Jazz,False,True
+CH-IQ,Chromographs,Immanuel Quickley,Toronto Raptors,False,True
+CH-JA,Chromographs,Jarrett Allen,Cleveland Cavaliers,False,True
+CH-JHS,Chromographs,Jalen Hood-Schifino,Philadelphia 76ers,False,True
+CH-JJJ,Chromographs,Jaren Jackson Jr.,Memphis Grizzlies,False,True
+CH-JK,Chromographs,Jonathan Kuminga,Golden State Warriors,False,True
+CH-JP,Chromographs,Jordan Poole,Washington Wizards,False,True
+CH-JS,Chromographs,Julian Strawther,Denver Nuggets,False,True
+CH-JW,Chromographs,Jalen Williams,Oklahoma City Thunder,False,True
+CH-KW,Chromographs,Kel'el Ware,Miami Heat,False,True
+CH-MB,Chromographs,Mikal Bridges,New York Knicks,False,True
+CH-MWP,Chromographs,Metta World Peace,Los Angeles Lakers,False,True
+CH-PS,Chromographs,Pascal Siakam,Indiana Pacers,False,True
+CH-RG,Chromographs,Rudy Gobert,Minnesota Timberwolves,False,True
+CH-RP,Chromographs,Robert Parish,Boston Celtics,False,True
+CH-SC,Chromographs,Seth Curry,Charlotte Hornets,False,True
+CH-SD,Chromographs,Spencer Dinwiddie,Dallas Mavericks,False,True
+CH-TK,Chromographs,Tyler Kolek,New York Knicks,False,True
+CH-TM,Chromographs,Tyrese Maxey,Philadelphia 76ers,False,True
+CH-TMN,Chromographs,Terance Mann,Atlanta Hawks,False,True
+CH-ZE,Chromographs,Zach Edey,Memphis Grizzlies,False,True
+GLM-1,Topps Chrome Gold Logoman II,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,True
+GLM-2,Topps Chrome Gold Logoman II,Stephon Castle,San Antonio Spurs,False,True
+GLM-3,Topps Chrome Gold Logoman II,Evan Mobley,Cleveland Cavaliers,False,True
+GLMR-1,Topps Chrome Gold Logoman II Autograph Relics Redemption Card,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,True
+GLMR-2,Topps Chrome Gold Logoman II Autograph Relics Redemption Card,Stephon Castle,San Antonio Spurs,False,True
+GLMR-3,Topps Chrome Gold Logoman II Autograph Relics Redemption Card,Evan Mobley,Cleveland Cavaliers,False,True
+TAUR2-AB,Topps Autograph Issue Rookies 2,Ace Bailey,Utah Jazz,True,True
+TAUR2-AN,Topps Autograph Issue Rookies 2,Asa Newell,Atlanta Hawks,True,True
+TAUR2-BS,Topps Autograph Issue Rookies 2,Ben Saraf,Brooklyn Nets,True,True
+TAUR2-CC,Topps Autograph Issue Rookies 2,Cedric Coward,Memphis Grizzlies,True,True
+TAUR2-CMB,Topps Autograph Issue Rookies 2,Collin Murray-Boyles,Toronto Raptors,True,True
+TAUR2-DH,Topps Autograph Issue Rookies 2,Dylan Harper,San Antonio Spurs,True,True
+TAUR2-DP,Topps Autograph Issue Rookies 2,Drake Powell,Brooklyn Nets,True,True
+TAUR2-DQ,Topps Autograph Issue Rookies 2,Derik Queen,New Orleans Pelicans,True,True
+TAUR2-DW,Topps Autograph Issue Rookies 2,Danny Wolf,Brooklyn Nets,True,True
+TAUR2-ED,Topps Autograph Issue Rookies 2,Egor Dëmin,Brooklyn Nets,True,True
+TAUR2-JB,Topps Autograph Issue Rookies 2,Joan Beringer,Minnesota Timberwolves,True,True
+TAUR2-JR,Topps Autograph Issue Rookies 2,Jase Richardson,Orlando Magic,True,True
+TAUR2-KJ,Topps Autograph Issue Rookies 2,Kasparas Jakučionis,Miami Heat,True,True
+TAUR2-KK,Topps Autograph Issue Rookies 2,Kon Knueppel,Charlotte Hornets,True,True
+TAUR2-KM,Topps Autograph Issue Rookies 2,Khaman Maluach,Phoenix Suns,True,True
+TAUR2-LMC,Topps Autograph Issue Rookies 2,Liam McNeeley,Charlotte Hornets,True,True
+TAUR2-NC,Topps Autograph Issue Rookies 2,Nique Clifford,Sacramento Kings,True,True
+TAUR2-NE,Topps Autograph Issue Rookies 2,Noa Essengue,Chicago Bulls,True,True
+TAUR2-NT,Topps Autograph Issue Rookies 2,Nolan Traore,Brooklyn Nets,True,True
+TAUR2-TP,Topps Autograph Issue Rookies 2,Tyrese Proctor,Cleveland Cavaliers,True,True
+TAUR2-TS,Topps Autograph Issue Rookies 2,Thomas Sorber,Oklahoma City Thunder,True,True
+TAUR2-WCJ,Topps Autograph Issue Rookies 2,Walter Clayton Jr.,Utah Jazz,True,True
+TAUR2-WIR,Topps Autograph Issue Rookies 2,Will Richard,Golden State Warriors,True,True
+TAUR2-WR,Topps Autograph Issue Rookies 2,Will Riley,Washington Wizards,True,True
+TAUR2-YH,Topps Autograph Issue Rookies 2,Yang Hansen,Portland Trail Blazers,True,True
