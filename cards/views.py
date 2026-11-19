@@ -44,13 +44,17 @@ class SetListView(ListView):
 CATEGORY_ORDER = ['Base', 'Inserts', 'Autographs']
 
 # Subsets that are really just a continuation of the base checklist (e.g. a
-# separately-numbered rookie block sharing the base design/parallels) rather
-# than a themed insert, and so belong in the Base category alongside 'Base'.
-BASE_SUBSETS = {'Base', 'Rookie'}
+# separately-numbered rookie block, or a short-print/parallel variation of
+# base or rookie cards sharing the base design) rather than a themed insert,
+# and so belong in the Base category alongside 'Base'. Matched by prefix
+# since sets name these variants inconsistently (e.g. "Base Cards Common",
+# "Rookie Image Variation"). Subsets that are themselves autograph subsets
+# (e.g. "Base Variation Autographs") still route to Autographs below.
+BASE_PREFIXES = ('Base', 'Rookie')
 
 
 def category_for(subset, card):
-    if subset in BASE_SUBSETS:
+    if subset.startswith(BASE_PREFIXES) and 'Autograph' not in subset:
         return 'Base'
     return 'Autographs' if card.is_autograph else 'Inserts'
 
