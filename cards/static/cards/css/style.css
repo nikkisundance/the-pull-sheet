@@ -324,10 +324,6 @@ h3.subset-heading {
 }
 
 .parallel-key {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.2rem 0;
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
@@ -336,12 +332,40 @@ h3.subset-heading {
 }
 
 .parallel-key-label {
+    cursor: pointer;
     font-size: 0.72rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.06em;
     color: var(--text-muted);
-    margin-right: 0.9rem;
+    list-style: none;
+}
+
+.parallel-key-label::-webkit-details-marker { display: none; }
+
+.parallel-key-label::before {
+    content: '▸';
+    display: inline-block;
+    width: 0.9em;
+    color: var(--text-muted);
+    transition: transform 0.15s ease;
+}
+
+.parallel-key[open] > .parallel-key-label::before {
+    transform: rotate(90deg);
+}
+
+.parallel-count {
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: normal;
+}
+
+.parallel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 0.3rem 1rem;
+    margin-top: 0.6rem;
 }
 
 /* Color dots, used to mark parallels/variations */
@@ -368,11 +392,12 @@ h3.subset-heading {
     display: inline-flex;
     align-items: center;
     font-size: 0.85rem;
-    margin: 0 0.9rem 0.25rem 0;
     white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
-.variation .print-run { color: var(--text-muted); margin-left: 0.3rem; }
+.variation .print-run { color: var(--text-muted); margin-left: 0.3rem; flex-shrink: 0; }
 
 /* Badges / chips */
 .chip {
