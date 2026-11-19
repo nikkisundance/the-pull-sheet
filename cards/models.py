@@ -64,6 +64,7 @@ class Set(models.Model):
     manufacturer = models.ForeignKey(Manufacturer, on_delete=models.CASCADE, related_name='sets')
     year = models.CharField(max_length=10, help_text='e.g. "2026" or "2024-25"')
     release_date = models.DateField(null=True, blank=True)
+    description = models.TextField(blank=True, help_text='Short overview of the release, shown at the top of the set page')
 
     class Meta:
         ordering = ['-year', 'name']
@@ -95,6 +96,19 @@ class Card(models.Model):
 
     def __str__(self):
         return f'{self.set} #{self.card_number}'
+
+
+class SetImage(models.Model):
+    set = models.ForeignKey(Set, on_delete=models.CASCADE, related_name='images')
+    image_url = models.URLField()
+    caption = models.CharField(max_length=150, blank=True)
+    order = models.PositiveIntegerField(default=0)
+
+    class Meta:
+        ordering = ['set', 'order', 'id']
+
+    def __str__(self):
+        return f'{self.set} image {self.order}'
 
 
 class BoxType(models.Model):

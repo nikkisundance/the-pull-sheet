@@ -1,6 +1,6 @@
 from django.contrib import admin
 
-from .models import Sport, Manufacturer, Team, Player, Set, Card, Variation, BoxType, BoxHit
+from .models import Sport, Manufacturer, Team, Player, Set, Card, Variation, BoxType, BoxHit, SetImage
 
 
 @admin.register(Sport)
@@ -27,11 +27,17 @@ class PlayerAdmin(admin.ModelAdmin):
     search_fields = ['name']
 
 
+class SetImageInline(admin.TabularInline):
+    model = SetImage
+    extra = 1
+
+
 @admin.register(Set)
 class SetAdmin(admin.ModelAdmin):
     list_display = ['name', 'manufacturer', 'sport', 'year']
     list_filter = ['sport', 'manufacturer', 'year']
     search_fields = ['name']
+    inlines = [SetImageInline]
 
 
 class VariationInline(admin.TabularInline):

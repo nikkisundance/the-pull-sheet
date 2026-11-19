@@ -8,6 +8,21 @@
 <h2 class="page-title">{{ set.year }} {{ set.manufacturer }} {{ set.name }}</h2>
 <p class="subtitle">{{ set.sport }}</p>
 
+{% if set_images or set.description %}
+<div class="set-overview">
+    {% if set_images %}
+    <div class="set-hero-gallery">
+        {% for img in set_images %}
+        <img class="set-hero-img" src="{{ img.image_url }}" alt="{{ img.caption|default:set.name }}" title="{{ img.caption }}">
+        {% endfor %}
+    </div>
+    {% endif %}
+    {% if set.description %}
+    <p class="set-description">{{ set.description }}</p>
+    {% endif %}
+</div>
+{% endif %}
+
 {% if box_types %}
 <div class="box-odds">
     <h2 class="box-odds-heading">Box Odds</h2>
