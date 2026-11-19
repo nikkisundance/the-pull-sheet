@@ -83,6 +83,7 @@ class Card(models.Model):
     is_autograph = models.BooleanField(default=False)
     is_relic = models.BooleanField(default=False)
     notes = models.CharField(max_length=255, blank=True)
+    image_url = models.URLField(blank=True, help_text='Manufacturer-promoted image of this card, if available')
     sort_key = models.IntegerField(default=0, editable=False)
 
     class Meta:

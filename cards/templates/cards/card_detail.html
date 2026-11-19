@@ -6,31 +6,36 @@
 {% block content %}
 <a class="back-link" href="{% url 'cards:set_detail' card.set.pk %}">&larr; {{ card.set.year }} {{ card.set.manufacturer }} {{ card.set.name }}</a>
 
-<div class="card-detail-header">
-    <h2 class="page-title">
-        #{{ card.card_number }}
-        {% if card.is_rookie %}<span class="chip chip-rookie">RC</span>{% endif %}
-        {% if card.is_autograph %}<span class="chip chip-auto">Autograph</span>{% endif %}
-        {% if card.is_relic %}<span class="chip chip-relic">Relic</span>{% endif %}
-    </h2>
-    <p class="subtitle">{{ card.set.year }} {{ card.set.manufacturer }} {{ card.set.name }} &middot; {{ card.subset }}</p>
+<div class="card-detail-header{% if card.image_url %} has-image{% endif %}">
+    {% if card.image_url %}
+    <img class="card-image" src="{{ card.image_url }}" alt="{{ card }}" loading="lazy">
+    {% endif %}
+    <div class="card-detail-body">
+        <h2 class="page-title">
+            #{{ card.card_number }}
+            {% if card.is_rookie %}<span class="chip chip-rookie">RC</span>{% endif %}
+            {% if card.is_autograph %}<span class="chip chip-auto">Autograph</span>{% endif %}
+            {% if card.is_relic %}<span class="chip chip-relic">Relic</span>{% endif %}
+        </h2>
+        <p class="subtitle">{{ card.set.year }} {{ card.set.manufacturer }} {{ card.set.name }} &middot; {{ card.subset }}</p>
 
-    <dl class="detail-grid">
-        <div>
-            <dt>Player(s)</dt>
-            <dd>{% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% empty %}&mdash;{% endfor %}</dd>
-        </div>
-        <div>
-            <dt>Team</dt>
-            <dd>{{ card.team|default:"—" }}</dd>
-        </div>
-        {% if card.notes %}
-        <div>
-            <dt>Notes</dt>
-            <dd>{{ card.notes }}</dd>
-        </div>
-        {% endif %}
-    </dl>
+        <dl class="detail-grid">
+            <div>
+                <dt>Player(s)</dt>
+                <dd>{% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% empty %}&mdash;{% endfor %}</dd>
+            </div>
+            <div>
+                <dt>Team</dt>
+                <dd>{{ card.team|default:"—" }}</dd>
+            </div>
+            {% if card.notes %}
+            <div>
+                <dt>Notes</dt>
+                <dd>{{ card.notes }}</dd>
+            </div>
+            {% endif %}
+        </dl>
+    </div>
 </div>
 
 <h3 class="subset-heading">Variations</h3>

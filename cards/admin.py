@@ -41,7 +41,7 @@ class VariationInline(admin.TabularInline):
 
 @admin.register(Card)
 class CardAdmin(admin.ModelAdmin):
-    list_display = ['set', 'card_number', 'subset', 'team', 'is_rookie', 'is_autograph', 'is_relic']
+    list_display = ['set', 'card_number', 'subset', 'team', 'is_rookie', 'is_autograph', 'is_relic', 'image_url']
     list_filter = ['set', 'subset', 'is_rookie', 'is_autograph', 'is_relic']
     search_fields = ['card_number', 'players__name']
     autocomplete_fields = ['team', 'players']

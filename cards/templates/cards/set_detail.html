@@ -46,11 +46,16 @@
 {% endif %}
 <table class="checklist">
     <thead>
-        <tr><th>#</th><th>Player(s)</th><th>Team</th></tr>
+        <tr><th></th><th>#</th><th>Player(s)</th><th>Team</th></tr>
     </thead>
     <tbody>
         {% for card in data.cards %}
         <tr>
+            <td class="thumb-cell">
+                {% if card.image_url %}
+                <a href="{% url 'cards:card_detail' card.pk %}"><img class="card-thumb" src="{{ card.image_url }}" alt="" loading="lazy"></a>
+                {% endif %}
+            </td>
             <td><a class="card-number" href="{% url 'cards:card_detail' card.pk %}">{{ card.card_number }}</a></td>
             <td>
                 {% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% endfor %}
