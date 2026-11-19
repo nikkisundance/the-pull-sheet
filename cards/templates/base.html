@@ -9,8 +9,12 @@
 </head>
 <body>
     <header class="site-header">
-        <div class="page">
+        <div class="page header-row">
             <a class="brand" href="{% url 'cards:set_list' %}">Checklist Vault</a>
+            <form class="search-form" method="get" action="{% url 'cards:search' %}">
+                <input type="text" name="q" placeholder="Search players, cards, sets…" value="{{ request.GET.q }}">
+                <button type="submit" aria-label="Search">Search</button>
+            </form>
         </div>
     </header>
     <div class="page">

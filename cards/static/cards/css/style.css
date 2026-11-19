@@ -76,6 +76,14 @@ header.site-header .page {
     padding-bottom: 1.1rem;
 }
 
+header.site-header .header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
 header.site-header a.brand {
     color: var(--primary);
     font-size: 1.25rem;
@@ -83,7 +91,43 @@ header.site-header a.brand {
     letter-spacing: 0.02em;
     text-transform: uppercase;
     text-decoration: none;
+    flex-shrink: 0;
 }
+
+.search-form {
+    display: flex;
+    gap: 0.4rem;
+    flex: 1;
+    max-width: 360px;
+    min-width: 200px;
+}
+
+.search-form input[type="text"] {
+    flex: 1;
+    min-width: 0;
+    font: inherit;
+    padding: 0.45rem 0.7rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.search-form input[type="text"]::placeholder { color: var(--text-muted); }
+
+.search-form button {
+    font: inherit;
+    font-weight: 700;
+    padding: 0.45rem 0.9rem;
+    border: none;
+    border-radius: 6px;
+    background: var(--primary);
+    color: var(--primary-ink);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.search-form button:hover { background: #4361b8; }
 
 .back-link {
     display: inline-block;
@@ -307,6 +351,11 @@ table.checklist tr:hover td { background: var(--surface-hover); }
 .card-number {
     font-weight: 700;
     font-variant-numeric: tabular-nums;
+}
+
+.text-muted {
+    color: var(--text-muted);
+    font-size: 0.9rem;
 }
 
 h2.category-heading {

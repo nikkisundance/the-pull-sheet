@@ -1,4 +1,4 @@
-from django.db.models import Count
+from django.db.models import Count, Q
 from django.views.generic import DetailView, ListView
 
 from .models import Card, Manufacturer, Set, Sport
@@ -95,6 +95,37 @@ class SetDetailView(DetailView):
             for category in CATEGORY_ORDER
             if any(subset_category[name] == category for name in sorted_subset_names)
         ]
+        return context
+
+
+class CardSearchView(ListView):
+    model = Card
+    template_name = 'cards/search_results.html'
+    context_object_name = 'cards'
+    paginate_by = 50
+
+    def get_queryset(self):
+        self.query = self.request.GET.get('q', '').strip()
+        if not self.query:
+            return Card.objects.none()
+        return (
+            Card.objects
+            .select_related('set', 'set__sport', 'set__manufacturer', 'team')
+            .prefetch_related('players')
+            .filter(
+                Q(players__name__icontains=self.query)
+                | Q(card_number__icontains=self.query)
+                | Q(subset__icontains=self.query)
+                | Q(team__name__icontains=self.query)
+                | Q(set__name__icontains=self.query)
+            )
+            .distinct()
+            .order_by('set', 'subset', 'sort_key', 'card_number')
+        )
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['query'] = self.query
         return context
 
 

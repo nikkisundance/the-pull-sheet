@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Search{% if query %} - "{{ query }}"{% endif %} - Trading Card Checklists{% endblock %}
+
+{% block content %}
+<h2 class="page-title">Search</h2>
+{% if query %}
+<p class="subtitle">{{ paginator.count }} result{{ paginator.count|pluralize }} for "{{ query }}"</p>
+{% else %}
+<p class="subtitle">Enter a player, card number, team, or set name above.</p>
+{% endif %}
+
+{% if query and cards %}
+<table class="checklist">
+    <thead>
+        <tr><th></th><th>Set</th><th>Subset</th><th>#</th><th>Player(s)</th><th>Team</th></tr>
+    </thead>
+    <tbody>
+        {% for card in cards %}
+        <tr>
+            <td class="thumb-cell">
+                {% if card.image_url %}
+                <a href="{% url 'cards:card_detail' card.pk %}"><img class="card-thumb" src="{{ card.image_url }}" alt="" loading="lazy"></a>
+                {% endif %}
+            </td>
+            <td><a href="{% url 'cards:set_detail' card.set.pk %}">{{ card.set.year }} {{ card.set.manufacturer }} {{ card.set.name }}</a></td>
+            <td class="text-muted">{{ card.subset }}</td>
+            <td><a class="card-number" href="{% url 'cards:card_detail' card.pk %}">{{ card.card_number }}</a></td>
+            <td>
+                {% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% endfor %}
+                {% if card.is_rookie %}<span class="chip chip-rookie">RC</span>{% endif %}
+                {% if card.is_autograph %}<span class="chip chip-auto">Auto</span>{% endif %}
+                {% if card.is_relic %}<span class="chip chip-relic">Relic</span>{% endif %}
+            </td>
+            <td>{{ card.team|default:"—" }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% elif query %}
+<p class="empty-state">No cards matched "{{ query }}".</p>
+{% endif %}
+
+{% if is_paginated %}
+<p class="pagination">
+    {% if page_obj.has_previous %}<a href="?q={{ query }}&page={{ page_obj.previous_page_number }}">Previous</a>{% endif %}
+    Page {{ page_obj.number }} of {{ paginator.num_pages }}
+    {% if page_obj.has_next %}<a href="?q={{ query }}&page={{ page_obj.next_page_number }}">Next</a>{% endif %}
+</p>
+{% endif %}
+{% endblock %}
