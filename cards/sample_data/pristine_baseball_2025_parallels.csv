@@ -1,39 +1,39 @@
 subset,name,print_run,is_autograph,is_relic
 Base Cards,Refractors,,no,no
-Base Cards,Refractors Aqua,,no,no
-Base Cards,Refractors Purple,,no,no
-Base Cards,Refractors Blue,,no,no
-Base Cards,Refractors Gold,,no,no
-Base Cards,Refractors Orange,,no,no
-Base Cards,Refractors Pink,,no,no
-Base Cards,Refractors Primaries,,no,no
-Base Cards,Refractors Red,,no,no
-Base Cards,Refractors Black,,no,no
+Base Cards,Refractors Aqua,199,no,no
+Base Cards,Refractors Purple,99,no,no
+Base Cards,Refractors Blue,75,no,no
+Base Cards,Refractors Gold,50,no,no
+Base Cards,Refractors Orange,25,no,no
+Base Cards,Refractors Pink,15,no,no
+Base Cards,Refractors Primaries,10,no,no
+Base Cards,Refractors Red,5,no,no
+Base Cards,Refractors Black,1,no,no
 Perseverance,Base,,no,no
-Perseverance,Refractors Purple,,no,no
-Perseverance,Refractors Blue,,no,no
-Perseverance,Refractors Gold,,no,no
-Perseverance,Refractors Orange,,no,no
-Perseverance,Refractors Red,,no,no
+Perseverance,Refractors Purple,99,no,no
+Perseverance,Refractors Blue,75,no,no
+Perseverance,Refractors Gold,50,no,no
+Perseverance,Refractors Orange,25,no,no
+Perseverance,Refractors Red,5,no,no
 Perseverance,Superfractors,1,no,no
 Plated And Polished,Base,,no,no
-Plated And Polished,Refractors Purple,,no,no
-Plated And Polished,Refractors Blue,,no,no
-Plated And Polished,Refractors Gold,,no,no
-Plated And Polished,Refractors Orange,,no,no
-Plated And Polished,Refractors Red,,no,no
+Plated And Polished,Refractors Purple,99,no,no
+Plated And Polished,Refractors Blue,75,no,no
+Plated And Polished,Refractors Gold,50,no,no
+Plated And Polished,Refractors Orange,25,no,no
+Plated And Polished,Refractors Red,5,no,no
 Plated And Polished,Superfractors,1,no,no
 Precisionaries,Base,,no,no
-Precisionaries,Refractors Purple,,no,no
-Precisionaries,Refractors Blue,,no,no
-Precisionaries,Refractors Gold,,no,no
-Precisionaries,Refractors Orange,,no,no
-Precisionaries,Refractors Red,,no,no
+Precisionaries,Refractors Purple,99,no,no
+Precisionaries,Refractors Blue,75,no,no
+Precisionaries,Refractors Gold,50,no,no
+Precisionaries,Refractors Orange,25,no,no
+Precisionaries,Refractors Red,5,no,no
 Precisionaries,Superfractors,1,no,no
 Amped,Base,,no,no
 Amped,Superfractors,1,no,no
 Lets Go,Base,,no,no
-Lets Go,Refractors Red,,no,no
+Lets Go,Refractors Red,5,no,no
 Lets Go,Superfractors,1,no,no
 Monogram,Base,,no,no
 Monogram,Superfractors,1,no,no
@@ -42,49 +42,49 @@ Pearlescent,Superfractors,1,no,no
 Prowlers,Base,,no,no
 Prowlers,Superfractors,1,no,no
 Pristine Autographs,Base,,yes,no
-Pristine Autographs,Pristine Green,,yes,no
-Pristine Autographs,Pristine Purple,,yes,no
-Pristine Autographs,Pristine Blue,,yes,no
-Pristine Autographs,Pristine Gold,,yes,no
-Pristine Autographs,Pristine Orange,,yes,no
-Pristine Autographs,Pristine Pink,,yes,no
-Pristine Autographs,Pristine Primaries,,yes,no
-Pristine Autographs,Pristine Red,,yes,no
-Pristine Autographs,Pristine Black,,yes,no
+Pristine Autographs,Pristine Green,150,yes,no
+Pristine Autographs,Pristine Purple,99,yes,no
+Pristine Autographs,Pristine Blue,75,yes,no
+Pristine Autographs,Pristine Gold,50,yes,no
+Pristine Autographs,Pristine Orange,25,yes,no
+Pristine Autographs,Pristine Pink,15,yes,no
+Pristine Autographs,Pristine Primaries,10,yes,no
+Pristine Autographs,Pristine Red,5,yes,no
+Pristine Autographs,Pristine Black,1,yes,no
 Italics,Base,,yes,no
-Italics,Refractors Blue,,yes,no
-Italics,Refractors Gold,,yes,no
-Italics,Refractors Orange,,yes,no
-Italics,Refractors Red,,yes,no
+Italics,Refractors Blue,75,yes,no
+Italics,Refractors Gold,50,yes,no
+Italics,Refractors Orange,25,yes,no
+Italics,Refractors Red,5,yes,no
 Italics,Superfractors,1,yes,no
 Pristine Personal Endorsements Autographs,Base,,yes,no
-Pristine Personal Endorsements Autographs,Refractors Red,,yes,no
+Pristine Personal Endorsements Autographs,Refractors Red,5,yes,no
 Pristine Personal Endorsements Autographs,Superfractors,1,yes,no
 Plated And Polished Autograph Variation,Base,,yes,no
-Plated And Polished Autograph Variation,Refractors Blue,,yes,no
-Plated And Polished Autograph Variation,Refractors Gold,,yes,no
-Plated And Polished Autograph Variation,Refractors Orange,,yes,no
-Plated And Polished Autograph Variation,Refractors Red,,yes,no
+Plated And Polished Autograph Variation,Refractors Blue,75,yes,no
+Plated And Polished Autograph Variation,Refractors Gold,50,yes,no
+Plated And Polished Autograph Variation,Refractors Orange,25,yes,no
+Plated And Polished Autograph Variation,Refractors Red,5,yes,no
 Plated And Polished Autograph Variation,Superfractors,1,yes,no
 Popular Demand Autograph Relic,Base,,yes,yes
-Popular Demand Autograph Relic,Refractors Blue,,yes,yes
-Popular Demand Autograph Relic,Refractors Gold,,yes,yes
-Popular Demand Autograph Relic,Refractors Orange,,yes,yes
-Popular Demand Autograph Relic,Refractors Pink,,yes,yes
-Popular Demand Autograph Relic,Refractors Red,,yes,yes
+Popular Demand Autograph Relic,Refractors Blue,75,yes,yes
+Popular Demand Autograph Relic,Refractors Gold,50,yes,yes
+Popular Demand Autograph Relic,Refractors Orange,25,yes,yes
+Popular Demand Autograph Relic,Refractors Pink,15,yes,yes
+Popular Demand Autograph Relic,Refractors Red,5,yes,yes
 Popular Demand Autograph Relic,Superfractors,1,yes,yes
 Pristine Pieces Autograph Relic,Base,,yes,yes
-Pristine Pieces Autograph Relic,Pristine Refractor,,yes,yes
-Pristine Pieces Autograph Relic,Refractors Blue,,yes,yes
-Pristine Pieces Autograph Relic,Refractors Gold,,yes,yes
-Pristine Pieces Autograph Relic,Refractors Orange,,yes,yes
-Pristine Pieces Autograph Relic,Refractors Pink,,yes,yes
-Pristine Pieces Autograph Relic,Refractors Red,,yes,yes
+Pristine Pieces Autograph Relic,Pristine Refractor,99,yes,yes
+Pristine Pieces Autograph Relic,Refractors Blue,75,yes,yes
+Pristine Pieces Autograph Relic,Refractors Gold,50,yes,yes
+Pristine Pieces Autograph Relic,Refractors Orange,25,yes,yes
+Pristine Pieces Autograph Relic,Refractors Pink,15,yes,yes
+Pristine Pieces Autograph Relic,Refractors Red,5,yes,yes
 Pristine Pieces Autograph Relic,Superfractors,1,yes,yes
-All Star Game Pristine Pieces Autograph Relic,Base,,yes,yes
+All Star Game Pristine Pieces Autograph Relic,Base,1,yes,yes
 Pristine Pair Dual Autographs,Base,,yes,no
-Pristine Pair Dual Autographs,Refractors Red,,yes,no
+Pristine Pair Dual Autographs,Refractors Red,5,yes,no
 Pristine Pair Dual Autographs,Superfractors,1,yes,no
-Rookie Jumbo Autograph Relics,Base,,yes,yes
-Rookie Jumbo Autograph Relics,Refractors Red,,yes,yes
+Rookie Jumbo Autograph Relics,Base,25,yes,yes
+Rookie Jumbo Autograph Relics,Refractors Red,5,yes,yes
 Rookie Jumbo Autograph Relics,Superfractors,1,yes,yes
