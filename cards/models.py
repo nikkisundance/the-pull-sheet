@@ -111,37 +111,6 @@ class SetImage(models.Model):
         return f'{self.set} image {self.order}'
 
 
-class BoxType(models.Model):
-    set = models.ForeignKey(Set, on_delete=models.CASCADE, related_name='box_types')
-    name = models.CharField(max_length=100, help_text='e.g. "Hobby Box", "Jumbo Box", "Blaster"')
-    packs_per_box = models.PositiveIntegerField()
-    cards_per_pack = models.PositiveIntegerField()
-    msrp = models.DecimalField(max_digits=8, decimal_places=2, null=True, blank=True)
-
-    class Meta:
-        ordering = ['set', 'name']
-        unique_together = ('set', 'name')
-
-    def __str__(self):
-        return f'{self.set} - {self.name}'
-
-
-class BoxHit(models.Model):
-    box_type = models.ForeignKey(BoxType, on_delete=models.CASCADE, related_name='hits')
-    description = models.CharField(max_length=150, help_text='e.g. "Autographs", "Relics", "Parallels /99 or less"')
-    per_box = models.DecimalField(
-        max_digits=5, decimal_places=2, null=True, blank=True,
-        help_text='Average guaranteed per box, e.g. 2.00',
-    )
-    odds = models.CharField(max_length=50, blank=True, help_text='e.g. "1:12 packs", used when no per-box average is given')
-
-    class Meta:
-        ordering = ['box_type', '-per_box']
-
-    def __str__(self):
-        return f'{self.box_type} - {self.description}'
-
-
 class Variation(models.Model):
     card = models.ForeignKey(Card, on_delete=models.CASCADE, related_name='variations')
     name = models.CharField(max_length=150, help_text='e.g. "Gold Refractor", "Superfractor"')

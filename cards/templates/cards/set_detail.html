@@ -23,33 +23,6 @@
 </div>
 {% endif %}
 
-{% if box_types %}
-<div class="box-odds">
-    <h2 class="box-odds-heading">Box Odds</h2>
-    <div class="box-grid">
-        {% for box_type in box_types %}
-        <div class="box-card">
-            <div class="box-card-header">
-                <span class="box-name">{{ box_type.name }}</span>
-            </div>
-            <div class="box-meta">
-                <span>{{ box_type.packs_per_box }} packs &middot; {{ box_type.cards_per_pack }} cards/pack</span>
-                <span class="box-meta-total">{% widthratio box_type.packs_per_box 1 box_type.cards_per_pack %} cards/box</span>
-            </div>
-            <ul class="box-hits">
-                {% for hit in box_type.hits.all %}
-                <li class="{{ hit.description|hit_class }}">
-                    <span class="hit-description">{{ hit.description }}</span>
-                    <span class="hit-rate">{% if hit.per_box %}{{ hit.per_box|floatformat:0 }}/box{% elif hit.odds %}{{ hit.odds }}{% endif %}</span>
-                </li>
-                {% endfor %}
-            </ul>
-        </div>
-        {% endfor %}
-    </div>
-</div>
-{% endif %}
-
 {% for category in categories %}
 {% if category.name != 'Base' %}
 <h2 class="category-heading">{{ category.name }}</h2>
