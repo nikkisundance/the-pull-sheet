@@ -85,8 +85,14 @@ class SetDetailView(DetailView):
                 entry['key'] = list(card.variations.all())
             subset_category.setdefault(card.subset, category_for(card.subset, card))
 
-        base_order = {'Base': 0, 'Rookie': 1}
-        sorted_subset_names = sorted(subsets, key=lambda name: (base_order.get(name, 2), name))
+        def subset_rank(name):
+            if name in ('Base', 'Base Cards'):
+                return 0
+            if name.startswith(BASE_PREFIXES):
+                return 1
+            return 2
+
+        sorted_subset_names = sorted(subsets, key=lambda name: (subset_rank(name), name))
         context['categories'] = [
             {
                 'name': category,
