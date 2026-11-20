@@ -28,7 +28,7 @@
 <h2 class="category-heading">{{ category.name }}</h2>
 {% endif %}
 {% for subset, data in category.subsets %}
-<h3 class="subset-heading">{{ subset }}</h3>
+<h3 class="subset-heading">{{ subset }} <span class="subset-count">({{ data.cards|length }})</span></h3>
 {% if data.key %}
 <details class="parallel-key"{% if data.key|length <= 10 %} open{% endif %}>
     <summary class="parallel-key-label">Parallels <span class="parallel-count">({{ data.key|length }})</span></summary>

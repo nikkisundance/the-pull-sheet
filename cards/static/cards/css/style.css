@@ -39,6 +39,13 @@
     --orange: #ea580c;
     --red: #dc2626;
     --aqua: #0891b2;
+    --yellow: #eab308;
+    --bronze: #92400e;
+    --wood: #78350f;
+    --magenta: #c026d3;
+    --lavender: #a78bfa;
+    --silver: #c7cad1;
+    --pink: #ec4899;
 
     --chip-soft: rgba(0, 0, 0, 0.04);
     --chip-border: rgba(0, 0, 0, 0.1);
@@ -286,7 +293,6 @@ table.checklist {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    overflow: hidden;
     margin-bottom: 0.5rem;
 }
 
@@ -298,6 +304,11 @@ table.checklist th {
     color: var(--text-muted);
     font-weight: 600;
     padding: 0.7rem 0.9rem 0.5rem;
+    background: var(--surface);
+    position: sticky;
+    top: 0;
+    box-shadow: 0 1px 0 var(--border);
+    z-index: 1;
 }
 
 table.checklist td {
@@ -306,7 +317,9 @@ table.checklist td {
     vertical-align: top;
 }
 
-table.checklist tr:hover td { background: var(--surface-hover); }
+table.checklist tbody tr:nth-child(even) td { background: var(--surface-hover); }
+
+table.checklist tr:hover td { background: var(--primary-soft); }
 
 .card-number {
     font-weight: 700;
@@ -320,24 +333,35 @@ table.checklist tr:hover td { background: var(--surface-hover); }
 
 h2.category-heading {
     margin-top: 3rem;
-    margin-bottom: 0;
-    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+    padding: 0.4rem 0 0.4rem 0.9rem;
     font-size: 1.4rem;
-    border-bottom: 2px solid var(--primary-border);
+    border-left: 4px solid var(--primary);
 }
 
 h3.subset-heading {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
     margin-top: 2.2rem;
     margin-bottom: 0.6rem;
     font-size: 1.05rem;
 }
 
+h3.subset-heading .subset-count {
+    font-size: 0.78rem;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
 .parallel-key {
     background: var(--surface);
     border: 1px solid var(--border);
+    border-left: 3px solid var(--teal);
     border-radius: var(--radius);
     padding: 0.6rem 0.9rem;
     margin-bottom: 0.6rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
 }
 
 .parallel-key-label {
@@ -371,9 +395,9 @@ h3.subset-heading {
 }
 
 .parallel-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-    gap: 0.3rem 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.5rem;
     margin-top: 0.6rem;
 }
 
@@ -389,21 +413,35 @@ h3.subset-heading {
 
 .dot-base { background: #a1a3ab; }
 .dot-gold { background: var(--gold); }
+.dot-yellow { background: var(--yellow); }
 .dot-aqua { background: var(--aqua); }
+.dot-teal { background: var(--teal); }
 .dot-blue { background: var(--accent); }
 .dot-green { background: var(--green); }
 .dot-orange { background: var(--orange); }
+.dot-bronze { background: var(--bronze); }
+.dot-wood { background: var(--wood); }
 .dot-red { background: var(--red); }
+.dot-magenta { background: var(--magenta); }
+.dot-pink { background: var(--pink); }
+.dot-lavender { background: var(--lavender); }
+.dot-purple { background: var(--relic); }
+.dot-silver { background: var(--silver); border: 1px solid #9ca0a8; }
+.dot-white { background: #ffffff; border: 1px solid #9ca0a8; }
 .dot-black { background: #3f3f46; border: 1px solid #52525b; }
 .dot-super { background: conic-gradient(var(--gold), var(--red), var(--relic), var(--accent), var(--green), var(--gold)); }
 
 .variation {
     display: inline-flex;
     align-items: center;
-    font-size: 0.85rem;
+    font-size: 0.82rem;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
+    background: var(--chip-soft);
+    border: 1px solid var(--chip-border);
+    border-radius: 999px;
+    padding: 0.2rem 0.6rem;
 }
 
 .variation .print-run { color: var(--text-muted); margin-left: 0.3rem; flex-shrink: 0; }
