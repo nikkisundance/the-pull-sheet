@@ -1,0 +1,809 @@
+card_number,subset,players,is_rookie,is_autograph,is_relic,notes,team
+1,Base Cards,Drew Thorpe,yes,no,no,,Chicago White Sox
+2,Base Cards,Chase Petty,yes,no,no,,Cincinnati Reds
+3,Base Cards,Kumar Rocker,yes,no,no,,Texas Rangers
+4,Base Cards,Ben Rice,yes,no,no,,New York Yankees
+5,Base Cards,Caden Dana,yes,no,no,,Angels
+6,Base Cards,Pete Crow-Armstrong,no,no,no,,Chicago Cubs
+7,Base Cards,Ozzie Albies,no,no,no,,Atlanta Braves
+8,Base Cards,James Wood,yes,no,no,,Washington Nationals
+9,Base Cards,Nic Enright,yes,no,no,,Cleveland Guardians
+10,Base Cards,Nacho Alvarez Jr.,yes,no,no,,Atlanta Braves
+11,Base Cards,Shane Bieber,no,no,no,,Toronto Blue Jays
+12,Base Cards,Garrett Crochet,no,no,no,,Boston Red Sox
+13,Base Cards,Brooks Lee,yes,no,no,,Minnesota Twins
+14,Base Cards,Cal Ripken Jr.,no,no,no,,Baltimore Orioles
+15,Base Cards,Max Muncy,yes,no,no,,Athletics
+16,Base Cards,Joe Morgan,no,no,no,,Cincinnati Reds
+17,Base Cards,Spencer Schwellenbach,yes,no,no,,Atlanta Braves
+18,Base Cards,Josh Naylor,no,no,no,,Seattle Mariners
+19,Base Cards,Adael Amador,yes,no,no,,Colorado Rockies
+20,Base Cards,Luisangel Acuña,yes,no,no,,New York Mets
+21,Base Cards,Justyn-Henry Malloy,yes,no,no,,Detroit Tigers
+22,Base Cards,Rece Hinds,yes,no,no,,Cincinnati Reds
+23,Base Cards,Brooks Robinson,no,no,no,,Baltimore Orioles
+24,Base Cards,Trey Sweeney,yes,no,no,,Detroit Tigers
+25,Base Cards,Angel Martínez,yes,no,no,,Cleveland Guardians
+26,Base Cards,Kyle Tucker,no,no,no,,Chicago Cubs
+27,Base Cards,Spencer Strider,no,no,no,,Atlanta Braves
+28,Base Cards,Nomar Garciaparra,no,no,no,,Boston Red Sox
+29,Base Cards,Jackson Jobe,yes,no,no,,Detroit Tigers
+30,Base Cards,Tyler Locklear,yes,no,no,,Arizona Diamondbacks
+31,Base Cards,Gunnar Henderson,no,no,no,,Baltimore Orioles
+32,Base Cards,Adley Rutschman,no,no,no,,Baltimore Orioles
+33,Base Cards,Seiya Suzuki,no,no,no,,Chicago Cubs
+34,Base Cards,Randy Johnson,no,no,no,,Arizona Diamondbacks
+35,Base Cards,Jarren Duran,no,no,no,,Boston Red Sox
+36,Base Cards,Richard Fitts,yes,no,no,,Boston Red Sox
+37,Base Cards,Kyle Manzardo,no,no,no,,Cleveland Guardians
+38,Base Cards,Dylan Crews,yes,no,no,,Washington Nationals
+39,Base Cards,Ian Happ,no,no,no,,Chicago Cubs
+40,Base Cards,Chase Meidroth,yes,no,no,,Chicago White Sox
+41,Base Cards,Walker Buehler,no,no,no,,Philadelphia Phillies
+42,Base Cards,Frank Thomas,no,no,no,,Chicago White Sox
+43,Base Cards,Noelvi Marte,no,no,no,,Cincinnati Reds
+44,Base Cards,Ceddanne Rafaela,no,no,no,,Boston Red Sox
+45,Base Cards,River Ryan,yes,no,no,,Los Angeles Dodgers
+46,Base Cards,Shota Imanaga,no,no,no,,Chicago Cubs
+47,Base Cards,Chipper Jones,no,no,no,,Atlanta Braves
+48,Base Cards,Thomas Saggese,yes,no,no,,St. Louis Cardinals
+49,Base Cards,Edgar Quero,yes,no,no,,Chicago White Sox
+50,Base Cards,Elly De La Cruz,no,no,no,,Cincinnati Reds
+51,Base Cards,Denzel Clarke,yes,no,no,,Athletics
+52,Base Cards,Steven Kwan,no,no,no,,Cleveland Guardians
+53,Base Cards,Chris Sale,no,no,no,,Atlanta Braves
+54,Base Cards,Corbin Carroll,no,no,no,,Arizona Diamondbacks
+55,Base Cards,Corbin Burnes,no,no,no,,Arizona Diamondbacks
+56,Base Cards,Rhett Lowder,yes,no,no,,Cincinnati Reds
+57,Base Cards,Coby Mayo,yes,no,no,,Baltimore Orioles
+58,Base Cards,Alejandro Osuna,yes,no,no,,Texas Rangers
+59,Base Cards,Jordan Lawlar,no,no,no,,Arizona Diamondbacks
+60,Base Cards,Jordan Westburg,no,no,no,,Baltimore Orioles
+61,Base Cards,Bo Jackson,no,no,no,,Chicago White Sox
+62,Base Cards,Luis Robert Jr.,no,no,no,,Chicago White Sox
+63,Base Cards,Nico Hoerner,no,no,no,,Chicago Cubs
+64,Base Cards,Jacob Wilson,yes,no,no,,Athletics
+65,Base Cards,Kevin Alcántara,yes,no,no,,Chicago Cubs
+66,Base Cards,Colton Cowser,no,no,no,,Baltimore Orioles
+67,Base Cards,Manny Ramirez,no,no,no,,Boston Red Sox
+68,Base Cards,Chase Dollander,yes,no,no,,Colorado Rockies
+69,Base Cards,Daylen Lile,yes,no,no,,Washington Nationals
+70,Base Cards,Ketel Marte,no,no,no,,Arizona Diamondbacks
+71,Base Cards,Austin Riley,no,no,no,,Atlanta Braves
+72,Base Cards,Ernie Banks,no,no,no,,Chicago Cubs
+73,Base Cards,Ryan Bliss,yes,no,no,,Seattle Mariners
+74,Base Cards,Jackson Holliday,no,no,no,,Baltimore Orioles
+75,Base Cards,Hunter Greene,no,no,no,,Cincinnati Reds
+76,Base Cards,Orelvis Martinez,yes,no,no,,Toronto Blue Jays
+77,Base Cards,Cedric Mullins,no,no,no,,New York Mets
+78,Base Cards,Nick Yorke,yes,no,no,,Pittsburgh Pirates
+79,Base Cards,Rafael Devers,no,no,no,,San Francisco Giants
+80,Base Cards,Jace Jung,yes,no,no,,Detroit Tigers
+81,Base Cards,Kristian Campbell,yes,no,no,,Boston Red Sox
+82,Base Cards,Tomoyuki Sugano,yes,no,no,,Baltimore Orioles
+83,Base Cards,Michael Harris II,no,no,no,,Atlanta Braves
+84,Base Cards,Dansby Swanson,no,no,no,,Chicago Cubs
+85,Base Cards,Ronald Acuña Jr.,no,no,no,,Atlanta Braves
+86,Base Cards,Hyeseong Kim,yes,no,no,,Los Angeles Dodgers
+87,Base Cards,Carlton Fisk,no,no,no,,Chicago White Sox
+88,Base Cards,José Ramírez,no,no,no,,Cleveland Guardians
+89,Base Cards,Marcell Ozuna,no,no,no,,Atlanta Braves
+90,Base Cards,Connor Norby,yes,no,no,,Miami Marlins
+91,Base Cards,David Ortiz,no,no,no,,Boston Red Sox
+92,Base Cards,Mason Miller,no,no,no,,San Diego Padres
+93,Base Cards,Dalton Rushing,yes,no,no,,Los Angeles Dodgers
+94,Base Cards,Nick Kurtz,yes,no,no,,Athletics
+95,Base Cards,Brent Rooker,no,no,no,,Athletics
+96,Base Cards,Jhonkensy Noel,yes,no,no,,Cleveland Guardians
+97,Base Cards,Matt Olson,no,no,no,,Atlanta Braves
+98,Base Cards,Brooks Baldwin,yes,no,no,,Chicago White Sox
+99,Base Cards,Lawrence Butler,no,no,no,,Athletics
+100,Base Cards,Roki Sasaki,yes,no,no,,Los Angeles Dodgers
+101,Base Cards,Colt Keith,no,no,no,,Detroit Tigers
+102,Base Cards,Edwin Díaz,no,no,no,,New York Mets
+103,Base Cards,Marcelo Mayer,yes,no,no,,Boston Red Sox
+104,Base Cards,Hanley Ramirez,no,no,no,,Florida Marlins
+105,Base Cards,Alex Bregman,no,no,no,,Boston Red Sox
+106,Base Cards,Bryce Harper,no,no,no,,Philadelphia Phillies
+107,Base Cards,Cade Horton,yes,no,no,,Chicago Cubs
+108,Base Cards,Aaron Schunk,yes,no,no,,Colorado Rockies
+109,Base Cards,Giancarlo Stanton,no,no,no,,New York Yankees
+110,Base Cards,Reggie Jackson,no,no,no,,California Angels
+111,Base Cards,Victor Mesa Jr.,yes,no,no,,Miami Marlins
+112,Base Cards,J.T. Realmuto,no,no,no,,Philadelphia Phillies
+113,Base Cards,Larry Walker,no,no,no,,Colorado Rockies
+114,Base Cards,Jorbit Vivas,yes,no,no,,New York Yankees
+115,Base Cards,Pete Alonso,no,no,no,,New York Mets
+116,Base Cards,Jeremy Peña,no,no,no,,Houston Astros
+117,Base Cards,Salvador Perez,no,no,no,,Kansas City Royals
+118,Base Cards,Mike Trout,no,no,no,,Angels
+119,Base Cards,Caleb Durbin,yes,no,no,,Milwaukee Brewers
+120,Base Cards,Cody Bellinger,no,no,no,,New York Yankees
+121,Base Cards,Dillon Dingler,yes,no,no,,Detroit Tigers
+122,Base Cards,Agustín Ramírez,yes,no,no,,Miami Marlins
+123,Base Cards,Christian Yelich,no,no,no,,Milwaukee Brewers
+124,Base Cards,Zack Wheeler,no,no,no,,Philadelphia Phillies
+125,Base Cards,Logan Evans,yes,no,no,,Seattle Mariners
+126,Base Cards,Mike Schmidt,no,no,no,,Philadelphia Phillies
+127,Base Cards,Mike Piazza,no,no,no,,New York Mets
+128,Base Cards,Brandon Nimmo,no,no,no,,New York Mets
+129,Base Cards,Framber Valdez,no,no,no,,Houston Astros
+130,Base Cards,Trea Turner,no,no,no,,Philadelphia Phillies
+131,Base Cards,Ezequiel Tovar,no,no,no,,Colorado Rockies
+132,Base Cards,Cole Ragans,no,no,no,,Kansas City Royals
+133,Base Cards,Mookie Betts,no,no,no,,Los Angeles Dodgers
+134,Base Cards,William Contreras,no,no,no,,Milwaukee Brewers
+135,Base Cards,Roberto Clemente,no,no,no,,Pittsburgh Pirates
+136,Base Cards,Jackson Chourio,no,no,no,,Milwaukee Brewers
+137,Base Cards,Spencer Torkelson,no,no,no,,Detroit Tigers
+138,Base Cards,Vladimir Guerrero,no,no,no,,Angels
+139,Base Cards,Jonathan India,no,no,no,,Kansas City Royals
+140,Base Cards,Ben Williamson,yes,no,no,,Seattle Mariners
+141,Base Cards,Sandy Koufax,no,no,no,,Los Angeles Dodgers
+142,Base Cards,Jose Altuve,no,no,no,,Houston Astros
+143,Base Cards,Tim Raines,no,no,no,,Montréal Expos
+144,Base Cards,Kyle Schwarber,no,no,no,,Philadelphia Phillies
+145,Base Cards,Kerry Carpenter,no,no,no,,Detroit Tigers
+146,Base Cards,Yordan Alvarez,no,no,no,,Houston Astros
+147,Base Cards,Torii Hunter,no,no,no,,Minnesota Twins
+148,Base Cards,Jeff Bagwell,no,no,no,,Houston Astros
+149,Base Cards,Jasson Domínguez,no,no,no,,New York Yankees
+150,Base Cards,Sam Aldegheri,yes,no,no,,Angels
+151,Base Cards,Francisco Lindor,no,no,no,,New York Mets
+152,Base Cards,Niko Kavadas,yes,no,no,,Angels
+153,Base Cards,Moisés Ballesteros,yes,no,no,,Chicago Cubs
+154,Base Cards,Mick Abel,yes,no,no,,Minnesota Twins
+155,Base Cards,Roger Clemens,no,no,no,,Houston Astros
+156,Base Cards,Tommy Edman,no,no,no,,Los Angeles Dodgers
+157,Base Cards,Paul Skenes,no,no,no,,Pittsburgh Pirates
+158,Base Cards,George Brett,no,no,no,,Kansas City Royals
+159,Base Cards,Max Fried,no,no,no,,New York Yankees
+160,Base Cards,Shohei Ohtani,no,no,no,,Los Angeles Dodgers
+161,Base Cards,Bobby Witt Jr.,no,no,no,,Kansas City Royals
+162,Base Cards,Tom Seaver,no,no,no,,New York Mets
+163,Base Cards,Isaac Paredes,no,no,no,,Houston Astros
+164,Base Cards,Gary Carter,no,no,no,,Montréal Expos
+165,Base Cards,Griffin Conine,yes,no,no,,Miami Marlins
+166,Base Cards,Vinnie Pasquantino,no,no,no,,Kansas City Royals
+167,Base Cards,Nolan Schanuel,no,no,no,,Angels
+168,Base Cards,Luke Keaschall,yes,no,no,,Minnesota Twins
+169,Base Cards,Will Warren,yes,no,no,,New York Yankees
+170,Base Cards,Tarik Skubal,no,no,no,,Detroit Tigers
+171,Base Cards,Aaron Judge,no,no,no,,New York Yankees
+172,Base Cards,Brenton Doyle,no,no,no,,Colorado Rockies
+173,Base Cards,Kirby Puckett,no,no,no,,Minnesota Twins
+174,Base Cards,Mark Vientos,no,no,no,,New York Mets
+175,Base Cards,Carlos Correa,no,no,no,,Houston Astros
+176,Base Cards,Yoshinobu Yamamoto,no,no,no,,Los Angeles Dodgers
+177,Base Cards,Riley Greene,no,no,no,,Detroit Tigers
+178,Base Cards,Byron Buxton,no,no,no,,Minnesota Twins
+179,Base Cards,Zac Veen,yes,no,no,,Colorado Rockies
+180,Base Cards,Blake Snell,no,no,no,,Los Angeles Dodgers
+181,Base Cards,Kris Bryant,no,no,no,,Colorado Rockies
+182,Base Cards,Royce Lewis,no,no,no,,Minnesota Twins
+183,Base Cards,Sandy Alcantara,no,no,no,,Miami Marlins
+184,Base Cards,Christian Walker,no,no,no,,Houston Astros
+185,Base Cards,Clayton Kershaw,no,no,no,,Los Angeles Dodgers
+186,Base Cards,Gleyber Torres,no,no,no,,Detroit Tigers
+187,Base Cards,Teoscar Hernández,no,no,no,,Los Angeles Dodgers
+188,Base Cards,Alec Bohm,no,no,no,,Philadelphia Phillies
+189,Base Cards,Derek Jeter,no,no,no,,New York Yankees
+190,Base Cards,Paul Goldschmidt,no,no,no,,New York Yankees
+191,Base Cards,Ryan McMahon,no,no,no,,New York Yankees
+192,Base Cards,Freddie Freeman,no,no,no,,Los Angeles Dodgers
+193,Base Cards,Drew Romo,yes,no,no,,Colorado Rockies
+194,Base Cards,Freddy Peralta,no,no,no,,Milwaukee Brewers
+195,Base Cards,Jimmy Rollins,no,no,no,,Philadelphia Phillies
+196,Base Cards,Francisco Alvarez,no,no,no,,New York Mets
+197,Base Cards,Sal Frelick,no,no,no,,Milwaukee Brewers
+198,Base Cards,Zach Neto,no,no,no,,Angels
+199,Base Cards,Jazz Chisholm Jr.,no,no,no,,New York Yankees
+200,Base Cards,Juan Soto,no,no,no,,New York Mets
+201,Base Cards,Bryan Reynolds,no,no,no,,Pittsburgh Pirates
+202,Base Cards,Marcus Semien,no,no,no,,Texas Rangers
+203,Base Cards,Jackson Merrill,no,no,no,,San Diego Padres
+204,Base Cards,Andrew McCutchen,no,no,no,,Pittsburgh Pirates
+205,Base Cards,Julio Rodríguez,no,no,no,,Seattle Mariners
+206,Base Cards,Sonny Gray,no,no,no,,St. Louis Cardinals
+207,Base Cards,Fernando Tatis Jr.,no,no,no,,San Diego Padres
+208,Base Cards,CJ Abrams,no,no,no,,Washington Nationals
+209,Base Cards,Xander Bogaerts,no,no,no,,San Diego Padres
+210,Base Cards,Vladimir Guerrero Jr.,no,no,no,,Toronto Blue Jays
+211,Base Cards,Leo Jiménez,yes,no,no,,Toronto Blue Jays
+212,Base Cards,Tony Gwynn,no,no,no,,San Diego Padres
+213,Base Cards,Yu Darvish,no,no,no,,San Diego Padres
+214,Base Cards,Alan Roden,yes,no,no,,Minnesota Twins
+215,Base Cards,Kameron Misner,yes,no,no,,Tampa Bay Rays
+216,Base Cards,Manny Machado,no,no,no,,San Diego Padres
+217,Base Cards,Albert Pujols,no,no,no,,St. Louis Cardinals
+218,Base Cards,Willy Adames,no,no,no,,San Francisco Giants
+219,Base Cards,Cam Smith,yes,no,no,,Houston Astros
+220,Base Cards,Drake Baldwin,yes,no,no,,Atlanta Braves
+221,Base Cards,Logan Henderson,yes,no,no,,Milwaukee Brewers
+222,Base Cards,Wyatt Langford,no,no,no,,Texas Rangers
+223,Base Cards,Luis Arraez,no,no,no,,San Diego Padres
+224,Base Cards,George Springer,no,no,no,,Toronto Blue Jays
+225,Base Cards,Chandler Simpson,yes,no,no,,Tampa Bay Rays
+226,Base Cards,Masyn Winn,no,no,no,,St. Louis Cardinals
+227,Base Cards,Matt Shaw,yes,no,no,,Chicago Cubs
+228,Base Cards,Michael King,no,no,no,,San Diego Padres
+229,Base Cards,Evan Carter,no,no,no,,Texas Rangers
+230,Base Cards,Luis Castillo,no,no,no,,Seattle Mariners
+231,Base Cards,Adolis García,no,no,no,,Texas Rangers
+232,Base Cards,Justin Verlander,no,no,no,,San Francisco Giants
+233,Base Cards,Junior Caminero,no,no,no,,Tampa Bay Rays
+234,Base Cards,Cal Raleigh,no,no,no,,Seattle Mariners
+235,Base Cards,Logan Gilbert,no,no,no,,Seattle Mariners
+236,Base Cards,Matt Chapman,no,no,no,,San Francisco Giants
+237,Base Cards,Jacob deGrom,no,no,no,,Texas Rangers
+238,Base Cards,Grant McCray,yes,no,no,,San Francisco Giants
+239,Base Cards,Randy Arozarena,no,no,no,,Seattle Mariners
+240,Base Cards,Oneil Cruz,no,no,no,,Pittsburgh Pirates
+241,Base Cards,Corey Seager,no,no,no,,Texas Rangers
+242,Base Cards,Jung Hoo Lee,no,no,no,,San Francisco Giants
+243,Base Cards,Willie Mays,no,no,no,,San Francisco Giants
+244,Base Cards,Robert Hassell III,yes,no,no,,Washington Nationals
+245,Base Cards,Braxton Ashcraft,yes,no,no,,Pittsburgh Pirates
+246,Base Cards,Evan Longoria,no,no,no,,Tampa Bay Rays
+247,Base Cards,Josh Jung,no,no,no,,Texas Rangers
+248,Base Cards,Nolan Arenado,no,no,no,,St. Louis Cardinals
+249,Base Cards,Ken Griffey Jr.,no,no,no,,Seattle Mariners
+250,Base Cards,Bo Bichette,no,no,no,,Toronto Blue Jays
+251,Base Cards,Darren Baker,yes,no,no,,Washington Nationals
+252,Base Cards,Marcus Semien,no,no,no,,Texas Rangers
+253,Base Cards,Corey Seager,no,no,no,,Texas Rangers
+254,Base Cards,Ryan McMahon,no,no,no,,Colorado Rockies
+255,Base Cards,Jordan Westburg,no,no,no,,Baltimore Orioles
+256,Base Cards,Alec Bohm,no,no,no,,Philadelphia Phillies
+257,Base Cards,Ketel Marte,no,no,no,,Arizona Diamondbacks
+258,Base Cards,Anthony Santander,no,no,no,,Baltimore Orioles
+259,Base Cards,CJ Abrams,no,no,no,,Washington Nationals
+260,Base Cards,Yordan Alvarez,no,no,no,,Houston Astros
+261,Base Cards,Jarren Duran,no,no,no,,Boston Red Sox
+262,Base Cards,Will Smith,no,no,no,,Los Angeles Dodgers
+263,Base Cards,Isaac Paredes,no,no,no,,Tampa Bay Rays
+264,Base Cards,José Ramírez,no,no,no,,Cleveland Guardians
+265,Base Cards,Marcell Ozuna,no,no,no,,Atlanta Braves
+266,Base Cards,Jurickson Profar,no,no,no,,San Diego Padres
+267,Base Cards,Elly De La Cruz,no,no,no,,Cincinnati Reds
+268,Base Cards,Trea Turner,no,no,no,,Philadelphia Phillies
+269,Base Cards,Hunter Greene,no,no,no,,Cincinnati Reds
+270,Base Cards,Seth Lugo,no,no,no,,Kansas City Royals
+271,Base Cards,Garrett Crochet,no,no,no,,Chicago White Sox
+272,Base Cards,Vladimir Guerrero Jr.,no,no,no,,Toronto Blue Jays
+273,Base Cards,Riley Greene,no,no,no,,Detroit Tigers
+274,Base Cards,Max Fried,no,no,no,,Atlanta Braves
+275,Base Cards,Logan Webb,no,no,no,,San Francisco Giants
+276,Base Cards,Freddie Freeman,no,no,no,,Los Angeles Dodgers
+277,Base Cards,Tanner Scott,no,no,no,,Miami Marlins
+278,Base Cards,Shota Imanaga,no,no,no,,Chicago Cubs
+279,Base Cards,Juan Soto,no,no,no,,New York Yankees
+280,Base Cards,Gunnar Henderson,no,no,no,,Baltimore Orioles
+281,Base Cards,Shohei Ohtani,no,no,no,,Los Angeles Dodgers
+282,Base Cards,Steven Kwan,no,no,no,,Cleveland Guardians
+283,Base Cards,Cole Ragans,no,no,no,,Kansas City Royals
+284,Base Cards,Salvador Perez,no,no,no,,Kansas City Royals
+285,Base Cards,Paul Skenes,no,no,no,,Pittsburgh Pirates
+286,Base Cards,Pete Alonso,no,no,no,,New York Mets
+287,Base Cards,William Contreras,no,no,no,,Milwaukee Brewers
+288,Base Cards,Corbin Burnes,no,no,no,,Baltimore Orioles
+289,Base Cards,Christian Yelich,no,no,no,,Milwaukee Brewers
+290,Base Cards,Teoscar Hernández,no,no,no,,Los Angeles Dodgers
+291,Base Cards,Adley Rutschman,no,no,no,,Baltimore Orioles
+292,Base Cards,Jackson Merrill,no,no,no,,San Diego Padres
+293,Base Cards,Tarik Skubal,no,no,no,,Detroit Tigers
+294,Base Cards,Josh Naylor,no,no,no,,Cleveland Guardians
+295,Base Cards,Bobby Witt Jr.,no,no,no,,Kansas City Royals
+296,Base Cards,Willi Castro,no,no,no,,Minnesota Twins
+297,Base Cards,Mason Miller,no,no,no,,Athletics
+298,Base Cards,Bryce Harper,no,no,no,,Philadelphia Phillies
+299,Base Cards,Bryan Reynolds,no,no,no,,Pittsburgh Pirates
+300,Base Cards,Aaron Judge,no,no,no,,New York Yankees
+P-1,Perseverance,Nolan Ryan,no,no,no,,Texas Rangers
+P-2,Perseverance,Rickey Henderson,no,no,no,,Oakland Athletics
+P-3,Perseverance,Roger Clemens,no,no,no,,Boston Red Sox
+P-4,Perseverance,CC Sabathia,no,no,no,,New York Yankees
+P-5,Perseverance,Ty Cobb,no,no,no,,Detroit Tigers
+P-6,Perseverance,Willie Mays,no,no,no,,San Francisco Giants
+P-7,Perseverance,Hank Aaron,no,no,no,,Atlanta Braves
+P-8,Perseverance,Randy Johnson,no,no,no,,Arizona Diamondbacks
+P-9,Perseverance,Derek Jeter,no,no,no,,New York Yankees
+P-10,Perseverance,Ken Griffey Jr.,no,no,no,,Seattle Mariners
+P-11,Perseverance,Cal Ripken Jr.,no,no,no,,Baltimore Orioles
+P-12,Perseverance,Albert Pujols,no,no,no,,St. Louis Cardinals
+P-13,Perseverance,Ichiro,no,no,no,,Seattle Mariners
+P-14,Perseverance,Alex Rodriguez,no,no,no,,New York Yankees
+P-15,Perseverance,Babe Ruth,no,no,no,,New York Yankees
+P-16,Perseverance,Mike Trout,no,no,no,,Angels
+P-17,Perseverance,Adrian Beltré,no,no,no,,Texas Rangers
+P-18,Perseverance,Andrew McCutchen,no,no,no,,Pittsburgh Pirates
+P-19,Perseverance,Freddie Freeman,no,no,no,,Los Angeles Dodgers
+P-20,Perseverance,Giancarlo Stanton,no,no,no,,New York Yankees
+P-21,Perseverance,Jose Altuve,no,no,no,,Houston Astros
+P-22,Perseverance,Paul Goldschmidt,no,no,no,,New York Yankees
+P-23,Perseverance,Bryce Harper,no,no,no,,Philadelphia Phillies
+P-24,Perseverance,Manny Machado,no,no,no,,San Diego Padres
+P-25,Perseverance,Salvador Perez,no,no,no,,Kansas City Royals
+PP-1,Plated And Polished,Dylan Crews,yes,no,no,,Washington Nationals
+PP-2,Plated And Polished,Bobby Witt Jr.,no,no,no,,Kansas City Royals
+PP-3,Plated And Polished,Gunnar Henderson,no,no,no,,Baltimore Orioles
+PP-4,Plated And Polished,Elly De La Cruz,no,no,no,,Cincinnati Reds
+PP-5,Plated And Polished,Coby Mayo,yes,no,no,,Baltimore Orioles
+PP-6,Plated And Polished,Cam Smith,yes,no,no,,Houston Astros
+PP-7,Plated And Polished,Edgar Quero,yes,no,no,,Chicago White Sox
+PP-8,Plated And Polished,Juan Soto,no,no,no,,New York Mets
+PP-9,Plated And Polished,José Ramírez,no,no,no,,Cleveland Guardians
+PP-10,Plated And Polished,Corey Seager,no,no,no,,Texas Rangers
+PP-11,Plated And Polished,Yordan Alvarez,no,no,no,,Houston Astros
+PP-12,Plated And Polished,Kristian Campbell,yes,no,no,,Boston Red Sox
+PP-13,Plated And Polished,Rafael Devers,no,no,no,,San Francisco Giants
+PP-14,Plated And Polished,Vladimir Guerrero Jr.,no,no,no,,Toronto Blue Jays
+PP-15,Plated And Polished,Francisco Lindor,no,no,no,,New York Mets
+PP-16,Plated And Polished,Ronald Acuña Jr.,no,no,no,,Atlanta Braves
+PP-17,Plated And Polished,Aaron Judge,no,no,no,,New York Yankees
+PP-18,Plated And Polished,Jace Jung,yes,no,no,,Detroit Tigers
+PP-19,Plated And Polished,Jackson Merrill,no,no,no,,San Diego Padres
+PP-20,Plated And Polished,Marcelo Mayer,yes,no,no,,Boston Red Sox
+PP-21,Plated And Polished,Fernando Tatis Jr.,no,no,no,,San Diego Padres
+PP-22,Plated And Polished,Shohei Ohtani,no,no,no,,Los Angeles Dodgers
+PP-23,Plated And Polished,Jackson Chourio,no,no,no,,Milwaukee Brewers
+PP-24,Plated And Polished,Wyatt Langford,no,no,no,,Texas Rangers
+PP-25,Plated And Polished,Jacob Wilson,yes,no,no,,Athletics
+PP-26,Plated And Polished,Mookie Betts,no,no,no,,Los Angeles Dodgers
+PP-27,Plated And Polished,Brooks Lee,yes,no,no,,Minnesota Twins
+PP-28,Plated And Polished,Kevin Alcántara,yes,no,no,,Chicago Cubs
+PP-29,Plated And Polished,Luisangel Acuña,yes,no,no,,New York Mets
+PP-30,Plated And Polished,Dalton Rushing,yes,no,no,,Los Angeles Dodgers
+PP-31,Plated And Polished,Mike Trout,no,no,no,,Angels
+PP-32,Plated And Polished,Bryce Harper,no,no,no,,Philadelphia Phillies
+PP-33,Plated And Polished,Kyle Tucker,no,no,no,,Chicago Cubs
+PP-34,Plated And Polished,Jackson Holliday,no,no,no,,Baltimore Orioles
+PP-35,Plated And Polished,Trea Turner,no,no,no,,Philadelphia Phillies
+PP-36,Plated And Polished,Cody Bellinger,no,no,no,,New York Yankees
+PP-37,Plated And Polished,Corbin Carroll,no,no,no,,Arizona Diamondbacks
+PP-38,Plated And Polished,Jung Hoo Lee,no,no,no,,San Francisco Giants
+PP-39,Plated And Polished,Junior Caminero,no,no,no,,Tampa Bay Rays
+PP-40,Plated And Polished,James Wood,yes,no,no,,Washington Nationals
+PR-1,Precisionaries,Paul Skenes,no,no,no,,Pittsburgh Pirates
+PR-2,Precisionaries,Kristian Campbell,yes,no,no,,Boston Red Sox
+PR-3,Precisionaries,Max Fried,no,no,no,,New York Yankees
+PR-4,Precisionaries,Manny Machado,no,no,no,,San Diego Padres
+PR-5,Precisionaries,Juan Soto,no,no,no,,New York Mets
+PR-6,Precisionaries,James Wood,yes,no,no,,Washington Nationals
+PR-7,Precisionaries,Bobby Witt Jr.,no,no,no,,Kansas City Royals
+PR-8,Precisionaries,Shohei Ohtani,no,no,no,,Los Angeles Dodgers
+PR-9,Precisionaries,Rafael Devers,no,no,no,,San Francisco Giants
+PR-10,Precisionaries,Fernando Tatis Jr.,no,no,no,,San Diego Padres
+PR-11,Precisionaries,Dylan Crews,yes,no,no,,Washington Nationals
+PR-12,Precisionaries,Garrett Crochet,no,no,no,,Boston Red Sox
+PR-13,Precisionaries,Clayton Kershaw,no,no,no,,Los Angeles Dodgers
+PR-14,Precisionaries,Francisco Lindor,no,no,no,,New York Mets
+PR-15,Precisionaries,Ketel Marte,no,no,no,,Arizona Diamondbacks
+PR-16,Precisionaries,Aaron Judge,no,no,no,,New York Yankees
+PR-17,Precisionaries,Gunnar Henderson,no,no,no,,Baltimore Orioles
+PR-18,Precisionaries,Kyle Schwarber,no,no,no,,Philadelphia Phillies
+PR-19,Precisionaries,Jackson Merrill,no,no,no,,San Diego Padres
+PR-20,Precisionaries,Tarik Skubal,no,no,no,,Detroit Tigers
+PR-21,Precisionaries,Cade Horton,yes,no,no,,Chicago Cubs
+PR-22,Precisionaries,Trea Turner,no,no,no,,Philadelphia Phillies
+PR-23,Precisionaries,Pete Alonso,no,no,no,,New York Mets
+PR-24,Precisionaries,Ronald Acuña Jr.,no,no,no,,Atlanta Braves
+PR-25,Precisionaries,Jackson Chourio,no,no,no,,Milwaukee Brewers
+PR-26,Precisionaries,Shota Imanaga,no,no,no,,Chicago Cubs
+PR-27,Precisionaries,Chase Dollander,yes,no,no,,Colorado Rockies
+PR-28,Precisionaries,Jackson Jobe,yes,no,no,,Detroit Tigers
+PR-29,Precisionaries,Rhett Lowder,yes,no,no,,Cincinnati Reds
+PR-30,Precisionaries,Yordan Alvarez,no,no,no,,Houston Astros
+PR-31,Precisionaries,Julio Rodríguez,no,no,no,,Seattle Mariners
+PR-32,Precisionaries,Jace Jung,yes,no,no,,Detroit Tigers
+PR-33,Precisionaries,José Ramírez,no,no,no,,Cleveland Guardians
+PR-34,Precisionaries,Freddie Freeman,no,no,no,,Los Angeles Dodgers
+PR-35,Precisionaries,Elly De La Cruz,no,no,no,,Cincinnati Reds
+PE-1,Pearlescent,Yoshinobu Yamamoto,no,no,no,,Los Angeles Dodgers
+PE-2,Pearlescent,Kyle Tucker,no,no,no,,Chicago Cubs
+PE-3,Pearlescent,James Wood,yes,no,no,,Washington Nationals
+PE-4,Pearlescent,Dylan Crews,yes,no,no,,Washington Nationals
+PE-5,Pearlescent,Jackson Jobe,yes,no,no,,Detroit Tigers
+PE-6,Pearlescent,Rhett Lowder,yes,no,no,,Cincinnati Reds
+PE-7,Pearlescent,Roki Sasaki,yes,no,no,,Los Angeles Dodgers
+PE-8,Pearlescent,Brooks Lee,yes,no,no,,Minnesota Twins
+PE-9,Pearlescent,Coby Mayo,yes,no,no,,Baltimore Orioles
+PE-10,Pearlescent,Aaron Judge,no,no,no,,New York Yankees
+PE-11,Pearlescent,Juan Soto,no,no,no,,New York Mets
+PE-12,Pearlescent,Shohei Ohtani,no,no,no,,Los Angeles Dodgers
+PE-13,Pearlescent,Mike Trout,no,no,no,,Angels
+PE-14,Pearlescent,Bryce Harper,no,no,no,,Philadelphia Phillies
+PE-15,Pearlescent,Matt Shaw,yes,no,no,,Chicago Cubs
+PE-16,Pearlescent,Corbin Burnes,no,no,no,,Arizona Diamondbacks
+PE-17,Pearlescent,Jacob Wilson,yes,no,no,,Athletics
+PE-18,Pearlescent,Ronald Acuña Jr.,no,no,no,,Atlanta Braves
+PE-19,Pearlescent,Francisco Lindor,no,no,no,,New York Mets
+PE-20,Pearlescent,Julio Rodríguez,no,no,no,,Seattle Mariners
+PE-21,Pearlescent,Kristian Campbell,yes,no,no,,Boston Red Sox
+PE-22,Pearlescent,Cam Smith,yes,no,no,,Houston Astros
+PE-23,Pearlescent,Bobby Witt Jr.,no,no,no,,Kansas City Royals
+PE-24,Pearlescent,Gunnar Henderson,no,no,no,,Baltimore Orioles
+PE-25,Pearlescent,Manny Machado,no,no,no,,San Diego Padres
+A-1,Amped,Vladimir Guerrero Jr.,no,no,no,,Toronto Blue Jays
+A-2,Amped,Mookie Betts,no,no,no,,Los Angeles Dodgers
+A-3,Amped,Freddie Freeman,no,no,no,,Los Angeles Dodgers
+A-4,Amped,Julio Rodríguez,no,no,no,,Seattle Mariners
+A-5,Amped,Jacob Wilson,yes,no,no,,Athletics
+A-6,Amped,Cade Horton,yes,no,no,,Chicago Cubs
+A-7,Amped,Luisangel Acuña,yes,no,no,,New York Mets
+A-8,Amped,Cam Smith,yes,no,no,,Houston Astros
+A-9,Amped,Elly De La Cruz,no,no,no,,Cincinnati Reds
+A-10,Amped,Roki Sasaki,yes,no,no,,Los Angeles Dodgers
+A-11,Amped,Bobby Witt Jr.,no,no,no,,Kansas City Royals
+A-12,Amped,Gunnar Henderson,no,no,no,,Baltimore Orioles
+A-13,Amped,Jackson Holliday,no,no,no,,Baltimore Orioles
+A-14,Amped,Matt Shaw,yes,no,no,,Chicago Cubs
+A-15,Amped,James Wood,yes,no,no,,Washington Nationals
+A-16,Amped,Dylan Crews,yes,no,no,,Washington Nationals
+A-17,Amped,Paul Skenes,no,no,no,,Pittsburgh Pirates
+A-18,Amped,Marcelo Mayer,yes,no,no,,Boston Red Sox
+A-19,Amped,Kyle Tucker,no,no,no,,Chicago Cubs
+A-20,Amped,Wyatt Langford,no,no,no,,Texas Rangers
+A-21,Amped,Nick Kurtz,yes,no,no,,Athletics
+A-22,Amped,Fernando Tatis Jr.,no,no,no,,San Diego Padres
+A-23,Amped,Jackson Chourio,no,no,no,,Milwaukee Brewers
+A-24,Amped,Cody Bellinger,no,no,no,,New York Yankees
+A-25,Amped,Coby Mayo,yes,no,no,,Baltimore Orioles
+PRW-1,Prowlers,Rickey Henderson,no,no,no,,Oakland Athletics
+PRW-2,Prowlers,Elly De La Cruz,no,no,no,,Cincinnati Reds
+PRW-3,Prowlers,Corbin Carroll,no,no,no,,Arizona Diamondbacks
+PRW-4,Prowlers,Bobby Witt Jr.,no,no,no,,Kansas City Royals
+PRW-5,Prowlers,Gunnar Henderson,no,no,no,,Baltimore Orioles
+PRW-6,Prowlers,Shohei Ohtani,no,no,no,,Los Angeles Dodgers
+PRW-7,Prowlers,Pete Crow-Armstrong,no,no,no,,Chicago Cubs
+PRW-8,Prowlers,José Ramírez,no,no,no,,Cleveland Guardians
+PRW-9,Prowlers,Jazz Chisholm Jr.,no,no,no,,New York Yankees
+PRW-10,Prowlers,Francisco Lindor,no,no,no,,New York Mets
+PRW-11,Prowlers,Kristian Campbell,yes,no,no,,Boston Red Sox
+PRW-12,Prowlers,James Wood,yes,no,no,,Washington Nationals
+PRW-13,Prowlers,Jackson Chourio,no,no,no,,Milwaukee Brewers
+PRW-14,Prowlers,Ichiro,no,no,no,,Seattle Mariners
+PRW-15,Prowlers,Wyatt Langford,no,no,no,,Texas Rangers
+M-1,Monogram,Corbin Carroll,no,no,no,,Arizona Diamondbacks
+M-2,Monogram,Jacob Wilson,yes,no,no,,Athletics
+M-3,Monogram,Ronald Acuña Jr.,no,no,no,,Atlanta Braves
+M-4,Monogram,Gunnar Henderson,no,no,no,,Baltimore Orioles
+M-5,Monogram,Edgar Quero,yes,no,no,,Chicago White Sox
+M-6,Monogram,Marcelo Mayer,yes,no,no,,Boston Red Sox
+M-7,Monogram,Matt Shaw,yes,no,no,,Chicago Cubs
+M-8,Monogram,Elly De La Cruz,no,no,no,,Cincinnati Reds
+M-9,Monogram,José Ramírez,no,no,no,,Cleveland Guardians
+M-10,Monogram,Chase Dollander,yes,no,no,,Colorado Rockies
+M-11,Monogram,Jace Jung,yes,no,no,,Detroit Tigers
+M-12,Monogram,Jose Altuve,no,no,no,,Houston Astros
+M-13,Monogram,Bobby Witt Jr.,no,no,no,,Kansas City Royals
+M-14,Monogram,Mike Trout,no,no,no,,Angels
+M-15,Monogram,Mookie Betts,no,no,no,,Los Angeles Dodgers
+M-16,Monogram,Connor Norby,yes,no,no,,Miami Marlins
+M-17,Monogram,Jackson Chourio,no,no,no,,Milwaukee Brewers
+M-18,Monogram,Brooks Lee,yes,no,no,,Minnesota Twins
+M-19,Monogram,Juan Soto,no,no,no,,New York Mets
+M-20,Monogram,Aaron Judge,no,no,no,,New York Yankees
+M-21,Monogram,Bryce Harper,no,no,no,,Philadelphia Phillies
+M-22,Monogram,Paul Skenes,no,no,no,,Pittsburgh Pirates
+M-23,Monogram,Fernando Tatis Jr.,no,no,no,,San Diego Padres
+M-24,Monogram,Willy Adames,no,no,no,,San Francisco Giants
+M-25,Monogram,Julio Rodríguez,no,no,no,,Seattle Mariners
+M-26,Monogram,Masyn Winn,no,no,no,,St. Louis Cardinals
+M-27,Monogram,Dalton Rushing,yes,no,no,,Los Angeles Dodgers
+M-28,Monogram,Cam Smith,yes,no,no,,Houston Astros
+M-29,Monogram,Vladimir Guerrero Jr.,no,no,no,,Toronto Blue Jays
+M-30,Monogram,Dylan Crews,yes,no,no,,Washington Nationals
+LGC-6,Lets Go,Aaron Judge,no,no,no,,New York Yankees
+LGC-7,Lets Go,Elly De La Cruz,no,no,no,,Cincinnati Reds
+LGC-8,Lets Go,James Wood,yes,no,no,,Washington Nationals
+LGC-9,Lets Go,Jackson Chourio,no,no,no,,Milwaukee Brewers
+LGC-10,Lets Go,Vladimir Guerrero Jr.,no,no,no,,Toronto Blue Jays
+PA-AA,Pristine Autographs,Adael Amador,yes,yes,no,,Colorado Rockies
+PA-AD,Pristine Autographs,Adrian Del Castillo,yes,yes,no,,Arizona Diamondbacks
+PA-AG,Pristine Autographs,Alex Gordon,no,yes,no,,Kansas City Royals
+PA-AJ,Pristine Autographs,Andruw Jones,no,yes,no,,Atlanta Braves
+PA-AM,Pristine Autographs,Adam Mazur,yes,yes,no,,Miami Marlins
+PA-AMA,Pristine Autographs,Angel Martínez,yes,yes,no,,Cleveland Guardians
+PA-AMAR,Pristine Autographs,Austin Martin,no,yes,no,,Minnesota Twins
+PA-AR,Pristine Autographs,Aramis Ramirez,no,yes,no,,Chicago Cubs
+PA-AW,Pristine Autographs,Austin Wells,no,yes,no,,New York Yankees
+PA-BB,Pristine Autographs,Brooks Baldwin,yes,yes,no,,Chicago White Sox
+PA-BBR,Pristine Autographs,Ben Brown,no,yes,no,,Chicago Cubs
+PA-BD,Pristine Autographs,Brenton Doyle,no,yes,no,,Colorado Rockies
+PA-BL,Pristine Autographs,Brooks Lee,yes,yes,no,,Minnesota Twins
+PA-BM,Pristine Autographs,Bobby Miller,no,yes,no,,Los Angeles Dodgers
+PA-BR,Pristine Autographs,Ben Rice,yes,yes,no,,New York Yankees
+PA-BS,Pristine Autographs,Bryson Stott,no,yes,no,,Philadelphia Phillies
+PA-BT,Pristine Autographs,Brice Turang,no,yes,no,,Milwaukee Brewers
+PA-CAM,Pristine Autographs,Cam Smith,yes,yes,no,,Houston Astros
+PA-CD,Pristine Autographs,Caden Dana,yes,yes,no,,Angels
+PA-CMA,Pristine Autographs,Coby Mayo,yes,yes,no,,Baltimore Orioles
+PA-CN,Pristine Autographs,Carlos Narvaez,yes,yes,no,,New York Yankees
+PA-CNO,Pristine Autographs,Connor Norby,yes,yes,no,,Miami Marlins
+PA-CP,Pristine Autographs,Cade Povich,yes,yes,no,,Baltimore Orioles
+PA-CR,Pristine Autographs,Carlos Rodriguez,yes,yes,no,,Milwaukee Brewers
+PA-CS,Pristine Autographs,Christian Scott,no,yes,no,,New York Mets
+PA-DB,Pristine Autographs,Darren Baker,yes,yes,no,,Washington Nationals
+PA-DF,Pristine Autographs,David Festa,yes,yes,no,,Minnesota Twins
+PA-DH,Pristine Autographs,Dustin Harris,yes,yes,no,,Texas Rangers
+PA-DHE,Pristine Autographs,DJ Herz,yes,yes,no,,Washington Nationals
+PA-DL,Pristine Autographs,Derrek Lee,no,yes,no,,Chicago Cubs
+PA-DT,Pristine Autographs,Drew Thorpe,yes,yes,no,,Chicago White Sox
+PA-EM,Pristine Autographs,Edgar Martinez,no,yes,no,,Seattle Mariners
+PA-GG,Pristine Autographs,Gordon Graceffo,yes,yes,no,,St. Louis Cardinals
+PA-GM,Pristine Autographs,Grant McCray,yes,yes,no,,San Francisco Giants
+PA-GR,Pristine Autographs,Grayson Rodriguez,no,yes,no,,Baltimore Orioles
+PA-HB,Pristine Autographs,Hayden Birdsong,yes,yes,no,,San Francisco Giants
+PA-HK,Pristine Autographs,Heston Kjerstad,no,yes,no,,Baltimore Orioles
+PA-HR,Pristine Autographs,Hanley Ramirez,no,yes,no,,Florida Marlins
+PA-HSK,Pristine Autographs,Hyeseong Kim,yes,yes,no,,Los Angeles Dodgers
+PA-HW,Pristine Autographs,Hurston Waldrep,yes,yes,no,,Atlanta Braves
+PA-JC,Pristine Autographs,Joe Carter,no,yes,no,,Toronto Blue Jays
+PA-JCA,Pristine Autographs,Junior Caminero,no,yes,no,,Tampa Bay Rays
+PA-JD,Pristine Autographs,Jhoan Duran,no,yes,no,,Minnesota Twins
+PA-JDO,Pristine Autographs,Jasson Domínguez,no,yes,no,,New York Yankees
+PA-JDU,Pristine Autographs,Jarren Duran,no,yes,no,,Boston Red Sox
+PA-JE,Pristine Autographs,Jim Edmonds,no,yes,no,,Angels
+PA-JJO,Pristine Autographs,Jared Jones,no,yes,no,,Pittsburgh Pirates
+PA-JJU,Pristine Autographs,Jace Jung,yes,yes,no,,Detroit Tigers
+PA-JL,Pristine Autographs,Jack Leiter,no,yes,no,,Texas Rangers
+PA-JLA,Pristine Autographs,Jordan Lawlar,no,yes,no,,Arizona Diamondbacks
+PA-JM,Pristine Autographs,Justyn-Henry Malloy,yes,yes,no,,Detroit Tigers
+PA-JN,Pristine Autographs,Jhonkensy Noel,yes,yes,no,,Cleveland Guardians
+PA-JO,Pristine Autographs,Joey Ortiz,no,yes,no,,Milwaukee Brewers
+PA-JW,Pristine Autographs,Justin Wrobleski,yes,yes,no,,Los Angeles Dodgers
+PA-JWI,Pristine Autographs,Jacob Wilson,yes,yes,no,,Athletics
+PA-JWO,Pristine Autographs,James Wood,yes,yes,no,,Washington Nationals
+PA-KA,Pristine Autographs,Kevin Alcántara,yes,yes,no,,Chicago Cubs
+PA-KC,Pristine Autographs,Kristian Campbell,yes,yes,no,,Boston Red Sox
+PA-KM,Pristine Autographs,Keider Montero,yes,yes,no,,Detroit Tigers
+PA-KR,Pristine Autographs,Kumar Rocker,yes,yes,no,,Texas Rangers
+PA-LA,Pristine Autographs,Luisangel Acuña,yes,yes,no,,New York Mets
+PA-LB,Pristine Autographs,Lawrence Butler,no,yes,no,,Athletics
+PA-LJ,Pristine Autographs,Leo Jiménez,yes,yes,no,,Toronto Blue Jays
+PA-MM,Pristine Autographs,Marcelo Mayer,yes,yes,no,,Boston Red Sox
+PA-MS,Pristine Autographs,Matt Shaw,yes,yes,no,,Chicago Cubs
+PA-MV,Pristine Autographs,Mark Vientos,no,yes,no,,New York Mets
+PA-MY,Pristine Autographs,Michael Young,no,yes,no,,Texas Rangers
+PA-NA,Pristine Autographs,Nacho Alvarez Jr.,yes,yes,no,,Atlanta Braves
+PA-NK,Pristine Autographs,Niko Kavadas,yes,yes,no,,Angels
+PA-NKU,Pristine Autographs,Nick Kurtz,yes,yes,no,,Athletics
+PA-NY,Pristine Autographs,Nick Yorke,yes,yes,no,,Pittsburgh Pirates
+PA-OM,Pristine Autographs,Orelvis Martinez,yes,yes,no,,Toronto Blue Jays
+PA-OS,Pristine Autographs,Ozzie Smith,no,yes,no,,St. Louis Cardinals
+PA-PO,Pristine Autographs,Paul O'Neill,no,yes,no,,New York Yankees
+PA-RB,Pristine Autographs,Ryan Bliss,yes,yes,no,,Seattle Mariners
+PA-RF,Pristine Autographs,Rafael Furcal,no,yes,no,,Los Angeles Dodgers
+PA-RH,Pristine Autographs,Ryan Howard,no,yes,no,,Philadelphia Phillies
+PA-RHI,Pristine Autographs,Rece Hinds,yes,yes,no,,Cincinnati Reds
+PA-RL,Pristine Autographs,Rhett Lowder,yes,yes,no,,Cincinnati Reds
+PA-RR,Pristine Autographs,River Ryan,yes,yes,no,,Los Angeles Dodgers
+PA-RS,Pristine Autographs,Roki Sasaki,yes,yes,no,,Los Angeles Dodgers
+PA-SF,Pristine Autographs,Sal Frelick,no,yes,no,,Milwaukee Brewers
+PA-SG,Pristine Autographs,Sonny Gray,no,yes,no,,St. Louis Cardinals
+PA-SK,Pristine Autographs,Steven Kwan,no,yes,no,,Cleveland Guardians
+PA-SL,Pristine Autographs,Seth Lugo,no,yes,no,,Kansas City Royals
+PA-SM,Pristine Autographs,Sean Murphy,no,yes,no,,Atlanta Braves
+PA-SS,Pristine Autographs,Spencer Schwellenbach,yes,yes,no,,Atlanta Braves
+PA-TB,Pristine Autographs,Tyler Black,no,yes,no,,Milwaukee Brewers
+PA-TL,Pristine Autographs,Tyler Locklear,yes,yes,no,,Seattle Mariners
+PA-TP,Pristine Autographs,Tony Pérez,no,yes,no,,Cincinnati Reds
+PA-TS,Pristine Autographs,Thomas Saggese,yes,yes,no,,St. Louis Cardinals
+PA-TSW,Pristine Autographs,Trey Sweeney,yes,yes,no,,Detroit Tigers
+PA-WS,Pristine Autographs,Will Smith,no,yes,no,,Los Angeles Dodgers
+PA-WW,Pristine Autographs,Will Wagner,yes,yes,no,,Toronto Blue Jays
+PA-ZD,Pristine Autographs,Zach Dezenzo,yes,yes,no,,Houston Astros
+PA-ZM,Pristine Autographs,Zebby Matthews,yes,yes,no,,Minnesota Twins
+PPDA-AP,Pristine Pair Dual Autographs,Mark McGwire;Albert Pujols,no,yes,no,,
+PPDA-AW,Pristine Pair Dual Autographs,Anthony Volpe;Austin Wells,no,yes,no,,
+PPDA-ED,Pristine Pair Dual Autographs,Elly De La Cruz;Bobby Witt Jr.,no,yes,no,,
+PPDA-GH,Pristine Pair Dual Autographs,Jackson Holliday;Gunnar Henderson,no,yes,no,,
+PPDA-JW,Pristine Pair Dual Autographs,Dylan Crews;James Wood,yes,yes,no,,
+PPDA-RA,Pristine Pair Dual Autographs,Chipper Jones;Ronald Acuña Jr.,no,yes,no,,
+PAPAV-BB,Plated And Polished Autograph Variation,Byron Buxton,no,yes,no,,Minnesota Twins
+PAPAV-BR,Plated And Polished Autograph Variation,Bryan Reynolds,no,yes,no,,Pittsburgh Pirates
+PAPAV-BW,Plated And Polished Autograph Variation,Bobby Witt Jr.,no,yes,no,,Kansas City Royals
+PAPAV-CC,Plated And Polished Autograph Variation,Colton Cowser,no,yes,no,,Baltimore Orioles
+PAPAV-CS,Plated And Polished Autograph Variation,Corey Seager,no,yes,no,,Texas Rangers
+PAPAV-CY,Plated And Polished Autograph Variation,Christian Yelich,no,yes,no,,Milwaukee Brewers
+PAPAV-FT,Plated And Polished Autograph Variation,Fernando Tatis Jr.,no,yes,no,,San Diego Padres
+PAPAV-GH,Plated And Polished Autograph Variation,Gunnar Henderson,no,yes,no,,Baltimore Orioles
+PAPAV-JA,Plated And Polished Autograph Variation,Jose Altuve,no,yes,no,,Houston Astros
+PAPAV-JR,Plated And Polished Autograph Variation,José Ramírez,no,yes,no,,Cleveland Guardians
+PAPAV-JS,Plated And Polished Autograph Variation,Juan Soto,no,yes,no,,New York Mets
+PAPAV-LA,Plated And Polished Autograph Variation,Luis Arraez,no,yes,no,,San Diego Padres
+PAPAV-MO,Plated And Polished Autograph Variation,Marcell Ozuna,no,yes,no,,Atlanta Braves
+PAPAV-PA,Plated And Polished Autograph Variation,Pete Alonso,no,yes,no,,New York Mets
+PAPAV-RA,Plated And Polished Autograph Variation,Ronald Acuña Jr.,no,yes,no,,Atlanta Braves
+PAPAV-RD,Plated And Polished Autograph Variation,Rafael Devers,no,yes,no,,Boston Red Sox
+PAPAV-SO,Plated And Polished Autograph Variation,Shohei Ohtani,no,yes,no,,Los Angeles Dodgers
+PAPAV-VG,Plated And Polished Autograph Variation,Vladimir Guerrero Jr.,no,yes,no,,Toronto Blue Jays
+PAPAV-WL,Plated And Polished Autograph Variation,Wyatt Langford,no,yes,no,,Texas Rangers
+PAPAV-YA,Plated And Polished Autograph Variation,Yordan Alvarez,no,yes,no,,Houston Astros
+PPEA-AB,Pristine Personal Endorsements Autographs,Alex Bregman,no,yes,no,,Houston Astros
+PPEA-ABE,Pristine Personal Endorsements Autographs,Adrian Beltré,no,yes,no,,Texas Rangers
+PPEA-AP,Pristine Personal Endorsements Autographs,Albert Pujols,no,yes,no,,St. Louis Cardinals
+PPEA-BL,Pristine Personal Endorsements Autographs,Brooks Lee,yes,yes,no,,Minnesota Twins
+PPEA-BP,Pristine Personal Endorsements Autographs,Buster Posey,no,yes,no,,San Francisco Giants
+PPEA-CB,Pristine Personal Endorsements Autographs,Corbin Burnes,no,yes,no,,Baltimore Orioles
+PPEA-CM,Pristine Personal Endorsements Autographs,Coby Mayo,yes,yes,no,,Baltimore Orioles
+PPEA-CR,Pristine Personal Endorsements Autographs,Cal Ripken Jr.,no,yes,no,,Baltimore Orioles
+PPEA-DC,Pristine Personal Endorsements Autographs,Dylan Crews,yes,yes,no,,Washington Nationals
+PPEA-DM,Pristine Personal Endorsements Autographs,Don Mattingly,no,yes,no,,New York Yankees
+PPEA-DO,Pristine Personal Endorsements Autographs,David Ortiz,no,yes,no,,Boston Red Sox
+PPEA-DP,Pristine Personal Endorsements Autographs,Dustin Pedroia,no,yes,no,,Boston Red Sox
+PPEA-GH,Pristine Personal Endorsements Autographs,Gunnar Henderson,no,yes,no,,Baltimore Orioles
+PPEA-I,Pristine Personal Endorsements Autographs,Ichiro,no,yes,no,,Seattle Mariners
+PPEA-IR,Pristine Personal Endorsements Autographs,Ivan Rodriguez,no,yes,no,,Texas Rangers
+PPEA-JH,Pristine Personal Endorsements Autographs,Jackson Holliday,no,yes,no,,Baltimore Orioles
+PPEA-JJU,Pristine Personal Endorsements Autographs,Jace Jung,yes,yes,no,,Detroit Tigers
+PPEA-JR,Pristine Personal Endorsements Autographs,Julio Rodríguez,no,yes,no,,Seattle Mariners
+PPEA-JW,Pristine Personal Endorsements Autographs,Jacob Wilson,yes,yes,no,,Athletics
+PPEA-KA,Pristine Personal Endorsements Autographs,Kevin Alcántara,yes,yes,no,,Chicago Cubs
+PPEA-LA,Pristine Personal Endorsements Autographs,Luisangel Acuña,yes,yes,no,,New York Mets
+PPEA-MM,Pristine Personal Endorsements Autographs,Manny Machado,no,yes,no,,San Diego Padres
+PPEA-OA,Pristine Personal Endorsements Autographs,Ozzie Albies,no,yes,no,,Atlanta Braves
+PPEA-RJ,Pristine Personal Endorsements Autographs,Randy Johnson,no,yes,no,,Arizona Diamondbacks
+PPEA-RL,Pristine Personal Endorsements Autographs,Rhett Lowder,yes,yes,no,,Cincinnati Reds
+PPEA-SI,Pristine Personal Endorsements Autographs,Shota Imanaga,no,yes,no,,Chicago Cubs
+PPEA-SS,Pristine Personal Endorsements Autographs,Sammy Sosa,no,yes,no,,Chicago Cubs
+PPEA-TT,Pristine Personal Endorsements Autographs,Trea Turner,no,yes,no,,Philadelphia Phillies
+PPEA-VG,Pristine Personal Endorsements Autographs,Vladimir Guerrero,no,yes,no,,Angels
+PPEA-VM,Pristine Personal Endorsements Autographs,Victor Martinez,no,yes,no,,Detroit Tigers
+PPEA-WC,Pristine Personal Endorsements Autographs,William Contreras,no,yes,no,,Milwaukee Brewers
+PPEA-WL,Pristine Personal Endorsements Autographs,Wyatt Langford,no,yes,no,,Texas Rangers
+I-AP,Italics,Albert Pujols,no,yes,no,,St. Louis Cardinals
+I-AR,Italics,Adley Rutschman,no,yes,no,,Baltimore Orioles
+I-BW,Italics,Bobby Witt Jr.,no,yes,no,,Kansas City Royals
+I-CC,Italics,Corbin Carroll,no,yes,no,,Arizona Diamondbacks
+I-CP,Italics,Chan Ho Park,no,yes,no,,Los Angeles Dodgers
+I-DJ,Italics,Derek Jeter,no,yes,no,,New York Yankees
+I-EC,Italics,Evan Carter,no,yes,no,,Texas Rangers
+I-ED,Italics,Elly De La Cruz,no,yes,no,,Cincinnati Reds
+I-MT,Italics,Mike Trout,no,yes,no,,Angels
+I-PS,Italics,Paul Skenes,no,yes,no,,Pittsburgh Pirates
+I-RA,Italics,Ronald Acuña Jr.,no,yes,no,,Atlanta Braves
+I-SI,Italics,Shota Imanaga,no,yes,no,,Chicago Cubs
+I-VG,Italics,Vladimir Guerrero Jr.,no,yes,no,,Toronto Blue Jays
+I-YM,Italics,Yadier Molina,no,yes,no,,St. Louis Cardinals
+I-YY,Italics,Yoshinobu Yamamoto,no,yes,no,,Los Angeles Dodgers
+PPDAR-AB,Popular Demand Autograph Relic,Adrian Beltré,no,yes,yes,,Texas Rangers
+PPDAR-AJ,Popular Demand Autograph Relic,Aaron Judge,no,yes,yes,,New York Yankees
+PPDAR-AP,Popular Demand Autograph Relic,Albert Pujols,no,yes,yes,,St. Louis Cardinals
+PPDAR-AR,Popular Demand Autograph Relic,Adley Rutschman,no,yes,yes,,Baltimore Orioles
+PPDAR-ARO,Popular Demand Autograph Relic,Alex Rodriguez,no,yes,yes,,Seattle Mariners
+PPDAR-BL,Popular Demand Autograph Relic,Brooks Lee,yes,yes,yes,,Minnesota Twins
+PPDAR-BP,Popular Demand Autograph Relic,Buster Posey,no,yes,yes,,San Francisco Giants
+PPDAR-BW,Popular Demand Autograph Relic,Bobby Witt Jr.,no,yes,yes,,Kansas City Royals
+PPDAR-CJ,Popular Demand Autograph Relic,Chipper Jones,no,yes,yes,,Atlanta Braves
+PPDAR-CK,Popular Demand Autograph Relic,Clayton Kershaw,no,yes,yes,,Los Angeles Dodgers
+PPDAR-CR,Popular Demand Autograph Relic,Cal Ripken Jr.,no,yes,yes,,Baltimore Orioles
+PPDAR-CS,Popular Demand Autograph Relic,Corey Seager,no,yes,yes,,Texas Rangers
+PPDAR-DC,Popular Demand Autograph Relic,Dylan Crews,yes,yes,yes,,Washington Nationals
+PPDAR-FH,Popular Demand Autograph Relic,Félix Hernández,no,yes,yes,,Seattle Mariners
+PPDAR-GH,Popular Demand Autograph Relic,Gunnar Henderson,no,yes,yes,,Baltimore Orioles
+PPDAR-I,Popular Demand Autograph Relic,Ichiro,no,yes,yes,,Seattle Mariners
+PPDAR-IR,Popular Demand Autograph Relic,Ivan Rodriguez,no,yes,yes,,Texas Rangers
+PPDAR-JA,Popular Demand Autograph Relic,Jose Altuve,no,yes,yes,,Houston Astros
+PPDAR-JD,Popular Demand Autograph Relic,Jasson Domínguez,no,yes,yes,,New York Yankees
+PPDAR-JH,Popular Demand Autograph Relic,Jackson Holliday,no,yes,yes,,Baltimore Orioles
+PPDAR-JM,Popular Demand Autograph Relic,Jackson Merrill,no,yes,yes,,San Diego Padres
+PPDAR-JR,Popular Demand Autograph Relic,Julio Rodríguez,no,yes,yes,,Seattle Mariners
+PPDAR-JRO,Popular Demand Autograph Relic,Jimmy Rollins,no,yes,yes,,Philadelphia Phillies
+PPDAR-JS,Popular Demand Autograph Relic,Juan Soto,no,yes,yes,,New York Mets
+PPDAR-JW,Popular Demand Autograph Relic,James Wood,yes,yes,yes,,Washington Nationals
+PPDAR-KT,Popular Demand Autograph Relic,Kyle Tucker,no,yes,yes,,Houston Astros
+PPDAR-MP,Popular Demand Autograph Relic,Mike Piazza,no,yes,yes,,New York Mets
+PPDAR-MR,Popular Demand Autograph Relic,Mariano Rivera,no,yes,yes,,New York Yankees
+PPDAR-PS,Popular Demand Autograph Relic,Paul Skenes,no,yes,yes,,Pittsburgh Pirates
+PPDAR-RA,Popular Demand Autograph Relic,Ronald Acuña Jr.,no,yes,yes,,Atlanta Braves
+PPDAR-RJ,Popular Demand Autograph Relic,Randy Johnson,no,yes,yes,,New York Yankees
+PPDAR-SS,Popular Demand Autograph Relic,Sammy Sosa,no,yes,yes,,Chicago Cubs
+PPDAR-TT,Popular Demand Autograph Relic,Trea Turner,no,yes,yes,,Philadelphia Phillies
+PPDAR-VG,Popular Demand Autograph Relic,Vladimir Guerrero,no,yes,yes,,Angels
+PPDAR-WL,Popular Demand Autograph Relic,Wyatt Langford,no,yes,yes,,Texas Rangers
+PPAR-AA,Pristine Pieces Autograph Relic,Adael Amador,yes,yes,yes,,Colorado Rockies
+PPAR-AB,Pristine Pieces Autograph Relic,Alex Bregman,no,yes,yes,,Houston Astros
+PPAR-AP,Pristine Pieces Autograph Relic,Andy Pettitte,no,yes,yes,,New York Yankees
+PPAR-AR,Pristine Pieces Autograph Relic,Austin Riley,no,yes,yes,,Atlanta Braves
+PPAR-AV,Pristine Pieces Autograph Relic,Anthony Volpe,no,yes,yes,,New York Yankees
+PPAR-AW,Pristine Pieces Autograph Relic,Austin Wells,no,yes,yes,,New York Yankees
+PPAR-BB,Pristine Pieces Autograph Relic,Byron Buxton,no,yes,yes,,Minnesota Twins
+PPAR-BC,Pristine Pieces Autograph Relic,Bartolo Colon,no,yes,yes,,New York Mets
+PPAR-BN,Pristine Pieces Autograph Relic,Brandon Nimmo,no,yes,yes,,New York Mets
+PPAR-BR,Pristine Pieces Autograph Relic,Ben Rice,yes,yes,yes,,New York Yankees
+PPAR-BRE,Pristine Pieces Autograph Relic,Bryan Reynolds,no,yes,yes,,Pittsburgh Pirates
+PPAR-BRO,Pristine Pieces Autograph Relic,Brent Rooker,no,yes,yes,,Athletics
+PPAR-CA,Pristine Pieces Autograph Relic,CJ Abrams,no,yes,yes,,Washington Nationals
+PPAR-CB,Pristine Pieces Autograph Relic,Corbin Burnes,no,yes,yes,,Baltimore Orioles
+PPAR-CC,Pristine Pieces Autograph Relic,Colton Cowser,no,yes,yes,,Baltimore Orioles
+PPAR-CCA,Pristine Pieces Autograph Relic,Corbin Carroll,no,yes,yes,,Arizona Diamondbacks
+PPAR-CM,Pristine Pieces Autograph Relic,Cedric Mullins,no,yes,yes,,Baltimore Orioles
+PPAR-CP,Pristine Pieces Autograph Relic,Cade Povich,yes,yes,yes,,Baltimore Orioles
+PPAR-CR,Pristine Pieces Autograph Relic,Ceddanne Rafaela,no,yes,yes,,Boston Red Sox
+PPAR-DJ,Pristine Pieces Autograph Relic,David Justice,no,yes,yes,,Atlanta Braves
+PPAR-DS,Pristine Pieces Autograph Relic,Dansby Swanson,no,yes,yes,,Chicago Cubs
+PPAR-DW,Pristine Pieces Autograph Relic,Dontrelle Willis,no,yes,yes,,Florida Marlins
+PPAR-FL,Pristine Pieces Autograph Relic,Francisco Lindor,no,yes,yes,,New York Mets
+PPAR-GS,Pristine Pieces Autograph Relic,Gary Sheffield,no,yes,yes,,Atlanta Braves
+PPAR-IH,Pristine Pieces Autograph Relic,Ian Happ,no,yes,yes,,Chicago Cubs
+PPAR-JC,Pristine Pieces Autograph Relic,Jackson Chourio,no,yes,yes,,Milwaukee Brewers
+PPAR-JCA,Pristine Pieces Autograph Relic,Junior Caminero,no,yes,yes,,Tampa Bay Rays
+PPAR-JCH,Pristine Pieces Autograph Relic,Jazz Chisholm Jr.,no,yes,yes,,New York Yankees
+PPAR-JJ,Pristine Pieces Autograph Relic,Josh Jung,no,yes,yes,,Texas Rangers
+PPAR-JR,Pristine Pieces Autograph Relic,J.T. Realmuto,no,yes,yes,,Philadelphia Phillies
+PPAR-JRO,Pristine Pieces Autograph Relic,Julio Rodríguez,no,yes,yes,,Seattle Mariners
+PPAR-JS,Pristine Pieces Autograph Relic,John Smoltz,no,yes,yes,,Atlanta Braves
+PPAR-JV,Pristine Pieces Autograph Relic,Joey Votto,no,yes,yes,,Cincinnati Reds
+PPAR-JW,Pristine Pieces Autograph Relic,Jordan Westburg,no,yes,yes,,Baltimore Orioles
+PPAR-LB,Pristine Pieces Autograph Relic,Lawrence Butler,no,yes,yes,,Athletics
+PPAR-LG,Pristine Pieces Autograph Relic,Luis Gil,no,yes,yes,,New York Yankees
+PPAR-LW,Pristine Pieces Autograph Relic,Larry Walker,no,yes,yes,,Colorado Rockies
+PPAR-MH,Pristine Pieces Autograph Relic,Michael Harris II,no,yes,yes,,Atlanta Braves
+PPAR-MMA,Pristine Pieces Autograph Relic,Manny Machado,no,yes,yes,,San Diego Padres
+PPAR-MO,Pristine Pieces Autograph Relic,Matt Olson,no,yes,yes,,Atlanta Braves
+PPAR-MY,Pristine Pieces Autograph Relic,Masataka Yoshida,no,yes,yes,,Boston Red Sox
+PPAR-NA,Pristine Pieces Autograph Relic,Nolan Arenado,no,yes,yes,,St. Louis Cardinals
+PPAR-NM,Pristine Pieces Autograph Relic,Noelvi Marte,no,yes,yes,,Cincinnati Reds
+PPAR-PC,Pristine Pieces Autograph Relic,Pete Crow-Armstrong,no,yes,yes,,Chicago Cubs
+PPAR-PF,Pristine Pieces Autograph Relic,Prince Fielder,no,yes,yes,,Detroit Tigers
+PPAR-PG,Pristine Pieces Autograph Relic,Paul Goldschmidt,no,yes,yes,,St. Louis Cardinals
+PPAR-RC,Pristine Pieces Autograph Relic,Rod Carew,no,yes,yes,,California Angels
+PPAR-RL,Pristine Pieces Autograph Relic,Royce Lewis,no,yes,yes,,Minnesota Twins
+PPAR-SF,Pristine Pieces Autograph Relic,Sal Frelick,no,yes,yes,,Milwaukee Brewers
+PPAR-SK,Pristine Pieces Autograph Relic,Steven Kwan,no,yes,yes,,Cleveland Guardians
+PPAR-SR,Pristine Pieces Autograph Relic,Scott Rolen,no,yes,yes,,Cincinnati Reds
+PPAR-SS,Pristine Pieces Autograph Relic,Spencer Steer,no,yes,yes,,Cincinnati Reds
+PPAR-TH,Pristine Pieces Autograph Relic,Torii Hunter,no,yes,yes,,Minnesota Twins
+PPAR-TS,Pristine Pieces Autograph Relic,Tarik Skubal,no,yes,yes,,Detroit Tigers
+PPAR-TSS,Pristine Pieces Autograph Relic,Ted Simmons,no,yes,yes,,St. Louis Cardinals
+PPAR-WC,Pristine Pieces Autograph Relic,Will Clark,no,yes,yes,,San Francisco Giants
+PPAR-WS,Pristine Pieces Autograph Relic,Will Smith,no,yes,yes,,Los Angeles Dodgers
+PPAR-ZG,Pristine Pieces Autograph Relic,Zack Gelof,no,yes,yes,,Athletics
+ASGPP-AB,All Star Game Pristine Pieces Autograph Relic,Alec Bohm,no,yes,yes,,Philadelphia Phillies
+ASGPP-AJ,All Star Game Pristine Pieces Autograph Relic,Aaron Judge,no,yes,yes,,New York Yankees
+ASGPP-BH,All Star Game Pristine Pieces Autograph Relic,Bryce Harper,no,yes,yes,,Philadelphia Phillies
+ASGPP-BR,All Star Game Pristine Pieces Autograph Relic,Bryan Reynolds,no,yes,yes,,Pittsburgh Pirates
+ASGPP-CA,All Star Game Pristine Pieces Autograph Relic,CJ Abrams,no,yes,yes,,Washington Nationals
+ASGPP-CB,All Star Game Pristine Pieces Autograph Relic,Corbin Burnes,no,yes,yes,,Baltimore Orioles
+ASGPP-CSE,All Star Game Pristine Pieces Autograph Relic,Corey Seager,no,yes,yes,,Texas Rangers
+ASGPP-CY,All Star Game Pristine Pieces Autograph Relic,Christian Yelich,no,yes,yes,,Milwaukee Brewers
+ASGPP-GC,All Star Game Pristine Pieces Autograph Relic,Garrett Crochet,no,yes,yes,,Chicago White Sox
+ASGPP-GH,All Star Game Pristine Pieces Autograph Relic,Gunnar Henderson,no,yes,yes,,Baltimore Orioles
+ASGPP-JD,All Star Game Pristine Pieces Autograph Relic,Jarren Duran,no,yes,yes,,Boston Red Sox
+ASGPP-JM,All Star Game Pristine Pieces Autograph Relic,Jackson Merrill,no,yes,yes,,San Diego Padres
+ASGPP-JS,All Star Game Pristine Pieces Autograph Relic,Juan Soto,no,yes,yes,,New York Yankees
+ASGPP-LA,All Star Game Pristine Pieces Autograph Relic,Luis Arraez,no,yes,yes,,San Diego Padres
+ASGPP-MF,All Star Game Pristine Pieces Autograph Relic,Max Fried,no,yes,yes,,Atlanta Braves
+ASGPP-MM,All Star Game Pristine Pieces Autograph Relic,Mason Miller,no,yes,yes,,Athletics
+ASGPP-MO,All Star Game Pristine Pieces Autograph Relic,Marcell Ozuna,no,yes,yes,,Atlanta Braves
+ASGPP-MSE,All Star Game Pristine Pieces Autograph Relic,Marcus Semien,no,yes,yes,,Texas Rangers
+ASGPP-PA,All Star Game Pristine Pieces Autograph Relic,Pete Alonso,no,yes,yes,,New York Mets
+ASGPP-PS,All Star Game Pristine Pieces Autograph Relic,Paul Skenes,no,yes,yes,,Pittsburgh Pirates
+ASGPP-RG,All Star Game Pristine Pieces Autograph Relic,Riley Greene,no,yes,yes,,Detroit Tigers
+ASGPP-SI,All Star Game Pristine Pieces Autograph Relic,Shota Imanaga,no,yes,yes,,Chicago Cubs
+ASGPP-SK,All Star Game Pristine Pieces Autograph Relic,Steven Kwan,no,yes,yes,,Cleveland Guardians
+ASGPP-TS,All Star Game Pristine Pieces Autograph Relic,Tarik Skubal,no,yes,yes,,Detroit Tigers
+ASGPP-VG,All Star Game Pristine Pieces Autograph Relic,Vladimir Guerrero Jr.,no,yes,yes,,Toronto Blue Jays
+ASGPP-WC,All Star Game Pristine Pieces Autograph Relic,William Contreras,no,yes,yes,,Milwaukee Brewers
+ASGPP-YA,All Star Game Pristine Pieces Autograph Relic,Yordan Alvarez,no,yes,yes,,Houston Astros
+RJAR-BL,Rookie Jumbo Autograph Relics,Brooks Lee,yes,yes,yes,,Minnesota Twins
+RJAR-BR,Rookie Jumbo Autograph Relics,Ben Rice,yes,yes,yes,,New York Yankees
+RJAR-CMA,Rookie Jumbo Autograph Relics,Coby Mayo,yes,yes,yes,,Baltimore Orioles
+RJAR-CN,Rookie Jumbo Autograph Relics,Connor Norby,yes,yes,yes,,Miami Marlins
+RJAR-DC,Rookie Jumbo Autograph Relics,Dylan Crews,yes,yes,yes,,Washington Nationals
+RJAR-DT,Rookie Jumbo Autograph Relics,Drew Thorpe,yes,yes,yes,,Chicago White Sox
+RJAR-GM,Rookie Jumbo Autograph Relics,Grant McCray,yes,yes,yes,,San Francisco Giants
+RJAR-JJ,Rookie Jumbo Autograph Relics,Jackson Jobe,yes,yes,yes,,Detroit Tigers
+RJAR-JJU,Rookie Jumbo Autograph Relics,Jace Jung,yes,yes,yes,,Detroit Tigers
+RJAR-JW,Rookie Jumbo Autograph Relics,Jacob Wilson,yes,yes,yes,,Athletics
+RJAR-JWO,Rookie Jumbo Autograph Relics,James Wood,yes,yes,yes,,Washington Nationals
+RJAR-KA,Rookie Jumbo Autograph Relics,Kevin Alcántara,yes,yes,yes,,Chicago Cubs
+RJAR-KR,Rookie Jumbo Autograph Relics,Kumar Rocker,yes,yes,yes,,Texas Rangers
+RJAR-LA,Rookie Jumbo Autograph Relics,Luisangel Acuña,yes,yes,yes,,New York Mets
+RJAR-NA,Rookie Jumbo Autograph Relics,Nacho Alvarez Jr.,yes,yes,yes,,Atlanta Braves
+RJAR-RH,Rookie Jumbo Autograph Relics,Rece Hinds,yes,yes,yes,,Cincinnati Reds
+RJAR-RL,Rookie Jumbo Autograph Relics,Rhett Lowder,yes,yes,yes,,Cincinnati Reds
+RJAR-RR,Rookie Jumbo Autograph Relics,River Ryan,yes,yes,yes,,Los Angeles Dodgers
+RJAR-SS,Rookie Jumbo Autograph Relics,Spencer Schwellenbach,yes,yes,yes,,Atlanta Braves
