@@ -289,39 +289,49 @@ form.filters button:hover { background: #4361b8; }
 
 .box-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.1rem;
 }
 
 .box-card {
     background: var(--surface);
     border: 1px solid var(--border);
+    border-top: 3px solid var(--primary);
     border-radius: var(--radius);
-    padding: 1rem 1.1rem;
+    padding: 1.1rem 1.2rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.box-card:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    transform: translateY(-1px);
 }
 
 .box-card-header {
     display: flex;
-    align-items: baseline;
+    align-items: center;
     justify-content: space-between;
-    margin-bottom: 0.2rem;
+    margin-bottom: 0.35rem;
 }
 
 .box-name {
     font-weight: 700;
-    font-size: 1rem;
-}
-
-.box-msrp {
-    color: var(--text-muted);
-    font-size: 0.85rem;
+    font-size: 1.05rem;
 }
 
 .box-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
     color: var(--text-muted);
     font-size: 0.8rem;
-    margin-bottom: 0.7rem;
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.7rem;
+    border-bottom: 1px dashed var(--border);
 }
+
+.box-meta-total { color: var(--text-muted); }
 
 .box-hits {
     list-style: none;
@@ -331,18 +341,25 @@ form.filters button:hover { background: #4361b8; }
 
 .box-hits li {
     display: flex;
+    align-items: center;
     justify-content: space-between;
     gap: 0.6rem;
-    padding: 0.35rem 0;
-    border-top: 1px solid var(--border);
+    padding: 0.4rem 0.1rem 0.4rem 0.6rem;
+    border-left: 3px solid var(--chip-border);
+    margin-bottom: 0.3rem;
+    border-radius: 4px;
+    background: var(--chip-soft);
     font-size: 0.88rem;
 }
 
-.box-hits li:first-child { border-top: none; }
+.box-hits li.hit-auto { border-left-color: var(--accent); }
+.box-hits li.hit-relic { border-left-color: var(--relic); }
+.box-hits li.hit-parallel { border-left-color: var(--teal); }
+.box-hits li.hit-insert { border-left-color: var(--orange); }
 
 .hit-rate {
     color: var(--primary);
-    font-weight: 600;
+    font-weight: 700;
     white-space: nowrap;
 }
 
