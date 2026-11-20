@@ -1,0 +1,718 @@
+card_number,subset,players,is_rookie,is_autograph,is_relic,notes,team
+1,Base Cards,Trae Young,no,no,no,,Washington Wizards
+2,Base Cards,Kristaps Porzingis,no,no,no,,Atlanta Hawks
+3,Base Cards,Jalen Johnson,no,no,no,,Atlanta Hawks
+4,Base Cards,Jayson Tatum,no,no,no,,Boston Celtics
+5,Base Cards,Jaylen Brown,no,no,no,,Boston Celtics
+6,Base Cards,Derrick White,no,no,no,,Boston Celtics
+7,Base Cards,Cam Thomas,no,no,no,,Brooklyn Nets
+8,Base Cards,Michael Porter Jr.,no,no,no,,Brooklyn Nets
+9,Base Cards,Nic Claxton,no,no,no,,Brooklyn Nets
+10,Base Cards,LaMelo Ball,no,no,no,,Charlotte Hornets
+11,Base Cards,Brandon Miller,no,no,no,,Charlotte Hornets
+12,Base Cards,Miles Bridges,no,no,no,,Charlotte Hornets
+13,Base Cards,Josh Giddey,no,no,no,,Chicago Bulls
+14,Base Cards,Coby White,no,no,no,,Chicago Bulls
+15,Base Cards,Matas Buzelis,no,no,no,,Chicago Bulls
+16,Base Cards,Donovan Mitchell,no,no,no,,Cleveland Cavaliers
+17,Base Cards,Darius Garland,no,no,no,,Cleveland Cavaliers
+18,Base Cards,Evan Mobley,no,no,no,,Cleveland Cavaliers
+19,Base Cards,Anthony Davis,no,no,no,,Dallas Mavericks
+20,Base Cards,Kyrie Irving,no,no,no,,Dallas Mavericks
+21,Base Cards,Klay Thompson,no,no,no,,Dallas Mavericks
+22,Base Cards,Nikola Jokić,no,no,no,,Denver Nuggets
+23,Base Cards,Jamal Murray,no,no,no,,Denver Nuggets
+24,Base Cards,Aaron Gordon,no,no,no,,Denver Nuggets
+25,Base Cards,Cade Cunningham,no,no,no,,Detroit Pistons
+26,Base Cards,Jaden Ivey,no,no,no,,Detroit Pistons
+27,Base Cards,Jalen Duren,no,no,no,,Detroit Pistons
+28,Base Cards,Stephen Curry,no,no,no,,Golden State Warriors
+29,Base Cards,Draymond Green,no,no,no,,Golden State Warriors
+30,Base Cards,Jonathan Kuminga,no,no,no,,Golden State Warriors
+31,Base Cards,Kevin Durant,no,no,no,,Houston Rockets
+32,Base Cards,Alperen Sengun,no,no,no,,Houston Rockets
+33,Base Cards,Amen Thompson,no,no,no,,Houston Rockets
+34,Base Cards,Tyrese Haliburton,no,no,no,,Indiana Pacers
+35,Base Cards,Pascal Siakam,no,no,no,,Indiana Pacers
+36,Base Cards,Bennedict Mathurin,no,no,no,,Indiana Pacers
+37,Base Cards,Kawhi Leonard,no,no,no,,Los Angeles Clippers
+38,Base Cards,James Harden,no,no,no,,Los Angeles Clippers
+39,Base Cards,Bradley Beal,no,no,no,,Los Angeles Clippers
+40,Base Cards,LeBron James,no,no,no,,Los Angeles Lakers
+41,Base Cards,Austin Reaves,no,no,no,,Los Angeles Lakers
+42,Base Cards,Luka Dončić,no,no,no,,Los Angeles Lakers
+43,Base Cards,Ja Morant,no,no,no,,Memphis Grizzlies
+44,Base Cards,Jaren Jackson Jr.,no,no,no,,Memphis Grizzlies
+45,Base Cards,Zach Edey,no,no,no,,Memphis Grizzlies
+46,Base Cards,Bam Adebayo,no,no,no,,Miami Heat
+47,Base Cards,Tyler Herro,no,no,no,,Miami Heat
+48,Base Cards,Andrew Wiggins,no,no,no,,Miami Heat
+49,Base Cards,Giannis Antetokounmpo,no,no,no,,Milwaukee Bucks
+50,Base Cards,Kyle Kuzma,no,no,no,,Milwaukee Bucks
+51,Base Cards,Myles Turner,no,no,no,,Milwaukee Bucks
+52,Base Cards,Anthony Edwards,no,no,no,,Minnesota Timberwolves
+53,Base Cards,Rudy Gobert,no,no,no,,Minnesota Timberwolves
+54,Base Cards,Rob Dillingham,no,no,no,,Minnesota Timberwolves
+55,Base Cards,Jordan Poole,no,no,no,,New Orleans Pelicans
+56,Base Cards,Dejounte Murray,no,no,no,,New Orleans Pelicans
+57,Base Cards,Trey Murphy III,no,no,no,,New Orleans Pelicans
+58,Base Cards,Jalen Brunson,no,no,no,,New York Knicks
+59,Base Cards,Mikal Bridges,no,no,no,,New York Knicks
+60,Base Cards,OG Anunoby,no,no,no,,New York Knicks
+61,Base Cards,Shai Gilgeous-Alexander,no,no,no,,Oklahoma City Thunder
+62,Base Cards,Chet Holmgren,no,no,no,,Oklahoma City Thunder
+63,Base Cards,Jalen Williams,no,no,no,,Oklahoma City Thunder
+64,Base Cards,Paolo Banchero,no,no,no,,Orlando Magic
+65,Base Cards,Franz Wagner,no,no,no,,Orlando Magic
+66,Base Cards,Jalen Suggs,no,no,no,,Orlando Magic
+67,Base Cards,Joel Embiid,no,no,no,,Philadelphia 76ers
+68,Base Cards,Tyrese Maxey,no,no,no,,Philadelphia 76ers
+69,Base Cards,Paul George,no,no,no,,Philadelphia 76ers
+70,Base Cards,Devin Booker,no,no,no,,Phoenix Suns
+71,Base Cards,Grayson Allen,no,no,no,,Phoenix Suns
+72,Base Cards,Jalen Green,no,no,no,,Phoenix Suns
+73,Base Cards,Scoot Henderson,no,no,no,,Portland Trail Blazers
+74,Base Cards,Shaedon Sharpe,no,no,no,,Portland Trail Blazers
+75,Base Cards,Damian Lillard,no,no,no,,Portland Trail Blazers
+76,Base Cards,Domantas Sabonis,no,no,no,,Sacramento Kings
+77,Base Cards,Keegan Murray,no,no,no,,Sacramento Kings
+78,Base Cards,Malik Monk,no,no,no,,Sacramento Kings
+79,Base Cards,Victor Wembanyama,no,no,no,,San Antonio Spurs
+80,Base Cards,De'Aaron Fox,no,no,no,,San Antonio Spurs
+81,Base Cards,Stephon Castle,no,no,no,,San Antonio Spurs
+82,Base Cards,Scottie Barnes,no,no,no,,Toronto Raptors
+83,Base Cards,RJ Barrett,no,no,no,,Toronto Raptors
+84,Base Cards,Immanuel Quickley,no,no,no,,Toronto Raptors
+85,Base Cards,Lauri Markkanen,no,no,no,,Utah Jazz
+86,Base Cards,Walker Kessler,no,no,no,,Utah Jazz
+87,Base Cards,Isaiah Collier,no,no,no,,Utah Jazz
+88,Base Cards,Alex Sarr,no,no,no,,Washington Wizards
+89,Base Cards,Bilal Coulibaly,no,no,no,,Washington Wizards
+90,Base Cards,Bub Carrington,no,no,no,,Washington Wizards
+91,Base Cards,Shaquille O'Neal,no,no,no,,Los Angeles Lakers
+92,Base Cards,Magic Johnson,no,no,no,,Los Angeles Lakers
+93,Base Cards,Larry Bird,no,no,no,,Boston Celtics
+94,Base Cards,Kareem Abdul-Jabbar,no,no,no,,Los Angeles Lakers
+95,Base Cards,Bill Russell,no,no,no,,Boston Celtics
+96,Base Cards,Wilt Chamberlain,no,no,no,,Los Angeles Lakers
+97,Base Cards,Hakeem Olajuwon,no,no,no,,Houston Rockets
+98,Base Cards,Kevin Garnett,no,no,no,,Boston Celtics
+99,Base Cards,Allen Iverson,no,no,no,,Philadelphia 76ers
+100,Base Cards,Steve Nash,no,no,no,,Phoenix Suns
+101,Base Cards,Dirk Nowitzki,no,no,no,,Dallas Mavericks
+102,Base Cards,Dwyane Wade,no,no,no,,Miami Heat
+103,Base Cards,Paul Pierce,no,no,no,,Boston Celtics
+104,Base Cards,Tracy McGrady,no,no,no,,Toronto Raptors
+105,Base Cards,Manu Ginobili,no,no,no,,San Antonio Spurs
+106,Base Cards,Tony Parker,no,no,no,,San Antonio Spurs
+107,Base Cards,David Robinson,no,no,no,,San Antonio Spurs
+108,Base Cards,Karl Malone,no,no,no,,Utah Jazz
+109,Base Cards,Richard Jefferson,no,no,no,,Cleveland Cavaliers
+110,Base Cards,Vince Carter,no,no,no,,Toronto Raptors
+111,Base Cards,Cooper Flagg,yes,no,no,,Dallas Mavericks
+112,Base Cards,Kon Knueppel,yes,no,no,,Charlotte Hornets
+113,Base Cards,VJ Edgecombe,yes,no,no,,Philadelphia 76ers
+114,Base Cards,Jeremiah Fears,yes,no,no,,New Orleans Pelicans
+115,Base Cards,Derik Queen,yes,no,no,,New Orleans Pelicans
+116,Base Cards,Cedric Coward,yes,no,no,,Memphis Grizzlies
+117,Base Cards,Dylan Harper,yes,no,no,,San Antonio Spurs
+118,Base Cards,Tre Johnson III,yes,no,no,,Washington Wizards
+119,Base Cards,Maxime Raynaud,yes,no,no,,Sacramento Kings
+120,Base Cards,Ace Bailey,yes,no,no,,Utah Jazz
+121,Base Cards,Egor Dëmin,yes,no,no,,Brooklyn Nets
+122,Base Cards,Ryan Kalkbrenner,yes,no,no,,Charlotte Hornets
+123,Base Cards,Will Richard,yes,no,no,,Golden State Warriors
+124,Base Cards,Ryan Nembhard,yes,no,no,,Dallas Mavericks
+125,Base Cards,Danny Wolf,yes,no,no,,Brooklyn Nets
+126,Base Cards,Collin Murray-Boyles,yes,no,no,,Toronto Raptors
+127,Base Cards,Sion James,yes,no,no,,Charlotte Hornets
+128,Base Cards,Walter Clayton Jr.,yes,no,no,,Utah Jazz
+129,Base Cards,Kobe Sanders,yes,no,no,,Los Angeles Clippers
+130,Base Cards,Drake Powell,yes,no,no,,Brooklyn Nets
+131,Base Cards,Kasparas Jakučionis,yes,no,no,,Miami Heat
+132,Base Cards,Asa Newell,yes,no,no,,Atlanta Hawks
+133,Base Cards,Nique Clifford,yes,no,no,,Sacramento Kings
+134,Base Cards,Ben Saraf,yes,no,no,,Brooklyn Nets
+135,Base Cards,Tyrese Proctor,yes,no,no,,Cleveland Cavaliers
+136,Base Cards,Jase Richardson,yes,no,no,,Orlando Magic
+137,Base Cards,Liam McNeeley,yes,no,no,,Charlotte Hornets
+138,Base Cards,Micah Peavy,yes,no,no,,New Orleans Pelicans
+139,Base Cards,Hugo González,yes,no,no,,Boston Celtics
+140,Base Cards,Will Riley,yes,no,no,,Washington Wizards
+141,Base Cards,Noah Penda,yes,no,no,,Orlando Magic
+142,Base Cards,Javon Small,yes,no,no,,Memphis Grizzlies
+143,Base Cards,Chaz Lanier,yes,no,no,,Detroit Pistons
+144,Base Cards,Rasheer Fleming,yes,no,no,,Phoenix Suns
+145,Base Cards,Jamir Watkins,yes,no,no,,Washington Wizards
+146,Base Cards,Kam Jones,yes,no,no,,Indiana Pacers
+147,Base Cards,Yang Hansen,yes,no,no,,Portland Trail Blazers
+148,Base Cards,Nolan Traore,yes,no,no,,Brooklyn Nets
+149,Base Cards,Yanic Konan-Niederhäuser,yes,no,no,,Los Angeles Clippers
+150,Base Cards,Carter Bryant,yes,no,no,,San Antonio Spurs
+CC-1,Clean Court,Cooper Flagg,yes,no,no,,Dallas Mavericks
+CC-2,Clean Court,Kon Knueppel,yes,no,no,,Charlotte Hornets
+CC-3,Clean Court,VJ Edgecombe,yes,no,no,,Philadelphia 76ers
+CC-4,Clean Court,Dylan Harper,yes,no,no,,San Antonio Spurs
+CC-5,Clean Court,Jeremiah Fears,yes,no,no,,New Orleans Pelicans
+CC-6,Clean Court,Tre Johnson III,yes,no,no,,Washington Wizards
+CC-7,Clean Court,Ace Bailey,yes,no,no,,Utah Jazz
+CC-8,Clean Court,LeBron James,no,no,no,,Los Angeles Lakers
+CC-9,Clean Court,Luka Dončić,no,no,no,,Los Angeles Lakers
+CC-10,Clean Court,Stephen Curry,no,no,no,,Golden State Warriors
+CC-11,Clean Court,Shai Gilgeous-Alexander,no,no,no,,Oklahoma City Thunder
+CC-12,Clean Court,Cade Cunningham,no,no,no,,Detroit Pistons
+CC-13,Clean Court,Victor Wembanyama,no,no,no,,San Antonio Spurs
+CC-14,Clean Court,Jalen Brunson,no,no,no,,New York Knicks
+CC-15,Clean Court,Giannis Antetokounmpo,no,no,no,,Milwaukee Bucks
+CC-16,Clean Court,Magic Johnson,no,no,no,,Los Angeles Lakers
+CC-17,Clean Court,Larry Bird,no,no,no,,Boston Celtics
+CC-18,Clean Court,Dirk Nowitzki,no,no,no,,Dallas Mavericks
+CC-19,Clean Court,Manu Ginobili,no,no,no,,San Antonio Spurs
+CC-20,Clean Court,Steve Nash,no,no,no,,Phoenix Suns
+BOX-1,Fresh Out of the Box,Cooper Flagg,yes,no,no,,Dallas Mavericks
+BOX-2,Fresh Out of the Box,Kon Knueppel,yes,no,no,,Charlotte Hornets
+BOX-3,Fresh Out of the Box,Dylan Harper,yes,no,no,,San Antonio Spurs
+BOX-4,Fresh Out of the Box,VJ Edgecombe,yes,no,no,,Philadelphia 76ers
+BOX-5,Fresh Out of the Box,Jeremiah Fears,yes,no,no,,New Orleans Pelicans
+BOX-6,Fresh Out of the Box,Tre Johnson III,yes,no,no,,Washington Wizards
+BOX-7,Fresh Out of the Box,Derik Queen,yes,no,no,,New Orleans Pelicans
+BOX-8,Fresh Out of the Box,Cedric Coward,yes,no,no,,Memphis Grizzlies
+BOX-9,Fresh Out of the Box,Maxime Raynaud,yes,no,no,,Sacramento Kings
+BOX-10,Fresh Out of the Box,Will Richard,yes,no,no,,Golden State Warriors
+BOX-11,Fresh Out of the Box,Egor Dëmin,yes,no,no,,Brooklyn Nets
+BOX-12,Fresh Out of the Box,Ryan Kalkbrenner,yes,no,no,,Charlotte Hornets
+BOX-13,Fresh Out of the Box,Danny Wolf,yes,no,no,,Brooklyn Nets
+BOX-14,Fresh Out of the Box,Collin Murray-Boyles,yes,no,no,,Toronto Raptors
+BOX-15,Fresh Out of the Box,Nique Clifford,yes,no,no,,Sacramento Kings
+GM-1,Grandmaster,Luka Dončić,no,no,no,,Los Angeles Lakers
+GM-2,Grandmaster,Stephen Curry,no,no,no,,Golden State Warriors
+GM-3,Grandmaster,LeBron James,no,no,no,,Los Angeles Lakers
+GM-4,Grandmaster,Jayson Tatum,no,no,no,,Boston Celtics
+GM-5,Grandmaster,Jalen Brunson,no,no,no,,New York Knicks
+GM-6,Grandmaster,Victor Wembanyama,no,no,no,,San Antonio Spurs
+GM-7,Grandmaster,Nikola Jokić,no,no,no,,Denver Nuggets
+GM-8,Grandmaster,Giannis Antetokounmpo,no,no,no,,Milwaukee Bucks
+GM-9,Grandmaster,Shai Gilgeous-Alexander,no,no,no,,Oklahoma City Thunder
+GM-10,Grandmaster,Anthony Edwards,no,no,no,,Minnesota Timberwolves
+GM-11,Grandmaster,Cooper Flagg,yes,no,no,,Dallas Mavericks
+GM-12,Grandmaster,Dylan Harper,yes,no,no,,San Antonio Spurs
+GM-13,Grandmaster,VJ Edgecombe,yes,no,no,,Philadelphia 76ers
+GM-14,Grandmaster,Kon Knueppel,yes,no,no,,Charlotte Hornets
+GM-15,Grandmaster,Ace Bailey,yes,no,no,,Utah Jazz
+IF-1,Impact Frame,Cooper Flagg,yes,no,no,,Dallas Mavericks
+IF-2,Impact Frame,Kon Knueppel,yes,no,no,,Charlotte Hornets
+IF-3,Impact Frame,Dylan Harper,yes,no,no,,San Antonio Spurs
+IF-4,Impact Frame,Jeremiah Fears,yes,no,no,,New Orleans Pelicans
+IF-5,Impact Frame,VJ Edgecombe,yes,no,no,,Philadelphia 76ers
+IF-6,Impact Frame,Tre Johnson III,yes,no,no,,Washington Wizards
+IF-7,Impact Frame,LeBron James,no,no,no,,Los Angeles Lakers
+IF-8,Impact Frame,Luka Dončić,no,no,no,,Los Angeles Lakers
+IF-9,Impact Frame,Nikola Jokić,no,no,no,,Denver Nuggets
+IF-10,Impact Frame,Stephen Curry,no,no,no,,Golden State Warriors
+IF-11,Impact Frame,Jayson Tatum,no,no,no,,Boston Celtics
+IF-12,Impact Frame,Giannis Antetokounmpo,no,no,no,,Milwaukee Bucks
+IF-13,Impact Frame,Anthony Edwards,no,no,no,,Minnesota Timberwolves
+IF-14,Impact Frame,Victor Wembanyama,no,no,no,,San Antonio Spurs
+IF-15,Impact Frame,LaMelo Ball,no,no,no,,Charlotte Hornets
+IF-16,Impact Frame,Shai Gilgeous-Alexander,no,no,no,,Oklahoma City Thunder
+IF-17,Impact Frame,Kevin Durant,no,no,no,,Houston Rockets
+IF-18,Impact Frame,Cade Cunningham,no,no,no,,Detroit Pistons
+IF-19,Impact Frame,Jalen Brunson,no,no,no,,New York Knicks
+IF-20,Impact Frame,Donovan Mitchell,no,no,no,,Cleveland Cavaliers
+IF-21,Impact Frame,Devin Booker,no,no,no,,Phoenix Suns
+IF-22,Impact Frame,Tyrese Maxey,no,no,no,,Philadelphia 76ers
+IF-23,Impact Frame,Karl-Anthony Towns,no,no,no,,New York Knicks
+IF-24,Impact Frame,Lauri Markkanen,no,no,no,,Utah Jazz
+IF-25,Impact Frame,Paolo Banchero,no,no,no,,Orlando Magic
+MX-1,Mixtape,Cooper Flagg,yes,no,no,,Dallas Mavericks
+MX-2,Mixtape,Dylan Harper,yes,no,no,,San Antonio Spurs
+MX-3,Mixtape,Ace Bailey,yes,no,no,,Utah Jazz
+MX-4,Mixtape,VJ Edgecombe,yes,no,no,,Philadelphia 76ers
+MX-5,Mixtape,Nolan Traore,yes,no,no,,Brooklyn Nets
+MX-6,Mixtape,Egor Dëmin,yes,no,no,,Brooklyn Nets
+MX-7,Mixtape,Tre Johnson III,yes,no,no,,Washington Wizards
+MX-8,Mixtape,Kon Knueppel,yes,no,no,,Charlotte Hornets
+MX-9,Mixtape,Kasparas Jakučionis,yes,no,no,,Miami Heat
+MX-10,Mixtape,Collin Murray-Boyles,yes,no,no,,Toronto Raptors
+MX-11,Mixtape,Liam McNeeley,yes,no,no,,Charlotte Hornets
+MX-12,Mixtape,Asa Newell,yes,no,no,,Atlanta Hawks
+MX-13,Mixtape,Drake Powell,yes,no,no,,Brooklyn Nets
+MX-14,Mixtape,Derik Queen,yes,no,no,,New Orleans Pelicans
+MX-15,Mixtape,Jeremiah Fears,yes,no,no,,New Orleans Pelicans
+MX-16,Mixtape,Stephen Curry,no,no,no,,Golden State Warriors
+MX-17,Mixtape,Luka Dončić,no,no,no,,Los Angeles Lakers
+MX-18,Mixtape,Shai Gilgeous-Alexander,no,no,no,,Oklahoma City Thunder
+MX-19,Mixtape,Trae Young,no,no,no,,Washington Wizards
+MX-20,Mixtape,Kyrie Irving,no,no,no,,Dallas Mavericks
+MX-21,Mixtape,Ja Morant,no,no,no,,Memphis Grizzlies
+MX-22,Mixtape,Anthony Edwards,no,no,no,,Minnesota Timberwolves
+MX-23,Mixtape,LeBron James,no,no,no,,Los Angeles Lakers
+MX-24,Mixtape,Stephon Castle,no,no,no,,San Antonio Spurs
+MX-25,Mixtape,Victor Wembanyama,no,no,no,,San Antonio Spurs
+MX-26,Mixtape,Kevin Durant,no,no,no,,Houston Rockets
+MX-27,Mixtape,Jalen Brunson,no,no,no,,New York Knicks
+MX-28,Mixtape,Amen Thompson,no,no,no,,Houston Rockets
+MX-29,Mixtape,Cade Cunningham,no,no,no,,Detroit Pistons
+MX-30,Mixtape,Allen Iverson,no,no,no,,Philadelphia 76ers
+MX-31,Mixtape,Isiah Thomas,no,no,no,,Detroit Pistons
+MX-32,Mixtape,Jason Williams,no,no,no,,Sacramento Kings
+MX-33,Mixtape,Steve Nash,no,no,no,,Phoenix Suns
+MX-34,Mixtape,Tony Parker,no,no,no,,San Antonio Spurs
+MX-35,Mixtape,Tracy McGrady,no,no,no,,Toronto Raptors
+MG-1,Monogram,Victor Wembanyama,no,no,no,,San Antonio Spurs
+MG-2,Monogram,LeBron James,no,no,no,,Los Angeles Lakers
+MG-3,Monogram,Stephen Curry,no,no,no,,Golden State Warriors
+MG-4,Monogram,Luka Dončić,no,no,no,,Los Angeles Lakers
+MG-5,Monogram,Anthony Edwards,no,no,no,,Minnesota Timberwolves
+MG-6,Monogram,Shai Gilgeous-Alexander,no,no,no,,Oklahoma City Thunder
+MG-7,Monogram,Jayson Tatum,no,no,no,,Boston Celtics
+MG-8,Monogram,Nikola Jokić,no,no,no,,Denver Nuggets
+MG-9,Monogram,Giannis Antetokounmpo,no,no,no,,Milwaukee Bucks
+MG-10,Monogram,Amen Thompson,no,no,no,,Houston Rockets
+MG-11,Monogram,Jalen Brunson,no,no,no,,New York Knicks
+MG-12,Monogram,Kevin Durant,no,no,no,,Houston Rockets
+MG-13,Monogram,Tyrese Maxey,no,no,no,,Philadelphia 76ers
+MG-14,Monogram,Cade Cunningham,no,no,no,,Detroit Pistons
+MG-15,Monogram,Dirk Nowitzki,no,no,no,,Dallas Mavericks
+MG-16,Monogram,Steve Nash,no,no,no,,Phoenix Suns
+MG-17,Monogram,Shaquille O'Neal,no,no,no,,Los Angeles Lakers
+MG-18,Monogram,Magic Johnson,no,no,no,,Los Angeles Lakers
+MG-19,Monogram,Larry Bird,no,no,no,,Boston Celtics
+MG-20,Monogram,Cooper Flagg,yes,no,no,,Dallas Mavericks
+MG-21,Monogram,Kon Knueppel,yes,no,no,,Charlotte Hornets
+MG-22,Monogram,VJ Edgecombe,yes,no,no,,Philadelphia 76ers
+MG-23,Monogram,Cedric Coward,yes,no,no,,Memphis Grizzlies
+MG-24,Monogram,Derik Queen,yes,no,no,,New Orleans Pelicans
+MG-25,Monogram,Dylan Harper,yes,no,no,,San Antonio Spurs
+PR-1,Precisionaries,Larry Bird,no,no,no,,Boston Celtics
+PR-2,Precisionaries,Magic Johnson,no,no,no,,Los Angeles Lakers
+PR-3,Precisionaries,Dirk Nowitzki,no,no,no,,Dallas Mavericks
+PR-4,Precisionaries,Shaquille O'Neal,no,no,no,,Los Angeles Lakers
+PR-5,Precisionaries,Yao Ming,no,no,no,,Houston Rockets
+PR-6,Precisionaries,Steve Nash,no,no,no,,Phoenix Suns
+PR-7,Precisionaries,Carmelo Anthony,no,no,no,,Denver Nuggets
+PR-8,Precisionaries,Manu Ginobili,no,no,no,,San Antonio Spurs
+PR-9,Precisionaries,Oscar Robertson,no,no,no,,Milwaukee Bucks
+PR-10,Precisionaries,Amar'e Stoudemire,no,no,no,,Phoenix Suns
+PR-11,Precisionaries,Dwight Howard,no,no,no,,Orlando Magic
+PR-12,Precisionaries,JJ Barea,no,no,no,,Dallas Mavericks
+PR-13,Precisionaries,Tony Parker,no,no,no,,San Antonio Spurs
+PR-14,Precisionaries,John Stockton,no,no,no,,Utah Jazz
+PR-15,Precisionaries,Karl Malone,no,no,no,,Utah Jazz
+PR-16,Precisionaries,Cooper Flagg,yes,no,no,,Dallas Mavericks
+PR-17,Precisionaries,VJ Edgecombe,yes,no,no,,Philadelphia 76ers
+PR-18,Precisionaries,Kon Knueppel,yes,no,no,,Charlotte Hornets
+PR-19,Precisionaries,Tre Johnson III,yes,no,no,,Washington Wizards
+PR-20,Precisionaries,Dylan Harper,yes,no,no,,San Antonio Spurs
+PR-21,Precisionaries,Ace Bailey,yes,no,no,,Utah Jazz
+PR-22,Precisionaries,Cedric Coward,yes,no,no,,Memphis Grizzlies
+PR-23,Precisionaries,LeBron James,no,no,no,,Los Angeles Lakers
+PR-24,Precisionaries,Luka Dončić,no,no,no,,Los Angeles Lakers
+PR-25,Precisionaries,Stephen Curry,no,no,no,,Golden State Warriors
+PR-26,Precisionaries,Jayson Tatum,no,no,no,,Boston Celtics
+PR-27,Precisionaries,Cade Cunningham,no,no,no,,Detroit Pistons
+PR-28,Precisionaries,Victor Wembanyama,no,no,no,,San Antonio Spurs
+PR-29,Precisionaries,Shai Gilgeous-Alexander,no,no,no,,Oklahoma City Thunder
+PR-30,Precisionaries,Kevin Durant,no,no,no,,Houston Rockets
+ST-1,Stacked,Cooper Flagg,yes,no,no,,Dallas Mavericks
+ST-2,Stacked,VJ Edgecombe,yes,no,no,,Philadelphia 76ers
+ST-3,Stacked,Kon Knueppel,yes,no,no,,Charlotte Hornets
+ST-4,Stacked,Dylan Harper,yes,no,no,,San Antonio Spurs
+ST-5,Stacked,Tre Johnson III,yes,no,no,,Washington Wizards
+ST-6,Stacked,Ace Bailey,yes,no,no,,Utah Jazz
+ST-7,Stacked,LeBron James,no,no,no,,Los Angeles Lakers
+ST-8,Stacked,Jayson Tatum,no,no,no,,Boston Celtics
+ST-9,Stacked,Nikola Jokić,no,no,no,,Denver Nuggets
+ST-10,Stacked,Luka Dončić,no,no,no,,Los Angeles Lakers
+ST-11,Stacked,Shai Gilgeous-Alexander,no,no,no,,Oklahoma City Thunder
+ST-12,Stacked,Victor Wembanyama,no,no,no,,San Antonio Spurs
+ST-13,Stacked,Anthony Edwards,no,no,no,,Minnesota Timberwolves
+ST-14,Stacked,Cade Cunningham,no,no,no,,Detroit Pistons
+ST-15,Stacked,Stephen Curry,no,no,no,,Golden State Warriors
+ST-16,Stacked,Jalen Brunson,no,no,no,,New York Knicks
+ST-17,Stacked,Kevin Durant,no,no,no,,Houston Rockets
+ST-18,Stacked,Giannis Antetokounmpo,no,no,no,,Milwaukee Bucks
+ST-19,Stacked,Kawhi Leonard,no,no,no,,Los Angeles Clippers
+ST-20,Stacked,Tyrese Maxey,no,no,no,,Philadelphia 76ers
+FE-1,Forever,LeBron James,no,no,no,,Los Angeles Lakers
+FE-2,Forever,Luka Dončić,no,no,no,,Los Angeles Lakers
+FE-3,Forever,Stephen Curry,no,no,no,,Golden State Warriors
+FE-4,Forever,Kevin Durant,no,no,no,,Houston Rockets
+FE-5,Forever,Nikola Jokić,no,no,no,,Denver Nuggets
+FE-6,Forever,Anthony Edwards,no,no,no,,Minnesota Timberwolves
+FE-7,Forever,Jayson Tatum,no,no,no,,Boston Celtics
+FE-8,Forever,Victor Wembanyama,no,no,no,,San Antonio Spurs
+FE-9,Forever,Shai Gilgeous-Alexander,no,no,no,,Oklahoma City Thunder
+FE-10,Forever,Ja Morant,no,no,no,,Memphis Grizzlies
+MM-AB,Mark of the Moment Autographs,Ace Bailey,yes,yes,no,,Utah Jazz
+MM-AH,Mark of the Moment Autographs,Al Horford,no,yes,no,,Golden State Warriors
+MM-AS,Mark of the Moment Autographs,Amar'e Stoudemire,no,yes,no,,Phoenix Suns
+MM-BA,Mark of the Moment Autographs,Bam Adebayo,no,yes,no,,Miami Heat
+MM-BM,Mark of the Moment Autographs,Brandon Miller,no,yes,no,,Charlotte Hornets
+MM-BMA,Mark of the Moment Autographs,Bennedict Mathurin,no,yes,no,,Indiana Pacers
+MM-CC,Mark of the Moment Autographs,Cedric Coward,yes,yes,no,,Memphis Grizzlies
+MM-CCU,Mark of the Moment Autographs,Cade Cunningham,no,yes,no,,Detroit Pistons
+MM-CD,Mark of the Moment Autographs,Clyde Drexler,no,yes,no,,Portland Trail Blazers
+MM-CF,Mark of the Moment Autographs,Cooper Flagg,yes,yes,no,,Dallas Mavericks
+MM-CH,Mark of the Moment Autographs,Chet Holmgren,no,yes,no,,Oklahoma City Thunder
+MM-CM,Mark of the Moment Autographs,Collin Murray-Boyles,yes,yes,no,,Toronto Raptors
+MM-DG,Mark of the Moment Autographs,Daniel Gafford,no,yes,no,,Dallas Mavericks
+MM-DH,Mark of the Moment Autographs,Dylan Harper,yes,yes,no,,San Antonio Spurs
+MM-DHO,Mark of the Moment Autographs,Dwight Howard,no,yes,no,,Orlando Magic
+MM-DL,Mark of the Moment Autographs,Dereck Lively II,no,yes,no,,Dallas Mavericks
+MM-DQ,Mark of the Moment Autographs,Derik Queen,yes,yes,no,,New Orleans Pelicans
+MM-DW,Mark of the Moment Autographs,Dominique Wilkins,no,yes,no,,Atlanta Hawks
+MM-ED,Mark of the Moment Autographs,Egor Dëmin,yes,yes,no,,Brooklyn Nets
+MM-EM,Mark of the Moment Autographs,Evan Mobley,no,yes,no,,Cleveland Cavaliers
+MM-GD,Mark of the Moment Autographs,Gradey Dick,no,yes,no,,Toronto Raptors
+MM-GG,Mark of the Moment Autographs,George Gervin,no,yes,no,,San Antonio Spurs
+MM-GP,Mark of the Moment Autographs,Gary Payton,no,yes,no,,Seattle Supersonics
+MM-HO,Mark of the Moment Autographs,Hakeem Olajuwon,no,yes,no,,Houston Rockets
+MM-JB,Mark of the Moment Autographs,Jalen Brunson,no,yes,no,,New York Knicks
+MM-JH,Mark of the Moment Autographs,James Harden,no,yes,no,,Los Angeles Clippers
+MM-JHA,Mark of the Moment Autographs,Josh Hart,no,yes,no,,New York Knicks
+MM-JHO,Mark of the Moment Autographs,Jrue Holiday,no,yes,no,,Portland Trail Blazers
+MM-JJ,Mark of the Moment Autographs,Jaren Jackson Jr.,no,yes,no,,Memphis Grizzlies
+MM-JJJ,Mark of the Moment Autographs,Jaime Jaquez Jr.,no,yes,no,,Miami Heat
+MM-JM,Mark of the Moment Autographs,Jamal Murray,no,yes,no,,Denver Nuggets
+MM-JO,Mark of the Moment Autographs,Jermaine O'Neal,no,yes,no,,Indiana Pacers
+MM-JR,Mark of the Moment Autographs,Jase Richardson,yes,yes,no,,Orlando Magic
+MM-JS,Mark of the Moment Autographs,John Stockton,no,yes,no,,Utah Jazz
+MM-JT,Mark of the Moment Autographs,Jayson Tatum,no,yes,no,,Boston Celtics
+MM-KG,Mark of the Moment Autographs,Kyshawn George,no,yes,no,,Washington Wizards
+MM-KJ,Mark of the Moment Autographs,Kasparas Jakučionis,yes,yes,no,,Miami Heat
+MM-KK,Mark of the Moment Autographs,Kon Knueppel,yes,yes,no,,Charlotte Hornets
+MM-KM,Mark of the Moment Autographs,Khaman Maluach,yes,yes,no,,Phoenix Suns
+MM-KW,Mark of the Moment Autographs,Kel'el Ware,no,yes,no,,Miami Heat
+MM-LM,Mark of the Moment Autographs,Liam McNeeley,yes,yes,no,,Charlotte Hornets
+MM-NJ,Mark of the Moment Autographs,Nikola Jokić,no,yes,no,,Denver Nuggets
+MM-NT,Mark of the Moment Autographs,Nolan Traore,yes,yes,no,,Brooklyn Nets
+MM-PB,Mark of the Moment Autographs,Paolo Banchero,no,yes,no,,Orlando Magic
+MM-RH,Mark of the Moment Autographs,Rip Hamilton,no,yes,no,,Detroit Pistons
+MM-SC,Mark of the Moment Autographs,Stephon Castle,no,yes,no,,San Antonio Spurs
+MM-TH,Mark of the Moment Autographs,Tyrese Haliburton,no,yes,no,,Indiana Pacers
+MM-WC,Mark of the Moment Autographs,Walter Clayton Jr.,yes,yes,no,,Utah Jazz
+MM-YH,Mark of the Moment Autographs,Yang Hansen,yes,yes,no,,Portland Trail Blazers
+PE-AB,Personal Endorsements Autographs,Ace Bailey,yes,yes,no,,Utah Jazz
+PE-AE,Personal Endorsements Autographs,Anthony Edwards,no,yes,no,,Minnesota Timberwolves
+PE-AM,Personal Endorsements Autographs,Alijah Martin,yes,yes,no,,Toronto Raptors
+PE-BA,Personal Endorsements Autographs,Bam Adebayo,no,yes,no,,Miami Heat
+PE-BB,Personal Endorsements Autographs,Brooks Barnhizer,yes,yes,no,,Oklahoma City Thunder
+PE-BM,Personal Endorsements Autographs,Brandon Miller,no,yes,no,,Charlotte Hornets
+PE-CC,Personal Endorsements Autographs,Cedric Coward,yes,yes,no,,Memphis Grizzlies
+PE-CCU,Personal Endorsements Autographs,Cade Cunningham,no,yes,no,,Detroit Pistons
+PE-CF,Personal Endorsements Autographs,Cooper Flagg,yes,yes,no,,Dallas Mavericks
+PE-CH,Personal Endorsements Autographs,Chet Holmgren,no,yes,no,,Oklahoma City Thunder
+PE-CL,Personal Endorsements Autographs,Chaz Lanier,yes,yes,no,,Detroit Pistons
+PE-CM,Personal Endorsements Autographs,Collin Murray-Boyles,yes,yes,no,,Toronto Raptors
+PE-DH,Personal Endorsements Autographs,Dylan Harper,yes,yes,no,,San Antonio Spurs
+PE-DQ,Personal Endorsements Autographs,Derik Queen,yes,yes,no,,New Orleans Pelicans
+PE-ED,Personal Endorsements Autographs,Egor Dëmin,yes,yes,no,,Brooklyn Nets
+PE-EM,Personal Endorsements Autographs,Evan Mobley,no,yes,no,,Cleveland Cavaliers
+PE-GD,Personal Endorsements Autographs,Gradey Dick,no,yes,no,,Toronto Raptors
+PE-JB,Personal Endorsements Autographs,Jalen Brunson,no,yes,no,,New York Knicks
+PE-JH,Personal Endorsements Autographs,James Harden,no,yes,no,,Los Angeles Clippers
+PE-JT,Personal Endorsements Autographs,Jayson Tatum,no,yes,no,,Boston Celtics
+PE-KD,Personal Endorsements Autographs,Kevin Durant,no,yes,no,,Houston Rockets
+PE-KJ,Personal Endorsements Autographs,Kasparas Jakučionis,yes,yes,no,,Miami Heat
+PE-KK,Personal Endorsements Autographs,Kon Knueppel,yes,yes,no,,Charlotte Hornets
+PE-KM,Personal Endorsements Autographs,Khaman Maluach,yes,yes,no,,Phoenix Suns
+PE-NJ,Personal Endorsements Autographs,Nikola Jokić,no,yes,no,,Denver Nuggets
+PE-NP,Personal Endorsements Autographs,Noah Penda,yes,yes,no,,Orlando Magic
+PE-NT,Personal Endorsements Autographs,Nolan Traore,yes,yes,no,,Brooklyn Nets
+PE-PB,Personal Endorsements Autographs,Paolo Banchero,no,yes,no,,Orlando Magic
+PE-RK,Personal Endorsements Autographs,Ryan Kalkbrenner,yes,yes,no,,Charlotte Hornets
+PE-SC,Personal Endorsements Autographs,Stephon Castle,no,yes,no,,San Antonio Spurs
+PE-SCU,Personal Endorsements Autographs,Stephen Curry,no,yes,no,,Golden State Warriors
+PE-SJ,Personal Endorsements Autographs,Sion James,yes,yes,no,,Charlotte Hornets
+PE-TH,Personal Endorsements Autographs,Tyrese Haliburton,no,yes,no,,Indiana Pacers
+PE-TY,Personal Endorsements Autographs,Trae Young,no,yes,no,,Washington Wizards
+PE-VW,Personal Endorsements Autographs,Victor Wembanyama,no,yes,no,,San Antonio Spurs
+PE-WC,Personal Endorsements Autographs,Walter Clayton Jr.,yes,yes,no,,Utah Jazz
+PE-YH,Personal Endorsements Autographs,Yang Hansen,yes,yes,no,,Portland Trail Blazers
+PE-YK,Personal Endorsements Autographs,Yanic Konan-Niederhäuser,yes,yes,no,,Los Angeles Clippers
+PE-ZR,Personal Endorsements Autographs,Zaccharie Risacher,no,yes,no,,Atlanta Hawks
+PPR-AB,Pristine Pieces Rookie Autograph Relics,Ace Bailey,yes,yes,yes,,Utah Jazz
+PPR-AM,Pristine Pieces Rookie Autograph Relics,Alijah Martin,yes,yes,yes,,Toronto Raptors
+PPR-AN,Pristine Pieces Rookie Autograph Relics,Asa Newell,yes,yes,yes,,Atlanta Hawks
+PPR-AT,Pristine Pieces Rookie Autograph Relics,Adou Thiero,yes,yes,yes,,Los Angeles Lakers
+PPR-BS,Pristine Pieces Rookie Autograph Relics,Ben Saraf,yes,yes,yes,,Brooklyn Nets
+PPR-CC,Pristine Pieces Rookie Autograph Relics,Cedric Coward,yes,yes,yes,,Memphis Grizzlies
+PPR-CF,Pristine Pieces Rookie Autograph Relics,Cooper Flagg,yes,yes,yes,,Dallas Mavericks
+PPR-CL,Pristine Pieces Rookie Autograph Relics,Chaz Lanier,yes,yes,yes,,Detroit Pistons
+PPR-CM,Pristine Pieces Rookie Autograph Relics,Collin Murray-Boyles,yes,yes,yes,,Toronto Raptors
+PPR-DH,Pristine Pieces Rookie Autograph Relics,Dylan Harper,yes,yes,yes,,San Antonio Spurs
+PPR-DP,Pristine Pieces Rookie Autograph Relics,Drake Powell,yes,yes,yes,,Brooklyn Nets
+PPR-DQ,Pristine Pieces Rookie Autograph Relics,Derik Queen,yes,yes,yes,,New Orleans Pelicans
+PPR-DW,Pristine Pieces Rookie Autograph Relics,Danny Wolf,yes,yes,yes,,Brooklyn Nets
+PPR-ED,Pristine Pieces Rookie Autograph Relics,Egor Dëmin,yes,yes,yes,,Brooklyn Nets
+PPR-JB,Pristine Pieces Rookie Autograph Relics,Joan Beringer,yes,yes,yes,,Minnesota Timberwolves
+PPR-JBR,Pristine Pieces Rookie Autograph Relics,Johni Broome,yes,yes,yes,,Philadelphia 76ers
+PPR-JR,Pristine Pieces Rookie Autograph Relics,Jase Richardson,yes,yes,yes,,Orlando Magic
+PPR-KJ,Pristine Pieces Rookie Autograph Relics,Kasparas Jakučionis,yes,yes,yes,,Miami Heat
+PPR-KJO,Pristine Pieces Rookie Autograph Relics,Kam Jones,yes,yes,yes,,Indiana Pacers
+PPR-KK,Pristine Pieces Rookie Autograph Relics,Kon Knueppel,yes,yes,yes,,Charlotte Hornets
+PPR-KM,Pristine Pieces Rookie Autograph Relics,Khaman Maluach,yes,yes,yes,,Phoenix Suns
+PPR-LM,Pristine Pieces Rookie Autograph Relics,Liam McNeeley,yes,yes,yes,,Charlotte Hornets
+PPR-MP,Pristine Pieces Rookie Autograph Relics,Micah Peavy,yes,yes,yes,,New Orleans Pelicans
+PPR-MR,Pristine Pieces Rookie Autograph Relics,Maxime Raynaud,yes,yes,yes,,Sacramento Kings
+PPR-NC,Pristine Pieces Rookie Autograph Relics,Nique Clifford,yes,yes,yes,,Sacramento Kings
+PPR-NE,Pristine Pieces Rookie Autograph Relics,Noa Essengue,yes,yes,yes,,Chicago Bulls
+PPR-NP,Pristine Pieces Rookie Autograph Relics,Noah Penda,yes,yes,yes,,Orlando Magic
+PPR-NT,Pristine Pieces Rookie Autograph Relics,Nolan Traore,yes,yes,yes,,Brooklyn Nets
+PPR-RF,Pristine Pieces Rookie Autograph Relics,Rasheer Fleming,yes,yes,yes,,Phoenix Suns
+PPR-TP,Pristine Pieces Rookie Autograph Relics,Tyrese Proctor,yes,yes,yes,,Cleveland Cavaliers
+PPR-TS,Pristine Pieces Rookie Autograph Relics,Thomas Sorber,yes,yes,yes,,Oklahoma City Thunder
+PPR-WC,Pristine Pieces Rookie Autograph Relics,Walter Clayton Jr.,yes,yes,yes,,Utah Jazz
+PPR-WR,Pristine Pieces Rookie Autograph Relics,Will Riley,yes,yes,yes,,Washington Wizards
+PPR-YH,Pristine Pieces Rookie Autograph Relics,Yang Hansen,yes,yes,yes,,Portland Trail Blazers
+PPR-YK,Pristine Pieces Rookie Autograph Relics,Yanic Konan-Niederhäuser,yes,yes,yes,,Los Angeles Clippers
+PR-AB,Pristine Rookie Autographs,Ace Bailey,yes,yes,no,,Utah Jazz
+PR-AM,Pristine Rookie Autographs,Alijah Martin,yes,yes,no,,Toronto Raptors
+PR-AN,Pristine Rookie Autographs,Asa Newell,yes,yes,no,,Atlanta Hawks
+PR-AT,Pristine Rookie Autographs,Adou Thiero,yes,yes,no,,Los Angeles Lakers
+PR-BB,Pristine Rookie Autographs,Brooks Barnhizer,yes,yes,no,,Oklahoma City Thunder
+PR-BS,Pristine Rookie Autographs,Ben Saraf,yes,yes,no,,Brooklyn Nets
+PR-CC,Pristine Rookie Autographs,Cedric Coward,yes,yes,no,,Memphis Grizzlies
+PR-CF,Pristine Rookie Autographs,Cooper Flagg,yes,yes,no,,Dallas Mavericks
+PR-CL,Pristine Rookie Autographs,Chaz Lanier,yes,yes,no,,Detroit Pistons
+PR-CM,Pristine Rookie Autographs,Collin Murray-Boyles,yes,yes,no,,Toronto Raptors
+PR-DH,Pristine Rookie Autographs,Dylan Harper,yes,yes,no,,San Antonio Spurs
+PR-DP,Pristine Rookie Autographs,Drake Powell,yes,yes,no,,Brooklyn Nets
+PR-DQ,Pristine Rookie Autographs,Derik Queen,yes,yes,no,,New Orleans Pelicans
+PR-DW,Pristine Rookie Autographs,Danny Wolf,yes,yes,no,,Brooklyn Nets
+PR-ED,Pristine Rookie Autographs,Egor Dëmin,yes,yes,no,,Brooklyn Nets
+PR-JB,Pristine Rookie Autographs,Joan Beringer,yes,yes,no,,Minnesota Timberwolves
+PR-JBR,Pristine Rookie Autographs,Johni Broome,yes,yes,no,,Philadelphia 76ers
+PR-JR,Pristine Rookie Autographs,Jase Richardson,yes,yes,no,,Orlando Magic
+PR-JW,Pristine Rookie Autographs,Jamir Watkins,yes,yes,no,,Washington Wizards
+PR-KB,Pristine Rookie Autographs,Koby Brea,yes,yes,no,,Phoenix Suns
+PR-KJ,Pristine Rookie Autographs,Kasparas Jakučionis,yes,yes,no,,Miami Heat
+PR-KJO,Pristine Rookie Autographs,Kam Jones,yes,yes,no,,Indiana Pacers
+PR-KK,Pristine Rookie Autographs,Kon Knueppel,yes,yes,no,,Charlotte Hornets
+PR-KM,Pristine Rookie Autographs,Khaman Maluach,yes,yes,no,,Phoenix Suns
+PR-LM,Pristine Rookie Autographs,Liam McNeeley,yes,yes,no,,Charlotte Hornets
+PR-MP,Pristine Rookie Autographs,Micah Peavy,yes,yes,no,,New Orleans Pelicans
+PR-MR,Pristine Rookie Autographs,Maxime Raynaud,yes,yes,no,,Sacramento Kings
+PR-NC,Pristine Rookie Autographs,Nique Clifford,yes,yes,no,,Sacramento Kings
+PR-NE,Pristine Rookie Autographs,Noa Essengue,yes,yes,no,,Chicago Bulls
+PR-NP,Pristine Rookie Autographs,Noah Penda,yes,yes,no,,Orlando Magic
+PR-NT,Pristine Rookie Autographs,Nolan Traore,yes,yes,no,,Brooklyn Nets
+PR-RF,Pristine Rookie Autographs,Rasheer Fleming,yes,yes,no,,Phoenix Suns
+PR-RK,Pristine Rookie Autographs,Ryan Kalkbrenner,yes,yes,no,,Charlotte Hornets
+PR-SJ,Pristine Rookie Autographs,Sion James,yes,yes,no,,Charlotte Hornets
+PR-TP,Pristine Rookie Autographs,Tyrese Proctor,yes,yes,no,,Cleveland Cavaliers
+PR-TS,Pristine Rookie Autographs,Thomas Sorber,yes,yes,no,,Oklahoma City Thunder
+PR-WC,Pristine Rookie Autographs,Walter Clayton Jr.,yes,yes,no,,Utah Jazz
+PR-WR,Pristine Rookie Autographs,Will Riley,yes,yes,no,,Washington Wizards
+PR-YH,Pristine Rookie Autographs,Yang Hansen,yes,yes,no,,Portland Trail Blazers
+PR-YK,Pristine Rookie Autographs,Yanic Konan-Niederhäuser,yes,yes,no,,Los Angeles Clippers
+PA-AB,Pristine Autographs,Anthony Black,no,yes,no,,Orlando Magic
+PA-AE,Pristine Autographs,Anthony Edwards,no,yes,no,,Minnesota Timberwolves
+PA-AH,Pristine Autographs,Al Horford,no,yes,no,,Golden State Warriors
+PA-AHA,Pristine Autographs,Anfernee Hardaway,no,yes,no,,Orlando Magic
+PA-AM,Pristine Autographs,Alonzo Mourning,no,yes,no,,Miami Heat
+PA-AST,Pristine Autographs,Amar'e Stoudemire,no,yes,no,,Phoenix Suns
+PA-BA,Pristine Autographs,Bam Adebayo,no,yes,no,,Miami Heat
+PA-BI,Pristine Autographs,Brandon Ingram,no,yes,no,,Toronto Raptors
+PA-CA,Pristine Autographs,Cole Anthony,no,yes,no,,Milwaukee Bucks
+PA-CC,Pristine Autographs,Cade Cunningham,no,yes,no,,Detroit Pistons
+PA-CJ,Pristine Autographs,Cameron Johnson,no,yes,no,,Denver Nuggets
+PA-CW,Pristine Autographs,Cam Whitmore,no,yes,no,,Washington Wizards
+PA-DB,Pristine Autographs,Dillon Brooks,no,yes,no,,Phoenix Suns
+PA-DH,Pristine Autographs,Dwight Howard,no,yes,no,,Orlando Magic
+PA-DL,Pristine Autographs,Dereck Lively II,no,yes,no,,Dallas Mavericks
+PA-DN,Pristine Autographs,Dirk Nowitzki,no,yes,no,,Dallas Mavericks
+PA-DR,Pristine Autographs,David Robinson,no,yes,no,,San Antonio Spurs
+PA-DV,Pristine Autographs,Devin Vassell,no,yes,no,,San Antonio Spurs
+PA-FW,Pristine Autographs,Franz Wagner,no,yes,no,,Orlando Magic
+PA-GD,Pristine Autographs,Gradey Dick,no,yes,no,,Toronto Raptors
+PA-HO,Pristine Autographs,Hakeem Olajuwon,no,yes,no,,Houston Rockets
+PA-IC,Pristine Autographs,Isaiah Collier,no,yes,no,,Utah Jazz
+PA-JG,Pristine Autographs,Jalen Green,no,yes,no,,Phoenix Suns
+PA-JGE,Pristine Autographs,Josh Giddey,no,yes,no,,Chicago Bulls
+PA-JH,Pristine Autographs,James Harden,no,yes,no,,Los Angeles Clippers
+PA-JHO,Pristine Autographs,Jrue Holiday,no,yes,no,,Portland Trail Blazers
+PA-JJ,Pristine Autographs,Jaime Jaquez Jr.,no,yes,no,,Miami Heat
+PA-JJJ,Pristine Autographs,Jaren Jackson Jr.,no,yes,no,,Memphis Grizzlies
+PA-JM,Pristine Autographs,Jamal Murray,no,yes,no,,Denver Nuggets
+PA-JS,Pristine Autographs,John Stockton,no,yes,no,,Utah Jazz
+PA-JT,Pristine Autographs,Jayson Tatum,no,yes,no,,Boston Celtics
+PA-JW,Pristine Autographs,Jalen Williams,no,yes,no,,Oklahoma City Thunder
+PA-KA,Pristine Autographs,Kareem Abdul-Jabbar,no,yes,no,,Los Angeles Lakers
+PA-KD,Pristine Autographs,Kevin Durant,no,yes,no,,Houston Rockets
+PA-KM,Pristine Autographs,Karl Malone,no,yes,no,,Utah Jazz
+PA-KT,Pristine Autographs,Karl-Anthony Towns,no,yes,no,,New York Knicks
+PA-KW,Pristine Autographs,Kel'el Ware,no,yes,no,,Miami Heat
+PA-LB,Pristine Autographs,Larry Bird,no,yes,no,,Boston Celtics
+PA-LJ,Pristine Autographs,LeBron James,no,yes,no,,Los Angeles Lakers
+PA-LM,Pristine Autographs,Lauri Markkanen,no,yes,no,,Utah Jazz
+PA-MP,Pristine Autographs,Michael Porter Jr.,no,yes,no,,Brooklyn Nets
+PA-NJ,Pristine Autographs,Nikola Jokić,no,yes,no,,Denver Nuggets
+PA-OR,Pristine Autographs,Oscar Robertson,no,yes,no,,Milwaukee Bucks
+PA-PB,Pristine Autographs,Paolo Banchero,no,yes,no,,Orlando Magic
+PA-RD,Pristine Autographs,Rob Dillingham,no,yes,no,,Minnesota Timberwolves
+PA-RH,Pristine Autographs,Ronald Holland II,no,yes,no,,Detroit Pistons
+PA-RWB,Pristine Autographs,Russell Westbrook,no,yes,no,,Sacramento Kings
+PA-SC,Pristine Autographs,Stephen Curry,no,yes,no,,Golden State Warriors
+PA-SCA,Pristine Autographs,Stephon Castle,no,yes,no,,San Antonio Spurs
+PA-SG,Pristine Autographs,Shai Gilgeous-Alexander,no,yes,no,,Oklahoma City Thunder
+PA-SM,Pristine Autographs,Stephon Marbury,no,yes,no,,New York Knicks
+PA-SN,Pristine Autographs,Steve Nash,no,yes,no,,Phoenix Suns
+PA-TH,Pristine Autographs,Taylor Hendricks,no,yes,no,,Utah Jazz
+PA-TM,Pristine Autographs,Tyrese Maxey,no,yes,no,,Philadelphia 76ers
+PA-TMG,Pristine Autographs,Tracy McGrady,no,yes,no,,Toronto Raptors
+PA-TY,Pristine Autographs,Trae Young,no,yes,no,,Washington Wizards
+PA-VW,Pristine Autographs,Victor Wembanyama,no,yes,no,,San Antonio Spurs
+PA-ZR,Pristine Autographs,Zaccharie Risacher,no,yes,no,,Atlanta Hawks
+PPA-AE,Pristine Pieces Autograph Relics,Alex English,no,yes,yes,,Denver Nuggets
+PPA-AED,Pristine Pieces Autograph Relics,Anthony Edwards,no,yes,yes,,Minnesota Timberwolves
+PPA-AI,Pristine Pieces Autograph Relics,Allen Iverson,no,yes,yes,,Philadelphia 76ers
+PPA-AS,Pristine Pieces Autograph Relics,Alex Sarr,no,yes,yes,,Washington Wizards
+PPA-BI,Pristine Pieces Autograph Relics,Brandon Ingram,no,yes,yes,,Toronto Raptors
+PPA-BM,Pristine Pieces Autograph Relics,Brandon Miller,no,yes,yes,,Charlotte Hornets
+PPA-CC,Pristine Pieces Autograph Relics,Cade Cunningham,no,yes,yes,,Detroit Pistons
+PPA-CH,Pristine Pieces Autograph Relics,Chet Holmgren,no,yes,yes,,Oklahoma City Thunder
+PPA-CW,Pristine Pieces Autograph Relics,Coby White,no,yes,yes,,Chicago Bulls
+PPA-DD,Pristine Pieces Autograph Relics,Dyson Daniels,no,yes,yes,,Atlanta Hawks
+PPA-DH,Pristine Pieces Autograph Relics,Dwight Howard,no,yes,yes,,Orlando Magic
+PPA-DJ,Pristine Pieces Autograph Relics,Derrick Jones Jr.,no,yes,yes,,Los Angeles Clippers
+PPA-DM,Pristine Pieces Autograph Relics,Donovan Mitchell,no,yes,yes,,Cleveland Cavaliers
+PPA-DN,Pristine Pieces Autograph Relics,Dirk Nowitzki,no,yes,yes,,Dallas Mavericks
+PPA-DR,Pristine Pieces Autograph Relics,David Robinson,no,yes,yes,,San Antonio Spurs
+PPA-DW,Pristine Pieces Autograph Relics,Dwyane Wade,no,yes,yes,,Miami Heat
+PPA-DWH,Pristine Pieces Autograph Relics,Derrick White,no,yes,yes,,Boston Celtics
+PPA-EM,Pristine Pieces Autograph Relics,Evan Mobley,no,yes,yes,,Cleveland Cavaliers
+PPA-FW,Pristine Pieces Autograph Relics,Franz Wagner,no,yes,yes,,Orlando Magic
+PPA-GDK,Pristine Pieces Autograph Relics,Gradey Dick,no,yes,yes,,Toronto Raptors
+PPA-IQ,Pristine Pieces Autograph Relics,Immanuel Quickley,no,yes,yes,,Toronto Raptors
+PPA-JB,Pristine Pieces Autograph Relics,Jalen Brunson,no,yes,yes,,New York Knicks
+PPA-JG,Pristine Pieces Autograph Relics,Josh Giddey,no,yes,yes,,Chicago Bulls
+PPA-JH,Pristine Pieces Autograph Relics,James Harden,no,yes,yes,,Los Angeles Clippers
+PPA-JHO,Pristine Pieces Autograph Relics,Jrue Holiday,no,yes,yes,,Portland Trail Blazers
+PPA-JK,Pristine Pieces Autograph Relics,Jason Kidd,no,yes,yes,,Dallas Mavericks
+PPA-JM,Pristine Pieces Autograph Relics,Jamal Murray,no,yes,yes,,Denver Nuggets
+PPA-JP,Pristine Pieces Autograph Relics,Jordan Poole,no,yes,yes,,New Orleans Pelicans
+PPA-JW,Pristine Pieces Autograph Relics,Jalen Williams,no,yes,yes,,Oklahoma City Thunder
+PPA-KD,Pristine Pieces Autograph Relics,Kevin Durant,no,yes,yes,,Houston Rockets
+PPA-KT,Pristine Pieces Autograph Relics,Karl-Anthony Towns,no,yes,yes,,New York Knicks
+PPA-KW,Pristine Pieces Autograph Relics,Kel'el Ware,no,yes,yes,,Miami Heat
+PPA-LB,Pristine Pieces Autograph Relics,Larry Bird,no,yes,yes,,Boston Celtics
+PPA-LJ,Pristine Pieces Autograph Relics,LeBron James,no,yes,yes,,Los Angeles Lakers
+PPA-LM,Pristine Pieces Autograph Relics,Lauri Markkanen,no,yes,yes,,Utah Jazz
+PPA-MB,Pristine Pieces Autograph Relics,Mikal Bridges,no,yes,yes,,New York Knicks
+PPA-MG,Pristine Pieces Autograph Relics,Manu Ginobili,no,yes,yes,,San Antonio Spurs
+PPA-MT,Pristine Pieces Autograph Relics,Myles Turner,no,yes,yes,,Milwaukee Bucks
+PPA-NJ,Pristine Pieces Autograph Relics,Nikola Jokić,no,yes,yes,,Denver Nuggets
+PPA-PB,Pristine Pieces Autograph Relics,Paolo Banchero,no,yes,yes,,Orlando Magic
+PPA-PP,Pristine Pieces Autograph Relics,Payton Pritchard,no,yes,yes,,Boston Celtics
+PPA-RH,Pristine Pieces Autograph Relics,Ronald Holland II,no,yes,yes,,Detroit Pistons
+PPA-SCU,Pristine Pieces Autograph Relics,Stephen Curry,no,yes,yes,,Golden State Warriors
+PPA-SG,Pristine Pieces Autograph Relics,Shai Gilgeous-Alexander,no,yes,yes,,Oklahoma City Thunder
+PPA-SH,Pristine Pieces Autograph Relics,Scoot Henderson,no,yes,yes,,Portland Trail Blazers
+PPA-SO,Pristine Pieces Autograph Relics,Shaquille O'Neal,no,yes,yes,,Los Angeles Lakers
+PPA-TH,Pristine Pieces Autograph Relics,Tyrese Haliburton,no,yes,yes,,Indiana Pacers
+PPA-TM,Pristine Pieces Autograph Relics,Tracy McGrady,no,yes,yes,,Toronto Raptors
+PPA-TMA,Pristine Pieces Autograph Relics,Tyrese Maxey,no,yes,yes,,Philadelphia 76ers
+PPA-TMU,Pristine Pieces Autograph Relics,Trey Murphy III,no,yes,yes,,New Orleans Pelicans
+PPA-TP,Pristine Pieces Autograph Relics,Tony Parker,no,yes,yes,,San Antonio Spurs
+PPA-VW,Pristine Pieces Autograph Relics,Victor Wembanyama,no,yes,yes,,San Antonio Spurs
+PPA-ZE,Pristine Pieces Autograph Relics,Zach Edey,no,yes,yes,,Memphis Grizzlies
+PPA-ZR,Pristine Pieces Autograph Relics,Zaccharie Risacher,no,yes,yes,,Atlanta Hawks
+PDR-AE,Popular Demand Autograph Relics,Alex English,no,yes,yes,,Denver Nuggets
+PDR-AS,Popular Demand Autograph Relics,Anfernee Simons,no,yes,yes,,Boston Celtics
+PDR-BI,Popular Demand Autograph Relics,Brandon Ingram,no,yes,yes,,Toronto Raptors
+PDR-BM,Popular Demand Autograph Relics,Brandon Miller,no,yes,yes,,Charlotte Hornets
+PDR-CH,Popular Demand Autograph Relics,Chet Holmgren,no,yes,yes,,Oklahoma City Thunder
+PDR-CP,Popular Demand Autograph Relics,Chris Paul,no,yes,yes,,Los Angeles Clippers
+PDR-CWH,Popular Demand Autograph Relics,Coby White,no,yes,yes,,Chicago Bulls
+PDR-DD,Popular Demand Autograph Relics,Dyson Daniels,no,yes,yes,,Atlanta Hawks
+PDR-DH,Popular Demand Autograph Relics,Dwight Howard,no,yes,yes,,Orlando Magic
+PDR-DJ,Popular Demand Autograph Relics,Derrick Jones Jr.,no,yes,yes,,Los Angeles Clippers
+PDR-DL,Popular Demand Autograph Relics,Dereck Lively II,no,yes,yes,,Dallas Mavericks
+PDR-DV,Popular Demand Autograph Relics,Devin Vassell,no,yes,yes,,San Antonio Spurs
+PDR-DW,Popular Demand Autograph Relics,Derrick White,no,yes,yes,,Boston Celtics
+PDR-GD,Popular Demand Autograph Relics,Gradey Dick,no,yes,yes,,Toronto Raptors
+PDR-IC,Popular Demand Autograph Relics,Isaiah Collier,no,yes,yes,,Utah Jazz
+PDR-IQ,Popular Demand Autograph Relics,Immanuel Quickley,no,yes,yes,,Toronto Raptors
+PDR-IZ,Popular Demand Autograph Relics,Ivica Zubac,no,yes,yes,,Los Angeles Clippers
+PDR-JGI,Popular Demand Autograph Relics,Josh Giddey,no,yes,yes,,Chicago Bulls
+PDR-JH,Popular Demand Autograph Relics,Jrue Holiday,no,yes,yes,,Portland Trail Blazers
+PDR-JJ,Popular Demand Autograph Relics,Jaime Jaquez Jr.,no,yes,yes,,Miami Heat
+PDR-JK,Popular Demand Autograph Relics,Jason Kidd,no,yes,yes,,Dallas Mavericks
+PDR-JM,Popular Demand Autograph Relics,Jamal Murray,no,yes,yes,,Denver Nuggets
+PDR-JP,Popular Demand Autograph Relics,Jordan Poole,no,yes,yes,,New Orleans Pelicans
+PDR-JW,Popular Demand Autograph Relics,Jaylen Wells,no,yes,yes,,Memphis Grizzlies
+PDR-KF,Popular Demand Autograph Relics,Kyle Filipowski,no,yes,yes,,Utah Jazz
+PDR-KW,Popular Demand Autograph Relics,Kel'el Ware,no,yes,yes,,Miami Heat
+PDR-LM,Popular Demand Autograph Relics,Lauri Markkanen,no,yes,yes,,Utah Jazz
+PDR-MG,Popular Demand Autograph Relics,Manu Ginobili,no,yes,yes,,San Antonio Spurs
+PDR-MP,Popular Demand Autograph Relics,Michael Porter Jr.,no,yes,yes,,Brooklyn Nets
+PDR-MT,Popular Demand Autograph Relics,Myles Turner,no,yes,yes,,Milwaukee Bucks
+PDR-PP,Popular Demand Autograph Relics,Payton Pritchard,no,yes,yes,,Boston Celtics
+PDR-RH,Popular Demand Autograph Relics,Ronald Holland II,no,yes,yes,,Detroit Pistons
+PDR-SH,Popular Demand Autograph Relics,Scoot Henderson,no,yes,yes,,Portland Trail Blazers
+PDR-TM,Popular Demand Autograph Relics,Trey Murphy III,no,yes,yes,,New Orleans Pelicans
+PDR-TMG,Popular Demand Autograph Relics,Tracy McGrady,no,yes,yes,,Toronto Raptors
+PDR-TP,Popular Demand Autograph Relics,Tony Parker,no,yes,yes,,San Antonio Spurs
+PDR-TS,Popular Demand Autograph Relics,Terrence Shannon Jr.,no,yes,yes,,Minnesota Timberwolves
+PDR-ZE,Popular Demand Autograph Relics,Zach Edey,no,yes,yes,,Memphis Grizzlies
+IT-AG,Italics Autographs,AJ Green,no,yes,no,,Milwaukee Bucks
+IT-AM,Italics Autographs,Ajay Mitchell,no,yes,no,,Oklahoma City Thunder
+IT-AT,Italics Autographs,Alex Toohey,yes,yes,no,,Golden State Warriors
+IT-AW,Italics Autographs,Amari Williams,yes,yes,no,,Boston Celtics
+IT-BB,Italics Autographs,Brooks Barnhizer,yes,yes,no,,Oklahoma City Thunder
+IT-BC,Italics Autographs,Bub Carrington,no,yes,no,,Washington Wizards
+IT-BH,Italics Autographs,Bones Hyland,no,yes,no,,Minnesota Timberwolves
+IT-BS,Italics Autographs,Ben Sheppard,no,yes,no,,Indiana Pacers
+IT-CL,Italics Autographs,Chaz Lanier,yes,yes,no,,Detroit Pistons
+IT-CW,Italics Autographs,Cason Wallace,no,yes,no,,Oklahoma City Thunder
+IT-DD,Italics Autographs,Dyson Daniels,no,yes,no,,Atlanta Hawks
+IT-DE,Italics Autographs,Danté Exum,no,yes,no,,Dallas Mavericks
+IT-DF,Italics Autographs,Dorian Finney-Smith,no,yes,no,,Houston Rockets
+IT-DH,Italics Autographs,DaRon Holmes II,no,yes,no,,Denver Nuggets
+IT-IZ,Italics Autographs,Ivica Zubac,no,yes,no,,Los Angeles Clippers
+IT-JB,Italics Autographs,Johni Broome,yes,yes,no,,Philadelphia 76ers
+IT-JC,Italics Autographs,Jordan Clarkson,no,yes,no,,New York Knicks
+IT-JH,Italics Autographs,Josh Hart,no,yes,no,,New York Knicks
+IT-JM,Italics Autographs,Jaden McDaniels,no,yes,no,,Minnesota Timberwolves
+IT-JMA,Italics Autographs,Jahmai Mashack,yes,yes,no,,Memphis Grizzlies
+IT-JS,Italics Autographs,Javon Small,yes,yes,no,,Memphis Grizzlies
+IT-JT,Italics Autographs,John Tonje,yes,yes,no,,Utah Jazz
+IT-JV,Italics Autographs,Jarred Vanderbilt,no,yes,no,,Los Angeles Lakers
+IT-JW,Italics Autographs,Jamir Watkins,yes,yes,no,,Washington Wizards
+IT-KB,Italics Autographs,Koby Brea,yes,yes,no,,Phoenix Suns
+IT-KJ,Italics Autographs,Kam Jones,yes,yes,no,,Indiana Pacers
+IT-KS,Italics Autographs,Kobe Sanders,yes,yes,no,,Los Angeles Clippers
+IT-LN,Italics Autographs,Larry Nance Jr.,no,yes,no,,Cleveland Cavaliers
+IT-LO,Italics Autographs,Lachlan Olbrich,yes,yes,no,,Chicago Bulls
+IT-MB,Italics Autographs,Mike Bibby,no,yes,no,,Sacramento Kings
+IT-MM,Italics Autographs,Moses Moody,no,yes,no,,Golden State Warriors
+IT-MP,Italics Autographs,Micah Peavy,yes,yes,no,,New Orleans Pelicans
+IT-MS,Italics Autographs,Max Shulga,yes,yes,no,,Boston Celtics
+IT-MW,Italics Autographs,Mo Williams,no,yes,no,,Cleveland Cavaliers
+IT-NA,Italics Autographs,Nate Archibald,no,yes,no,,Boston Celtics
+IT-NB,Italics Autographs,Nicolas Batum,no,yes,no,,Los Angeles Clippers
+IT-NC,Italics Autographs,Nic Claxton,no,yes,no,,Brooklyn Nets
+IT-NM,Italics Autographs,Nate McMillan,no,yes,no,,Seattle Supersonics
+IT-NN,Italics Autographs,Norm Nixon,no,yes,no,,Los Angeles Lakers
+IT-NP,Italics Autographs,Noah Penda,yes,yes,no,,Orlando Magic
+IT-RD,Italics Autographs,Ricky Davis,no,yes,no,,Cleveland Cavaliers
+IT-RK,Italics Autographs,Ryan Kalkbrenner,yes,yes,no,,Charlotte Hornets
+IT-SJ,Italics Autographs,Sion James,yes,yes,no,,Charlotte Hornets
+IT-TA,Italics Autographs,Tony Allen,no,yes,no,,Boston Celtics
+IT-TAR,Italics Autographs,Trevor Ariza,no,yes,no,,Los Angeles Lakers
+IT-TF,Italics Autographs,T.J. Ford,no,yes,no,,Indiana Pacers
+IT-TL,Italics Autographs,Ty Lawson,no,yes,no,,Denver Nuggets
+IT-TP,Italics Autographs,Taelon Peter,yes,yes,no,,Indiana Pacers
+IT-WR,Italics Autographs,Will Richard,yes,yes,no,,Golden State Warriors
+IT-ZC,Italics Autographs,Zach Collins,no,yes,no,,Chicago Bulls
+PP-CJ,Pristine Pair Dual Autographs,Cade Cunningham;Jalen Brunson,no,yes,no,,
+PP-JC,Pristine Pair Dual Autographs,Cooper Flagg;Jayson Tatum,yes,yes,no,,
+PP-KA,Pristine Pair Dual Autographs,Ace Bailey;Kevin Durant,yes,yes,no,,
+PP-KB,Pristine Pair Dual Autographs,Kon Knueppel;Brandon Miller,yes,yes,no,,
+PP-SA,Pristine Pair Dual Autographs,Stephen Curry;Anthony Edwards,no,yes,no,,
+PP-SD,Pristine Pair Dual Autographs,Dylan Harper;Stephon Castle,yes,yes,no,,
+PP-TP,Pristine Pair Dual Autographs,Paolo Banchero;Trae Young,no,yes,no,,
+PP-TS,Pristine Pair Dual Autographs,Shai Gilgeous-Alexander;Tyrese Haliburton,no,yes,no,,
+PP-YY,Pristine Pair Dual Autographs,Yang Hansen;Yao Ming,yes,yes,no,,
