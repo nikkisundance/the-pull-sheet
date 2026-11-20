@@ -34,7 +34,7 @@
     <summary class="parallel-key-label">Parallels <span class="parallel-count">({{ data.key|length }})</span></summary>
     <div class="parallel-grid">
         {% for variation in data.key %}
-        <span class="variation"><span class="dot {{ variation.name|dot_class }}"></span>{{ variation.name }}{% if variation.print_run %}<span class="print-run">/{{ variation.print_run }}</span>{% endif %}</span>
+        <span class="variation"><span class="dot {{ variation.name|dot_class }}" style="{{ variation.name|dot_style }}"></span>{{ variation.name }}{% if variation.print_run %}<span class="print-run">/{{ variation.print_run }}</span>{% endif %}</span>
         {% endfor %}
     </div>
 </details>
