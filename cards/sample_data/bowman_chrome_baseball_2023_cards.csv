@@ -1,0 +1,329 @@
+card_number,subset,players,team,is_rookie,notes
+1,Base,Edouard Julien,Minnesota Twins,yes,
+2,Base,Mookie Betts,Los Angeles Dodgers,no,
+3,Base,Garrett Mitchell,Milwaukee Brewers,yes,
+4,Base,Nolan Jones,Colorado Rockies,yes,
+5,Base,Corbin Carroll,Arizona Diamondbacks,yes,
+6,Base,Bo Bichette,Toronto Blue Jays,no,
+7,Base,Bobby Miller,Los Angeles Dodgers,yes,
+8,Base,Max Scherzer,New York Mets,no,
+9,Base,Enmanuel Valdez,Boston Red Sox,yes,
+10,Base,Gunnar Henderson,Baltimore Orioles,yes,
+11,Base,Anthony Volpe,New York Yankees,yes,
+12,Base,Miguel Cabrera,Detroit Tigers,no,
+13,Base,Javier Báez,Detroit Tigers,no,
+14,Base,Drew Waters,Kansas City Royals,yes,
+15,Base,Brett Baty,New York Mets,yes,
+16,Base,Seiya Suzuki,Chicago Cubs,no,
+17,Base,Adley Rutschman,Baltimore Orioles,yes,
+18,Base,Jordan Walker,St. Louis Cardinals,yes,
+19,Base,Vladimir Guerrero Jr.,Toronto Blue Jays,no,
+20,Base,Oscar Colás,Chicago White Sox,yes,
+21,Base,Josh Jung,Texas Rangers,yes,
+22,Base,Grayson Rodriguez,Baltimore Orioles,yes,
+23,Base,Ezequiel Tovar,Colorado Rockies,yes,
+24,Base,Francisco Lindor,New York Mets,no,
+25,Base,Yordan Alvarez,Houston Astros,no,
+26,Base,Brayan Rocchio,Cleveland Guardians,yes,
+27,Base,Xander Bogaerts,San Diego Padres,no,
+28,Base,Fernando Tatis Jr.,San Diego Padres,no,
+29,Base,Riley Greene,Detroit Tigers,yes,
+30,Base,Maikel Garcia,Kansas City Royals,yes,
+31,Base,Michael Harris II,Atlanta Braves,yes,
+32,Base,Triston Casas,Boston Red Sox,yes,
+33,Base,Oswaldo Cabrera,New York Yankees,yes,
+34,Base,Paul Goldschmidt,St. Louis Cardinals,no,
+35,Base,Francisco Álvarez,New York Mets,yes,
+36,Base,Ben Joyce,Los Angeles Angels,yes,
+37,Base,Vaughn Grissom,Atlanta Braves,yes,
+38,Base,Casey Schmitt,San Francisco Giants,yes,
+39,Base,Pete Alonso,New York Mets,no,
+40,Base,Miguel Vargas,Los Angeles Dodgers,yes,
+41,Base,Joey Wiemer,Milwaukee Brewers,yes,
+42,Base,Brice Turang,Milwaukee Brewers,yes,
+43,Base,Mark Vientos,New York Mets,yes,
+44,Base,Oswald Peraza,New York Yankees,yes,
+45,Base,Kris Bryant,Colorado Rockies,no,
+46,Base,Esteury Ruiz,Oakland Athletics,yes,
+47,Base,Freddie Freeman,Los Angeles Dodgers,no,
+48,Base,Nolan Gorman,St. Louis Cardinals,yes,
+49,Base,Bo Naylor,Cleveland Guardians,yes,
+50,Base,Joey Votto,Cincinnati Reds,no,
+51,Base,Logan O'Hoppe,Los Angeles Angels,yes,
+52,Base,Spencer Steer,Cincinnati Reds,yes,
+53,Base,Jazz Chisholm Jr.,Miami Marlins,no,
+54,Base,Michael Busch,Los Angeles Dodgers,yes,
+55,Base,Rhys Hoskins,Philadelphia Phillies,no,
+56,Base,Miguel Amaya,Chicago Cubs,yes,
+57,Base,Christian Yelich,Milwaukee Brewers,no,
+58,Base,Corey Seager,Texas Rangers,no,
+59,Base,Gabriel Moreno,Arizona Diamondbacks,yes,
+60,Base,Patrick Bailey,San Francisco Giants,yes,
+61,Base,Jeremy Peña,Houston Astros,no,
+62,Base,Nolan Arenado,St. Louis Cardinals,no,
+63,Base,Aaron Judge,New York Yankees,no,
+64,Base,Zach Neto,Los Angeles Angels,yes,
+65,Base,Matt Mervis,Chicago Cubs,yes,
+66,Base,Anthony Rizzo,New York Yankees,no,
+67,Base,Shohei Ohtani,Los Angeles Angels,no,
+68,Base,James Outman,Los Angeles Dodgers,yes,
+69,Base,Hunter Brown,Houston Astros,yes,
+70,Base,Wander Franco,Tampa Bay Rays,no,
+71,Base,Christopher Morel,Chicago Cubs,yes,
+72,Base,Liover Peguero,Pittsburgh Pirates,yes,
+73,Base,Manny Machado,San Diego Padres,no,
+74,Base,CJ Abrams,Washington Nationals,no,
+75,Base,Masataka Yoshida,Boston Red Sox,yes,
+76,Base,Luis Robert,Chicago White Sox,no,
+77,Base,Kodai Senga,New York Mets,yes,
+78,Base,Oneil Cruz,Pittsburgh Pirates,no,
+79,Base,Bobby Witt Jr.,Kansas City Royals,no,
+80,Base,Byron Buxton,Minnesota Twins,no,
+81,Base,Julio Rodríguez,Seattle Mariners,no,
+82,Base,Taj Bradley,Tampa Bay Rays,yes,
+83,Base,Rafael Devers,Boston Red Sox,no,
+84,Base,Matt Olson,Atlanta Braves,no,
+85,Base,Carlos Correa,Minnesota Twins,no,
+86,Base,Joey Ortiz,Baltimore Orioles,yes,
+87,Base,Luis Arraez,Miami Marlins,no,
+88,Base,Tanner Bibee,Cleveland Guardians,yes,
+89,Base,Mike Trout,Los Angeles Angels,no,
+90,Base,Eury Pérez,Miami Marlins,yes,
+91,Base,Vinnie Pasquantino,Kansas City Royals,yes,
+92,Base,Bryce Miller,Seattle Mariners,yes,
+93,Base,Ronald Acuña Jr.,Atlanta Braves,no,
+94,Base,Matt McLain,Cincinnati Reds,yes,
+95,Base,Shea Langeliers,Oakland Athletics,yes,
+96,Base,Juan Soto,San Diego Padres,no,
+97,Base,Bryce Harper,Philadelphia Phillies,no,
+98,Base,Gerrit Cole,New York Yankees,no,
+99,Base,Giancarlo Stanton,New York Yankees,no,
+100,Base,José Ramírez,Cleveland Guardians,no,
+BCP-151,Chrome Prospects,Juan Benjamin,Cleveland Guardians,no,1st Bowman card
+BCP-152,Chrome Prospects,Oswaldo Osorio,Los Angeles Dodgers,no,1st Bowman card
+BCP-153,Chrome Prospects,Jun-Seok Shim,Pittsburgh Pirates,no,1st Bowman card
+BCP-154,Chrome Prospects,Daiverson Gutierrez,New York Mets,no,1st Bowman card
+BCP-155,Chrome Prospects,Luis Torres,Los Angeles Angels,no,1st Bowman card
+BCP-156,Chrome Prospects,Felnin Celesten,Seattle Mariners,no,1st Bowman card
+BCP-157,Chrome Prospects,Xavier Isaac,Tampa Bay Rays,no,
+BCP-158,Chrome Prospects,Deyvison De Los Santos,Arizona Diamondbacks,no,
+BCP-159,Chrome Prospects,Javier Rivas,Pittsburgh Pirates,no,1st Bowman card
+BCP-160,Chrome Prospects,Gavin Cross,Kansas City Royals,no,
+BCP-161,Chrome Prospects,Dangelo Sarmiento,New York Mets,no,1st Bowman card
+BCP-162,Chrome Prospects,Junior Caminero,Tampa Bay Rays,no,
+BCP-163,Chrome Prospects,Enmanuel Bonilla,Toronto Blue Jays,no,1st Bowman card
+BCP-164,Chrome Prospects,Jesus Caba,Philadelphia Phillies,no,1st Bowman card
+BCP-165,Chrome Prospects,Colson Montgomery,Chicago White Sox,no,
+BCP-166,Chrome Prospects,Anthony Gutierrez,Texas Rangers,no,
+BCP-167,Chrome Prospects,Blaze Jordan,Boston Red Sox,no,
+BCP-168,Chrome Prospects,Luis Serna,New York Yankees,no,1st Bowman card
+BCP-169,Chrome Prospects,Edwin Solano,Washington Nationals,no,1st Bowman card
+BCP-170,Chrome Prospects,Termarr Johnson,Pittsburgh Pirates,no,
+BCP-171,Chrome Prospects,Ethan Salas,San Diego Padres,no,1st Bowman card
+BCP-172,Chrome Prospects,Josue De Paula,Los Angeles Dodgers,no,
+BCP-173,Chrome Prospects,Hans Montero,New York Yankees,no,1st Bowman card
+BCP-174,Chrome Prospects,Drew Gilbert,Houston Astros,no,
+BCP-175,Chrome Prospects,Victor Izturis,Cleveland Guardians,no,1st Bowman card
+BCP-176,Chrome Prospects,Marco Luciano,San Francisco Giants,no,
+BCP-177,Chrome Prospects,Elian Soto,Washington Nationals,no,1st Bowman card
+BCP-178,Chrome Prospects,Spencer Jones,New York Yankees,no,
+BCP-179,Chrome Prospects,Miguel Tamares,Tampa Bay Rays,no,1st Bowman card
+BCP-180,Chrome Prospects,Michael Arroyo,Seattle Mariners,no,
+BCP-181,Chrome Prospects,Jacob Reimer,New York Mets,no,1st Bowman card
+BCP-182,Chrome Prospects,Samuel Munoz,Los Angeles Dodgers,no,
+BCP-183,Chrome Prospects,Carter Young,Baltimore Orioles,no,1st Bowman card
+BCP-184,Chrome Prospects,Janero Miller,Miami Marlins,no,1st Bowman card
+BCP-185,Chrome Prospects,Edryn Rodriguez,Seattle Mariners,no,1st Bowman card
+BCP-186,Chrome Prospects,Camilo Diaz,Houston Astros,no,1st Bowman card
+BCP-187,Chrome Prospects,Jesus Galiz,Los Angeles Dodgers,no,1st Bowman card
+BCP-188,Chrome Prospects,Brandon Mayea,New York Yankees,no,1st Bowman card
+BCP-189,Chrome Prospects,Sebastian Walcott,Texas Rangers,no,1st Bowman card
+BCP-190,Chrome Prospects,Nelson Rada,Los Angeles Angels,no,
+BCP-191,Chrome Prospects,Keiner Delgado,New York Yankees,no,1st Bowman card
+BCP-192,Chrome Prospects,Ludwing Espinoza,Chicago Cubs,no,1st Bowman card
+BCP-193,Chrome Prospects,Bryan Acuña,Minnesota Twins,no,
+BCP-194,Chrome Prospects,Luis Almeyda,Baltimore Orioles,no,1st Bowman card
+BCP-195,Chrome Prospects,Jose Gerardo,Miami Marlins,no,1st Bowman card
+BCP-196,Chrome Prospects,Jacob Melton,Houston Astros,no,
+BCP-197,Chrome Prospects,Jonathan Mejia,St. Louis Cardinals,no,
+BCP-198,Chrome Prospects,Raymond Mola,Pittsburgh Pirates,no,1st Bowman card
+BCP-199,Chrome Prospects,Roderick Arias,New York Yankees,no,
+BCP-200,Chrome Prospects,Luis Guanipa,Atlanta Braves,no,1st Bowman card
+BCP-201,Chrome Prospects,Kevin Parada,New York Mets,no,
+BCP-202,Chrome Prospects,Yasser Mercedes,Minnesota Twins,no,
+BCP-203,Chrome Prospects,Ariel Castro,Minnesota Twins,no,1st Bowman card
+BCP-204,Chrome Prospects,Cristofer Torin,Arizona Diamondbacks,no,1st Bowman card
+BCP-205,Chrome Prospects,Angel Cepeda,Chicago Cubs,no,1st Bowman card
+BCP-206,Chrome Prospects,Jadher Areinamo,Milwaukee Brewers,no,1st Bowman card
+BCP-207,Chrome Prospects,Anderson De Los Santos,Baltimore Orioles,no,1st Bowman card
+BCP-208,Chrome Prospects,Axiel Plaz,Pittsburgh Pirates,no,1st Bowman card
+BCP-209,Chrome Prospects,Cristhian Vaquero,Washington Nationals,no,
+BCP-210,Chrome Prospects,Marcelo Mayer,Boston Red Sox,no,
+BCP-211,Chrome Prospects,Alex Ramirez,New York Mets,no,
+BCP-212,Chrome Prospects,Brady House,Washington Nationals,no,
+BCP-213,Chrome Prospects,Gabriel Gonzalez,Seattle Mariners,no,
+BCP-214,Chrome Prospects,Elijah Green,Washington Nationals,no,
+BCP-215,Chrome Prospects,Jace Jung,Detroit Tigers,no,
+BCP-216,Chrome Prospects,Jett Williams,New York Mets,no,
+BCP-217,Chrome Prospects,Justin Crawford,Philadelphia Phillies,no,
+BCP-218,Chrome Prospects,Joendry Vargas,Los Angeles Dodgers,no,1st Bowman card
+BCP-219,Chrome Prospects,Adan Sanchez,Chicago Cubs,no,1st Bowman card
+BCP-220,Chrome Prospects,Roman Anthony,Boston Red Sox,no,
+BCP-221,Chrome Prospects,Yosy Galan,Texas Rangers,no,1st Bowman card
+BCP-222,Chrome Prospects,Rayner Arias,San Francisco Giants,no,1st Bowman card
+BCP-223,Chrome Prospects,Miguel Bleis,Boston Red Sox,no,
+BCP-224,Chrome Prospects,James Wood,Washington Nationals,no,
+BCP-225,Chrome Prospects,Jasson Domínguez,New York Yankees,no,
+BCP-226,Chrome Prospects,Jaison Chourio,Cleveland Guardians,no,
+BCP-227,Chrome Prospects,Jackson Holliday,Baltimore Orioles,no,
+BCP-228,Chrome Prospects,Welbyn Francisca,Cleveland Guardians,no,1st Bowman card
+BCP-229,Chrome Prospects,Kevin Ereu,Milwaukee Brewers,no,1st Bowman card
+BCP-230,Chrome Prospects,Luisangel Acuña,Texas Rangers,no,
+BCP-231,Chrome Prospects,Derniche Valdez,Chicago Cubs,no,1st Bowman card
+BCP-232,Chrome Prospects,William Bergolla,Philadelphia Phillies,no,
+BCP-233,Chrome Prospects,Lazaro Montes,Seattle Mariners,no,
+BCP-234,Chrome Prospects,Bladimir Restituyo,Colorado Rockies,no,1st Bowman card
+BCP-235,Chrome Prospects,Dyan Jorge,Colorado Rockies,no,
+BCP-236,Chrome Prospects,Hendry Chivilli,Minnesota Twins,no,1st Bowman card
+BCP-237,Chrome Prospects,Andy Acevedo,Washington Nationals,no,1st Bowman card
+BCP-238,Chrome Prospects,Alfredo Duno,Cincinnati Reds,no,1st Bowman card
+BCP-239,Chrome Prospects,Cam Collier,Cincinnati Reds,no,
+BCP-240,Chrome Prospects,Brailer Guerrero,Tampa Bay Rays,no,1st Bowman card
+BCP-241,Chrome Prospects,Samuel Zavala,San Diego Padres,no,
+BCP-242,Chrome Prospects,Arnaldo Lantigua,Los Angeles Dodgers,no,1st Bowman card
+BCP-243,Chrome Prospects,Jacob Berry,Miami Marlins,no,
+BCP-244,Chrome Prospects,Jackson Merrill,San Diego Padres,no,
+BCP-245,Chrome Prospects,Brooks Brannon,Boston Red Sox,no,1st Bowman card
+BCP-246,Chrome Prospects,Jackson Chourio,Milwaukee Brewers,no,
+BCP-247,Chrome Prospects,Jordan Lawlar,Arizona Diamondbacks,no,
+BCP-248,Chrome Prospects,Brooks Lee,Minnesota Twins,no,
+BCP-249,Chrome Prospects,Druw Jones,Arizona Diamondbacks,no,
+BCP-250,Chrome Prospects,Adrian Pinto,Toronto Blue Jays,no,1st Bowman card
+BCP-251,Chrome Prospects RetroFractor Variation,George Herman Ruth,Boston Red Sox,no,Retro tribute parallel of a retired legend
+BCP-252,Chrome Prospects RetroFractor Variation,Roberto Clemente,Pittsburgh Pirates,no,Retro tribute parallel of a retired legend
+BCP-253,Chrome Prospects RetroFractor Variation,Johnny Bench,Cincinnati Reds,no,Retro tribute parallel of a retired legend
+WBC-1,Base WBC Flag Refractor Variation,Bo Naylor,Cleveland Guardians,no,Represents Canada in the 2023 World Baseball Classic
+WBC-2,Base WBC Flag Refractor Variation,Freddie Freeman,Los Angeles Dodgers,no,Represents Canada in the 2023 World Baseball Classic
+WBC-3,Base WBC Flag Refractor Variation,Edouard Julien,Minnesota Twins,no,Represents Canada in the 2023 World Baseball Classic
+WBC-4,Base WBC Flag Refractor Variation,Denzel Clarke,,no,Represents Canada in the 2023 World Baseball Classic
+WBC-5,Base WBC Flag Refractor Variation,Owen Caissie,,no,Represents Canada in the 2023 World Baseball Classic
+WBC-6,Base WBC Flag Refractor Variation,Tyler O'Neill,,no,Represents Canada in the 2023 World Baseball Classic
+WBC-7,Base WBC Flag Refractor Variation,Otto Lopez,,no,Represents Canada in the 2023 World Baseball Classic
+WBC-8,Base WBC Flag Refractor Variation,Abraham Toro,,no,Represents Canada in the 2023 World Baseball Classic
+WBC-9,Base WBC Flag Refractor Variation,Dasan Brown,,no,Represents Canada in the 2023 World Baseball Classic
+WBC-10,Base WBC Flag Refractor Variation,Yu Chang,,no,Represents Chinese Taipei in the 2023 World Baseball Classic
+WBC-11,Base WBC Flag Refractor Variation,Po-Jung Wang,,no,Represents Chinese Taipei in the 2023 World Baseball Classic
+WBC-12,Base WBC Flag Refractor Variation,Jorge Alfaro,,no,Represents Colombia in the 2023 World Baseball Classic
+WBC-13,Base WBC Flag Refractor Variation,Jordan Diaz,,no,Represents Colombia in the 2023 World Baseball Classic
+WBC-14,Base WBC Flag Refractor Variation,Dayan Frias,,no,Represents Colombia in the 2023 World Baseball Classic
+WBC-15,Base WBC Flag Refractor Variation,Gio Urshela,,no,Represents Colombia in the 2023 World Baseball Classic
+WBC-16,Base WBC Flag Refractor Variation,Yoán Moncada,,no,Represents Cuba in the 2023 World Baseball Classic
+WBC-17,Base WBC Flag Refractor Variation,Luis Robert,Chicago White Sox,no,Represents Cuba in the 2023 World Baseball Classic
+WBC-18,Base WBC Flag Refractor Variation,Kunwoo Park,,no,Represents Korea in the 2023 World Baseball Classic
+WBC-19,Base WBC Flag Refractor Variation,Sandy Alcantara,,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-20,Base WBC Flag Refractor Variation,Rafael Devers,Boston Red Sox,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-21,Base WBC Flag Refractor Variation,Wander Franco,Tampa Bay Rays,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-22,Base WBC Flag Refractor Variation,Manny Machado,San Diego Padres,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-23,Base WBC Flag Refractor Variation,Ketel Marte,,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-24,Base WBC Flag Refractor Variation,Jeremy Peña,Houston Astros,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-25,Base WBC Flag Refractor Variation,Teoscar Hernández,,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-26,Base WBC Flag Refractor Variation,Eloy Jiménez,,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-27,Base WBC Flag Refractor Variation,Julio Rodríguez,Seattle Mariners,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-28,Base WBC Flag Refractor Variation,Juan Soto,San Diego Padres,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-29,Base WBC Flag Refractor Variation,Nelson Cruz,,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-30,Base WBC Flag Refractor Variation,Roansy Contreras,,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-31,Base WBC Flag Refractor Variation,Johnny Cueto,,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-32,Base WBC Flag Refractor Variation,Bryan Abreu,,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-33,Base WBC Flag Refractor Variation,Cristian Javier,,no,Represents Dominican Republic in the 2023 World Baseball Classic
+WBC-34,Base WBC Flag Refractor Variation,Nien-Ting Wu,,no,Represents Chinese Taipei in the 2023 World Baseball Classic
+WBC-35,Base WBC Flag Refractor Variation,Harry Ford,,no,Represents Great Britain in the 2023 World Baseball Classic
+WBC-36,Base WBC Flag Refractor Variation,D'Shawn Knowles,,no,Represents Great Britain in the 2023 World Baseball Classic
+WBC-37,Base WBC Flag Refractor Variation,Zack Gelof,,no,Represents Israel in the 2023 World Baseball Classic
+WBC-38,Base WBC Flag Refractor Variation,Matt Mervis,Chicago Cubs,no,Represents Israel in the 2023 World Baseball Classic
+WBC-39,Base WBC Flag Refractor Variation,Joc Pederson,,no,Represents Israel in the 2023 World Baseball Classic
+WBC-40,Base WBC Flag Refractor Variation,Vinnie Pasquantino,Kansas City Royals,no,Represents Italy in the 2023 World Baseball Classic
+WBC-41,Base WBC Flag Refractor Variation,Sal Frelick,,no,Represents Italy in the 2023 World Baseball Classic
+WBC-42,Base WBC Flag Refractor Variation,Nicky Lopez,,no,Represents Italy in the 2023 World Baseball Classic
+WBC-43,Base WBC Flag Refractor Variation,David Fletcher,,no,Represents Italy in the 2023 World Baseball Classic
+WBC-44,Base WBC Flag Refractor Variation,Yu Darvish,,no,Represents Japan in the 2023 World Baseball Classic
+WBC-45,Base WBC Flag Refractor Variation,Shohei Ohtani,Los Angeles Angels,no,Represents Japan in the 2023 World Baseball Classic
+WBC-46,Base WBC Flag Refractor Variation,Lars Nootbaar,,no,Represents Japan in the 2023 World Baseball Classic
+WBC-47,Base WBC Flag Refractor Variation,Masataka Yoshida,Boston Red Sox,no,Represents Japan in the 2023 World Baseball Classic
+WBC-48,Base WBC Flag Refractor Variation,Shugo Maki,,no,Represents Japan in the 2023 World Baseball Classic
+WBC-49,Base WBC Flag Refractor Variation,Roki Sasaki,,no,Represents Japan in the 2023 World Baseball Classic
+WBC-50,Base WBC Flag Refractor Variation,Munetaka Murakami,,no,Represents Japan in the 2023 World Baseball Classic
+WBC-51,Base WBC Flag Refractor Variation,Yoshinobu Yamamoto,,no,Represents Japan in the 2023 World Baseball Classic
+WBC-52,Base WBC Flag Refractor Variation,Tetsuto Yamada,,no,Represents Japan in the 2023 World Baseball Classic
+WBC-53,Base WBC Flag Refractor Variation,Kensuke Kondoh,,no,Represents Japan in the 2023 World Baseball Classic
+WBC-54,Base WBC Flag Refractor Variation,Kazuma Okamoto,,no,Represents Japan in the 2023 World Baseball Classic
+WBC-55,Base WBC Flag Refractor Variation,Tommy Edman,,no,Represents Korea in the 2023 World Baseball Classic
+WBC-56,Base WBC Flag Refractor Variation,Jung HOO Lee,,no,Represents Korea in the 2023 World Baseball Classic
+WBC-57,Base WBC Flag Refractor Variation,Ha-Seong Kim,,no,Represents Korea in the 2023 World Baseball Classic
+WBC-58,Base WBC Flag Refractor Variation,Jonathan Aranda,,no,Represents Mexico in the 2023 World Baseball Classic
+WBC-59,Base WBC Flag Refractor Variation,Randy Arozarena,,no,Represents Mexico in the 2023 World Baseball Classic
+WBC-60,Base WBC Flag Refractor Variation,Jarren Duran,,no,Represents Mexico in the 2023 World Baseball Classic
+WBC-61,Base WBC Flag Refractor Variation,Alek Thomas,,no,Represents Mexico in the 2023 World Baseball Classic
+WBC-62,Base WBC Flag Refractor Variation,Alex Verdugo,,no,Represents Mexico in the 2023 World Baseball Classic
+WBC-63,Base WBC Flag Refractor Variation,Julio Urías,,no,Represents Mexico in the 2023 World Baseball Classic
+WBC-64,Base WBC Flag Refractor Variation,Joey Meneses,,no,Represents Mexico in the 2023 World Baseball Classic
+WBC-65,Base WBC Flag Refractor Variation,Xander Bogaerts,San Diego Padres,no,Represents Netherlands in the 2023 World Baseball Classic
+WBC-66,Base WBC Flag Refractor Variation,Didi Gregorius,,no,Represents Netherlands in the 2023 World Baseball Classic
+WBC-67,Base WBC Flag Refractor Variation,Richie Palacios,,no,Represents Netherlands in the 2023 World Baseball Classic
+WBC-68,Base WBC Flag Refractor Variation,Jonathan Loáisiga,,no,Represents Nicaragua in the 2023 World Baseball Classic
+WBC-69,Base WBC Flag Refractor Variation,Carlos Rodriguez,,no,Represents Nicaragua in the 2023 World Baseball Classic
+WBC-70,Base WBC Flag Refractor Variation,Jose Ramos,,no,Represents Panama in the 2023 World Baseball Classic
+WBC-71,Base WBC Flag Refractor Variation,José Berríos,,no,Represents Puerto Rico in the 2023 World Baseball Classic
+WBC-72,Base WBC Flag Refractor Variation,Edwin Díaz,,no,Represents Puerto Rico in the 2023 World Baseball Classic
+WBC-73,Base WBC Flag Refractor Variation,Marcus Stroman,,no,Represents Puerto Rico in the 2023 World Baseball Classic
+WBC-74,Base WBC Flag Refractor Variation,MJ Melendez,,no,Represents Puerto Rico in the 2023 World Baseball Classic
+WBC-75,Base WBC Flag Refractor Variation,Christian Vázquez,,no,Represents Puerto Rico in the 2023 World Baseball Classic
+WBC-76,Base WBC Flag Refractor Variation,Javier Báez,Detroit Tigers,no,Represents Puerto Rico in the 2023 World Baseball Classic
+WBC-77,Base WBC Flag Refractor Variation,Francisco Lindor,New York Mets,no,Represents Puerto Rico in the 2023 World Baseball Classic
+WBC-78,Base WBC Flag Refractor Variation,Eddie Rosario,,no,Represents Puerto Rico in the 2023 World Baseball Classic
+WBC-79,Base WBC Flag Refractor Variation,Nelson Velázquez,,no,Represents Puerto Rico in the 2023 World Baseball Classic
+WBC-80,Base WBC Flag Refractor Variation,Pete Alonso,New York Mets,no,Represents United States in the 2023 World Baseball Classic
+WBC-81,Base WBC Flag Refractor Variation,Tim Anderson,,no,Represents United States in the 2023 World Baseball Classic
+WBC-82,Base WBC Flag Refractor Variation,Nolan Arenado,St. Louis Cardinals,no,Represents United States in the 2023 World Baseball Classic
+WBC-83,Base WBC Flag Refractor Variation,Paul Goldschmidt,St. Louis Cardinals,no,Represents United States in the 2023 World Baseball Classic
+WBC-84,Base WBC Flag Refractor Variation,Trea Turner,,no,Represents United States in the 2023 World Baseball Classic
+WBC-85,Base WBC Flag Refractor Variation,Bobby Witt Jr.,Kansas City Royals,no,Represents United States in the 2023 World Baseball Classic
+WBC-86,Base WBC Flag Refractor Variation,Mookie Betts,Los Angeles Dodgers,no,Represents United States in the 2023 World Baseball Classic
+WBC-87,Base WBC Flag Refractor Variation,Jeff McNeil,,no,Represents United States in the 2023 World Baseball Classic
+WBC-88,Base WBC Flag Refractor Variation,Cedric Mullins,,no,Represents United States in the 2023 World Baseball Classic
+WBC-89,Base WBC Flag Refractor Variation,Kyle Schwarber,,no,Represents United States in the 2023 World Baseball Classic
+WBC-90,Base WBC Flag Refractor Variation,Mike Trout,Los Angeles Angels,no,Represents United States in the 2023 World Baseball Classic
+WBC-91,Base WBC Flag Refractor Variation,Kyle Tucker,,no,Represents United States in the 2023 World Baseball Classic
+WBC-92,Base WBC Flag Refractor Variation,Salvador Perez,,no,Represents Venezuela in the 2023 World Baseball Classic
+WBC-93,Base WBC Flag Refractor Variation,Miguel Cabrera,Detroit Tigers,no,Represents Venezuela in the 2023 World Baseball Classic
+WBC-94,Base WBC Flag Refractor Variation,Ronald Acuña Jr.,Atlanta Braves,no,Represents Venezuela in the 2023 World Baseball Classic
+WBC-95,Base WBC Flag Refractor Variation,Gleyber Torres,,no,Represents Venezuela in the 2023 World Baseball Classic
+WBC-96,Base WBC Flag Refractor Variation,Eugenio Suárez,,no,Represents Venezuela in the 2023 World Baseball Classic
+WBC-97,Base WBC Flag Refractor Variation,Andrés Giménez,,no,Represents Venezuela in the 2023 World Baseball Classic
+WBC-98,Base WBC Flag Refractor Variation,Eduardo Escobar,,no,Represents Venezuela in the 2023 World Baseball Classic
+WBC-99,Base WBC Flag Refractor Variation,Luis Arraez,Miami Marlins,no,Represents Venezuela in the 2023 World Baseball Classic
+WBC-100,Base WBC Flag Refractor Variation,Jose Altuve,,no,Represents Venezuela in the 2023 World Baseball Classic
+5,Base Color Run Rookies,Corbin Carroll,Arizona Diamondbacks,yes,
+10,Base Color Run Rookies,Gunnar Henderson,Baltimore Orioles,yes,
+11,Base Color Run Rookies,Anthony Volpe,New York Yankees,yes,
+15,Base Color Run Rookies,Brett Baty,New York Mets,yes,
+17,Base Color Run Rookies,Adley Rutschman,Baltimore Orioles,yes,
+18,Base Color Run Rookies,Jordan Walker,St. Louis Cardinals,yes,
+29,Base Color Run Rookies,Riley Greene,Detroit Tigers,yes,
+44,Base Color Run Rookies,Oswald Peraza,New York Yankees,yes,
+48,Base Color Run Rookies,Nolan Gorman,St. Louis Cardinals,yes,
+75,Base Color Run Rookies,Masataka Yoshida,Boston Red Sox,yes,
+5,Base Rookie Image Variations,Corbin Carroll,Arizona Diamondbacks,yes,
+10,Base Rookie Image Variations,Gunnar Henderson,Baltimore Orioles,yes,
+15,Base Rookie Image Variations,Brett Baty,New York Mets,yes,
+17,Base Rookie Image Variations,Adley Rutschman,Baltimore Orioles,yes,
+23,Base Rookie Image Variations,Ezequiel Tovar,Colorado Rockies,yes,
+29,Base Rookie Image Variations,Riley Greene,Detroit Tigers,yes,
+31,Base Rookie Image Variations,Michael Harris II,Atlanta Braves,yes,
+32,Base Rookie Image Variations,Triston Casas,Boston Red Sox,yes,
+35,Base Rookie Image Variations,Francisco Álvarez,New York Mets,yes,
+40,Base Rookie Image Variations,Miguel Vargas,Los Angeles Dodgers,yes,
+44,Base Rookie Image Variations,Oswald Peraza,New York Yankees,yes,
+48,Base Rookie Image Variations,Nolan Gorman,St. Louis Cardinals,yes,
+71,Base Rookie Image Variations,Christopher Morel,Chicago Cubs,yes,
+75,Base Rookie Image Variations,Masataka Yoshida,Boston Red Sox,yes,
+77,Base Rookie Image Variations,Kodai Senga,New York Mets,yes,
