@@ -155,6 +155,47 @@ h2.page-title {
     margin: 0 0 1.5rem;
 }
 
+/* Sport quick-filter pills */
+.sport-pills {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.sport-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.4rem 0.9rem;
+    text-decoration: none;
+    transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.sport-pill:hover { text-decoration: none; border-color: var(--primary-border); color: var(--primary); }
+
+.sport-pill.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--primary-ink);
+}
+
+.sport-pill.active .sport-pill-count { color: rgba(255, 255, 255, 0.75); }
+
+.sport-pill-count { color: var(--text-muted); font-weight: 400; }
+
+.sport-pill[data-sport="Football"]:not(.active):hover { border-color: var(--rose-border); color: var(--rose); }
+.sport-pill[data-sport="Basketball"]:not(.active):hover { border-color: rgba(234, 88, 12, 0.32); color: var(--orange); }
+.sport-pill[data-sport="Baseball"]:not(.active):hover { border-color: var(--accent-border); color: var(--accent); }
+.sport-pill[data-sport="Soccer"]:not(.active):hover { border-color: var(--teal-border); color: var(--teal); }
+.sport-pill[data-sport="Hockey"]:not(.active):hover { border-color: rgba(8, 145, 178, 0.32); color: var(--aqua); }
+
 /* Filter bar */
 form.filters {
     display: flex;
@@ -205,7 +246,7 @@ form.filters button:hover { background: #4361b8; }
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 1.1rem 1.2rem;
+    overflow: hidden;
     transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
 }
 
@@ -216,18 +257,51 @@ form.filters button:hover { background: #4361b8; }
     transform: translateY(-2px);
 }
 
+.set-tile-image {
+    position: relative;
+    height: 175px;
+    background: var(--bg);
+    overflow: hidden;
+}
+
+.set-tile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 15%;
+    display: block;
+}
+
+.set-tile-fallback {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--border);
+}
+
+.set-tile-body {
+    padding: 1rem 1.2rem 1.1rem;
+}
+
 .set-tile .sport-tag {
+    position: absolute;
+    top: 0.6rem;
+    left: 0.6rem;
     display: inline-block;
     font-size: 0.72rem;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.04em;
     color: var(--accent);
-    background: var(--accent-soft);
+    background: var(--surface);
     border: 1px solid var(--accent-border);
     padding: 0.15rem 0.5rem;
     border-radius: 999px;
-    margin-bottom: 0.6rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
 }
 
 .set-tile[data-sport="Football"] .sport-tag { color: var(--rose); background: var(--rose-soft); border-color: var(--rose-border); }

@@ -1,7 +1,7 @@
-from django.db.models import Count, Q
+from django.db.models import Count, Prefetch, Q
 from django.views.generic import DetailView, ListView
 
-from .models import Card, Manufacturer, Set, Sport
+from .models import Card, Manufacturer, Set, SetImage, Sport
 
 
 class SetListView(ListView):
@@ -15,6 +15,13 @@ class SetListView(ListView):
             super().get_queryset()
             .select_related('sport', 'manufacturer')
             .annotate(card_count=Count('cards'))
+            .prefetch_related(
+                Prefetch(
+                    'images',
+                    queryset=SetImage.objects.order_by('order', 'id'),
+                    to_attr='cover_images',
+                )
+            )
             .order_by('-year', 'name')
         )
         sport = self.request.GET.get('sport')
@@ -30,7 +37,7 @@ class SetListView(ListView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        context['sports'] = Sport.objects.all()
+        context['sports'] = Sport.objects.annotate(set_count=Count('sets')).order_by('name')
         context['manufacturers'] = Manufacturer.objects.all()
         context['selected_sport'] = self.request.GET.get('sport', '')
         context['selected_manufacturer'] = self.request.GET.get('manufacturer', '')

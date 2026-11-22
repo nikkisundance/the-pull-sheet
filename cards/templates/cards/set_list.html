@@ -3,16 +3,18 @@
 {% block title %}Sets - Trading Card Checklists{% endblock %}
 
 {% block content %}
-<h2 class="page-title">Checklists</h2>
-<p class="subtitle">Browse full checklists by set, sport, or manufacturer.</p>
+<h2 class="page-title">The Checklist Vault</h2>
+<p class="subtitle">Full checklists, parallels, and print runs for every set &mdash; browse by sport, manufacturer, or year.</p>
+
+<div class="sport-pills">
+    <a class="sport-pill {% if not selected_sport %}active{% endif %}" href="{% url 'cards:set_list' %}">All sports</a>
+    {% for sport in sports %}
+        <a class="sport-pill {% if selected_sport == sport.id|stringformat:'s' %}active{% endif %}" data-sport="{{ sport.name }}" href="?sport={{ sport.id }}">{{ sport.name }} <span class="sport-pill-count">{{ sport.set_count }}</span></a>
+    {% endfor %}
+</div>
 
 <form class="filters" method="get">
-    <select name="sport">
-        <option value="">All sports</option>
-        {% for sport in sports %}
-            <option value="{{ sport.id }}" {% if selected_sport == sport.id|stringformat:"s" %}selected{% endif %}>{{ sport.name }}</option>
-        {% endfor %}
-    </select>
+    {% if selected_sport %}<input type="hidden" name="sport" value="{{ selected_sport }}">{% endif %}
     <select name="manufacturer">
         <option value="">All manufacturers</option>
         {% for manufacturer in manufacturers %}
@@ -28,9 +30,18 @@
 <div class="set-grid">
     {% for set in sets %}
     <a class="set-tile" data-sport="{{ set.sport.name }}" href="{% url 'cards:set_detail' set.pk %}">
-        <span class="sport-tag">{{ set.sport }}</span>
-        <p class="set-name">{{ set.year }} {{ set.manufacturer }} {{ set.name }}</p>
-        <p class="set-meta">{{ set.card_count }} card{{ set.card_count|pluralize }}</p>
+        <div class="set-tile-image">
+            {% if set.cover_images %}
+                <img src="{{ set.cover_images.0.image_url }}" alt="" loading="lazy">
+            {% else %}
+                <span class="set-tile-fallback">{{ set.sport.name|slice:":1" }}</span>
+            {% endif %}
+            <span class="sport-tag">{{ set.sport }}</span>
+        </div>
+        <div class="set-tile-body">
+            <p class="set-name">{{ set.year }} {{ set.manufacturer }} {{ set.name }}</p>
+            <p class="set-meta">{{ set.card_count }} card{{ set.card_count|pluralize }}</p>
+        </div>
     </a>
     {% endfor %}
 </div>
