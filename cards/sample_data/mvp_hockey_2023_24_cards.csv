@@ -1,0 +1,251 @@
+card_number,subset,players,team,is_rookie,notes
+1,Base,Jonathan Marchessault,Vegas Golden Knights,no,
+2,Base,Andrei Vasilevskiy,Tampa Bay Lightning,no,
+3,Base,John Tavares,Toronto Maple Leafs,no,
+4,Base,Darnell Nurse,Edmonton Oilers,no,
+5,Base,Mika Zibanejad,New York Rangers,no,
+6,Base,Bo Horvat,Vancouver Canucks,no,
+7,Base,Jesse Puljujarvi,Edmonton Oilers,no,
+8,Base,Semyon Varlamov,New York Islanders,no,
+9,Base,Rasmus Ristolainen,Philadelphia Flyers,no,
+10,Base,John Gibson,Anaheim Ducks,no,
+11,Base,Ryan O'Reilly,St. Louis Blues,no,
+12,Base,Ryan Nugent-Hopkins,Edmonton Oilers,no,
+13,Base,Tage Thompson,Buffalo Sabres,no,
+14,Base,Jacob Markstrom,Calgary Flames,no,
+15,Base,Cole Caufield,Montreal Canadiens,no,
+16,Base,Sergei Bobrovsky,Florida Panthers,no,
+17,Base,Kasperi Kapanen,Pittsburgh Penguins,no,
+18,Base,Tom Wilson,Washington Capitals,no,
+19,Base,Tyler Johnson,Chicago Blackhawks,no,
+20,Base,Joel Farabee,Philadelphia Flyers,no,
+21,Base,Alexander Wennberg,Seattle Kraken,no,
+22,Base,Carter Hart,Philadelphia Flyers,no,
+23,Base,Kirill Kaprizov,Minnesota Wild,no,
+24,Base,Morgan Rielly,Toronto Maple Leafs,no,
+25,Base,T.J. Oshie,Washington Capitals,no,
+26,Base,Trevor Zegras,Anaheim Ducks,no,
+27,Base,Leon Draisaitl,Edmonton Oilers,no,
+28,Base,Gabriel Landeskog,Colorado Avalanche,no,
+29,Base,Jack Roslovic,Columbus Blue Jackets,no,
+30,Base,Adrian Kempe,Los Angeles Kings,no,
+31,Base,Sidney Crosby,Pittsburgh Penguins,no,
+32,Base,Jakub Voracek,Columbus Blue Jackets,no,
+33,Base,Sean Couturier,Philadelphia Flyers,no,
+34,Base,Adam Fox,New York Rangers,no,
+35,Base,Connor McDavid,Edmonton Oilers,no,
+36,Base,Mikko Rantanen,Colorado Avalanche,no,
+37,Base,John Klingberg,Anaheim Ducks,no,
+38,Base,Mitch Marner,Toronto Maple Leafs,no,
+39,Base,Rasmus Dahlin,Buffalo Sabres,no,
+40,Base,Barrett Hayton,Arizona Coyotes,no,
+41,Base,Jeff Carter,Pittsburgh Penguins,no,
+42,Base,Robby Fabbri,Detroit Red Wings,no,
+43,Base,Ryan Johansen,Nashville Predators,no,
+44,Base,Max Domi,Chicago Blackhawks,no,
+45,Base,Kevin Fiala,Los Angeles Kings,no,
+46,Base,Kevin Hayes,Philadelphia Flyers,no,
+47,Base,Nazem Kadri,Calgary Flames,no,
+48,Base,Martin Jones,Seattle Kraken,no,
+49,Base,Pierre-Luc Dubois,Winnipeg Jets,no,
+50,Base,Matthew Tkachuk,Florida Panthers,no,
+51,Base,Boone Jenner,Columbus Blue Jackets,no,
+52,Base,Tim Stutzle,Ottawa Senators,no,
+53,Base,Auston Matthews,Toronto Maple Leafs,no,
+54,Base,Miro Heiskanen,Dallas Stars,no,
+55,Base,Jaden Schwartz,Seattle Kraken,no,
+56,Base,Filip Forsberg,Nashville Predators,no,
+57,Base,Johnny Gaudreau,Columbus Blue Jackets,no,
+58,Base,Mathew Barzal,New York Islanders,no,
+59,Base,Alex Killorn,Tampa Bay Lightning,no,
+60,Base,Patrick Kane,Chicago Blackhawks,no,
+61,Base,Jake Oettinger,Dallas Stars,no,
+62,Base,Nikolaj Ehlers,Winnipeg Jets,no,
+63,Base,J.T. Miller,Vancouver Canucks,no,
+64,Base,Jonathan Quick,Los Angeles Kings,no,
+65,Base,Max Jones,Anaheim Ducks,no,
+66,Base,Alexis Lafreniere,New York Rangers,no,
+67,Base,Mark Scheifele,Winnipeg Jets,no,
+68,Base,Dylan Cozens,Buffalo Sabres,no,
+69,Base,Philipp Grubauer,Seattle Kraken,no,
+70,Base,Kevin Labanc,San Jose Sharks,no,
+71,Base,Sean Durzi,Los Angeles Kings,no,
+72,Base,Vitek Vanecek,New Jersey Devils,no,
+73,Base,Dylan Larkin,Detroit Red Wings,no,
+74,Base,Dougie Hamilton,New Jersey Devils,no,
+75,Base,Nathan MacKinnon,Colorado Avalanche,no,
+76,Base,Brad Marchand,Boston Bruins,no,
+77,Base,Moritz Seider,Detroit Red Wings,no,
+78,Base,Tyler Toffoli,Calgary Flames,no,
+79,Base,Patrik Laine,Columbus Blue Jackets,no,
+80,Base,Andrew Copp,Detroit Red Wings,no,
+81,Base,Robert Thomas,St. Louis Blues,no,
+82,Base,Kirby Dach,Montreal Canadiens,no,
+83,Base,Elias Lindholm,Calgary Flames,no,
+84,Base,Clayton Keller,Arizona Coyotes,no,
+85,Base,Christian Fischer,Arizona Coyotes,no,
+86,Base,Josh Anderson,Montreal Canadiens,no,
+87,Base,Alex Ovechkin,Washington Capitals,no,
+88,Base,Charlie McAvoy,Boston Bruins,no,
+89,Base,Jaccob Slavin,Carolina Hurricanes,no,
+90,Base,Alex Pietrangelo,Vegas Golden Knights,no,
+91,Base,Sam Bennett,Florida Panthers,no,
+92,Base,Jordan Binnington,St. Louis Blues,no,
+93,Base,Jacob Trouba,New York Rangers,no,
+94,Base,Bryan Rust,Pittsburgh Penguins,no,
+95,Base,Chris Kreider,New York Rangers,no,
+96,Base,Jason Robertson,Dallas Stars,no,
+97,Base,Tomas Hertl,San Jose Sharks,no,
+98,Base,Jakob Chychrun,Arizona Coyotes,no,
+99,Base,Evgeny Kuznetsov,Washington Capitals,no,
+100,Base,Igor Shesterkin,New York Rangers,no,
+101,Base,Tyler Seguin,Dallas Stars,no,
+102,Base,Phil Kessel,Vegas Golden Knights,no,
+103,Base,William Nylander,Toronto Maple Leafs,no,
+104,Base,Victor Hedman,Tampa Bay Lightning,no,
+105,Base,Seth Jones,Chicago Blackhawks,no,
+106,Base,Viktor Arvidsson,Los Angeles Kings,no,
+107,Base,Mats Zuccarello,Minnesota Wild,no,
+108,Base,Claude Giroux,Ottawa Senators,no,
+109,Base,Rickard Rakell,Pittsburgh Penguins,no,
+110,Base,Ryan McDonagh,Nashville Predators,no,
+111,Base,Sean Monahan,Montreal Canadiens,no,
+112,Base,Thomas Chabot,Ottawa Senators,no,
+113,Base,Joel Eriksson Ek,Minnesota Wild,no,
+114,Base,Lucas Raymond,Detroit Red Wings,no,
+115,Base,Brock Boeser,Vancouver Canucks,no,
+116,Base,Cam Fowler,Anaheim Ducks,no,
+117,Base,Elias Pettersson,Vancouver Canucks,no,
+118,Base,Travis Konecny,Philadelphia Flyers,no,
+119,Base,Mikhail Sergachev,Tampa Bay Lightning,no,
+120,Base,Vladimir Tarasenko,St. Louis Blues,no,
+121,Base,Sebastian Aho,Carolina Hurricanes,no,
+122,Base,Andrei Svechnikov,Carolina Hurricanes,no,
+123,Base,Nikita Kucherov,Tampa Bay Lightning,no,
+124,Base,Jake Muzzin,Toronto Maple Leafs,no,
+125,Base,Nico Hischier,New Jersey Devils,no,
+126,Base,Brent Burns,Carolina Hurricanes,no,
+127,Base,Brady Tkachuk,Ottawa Senators,no,
+128,Base,Oliver Ekman-Larsson,Vancouver Canucks,no,
+129,Base,Quinn Hughes,Vancouver Canucks,no,
+130,Base,Marc-Edouard Vlasic,San Jose Sharks,no,
+131,Base,Blake Wheeler,Winnipeg Jets,no,
+132,Base,Robin Lehner,Vegas Golden Knights,no,
+133,Base,Brady Skjei,Carolina Hurricanes,no,
+134,Base,Josh Norris,Ottawa Senators,no,
+135,Base,David Pastrnak,Boston Bruins,no,
+136,Base,Artemi Panarin,New York Rangers,no,
+137,Base,Kris Letang,Pittsburgh Penguins,no,
+138,Base,David Perron,Detroit Red Wings,no,
+139,Base,Kyle Palmieri,New York Islanders,no,
+140,Base,Jeff Skinner,Buffalo Sabres,no,
+141,Base,Zach Werenski,Columbus Blue Jackets,no,
+142,Base,Evander Kane,Edmonton Oilers,no,
+143,Base,Steven Stamkos,Tampa Bay Lightning,no,
+144,Base,Martin Necas,Carolina Hurricanes,no,
+145,Base,Vincent Trocheck,New York Rangers,no,
+146,Base,Adam Henrique,Anaheim Ducks,no,
+147,Base,Spencer Knight,Florida Panthers,no,
+148,Base,Aleksander Barkov,Florida Panthers,no,
+149,Base,Mathieu Joseph,Ottawa Senators,no,
+150,Base,Milan Lucic,Calgary Flames,no,
+151,Base,Miles Wood,New Jersey Devils,no,
+152,Base,Reilly Smith,Vegas Golden Knights,no,
+153,Base,Andreas Athanasiou,Chicago Blackhawks,no,
+154,Base,Jake Guentzel,Pittsburgh Penguins,no,
+155,Base,Jonathan Toews,Chicago Blackhawks,no,
+156,Base,Jakub Vrana,St. Louis Blues,no,
+157,Base,Ryan Suter,Dallas Stars,no,
+158,Base,Alex Tuch,Buffalo Sabres,no,
+159,Base,Jordan Eberle,Seattle Kraken,no,
+160,Base,Yanni Gourde,Seattle Kraken,no,
+161,Base,Nick Suzuki,Montreal Canadiens,no,
+162,Base,Erik Karlsson,San Jose Sharks,no,
+163,Base,Nicklas Backstrom,Washington Capitals,no,
+164,Base,Drew Doughty,Los Angeles Kings,no,
+165,Base,Torey Krug,St. Louis Blues,no,
+166,Base,Roman Josi,Nashville Predators,no,
+167,Base,Mark Stone,Vegas Golden Knights,no,
+168,Base,Evgeni Malkin,Pittsburgh Penguins,no,
+169,Base,Thatcher Demko,Vancouver Canucks,no,
+170,Base,Noah Hanifin,Calgary Flames,no,
+171,Base,Devon Toews,Colorado Avalanche,no,
+172,Base,Brayden Schenn,St. Louis Blues,no,
+173,Base,Kyle Connor,Winnipeg Jets,no,
+174,Base,Eeli Tolvanen,Seattle Kraken,no,
+175,Base,Taylor Hall,Boston Bruins,no,
+176,Base,Jack Hughes,New Jersey Devils,no,
+177,Base,Roope Hintz,Dallas Stars,no,
+178,Base,Brandon Saad,St. Louis Blues,no,
+179,Base,David Krejci,Boston Bruins,no,
+180,Base,Jared Spurgeon,Minnesota Wild,no,
+181,Base,Juuse Saros,Nashville Predators,no,
+182,Base,Jonathan Huberdeau,Calgary Flames,no,
+183,Base,John Carlson,Washington Capitals,no,
+184,Base,Shayne Gostisbehere,Carolina Hurricanes,no,
+185,Base,Joonas Donskoi,Seattle Kraken,no,
+186,Base,Marc-Andre Fleury,Minnesota Wild,no,
+187,Base,James Reimer,San Jose Sharks,no,
+188,Base,Logan Couture,San Jose Sharks,no,
+189,Base,Matt Duchene,Nashville Predators,no,
+190,Base,Shea Theodore,Vegas Golden Knights,no,
+191,Base,Cale Makar,Colorado Avalanche,no,
+192,Base,Anze Kopitar,Los Angeles Kings,no,
+193,Base,Jordan Kyrou,St. Louis Blues,no,
+194,Base,Matt Dumba,Minnesota Wild,no,
+195,Base,Patrice Bergeron,Boston Bruins,no,
+196,Base,Brock Nelson,New York Islanders,no,
+197,Base,Jamie Benn,Dallas Stars,no,
+198,Base,Corey Perry,Tampa Bay Lightning,no,
+199,Base,Alex DeBrincat,Ottawa Senators,no,
+200,Base,Brayden Point,Tampa Bay Lightning,no,Also serves as the set's checklist card
+201,Base Short Prints,Jack Eichel,Vegas Golden Knights,no,Stars SP
+202,Base Short Prints,Aaron Ekblad,Florida Panthers,no,Stars SP
+203,Base Short Prints,Joe Pavelski,Dallas Stars,no,Stars SP
+204,Base Short Prints,Zach Parise,New York Islanders,no,Stars SP
+205,Base Short Prints,Colton Parayko,St. Louis Blues,no,Stars SP
+206,Base Short Prints,Tyler Bertuzzi,Detroit Red Wings,no,Stars SP
+207,Base Short Prints,Drake Batherson,Ottawa Senators,no,Stars SP
+208,Base Short Prints,Tristan Jarry,Pittsburgh Penguins,no,Stars SP
+209,Base Short Prints,Troy Terry,Anaheim Ducks,no,Stars SP
+210,Base Short Prints,Victor Olofsson,Buffalo Sabres,no,Stars SP
+211,Base Short Prints,Seth Jarvis,Carolina Hurricanes,no,Stars SP
+212,Base Short Prints,Jared McCann,Seattle Kraken,no,Stars SP
+213,Base Short Prints,Tanner Jeannot,Nashville Predators,no,Stars SP
+214,Base Short Prints,Mikey Anderson,Los Angeles Kings,no,Stars SP
+215,Base Short Prints,Ross Colton,Tampa Bay Lightning,no,Stars SP
+216,Base Short Prints,Michael Bunting,Toronto Maple Leafs,no,Stars SP
+217,Base Short Prints,Oskar Lindblom,San Jose Sharks,no,Stars SP
+218,Base Short Prints,Dawson Mercer,New Jersey Devils,no,Stars SP
+219,Base Short Prints,Cole Sillinger,Columbus Blue Jackets,no,Stars SP
+220,Base Short Prints,Jeremy Swayman,Boston Bruins,no,Stars SP
+221,Base Short Prints,Vincent Desharnais,Edmonton Oilers,yes,Rookies SP
+222,Base Short Prints,Bobby McMann,Toronto Maple Leafs,yes,Rookies SP
+223,Base Short Prints,Yaroslav Askarov,Nashville Predators,yes,Rookies SP
+224,Base Short Prints,Joona Koppanen,Boston Bruins,yes,Rookies SP
+225,Base Short Prints,Jonathan Gruden,Pittsburgh Penguins,yes,Rookies SP
+226,Base Short Prints,William Dufour,New York Islanders,yes,Rookies SP
+227,Base Short Prints,Jaxson Stauber,Chicago Blackhawks,yes,Rookies SP
+228,Base Short Prints,Jakob Pelletier,Calgary Flames,yes,Rookies SP
+229,Base Short Prints,Samuel Bolduc,New York Islanders,yes,Rookies SP
+230,Base Short Prints,Milos Kelemen,Arizona Coyotes,yes,Rookies SP
+231,Base Short Prints,Luke Philip,Chicago Blackhawks,yes,Rookies SP
+232,Base Short Prints,Will Cuylle,New York Rangers,yes,Rookies SP
+233,Base Short Prints,Ridly Greig,Ottawa Senators,yes,Rookies SP
+234,Base Short Prints,Owen Beck,Montreal Canadiens,yes,Rookies SP
+235,Base Short Prints,Arturs Silovs,Vancouver Canucks,yes,Rookies SP
+236,Base Short Prints,Cole Guttman,Chicago Blackhawks,yes,Rookies SP
+237,Base Short Prints,Arnaud Durandeau,New York Islanders,yes,Rookies SP
+238,Base Short Prints,Billy Sweezey,Columbus Blue Jackets,yes,Rookies SP
+239,Base Short Prints,Luke Evangelista,Nashville Predators,yes,Rookies SP
+240,Base Short Prints,Matt Murray,Dallas Stars,yes,Rookies SP
+241,Base Short Prints,Vincent Iorio,Washington Capitals,yes,Rookies SP
+242,Base Short Prints,Luke Hughes,New Jersey Devils,yes,Rookies SP
+243,Base Short Prints,Leevi Merilainen,Ottawa Senators,yes,Rookies SP
+244,Base Short Prints,Matthew Knies,Toronto Maple Leafs,yes,Rookies SP
+245,Base Short Prints,Egor Afanasyev,Nashville Predators,yes,Rookies SP
+246,Base Short Prints,Tyson Foerster,Philadelphia Flyers,yes,Rookies SP
+247,Base Short Prints,Simon Edvinsson,Detroit Red Wings,yes,Rookies SP
+248,Base Short Prints,Jiri Patera,Vegas Golden Knights,yes,Rookies SP
+249,Base Short Prints,Devon Levi,Buffalo Sabres,yes,Rookies SP
+250,Base Short Prints,Yaroslav Askarov,Nashville Predators,yes,Rookies SP; also serves as the set's checklist card
