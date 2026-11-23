@@ -1,0 +1,251 @@
+card_number,subset,players,team,is_rookie,notes
+1,Base,Mika Zibanejad,New York Rangers,false,
+2,Base,Artturi Lehkonen,Colorado Avalanche,false,
+3,Base,Bryan Rust,Pittsburgh Penguins,false,
+4,Base,Philipp Kurashev,Chicago Blackhawks,false,
+5,Base,Miro Heiskanen,Dallas Stars,false,
+6,Base,Mitch Marner,Toronto Maple Leafs,false,
+7,Base,Mathew Barzal,New York Islanders,false,
+8,Base,Dawson Mercer,New Jersey Devils,false,
+9,Base,David Perron,Detroit Red Wings,false,
+10,Base,Nathan MacKinnon,Colorado Avalanche,false,
+11,Base,Brandon Saad,St. Louis Blues,false,
+12,Base,Andrei Svechnikov,Carolina Hurricanes,false,
+13,Base,Juraj Slafkovsky,Montreal Canadiens,false,
+14,Base,Sam Reinhart,Florida Panthers,false,
+15,Base,Brady Tkachuk,Ottawa Senators,false,
+16,Base,Troy Terry,Anaheim Ducks,false,
+17,Base,Cale Makar,Colorado Avalanche,false,
+18,Base,Seth Jarvis,Carolina Hurricanes,false,
+19,Base,Jordan Kyrou,St. Louis Blues,false,
+20,Base,Sonny Milano,Washington Capitals,false,
+21,Base,Seth Jones,Chicago Blackhawks,false,
+22,Base,Brad Marchand,Boston Bruins,false,
+23,Base,Leon Draisaitl,Edmonton Oilers,false,
+24,Base,Matias Maccelli,Arizona Coyotes,false,
+25,Base,Pavel Buchnevich,St. Louis Blues,false,
+26,Base,Rasmus Dahlin,Buffalo Sabres,false,
+27,Base,Jack Eichel,Vegas Golden Knights,false,
+28,Base,Drake Batherson,Ottawa Senators,false,
+29,Base,Patrik Laine,Columbus Blue Jackets,false,
+30,Base,Moritz Seider,Detroit Red Wings,false,
+31,Base,Steven Stamkos,Tampa Bay Lightning,false,
+32,Base,Frank Vatrano,Anaheim Ducks,false,
+33,Base,Brent Burns,Carolina Hurricanes,false,
+34,Base,Ryan Nugent-Hopkins,Edmonton Oilers,false,
+35,Base,J.T. Miller,Vancouver Canucks,false,
+36,Base,Phillip Danault,Los Angeles Kings,false,
+37,Base,Neal Pionk,Winnipeg Jets,false,
+38,Base,Johnny Gaudreau,Columbus Blue Jackets,false,
+39,Base,Mats Zuccarello,Minnesota Wild,false,
+40,Base,Carter Verhaeghe,Florida Panthers,false,
+41,Base,Michael Bunting,Toronto Maple Leafs,false,
+42,Base,Dylan Larkin,Detroit Red Wings,false,
+43,Base,Brock Boeser,Vancouver Canucks,false,
+44,Base,Charlie McAvoy,Boston Bruins,false,
+45,Base,Michael Matheson,Montreal Canadiens,false,
+46,Base,Matt Boldy,Minnesota Wild,false,
+47,Base,Aleksander Barkov,Florida Panthers,false,
+48,Base,Chandler Stephenson,Vegas Golden Knights,false,
+49,Base,Nikolaj Ehlers,Winnipeg Jets,false,
+50,Base,Tyson Barrie,Nashville Predators,false,
+51,Base,William Nylander,Toronto Maple Leafs,false,
+52,Base,K'Andre Miller,New York Rangers,false,
+53,Base,Evgeni Malkin,Pittsburgh Penguins,false,
+54,Base,Torey Krug,St. Louis Blues,false,
+55,Base,Matt Duchene,Nashville Predators,false,
+56,Base,Jeff Skinner,Buffalo Sabres,false,
+57,Base,Noah Dobson,New York Islanders,false,
+58,Base,Josh Morrissey,Winnipeg Jets,false,
+59,Base,Mason McTavish,Anaheim Ducks,false,
+60,Base,Joel Farabee,Philadelphia Flyers,false,
+61,Base,Anze Kopitar,Los Angeles Kings,false,
+62,Base,Joel Eriksson Ek,Minnesota Wild,false,
+63,Base,Nico Hischier,New Jersey Devils,false,
+64,Base,Jamie Benn,Dallas Stars,false,
+65,Base,Charlie Coyle,Boston Bruins,false,
+66,Base,Jonathan Marchessault,Vegas Golden Knights,false,
+67,Base,Brandon Hagel,Tampa Bay Lightning,false,
+68,Base,Zach Werenski,Columbus Blue Jackets,false,
+69,Base,Andre Burakovsky,Seattle Kraken,false,
+70,Base,Bo Horvat,New York Islanders,false,
+71,Base,Jesper Bratt,New Jersey Devils,false,
+72,Base,Peyton Krebs,Buffalo Sabres,false,
+73,Base,Erik Karlsson,San Jose Sharks,false,
+74,Base,Noah Cates,Philadelphia Flyers,false,
+75,Base,Jared McCann,Seattle Kraken,false,
+76,Base,Tyler Toffoli,Calgary Flames,false,
+77,Base,Braden Schneider,New York Rangers,false,
+78,Base,Patrice Bergeron,Boston Bruins,false,
+79,Base,Jake Sanderson,Ottawa Senators,false,
+80,Base,Andrei Kuzmenko,Vancouver Canucks,false,
+81,Base,Dylan Guenther,Arizona Coyotes,false,
+82,Base,Mario Ferraro,San Jose Sharks,false,
+83,Base,Filip Forsberg,Nashville Predators,false,
+84,Base,Zach Hyman,Edmonton Oilers,false,
+85,Base,Tanner Jeannot,Tampa Bay Lightning,false,
+86,Base,Gabe Vilardi,Los Angeles Kings,false,
+87,Base,Logan Couture,San Jose Sharks,false,
+88,Base,Nick Schmaltz,Arizona Coyotes,false,
+89,Base,Elias Lindholm,Calgary Flames,false,
+90,Base,Alex DeBrincat,Ottawa Senators,false,
+91,Base,Brayden Point,Tampa Bay Lightning,false,
+92,Base,Nick Suzuki,Montreal Canadiens,false,
+93,Base,Dylan Strome,Washington Capitals,false,
+94,Base,Lukas Reichel,Chicago Blackhawks,false,
+95,Base,Kevin Hayes,Philadelphia Flyers,false,
+96,Base,Jordan Eberle,Seattle Kraken,false,
+97,Base,Chris Kreider,New York Rangers,false,
+98,Base,Jacob Markstrom,Calgary Flames,false,
+99,Base,Roope Hintz,Dallas Stars,false,
+100,Base,Sebastian Aho,Carolina Hurricanes,false,
+101,Stars,Connor McDavid,Edmonton Oilers,false,
+102,Stars,Tage Thompson,Buffalo Sabres,false,
+103,Stars,Kirill Kaprizov,Minnesota Wild,false,
+104,Stars,Matty Beniers,Seattle Kraken,false,
+105,Stars,Clayton Keller,Arizona Coyotes,false,
+106,Stars,Travis Konecny,Philadelphia Flyers,false,
+107,Stars,Matthew Tkachuk,Florida Panthers,false,
+108,Stars,Martin Necas,Carolina Hurricanes,false,
+109,Stars,Elias Pettersson,Vancouver Canucks,false,
+110,Stars,Kent Johnson,Columbus Blue Jackets,false,
+111,Stars,Owen Power,Buffalo Sabres,false,
+112,Stars,Kevin Fiala,Los Angeles Kings,false,
+113,Stars,Mark Stone,Vegas Golden Knights,false,
+114,Stars,Mikko Rantanen,Colorado Avalanche,false,
+115,Stars,Kyle Connor,Winnipeg Jets,false,
+116,Stars,Trevor Zegras,Anaheim Ducks,false,
+117,Stars,David Pastrnak,Boston Bruins,false,
+118,Stars,Roman Josi,Nashville Predators,false,
+119,Stars,Robert Thomas,St. Louis Blues,false,
+120,Stars,Lucas Raymond,Detroit Red Wings,false,
+121,Stars,Jonathan Huberdeau,Calgary Flames,false,
+122,Stars,Taylor Raddysh,Chicago Blackhawks,false,
+123,Stars,Jack Hughes,New Jersey Devils,false,
+124,Stars,Alex Ovechkin,Washington Capitals,false,
+125,Stars,Nikita Kucherov,Tampa Bay Lightning,false,
+126,Stars,Tomas Hertl,San Jose Sharks,false,
+127,Stars,Artemi Panarin,New York Rangers,false,
+128,Stars,Sidney Crosby,Pittsburgh Penguins,false,
+129,Stars,Quinn Hughes,Vancouver Canucks,false,
+130,Stars,Jason Robertson,Dallas Stars,false,
+131,Stars,Brock Nelson,New York Islanders,false,
+132,Stars,Tim Stutzle,Ottawa Senators,false,
+133,Stars,Cole Caufield,Montreal Canadiens,false,
+134,Stars,Adam Fox,New York Rangers,false,
+135,Stars,Auston Matthews,Toronto Maple Leafs,false,
+136,Goalies,Ilya Sorokin,New York Islanders,false,
+137,Goalies,Frederik Andersen,Carolina Hurricanes,false,
+138,Goalies,Carter Hart,Philadelphia Flyers,false,
+139,Goalies,Linus Ullmark,Boston Bruins,false,
+140,Goalies,Tristan Jarry,Pittsburgh Penguins,false,
+141,Goalies,Philipp Grubauer,Seattle Kraken,false,
+142,Goalies,Alexandar Georgiev,Colorado Avalanche,false,
+143,Goalies,Vitek Vanecek,New Jersey Devils,false,
+144,Goalies,Andrei Vasilevskiy,Tampa Bay Lightning,false,
+145,Goalies,Darcy Kuemper,Washington Capitals,false,
+146,Goalies,Karel Vejmelka,Arizona Coyotes,false,
+147,Goalies,Stuart Skinner,Edmonton Oilers,false,
+148,Goalies,Igor Shesterkin,New York Rangers,false,
+149,Goalies,Logan Thompson,Vegas Golden Knights,false,
+150,Goalies,Ukko-Pekka Luukkonen,Buffalo Sabres,false,
+151,Goalies,Jake Oettinger,Dallas Stars,false,
+152,Goalies,Sergei Bobrovsky,Florida Panthers,false,
+153,Goalies,Juuse Saros,Nashville Predators,false,
+154,Goalies,Connor Hellebuyck,Winnipeg Jets,false,
+155,Goalies,Marc-Andre Fleury,Minnesota Wild,false,
+156,Legends,Pat LaFontaine,New York Islanders,false,Retired player subset
+157,Legends,Martin St. Louis,New York Rangers,false,Retired player subset
+158,Legends,Jaromir Jagr,Florida Panthers,false,Retired player subset
+159,Legends,Chris Chelios,Detroit Red Wings,false,Retired player subset
+160,Legends,Dany Heatley,Ottawa Senators,false,Retired player subset
+161,Legends,Brett Hull,Dallas Stars,false,Retired player subset
+162,Legends,Denis Potvin,New York Islanders,false,Retired player subset
+163,Legends,Cam Neely,Boston Bruins,false,Retired player subset
+164,Legends,Eric Lindros,New York Rangers,false,Retired player subset
+165,Legends,Luc Robitaille,Los Angeles Kings,false,Retired player subset
+166,Legends,Wayne Gretzky,New York Rangers,false,Retired player subset
+167,Legends,John LeClair,Philadelphia Flyers,false,Retired player subset
+168,Legends,Larry Robinson,Montreal Canadiens,false,Retired player subset
+169,Legends,Jarome Iginla,Colorado Avalanche,false,Retired player subset
+170,Legends,Nicklas Lidstrom,Detroit Red Wings,false,Retired player subset
+171,Rookies,Matthew Coronato,Calgary Flames,true,
+172,Rookies,Nikita Nesterenko,Anaheim Ducks,true,
+173,Rookies,Marco Kasper,Detroit Red Wings,true,
+174,Rookies,Henry Thrun,San Jose Sharks,true,
+175,Rookies,Adam Ginning,Philadelphia Flyers,true,
+176,Rookies,Leevi Merilainen,Ottawa Senators,true,
+177,Rookies,Arnaud Durandeau,New York Islanders,true,
+178,Rookies,Hunter McKown,Columbus Blue Jackets,true,
+179,Rookies,Aidan McDonough,Vancouver Canucks,true,
+180,Rookies,Lukas Rousek,Buffalo Sabres,true,
+181,Rookies,Akito Hirose,Vancouver Canucks,true,
+182,Rookies,Dustin Wolf,Calgary Flames,true,
+183,Rookies,Yaroslav Askarov,Nashville Predators,true,
+184,Rookies,Matthew Kessel,St. Louis Blues,true,
+185,Rookies,Jackson LaCombe,Anaheim Ducks,true,
+186,Rookies,Sean Farrell,Montreal Canadiens,true,
+187,Rookies,Simon Edvinsson,Detroit Red Wings,true,
+188,Rookies,Cole Guttman,Chicago Blackhawks,true,
+189,Rookies,Brock Faber,Minnesota Wild,true,
+190,Rookies,Ridly Greig,Ottawa Senators,true,
+191,Rookies,Tristen Robins,San Jose Sharks,true,
+192,Rookies,Luke Hughes,New Jersey Devils,true,
+193,Rookies,Devon Levi,Buffalo Sabres,true,
+194,Rookies,Tyson Foerster,Philadelphia Flyers,true,
+195,Rookies,Luke Evangelista,Nashville Predators,true,
+196,Rookies,Drew Helleson,Anaheim Ducks,true,
+197,Rookies,Jakob Pelletier,Calgary Flames,true,
+198,Rookies,Owen Beck,Montreal Canadiens,true,
+199,Rookies,Danil Gushchin,San Jose Sharks,true,
+200,Rookies,Matthew Knies,Toronto Maple Leafs,true,
+RED201,Rookie Redemptions,,Anaheim Ducks,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED202,Rookie Redemptions,,Arizona Coyotes,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED203,Rookie Redemptions,,Boston Bruins,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED204,Rookie Redemptions,,Buffalo Sabres,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED205,Rookie Redemptions,,Calgary Flames,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED206,Rookie Redemptions,,Carolina Hurricanes,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED207,Rookie Redemptions,,Chicago Blackhawks,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED208,Rookie Redemptions,,Colorado Avalanche,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED209,Rookie Redemptions,,Columbus Blue Jackets,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED210,Rookie Redemptions,,Dallas Stars,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED211,Rookie Redemptions,,Detroit Red Wings,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED212,Rookie Redemptions,,Edmonton Oilers,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED213,Rookie Redemptions,,Florida Panthers,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED214,Rookie Redemptions,,Los Angeles Kings,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED215,Rookie Redemptions,,Minnesota Wild,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED216,Rookie Redemptions,,Montreal Canadiens,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED217,Rookie Redemptions,,Nashville Predators,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED218,Rookie Redemptions,,New Jersey Devils,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED219,Rookie Redemptions,,New York Islanders,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED220,Rookie Redemptions,,New York Rangers,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED221,Rookie Redemptions,,Ottawa Senators,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED222,Rookie Redemptions,,Philadelphia Flyers,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED223,Rookie Redemptions,,Pittsburgh Penguins,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED224,Rookie Redemptions,,San Jose Sharks,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED225,Rookie Redemptions,,Seattle Kraken,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED226,Rookie Redemptions,,St. Louis Blues,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED227,Rookie Redemptions,,Tampa Bay Lightning,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED228,Rookie Redemptions,,Toronto Maple Leafs,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED229,Rookie Redemptions,,Vancouver Canucks,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED230,Rookie Redemptions,,Vegas Golden Knights,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED231,Rookie Redemptions,,Washington Capitals,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED232,Rookie Redemptions,,Winnipeg Jets,true,Team-exclusive rookie redemption; specific rookie revealed upon mail-in redemption
+RED233,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED234,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED235,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED236,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED237,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED238,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED239,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED240,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED241,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED242,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED243,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED244,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED245,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED246,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED247,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED248,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED249,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption
+RED250,Rookie Redemptions,,,true,Wild Card redemption; any-team rookie revealed upon mail-in redemption

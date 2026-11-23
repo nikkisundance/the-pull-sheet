@@ -1,0 +1,126 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Refractor,,False,False
+Base,Topps Refractor,,False,False
+Base,X-Fractor,,False,False
+Base,Hot Pink X-Fractor,,False,False
+Base,Lime Green X-Fractor,,False,False
+Base,Prism Refractor,,False,False
+Base,Neon Pulse Refractor,,False,False
+Base,Pulsar Refractor,,False,False
+Base,Teal Refractor,299,False,False
+Base,Pink Refractor,250,False,False
+Base,Pink Wave Refractor,250,False,False
+Base,Aqua Refractor,199,False,False
+Base,Aqua Wave Refractor,199,False,False
+Base,Blue Refractor,150,False,False
+Base,Blue Wave Refractor,150,False,False
+Base,Green Refractor,99,False,False
+Base,Green Lava Refractor,99,False,False
+Base,Green Wave Refractor,99,False,False
+Base,Purple Refractor,75,False,False
+Base,Purple Lava Refractor,75,False,False
+Base,Purple Wave Refractor,75,False,False
+Base,Gold Refractor,50,False,False
+Base,Gold Lava Refractor,50,False,False
+Base,Gold Wave Refractor,50,False,False
+Base,White Refractor,30,False,False
+Base,Orange Refractor,25,False,False
+Base,Orange Lava Refractor,25,False,False
+Base,Orange Wave Refractor,25,False,False
+Base,Black Refractor,10,False,False
+Base,Black Lava Refractor,10,False,False
+Base,Black Wave Refractor,10,False,False
+Base,First Day Issue,6,False,False
+Base,Red Refractor,5,False,False
+Base,Red Lava Refractor,5,False,False
+Base,Red Wave Refractor,5,False,False
+Base,FrozenFractor,,False,False
+Base,SuperFractor,1,False,False
+Base,Geometric Refractor,,False,False
+Base,Gold Geometric Refractor,50,False,False
+Base,Orange Geometric Refractor,25,False,False
+Base,Black Geometric Refractor,10,False,False
+Base,Red Geometric Refractor,5,False,False
+Base,Tie Dye Geometric Refractor,2,False,False
+Base,RayWave Refractor,,False,False
+Base,Red/White/Blue Refractor,,False,False
+Base,Football Leather Refractor,,False,False
+Base,Football Leather Green Refractor,99,False,False
+Base,Football Leather Purple Refractor,75,False,False
+Base,Football Leather Gold Refractor,50,False,False
+Base,Football Leather Orange Refractor,25,False,False
+Base,Football Leather Black Refractor,10,False,False
+Base,Football Leather Red Refractor,5,False,False
+Base,Lightboard Logo Variation,,False,False
+Base,Team Camo Variation,,False,False
+Base,Touchdown Variation,,False,False
+Base Rookies,Refractor,,False,False
+Base Rookies,Topps Refractor,,False,False
+Base Rookies,X-Fractor,,False,False
+Base Rookies,Hot Pink X-Fractor,,False,False
+Base Rookies,Lime Green X-Fractor,,False,False
+Base Rookies,Prism Refractor,,False,False
+Base Rookies,Neon Pulse Refractor,,False,False
+Base Rookies,Pulsar Refractor,,False,False
+Base Rookies,Teal Refractor,299,False,False
+Base Rookies,Teal Wave Refractor,299,False,False
+Base Rookies,Yellow Wave Refractor,275,False,False
+Base Rookies,Pink Refractor,250,False,False
+Base Rookies,Pink Wave Refractor,250,False,False
+Base Rookies,Aqua Refractor,199,False,False
+Base Rookies,Aqua Wave Refractor,199,False,False
+Base Rookies,Blue Refractor,150,False,False
+Base Rookies,Blue Wave Refractor,150,False,False
+Base Rookies,Green Refractor,99,False,False
+Base Rookies,Green Lava Refractor,99,False,False
+Base Rookies,Green Wave Refractor,100,False,False
+Base Rookies,Purple Refractor,75,False,False
+Base Rookies,Purple Lava Refractor,75,False,False
+Base Rookies,Purple Wave Refractor,76,False,False
+Base Rookies,Gold Refractor,50,False,False
+Base Rookies,Gold Lava Refractor,50,False,False
+Base Rookies,Gold Wave Refractor,50,False,False
+Base Rookies,White Refractor,30,False,False
+Base Rookies,Orange Refractor,25,False,False
+Base Rookies,Orange Lava Refractor,25,False,False
+Base Rookies,Orange Wave Refractor,25,False,False
+Base Rookies,Black Refractor,10,False,False
+Base Rookies,Black Lava Refractor,10,False,False
+Base Rookies,Black Wave Refractor,10,False,False
+Base Rookies,First Day Issue,6,False,False
+Base Rookies,Red Refractor,5,False,False
+Base Rookies,Red Lava Refractor,5,False,False
+Base Rookies,Red Wave Refractor,5,False,False
+Base Rookies,FrozenFractor,,False,False
+Base Rookies,SuperFractor,1,False,False
+Base Rookies,Geometric Refractor,,False,False
+Base Rookies,Blue Geometric Refractor,150,False,False
+Base Rookies,Green Geometric Refractor,99,False,False
+Base Rookies,Purple Geometric Refractor,75,False,False
+Base Rookies,Gold Geometric Refractor,50,False,False
+Base Rookies,Orange Geometric Refractor,25,False,False
+Base Rookies,Black Geometric Refractor,10,False,False
+Base Rookies,Red Geometric Refractor,5,False,False
+Base Rookies,Tie Dye Geometric Refractor,2,False,False
+Base Rookies,RayWave Refractor,,False,False
+Base Rookies,Red/White/Blue Refractor,,False,False
+Base Rookies,Football Leather Refractor,,False,False
+Base Rookies,Football Leather Blue Refractor,150,False,False
+Base Rookies,Football Leather Green Refractor,99,False,False
+Base Rookies,Football Leather Purple Refractor,75,False,False
+Base Rookies,Football Leather Gold Refractor,50,False,False
+Base Rookies,Football Leather Orange Refractor,25,False,False
+Base Rookies,Football Leather Black Refractor,10,False,False
+Base Rookies,Football Leather Red Refractor,5,False,False
+Base Rookies,Lightboard Logo Variation,,False,False
+Base Rookies,Team Camo Variation,,False,False
+Base Rookies,Touchdown Variation,,False,False
+Dual Autographs,Gold Refractor,50,True,False
+Dual Autographs,Orange Refractor,25,True,False
+Dual Autographs,Black Refractor,10,True,False
+Dual Autographs,Red Refractor,5,True,False
+Dual Autographs,SuperFractor,1,True,False
+Dual Autographs,Orange Geometric Refractor,25,True,False
+Dual Autographs,Black Geometric Refractor,10,True,False
+Dual Autographs,Red Geometric Refractor,5,True,False
+Dual Autographs,Tie Dye Geometric Refractor,2,True,False

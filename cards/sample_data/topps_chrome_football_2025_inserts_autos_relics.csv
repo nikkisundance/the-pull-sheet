@@ -1,0 +1,1019 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+BA-AB,Base Autographs,A.J. Brown,Philadelphia Eagles,False,True,False,
+BA-AK,Base Autographs,Alvin Kamara,New Orleans Saints,False,True,False,
+BA-AR,Base Autographs,Aaron Rodgers,Pittsburgh Steelers,False,True,False,
+BA-AS,Base Autographs,Amon-Ra St. Brown,Detroit Lions,False,True,False,
+BA-BB,Base Autographs,Brock Bowers,Las Vegas Raiders,False,True,False,
+BA-BH,Base Autographs,Breece Hall,New York Jets,False,True,False,
+BA-BI,Base Autographs,Bucky Irving,Tampa Bay Buccaneers,False,True,False,
+BA-BN,Base Autographs,Bo Nix,Denver Broncos,False,True,False,
+BA-BP,Base Autographs,Brock Purdy,San Francisco 49ers,False,True,False,
+BA-BT,Base Autographs,Brian Thomas Jr.,Jacksonville Jaguars,False,True,False,
+BA-BY,Base Autographs,Bryce Young,Carolina Panthers,False,True,False,
+BA-CB,Base Autographs,Chase Brown,Cincinnati Bengals,False,True,False,
+BA-CH,Base Autographs,Chuba Hubbard,Carolina Panthers,False,True,False,
+BA-CHE,Base Autographs,Cameron Heyward,Pittsburgh Steelers,False,True,False,
+BA-CL,Base Autographs,CeeDee Lamb,Dallas Cowboys,False,True,False,
+BA-CO,Base Autographs,Chris Olave,New Orleans Saints,False,True,False,
+BA-CS,Base Autographs,CJ Stroud,Houston Texans,False,True,False,
+BA-CSU,Base Autographs,Courtland Sutton,Denver Broncos,False,True,False,
+BA-CT,Base Autographs,Cedric Tillman,Cleveland Browns,False,True,False,
+BA-CW,Base Autographs,Caleb Williams,Chicago Bears,False,True,False,
+BA-DA,Base Autographs,De'Von Achane,Miami Dolphins,False,True,False,
+BA-DAA,Base Autographs,Davante Adams,Los Angeles Rams,False,True,False,
+BA-DH,Base Autographs,Derrick Henry,Baltimore Ravens,False,True,False,
+BA-DL,Base Autographs,Drake London,Atlanta Falcons,False,True,False,
+BA-DMA,Base Autographs,Drake Maye,New England Patriots,False,True,False,
+BA-DP,Base Autographs,Dak Prescott,Dallas Cowboys,False,True,False,
+BA-DSJ,Base Autographs,Derek Stingley Jr.,Houston Texans,False,True,False,
+BA-DSW,Base Autographs,D'Andre Swift,Chicago Bears,False,True,False,
+BA-GK,Base Autographs,George Kittle,San Francisco 49ers,False,True,False,
+BA-GP,Base Autographs,George Pickens,Dallas Cowboys,False,True,False,
+BA-GS,Base Autographs,Geno Smith,Las Vegas Raiders,False,True,False,
+BA-GW,Base Autographs,Garrett Wilson,New York Jets,False,True,False,
+BA-JA,Base Autographs,Jordan Addison,Minnesota Vikings,False,True,False,
+BA-JAC,Base Autographs,James Cook,Buffalo Bills,False,True,False,
+BA-JAL,Base Autographs,Josh Allen,Buffalo Bills,False,True,False,
+BA-JAWI,Base Autographs,Javonte Williams,Dallas Cowboys,False,True,False,
+BA-JB,Base Autographs,Joe Burrow,Cincinnati Bengals,False,True,False,
+BA-JD,Base Autographs,Jayden Daniels,Washington Commanders,False,True,False,
+BA-JG,Base Autographs,Jahmyr Gibbs,Detroit Lions,False,True,False,
+BA-JGO,Base Autographs,Jared Goff,Detroit Lions,False,True,False,
+BA-JH,Base Autographs,Jalen Hurts,Philadelphia Eagles,False,True,False,
+BA-JJ,Base Autographs,Justin Jefferson,Minnesota Vikings,False,True,False,
+BA-JJA,Base Autographs,Josh Jacobs,Green Bay Packers,False,True,False,
+BA-JJE,Base Autographs,Jerry Jeudy,Cleveland Browns,False,True,False,
+BA-JKD,Base Autographs,J.K. Dobbins,Denver Broncos,False,True,False,
+BA-JSN,Base Autographs,Jaxon Smith-Njigba,Seattle Seahawks,False,True,False,
+BA-JT,Base Autographs,Jonathan Taylor,Indianapolis Colts,False,True,False,
+BA-JW,Base Autographs,Jaylen Waddle,Miami Dolphins,False,True,False,
+BA-KC,Base Autographs,Keon Coleman,Buffalo Bills,False,True,False,
+BA-KW,Base Autographs,Kenneth Walker III,Seattle Seahawks,False,True,False,
+BA-LM,Base Autographs,Ladd McConkey,Los Angeles Chargers,False,True,False,
+BA-MC,Base Autographs,Maxx Crosby,Las Vegas Raiders,False,True,False,
+BA-ME,Base Autographs,Mike Evans,Tampa Bay Buccaneers,False,True,False,
+BA-MG,Base Autographs,Myles Garrett,Cleveland Browns,False,True,False,
+BA-MH,Base Autographs,Marvin Harrison Jr.,Arizona Cardinals,False,True,False,
+BA-MN,Base Autographs,Malik Nabers,New York Giants,False,True,False,
+BA-MP,Base Autographs,Michael Penix Jr.,Atlanta Falcons,False,True,False,
+BA-MS,Base Autographs,Matthew Stafford,Los Angeles Rams,False,True,False,
+BA-MSW,Base Autographs,Montez Sweat,Chicago Bears,False,True,False,
+BA-NC,Base Autographs,Nico Collins,Houston Texans,False,True,False,
+BA-PN,Base Autographs,Puka Nacua,Los Angeles Rams,False,True,False,
+BA-RO,Base Autographs,Rome Odunze,Chicago Bears,False,True,False,
+BA-SB,Base Autographs,Saquon Barkley,Philadelphia Eagles,False,True,False,
+BA-SD,Base Autographs,Sam Darnold,Seattle Seahawks,False,True,False,
+BA-SG,Base Autographs,Sauce Gardner,Indianapolis Colts,False,True,False,
+BA-TE,Base Autographs,Travis Etienne Jr.,Jacksonville Jaguars,False,True,False,
+BA-TRB,Base Autographs,Trey Benson,Arizona Cardinals,False,True,False,
+BA-TT,Base Autographs,Tyrone Tracy Jr.,New York Giants,False,True,False,
+BA-TTA,Base Autographs,Tua Tagovailoa,Miami Dolphins,False,True,False,
+BA-XW,Base Autographs,Xavier Worthy,Kansas City Chiefs,False,True,False,
+RA-AC,Rookie Autographs,Abdul Carter,New York Giants,True,True,False,
+RA-AJ,Rookie Autographs,Ashton Jeanty,Las Vegas Raiders,True,True,False,
+RA-AW,Rookie Autographs,Antwane Wells Jr.,New York Giants,True,True,False,
+RA-BCO,Rookie Autographs,Brady Cook,New York Jets,True,True,False,
+RA-BM,Rookie Autographs,Benjamin Morrison,Tampa Bay Buccaneers,True,True,False,
+RA-BS,Rookie Autographs,Brashard Smith,Kansas City Chiefs,True,True,False,
+RA-BT,Rookie Autographs,Bhayshul Tuten,Jacksonville Jaguars,True,True,False,
+RA-CL,Rookie Autographs,Colston Loveland,Chicago Bears,True,True,False,
+RA-CS,Rookie Autographs,Cam Skattebo,New York Giants,True,True,False,
+RA-CWA,Rookie Autographs,Cam Ward,Tennessee Titans,True,True,False,
+RA-DB,Rookie Autographs,Denzel Burke,Arizona Cardinals,True,True,False,
+RA-DE,Rookie Autographs,Donovan Edwards,New York Jets,True,True,False,
+RA-DG,Rookie Autographs,DJ Giddens,Indianapolis Colts,True,True,False,
+RA-DGA,Rookie Autographs,Dillon Gabriel,Cleveland Browns,True,True,False,
+RA-DH,Rookie Autographs,Derrick Harmon,Pittsburgh Steelers,True,True,False,
+RA-DN,Rookie Autographs,Devin Neal,New Orleans Saints,True,True,False,
+RA-DP,Rookie Autographs,Darien Porter,Las Vegas Raiders,True,True,False,
+RA-DS,Rookie Autographs,Danny Stutsman,New Orleans Saints,True,True,False,
+RA-DSA,Rookie Autographs,Dylan Sampson,Cleveland Browns,True,True,False,
+RA-DTH,Rookie Autographs,Dont'e Thornton Jr.,Las Vegas Raiders,True,True,False,
+RA-DW,Rookie Autographs,Deone Walker,Buffalo Bills,True,True,False,
+RA-EA,Rookie Autographs,Elijah Arroyo,Seattle Seahawks,True,True,False,
+RA-EAY,Rookie Autographs,Elic Ayomanor,Tennessee Titans,True,True,False,
+RA-EE,Rookie Autographs,Emeka Egbuka,Tampa Bay Buccaneers,True,True,False,
+RA-EJ,Rookie Autographs,Emery Jones Jr.,Baltimore Ravens,True,True,False,
+RA-GH,Rookie Autographs,Gunnar Helm,Tennessee Titans,True,True,False,
+RA-HF,Rookie Autographs,Harold Fannin Jr.,Cleveland Browns,True,True,False,
+RA-IBO,Rookie Autographs,Isaiah Bond,Cleveland Browns,True,True,False,
+RA-ITS,Rookie Autographs,Isaac TeSlaa,Detroit Lions,True,True,False,
+RA-JB,Rookie Autographs,Jandae Barron,Denver Broncos,True,True,False,
+RA-JBE,Rookie Autographs,Jack Bech,Las Vegas Raiders,True,True,False,
+RA-JC,Rookie Autographs,Jihaad Campbell,Philadelphia Eagles,True,True,False,
+RA-JCM,Rookie Autographs,Jacory Croskey-Merritt,Washington Commanders,True,True,False,
+RA-JD,Rookie Autographs,Jaxson Dart,New York Giants,True,True,False,
+RA-JH,Rookie Autographs,Jackson Hawes,Buffalo Bills,True,True,False,
+RA-JHI,Rookie Autographs,Jayden Higgins,Houston Texans,True,True,False,
+RA-JJ,Rookie Autographs,Jordan James,San Francisco 49ers,True,True,False,
+RA-JR,Rookie Autographs,Jaylen Reed,Houston Texans,True,True,False,
+RA-JRO,Rookie Autographs,Jalen Royals,Kansas City Chiefs,True,True,False,
+RA-JS,Rookie Autographs,Jonah Savaiinaea,Miami Dolphins,True,True,False,
+RA-JSA,Rookie Autographs,Jack Sawyer,Pittsburgh Steelers,True,True,False,
+RA-JT,Rookie Autographs,JT Tuimoloau,Indianapolis Colts,True,True,False,
+RA-JW,Rookie Autographs,Jalon Walker,Atlanta Falcons,True,True,False,
+RA-KB,Rookie Autographs,Kelvin Banks Jr.,New Orleans Saints,True,True,False,
+RA-KJ,Rookie Autographs,Kaleb Johnson,Pittsburgh Steelers,True,True,False,
+RA-KMU,Rookie Autographs,Kalel Mullings,Tennessee Titans,True,True,False,
+RA-KP,Rookie Autographs,Kaden Prather,Buffalo Bills,True,True,False,
+RA-KW,Rookie Autographs,Kevin Winston Jr.,Tennessee Titans,True,True,False,
+RA-KYM,Rookie Autographs,Kyle Monangai,Chicago Bears,True,True,False,
+RA-LB,Rookie Autographs,Luther Burden III,Chicago Bears,True,True,False,
+RA-LEA,Rookie Autographs,LeQuint Allen,Jacksonville Jaguars,True,True,False,
+RA-LJ,Rookie Autographs,Landon Jackson,Buffalo Bills,True,True,False,
+RA-MG,Rookie Autographs,Mike Green,Baltimore Ravens,True,True,False,
+RA-MGO,Rookie Autographs,Matthew Golden,Green Bay Packers,True,True,False,
+RA-MGR,Rookie Autographs,Mason Graham,Cleveland Browns,True,True,False,
+RA-MS,Rookie Autographs,Malaki Starks,Baltimore Ravens,True,True,False,
+RA-MT,Rookie Autographs,Mason Taylor,New York Jets,True,True,False,
+RA-MW,Rookie Autographs,Mykel Williams,San Francisco 49ers,True,True,False,
+RA-NE,Rookie Autographs,Nick Emmanwori,Seattle Seahawks,True,True,False,
+RA-NS,Rookie Autographs,Nic Scourton,Carolina Panthers,True,True,False,
+RA-OG,Rookie Autographs,Ollie Gordon II,Miami Dolphins,True,True,False,
+RA-OH,Rookie Autographs,Omarion Hampton,Los Angeles Chargers,True,True,False,
+RA-PM,Rookie Autographs,Phil Mafah,Dallas Cowboys,True,True,False,
+RA-PU,Rookie Autographs,Princely Umanmielen,Carolina Panthers,True,True,False,
+RA-QJ,Rookie Autographs,Quinshon Judkins,Cleveland Browns,True,True,False,
+RA-QR,Rookie Autographs,Quincy Riley,New Orleans Saints,True,True,False,
+RA-RH,Rookie Autographs,RJ Harvey,Denver Broncos,True,True,False,
+RA-RL,Rookie Autographs,Riley Leonard,Indianapolis Colts,True,True,False,
+RA-SC,Rookie Autographs,Sebastian Castro,Pittsburgh Steelers,True,True,False,
+RA-SH,Rookie Autographs,Seth Henigan,Jacksonville Jaguars,True,True,False,
+RA-SR,Rookie Autographs,Shavon Revel Jr.,Dallas Cowboys,True,True,False,
+RA-SS,Rookie Autographs,Shemar Stewart,Cincinnati Bengals,True,True,False,
+RA-SSA,Rookie Autographs,Shedeur Sanders,Cleveland Browns,True,True,False,
+RA-SW,Rookie Autographs,Savion Williams,Green Bay Packers,True,True,False,
+RA-TA,Rookie Autographs,Trey Amos,Washington Commanders,True,True,False,
+RA-TB,Rookie Autographs,Tyler Booker,Dallas Cowboys,True,True,False,
+RA-TF,Rookie Autographs,Tai Felton,Minnesota Vikings,True,True,False,
+RA-TFE,Rookie Autographs,Terrance Ferguson,Los Angeles Rams,True,True,False,
+RA-TH,Rookie Autographs,Tre Harris III,Los Angeles Chargers,True,True,False,
+RA-THE,Rookie Autographs,TreVeyon Henderson,New England Patriots,True,True,False,
+RA-THU,Rookie Autographs,Travis Hunter,Jacksonville Jaguars,True,True,False,
+RA-TJ,Rookie Autographs,Tez Johnson,Tampa Bay Buccaneers,True,True,False,
+RA-TM,Rookie Autographs,Tetairoa McMillan,Carolina Panthers,True,True,False,
+RA-TR,Rookie Autographs,Tate Ratledge,Detroit Lions,True,True,False,
+RA-TRHU,Rookie Autographs,Travis Hunter,Jacksonville Jaguars,True,True,False,
+RA-TW,Rookie Autographs,Tyleik Williams,Detroit Lions,True,True,False,
+RA-TWA,Rookie Autographs,Tyler Warren,Indianapolis Colts,True,True,False,
+RA-TYS,Rookie Autographs,Tyler Shough,New Orleans Saints,True,True,False,
+RA-WC,Rookie Autographs,Will Campbell,New England Patriots,True,True,False,
+RA-WH,Rookie Autographs,Will Howard,Pittsburgh Steelers,True,True,False,
+RA-WJ,Rookie Autographs,Will Johnson,Arizona Cardinals,True,True,False,
+RA-WMA,Rookie Autographs,Woody Marks,Houston Texans,True,True,False,
+RA-WN,Rookie Autographs,Walter Nolen,Arizona Cardinals,True,True,False,
+RA-XW,Rookie Autographs,Xavier Watts,Atlanta Falcons,True,True,False,
+RRA-ABO,Retail Rookie Autographs,Andres Borregales,New England Patriots,True,True,False,Retail exclusive
+RRA-ACO,Retail Rookie Autographs,Alfred Collins,San Francisco 49ers,True,True,False,Retail exclusive
+RRA-AG,Retail Rookie Autographs,Ashton Gillotte,Kansas City Chiefs,True,True,False,Retail exclusive
+RRA-AM,Retail Rookie Autographs,Andrew Mukuba,Philadelphia Eagles,True,True,False,Retail exclusive
+RRA-APR,Retail Rookie Autographs,Antwaun Powell-Ryland,Philadelphia Eagles,True,True,False,Retail exclusive
+RRA-BS,Retail Rookie Autographs,Bradyn Swinson,New England Patriots,True,True,False,Retail exclusive
+RRA-CB,Retail Rookie Autographs,Cobee Bryant,Atlanta Falcons,True,True,False,Retail exclusive
+RRA-CDI,Retail Rookie Autographs,Chimere Dike,Tennessee Titans,True,True,False,Retail exclusive
+RRA-CPJ,Retail Rookie Autographs,Chris Paul Jr.,Los Angeles Rams,True,True,False,Retail exclusive
+RRA-CSC,Retail Rookie Autographs,Carson Schwesinger,Cleveland Browns,True,True,False,Retail exclusive
+RRA-DE,Retail Rookie Autographs,Donovan Ezeiruaku,Dallas Cowboys,True,True,False,Retail exclusive
+RRA-DTJ,Retail Rookie Autographs,Dont'e Thornton Jr.,Las Vegas Raiders,True,True,False,Retail exclusive
+RRA-GME,Retail Rookie Autographs,Graham Mertz,Houston Texans,True,True,False,Retail exclusive
+RRA-JBAS,Retail Rookie Autographs,Jeffrey Bassa,Kansas City Chiefs,True,True,False,Retail exclusive
+RRA-JBR,Retail Rookie Autographs,Jake Briningstool,Kansas City Chiefs,True,True,False,Retail exclusive
+RRA-JCA,Retail Rookie Autographs,Jamaree Caldwell,Los Angeles Chargers,True,True,False,Retail exclusive
+RRA-JCJ,Retail Rookie Autographs,Josh Conerly Jr.,Washington Commanders,True,True,False,Retail exclusive
+RRA-JL,Retail Rookie Autographs,Jaylin Lane,Washington Commanders,True,True,False,Retail exclusive
+RRA-JMJ,Retail Rookie Autographs,Jason Marshall Jr.,Miami Dolphins,True,True,False,Retail exclusive
+RRA-JST,Retail Rookie Autographs,Josaiah Stewart,Los Angeles Rams,True,True,False,Retail exclusive
+RRA-KK,Retail Rookie Autographs,Kyle Kennard,Los Angeles Chargers,True,True,False,Retail exclusive
+RRA-KMCC,Retail Rookie Autographs,Kyle McCord,Philadelphia Eagles,True,True,False,Retail exclusive
+RRA-LL,Retail Rookie Autographs,Luke Lachey,Houston Texans,True,True,False,Retail exclusive
+RRA-LRA,Retail Rookie Autographs,Lathan Ransom,Carolina Panthers,True,True,False,Retail exclusive
+RRA-MH,Retail Rookie Autographs,Maxwell Hairston,Buffalo Bills,True,True,False,Retail exclusive
+RRA-MM,Retail Rookie Autographs,Malachi Moore,New York Jets,True,True,False,Retail exclusive
+RRA-NMA,Retail Rookie Autographs,Nick Martin,San Francisco 49ers,True,True,False,Retail exclusive
+RRA-OGII,Retail Rookie Autographs,Oronde Gadsden,Los Angeles Chargers,True,True,False,Retail exclusive
+RRA-ONL,Retail Rookie Autographs,Omarr Norman-Lott,Kansas City Chiefs,True,True,False,Retail exclusive
+RRA-RRS,Retail Rookie Autographs,"Raheim ""Rocket"" Sanders",Cleveland Browns,True,True,False,Retail exclusive
+RRA-TB,Retail Rookie Autographs,Tahj Brooks,Cincinnati Bengals,True,True,False,Retail exclusive
+RRA-TE,Retail Rookie Autographs,Trevor Etienne,Carolina Panthers,True,True,False,Retail exclusive
+RRA-TJS,Retail Rookie Autographs,T.J. Sanders,Buffalo Bills,True,True,False,Retail exclusive
+RRA-TOH,Retail Rookie Autographs,Tory Horton,Seattle Seahawks,True,True,False,Retail exclusive
+RRA-TYR,Retail Rookie Autographs,Ty Robinson,Philadelphia Eagles,True,True,False,Retail exclusive
+RRA-WJ,Retail Rookie Autographs,Will Johnson,Arizona Cardinals,True,True,False,Retail exclusive
+RRA-WN,Retail Rookie Autographs,Walter Nolen,Arizona Cardinals,True,True,False,Retail exclusive
+RRA-XRE,Retail Rookie Autographs,Xavier Restrepo,Tennessee Titans,True,True,False,Retail exclusive
+1990-AK,1990 Topps Autographs,Alvin Kamara,New Orleans Saints,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-BN,1990 Topps Autographs,Bo Nix,Denver Broncos,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-CB,1990 Topps Autographs,Chase Brown,Cincinnati Bengals,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-CD,1990 Topps Autographs,Cooper DeJean,Philadelphia Eagles,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-CL,1990 Topps Autographs,Colston Loveland,Chicago Bears,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-CW,1990 Topps Autographs,Cam Ward,Tennessee Titans,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-DG,1990 Topps Autographs,Dillon Gabriel,Cleveland Browns,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-DMA,1990 Topps Autographs,Drake Maye,New England Patriots,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-DP,1990 Topps Autographs,Dak Prescott,Dallas Cowboys,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-EE,1990 Topps Autographs,Emeka Egbuka,Tampa Bay Buccaneers,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-GK,1990 Topps Autographs,George Kittle,San Francisco 49ers,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-JA,1990 Topps Autographs,Jordan Addison,Minnesota Vikings,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-JD,1990 Topps Autographs,Jaxson Dart,New York Giants,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-JDA,1990 Topps Autographs,Jayden Daniels,Washington Commanders,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-JH,1990 Topps Autographs,Jayden Higgins,Houston Texans,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-JJ,1990 Topps Autographs,Josh Jacobs,Green Bay Packers,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-JR,1990 Topps Autographs,Jalen Royals,Kansas City Chiefs,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-JW,1990 Topps Autographs,Jaylen Waddle,Miami Dolphins,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-KC,1990 Topps Autographs,Keon Coleman,Buffalo Bills,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-LB,1990 Topps Autographs,Luther Burden III,Chicago Bears,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-LM,1990 Topps Autographs,Ladd McConkey,Los Angeles Chargers,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-MG,1990 Topps Autographs,Matthew Golden,Green Bay Packers,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-MH,1990 Topps Autographs,Marvin Harrison Jr.,Arizona Cardinals,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-MN,1990 Topps Autographs,Malik Nabers,New York Giants,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-MT,1990 Topps Autographs,Mason Taylor,New York Jets,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-NC,1990 Topps Autographs,Nico Collins,Houston Texans,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-OH,1990 Topps Autographs,Omarion Hampton,Los Angeles Chargers,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-PN,1990 Topps Autographs,Puka Nacua,Los Angeles Rams,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-SW,1990 Topps Autographs,Savion Williams,Green Bay Packers,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-THE,1990 Topps Autographs,TreVeyon Henderson,New England Patriots,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-TMB,1990 Topps Autographs,Trey McBride,Arizona Cardinals,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-TS,1990 Topps Autographs,Tyler Shough,New Orleans Saints,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-TW,1990 Topps Autographs,Tyler Warren,Indianapolis Colts,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+1990-WH,1990 Topps Autographs,Will Howard,Pittsburgh Steelers,False,True,False,Serial numbered /50 or less; retro 1990 Topps design
+CLA-AG,Chrome Legends Autographs,A.J. Green,Cincinnati Bengals,False,True,False,Serial numbered /99 or less
+CLA-AP,Chrome Legends Autographs,Adrian Peterson,Minnesota Vikings,False,True,False,Serial numbered /99 or less
+CLA-BU,Chrome Legends Autographs,Brian Urlacher,Chicago Bears,False,True,False,Serial numbered /99 or less
+CLA-CC,Chrome Legends Autographs,Cris Carter,Minnesota Vikings,False,True,False,Serial numbered /99 or less
+CLA-CJ,Chrome Legends Autographs,Chris Johnson,Tennessee Titans,False,True,False,Serial numbered /99 or less
+CLA-DB,Chrome Legends Autographs,Drew Brees,New Orleans Saints,False,True,False,Serial numbered /99 or less
+CLA-DF,Chrome Legends Autographs,Dan Fouts,San Diego Chargers,False,True,False,Serial numbered /99 or less
+CLA-DM,Chrome Legends Autographs,Dan Marino,Miami Dolphins,False,True,False,Serial numbered /99 or less
+CLA-EJ,Chrome Legends Autographs,Edgerrin James,Indianapolis Colts,False,True,False,Serial numbered /99 or less
+CLA-ER,Chrome Legends Autographs,Ed Reed,Baltimore Ravens,False,True,False,Serial numbered /99 or less
+CLA-FT,Chrome Legends Autographs,Fred Taylor,Jacksonville Jaguars,False,True,False,Serial numbered /99 or less
+CLA-GB,Chrome Legends Autographs,Gilbert Brown,Green Bay Packers,False,True,False,Serial numbered /99 or less
+CLA-HD,Chrome Legends Autographs,Hugh Douglas,Philadelphia Eagles,False,True,False,Serial numbered /99 or less
+CLA-JC,Chrome Legends Autographs,Josh Cribbs,Cleveland Browns,False,True,False,Serial numbered /99 or less
+CLA-JK,Chrome Legends Autographs,Jim Kelly,Buffalo Bills,False,True,False,Serial numbered /99 or less
+CLA-JL,Chrome Legends Autographs,Jamal Lewis,Baltimore Ravens,False,True,False,Serial numbered /99 or less
+CLA-JP,Chrome Legends Autographs,Julius Peppers,Carolina Panthers,False,True,False,Serial numbered /99 or less
+CLA-JWI,Chrome Legends Autographs,Jason Witten,Dallas Cowboys,False,True,False,Serial numbered /99 or less
+CLA-MF,Chrome Legends Autographs,Marshall Faulk,St. Louis Rams,False,True,False,Serial numbered /99 or less
+CLA-MS,Chrome Legends Autographs,Marcus Stroud,Jacksonville Jaguars,False,True,False,Serial numbered /99 or less
+CLA-NS,Chrome Legends Autographs,Ndamukong Suh,Detroit Lions,False,True,False,Serial numbered /99 or less
+CLA-PPR,Chrome Legends Autographs,Peerless Price,Buffalo Bills,False,True,False,Serial numbered /99 or less
+CLA-TB,Chrome Legends Autographs,Tom Brady,Tampa Bay Buccaneers,False,True,False,Serial numbered /99 or less
+CLA-TBR,Chrome Legends Autographs,Tim Brown,Oakland Raiders,False,True,False,Serial numbered /99 or less
+CLA-TD,Chrome Legends Autographs,Terrell Davis,Denver Broncos,False,True,False,Serial numbered /99 or less
+CLA-TR,Chrome Legends Autographs,Tony Romo,Dallas Cowboys,False,True,False,Serial numbered /99 or less
+CLA-VD,Chrome Legends Autographs,Vernon Davis,San Francisco 49ers,False,True,False,Serial numbered /99 or less
+CLA-VW,Chrome Legends Autographs,Vince Wilfork,New England Patriots,False,True,False,Serial numbered /99 or less
+CG-AJ,Chromographs,Ashton Jeanty,Las Vegas Raiders,False,True,False,Serial numbered /50 or less
+CG-BB,Chromographs,Brock Bowers,Las Vegas Raiders,False,True,False,Serial numbered /50 or less
+CG-BN,Chromographs,Bo Nix,Denver Broncos,False,True,False,Serial numbered /50 or less
+CG-CL,Chromographs,Colston Loveland,Chicago Bears,False,True,False,Serial numbered /50 or less
+CG-CS,Chromographs,C.J. Stroud,Houston Texans,False,True,False,Serial numbered /50 or less
+CG-CW,Chromographs,Caleb Williams,Chicago Bears,False,True,False,Serial numbered /50 or less
+CG-CWA,Chromographs,Cam Ward,Tennessee Titans,False,True,False,Serial numbered /50 or less
+CG-DM,Chromographs,Drake Maye,New England Patriots,False,True,False,Serial numbered /50 or less
+CG-DP,Chromographs,Dak Prescott,Dallas Cowboys,False,True,False,Serial numbered /50 or less
+CG-JA,Chromographs,Josh Allen,Buffalo Bills,False,True,False,Serial numbered /50 or less
+CG-JC0,Chromographs,James Cook,Buffalo Bills,False,True,False,Serial numbered /50 or less
+CG-JD,Chromographs,Jayden Daniels,Washington Commanders,False,True,False,Serial numbered /50 or less
+CG-JDA,Chromographs,Jaxson Dart,New York Giants,False,True,False,Serial numbered /50 or less
+CG-JJ,Chromographs,Justin Jefferson,Minnesota Vikings,False,True,False,Serial numbered /50 or less
+CG-JSN,Chromographs,Jaxon Smith-Njigba,Seattle Seahawks,False,True,False,Serial numbered /50 or less
+CG-JWA,Chromographs,Jaylen Waddle,Miami Dolphins,False,True,False,Serial numbered /50 or less
+CG-KJ,Chromographs,Kaleb Johnson,Pittsburgh Steelers,False,True,False,Serial numbered /50 or less
+CG-ME,Chromographs,Mike Evans,Tampa Bay Buccaneers,False,True,False,Serial numbered /50 or less
+CG-MGA,Chromographs,Myles Garrett,Cleveland Browns,False,True,False,Serial numbered /50 or less
+CG-MGO,Chromographs,Matthew Golden,Green Bay Packers,False,True,False,Serial numbered /50 or less
+CG-PN,Chromographs,Puka Nacua,Los Angeles Rams,False,True,False,Serial numbered /50 or less
+CG-RJH,Chromographs,RJ Harvey,Denver Broncos,False,True,False,Serial numbered /50 or less
+CG-TJW,Chromographs,T.J. Watt,Pittsburgh Steelers,False,True,False,Serial numbered /50 or less
+CG-TWA,Chromographs,Tyler Warren,Indianapolis Colts,False,True,False,Serial numbered /50 or less
+FSA-BB,Future Stars Autographs,Brock Bowers,Las Vegas Raiders,False,True,False,Serial numbered /99 or less
+FSA-BI,Future Stars Autographs,Bucky Irving,Tampa Bay Buccaneers,False,True,False,Serial numbered /99 or less
+FSA-BN,Future Stars Autographs,Bo Nix,Denver Broncos,False,True,False,Serial numbered /99 or less
+FSA-BY,Future Stars Autographs,Bryce Young,Carolina Panthers,False,True,False,Serial numbered /99 or less
+FSA-CB,Future Stars Autographs,Chase Brown,Cincinnati Bengals,False,True,False,Serial numbered /99 or less
+FSA-CD,Future Stars Autographs,Cooper Dejean,Philadelphia Eagles,False,True,False,Serial numbered /99 or less
+FSA-CS,Future Stars Autographs,CJ Stroud,Houston Texans,False,True,False,Serial numbered /99 or less
+FSA-CW,Future Stars Autographs,Caleb Williams,Chicago Bears,False,True,False,Serial numbered /99 or less
+FSA-DA,Future Stars Autographs,De'Von Achane,Miami Dolphins,False,True,False,Serial numbered /99 or less
+FSA-DM,Future Stars Autographs,Drake Maye,New England Patriots,False,True,False,Serial numbered /99 or less
+FSA-JD,Future Stars Autographs,Jayden Daniels,Washington Commanders,False,True,False,Serial numbered /99 or less
+FSA-JG,Future Stars Autographs,Jahmyr Gibbs,Detroit Lions,False,True,False,Serial numbered /99 or less
+FSA-JMC,Future Stars Autographs,Jalen McMillan,Tampa Bay Buccaneers,False,True,False,Serial numbered /99 or less
+FSA-JV,Future Stars Autographs,Jared Verse,Los Angeles Rams,False,True,False,Serial numbered /99 or less
+FSA-JW,Future Stars Autographs,Jaylen Wright,Miami Dolphins,False,True,False,Serial numbered /99 or less
+FSA-KC,Future Stars Autographs,Keon Coleman,Buffalo Bills,False,True,False,Serial numbered /99 or less
+FSA-KH,Future Stars Autographs,Kyle Hamilton,Baltimore Ravens,False,True,False,Serial numbered /99 or less
+FSA-LM,Future Stars Autographs,Ladd McConkey,Los Angeles Chargers,False,True,False,Serial numbered /99 or less
+FSA-MH,Future Stars Autographs,Marvin Harrison Jr.,Arizona Cardinals,False,True,False,Serial numbered /99 or less
+FSA-MN,Future Stars Autographs,Malik Nabers,New York Giants,False,True,False,Serial numbered /99 or less
+FSA-PN,Future Stars Autographs,Puka Nacua,Los Angeles Rams,False,True,False,Serial numbered /99 or less
+FSA-PS,Future Stars Autographs,Pat Surtain II,Denver Broncos,False,True,False,Serial numbered /99 or less
+FSA-RP,Future Stars Autographs,Ricky Pearsall,San Francisco 49ers,False,True,False,Serial numbered /99 or less
+FSA-TB,Future Stars Autographs,Trey Benson,Arizona Cardinals,False,True,False,Serial numbered /99 or less
+FSA-TJ,Future Stars Autographs,Theo Johnson,New York Giants,False,True,False,Serial numbered /99 or less
+HOCA-AG,Hall of Chrome Autographs,Antonio Gates,San Diego Chargers,False,True,False,
+HOCA-AJ,Hall of Chrome Autographs,Andre Johnson,Houston Texans,False,True,False,
+HOCA-BC,Hall of Chrome Autographs,Bill Cowher,Pittsburgh Steelers,False,True,False,
+HOCA-BF,Hall of Chrome Autographs,Brett Favre,Green Bay Packers,False,True,False,
+HOCA-BS,Hall of Chrome Autographs,Barry Sanders,Detroit Lions,False,True,False,
+HOCA-BY,Hall of Chrome Autographs,Bryant Young,San Francisco 49ers,False,True,False,
+HOCA-CW,Hall of Chrome Autographs,Charles Woodson,Oakland Raiders,False,True,False,
+HOCA-DP,Hall of Chrome Autographs,Drew Pearson,Dallas Cowboys,False,True,False,
+HOCA-DR,Hall of Chrome Autographs,Darrelle Revis,New York Jets,False,True,False,
+HOCA-DW,Hall of Chrome Autographs,DeMarcus Ware,Dallas Cowboys,False,True,False,
+HOCA-EA,Hall of Chrome Autographs,Eric Allen,Philadelphia Eagles,False,True,False,
+HOCA-IB,Hall of Chrome Autographs,Isaac Bruce,St. Louis Rams,False,True,False,
+HOCA-JA,Hall of Chrome Autographs,Jared Allen,Minnesota Vikings,False,True,False,
+HOCA-JE,Hall of Chrome Autographs,John Elway,Denver Broncos,False,True,False,
+HOCA-JK,Hall of Chrome Autographs,Joe Klecko,New York Jets,False,True,False,
+HOCA-LB,Hall of Chrome Autographs,LeRoy Butler,Green Bay Packers,False,True,False,
+HOCA-MS,Hall of Chrome Autographs,Michael Strahan,New York Giants,False,True,False,
+HOCA-PM,Hall of Chrome Autographs,Peyton Manning,Indianapolis Colts,False,True,False,
+HOCA-RB,Hall of Chrome Autographs,Ronde Barber,Tampa Bay Buccaneers,False,True,False,
+HOCA-RL,Hall of Chrome Autographs,Ray Lewis,Baltimore Ravens,False,True,False,
+HOCA-RM,Hall of Chrome Autographs,Randy Moss,Minnesota Vikings,False,True,False,
+HOCA-RS,Hall of Chrome Autographs,Richard Seymour,New England Patriots,False,True,False,
+HOCA-SS,Hall of Chrome Autographs,Sterling Sharpe,Green Bay Packers,False,True,False,
+HOCA-TA,Hall of Chrome Autographs,Troy Aikman,Dallas Cowboys,False,True,False,
+HOCA-TO,Hall of Chrome Autographs,Terrell Owens,Philadelphia Eagles,False,True,False,
+HOCA-TP,Hall of Chrome Autographs,Troy Polamalu,Pittsburgh Steelers,False,True,False,
+HOCA-ZT,Hall of Chrome Autographs,Zach Thomas,Miami Dolphins,False,True,False,
+TA-AJ,Tecmo Super Bowl Autographs,Ashton Jeanty,Las Vegas Raiders,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-BB,Tecmo Super Bowl Autographs,Brian Bosworth,Seattle Seahawks,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-BJ,Tecmo Super Bowl Autographs,Bo Jackson,Los Angeles Raiders,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-CW,Tecmo Super Bowl Autographs,Cam Ward,Tennessee Titans,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-DM,Tecmo Super Bowl Autographs,Dan Marino,Miami Dolphins,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-JA,Tecmo Super Bowl Autographs,Josh Allen,Buffalo Bills,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-JD,Tecmo Super Bowl Autographs,Jayden Daniels,Washington Commanders,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-JDA,Tecmo Super Bowl Autographs,Jaxson Dart,New York Giants,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-JE,Tecmo Super Bowl Autographs,John Elway,Denver Broncos,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-JH,Tecmo Super Bowl Autographs,Jalen Hurts,Philadelphia Eagles,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-JM,Tecmo Super Bowl Autographs,Joe Montana,San Francisco 49ers,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-MA,Tecmo Super Bowl Autographs,Marcus Allen,Los Angeles Raiders,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-MG,Tecmo Super Bowl Autographs,Matthew Golden,Green Bay Packers,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-PS,Tecmo Super Bowl Autographs,Phil Simms,New York Giants,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-RW,Tecmo Super Bowl Autographs,Randy White,Dallas Cowboys,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-SB,Tecmo Super Bowl Autographs,Saquon Barkley,Philadelphia Eagles,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-TB,Tecmo Super Bowl Autographs,Tim Brown,Los Angeles Raiders,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-TD,Tecmo Super Bowl Autographs,Tony Dorsett,Denver Broncos,False,True,False,Retro Tecmo Super Bowl (NES) design
+TA-TH,Tecmo Super Bowl Autographs,Travis Hunter,Jacksonville Jaguars,False,True,False,Retro Tecmo Super Bowl (NES) design
+GSA-JA,NFL Honors Gold Shield Autographs,Josh Allen,Buffalo Bills,False,True,False,1/1; gold NFL shield worn by 2024 award winner
+GSA-JD,NFL Honors Gold Shield Autographs,Jayden Daniels,Washington Commanders,False,True,False,1/1; gold NFL shield worn by 2024 award winner
+GSA-JV,NFL Honors Gold Shield Autographs,Jared Verse,Los Angeles Rams,False,True,False,1/1; gold NFL shield worn by 2024 award winner
+GSA-PSII,NFL Honors Gold Shield Autographs,Pat Surtain II,Denver Broncos,False,True,False,1/1; gold NFL shield worn by 2024 award winner
+GSA-SB,NFL Honors Gold Shield Autographs,Saquon Barkley,Philadelphia Eagles,False,True,False,1/1; gold NFL shield worn by 2024 award winner
+RPA-AC,Rookie Patch Autographs,Abdul Carter,New York Giants,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-AJ,Rookie Patch Autographs,Ashton Jeanty,Las Vegas Raiders,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-CL,Rookie Patch Autographs,Colston Loveland,Chicago Bears,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-CS,Rookie Patch Autographs,Cam Skattebo,New York Giants,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-CW,Rookie Patch Autographs,Cam Ward,Tennessee Titans,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-DG,Rookie Patch Autographs,Dillon Gabriel,Cleveland Browns,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-EA,Rookie Patch Autographs,Elic Ayomanor,Tennessee Titans,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-EAR,Rookie Patch Autographs,Elijah Arroyo,Seattle Seahawks,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-EE,Rookie Patch Autographs,Emeka Egbuka,Tampa Bay Buccaneers,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-JB,Rookie Patch Autographs,Jack Bech,Las Vegas Raiders,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-JBL,Rookie Patch Autographs,Jaydon Blue,Dallas Cowboys,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-JD,Rookie Patch Autographs,Jaxson Dart,New York Giants,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-JH,Rookie Patch Autographs,Jayden Higgins,Houston Texans,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-JL,Rookie Patch Autographs,Jaylin Lane,Washington Commanders,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-JN,Rookie Patch Autographs,Jaylin Noel,Houston Texans,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-JR,Rookie Patch Autographs,Jalen Royals,Kansas City Chiefs,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-KJ,Rookie Patch Autographs,Kaleb Johnson,Pittsburgh Steelers,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-KM,Rookie Patch Autographs,Kyle McCord,Philadelphia Eagles,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-KW,Rookie Patch Autographs,Kyle Williams,New England Patriots,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-LB,Rookie Patch Autographs,Luther Burden III,Chicago Bears,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-MG,Rookie Patch Autographs,Matthew Golden,Green Bay Packers,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-MT,Rookie Patch Autographs,Mason Taylor,New York Jets,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-MW,Rookie Patch Autographs,Mykel Williams,San Francisco 49ers,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-OH,Rookie Patch Autographs,Omarion Hampton,Los Angeles Chargers,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-PB,Rookie Patch Autographs,Pat Bryant,Denver Broncos,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-QJ,Rookie Patch Autographs,Quinshon Judkins,Cleveland Browns,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-RH,Rookie Patch Autographs,RJ Harvey,Denver Broncos,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-RL,Rookie Patch Autographs,Riley Leonard,Indianapolis Colts,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-SW,Rookie Patch Autographs,Savion Williams,Green Bay Packers,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-TE,Rookie Patch Autographs,Trevor Etienne,Carolina Panthers,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-TF,Rookie Patch Autographs,Tai Felton,Minnesota Vikings,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-TFE,Rookie Patch Autographs,Terrance Ferguson,Los Angeles Rams,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-TH,Rookie Patch Autographs,TreVeyon Henderson,New England Patriots,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-THIII,Rookie Patch Autographs,Tre Harris III,Los Angeles Chargers,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-TJ,Rookie Patch Autographs,Tez Johnson,Tampa Bay Buccaneers,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-TS,Rookie Patch Autographs,Tyler Shough,New Orleans Saints,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-TW,Rookie Patch Autographs,Tyler Warren,Indianapolis Colts,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPA-WH,Rookie Patch Autographs,Will Howard,Pittsburgh Steelers,True,True,True,"Hard-signed, player-worn patch (RPA)"
+RPPA-AC,Rookie PREM1ERE Patch Autographs,Alfred Collins,San Francisco 49ers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-AE,Rookie PREM1ERE Patch Autographs,Aireontae Ersery,Houston Texans,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-AG,Rookie PREM1ERE Patch Autographs,Ashton Gillotte,Kansas City Chiefs,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-AME,Rookie PREM1ERE Patch Autographs,Armand Membou,New York Jets,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-AT,Rookie PREM1ERE Patch Autographs,Azareye'h Thomas,New York Jets,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-BB,Rookie PREM1ERE Patch Autographs,Billy Bowman Jr.,Atlanta Falcons,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-BCA,Rookie PREM1ERE Patch Autographs,Barrett Carter,Cincinnati Bengals,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-BM,Rookie PREM1ERE Patch Autographs,Benjamin Morrison,Tampa Bay Buccaneers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-BS,Rookie PREM1ERE Patch Autographs,Brashard Smith,Kansas City Chiefs,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-BT,Rookie PREM1ERE Patch Autographs,Bhayshul Tuten,Jacksonville Jaguars,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-CB,Rookie PREM1ERE Patch Autographs,Cobee Bryant,Atlanta Falcons,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-CD,Rookie PREM1ERE Patch Autographs,Chimere Dike,Tennessee Titans,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-CLO,Rookie PREM1ERE Patch Autographs,Colston Loveland,Chicago Bears,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-CS,Rookie PREM1ERE Patch Autographs,Cam Skattebo,New York Giants,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-CSC,Rookie PREM1ERE Patch Autographs,Carson Schwesinger,Cleveland Browns,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-CW,Rookie PREM1ERE Patch Autographs,Cam Ward,Tennessee Titans,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-DA,Rookie PREM1ERE Patch Autographs,Darius Alexander,New York Giants,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-DB,Rookie PREM1ERE Patch Autographs,Denzel Burke,Arizona Cardinals,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-DG,Rookie PREM1ERE Patch Autographs,DJ Giddens,Indianapolis Colts,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-DGA,Rookie PREM1ERE Patch Autographs,Dillon Gabriel,Cleveland Browns,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-DJ,Rookie PREM1ERE Patch Autographs,Donovan Jackson,Minnesota Vikings,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-DP,Rookie PREM1ERE Patch Autographs,Darien Porter,Las Vegas Raiders,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-DS,Rookie PREM1ERE Patch Autographs,Danny Stutsman,New Orleans Saints,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-DSA,Rookie PREM1ERE Patch Autographs,Dylan Sampson,Cleveland Browns,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-DTJ,Rookie PREM1ERE Patch Autographs,Dont'e Thornton Jr.,Las Vegas Raiders,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-EA,Rookie PREM1ERE Patch Autographs,Elic Ayomanor,Tennessee Titans,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-EAR,Rookie PREM1ERE Patch Autographs,Elijah Arroyo,Seattle Seahawks,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-EE,Rookie PREM1ERE Patch Autographs,Emeka Egbuka,Tampa Bay Buccaneers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-GH,Rookie PREM1ERE Patch Autographs,Gunnar Helm,Tennessee Titans,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-GZ,Rookie PREM1ERE Patch Autographs,Grey Zabel,Seattle Seahawks,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-HF,Rookie PREM1ERE Patch Autographs,Harold Fannin Jr.,Cleveland Browns,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-IB,Rookie PREM1ERE Patch Autographs,Isaiah Bond,Cleveland Browns,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-IT,Rookie PREM1ERE Patch Autographs,Isaac TeSlaa,Detroit Lions,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JAH,Rookie PREM1ERE Patch Autographs,Jayden Higgins,Houston Texans,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JB,Rookie PREM1ERE Patch Autographs,Jordan Burch,Arizona Cardinals,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JBA,Rookie PREM1ERE Patch Autographs,Jandae Barron,Denver Broncos,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JCA,Rookie PREM1ERE Patch Autographs,Jamaree Caldwell,Los Angeles Chargers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JD,Rookie PREM1ERE Patch Autographs,Jaxson Dart,New York Giants,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JEB,Rookie PREM1ERE Patch Autographs,Jeffrey Bassa,Kansas City Chiefs,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JHI,Rookie PREM1ERE Patch Autographs,Jay Higgins IV,Baltimore Ravens,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JK,Rookie PREM1ERE Patch Autographs,Jack Kiser,Jacksonville Jaguars,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JN,Rookie PREM1ERE Patch Autographs,Jaylin Noel,Houston Texans,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JOS,Rookie PREM1ERE Patch Autographs,Josaiah Stewart,Los Angeles Rams,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JOSA,Rookie PREM1ERE Patch Autographs,Jonas Sanker,New Orleans Saints,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JR,Rookie PREM1ERE Patch Autographs,Jalen Royals,Kansas City Chiefs,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JSA,Rookie PREM1ERE Patch Autographs,Jonah Savaiinaea,Miami Dolphins,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JSAW,Rookie PREM1ERE Patch Autographs,Jack Sawyer,Pittsburgh Steelers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JSI,Rookie PREM1ERE Patch Autographs,Josh Simmons,Kansas City Chiefs,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JTU,Rookie PREM1ERE Patch Autographs,JT Tuimoloau,Indianapolis Colts,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-JWA,Rookie PREM1ERE Patch Autographs,Jalon Walker,Atlanta Falcons,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-KB,Rookie PREM1ERE Patch Autographs,Kelvin Banks Jr.,New Orleans Saints,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-KG,Rookie PREM1ERE Patch Autographs,Kenneth Grant,Miami Dolphins,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-KJ,Rookie PREM1ERE Patch Autographs,Kaleb Johnson,Pittsburgh Steelers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-KKE,Rookie PREM1ERE Patch Autographs,Kyle Kennard,Los Angeles Chargers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-KM,Rookie PREM1ERE Patch Autographs,Kalel Mullings,Tennessee Titans,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-KMO,Rookie PREM1ERE Patch Autographs,Kyle Monangai,Chicago Bears,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-KW,Rookie PREM1ERE Patch Autographs,Kyle Williams,New England Patriots,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-LA,Rookie PREM1ERE Patch Autographs,LeQuint Allen Jr.,Jacksonville Jaguars,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-LB,Rookie PREM1ERE Patch Autographs,Luther Burden III,Chicago Bears,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-LR,Rookie PREM1ERE Patch Autographs,Lathan Ransom,Carolina Panthers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-ME,Rookie PREM1ERE Patch Autographs,Mitchell Evans,Carolina Panthers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-MG,Rookie PREM1ERE Patch Autographs,Matthew Golden,Green Bay Packers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-MGR,Rookie PREM1ERE Patch Autographs,Mason Graham,Cleveland Browns,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-MGRE,Rookie PREM1ERE Patch Autographs,Mike Green,Baltimore Ravens,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-MMB,Rookie PREM1ERE Patch Autographs,Marcus Mbow,New York Giants,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-MMO,Rookie PREM1ERE Patch Autographs,Malachi Moore,New York Jets,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-MST,Rookie PREM1ERE Patch Autographs,Malaki Starks,Baltimore Ravens,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-MT,Rookie PREM1ERE Patch Autographs,Mason Taylor,New York Jets,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-MW,Rookie PREM1ERE Patch Autographs,Mykel Williams,San Francisco 49ers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-NM,Rookie PREM1ERE Patch Autographs,Nick Martin,San Francisco 49ers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-NS,Rookie PREM1ERE Patch Autographs,Nic Scourton,Carolina Panthers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-OG,Rookie PREM1ERE Patch Autographs,Ollie Gordon II,Miami Dolphins,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-OH,Rookie PREM1ERE Patch Autographs,Omarion Hampton,Los Angeles Chargers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-ON,Rookie PREM1ERE Patch Autographs,Omarr Norman-Lott,Kansas City Chiefs,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-PB,Rookie PREM1ERE Patch Autographs,Pat Bryant,Denver Broncos,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-QJ,Rookie PREM1ERE Patch Autographs,Quinshon Judkins,Cleveland Browns,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-QR,Rookie PREM1ERE Patch Autographs,Quincy Riley,New Orleans Saints,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-SM,Rookie PREM1ERE Patch Autographs,Smael Mondon Jr.,Philadelphia Eagles,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-SS,Rookie PREM1ERE Patch Autographs,Shedeur Sanders,Cleveland Browns,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-SST,Rookie PREM1ERE Patch Autographs,Shemar Stewart,Cincinnati Bengals,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-ST,Rookie PREM1ERE Patch Autographs,Shemar Turner,Chicago Bears,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-SW,Rookie PREM1ERE Patch Autographs,Savion Williams,Green Bay Packers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-TBR,Rookie PREM1ERE Patch Autographs,Tahj Brooks,Cincinnati Bengals,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-TF,Rookie PREM1ERE Patch Autographs,Tai Felton,Minnesota Vikings,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-TFE,Rookie PREM1ERE Patch Autographs,Terrance Ferguson,Los Angeles Rams,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-TH,Rookie PREM1ERE Patch Autographs,Tory Horton,Seattle Seahawks,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-THA,Rookie PREM1ERE Patch Autographs,Tre Harris III,Los Angeles Chargers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-THE,Rookie PREM1ERE Patch Autographs,TreVeyon Henderson,New England Patriots,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-THU,Rookie PREM1ERE Patch Autographs,Travis Hunter,Jacksonville Jaguars,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-TM,Rookie PREM1ERE Patch Autographs,Tetairoa McMillan,Carolina Panthers,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-TR,Rookie PREM1ERE Patch Autographs,Ty Robinson,Philadelphia Eagles,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-TRA,Rookie PREM1ERE Patch Autographs,Tate Ratledge,Detroit Lions,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-TS,Rookie PREM1ERE Patch Autographs,Tyler Shough,New Orleans Saints,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-TW,Rookie PREM1ERE Patch Autographs,Tyler Warren,Indianapolis Colts,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-TWI,Rookie PREM1ERE Patch Autographs,Tyleik Williams,Detroit Lions,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-WC,Rookie PREM1ERE Patch Autographs,Will Campbell,New England Patriots,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-WM,Rookie PREM1ERE Patch Autographs,Woody Marks,Houston Texans,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+RPPA-XW,Rookie PREM1ERE Patch Autographs,Xavier Watts,Atlanta Falcons,True,True,True,1/1; relic worn the first time the player suited up for an official regular-season NFL game
+FYF-AC,First Year Fabric,Abdul Carter,New York Giants,True,False,True,
+FYF-AJ,First Year Fabric,Ashton Jeanty,Las Vegas Raiders,True,False,True,
+FYF-CL,First Year Fabric,Colston Loveland,Chicago Bears,True,False,True,
+FYF-CS,First Year Fabric,Cam Skattebo,New York Giants,True,False,True,
+FYF-CW,First Year Fabric,Cam Ward,Tennessee Titans,True,False,True,
+FYF-DG,First Year Fabric,Dillon Gabriel,Cleveland Browns,True,False,True,
+FYF-EE,First Year Fabric,Emeka Egbuka,Tampa Bay Buccaneers,True,False,True,
+FYF-JD,First Year Fabric,Jaxson Dart,New York Giants,True,False,True,
+FYF-JR,First Year Fabric,Jalen Royals,Kansas City Chiefs,True,False,True,
+FYF-KJ,First Year Fabric,Kaleb Johnson,Pittsburgh Steelers,True,False,True,
+FYF-LB,First Year Fabric,Luther Burden III,Chicago Bears,True,False,True,
+FYF-MG,First Year Fabric,Matthew Golden,Green Bay Packers,True,False,True,
+FYF-OH,First Year Fabric,Omarion Hampton,Los Angeles Chargers,True,False,True,
+FYF-RH,First Year Fabric,RJ Harvey,Denver Broncos,True,False,True,
+FYF-TH,First Year Fabric,Tre Harris III,Los Angeles Chargers,True,False,True,
+FYF-THE,First Year Fabric,Treveyon Henderson,New England Patriots,True,False,True,
+FYF-TS,First Year Fabric,Tyler Shough,New Orleans Saints,True,False,True,
+FYF-TW,First Year Fabric,Tyler Warren,Indianapolis Colts,True,False,True,
+FYF-WH,First Year Fabric,Will Howard,Pittsburgh Steelers,True,False,True,
+HGS-JA,NFL Honors Gold Shield Relics,Josh Allen,Buffalo Bills,False,False,True,/3; gold NFL shield worn by 2024 award winner
+HGS-JD,NFL Honors Gold Shield Relics,Jayden Daniels,Washington Commanders,False,False,True,/3; gold NFL shield worn by 2024 award winner
+HGS-JV,NFL Honors Gold Shield Relics,Jared Verse,Los Angeles Rams,False,False,True,/3; gold NFL shield worn by 2024 award winner
+HGS-PSII,NFL Honors Gold Shield Relics,Pat Surtain II,Denver Broncos,False,False,True,/3; gold NFL shield worn by 2024 award winner
+HGS-SB,NFL Honors Gold Shield Relics,Saquon Barkley,Philadelphia Eagles,False,False,True,/3; gold NFL shield worn by 2024 award winner
+RR-AC,Rookie Relics,Abdul Carter,New York Giants,True,False,True,
+RR-AJ,Rookie Relics,Ashton Jeanty,Las Vegas Raiders,True,False,True,
+RR-CL,Rookie Relics,Colston Loveland,Chicago Bears,True,False,True,
+RR-CS,Rookie Relics,Cam Skattebo,New York Giants,True,False,True,
+RR-CW,Rookie Relics,Cam Ward,Tennessee Titans,True,False,True,
+RR-DG,Rookie Relics,Dillon Gabriel,Cleveland Browns,True,False,True,
+RR-EAY,Rookie Relics,Elic Ayomanor,Tennessee Titans,True,False,True,
+RR-EE,Rookie Relics,Emeka Egbuka,Tampa Bay Buccaneers,True,False,True,
+RR-ERR,Rookie Relics,Elijah Arroyo,Seattle Seahawks,True,False,True,
+RR-JB,Rookie Relics,Jack Bech,Las Vegas Raiders,True,False,True,
+RR-JBL,Rookie Relics,Jaydon Blue,Dallas Cowboys,True,False,True,
+RR-JD,Rookie Relics,Jaxson Dart,New York Giants,True,False,True,
+RR-JH,Rookie Relics,Jayden Higgins,Houston Texans,True,False,True,
+RR-JL,Rookie Relics,Jaylin Lane,Washington Commanders,True,False,True,
+RR-JN,Rookie Relics,Jaylin Noel,Houston Texans,True,False,True,
+RR-JR,Rookie Relics,Jalen Royals,Kansas City Chiefs,True,False,True,
+RR-KJ,Rookie Relics,Kaleb Johnson,Pittsburgh Steelers,True,False,True,
+RR-KM,Rookie Relics,Kyle McCord,Philadelphia Eagles,True,False,True,
+RR-KWI,Rookie Relics,Kyle Williams,New England Patriots,True,False,True,
+RR-LB,Rookie Relics,Luther Burden III,Chicago Bears,True,False,True,
+RR-MG,Rookie Relics,Matthew Golden,Green Bay Packers,True,False,True,
+RR-MT,Rookie Relics,Mason Taylor,New York Jets,True,False,True,
+RR-MW,Rookie Relics,Mykel Williams,San Francisco 49ers,True,False,True,
+RR-OH,Rookie Relics,Omarion Hampton,Los Angeles Chargers,True,False,True,
+RR-PB,Rookie Relics,Pat Bryant,Denver Broncos,True,False,True,
+RR-QJ,Rookie Relics,Quinshon Judkins,Cleveland Browns,True,False,True,
+RR-RH,Rookie Relics,RJ Harvey,Denver Broncos,True,False,True,
+RR-RL,Rookie Relics,Riley Leonard,Indianapolis Colts,True,False,True,
+RR-SW,Rookie Relics,Savion Williams,Green Bay Packers,True,False,True,
+RR-TET,Rookie Relics,Trevor Etienne,Carolina Panthers,True,False,True,
+RR-TF,Rookie Relics,Tai Felton,Minnesota Vikings,True,False,True,
+RR-TFE,Rookie Relics,Terrance Ferguson,Los Angeles Rams,True,False,True,
+RR-TH,Rookie Relics,TreVeyon Henderson,New England Patriots,True,False,True,
+RR-THA,Rookie Relics,Tre Harris III,Los Angeles Chargers,True,False,True,
+RR-TJ,Rookie Relics,Tez Johnson,Tampa Bay Buccaneers,True,False,True,
+RR-TS,Rookie Relics,Tyler Shough,New Orleans Saints,True,False,True,
+RR-TW,Rookie Relics,Tyler Warren,Indianapolis Colts,True,False,True,
+RR-WH,Rookie Relics,Will Howard,Pittsburgh Steelers,True,False,True,
+1975-1,1975 Topps,Marvin Harrison Jr.,Arizona Cardinals,False,False,False,Retro 1975 Topps design tribute
+1975-2,1975 Topps,Michael Penix Jr.,Atlanta Falcons,False,False,False,Retro 1975 Topps design tribute
+1975-3,1975 Topps,Lamar Jackson,Baltimore Ravens,False,False,False,Retro 1975 Topps design tribute
+1975-4,1975 Topps,Josh Allen,Buffalo Bills,False,False,False,Retro 1975 Topps design tribute
+1975-5,1975 Topps,Chuba Hubbard,Carolina Panthers,False,False,False,Retro 1975 Topps design tribute
+1975-6,1975 Topps,Rome Odunze,Chicago Bears,False,False,False,Retro 1975 Topps design tribute
+1975-7,1975 Topps,Joe Burrow,Cincinnati Bengals,False,False,False,Retro 1975 Topps design tribute
+1975-8,1975 Topps,Myles Garrett,Cleveland Browns,False,False,False,Retro 1975 Topps design tribute
+1975-9,1975 Topps,CeeDee Lamb,Dallas Cowboys,False,False,False,Retro 1975 Topps design tribute
+1975-10,1975 Topps,Dak Prescott,Dallas Cowboys,False,False,False,Retro 1975 Topps design tribute
+1975-11,1975 Topps,Bo Nix,Denver Broncos,False,False,False,Retro 1975 Topps design tribute
+1975-12,1975 Topps,Jahmyr Gibbs,Detroit Lions,False,False,False,Retro 1975 Topps design tribute
+1975-13,1975 Topps,Matthew Golden,Green Bay Packers,False,False,False,Retro 1975 Topps design tribute
+1975-14,1975 Topps,Joe Mixon,Houston Texans,False,False,False,Retro 1975 Topps design tribute
+1975-15,1975 Topps,Tyler Warren,Indianapolis Colts,False,False,False,Retro 1975 Topps design tribute
+1975-16,1975 Topps,Brian Thomas Jr.,Jacksonville Jaguars,False,False,False,Retro 1975 Topps design tribute
+1975-17,1975 Topps,Travis Kelce,Kansas City Chiefs,False,False,False,Retro 1975 Topps design tribute
+1975-18,1975 Topps,Justin Herbert,Los Angeles Chargers,False,False,False,Retro 1975 Topps design tribute
+1975-19,1975 Topps,Puka Nacua,Los Angeles Rams,False,False,False,Retro 1975 Topps design tribute
+1975-20,1975 Topps,Ashton Jeanty,Las Vegas Raiders,False,False,False,Retro 1975 Topps design tribute
+1975-21,1975 Topps,Tua Tagovailoa,Miami Dolphins,False,False,False,Retro 1975 Topps design tribute
+1975-22,1975 Topps,J.J. McCarthy,Minnesota Vikings,False,False,False,Retro 1975 Topps design tribute
+1975-23,1975 Topps,Drake Maye,New England Patriots,False,False,False,Retro 1975 Topps design tribute
+1975-24,1975 Topps,Alvin Kamara,New Orleans Saints,False,False,False,Retro 1975 Topps design tribute
+1975-25,1975 Topps,Jaxson Dart,New York Giants,False,False,False,Retro 1975 Topps design tribute
+1975-26,1975 Topps,Justin Fields,New York Jets,False,False,False,Retro 1975 Topps design tribute
+1975-27,1975 Topps,Cooper DeJean,Philadelphia Eagles,False,False,False,Retro 1975 Topps design tribute
+1975-28,1975 Topps,Aaron Rodgers,Pittsburgh Steelers,False,False,False,Retro 1975 Topps design tribute
+1975-29,1975 Topps,Christian McCaffrey,San Francisco 49ers,False,False,False,Retro 1975 Topps design tribute
+1975-30,1975 Topps,Kenneth Walker III,Seattle Seahawks,False,False,False,Retro 1975 Topps design tribute
+1975-31,1975 Topps,Baker Mayfield,Tampa Bay Buccaneers,False,False,False,Retro 1975 Topps design tribute
+1975-32,1975 Topps,Bucky Irving,Tampa Bay Buccaneers,False,False,False,Retro 1975 Topps design tribute
+1975-33,1975 Topps,Cam Ward,Tennessee Titans,False,False,False,Retro 1975 Topps design tribute
+1975-34,1975 Topps,Jayden Daniels,Washington Commanders,False,False,False,Retro 1975 Topps design tribute
+1975-35,1975 Topps,Terry McLaurin,Washington Commanders,False,False,False,Retro 1975 Topps design tribute
+ACT-1,All-Chrome Team,Lamar Jackson,Baltimore Ravens,False,False,False,
+ACT-2,All-Chrome Team,Josh Allen,Buffalo Bills,False,False,False,
+ACT-3,All-Chrome Team,Saquon Barkley,Philadelphia Eagles,False,False,False,
+ACT-4,All-Chrome Team,Derrick Henry,Baltimore Ravens,False,False,False,
+ACT-5,All-Chrome Team,Ja'Marr Chase,Cincinnati Bengals,False,False,False,
+ACT-6,All-Chrome Team,Justin Jefferson,Minnesota Vikings,False,False,False,
+ACT-7,All-Chrome Team,Amon-Ra St. Brown,Detroit Lions,False,False,False,
+ACT-8,All-Chrome Team,CeeDee Lamb,Dallas Cowboys,False,False,False,
+ACT-9,All-Chrome Team,Terry McLaurin,Washington Commanders,False,False,False,
+ACT-10,All-Chrome Team,Brock Bowers,Las Vegas Raiders,False,False,False,
+ACT-11,All-Chrome Team,George Kittle,San Francisco 49ers,False,False,False,
+ACT-12,All-Chrome Team,Jordan Mailata,Philadelphia Eagles,False,False,False,
+ACT-13,All-Chrome Team,Penei Sewell,Detroit Lions,False,False,False,
+ACT-14,All-Chrome Team,Joe Thuney,Chicago Bears,False,False,False,
+ACT-15,All-Chrome Team,Myles Garrett,Cleveland Browns,False,False,False,
+ACT-16,All-Chrome Team,Trey Hendrickson,Cincinnati Bengals,False,False,False,
+ACT-17,All-Chrome Team,Chris Jones,Kansas City Chiefs,False,False,False,
+ACT-18,All-Chrome Team,Pat Surtain II,Denver Broncos,False,False,False,
+ACT-19,All-Chrome Team,Derek Stingley Jr.,Houston Texans,False,False,False,
+ACT-20,All-Chrome Team,Fred Warner,San Francisco 49ers,False,False,False,
+ACT-21,All-Chrome Team,Roquan Smith,Baltimore Ravens,False,False,False,
+ACT-22,All-Chrome Team,Zack Baun,Philadelphia Eagles,False,False,False,
+ACT-23,All-Chrome Team,Kerby Joseph,Detroit Lions,False,False,False,
+ACT-24,All-Chrome Team,Xavier McKinney,Green Bay Packers,False,False,False,
+ACT-25,All-Chrome Team,Chris Boswell,Pittsburgh Steelers,False,False,False,
+FF-1,Fanatical,Ashton Jeanty,Las Vegas Raiders,False,False,False,
+FF-2,Fanatical,Omarion Hampton,Los Angeles Chargers,False,False,False,
+FF-3,Fanatical,Tetairoa McMillan,Carolina Panthers,False,False,False,
+FF-4,Fanatical,Cam Ward,Tennessee Titans,False,False,False,
+FF-5,Fanatical,Jaxson Dart,New York Giants,False,False,False,
+FF-6,Fanatical,Emeka Egbuka,Tampa Bay Buccaneers,False,False,False,
+FF-7,Fanatical,Luther Burden III,Chicago Bears,False,False,False,
+FF-8,Fanatical,Tyler Warren,Indianapolis Colts,False,False,False,
+FF-9,Fanatical,Quinshon Judkins,Cleveland Browns,False,False,False,
+FF-10,Fanatical,Travis Hunter,Jacksonville Jaguars,False,False,False,
+FF-11,Fanatical,Bijan Robinson,Atlanta Falcons,False,False,False,
+FF-12,Fanatical,Ja'Marr Chase,Cincinnati Bengals,False,False,False,
+FF-13,Fanatical,Joe Burrow,Cincinnati Bengals,False,False,False,
+FF-14,Fanatical,Patrick Mahomes II,Kansas City Chiefs,False,False,False,
+FF-15,Fanatical,Puka Nacua,Los Angeles Rams,False,False,False,
+FF-16,Fanatical,Justin Herbert,Los Angeles Chargers,False,False,False,
+FF-17,Fanatical,Lamar Jackson,Baltimore Ravens,False,False,False,
+FF-18,Fanatical,Bo Nix,Denver Broncos,False,False,False,
+FF-19,Fanatical,Justin Jefferson,Minnesota Vikings,False,False,False,
+FF-20,Fanatical,Tom Brady,Tampa Bay Buccaneers,False,False,False,
+FF-21,Fanatical,Myles Garrett,Cleveland Browns,False,False,False,
+FF-22,Fanatical,Maxx Crosby,Las Vegas Raiders,False,False,False,
+FF-23,Fanatical,Micah Parsons,Green Bay Packers,False,False,False,
+FF-24,Fanatical,Aidan Hutchinson,Detroit Lions,False,False,False,
+FF-25,Fanatical,Malik Nabers,New York Giants,False,False,False,
+FF-26,Fanatical,Aaron Rodgers,Pittsburgh Steelers,False,False,False,
+FF-27,Fanatical,Baker Mayfield,Tampa Bay Buccaneers,False,False,False,
+FF-28,Fanatical,CJ Stroud,Houston Texans,False,False,False,
+FF-29,Fanatical,Travis Kelce,Kansas City Chiefs,False,False,False,
+FF-30,Fanatical,Christian McCaffrey,San Francisco 49ers,False,False,False,
+F15-1,Fortune 15,Lamar Jackson,Baltimore Ravens,False,False,False,
+F15-2,Fortune 15,Ja'Marr Chase,Cincinnati Bengals,False,False,False,
+F15-3,Fortune 15,Saquon Barkley,Philadelphia Eagles,False,False,False,
+F15-4,Fortune 15,Justin Jefferson,Minnesota Vikings,False,False,False,
+F15-5,Fortune 15,Joe Burrow,Cincinnati Bengals,False,False,False,
+F15-6,Fortune 15,Patrick Mahomes II,Kansas City Chiefs,False,False,False,
+F15-7,Fortune 15,Josh Allen,Buffalo Bills,False,False,False,
+F15-8,Fortune 15,Brock Bowers,Las Vegas Raiders,False,False,False,
+F15-9,Fortune 15,CeeDee Lamb,Dallas Cowboys,False,False,False,
+F15-10,Fortune 15,Derrick Henry,Baltimore Ravens,False,False,False,
+F15-11,Fortune 15,Micah Parsons,Green Bay Packers,False,False,False,
+F15-12,Fortune 15,Jahmyr Gibbs,Detroit Lions,False,False,False,
+F15-13,Fortune 15,Amon-Ra St. Brown,Detroit Lions,False,False,False,
+F15-14,Fortune 15,Bijan Robinson,Atlanta Falcons,False,False,False,
+F15-15,Fortune 15,Malik Nabers,New York Giants,False,False,False,
+F15-16,Fortune 15,Caleb Williams,Chicago Bears,False,False,False,
+F15-17,Fortune 15,Jordan Love,Green Bay Packers,False,False,False,
+F15-18,Fortune 15,J.J. McCarthy,Minnesota Vikings,False,False,False,
+F15-19,Fortune 15,Tetairoa McMillan,Carolina Panthers,False,False,False,
+F15-20,Fortune 15,Travis Hunter,Jacksonville Jaguars,False,False,False,
+F15-21,Fortune 15,Emeka Egbuka,Tampa Bay Buccaneers,False,False,False,
+F15-22,Fortune 15,Cam Ward,Tennessee Titans,False,False,False,
+F15-23,Fortune 15,Jaxson Dart,New York Giants,False,False,False,
+F15-24,Fortune 15,Ashton Jeanty,Las Vegas Raiders,False,False,False,
+F15-25,Fortune 15,Omarion Hampton,Los Angeles Chargers,False,False,False,
+F15-26,Fortune 15,TreVeyon Henderson,New England Patriots,False,False,False,
+F15-27,Fortune 15,Cam Skattebo,New York Giants,False,False,False,
+F15-28,Fortune 15,Luther Burden III,Chicago Bears,False,False,False,
+F15-29,Fortune 15,Jacory Croskey-Merritt,Washington Commanders,False,False,False,
+F15-30,Fortune 15,Tyler Warren,Indianapolis Colts,False,False,False,
+F15-31,Fortune 15,Ray Lewis,Baltimore Ravens,False,False,False,
+F15-32,Fortune 15,Lawrence Taylor,New York Giants,False,False,False,
+F15-33,Fortune 15,Peyton Manning,Denver Broncos,False,False,False,
+F15-34,Fortune 15,Walter Payton,Chicago Bears,False,False,False,
+F15-35,Fortune 15,Tom Brady,Tampa Bay Buccaneers,False,False,False,
+FS-1,Future Stars,Caleb Williams,Chicago Bears,False,False,False,
+FS-2,Future Stars,Rome Odunze,Chicago Bears,False,False,False,
+FS-3,Future Stars,Ladd McConkey,Los Angeles Chargers,False,False,False,
+FS-4,Future Stars,Brian Thomas Jr.,Jacksonville Jaguars,False,False,False,
+FS-5,Future Stars,Xavier Worthy,Kansas City Chiefs,False,False,False,
+FS-6,Future Stars,Marvin Harrison Jr.,Arizona Cardinals,False,False,False,
+FS-7,Future Stars,Drake Maye,New England Patriots,False,False,False,
+FS-8,Future Stars,Malik Nabers,New York Giants,False,False,False,
+FS-9,Future Stars,Bijan Robinson,Atlanta Falcons,False,False,False,
+FS-10,Future Stars,Jahmyr Gibbs,Detroit Lions,False,False,False,
+FS-11,Future Stars,Bucky Irving,Tampa Bay Buccaneers,False,False,False,
+FS-12,Future Stars,De'Von Achane,Miami Dolphins,False,False,False,
+FS-13,Future Stars,Chase Brown,Cincinnati Bengals,False,False,False,
+FS-14,Future Stars,Jayden Daniels,Washington Commanders,False,False,False,
+FS-15,Future Stars,Bo Nix,Denver Broncos,False,False,False,
+FS-16,Future Stars,CJ Stroud,Houston Texans,False,False,False,
+FS-17,Future Stars,Bryce Young,Carolina Panthers,False,False,False,
+FS-18,Future Stars,J.J. McCarthy,Minnesota Vikings,False,False,False,
+FS-19,Future Stars,Michael Penix Jr.,Atlanta Falcons,False,False,False,
+FS-20,Future Stars,Cooper Dejean,Philadelphia Eagles,False,False,False,
+FS-21,Future Stars,Brock Bowers,Las Vegas Raiders,False,False,False,
+FS-22,Future Stars,Pat Surtain II,Denver Broncos,False,False,False,
+FS-23,Future Stars,Puka Nacua,Los Angeles Rams,False,False,False,
+FS-24,Future Stars,Jared Verse,Los Angeles Rams,False,False,False,
+FS-25,Future Stars,Jalen Carter,Philadelphia Eagles,False,False,False,
+GG-1,Game Genies,Josh Allen,Buffalo Bills,False,False,False,
+GG-2,Game Genies,Tom Brady,New England Patriots,False,False,False,
+GG-3,Game Genies,Patrick Mahomes II,Kansas City Chiefs,False,False,False,
+GG-4,Game Genies,Lamar Jackson,Baltimore Ravens,False,False,False,
+GG-5,Game Genies,Joe Burrow,Cincinnati Bengals,False,False,False,
+GG-6,Game Genies,Justin Jefferson,Minnesota Vikings,False,False,False,
+GG-7,Game Genies,Ja'Marr Chase,Cincinnati Bengals,False,False,False,
+GG-8,Game Genies,Saquon Barkley,Philadelphia Eagles,False,False,False,
+GG-9,Game Genies,CeeDee Lamb,Dallas Cowboys,False,False,False,
+GG-10,Game Genies,Jayden Daniels,Washington Commanders,False,False,False,
+GG-11,Game Genies,Derrick Henry,Baltimore Ravens,False,False,False,
+GG-12,Game Genies,Jahmyr Gibbs,Detroit Lions,False,False,False,
+GG-13,Game Genies,Bo Nix,Denver Broncos,False,False,False,
+GG-14,Game Genies,Cam Ward,Tennessee Titans,False,False,False,
+GG-15,Game Genies,Ashton Jeanty,Las Vegas Raiders,False,False,False,
+GG-16,Game Genies,Emeka Egbuka,Tampa Bay Buccaneers,False,False,False,
+GG-17,Game Genies,Jaxson Dart,New York Giants,False,False,False,
+GG-18,Game Genies,Bijan Robinson,Atlanta Falcons,False,False,False,
+GG-19,Game Genies,Omarion Hampton,Los Angeles Chargers,False,False,False,
+GG-20,Game Genies,Travis Hunter,Jacksonville Jaguars,False,False,False,
+GG-21,Game Genies,Jalen Hurts,Philadelphia Eagles,False,False,False,
+GG-22,Game Genies,Josh Jacobs,Green Bay Packers,False,False,False,
+GG-23,Game Genies,Caleb Williams,Chicago Bears,False,False,False,
+GG-24,Game Genies,Jonathan Taylor,Indianapolis Colts,False,False,False,
+GG-25,Game Genies,Tetairoa McMillan,Carolina Panthers,False,False,False,
+HX-1,Helix,Tom Brady,Tampa Bay Buccaneers,False,False,False,
+HX-2,Helix,Patrick Mahomes II,Kansas City Chiefs,False,False,False,
+HX-3,Helix,Josh Allen,Buffalo Bills,False,False,False,
+HX-4,Helix,Cam Ward,Tennessee Titans,False,False,False,
+HX-5,Helix,Caleb Williams,Chicago Bears,False,False,False,
+HX-6,Helix,Bo Nix,Denver Broncos,False,False,False,
+HX-7,Helix,CeeDee Lamb,Dallas Cowboys,False,False,False,
+HX-8,Helix,Ja'Marr Chase,Cincinnati Bengals,False,False,False,
+HX-9,Helix,Justin Jefferson,Minnesota Vikings,False,False,False,
+HX-10,Helix,Puka Nacua,Los Angeles Rams,False,False,False,
+HX-11,Helix,Bijan Robinson,Atlanta Falcons,False,False,False,
+HX-12,Helix,Brock Purdy,San Francisco 49ers,False,False,False,
+HX-13,Helix,Saquon Barkley,Philadelphia Eagles,False,False,False,
+HX-14,Helix,Omarion Hampton,Los Angeles Chargers,False,False,False,
+HX-15,Helix,Luther Burden III,Chicago Bears,False,False,False,
+HX-16,Helix,Justin Herbert,Los Angeles Chargers,False,False,False,
+HX-17,Helix,Jayden Daniels,Washington Commanders,False,False,False,
+HX-18,Helix,Joe Burrow,Cincinnati Bengals,False,False,False,
+HX-19,Helix,Jalen Hurts,Philadelphia Eagles,False,False,False,
+HX-20,Helix,Lamar Jackson,Baltimore Ravens,False,False,False,
+HX-21,Helix,Aaron Rodgers,Pittsburgh Steelers,False,False,False,
+HX-22,Helix,J.J. McCarthy,Minnesota Vikings,False,False,False,
+HX-23,Helix,Matthew Golden,Green Bay Packers,False,False,False,
+HX-24,Helix,Travis Hunter,Jacksonville Jaguars,False,False,False,
+HX-25,Helix,Jaxson Dart,New York Giants,False,False,False,
+HX-26,Helix,Ashton Jeanty,Las Vegas Raiders,False,False,False,
+HX-27,Helix,Jayden Higgins,Houston Texans,False,False,False,
+HX-28,Helix,Abdul Carter,New York Giants,False,False,False,
+HX-29,Helix,Derrick Henry,Baltimore Ravens,False,False,False,
+HX-30,Helix,Tetairoa McMillan,Carolina Panthers,False,False,False,
+KAI-1,Kaiju,Tom Brady,New England Patriots,False,False,False,
+KAI-2,Kaiju,Patrick Mahomes II,Kansas City Chiefs,False,False,False,
+KAI-3,Kaiju,Jalen Hurts,Philadelphia Eagles,False,False,False,
+KAI-4,Kaiju,Joe Burrow,Cincinnati Bengals,False,False,False,
+KAI-5,Kaiju,Caleb Williams,Chicago Bears,False,False,False,
+KAI-6,Kaiju,Jayden Daniels,Washington Commanders,False,False,False,
+KAI-7,Kaiju,Josh Allen,Buffalo Bills,False,False,False,
+KAI-8,Kaiju,Cam Ward,Tennessee Titans,False,False,False,
+KAI-9,Kaiju,Travis Hunter,Jacksonville Jaguars,False,False,False,
+KAI-10,Kaiju,Jaxson Dart,New York Giants,False,False,False,
+LOG-1,Legends of the Gridiron,Kurt Warner,St. Louis Rams,False,False,False,
+LOG-2,Legends of the Gridiron,Michael Vick,Atlanta Falcons,False,False,False,
+LOG-3,Legends of the Gridiron,Doug Flutie,Buffalo Bills,False,False,False,
+LOG-4,Legends of the Gridiron,Jim Kelly,Buffalo Bills,False,False,False,
+LOG-5,Legends of the Gridiron,Jim McMahon,Chicago Bears,False,False,False,
+LOG-6,Legends of the Gridiron,Boomer Esiason,Cincinnati Bengals,False,False,False,
+LOG-7,Legends of the Gridiron,Troy Aikman,Dallas Cowboys,False,False,False,
+LOG-8,Legends of the Gridiron,Joe Montana,San Francisco 49ers,False,False,False,
+LOG-9,Legends of the Gridiron,Tom Brady,New England Patriots,False,False,False,
+LOG-10,Legends of the Gridiron,Peyton Manning,Indianapolis Colts,False,False,False,
+LOG-11,Legends of the Gridiron,Barry Sanders,Detroit Lions,False,False,False,
+LOG-12,Legends of the Gridiron,Earl Campbell,Houston Oilers,False,False,False,
+LOG-13,Legends of the Gridiron,Eric Dickerson,Los Angeles Rams,False,False,False,
+LOG-14,Legends of the Gridiron,Ricky Williams,Miami Dolphins,False,False,False,
+LOG-15,Legends of the Gridiron,Adrian Peterson,Minnesota Vikings,False,False,False,
+LOG-16,Legends of the Gridiron,Emmitt Smith,Dallas Cowboys,False,False,False,
+LOG-17,Legends of the Gridiron,Bo Jackson,Los Angeles Raiders,False,False,False,
+LOG-18,Legends of the Gridiron,Frank Gore,San Francisco 49ers,False,False,False,
+LOG-19,Legends of the Gridiron,Art Monk,Washington Redskins,False,False,False,
+LOG-20,Legends of the Gridiron,Terrell Owens,Philadelphia Eagles,False,False,False,
+LOG-21,Legends of the Gridiron,Jerry Rice,San Francisco 49ers,False,False,False,
+LOG-22,Legends of the Gridiron,Tim Brown,Oakland Raiders,False,False,False,
+LOG-23,Legends of the Gridiron,Keyshawn Johnson,New York Jets,False,False,False,
+LOG-24,Legends of the Gridiron,Julian Edelman,New England Patriots,False,False,False,
+LOG-25,Legends of the Gridiron,Randy Moss,Minnesota Vikings,False,False,False,
+LOG-26,Legends of the Gridiron,Isaac Bruce,St. Louis Rams,False,False,False,
+LOG-27,Legends of the Gridiron,Sterling Sharpe,Green Bay Packers,False,False,False,
+LOG-28,Legends of the Gridiron,Chad Johnson,Cincinnati Bengals,False,False,False,
+LOG-29,Legends of the Gridiron,Rob Gronkowski,New England Patriots,False,False,False,
+LOG-30,Legends of the Gridiron,Delanie Walker,Tennessee Titans,False,False,False,
+LOG-31,Legends of the Gridiron,Jason Witten,Dallas Cowboys,False,False,False,
+LOG-32,Legends of the Gridiron,Antonio Gates,San Diego Chargers,False,False,False,
+LOG-33,Legends of the Gridiron,Troy Polamalu,Pittsburgh Steelers,False,False,False,
+LOG-34,Legends of the Gridiron,Kam Chancellor,Seattle Seahawks,False,False,False,
+LOG-35,Legends of the Gridiron,DeAngelo Hall,Washington Redskins,False,False,False,
+LOG-36,Legends of the Gridiron,Richard Sherman,Seattle Seahawks,False,False,False,
+LOG-37,Legends of the Gridiron,Devin Hester,Chicago Bears,False,False,False,
+LOG-38,Legends of the Gridiron,Brian Dawkins,Philadelphia Eagles,False,False,False,
+LOG-39,Legends of the Gridiron,Ray Lewis,Baltimore Ravens,False,False,False,
+LOG-40,Legends of the Gridiron,Aaron Donald,Los Angeles Rams,False,False,False,
+LG-1,Let's Go,Cam Ward,Tennessee Titans,False,False,False,
+LG-2,Let's Go,Lamar Jackson,Baltimore Ravens,False,False,False,
+LG-3,Let's Go,Josh Allen,Buffalo Bills,False,False,False,
+LG-4,Let's Go,Joe Burrow,Cincinnati Bengals,False,False,False,
+LG-5,Let's Go,Patrick Mahomes II,Kansas City Chiefs,False,False,False,
+LL-1,Lightning Leaders,Joe Burrow,Cincinnati Bengals,False,False,False,
+LL-2,Lightning Leaders,Jared Goff,Detroit Lions,False,False,False,
+LL-3,Lightning Leaders,Baker Mayfield,Tampa Bay Buccaneers,False,False,False,
+LL-4,Lightning Leaders,Geno Smith,Las Vegas Raiders,False,False,False,
+LL-5,Lightning Leaders,Lamar Jackson,Baltimore Ravens,False,False,False,
+LL-6,Lightning Leaders,Bijan Robinson,Atlanta Falcons,False,False,False,
+LL-7,Lightning Leaders,Jonathan Taylor,Indianapolis Colts,False,False,False,
+LL-8,Lightning Leaders,Jahmyr Gibbs,Detroit Lions,False,False,False,
+LL-9,Lightning Leaders,Saquon Barkley,Philadelphia Eagles,False,False,False,
+LL-10,Lightning Leaders,Derrick Henry,Baltimore Ravens,False,False,False,
+LL-11,Lightning Leaders,Ja'Marr Chase,Cincinnati Bengals,False,False,False,
+LL-12,Lightning Leaders,Justin Jefferson,Minnesota Vikings,False,False,False,
+LL-13,Lightning Leaders,Brian Thomas Jr.,Jacksonville Jaguars,False,False,False,
+LL-14,Lightning Leaders,Drake London,Atlanta Falcons,False,False,False,
+LL-15,Lightning Leaders,Amon-Ra St. Brown,Detroit Lions,False,False,False,
+LL-16,Lightning Leaders,Brock Bowers,Las Vegas Raiders,False,False,False,
+LL-17,Lightning Leaders,Ladd McConkey,Los Angeles Chargers,False,False,False,
+LL-18,Lightning Leaders,Myles Garrett,Cleveland Browns,False,False,False,
+LL-19,Lightning Leaders,Trey Hendrickson,Cincinnati Bengals,False,False,False,
+LL-20,Lightning Leaders,Josh Jacobs,Green Bay Packers,False,False,False,
+PP-1,Power Players,Lamar Jackson,Baltimore Ravens,False,False,False,
+PP-2,Power Players,Josh Allen,Buffalo Bills,False,False,False,
+PP-3,Power Players,Jayden Daniels,Washington Commanders,False,False,False,
+PP-4,Power Players,Jalen Hurts,Philadelphia Eagles,False,False,False,
+PP-5,Power Players,Joe Burrow,Cincinnati Bengals,False,False,False,
+PP-6,Power Players,Patrick Mahomes II,Kansas City Chiefs,False,False,False,
+PP-7,Power Players,Caleb Williams,Chicago Bears,False,False,False,
+PP-8,Power Players,Cam Ward,Tennessee Titans,False,False,False,
+PP-9,Power Players,Bo Nix,Denver Broncos,False,False,False,
+PP-10,Power Players,Drake Maye,New England Patriots,False,False,False,
+PP-11,Power Players,Bijan Robinson,Atlanta Falcons,False,False,False,
+PP-12,Power Players,Jahmyr Gibbs,Detroit Lions,False,False,False,
+PP-13,Power Players,Saquon Barkley,Philadelphia Eagles,False,False,False,
+PP-14,Power Players,Ashton Jeanty,Las Vegas Raiders,False,False,False,
+PP-15,Power Players,Christian McCaffrey,San Francisco 49ers,False,False,False,
+PP-16,Power Players,Derrick Henry,Baltimore Ravens,False,False,False,
+PP-17,Power Players,Omarion Hampton,Los Angeles Chargers,False,False,False,
+PP-18,Power Players,Bucky Irving,Tampa Bay Buccaneers,False,False,False,
+PP-19,Power Players,Chase Brown,Cincinnati Bengals,False,False,False,
+PP-20,Power Players,Josh Jacobs,Green Bay Packers,False,False,False,
+PP-21,Power Players,Ja'Marr Chase,Cincinnati Bengals,False,False,False,
+PP-22,Power Players,Justin Jefferson,Minnesota Vikings,False,False,False,
+PP-23,Power Players,CeeDee Lamb,Dallas Cowboys,False,False,False,
+PP-24,Power Players,Puka Nacua,Los Angeles Rams,False,False,False,
+PP-25,Power Players,Malik Nabers,New York Giants,False,False,False,
+PP-26,Power Players,Amon-Ra St. Brown,Detroit Lions,False,False,False,
+PP-27,Power Players,Ladd McConkey,Los Angeles Chargers,False,False,False,
+PP-28,Power Players,Tetairoa McMillan,Carolina Panthers,False,False,False,
+PP-29,Power Players,Travis Hunter,Jacksonville Jaguars,False,False,False,
+PP-30,Power Players,Nico Collins,Houston Texans,False,False,False,
+PP-31,Power Players,Brock Bowers,Las Vegas Raiders,False,False,False,
+PP-32,Power Players,Trey McBride,Arizona Cardinals,False,False,False,
+PP-33,Power Players,George Kittle,San Francisco 49ers,False,False,False,
+PP-34,Power Players,Travis Kelce,Kansas City Chiefs,False,False,False,
+PP-35,Power Players,Tyler Warren,Indianapolis Colts,False,False,False,
+PP-36,Power Players,T.J. Hockenson,Minnesota Vikings,False,False,False,
+PP-37,Power Players,Maxx Crosby,Las Vegas Raiders,False,False,False,
+PP-38,Power Players,Aidan Hutchinson,Detroit Lions,False,False,False,
+PP-39,Power Players,T.J. Watt,Pittsburgh Steelers,False,False,False,
+PP-40,Power Players,Abdul Carter,New York Giants,False,False,False,
+RR-1,Radiating Rookies,Cam Ward,Tennessee Titans,True,False,False,
+RR-2,Radiating Rookies,Tetairoa McMillan,Carolina Panthers,True,False,False,
+RR-3,Radiating Rookies,Ashton Jeanty,Las Vegas Raiders,True,False,False,
+RR-4,Radiating Rookies,Travis Hunter,Jacksonville Jaguars,True,False,False,
+RR-5,Radiating Rookies,Jaxson Dart,New York Giants,True,False,False,
+RR-6,Radiating Rookies,Colston Loveland,Chicago Bears,True,False,False,
+RR-7,Radiating Rookies,Omarion Hampton,Los Angeles Chargers,True,False,False,
+RR-8,Radiating Rookies,Tyler Warren,Indianapolis Colts,True,False,False,
+RR-9,Radiating Rookies,TreVeyon Henderson,New England Patriots,True,False,False,
+RR-10,Radiating Rookies,Matthew Golden,Green Bay Packers,True,False,False,
+RR-11,Radiating Rookies,Abdul Carter,New York Giants,True,False,False,
+RR-12,Radiating Rookies,Emeka Egbuka,Tampa Bay Buccaneers,True,False,False,
+RR-13,Radiating Rookies,Shedeur Sanders,Cleveland Browns,True,False,False,
+RR-14,Radiating Rookies,Kaleb Johnson,Pittsburgh Steelers,True,False,False,
+RR-15,Radiating Rookies,RJ Harvey,Denver Broncos,True,False,False,
+RR-16,Radiating Rookies,Luther Burden III,Chicago Bears,True,False,False,
+RR-17,Radiating Rookies,Cam Skattebo,New York Giants,True,False,False,
+RR-18,Radiating Rookies,Quinshon Judkins,Cleveland Browns,True,False,False,
+RR-19,Radiating Rookies,Jayden Higgins,Houston Texans,True,False,False,
+RR-20,Radiating Rookies,Jack Bech,Las Vegas Raiders,True,False,False,
+SE-1,Shadow Etch,Patrick Mahomes II,Kansas City Chiefs,False,False,False,
+SE-2,Shadow Etch,Josh Allen,Buffalo Bills,False,False,False,
+SE-3,Shadow Etch,Lamar Jackson,Baltimore Ravens,False,False,False,
+SE-4,Shadow Etch,Joe Burrow,Cincinnati Bengals,False,False,False,
+SE-5,Shadow Etch,Jalen Hurts,Philadelphia Eagles,False,False,False,
+SE-6,Shadow Etch,CJ Stroud,Houston Texans,False,False,False,
+SE-7,Shadow Etch,Caleb Williams,Chicago Bears,False,False,False,
+SE-8,Shadow Etch,Jayden Daniels,Washington Commanders,False,False,False,
+SE-9,Shadow Etch,Cam Ward,Tennessee Titans,False,False,False,
+SE-10,Shadow Etch,Jordan Love,Green Bay Packers,False,False,False,
+SE-11,Shadow Etch,Christian McCaffrey,San Francisco 49ers,False,False,False,
+SE-12,Shadow Etch,Bijan Robinson,Atlanta Falcons,False,False,False,
+SE-13,Shadow Etch,Jahmyr Gibbs,Detroit Lions,False,False,False,
+SE-14,Shadow Etch,Saquon Barkley,Philadelphia Eagles,False,False,False,
+SE-15,Shadow Etch,Derrick Henry,Baltimore Ravens,False,False,False,
+SE-16,Shadow Etch,Breece Hall,New York Jets,False,False,False,
+SE-17,Shadow Etch,Jonathan Taylor,Indianapolis Colts,False,False,False,
+SE-18,Shadow Etch,Ashton Jeanty,Las Vegas Raiders,False,False,False,
+SE-19,Shadow Etch,TreVeyon Henderson,New England Patriots,False,False,False,
+SE-20,Shadow Etch,Omarion Hampton,Los Angeles Chargers,False,False,False,
+SE-21,Shadow Etch,Justin Jefferson,Minnesota Vikings,False,False,False,
+SE-22,Shadow Etch,Ja'Marr Chase,Cincinnati Bengals,False,False,False,
+SE-23,Shadow Etch,CeeDee Lamb,Dallas Cowboys,False,False,False,
+SE-24,Shadow Etch,Amon-Ra St. Brown,Detroit Lions,False,False,False,
+SE-25,Shadow Etch,Puka Nacua,Los Angeles Rams,False,False,False,
+SE-26,Shadow Etch,Malik Nabers,New York Giants,False,False,False,
+SE-27,Shadow Etch,Emeka Egbuka,Tampa Bay Buccaneers,False,False,False,
+SE-28,Shadow Etch,Travis Kelce,Kansas City Chiefs,False,False,False,
+SE-29,Shadow Etch,Trey McBride,Arizona Cardinals,False,False,False,
+SE-30,Shadow Etch,George Kittle,San Francisco 49ers,False,False,False,
+TECMO-1,Tecmo Super Bowl,Bo Jackson,Los Angeles Raiders,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-2,Tecmo Super Bowl,Marcus Allen,Los Angeles Raiders,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-3,Tecmo Super Bowl,Tim Brown,Los Angeles Raiders,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-4,Tecmo Super Bowl,Walter Payton,Chicago Bears,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-6,Tecmo Super Bowl,Phil Simms,New York Giants,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-7,Tecmo Super Bowl,Joe Montana,San Francisco 49ers,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-8,Tecmo Super Bowl,Roger Craig,San Francisco 49ers,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-10,Tecmo Super Bowl,Dan Marino,Miami Dolphins,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-11,Tecmo Super Bowl,John Elway,Denver Broncos,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-12,Tecmo Super Bowl,Tony Dorsett,Denver Broncos,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-13,Tecmo Super Bowl,Brian Bosworth,Seattle Seahawks,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-14,Tecmo Super Bowl,Lawrence Taylor,New York Giants,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-15,Tecmo Super Bowl,Randy White,Dallas Cowboys,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-16,Tecmo Super Bowl,Cam Ward,Tennessee Titans,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-17,Tecmo Super Bowl,Travis Hunter,Jacksonville Jaguars,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-18,Tecmo Super Bowl,Ashton Jeanty,Las Vegas Raiders,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-19,Tecmo Super Bowl,Jaxson Dart,New York Giants,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-20,Tecmo Super Bowl,Matthew Golden,Green Bay Packers,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-21,Tecmo Super Bowl,Patrick Mahomes II,Kansas City Chiefs,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-22,Tecmo Super Bowl,Saquon Barkley,Philadelphia Eagles,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-23,Tecmo Super Bowl,Jalen Hurts,Philadelphia Eagles,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-24,Tecmo Super Bowl,Jayden Daniels,Washington Commanders,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+TECMO-25,Tecmo Super Bowl,Josh Allen,Buffalo Bills,False,False,False,No card #5 or #9 (skipped in print run); retro Tecmo Super Bowl (NES) design
+UV-1,Ultraviolet,Jaxson Dart,New York Giants,False,False,False,
+UV-2,Ultraviolet,Cam Ward,Tennessee Titans,False,False,False,
+UV-3,Ultraviolet,Ashton Jeanty,Las Vegas Raiders,False,False,False,
+UV-4,Ultraviolet,Abdul Carter,New York Giants,False,False,False,
+UV-5,Ultraviolet,Tetairoa McMillan,Carolina Panthers,False,False,False,
+UV-6,Ultraviolet,Tom Brady,New England Patriots,False,False,False,
+UV-7,Ultraviolet,Omarion Hampton,Los Angeles Chargers,False,False,False,
+UV-8,Ultraviolet,Peyton Manning,Indianapolis Colts,False,False,False,
+UV-9,Ultraviolet,Bo Nix,Denver Broncos,False,False,False,
+UV-10,Ultraviolet,Drake Maye,New England Patriots,False,False,False,
+UV-11,Ultraviolet,Lamar Jackson,Baltimore Ravens,False,False,False,
+UV-12,Ultraviolet,Brock Purdy,San Francisco 49ers,False,False,False,
+UV-13,Ultraviolet,Justin Jefferson,Minnesota Vikings,False,False,False,
+UV-14,Ultraviolet,J.J. McCarthy,Minnesota Vikings,False,False,False,
+UV-15,Ultraviolet,Patrick Mahomes II,Kansas City Chiefs,False,False,False,
+UV-16,Ultraviolet,Ja'Marr Chase,Cincinnati Bengals,False,False,False,
+UV-17,Ultraviolet,Joe Burrow,Cincinnati Bengals,False,False,False,
+UV-18,Ultraviolet,Bijan Robinson,Atlanta Falcons,False,False,False,
+UV-19,Ultraviolet,Jayden Daniels,Washington Commanders,False,False,False,
+UV-20,Ultraviolet,Saquon Barkley,Philadelphia Eagles,False,False,False,
+UL-1,Urban Legends,Joe Burrow,Cincinnati Bengals,False,False,False,
+UL-2,Urban Legends,Josh Allen,Buffalo Bills,False,False,False,
+UL-3,Urban Legends,Lamar Jackson,Baltimore Ravens,False,False,False,
+UL-4,Urban Legends,Caleb Williams,Chicago Bears,False,False,False,
+UL-5,Urban Legends,Jordan Love,Green Bay Packers,False,False,False,
+UL-6,Urban Legends,Drake London,Atlanta Falcons,False,False,False,
+UL-7,Urban Legends,Ladd McConkey,Los Angeles Chargers,False,False,False,
+UL-8,Urban Legends,Puka Nacua,Los Angeles Rams,False,False,False,
+UL-9,Urban Legends,Nico Collins,Houston Texans,False,False,False,
+UL-10,Urban Legends,Justin Herbert,Los Angeles Chargers,False,False,False,
+UL-11,Urban Legends,Patrick Mahomes II,Kansas City Chiefs,False,False,False,
+UL-12,Urban Legends,Jalen Hurts,Philadelphia Eagles,False,False,False,
+UL-13,Urban Legends,Josh Jacobs,Green Bay Packers,False,False,False,
+UL-14,Urban Legends,Bijan Robinson,Atlanta Falcons,False,False,False,
+UL-15,Urban Legends,Christian McCaffrey,San Francisco 49ers,False,False,False,
+UL-16,Urban Legends,Ja'Marr Chase,Cincinnati Bengals,False,False,False,
+UL-17,Urban Legends,Emeka Egbuka,Tampa Bay Buccaneers,False,False,False,
+UL-18,Urban Legends,Cam Ward,Tennessee Titans,False,False,False,
+UL-19,Urban Legends,Jaxson Dart,New York Giants,False,False,False,
+UL-20,Urban Legends,Ashton Jeanty,Las Vegas Raiders,False,False,False,
+UL-21,Urban Legends,Bo Nix,Denver Broncos,False,False,False,
+UL-22,Urban Legends,Rome Odunze,Chicago Bears,False,False,False,
+UL-23,Urban Legends,Omarion Hampton,Los Angeles Chargers,False,False,False,
+UL-24,Urban Legends,Travis Hunter,Jacksonville Jaguars,False,False,False,
+UL-25,Urban Legends,Cam Skattebo,New York Giants,False,False,False,
+UL-26,Urban Legends,Colston Loveland,Chicago Bears,False,False,False,
+UL-27,Urban Legends,Tyler Warren,Indianapolis Colts,False,False,False,
+UL-28,Urban Legends,Matthew Golden,Green Bay Packers,False,False,False,
+UL-29,Urban Legends,Terrell Owens,Dallas Cowboys,False,False,False,
+UL-30,Urban Legends,Walter Payton,Chicago Bears,False,False,False,
+DA-AK,Dual Autographs,"Josh Allen, Jim Kelly",,False,True,False,"Dual autograph: Josh Allen (Buffalo Bills), Jim Kelly (Buffalo Bills)"
+DA-BJ,Dual Autographs,"Quinshon Judkins, Isaiah Bond",,False,True,False,"Dual autograph: Quinshon Judkins (Cleveland Browns), Isaiah Bond (Cleveland Browns)"
+DA-BW,Dual Autographs,"Brock Bowers, Tyler Warren",,False,True,False,"Dual autograph: Brock Bowers (Las Vegas Raiders), Tyler Warren (Indianapolis Colts)"
+DA-FB,Dual Autographs,"Kaleb Johnson, Jerome Bettis",,False,True,False,"Dual autograph: Kaleb Johnson (Pittsburgh Steelers), Jerome Bettis (Pittsburgh Steelers)"
+DA-GE,Dual Autographs,"Emeka Egbuka, Matthew Golden",,False,True,False,"Dual autograph: Emeka Egbuka (Tampa Bay Buccaneers), Matthew Golden (Green Bay Packers)"
+DA-HB,Dual Autographs,"Pat Bryant, RJ Harvey",,False,True,False,"Dual autograph: Pat Bryant (Denver Broncos), RJ Harvey (Denver Broncos)"
+DA-HH,Dual Autographs,"Tre Harris III, Omarion Hampton",,False,True,False,"Dual autograph: Tre Harris III (Los Angeles Chargers), Omarion Hampton (Los Angeles Chargers)"
+DA-HMA,Dual Autographs,"Drake Maye, Treveyon Henderson",,False,True,False,"Dual autograph: Drake Maye (New England Patriots), Treveyon Henderson (New England Patriots)"
+DA-IE,Dual Autographs,"Bucky Irving, Emeka Egbuka",,False,True,False,"Dual autograph: Bucky Irving (Tampa Bay Buccaneers), Emeka Egbuka (Tampa Bay Buccaneers)"
+DA-JS,Dual Autographs,"Ashton Jeanty, Cam Skattebo",,False,True,False,"Dual autograph: Ashton Jeanty (Las Vegas Raiders), Cam Skattebo (New York Giants)"
+DA-LP,Dual Autographs,"CeeDee Lamb, George Pickens",,False,True,False,"Dual autograph: CeeDee Lamb (Dallas Cowboys), George Pickens (Dallas Cowboys)"
+DA-NA,Dual Autographs,"Davante Adams, Puka Nacua",,False,True,False,"Dual autograph: Davante Adams (Los Angeles Rams), Puka Nacua (Los Angeles Rams)"
+DA-SD,Dual Autographs,"Cam Skattebo, Jaxson Dart",,False,True,False,"Dual autograph: Cam Skattebo (New York Giants), Jaxson Dart (New York Giants)"

@@ -1,0 +1,16 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Emerald,99,false,false
+Base,Purple,49,false,false
+Base,Orange,15,false,false
+Base,Black,5,false,false
+Material Gold,Material Gold,100,false,true
+Material Gold - Stars,Material Gold,135,false,true
+Material Gold - Goalies,Material Gold,155,false,true
+Material Gold - Legends,Material Gold,170,false,true
+Material Gold - Rookies,Material Gold,200,false,true
+Auto Material Gold - Stars,Auto Material Gold,15,true,true
+Black Parallel - Auto,Black Parallel,5,true,false
+Black Parallel - Stars Auto,Black Parallel,5,true,false
+Black Parallel - Goalies Auto,Black Parallel,5,true,false
+Black Parallel - Legends Auto,Black Parallel,5,true,false
+Black Parallel - Rookies Auto,Black Parallel,5,true,false
