@@ -14,7 +14,6 @@ class SetListView(ListView):
         qs = (
             super().get_queryset()
             .select_related('sport', 'manufacturer')
-            .annotate(card_count=Count('cards'))
             .prefetch_related(
                 Prefetch(
                     'images',

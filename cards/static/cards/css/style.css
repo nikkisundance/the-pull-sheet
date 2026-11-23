@@ -322,11 +322,6 @@ form.filters button:hover { background: #4361b8; }
     margin: 0 0 0.2rem;
 }
 
-.set-tile .set-meta {
-    color: var(--text-muted);
-    font-size: 0.88rem;
-}
-
 .empty-state {
     color: var(--text-muted);
     padding: 2rem 0;
