@@ -357,7 +357,6 @@ form.filters button:hover { background: #4361b8; }
     color: var(--text);
     font-size: 0.92rem;
     line-height: 1.5;
-    max-width: 70ch;
 }
 
 /* Checklist tables */
