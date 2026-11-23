@@ -1,0 +1,186 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Sapphire,25,no,no
+Base,Gold,10,no,no
+Base,Purple FOTL,9,no,no
+Base,Emerald,5,no,no
+Base,Platinum,1,no,no
+Base,Printing Plates,1,no,no
+Autographs Dual,Ruby,49,yes,no
+Autographs Dual,Sapphire,25,yes,no
+Autographs Dual,Purple FOTL,9,yes,no
+Autographs Dual,Gold,3,yes,no
+Autographs Dual,Platinum,1,yes,no
+Autographs Dual,Printing Plates,1,yes,no
+Brand Logo Autographs,Printing Plates,1,yes,yes
+Calligraphy,Ruby,49,yes,no
+Calligraphy,Sapphire,25,yes,no
+Calligraphy,Gold,10,yes,no
+Calligraphy,Purple FOTL,9,yes,no
+Calligraphy,Platinum,1,yes,no
+Calligraphy,Printing Plates,1,yes,no
+Century Material Signatures,Ruby,49,yes,yes
+Century Material Signatures,Sapphire,25,yes,yes
+Century Material Signatures,Gold,10,yes,yes
+Century Material Signatures,Platinum,1,yes,yes
+Century Material Signatures,Printing Plates,1,yes,yes
+Colossal Material Signatures,Ruby,49,yes,yes
+Colossal Material Signatures,Sapphire,25,yes,yes
+Colossal Material Signatures,Gold,10,yes,yes
+Colossal Material Signatures,Platinum,1,yes,yes
+Colossal Material Signatures,Printing Plates,1,yes,yes
+Definitive Ink,Ruby,49,yes,no
+Definitive Ink,Sapphire,25,yes,no
+Definitive Ink,Gold,10,yes,no
+Definitive Ink,Platinum,1,yes,no
+Definitive Ink,Printing Plates,1,yes,no
+International Treasures Material Autographs,Ruby,49,yes,yes
+International Treasures Material Autographs,Sapphire,25,yes,yes
+International Treasures Material Autographs,Gold,10,yes,yes
+International Treasures Material Autographs,Platinum,1,yes,yes
+International Treasures Material Autographs,Printing Plates,1,yes,yes
+Legendary Signatures,Ruby,49,yes,no
+Legendary Signatures,Sapphire,25,yes,no
+Legendary Signatures,Gold,10,yes,no
+Legendary Signatures,Purple FOTL,9,yes,no
+Legendary Signatures,Platinum,1,yes,no
+Legendary Signatures,Printing Plates,1,yes,no
+Material Signatures,Ruby,49,yes,yes
+Material Signatures,Sapphire,25,yes,yes
+Material Signatures,Gold,10,yes,yes
+Material Signatures,Platinum,1,yes,yes
+Material Signatures,Printing Plates,1,yes,yes
+National Archives Ink,Ruby,49,yes,no
+National Archives Ink,Sapphire,25,yes,no
+National Archives Ink,Gold,10,yes,no
+National Archives Ink,Platinum,1,yes,no
+National Archives Ink,Printing Plates,1,yes,no
+Peerless Signatures,Ruby,49,yes,no
+Peerless Signatures,Sapphire,25,yes,no
+Peerless Signatures,Gold,10,yes,no
+Peerless Signatures,Purple FOTL,9,yes,no
+Peerless Signatures,Platinum,1,yes,no
+Peerless Signatures,Printing Plates,1,yes,no
+Penmanship,Ruby,49,yes,no
+Penmanship,Sapphire,25,yes,no
+Penmanship,Gold,10,yes,no
+Penmanship,Platinum,1,yes,no
+Penmanship,Printing Plates,1,yes,no
+Prodigy Memorabilia Autographs,Ruby,49,yes,yes
+Prodigy Memorabilia Autographs,Sapphire,25,yes,yes
+Prodigy Memorabilia Autographs,Gold,10,yes,yes
+Prodigy Memorabilia Autographs,Platinum,1,yes,yes
+Prodigy Memorabilia Autographs,Printing Plates,1,yes,yes
+Signatures,Ruby,49,yes,no
+Signatures,Sapphire,25,yes,no
+Signatures,Gold,10,yes,no
+Signatures,Purple FOTL,9,yes,no
+Signatures,Platinum,1,yes,no
+Signatures,Printing Plates,1,yes,no
+Star Swatch Signatures,Ruby,49,yes,yes
+Star Swatch Signatures,Sapphire,25,yes,yes
+Star Swatch Signatures,Gold,10,yes,yes
+Star Swatch Signatures,Platinum,1,yes,yes
+Star Swatch Signatures,Printing Plates,1,yes,yes
+The Future,Ruby,49,yes,no
+The Future,Sapphire,25,yes,no
+The Future,Gold,10,yes,no
+The Future,Purple FOTL,9,yes,no
+The Future,Platinum,1,yes,no
+The Future,Printing Plates,1,yes,no
+Timeless Talents Signatures,Ruby,49,yes,no
+Timeless Talents Signatures,Sapphire,25,yes,no
+Timeless Talents Signatures,Gold,10,yes,no
+Timeless Talents Signatures,Platinum,1,yes,no
+Timeless Talents Signatures,Printing Plates,1,yes,no
+Treasured Tags Autographs,Printing Plates,1,yes,yes
+Triple Autograph Booklets,Gold,10,yes,no
+Triple Autograph Booklets,Platinum,1,yes,no
+Virtuoso,Ruby,49,yes,no
+Virtuoso,Sapphire,25,yes,no
+Virtuoso,Gold,10,yes,no
+Virtuoso,Purple FOTL,9,yes,no
+Virtuoso,Platinum,1,yes,no
+Virtuoso,Printing Plates,1,yes,no
+Biography Materials,Amber,75,no,yes
+Biography Materials,Ruby,49,no,yes
+Biography Materials,Sapphire,25,no,yes
+Biography Materials,Gold,10,no,yes
+Biography Materials,Emerald,5,no,yes
+Biography Materials,Platinum,1,no,yes
+Biography Materials,Printing Plates,1,no,yes
+Century Materials,Amber,75,no,yes
+Century Materials,Ruby,49,no,yes
+Century Materials,Sapphire,25,no,yes
+Century Materials,Gold,10,no,yes
+Century Materials,Emerald,5,no,yes
+Century Materials,Platinum,1,no,yes
+Century Materials,Printing Plates,1,no,yes
+Colossal Materials,Amber,75,no,yes
+Colossal Materials,Ruby,49,no,yes
+Colossal Materials,Sapphire,25,no,yes
+Colossal Materials,Gold,10,no,yes
+Colossal Materials,Emerald,5,no,yes
+Colossal Materials,Platinum,1,no,yes
+Colossal Materials,Printing Plates,1,no,yes
+Franchise Treasures,Amber,75,no,yes
+Franchise Treasures,Ruby,49,no,yes
+Franchise Treasures,Sapphire,25,no,yes
+Franchise Treasures,Gold,10,no,yes
+Franchise Treasures,Emerald,5,no,yes
+Franchise Treasures,Platinum,1,no,yes
+Franchise Treasures,Printing Plates,1,no,yes
+Game Gear,Amber,75,no,yes
+Game Gear,Ruby,49,no,yes
+Game Gear,Sapphire,25,no,yes
+Game Gear,Gold,10,no,yes
+Game Gear,Emerald,5,no,yes
+Game Gear,Platinum,1,no,yes
+Game Gear,Printing Plates,1,no,yes
+Jumbo Triple Material Booklets,Gold,10,no,yes
+Jumbo Triple Material Booklets,Platinum,1,no,yes
+Patches 2010,Amber,75,no,yes
+Patches 2010,Ruby,49,no,yes
+Patches 2010,Sapphire,25,no,yes
+Patches 2010,Gold,10,no,yes
+Patches 2010,Emerald,5,no,yes
+Patches 2010,Platinum,1,no,yes
+Patches 2010,Printing Plates,1,no,yes
+Timeline Materials,Amber,75,no,yes
+Timeline Materials,Ruby,49,no,yes
+Timeline Materials,Sapphire,25,no,yes
+Timeline Materials,Gold,10,no,yes
+Timeline Materials,Emerald,5,no,yes
+Timeline Materials,Platinum,1,no,yes
+Timeline Materials,Printing Plates,1,no,yes
+Treasured Tags,Printing Plates,1,no,yes
+Tremendous Treasures,Amber,75,no,yes
+Tremendous Treasures,Ruby,49,no,yes
+Tremendous Treasures,Sapphire,25,no,yes
+Tremendous Treasures,Gold,10,no,yes
+Tremendous Treasures,Emerald,5,no,yes
+Tremendous Treasures,Platinum,1,no,yes
+Tremendous Treasures,Printing Plates,1,no,yes
+2006 NT Tribute,Sapphire,25,no,no
+2006 NT Tribute,Gold,10,no,no
+2006 NT Tribute,Purple FOTL,9,no,no
+2006 NT Tribute,Emerald,5,no,no
+2006 NT Tribute,Platinum,1,no,no
+2006 NT Tribute,Printing Plates,1,no,no
+2007 NT Tribute,Sapphire,25,no,no
+2007 NT Tribute,Gold,10,no,no
+2007 NT Tribute,Purple FOTL,9,no,no
+2007 NT Tribute,Emerald,5,no,no
+2007 NT Tribute,Platinum,1,no,no
+2007 NT Tribute,Printing Plates,1,no,no
+Treasured Legends,Sapphire,25,no,no
+Treasured Legends,Gold,10,no,no
+Treasured Legends,Purple FOTL,9,no,no
+Treasured Legends,Emerald,5,no,no
+Treasured Legends,Platinum,1,no,no
+Treasured Legends,Printing Plates,1,no,no
+Treasured Rookies,Sapphire,25,no,no
+Treasured Rookies,Gold,10,no,no
+Treasured Rookies,Purple FOTL,9,no,no
+Treasured Rookies,Emerald,5,no,no
+Treasured Rookies,Platinum,1,no,no
+Treasured Rookies,Printing Plates,1,no,no
