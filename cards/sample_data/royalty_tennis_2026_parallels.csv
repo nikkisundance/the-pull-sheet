@@ -1,0 +1,89 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Red,75,no,no
+Base,Purple,50,no,no
+Base,Blue,25,no,no
+Base,Gold,10,no,no
+Base,Green,5,no,no
+Base,Platinum,1,no,no
+Imperial Ink,Red,75,yes,no
+Imperial Ink,Purple,50,yes,no
+Imperial Ink,Blue,25,yes,no
+Imperial Ink,Gold,10,yes,no
+Imperial Ink,Green,5,yes,no
+Imperial Ink,Platinum,1,yes,no
+Pursuit of Greatness Autographs,Purple,50,yes,no
+Pursuit of Greatness Autographs,Blue,25,yes,no
+Pursuit of Greatness Autographs,Gold,10,yes,no
+Pursuit of Greatness Autographs,Green,5,yes,no
+Pursuit of Greatness Autographs,Platinum,1,yes,no
+Rookie Autographs,Red,75,yes,no
+Rookie Autographs,Purple,50,yes,no
+Rookie Autographs,Blue,25,yes,no
+Rookie Autographs,Gold,10,yes,no
+Rookie Autographs,Green,5,yes,no
+Rookie Autographs,Platinum,1,yes,no
+Royal Decree Autographs,Platinum,1,yes,no
+Superior Signatures,Purple,50,yes,no
+Superior Signatures,Blue,25,yes,no
+Superior Signatures,Gold,10,yes,no
+Superior Signatures,Green,5,yes,no
+Superior Signatures,Platinum,1,yes,no
+The Coronation Autographs,Platinum,1,yes,no
+The Time Is Now Autographs,Platinum,1,yes,no
+Welcome to the Club Dual Autographs,Platinum,1,yes,no
+Dual Autographs,Platinum,1,yes,no
+Triple Autographs,Platinum,1,yes,no
+Quad Player Autograph Booklets,Green,5,yes,no
+Quad Player Autograph Booklets,Platinum,1,yes,no
+Autograph Jumbo Relic Booklets,Green,5,yes,yes
+Autograph Jumbo Relic Booklets,Platinum,1,yes,yes
+Racket Knob Autographs,Platinum,1,yes,yes
+Regalia Relic Signatures,Purple,50,yes,yes
+Regalia Relic Signatures,Blue,25,yes,yes
+Regalia Relic Signatures,Gold,10,yes,yes
+Regalia Relic Signatures,Green,5,yes,yes
+Regalia Relic Signatures,Platinum,1,yes,yes
+Rookie Relic Autographs,Purple,50,yes,yes
+Rookie Relic Autographs,Blue,25,yes,yes
+Rookie Relic Autographs,Gold,10,yes,yes
+Rookie Relic Autographs,Green,5,yes,yes
+Rookie Relic Autographs,Platinum,1,yes,yes
+Superior Relic Signatures,Purple,50,yes,yes
+Superior Relic Signatures,Blue,25,yes,yes
+Superior Relic Signatures,Gold,10,yes,yes
+Superior Relic Signatures,Green,5,yes,yes
+Superior Relic Signatures,Platinum,1,yes,yes
+Triumph Relic Signatures,Purple,50,yes,yes
+Triumph Relic Signatures,Blue,25,yes,yes
+Triumph Relic Signatures,Gold,10,yes,yes
+Triumph Relic Signatures,Green,5,yes,yes
+Triumph Relic Signatures,Platinum,1,yes,yes
+On-Court Shoe Relics,Green,5,no,yes
+On-Court Shoe Relics,Brand Logo Platinum,1,no,yes
+On-Court Shoe Relics,Tongue Logo Platinum,1,no,yes
+Prodigious Pairings Relics,Blue,,no,yes
+Prodigious Pairings Relics,Gold,,no,yes
+Prodigious Pairings Relics,Green,,no,yes
+Prodigious Pairings Relics,Platinum,,no,yes
+Racket Knob Relics,Platinum,1,no,yes
+Regalia Relics,Blue,,no,yes
+Regalia Relics,Gold,,no,yes
+Regalia Relics,Green,,no,yes
+Regalia Relics,Platinum,,no,yes
+Relic Jewels,Purple,50,no,yes
+Relic Jewels,Blue,25,no,yes
+Relic Jewels,Gold,10,no,yes
+Relic Jewels,Green,5,no,yes
+Relic Jewels,Platinum,1,no,yes
+Rookie Jumbo Relics,Blue,25,no,yes
+Rookie Jumbo Relics,Gold,10,no,yes
+Rookie Jumbo Relics,Green,5,no,yes
+Rookie Jumbo Relics,Platinum,1,no,yes
+Star Relics,Purple,50,no,yes
+Star Relics,Blue,25,no,yes
+Star Relics,Gold,10,no,yes
+Star Relics,Green,5,no,yes
+Star Relics,Platinum,1,no,yes
+The Grip,Green,5,no,yes
+The Grip,Platinum,1,no,yes
+Liquid Silver,Liquid Gold,1,no,no
