@@ -1,0 +1,700 @@
+card_number,subset,players,team,is_rookie,notes
+1,Chronicles,Nikola Jokic,Denver Nuggets,no,
+2,Chronicles,James Harden,Houston Rockets,no,
+3,Chronicles,Bam Adebayo,Miami Heat,no,
+4,Chronicles,Jayson Tatum,Boston Celtics,no,
+5,Chronicles,Jimmy Butler,Miami Heat,no,
+6,Chronicles,D'Angelo Russell,Minnesota Timberwolves,no,
+7,Chronicles,Nikola Vucevic,Orlando Magic,no,
+8,Chronicles,Kyle Lowry,Toronto Raptors,no,
+9,Chronicles,Joel Embiid,Philadelphia 76ers,no,
+10,Chronicles,LeBron James,Los Angeles Lakers,no,
+11,Chronicles,Kristaps Porzingis,Dallas Mavericks,no,
+12,Chronicles,Trae Young,Atlanta Hawks,no,
+13,Chronicles,Jaren Jackson Jr.,Memphis Grizzlies,no,
+14,Chronicles,Kemba Walker,Boston Celtics,no,
+15,Chronicles,Luka Doncic,Dallas Mavericks,no,
+16,Chronicles,Anthony Davis,Los Angeles Lakers,no,
+17,Chronicles,Karl-Anthony Towns,Minnesota Timberwolves,no,
+18,Chronicles,Devin Booker,Phoenix Suns,no,
+19,Chronicles,Julius Randle,New York Knicks,no,
+20,Chronicles,Blake Griffin,Detroit Pistons,no,
+21,Chronicles,Stephen Curry,Golden State Warriors,no,
+22,Chronicles,Damian Lillard,Portland Trail Blazers,no,
+23,Chronicles,DeMar DeRozan,San Antonio Spurs,no,
+24,Chronicles,Jamal Murray,Denver Nuggets,no,
+25,Chronicles,Victor Oladipo,Indiana Pacers,no,
+26,Chronicles,Shai Gilgeous-Alexander,Oklahoma City Thunder,no,
+27,Chronicles,Kawhi Leonard,Los Angeles Clippers,no,
+28,Chronicles,Derrick Rose,Detroit Pistons,no,
+29,Chronicles,De'Aaron Fox,Sacramento Kings,no,
+30,Chronicles,Bradley Beal,Washington Wizards,no,
+31,Chronicles,Chris Paul,Oklahoma City Thunder,no,
+32,Chronicles,Ben Simmons,Philadelphia 76ers,no,
+33,Chronicles,Klay Thompson,Golden State Warriors,no,
+34,Chronicles,Donovan Mitchell,Utah Jazz,no,
+35,Chronicles,Carmelo Anthony,Portland Trail Blazers,no,
+36,Chronicles,Kevin Love,Cleveland Cavaliers,no,
+37,Chronicles,Khris Middleton,Milwaukee Bucks,no,
+38,Chronicles,John Wall,Washington Wizards,no,
+39,Chronicles,Giannis Antetokounmpo,Milwaukee Bucks,no,
+40,Chronicles,Rudy Gobert,Utah Jazz,no,
+41,Chronicles,Domantas Sabonis,Indiana Pacers,no,
+42,Chronicles,Andre Drummond,Cleveland Cavaliers,no,
+43,Chronicles,Zach LaVine,Chicago Bulls,no,
+44,Chronicles,Kyrie Irving,Brooklyn Nets,no,
+45,Chronicles,Russell Westbrook,Houston Rockets,no,
+46,Chronicles,Pascal Siakam,Toronto Raptors,no,
+47,Chronicles,Brandon Ingram,New Orleans Pelicans,no,
+48,Chronicles,Devonte' Graham,Charlotte Hornets,no,
+49,Chronicles,Kevin Durant,Brooklyn Nets,no,
+50,Chronicles,Paul George,Los Angeles Clippers,no,
+51,Prestige,Stephen Curry,Golden State Warriors,no,
+52,Prestige,PJ Washington Jr.,Charlotte Hornets,yes,
+53,Prestige,Anthony Davis,Los Angeles Lakers,no,
+54,Prestige,De'Andre Hunter,Atlanta Hawks,yes,
+55,Prestige,Cameron Johnson,Phoenix Suns,yes,
+56,Prestige,Jarrett Culver,Minnesota Timberwolves,yes,
+57,Prestige,Tyler Herro,Miami Heat,yes,
+58,Prestige,Brandon Clarke,Memphis Grizzlies,yes,
+59,Prestige,Cam Reddish,Atlanta Hawks,yes,
+60,Prestige,Zion Williamson,New Orleans Pelicans,yes,
+61,Prestige,Ja Morant,Memphis Grizzlies,yes,
+62,Prestige,Giannis Antetokounmpo,Milwaukee Bucks,no,
+63,Prestige,Kevin Porter Jr.,Cleveland Cavaliers,yes,
+64,Prestige,Jaxson Hayes,New Orleans Pelicans,yes,
+65,Prestige,James Harden,Houston Rockets,no,
+66,Prestige,Coby White,Chicago Bulls,yes,
+67,Prestige,Darius Garland,Cleveland Cavaliers,yes,
+68,Prestige,RJ Barrett,New York Knicks,yes,
+69,Prestige,Eric Paschall,Golden State Warriors,yes,
+70,Prestige,Romeo Langford,Boston Celtics,yes,
+71,Prestige,Kawhi Leonard,Los Angeles Clippers,no,
+72,Prestige,Sekou Doumbouya,Detroit Pistons,yes,
+73,Prestige,Kendrick Nunn,Miami Heat,yes,
+74,Prestige,Rui Hachimura,Washington Wizards,yes,
+75,Prestige,LeBron James,Los Angeles Lakers,no,
+76,Threads,Tyler Herro,Miami Heat,yes,
+77,Threads,Eric Paschall,Golden State Warriors,yes,
+78,Threads,Zion Williamson,New Orleans Pelicans,yes,
+79,Threads,Stephen Curry,Golden State Warriors,no,
+80,Threads,Cam Reddish,Atlanta Hawks,yes,
+81,Threads,Cameron Johnson,Phoenix Suns,yes,
+82,Threads,Kendrick Nunn,Miami Heat,yes,
+83,Threads,James Harden,Houston Rockets,no,
+84,Threads,Ja Morant,Memphis Grizzlies,yes,
+85,Threads,PJ Washington Jr.,Charlotte Hornets,yes,
+86,Threads,LeBron James,Los Angeles Lakers,no,
+87,Threads,Rui Hachimura,Washington Wizards,yes,
+88,Threads,Jarrett Culver,Minnesota Timberwolves,yes,
+89,Threads,Jordan Poole,Golden State Warriors,yes,
+90,Threads,RJ Barrett,New York Knicks,yes,
+91,Threads,Jaxson Hayes,New Orleans Pelicans,yes,
+92,Threads,Sekou Doumbouya,Detroit Pistons,yes,
+93,Threads,Carsen Edwards,Boston Celtics,yes,
+94,Threads,De'Andre Hunter,Atlanta Hawks,yes,
+95,Threads,Coby White,Chicago Bulls,yes,
+96,Threads,Giannis Antetokounmpo,Milwaukee Bucks,no,
+97,Threads,Brandon Clarke,Memphis Grizzlies,yes,
+98,Threads,Darius Garland,Cleveland Cavaliers,yes,
+99,Threads,Kevin Porter Jr.,Cleveland Cavaliers,yes,
+100,Threads,Luka Doncic,Dallas Mavericks,no,
+101,Panini,Jarrett Culver,Minnesota Timberwolves,yes,
+102,Panini,Matisse Thybulle,Philadelphia 76ers,yes,
+103,Panini,Anthony Davis,Los Angeles Lakers,no,
+104,Panini,Terence Davis,Toronto Raptors,yes,
+105,Panini,Carsen Edwards,Boston Celtics,yes,
+106,Panini,Kendrick Nunn,Miami Heat,yes,
+107,Panini,Eric Paschall,Golden State Warriors,yes,
+108,Panini,De'Andre Hunter,Atlanta Hawks,yes,
+109,Panini,RJ Barrett,New York Knicks,yes,
+110,Panini,PJ Washington Jr.,Charlotte Hornets,yes,
+111,Panini,Rui Hachimura,Washington Wizards,yes,
+112,Panini,LeBron James,Los Angeles Lakers,no,
+113,Panini,Keldon Johnson,San Antonio Spurs,yes,
+114,Panini,Luka Doncic,Dallas Mavericks,no,
+115,Panini,Tyler Herro,Miami Heat,yes,
+116,Panini,Ja Morant,Memphis Grizzlies,yes,
+117,Panini,Trae Young,Atlanta Hawks,no,
+118,Panini,Cameron Johnson,Phoenix Suns,yes,
+119,Panini,Goga Bitadze,Indiana Pacers,yes,
+120,Panini,Zion Williamson,New Orleans Pelicans,yes,
+121,Panini,Coby White,Chicago Bulls,yes,
+122,Panini,Nickeil Alexander-Walker,New Orleans Pelicans,yes,
+123,Panini,Darius Garland,Cleveland Cavaliers,yes,
+124,Panini,Cody Martin,Charlotte Hornets,yes,
+125,Panini,Giannis Antetokounmpo,Milwaukee Bucks,no,
+126,Panini,Romeo Langford,Boston Celtics,yes,
+127,Panini,Kawhi Leonard,Los Angeles Clippers,no,
+128,Panini,Sekou Doumbouya,Detroit Pistons,yes,
+129,Panini,Jaxson Hayes,New Orleans Pelicans,yes,
+130,Panini,Jordan McLaughlin,Minnesota Timberwolves,yes,
+131,Panini,James Harden,Houston Rockets,no,
+132,Panini,Cam Reddish,Atlanta Hawks,yes,
+133,Panini,Jordan Poole,Golden State Warriors,yes,
+134,Panini,Brandon Clarke,Memphis Grizzlies,yes,
+135,Panini,Kevin Porter Jr.,Cleveland Cavaliers,yes,
+136,Luminance,Jordan McLaughlin,Minnesota Timberwolves,yes,
+137,Luminance,Jarrett Culver,Minnesota Timberwolves,yes,
+138,Luminance,Terence Davis,Toronto Raptors,yes,
+139,Luminance,Jordan Poole,Golden State Warriors,yes,
+140,Luminance,Keldon Johnson,San Antonio Spurs,yes,
+141,Luminance,Rui Hachimura,Washington Wizards,yes,
+142,Luminance,RJ Barrett,New York Knicks,yes,
+143,Luminance,Zion Williamson,New Orleans Pelicans,yes,
+144,Luminance,Nickeil Alexander-Walker,New Orleans Pelicans,yes,
+145,Luminance,Coby White,Chicago Bulls,yes,
+146,Luminance,Matisse Thybulle,Philadelphia 76ers,yes,
+147,Luminance,Cam Reddish,Atlanta Hawks,yes,
+148,Luminance,Kevin Porter Jr.,Cleveland Cavaliers,yes,
+149,Luminance,Romeo Langford,Boston Celtics,yes,
+150,Luminance,PJ Washington Jr.,Charlotte Hornets,yes,
+151,Luminance,Stephen Curry,Golden State Warriors,no,
+152,Luminance,De'Andre Hunter,Atlanta Hawks,yes,
+153,Luminance,Sekou Doumbouya,Detroit Pistons,yes,
+154,Luminance,Tyler Herro,Miami Heat,yes,
+155,Luminance,Giannis Antetokounmpo,Milwaukee Bucks,no,
+156,Luminance,Kendrick Nunn,Miami Heat,yes,
+157,Luminance,Anthony Davis,Los Angeles Lakers,no,
+158,Luminance,Eric Paschall,Golden State Warriors,yes,
+159,Luminance,Luka Doncic,Dallas Mavericks,no,
+160,Luminance,Cameron Johnson,Phoenix Suns,yes,
+161,Luminance,Brandon Clarke,Memphis Grizzlies,yes,
+162,Luminance,LeBron James,Los Angeles Lakers,no,
+163,Luminance,Jaxson Hayes,New Orleans Pelicans,yes,
+164,Luminance,Darius Garland,Cleveland Cavaliers,yes,
+165,Luminance,Ja Morant,Memphis Grizzlies,yes,
+166,Playbook,Stephen Curry,Golden State Warriors,no,
+167,Playbook,PJ Washington Jr.,Charlotte Hornets,yes,
+168,Playbook,Ja Morant,Memphis Grizzlies,yes,
+169,Playbook,Zion Williamson,New Orleans Pelicans,yes,
+170,Playbook,Kevin Porter Jr.,Cleveland Cavaliers,yes,
+171,Playbook,Rui Hachimura,Washington Wizards,yes,
+172,Playbook,Sekou Doumbouya,Detroit Pistons,yes,
+173,Playbook,Jarrett Culver,Minnesota Timberwolves,yes,
+174,Playbook,Jaxson Hayes,New Orleans Pelicans,yes,
+175,Playbook,Carsen Edwards,Boston Celtics,yes,
+176,Playbook,LeBron James,Los Angeles Lakers,no,
+177,Playbook,Terence Davis,Toronto Raptors,yes,
+178,Playbook,Giannis Antetokounmpo,Milwaukee Bucks,no,
+179,Playbook,Luka Doncic,Dallas Mavericks,no,
+180,Playbook,Eric Paschall,Golden State Warriors,yes,
+181,Playbook,Kendrick Nunn,Miami Heat,yes,
+182,Playbook,De'Andre Hunter,Atlanta Hawks,yes,
+183,Playbook,Cam Reddish,Atlanta Hawks,yes,
+184,Playbook,RJ Barrett,New York Knicks,yes,
+185,Playbook,Tyler Herro,Miami Heat,yes,
+186,Playbook,Matisse Thybulle,Philadelphia 76ers,yes,
+187,Playbook,Keldon Johnson,San Antonio Spurs,yes,
+188,Playbook,Cameron Johnson,Phoenix Suns,yes,
+189,Playbook,Nickeil Alexander-Walker,New Orleans Pelicans,yes,
+190,Playbook,Brandon Clarke,Memphis Grizzlies,yes,
+191,Playbook,Anthony Davis,Los Angeles Lakers,no,
+192,Playbook,Jordan Poole,Golden State Warriors,yes,
+193,Playbook,Coby White,Chicago Bulls,yes,
+194,Playbook,Goga Bitadze,Indiana Pacers,yes,
+195,Playbook,Darius Garland,Cleveland Cavaliers,yes,
+196,Donruss Rated Rookie,Terence Davis,Toronto Raptors,yes,
+197,Donruss Rated Rookie,Nicolo Melli,New Orleans Pelicans,yes,
+198,Donruss Rated Rookie,Naz Reid,Minnesota Timberwolves,yes,
+199,Donruss Rated Rookie,Kendrick Nunn,Miami Heat,yes,
+200,Donruss Rated Rookie,Ky Bowman,Golden State Warriors,yes,
+201,Essentials,Brandon Clarke,Memphis Grizzlies,yes,
+202,Essentials,Jordan Poole,Golden State Warriors,yes,
+203,Essentials,Rui Hachimura,Washington Wizards,yes,
+204,Essentials,Daniel Gafford,Chicago Bulls,yes,
+205,Essentials,Trae Young,Atlanta Hawks,no,
+206,Essentials,Luka Doncic,Dallas Mavericks,no,
+207,Essentials,Carsen Edwards,Boston Celtics,yes,
+208,Essentials,Jarrett Culver,Minnesota Timberwolves,yes,
+209,Essentials,Kawhi Leonard,Los Angeles Clippers,no,
+210,Essentials,Zion Williamson,New Orleans Pelicans,yes,
+211,Essentials,Darius Garland,Cleveland Cavaliers,yes,
+212,Essentials,Tyler Herro,Miami Heat,yes,
+213,Essentials,Keldon Johnson,San Antonio Spurs,yes,
+214,Essentials,Sekou Doumbouya,Detroit Pistons,yes,
+215,Essentials,Cam Reddish,Atlanta Hawks,yes,
+216,Essentials,Coby White,Chicago Bulls,yes,
+217,Essentials,De'Andre Hunter,Atlanta Hawks,yes,
+218,Essentials,Jaxson Hayes,New Orleans Pelicans,yes,
+219,Essentials,Romeo Langford,Boston Celtics,yes,
+220,Essentials,Kevin Porter Jr.,Cleveland Cavaliers,yes,
+221,Essentials,Giannis Antetokounmpo,Milwaukee Bucks,no,
+222,Essentials,Nassir Little,Portland Trail Blazers,yes,
+223,Essentials,LeBron James,Los Angeles Lakers,no,
+224,Essentials,Cameron Johnson,Phoenix Suns,yes,
+225,Essentials,RJ Barrett,New York Knicks,yes,
+226,Essentials,Matisse Thybulle,Philadelphia 76ers,yes,
+227,Essentials,Eric Paschall,Golden State Warriors,yes,
+228,Essentials,Darius Bazley,Oklahoma City Thunder,yes,
+229,Essentials,Kendrick Nunn,Miami Heat,yes,
+230,Essentials,Ja Morant,Memphis Grizzlies,yes,
+231,Essentials,Nickeil Alexander-Walker,New Orleans Pelicans,yes,
+232,Essentials,Anthony Davis,Los Angeles Lakers,no,
+233,Essentials,Terence Davis,Toronto Raptors,yes,
+234,Essentials,PJ Washington Jr.,Charlotte Hornets,yes,
+235,Essentials,Goga Bitadze,Indiana Pacers,yes,
+236,Marquee,Jarrett Culver,Minnesota Timberwolves,yes,
+237,Marquee,Coby White,Chicago Bulls,yes,
+238,Marquee,Brandon Clarke,Memphis Grizzlies,yes,
+239,Marquee,Carsen Edwards,Boston Celtics,yes,
+240,Marquee,Romeo Langford,Boston Celtics,yes,
+241,Marquee,Darius Garland,Cleveland Cavaliers,yes,
+242,Marquee,James Harden,Houston Rockets,no,
+243,Marquee,Cam Reddish,Atlanta Hawks,yes,
+244,Marquee,Zion Williamson,New Orleans Pelicans,yes,
+245,Marquee,LeBron James,Los Angeles Lakers,no,
+246,Marquee,Tremont Waters,Boston Celtics,yes,
+247,Marquee,Keldon Johnson,San Antonio Spurs,yes,
+248,Marquee,Giannis Antetokounmpo,Milwaukee Bucks,no,
+249,Marquee,Sekou Doumbouya,Detroit Pistons,yes,
+250,Marquee,Kawhi Leonard,Los Angeles Clippers,no,
+251,Marquee,Eric Paschall,Golden State Warriors,yes,
+252,Marquee,Tyler Herro,Miami Heat,yes,
+253,Marquee,Ja Morant,Memphis Grizzlies,yes,
+254,Marquee,Luka Doncic,Dallas Mavericks,no,
+255,Marquee,Cody Martin,Charlotte Hornets,yes,
+256,Marquee,De'Andre Hunter,Atlanta Hawks,yes,
+257,Marquee,PJ Washington Jr.,Charlotte Hornets,yes,
+258,Marquee,Ignas Brazdeikis,New York Knicks,yes,
+259,Marquee,RJ Barrett,New York Knicks,yes,
+260,Marquee,Anthony Davis,Los Angeles Lakers,no,
+261,Marquee,Jaxson Hayes,New Orleans Pelicans,yes,
+262,Marquee,Nickeil Alexander-Walker,New Orleans Pelicans,yes,
+263,Marquee,Cameron Johnson,Phoenix Suns,yes,
+264,Marquee,Jordan Poole,Golden State Warriors,yes,
+265,Marquee,Rui Hachimura,Washington Wizards,yes,
+266,Marquee,Trae Young,Atlanta Hawks,no,
+267,Marquee,Kendrick Nunn,Miami Heat,yes,
+268,Marquee,Kevin Porter Jr.,Cleveland Cavaliers,yes,
+269,Marquee,Goga Bitadze,Indiana Pacers,yes,
+270,Marquee,Matisse Thybulle,Philadelphia 76ers,yes,
+271,XR,Zion Williamson,New Orleans Pelicans,yes,
+272,XR,Ja Morant,Memphis Grizzlies,yes,
+273,XR,RJ Barrett,New York Knicks,yes,
+274,XR,Darius Garland,Cleveland Cavaliers,yes,
+275,XR,Kendrick Nunn,Miami Heat,yes,
+276,XR,Eric Paschall,Golden State Warriors,yes,
+277,XR,Tyler Herro,Miami Heat,yes,
+278,XR,Rui Hachimura,Washington Wizards,yes,
+279,XR,Brandon Clarke,Memphis Grizzlies,yes,
+280,XR,Jarrett Culver,Minnesota Timberwolves,yes,
+281,XR,Coby White,Chicago Bulls,yes,
+282,XR,Cam Reddish,Atlanta Hawks,yes,
+283,XR,De'Andre Hunter,Atlanta Hawks,yes,
+284,XR,PJ Washington Jr.,Charlotte Hornets,yes,
+285,XR,Jaxson Hayes,New Orleans Pelicans,yes,
+286,Recon,Jaxson Hayes,New Orleans Pelicans,yes,
+287,Recon,Rui Hachimura,Washington Wizards,yes,
+288,Recon,PJ Washington Jr.,Charlotte Hornets,yes,
+289,Recon,Brandon Clarke,Memphis Grizzlies,yes,
+290,Recon,RJ Barrett,New York Knicks,yes,
+291,Recon,Jarrett Culver,Minnesota Timberwolves,yes,
+292,Recon,Zion Williamson,New Orleans Pelicans,yes,
+293,Recon,De'Andre Hunter,Atlanta Hawks,yes,
+294,Recon,Tyler Herro,Miami Heat,yes,
+295,Recon,Coby White,Chicago Bulls,yes,
+296,Recon,Cam Reddish,Atlanta Hawks,yes,
+297,Recon,Darius Garland,Cleveland Cavaliers,yes,
+298,Recon,Ja Morant,Memphis Grizzlies,yes,
+299,Recon,Eric Paschall,Golden State Warriors,yes,
+300,Recon,Kendrick Nunn,Miami Heat,yes,
+301,Elite Black Box,PJ Washington Jr.,Charlotte Hornets,yes,Serial numbered #/249.
+302,Elite Black Box,Jordan Poole,Golden State Warriors,yes,Serial numbered #/249.
+303,Elite Black Box,Cam Reddish,Atlanta Hawks,yes,Serial numbered #/249.
+304,Elite Black Box,Carsen Edwards,Boston Celtics,yes,Serial numbered #/249.
+305,Elite Black Box,Anthony Davis,Los Angeles Lakers,no,Serial numbered #/249.
+306,Elite Black Box,Rui Hachimura,Washington Wizards,yes,Serial numbered #/249.
+307,Elite Black Box,Giannis Antetokounmpo,Milwaukee Bucks,no,Serial numbered #/249.
+308,Elite Black Box,Coby White,Chicago Bulls,yes,Serial numbered #/249.
+309,Elite Black Box,Eric Paschall,Golden State Warriors,yes,Serial numbered #/249.
+310,Elite Black Box,RJ Barrett,New York Knicks,yes,Serial numbered #/249.
+311,Elite Black Box,James Harden,Houston Rockets,no,Serial numbered #/249.
+312,Elite Black Box,Ja Morant,Memphis Grizzlies,yes,Serial numbered #/249.
+313,Elite Black Box,Jaxson Hayes,New Orleans Pelicans,yes,Serial numbered #/249.
+314,Elite Black Box,Matisse Thybulle,Philadelphia 76ers,yes,Serial numbered #/249.
+315,Elite Black Box,Darius Garland,Cleveland Cavaliers,yes,Serial numbered #/249.
+316,Elite Black Box,Romeo Langford,Boston Celtics,yes,Serial numbered #/249.
+317,Elite Black Box,Kevin Porter Jr.,Cleveland Cavaliers,yes,Serial numbered #/249.
+318,Elite Black Box,Kawhi Leonard,Los Angeles Clippers,no,Serial numbered #/249.
+319,Elite Black Box,Paul George,Los Angeles Clippers,no,Serial numbered #/249.
+320,Elite Black Box,Sekou Doumbouya,Detroit Pistons,yes,Serial numbered #/249.
+321,Elite Black Box,Damian Lillard,Portland Trail Blazers,no,Serial numbered #/249.
+322,Elite Black Box,Cameron Johnson,Phoenix Suns,yes,Serial numbered #/249.
+323,Elite Black Box,Tacko Fall,Boston Celtics,yes,Serial numbered #/249.
+324,Elite Black Box,LeBron James,Los Angeles Lakers,no,Serial numbered #/249.
+325,Elite Black Box,Terence Davis,Toronto Raptors,yes,Serial numbered #/249.
+326,Elite Black Box,Russell Westbrook,Houston Rockets,no,Serial numbered #/249.
+327,Elite Black Box,Luka Doncic,Dallas Mavericks,no,Serial numbered #/249.
+328,Elite Black Box,Tyler Herro,Miami Heat,yes,Serial numbered #/249.
+329,Elite Black Box,Kendrick Nunn,Miami Heat,yes,Serial numbered #/249.
+330,Elite Black Box,Jarrett Culver,Minnesota Timberwolves,yes,Serial numbered #/249.
+331,Elite Black Box,De'Andre Hunter,Atlanta Hawks,yes,Serial numbered #/249.
+332,Elite Black Box,Nickeil Alexander-Walker,New Orleans Pelicans,yes,Serial numbered #/249.
+333,Elite Black Box,Stephen Curry,Golden State Warriors,no,Serial numbered #/249.
+334,Elite Black Box,Zion Williamson,New Orleans Pelicans,yes,Serial numbered #/249.
+335,Elite Black Box,Brandon Clarke,Memphis Grizzlies,yes,Serial numbered #/249.
+336,Majestic,RJ Barrett,New York Knicks,yes,Serial numbered #/249.
+337,Majestic,Eric Paschall,Golden State Warriors,yes,Serial numbered #/249.
+338,Majestic,Kendrick Nunn,Miami Heat,yes,Serial numbered #/249.
+339,Majestic,Cam Reddish,Atlanta Hawks,yes,Serial numbered #/249.
+340,Majestic,Keldon Johnson,San Antonio Spurs,yes,Serial numbered #/249.
+341,Majestic,Matisse Thybulle,Philadelphia 76ers,yes,Serial numbered #/249.
+342,Majestic,Cameron Johnson,Phoenix Suns,yes,Serial numbered #/249.
+343,Majestic,PJ Washington Jr.,Charlotte Hornets,yes,Serial numbered #/249.
+344,Majestic,Luka Doncic,Dallas Mavericks,no,Serial numbered #/249.
+345,Majestic,James Harden,Houston Rockets,no,Serial numbered #/249.
+346,Majestic,Giannis Antetokounmpo,Milwaukee Bucks,no,Serial numbered #/249.
+347,Majestic,Brandon Clarke,Memphis Grizzlies,yes,Serial numbered #/249.
+348,Majestic,LeBron James,Los Angeles Lakers,no,Serial numbered #/249.
+349,Majestic,Damian Lillard,Portland Trail Blazers,no,Serial numbered #/249.
+350,Majestic,Kawhi Leonard,Los Angeles Clippers,no,Serial numbered #/249.
+351,Majestic,Coby White,Chicago Bulls,yes,Serial numbered #/249.
+352,Majestic,Jaxson Hayes,New Orleans Pelicans,yes,Serial numbered #/249.
+353,Majestic,Sekou Doumbouya,Detroit Pistons,yes,Serial numbered #/249.
+354,Majestic,Zion Williamson,New Orleans Pelicans,yes,Serial numbered #/249.
+355,Majestic,Jordan Poole,Golden State Warriors,yes,Serial numbered #/249.
+356,Majestic,Kevin Porter Jr.,Cleveland Cavaliers,yes,Serial numbered #/249.
+357,Majestic,Ja Morant,Memphis Grizzlies,yes,Serial numbered #/249.
+358,Majestic,Tacko Fall,Boston Celtics,yes,Serial numbered #/249.
+359,Majestic,Romeo Langford,Boston Celtics,yes,Serial numbered #/249.
+360,Majestic,Tyler Herro,Miami Heat,yes,Serial numbered #/249.
+361,Majestic,Goga Bitadze,Indiana Pacers,yes,Serial numbered #/249.
+362,Majestic,Rui Hachimura,Washington Wizards,yes,Serial numbered #/249.
+363,Majestic,De'Andre Hunter,Atlanta Hawks,yes,Serial numbered #/249.
+364,Majestic,Jarrett Culver,Minnesota Timberwolves,yes,Serial numbered #/249.
+365,Majestic,Darius Garland,Cleveland Cavaliers,yes,Serial numbered #/249.
+366,Majestic,Anthony Davis,Los Angeles Lakers,no,Serial numbered #/249.
+367,Majestic,Stephen Curry,Golden State Warriors,no,Serial numbered #/249.
+368,Majestic,Nickeil Alexander-Walker,New Orleans Pelicans,yes,Serial numbered #/249.
+369,Majestic,Russell Westbrook,Houston Rockets,no,Serial numbered #/249.
+370,Majestic,Terence Davis,Toronto Raptors,yes,Serial numbered #/249.
+371,Limited,Keldon Johnson,San Antonio Spurs,yes,Serial numbered #/99.
+372,Limited,Ja Morant,Memphis Grizzlies,yes,Serial numbered #/99.
+373,Limited,Kawhi Leonard,Los Angeles Clippers,no,Serial numbered #/99.
+374,Limited,LeBron James,Los Angeles Lakers,no,Serial numbered #/99.
+375,Limited,Cameron Johnson,Phoenix Suns,yes,Serial numbered #/99.
+376,Limited,Nickeil Alexander-Walker,New Orleans Pelicans,yes,Serial numbered #/99.
+377,Limited,Zion Williamson,New Orleans Pelicans,yes,Serial numbered #/99.
+378,Limited,Eric Paschall,Golden State Warriors,yes,Serial numbered #/99.
+379,Limited,Kendrick Nunn,Miami Heat,yes,Serial numbered #/99.
+380,Limited,Terence Davis,Toronto Raptors,yes,Serial numbered #/99.
+381,Limited,Rui Hachimura,Washington Wizards,yes,Serial numbered #/99.
+382,Limited,Brandon Clarke,Memphis Grizzlies,yes,Serial numbered #/99.
+383,Limited,Matisse Thybulle,Philadelphia 76ers,yes,Serial numbered #/99.
+384,Limited,Jaxson Hayes,New Orleans Pelicans,yes,Serial numbered #/99.
+385,Limited,Romeo Langford,Boston Celtics,yes,Serial numbered #/99.
+386,Limited,De'Andre Hunter,Atlanta Hawks,yes,Serial numbered #/99.
+387,Limited,PJ Washington Jr.,Charlotte Hornets,yes,Serial numbered #/99.
+388,Limited,Tacko Fall,Boston Celtics,yes,Serial numbered #/99.
+389,Limited,Giannis Antetokounmpo,Milwaukee Bucks,no,Serial numbered #/99.
+390,Limited,Tyler Herro,Miami Heat,yes,Serial numbered #/99.
+391,Limited,RJ Barrett,New York Knicks,yes,Serial numbered #/99.
+392,Limited,Coby White,Chicago Bulls,yes,Serial numbered #/99.
+393,Limited,Carsen Edwards,Boston Celtics,yes,Serial numbered #/99.
+394,Limited,Sekou Doumbouya,Detroit Pistons,yes,Serial numbered #/99.
+395,Limited,Stephen Curry,Golden State Warriors,no,Serial numbered #/99.
+396,Limited,Darius Garland,Cleveland Cavaliers,yes,Serial numbered #/99.
+397,Limited,Kevin Porter Jr.,Cleveland Cavaliers,yes,Serial numbered #/99.
+398,Limited,Jarrett Culver,Minnesota Timberwolves,yes,Serial numbered #/99.
+399,Limited,Luka Doncic,Dallas Mavericks,no,Serial numbered #/99.
+400,Limited,Cam Reddish,Atlanta Hawks,yes,Serial numbered #/99.
+401,Gala,Brandon Clarke,Memphis Grizzlies,yes,Serial numbered #/8; no additional parallels issued.
+402,Gala,Jordan Poole,Golden State Warriors,yes,Serial numbered #/8; no additional parallels issued.
+403,Gala,Rui Hachimura,Washington Wizards,yes,Serial numbered #/8; no additional parallels issued.
+404,Gala,Daniel Gafford,Chicago Bulls,yes,Serial numbered #/8; no additional parallels issued.
+405,Gala,Luka Samanic,San Antonio Spurs,yes,Serial numbered #/8; no additional parallels issued.
+406,Gala,Alen Smailagic,Golden State Warriors,yes,Serial numbered #/8; no additional parallels issued.
+407,Gala,Carsen Edwards,Boston Celtics,yes,Serial numbered #/8; no additional parallels issued.
+408,Gala,Jarrett Culver,Minnesota Timberwolves,yes,Serial numbered #/8; no additional parallels issued.
+409,Gala,Grant Williams,Boston Celtics,yes,Serial numbered #/8; no additional parallels issued.
+410,Gala,Zion Williamson,New Orleans Pelicans,yes,Serial numbered #/8; no additional parallels issued.
+411,Gala,Darius Garland,Cleveland Cavaliers,yes,Serial numbered #/8; no additional parallels issued.
+412,Gala,Tyler Herro,Miami Heat,yes,Serial numbered #/8; no additional parallels issued.
+413,Gala,Keldon Johnson,San Antonio Spurs,yes,Serial numbered #/8; no additional parallels issued.
+414,Gala,Sekou Doumbouya,Detroit Pistons,yes,Serial numbered #/8; no additional parallels issued.
+415,Gala,Cam Reddish,Atlanta Hawks,yes,Serial numbered #/8; no additional parallels issued.
+416,Gala,Coby White,Chicago Bulls,yes,Serial numbered #/8; no additional parallels issued.
+417,Gala,De'Andre Hunter,Atlanta Hawks,yes,Serial numbered #/8; no additional parallels issued.
+418,Gala,Jaxson Hayes,New Orleans Pelicans,yes,Serial numbered #/8; no additional parallels issued.
+419,Gala,Romeo Langford,Boston Celtics,yes,Serial numbered #/8; no additional parallels issued.
+420,Gala,Kevin Porter Jr.,Cleveland Cavaliers,yes,Serial numbered #/8; no additional parallels issued.
+421,Gala,Bruno Fernando,Atlanta Hawks,yes,Serial numbered #/8; no additional parallels issued.
+422,Gala,Nassir Little,Portland Trail Blazers,yes,Serial numbered #/8; no additional parallels issued.
+423,Gala,Bol Bol,Denver Nuggets,yes,Serial numbered #/8; no additional parallels issued.
+424,Gala,Cameron Johnson,Phoenix Suns,yes,Serial numbered #/8; no additional parallels issued.
+425,Gala,RJ Barrett,New York Knicks,yes,Serial numbered #/8; no additional parallels issued.
+426,Gala,Matisse Thybulle,Philadelphia 76ers,yes,Serial numbered #/8; no additional parallels issued.
+427,Gala,Eric Paschall,Golden State Warriors,yes,Serial numbered #/8; no additional parallels issued.
+428,Gala,Darius Bazley,Oklahoma City Thunder,yes,Serial numbered #/8; no additional parallels issued.
+429,Gala,Kendrick Nunn,Miami Heat,yes,Serial numbered #/8; no additional parallels issued.
+430,Gala,Ja Morant,Memphis Grizzlies,yes,Serial numbered #/8; no additional parallels issued.
+431,Gala,Nickeil Alexander-Walker,New Orleans Pelicans,yes,Serial numbered #/8; no additional parallels issued.
+432,Gala,Ty Jerome,Phoenix Suns,yes,Serial numbered #/8; no additional parallels issued.
+433,Gala,Terence Davis,Toronto Raptors,yes,Serial numbered #/8; no additional parallels issued.
+434,Gala,PJ Washington Jr.,Charlotte Hornets,yes,Serial numbered #/8; no additional parallels issued.
+435,Gala,Goga Bitadze,Indiana Pacers,yes,Serial numbered #/8; no additional parallels issued.
+436,Titanium Draft Position,Kevin Porter Jr.,Cleveland Cavaliers,yes,Serial numbered #/30 (jersey-number tier of the Titanium Draft Position base set).
+437,Titanium Draft Position,Ty Jerome,Phoenix Suns,yes,Serial numbered #/24 (jersey-number tier of the Titanium Draft Position base set).
+438,Titanium Draft Position,Goga Bitadze,Indiana Pacers,yes,Serial numbered #/18 (jersey-number tier of the Titanium Draft Position base set).
+439,Titanium Draft Position,Coby White,Chicago Bulls,yes,Serial numbered #/7 (jersey-number tier of the Titanium Draft Position base set).
+440,Titanium Draft Position,PJ Washington Jr.,Charlotte Hornets,yes,Serial numbered #/12 (jersey-number tier of the Titanium Draft Position base set).
+441,Titanium Draft Position,Jaxson Hayes,New Orleans Pelicans,yes,Serial numbered #/8 (jersey-number tier of the Titanium Draft Position base set).
+442,Titanium Draft Position,Matisse Thybulle,Philadelphia 76ers,yes,Serial numbered #/20 (jersey-number tier of the Titanium Draft Position base set).
+443,Titanium Draft Position,Cameron Johnson,Phoenix Suns,yes,Serial numbered #/11 (jersey-number tier of the Titanium Draft Position base set).
+444,Titanium Draft Position,Zion Williamson,New Orleans Pelicans,yes,Serial numbered #/1 (jersey-number tier of the Titanium Draft Position base set).
+445,Titanium Draft Position,Brandon Clarke,Memphis Grizzlies,yes,Serial numbered #/21 (jersey-number tier of the Titanium Draft Position base set).
+446,Titanium Draft Position,Eric Paschall,Golden State Warriors,yes,Serial numbered #/41 (jersey-number tier of the Titanium Draft Position base set).
+447,Titanium Draft Position,Romeo Langford,Boston Celtics,yes,Serial numbered #/14 (jersey-number tier of the Titanium Draft Position base set).
+448,Titanium Draft Position,Darius Garland,Cleveland Cavaliers,yes,Serial numbered #/5 (jersey-number tier of the Titanium Draft Position base set).
+449,Titanium Draft Position,De'Andre Hunter,Atlanta Hawks,yes,Serial numbered #/4 (jersey-number tier of the Titanium Draft Position base set).
+450,Titanium Draft Position,Rui Hachimura,Washington Wizards,yes,Serial numbered #/9 (jersey-number tier of the Titanium Draft Position base set).
+451,Titanium Draft Position,Kendrick Nunn,Miami Heat,yes,Serial numbered #/60 (jersey-number tier of the Titanium Draft Position base set).
+452,Titanium Draft Position,Nassir Little,Portland Trail Blazers,yes,Serial numbered #/25 (jersey-number tier of the Titanium Draft Position base set).
+453,Titanium Draft Position,Tyler Herro,Miami Heat,yes,Serial numbered #/13 (jersey-number tier of the Titanium Draft Position base set).
+454,Titanium Draft Position,Bruno Fernando,Atlanta Hawks,yes,Serial numbered #/34 (jersey-number tier of the Titanium Draft Position base set).
+455,Titanium Draft Position,Sekou Doumbouya,Detroit Pistons,yes,Serial numbered #/15 (jersey-number tier of the Titanium Draft Position base set).
+456,Titanium Draft Position,Nickeil Alexander-Walker,New Orleans Pelicans,yes,Serial numbered #/17 (jersey-number tier of the Titanium Draft Position base set).
+457,Titanium Draft Position,Terence Davis,Toronto Raptors,yes,Serial numbered #/60 (jersey-number tier of the Titanium Draft Position base set).
+458,Titanium Draft Position,Grant Williams,Boston Celtics,yes,Serial numbered #/22 (jersey-number tier of the Titanium Draft Position base set).
+459,Titanium Draft Position,Darius Bazley,Oklahoma City Thunder,yes,Serial numbered #/23 (jersey-number tier of the Titanium Draft Position base set).
+460,Titanium Draft Position,Luka Samanic,San Antonio Spurs,yes,Serial numbered #/19 (jersey-number tier of the Titanium Draft Position base set).
+461,Titanium Draft Position,Alen Smailagic,Golden State Warriors,yes,Serial numbered #/39 (jersey-number tier of the Titanium Draft Position base set).
+462,Titanium Draft Position,Daniel Gafford,Chicago Bulls,yes,Serial numbered #/38 (jersey-number tier of the Titanium Draft Position base set).
+463,Titanium Draft Position,Keldon Johnson,San Antonio Spurs,yes,Serial numbered #/29 (jersey-number tier of the Titanium Draft Position base set).
+464,Titanium Draft Position,Jarrett Culver,Minnesota Timberwolves,yes,Serial numbered #/6 (jersey-number tier of the Titanium Draft Position base set).
+465,Titanium Draft Position,Bol Bol,Denver Nuggets,yes,Serial numbered #/44 (jersey-number tier of the Titanium Draft Position base set).
+466,Titanium Draft Position,Ja Morant,Memphis Grizzlies,yes,Serial numbered #/2 (jersey-number tier of the Titanium Draft Position base set).
+467,Titanium Draft Position,Carsen Edwards,Boston Celtics,yes,Serial numbered #/33 (jersey-number tier of the Titanium Draft Position base set).
+468,Titanium Draft Position,Jordan Poole,Golden State Warriors,yes,Serial numbered #/28 (jersey-number tier of the Titanium Draft Position base set).
+469,Titanium Draft Position,RJ Barrett,New York Knicks,yes,Serial numbered #/3 (jersey-number tier of the Titanium Draft Position base set).
+470,Titanium Draft Position,Cam Reddish,Atlanta Hawks,yes,Serial numbered #/10 (jersey-number tier of the Titanium Draft Position base set).
+471,Vanguard,Matisse Thybulle,Philadelphia 76ers,yes,Serial numbered #/99.
+472,Vanguard,Sekou Doumbouya,Detroit Pistons,yes,Serial numbered #/99.
+473,Vanguard,Darius Bazley,Oklahoma City Thunder,yes,Serial numbered #/99.
+474,Vanguard,Kevin Porter Jr.,Cleveland Cavaliers,yes,Serial numbered #/99.
+475,Vanguard,Ja Morant,Memphis Grizzlies,yes,Serial numbered #/99.
+476,Vanguard,Jarrett Culver,Minnesota Timberwolves,yes,Serial numbered #/99.
+477,Vanguard,PJ Washington Jr.,Charlotte Hornets,yes,Serial numbered #/99.
+478,Vanguard,Romeo Langford,Boston Celtics,yes,Serial numbered #/99.
+479,Vanguard,Darius Garland,Cleveland Cavaliers,yes,Serial numbered #/99.
+480,Vanguard,Coby White,Chicago Bulls,yes,Serial numbered #/99.
+481,Vanguard,Jaxson Hayes,New Orleans Pelicans,yes,Serial numbered #/99.
+482,Vanguard,Luka Samanic,San Antonio Spurs,yes,Serial numbered #/99.
+483,Vanguard,Jordan Poole,Golden State Warriors,yes,Serial numbered #/99.
+484,Vanguard,Nickeil Alexander-Walker,New Orleans Pelicans,yes,Serial numbered #/99.
+485,Vanguard,Goga Bitadze,Indiana Pacers,yes,Serial numbered #/99.
+486,Vanguard,Eric Paschall,Golden State Warriors,yes,Serial numbered #/99.
+487,Vanguard,De'Andre Hunter,Atlanta Hawks,yes,Serial numbered #/99.
+488,Vanguard,RJ Barrett,New York Knicks,yes,Serial numbered #/99.
+489,Vanguard,Cam Reddish,Atlanta Hawks,yes,Serial numbered #/99.
+490,Vanguard,Tyler Herro,Miami Heat,yes,Serial numbered #/99.
+491,Vanguard,Rui Hachimura,Washington Wizards,yes,Serial numbered #/99.
+492,Vanguard,Nassir Little,Portland Trail Blazers,yes,Serial numbered #/99.
+493,Vanguard,Cameron Johnson,Phoenix Suns,yes,Serial numbered #/99.
+494,Vanguard,Grant Williams,Boston Celtics,yes,Serial numbered #/99.
+495,Vanguard,Terence Davis,Toronto Raptors,yes,Serial numbered #/99.
+496,Vanguard,Kendrick Nunn,Miami Heat,yes,Serial numbered #/99.
+497,Vanguard,Carsen Edwards,Boston Celtics,yes,Serial numbered #/99.
+498,Vanguard,Keldon Johnson,San Antonio Spurs,yes,Serial numbered #/99.
+499,Vanguard,Zion Williamson,New Orleans Pelicans,yes,Serial numbered #/99.
+500,Vanguard,Brandon Clarke,Memphis Grizzlies,yes,Serial numbered #/99.
+501,Prizm Update,Kendrick Nunn,Miami Heat,yes,
+502,Prizm Update,Tacko Fall,Boston Celtics,yes,
+503,Prizm Update,Paul George,Los Angeles Clippers,no,
+504,Prizm Update,Kyrie Irving,Brooklyn Nets,no,
+505,Prizm Update,Kawhi Leonard,Los Angeles Clippers,no,
+506,Prizm Update,Anthony Davis,Los Angeles Lakers,no,
+507,Prizm Update,Ky Bowman,Golden State Warriors,yes,
+508,Prizm Update,Kevin Durant,Brooklyn Nets,no,
+509,Prizm Update,Terence Davis,Toronto Raptors,yes,
+510,Prizm Update,Carmelo Anthony,Portland Trail Blazers,no,
+511,Donruss Optic Traded,Andrew Wiggins,Golden State Warriors,no,
+512,Donruss Optic Traded,D'Angelo Russell,Minnesota Timberwolves,no,
+513,Donruss Optic Traded,Andre Iguodala,Miami Heat,no,
+514,Donruss Optic Traded,Andre Drummond,Cleveland Cavaliers,no,
+515,Donruss Optic Traded,Marcus Morris Sr.,Los Angeles Clippers,no,
+516,Crusade,De'Andre Hunter,Atlanta Hawks,yes,
+517,Crusade,Jaxson Hayes,New Orleans Pelicans,yes,
+518,Crusade,Tyler Herro,Miami Heat,yes,
+519,Crusade,Keldon Johnson,San Antonio Spurs,yes,
+520,Crusade,PJ Washington Jr.,Charlotte Hornets,yes,
+521,Crusade,Rui Hachimura,Washington Wizards,yes,
+522,Crusade,LeBron James,Los Angeles Lakers,no,
+523,Crusade,Kevin Porter Jr.,Cleveland Cavaliers,yes,
+524,Crusade,Sekou Doumbouya,Detroit Pistons,yes,
+525,Crusade,Romeo Langford,Boston Celtics,yes,
+526,Crusade,Ja Morant,Memphis Grizzlies,yes,
+527,Crusade,Nickeil Alexander-Walker,New Orleans Pelicans,yes,
+528,Crusade,Giannis Antetokounmpo,Milwaukee Bucks,no,
+529,Crusade,Zion Williamson,New Orleans Pelicans,yes,
+530,Crusade,Stephen Curry,Golden State Warriors,no,
+531,Crusade,Brandon Clarke,Memphis Grizzlies,yes,
+532,Crusade,Matisse Thybulle,Philadelphia 76ers,yes,
+533,Crusade,Kawhi Leonard,Los Angeles Clippers,no,
+534,Crusade,Kendrick Nunn,Miami Heat,yes,
+535,Crusade,Eric Paschall,Golden State Warriors,yes,
+536,Crusade,Goga Bitadze,Indiana Pacers,yes,
+537,Crusade,Jarrett Culver,Minnesota Timberwolves,yes,
+538,Crusade,Cameron Johnson,Phoenix Suns,yes,
+539,Crusade,Tacko Fall,Boston Celtics,yes,
+540,Crusade,RJ Barrett,New York Knicks,yes,
+541,Crusade,Luka Doncic,Dallas Mavericks,no,
+542,Crusade,Carsen Edwards,Boston Celtics,yes,
+543,Crusade,Coby White,Chicago Bulls,yes,
+544,Crusade,Bol Bol,Denver Nuggets,yes,
+545,Crusade,Cam Reddish,Atlanta Hawks,yes,
+546,Hometown Heroes Optic,Stephen Curry,Golden State Warriors,no,
+547,Hometown Heroes Optic,De'Andre Hunter,Atlanta Hawks,yes,
+548,Hometown Heroes Optic,Cam Reddish,Atlanta Hawks,yes,
+549,Hometown Heroes Optic,Luka Doncic,Dallas Mavericks,no,
+550,Hometown Heroes Optic,Ja Morant,Memphis Grizzlies,yes,
+551,Hometown Heroes Optic,Coby White,Chicago Bulls,yes,
+552,Hometown Heroes Optic,Zion Williamson,New Orleans Pelicans,yes,
+553,Hometown Heroes Optic,Jaxson Hayes,New Orleans Pelicans,yes,
+554,Hometown Heroes Optic,RJ Barrett,New York Knicks,yes,
+555,Hometown Heroes Optic,Tyler Herro,Miami Heat,yes,
+556,Hometown Heroes Optic,Kawhi Leonard,Los Angeles Clippers,no,
+557,Hometown Heroes Optic,Kendrick Nunn,Miami Heat,yes,
+558,Hometown Heroes Optic,Eric Paschall,Golden State Warriors,yes,
+559,Hometown Heroes Optic,Giannis Antetokounmpo,Milwaukee Bucks,no,
+560,Hometown Heroes Optic,Brandon Clarke,Memphis Grizzlies,yes,
+561,Hometown Heroes Optic,LeBron James,Los Angeles Lakers,no,
+562,Hometown Heroes Optic,Rui Hachimura,Washington Wizards,yes,
+563,Hometown Heroes Optic,PJ Washington Jr.,Charlotte Hornets,yes,
+564,Hometown Heroes Optic,Jarrett Culver,Minnesota Timberwolves,yes,
+565,Hometown Heroes Optic,Cameron Johnson,Phoenix Suns,yes,
+566,Phoenix,Cam Reddish,Atlanta Hawks,yes,
+567,Phoenix,Jaxson Hayes,New Orleans Pelicans,yes,
+568,Phoenix,PJ Washington Jr.,Charlotte Hornets,yes,
+569,Phoenix,Rui Hachimura,Washington Wizards,yes,
+570,Phoenix,Zion Williamson,New Orleans Pelicans,yes,
+571,Phoenix,Kendrick Nunn,Miami Heat,yes,
+572,Phoenix,Tyler Herro,Miami Heat,yes,
+573,Phoenix,Eric Paschall,Golden State Warriors,yes,
+574,Phoenix,Jarrett Culver,Minnesota Timberwolves,yes,
+575,Phoenix,De'Andre Hunter,Atlanta Hawks,yes,
+576,Phoenix,Coby White,Chicago Bulls,yes,
+577,Phoenix,Sekou Doumbouya,Detroit Pistons,yes,
+578,Phoenix,RJ Barrett,New York Knicks,yes,
+579,Phoenix,Brandon Clarke,Memphis Grizzlies,yes,
+580,Phoenix,Ja Morant,Memphis Grizzlies,yes,
+581,Flux,RJ Barrett,New York Knicks,yes,
+582,Flux,Rui Hachimura,Washington Wizards,yes,
+583,Flux,Coby White,Chicago Bulls,yes,
+584,Flux,Zion Williamson,New Orleans Pelicans,yes,
+585,Flux,Stephen Curry,Golden State Warriors,no,
+586,Flux,Brandon Clarke,Memphis Grizzlies,yes,
+587,Flux,Cam Reddish,Atlanta Hawks,yes,
+588,Flux,De'Andre Hunter,Atlanta Hawks,yes,
+589,Flux,PJ Washington Jr.,Charlotte Hornets,yes,
+590,Flux,Luka Doncic,Dallas Mavericks,no,
+591,Flux,LeBron James,Los Angeles Lakers,no,
+592,Flux,Jaxson Hayes,New Orleans Pelicans,yes,
+593,Flux,Kendrick Nunn,Miami Heat,yes,
+594,Flux,Sekou Doumbouya,Detroit Pistons,yes,
+595,Flux,Ja Morant,Memphis Grizzlies,yes,
+596,Flux,Tyler Herro,Miami Heat,yes,
+597,Flux,Jarrett Culver,Minnesota Timberwolves,yes,
+598,Flux,Giannis Antetokounmpo,Milwaukee Bucks,no,
+599,Flux,Cameron Johnson,Phoenix Suns,yes,
+600,Flux,Eric Paschall,Golden State Warriors,yes,
+601,Score,De'Andre Hunter,Atlanta Hawks,yes,
+602,Score,Jaxson Hayes,New Orleans Pelicans,yes,
+603,Score,Tyler Herro,Miami Heat,yes,
+604,Score,Keldon Johnson,San Antonio Spurs,yes,
+605,Score,PJ Washington Jr.,Charlotte Hornets,yes,
+606,Score,Rui Hachimura,Washington Wizards,yes,
+607,Score,LeBron James,Los Angeles Lakers,no,
+608,Score,Kevin Porter Jr.,Cleveland Cavaliers,yes,
+609,Score,Sekou Doumbouya,Detroit Pistons,yes,
+610,Score,Romeo Langford,Boston Celtics,yes,
+611,Score,James Harden,Houston Rockets,no,
+612,Score,Nickeil Alexander-Walker,New Orleans Pelicans,yes,
+613,Score,Giannis Antetokounmpo,Milwaukee Bucks,no,
+614,Score,Zion Williamson,New Orleans Pelicans,yes,
+615,Score,Stephen Curry,Golden State Warriors,no,
+616,Score,Brandon Clarke,Memphis Grizzlies,yes,
+617,Score,Anthony Davis,Los Angeles Lakers,no,
+618,Score,Kawhi Leonard,Los Angeles Clippers,no,
+619,Score,Kendrick Nunn,Miami Heat,yes,
+620,Score,Eric Paschall,Golden State Warriors,yes,
+621,Score,Goga Bitadze,Indiana Pacers,yes,
+622,Score,Jarrett Culver,Minnesota Timberwolves,yes,
+623,Score,Cameron Johnson,Phoenix Suns,yes,
+624,Score,Tacko Fall,Boston Celtics,yes,
+625,Score,RJ Barrett,New York Knicks,yes,
+626,Score,Luka Doncic,Dallas Mavericks,no,
+627,Score,Carsen Edwards,Boston Celtics,yes,
+628,Score,Coby White,Chicago Bulls,yes,
+629,Score,Bol Bol,Denver Nuggets,yes,
+630,Score,Cam Reddish,Atlanta Hawks,yes,
+631,Score,Trae Young,Atlanta Hawks,no,
+632,Score,Ja Morant,Memphis Grizzlies,yes,
+633,Score,Matisse Thybulle,Philadelphia 76ers,yes,
+634,Classics,Jaxson Hayes,New Orleans Pelicans,yes,
+635,Classics,De'Andre Hunter,Atlanta Hawks,yes,
+636,Classics,Tyler Herro,Miami Heat,yes,
+637,Classics,RJ Barrett,New York Knicks,yes,
+638,Classics,Tacko Fall,Boston Celtics,yes,
+639,Classics,Carsen Edwards,Boston Celtics,yes,
+640,Classics,Nickeil Alexander-Walker,New Orleans Pelicans,yes,
+641,Classics,LeBron James,Los Angeles Lakers,no,
+642,Classics,Brandon Clarke,Memphis Grizzlies,yes,
+643,Classics,Luka Samanic,San Antonio Spurs,yes,
+644,Classics,Darius Garland,Cleveland Cavaliers,yes,
+645,Classics,Jarrett Culver,Minnesota Timberwolves,yes,
+646,Classics,Rui Hachimura,Washington Wizards,yes,
+647,Classics,Luka Doncic,Dallas Mavericks,no,
+648,Classics,Goga Bitadze,Indiana Pacers,yes,
+649,Classics,Grant Williams,Boston Celtics,yes,
+650,Classics,Kendrick Nunn,Miami Heat,yes,
+651,Classics,James Harden,Houston Rockets,no,
+652,Classics,Giannis Antetokounmpo,Milwaukee Bucks,no,
+653,Classics,Romeo Langford,Boston Celtics,yes,
+654,Classics,Ja Morant,Memphis Grizzlies,yes,
+655,Classics,Cam Reddish,Atlanta Hawks,yes,
+656,Classics,Cameron Johnson,Phoenix Suns,yes,
+657,Classics,Coby White,Chicago Bulls,yes,
+658,Classics,Matisse Thybulle,Philadelphia 76ers,yes,
+659,Classics,Keldon Johnson,San Antonio Spurs,yes,
+660,Classics,Kawhi Leonard,Los Angeles Clippers,no,
+661,Classics,Sekou Doumbouya,Detroit Pistons,yes,
+662,Classics,Kevin Porter Jr.,Cleveland Cavaliers,yes,
+663,Classics,PJ Washington Jr.,Charlotte Hornets,yes,
+664,Classics,Zion Williamson,New Orleans Pelicans,yes,
+665,Classics,Eric Paschall,Golden State Warriors,yes,
+666,Classics,Nassir Little,Portland Trail Blazers,yes,
+667,Rookie & Stars,Carsen Edwards,Boston Celtics,yes,
+668,Rookie & Stars,Terence Davis,Toronto Raptors,yes,
+669,Rookie & Stars,Brandon Clarke,Memphis Grizzlies,yes,
+670,Rookie & Stars,James Harden,Houston Rockets,no,
+671,Rookie & Stars,Sekou Doumbouya,Detroit Pistons,yes,
+672,Rookie & Stars,Kevin Porter Jr.,Cleveland Cavaliers,yes,
+673,Rookie & Stars,Jordan McLaughlin,Minnesota Timberwolves,yes,
+674,Rookie & Stars,Luka Doncic,Dallas Mavericks,no,
+675,Rookie & Stars,PJ Washington Jr.,Charlotte Hornets,yes,
+676,Rookie & Stars,Romeo Langford,Boston Celtics,yes,
+677,Rookie & Stars,Tyler Herro,Miami Heat,yes,
+678,Rookie & Stars,Giannis Antetokounmpo,Milwaukee Bucks,no,
+679,Rookie & Stars,Nicolo Melli,New Orleans Pelicans,yes,
+680,Rookie & Stars,Matisse Thybulle,Philadelphia 76ers,yes,
+681,Rookie & Stars,Ja Morant,Memphis Grizzlies,yes,
+682,Rookie & Stars,Cam Reddish,Atlanta Hawks,yes,
+683,Rookie & Stars,Coby White,Chicago Bulls,yes,
+684,Rookie & Stars,Nickeil Alexander-Walker,New Orleans Pelicans,yes,
+685,Rookie & Stars,Rui Hachimura,Washington Wizards,yes,
+686,Rookie & Stars,Kendrick Nunn,Miami Heat,yes,
+687,Rookie & Stars,Darius Garland,Cleveland Cavaliers,yes,
+688,Rookie & Stars,Grant Williams,Boston Celtics,yes,
+689,Rookie & Stars,LeBron James,Los Angeles Lakers,no,
+690,Rookie & Stars,Nassir Little,Portland Trail Blazers,yes,
+691,Rookie & Stars,RJ Barrett,New York Knicks,yes,
+692,Rookie & Stars,Eric Paschall,Golden State Warriors,yes,
+693,Rookie & Stars,Cameron Johnson,Phoenix Suns,yes,
+694,Rookie & Stars,Jaxson Hayes,New Orleans Pelicans,yes,
+695,Rookie & Stars,Kawhi Leonard,Los Angeles Clippers,no,
+696,Rookie & Stars,Jarrett Culver,Minnesota Timberwolves,yes,
+697,Rookie & Stars,Keldon Johnson,San Antonio Spurs,yes,
+698,Rookie & Stars,De'Andre Hunter,Atlanta Hawks,yes,
+699,Rookie & Stars,Zion Williamson,New Orleans Pelicans,yes,
