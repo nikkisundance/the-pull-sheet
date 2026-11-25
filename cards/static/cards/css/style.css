@@ -92,13 +92,23 @@ header.site-header .header-row {
 }
 
 header.site-header a.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
     color: var(--primary);
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+header.site-header a.brand:hover { text-decoration: none; }
+
+header.site-header .brand-mark { flex-shrink: 0; }
+
+header.site-header .brand-text {
     font-size: 1.25rem;
     font-weight: 700;
     letter-spacing: 0.02em;
     text-transform: uppercase;
-    text-decoration: none;
-    flex-shrink: 0;
 }
 
 .search-form {
