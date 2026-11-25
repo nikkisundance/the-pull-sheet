@@ -1,0 +1,177 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Green,,no,no
+Base,Preferred,,no,no
+Base,Red,,no,no
+Base,Purple,/999,no,no
+Base,Orange,/249,no,no
+Base,True Blue,/149,no,no
+Base,Preferred Red,/100,no,no
+Base,Red & Blue,/49,no,no
+Base,Preferred Gold,/25,no,no
+Base,Gold,/10,no,no
+Base,Black & Blue,/5,no,no
+Base,Platinum,1/1,no,no
+Base,Preferred Black,1/1,no,no
+Base Rookies,Green,,no,no
+Base Rookies,Preferred,,no,no
+Base Rookies,Red,,no,no
+Base Rookies,Purple,/999,no,no
+Base Rookies,Orange,/249,no,no
+Base Rookies,True Blue,/149,no,no
+Base Rookies,Preferred Red,/100,no,no
+Base Rookies,Red & Blue,/49,no,no
+Base Rookies,Preferred Gold,/25,no,no
+Base Rookies,Gold,/10,no,no
+Base Rookies,Black & Blue,/5,no,no
+Base Rookies,Platinum,1/1,no,no
+Base Rookies,Preferred Black,1/1,no,no
+Base Rookies,Ice FOTL,/22,no,no
+Base Signatures,Base,,yes,no
+Base Signatures,Red,,yes,no
+Base Signatures,Preferred,/299,yes,no
+Base Signatures,True Blue,/99,yes,no
+Base Signatures,Purple,/25,yes,no
+Base Signatures,Gold,/10,yes,no
+Base Signatures,Green,/5,yes,no
+Base Signatures,Platinum,1/1,yes,no
+Base Rookies Signatures,Base,,yes,no
+Base Rookies Signatures,Red,,yes,no
+Base Rookies Signatures,Preferred,/349,yes,no
+Base Rookies Signatures,Orange,/199,yes,no
+Base Rookies Signatures,True Blue,/99,yes,no
+Base Rookies Signatures,Purple,/25,yes,no
+Base Rookies Signatures,Gold,/10,yes,no
+Base Rookies Signatures,Green,/5,yes,no
+Base Rookies Signatures,Platinum,1/1,yes,no
+Dress for Success Auto Relics,Prime,/25,yes,yes
+Dress for Success Auto Relics,Laundry Tag,1/1,yes,yes
+Freshman Orientation Auto Relics,Prime,/25,yes,yes
+Freshman Orientation Auto Relics,Laundry Tag,1/1,yes,yes
+Great American Signatures,Prime,/25,yes,no
+Great American Signatures,Platinum,1/1,yes,no
+Big Time,Prime,/49,no,yes
+Big Time,Premium,1/1,no,yes
+Cross Training,Prime,/49,no,yes
+Cross Training,Premium,1/1,no,yes
+High Octane Memorabilia,Prime,/49,no,yes
+High Octane Memorabilia,Premium,1/1,no,yes
+Team Duals,Prime,/49,no,yes
+Team Duals,Premium,1/1,no,yes
+Rookie Royalty,Preferred,,no,yes
+Rookie Royalty,Prime,/49,no,yes
+Rookie Royalty,Premium,1/1,no,yes
+Royalty,Preferred,,no,yes
+Royalty,Prime,/49,no,yes
+Royalty,Premium,1/1,no,yes
+Star Search,Preferred,,no,yes
+Star Search,Prime,/49,no,yes
+Star Search,Premium,1/1,no,yes
+Airborne Silver,Blue Plaid,,no,no
+Airborne Silver,Lazer,,no,no
+Airborne Silver,Red Plaid,,no,no
+Airborne Silver,Pandora,/210,no,no
+Airborne Silver,White,/149,no,no
+Airborne Silver,Red,/99,no,no
+Airborne Silver,Pink,/75,no,no
+Airborne Silver,Blue,/50,no,no
+Airborne Silver,Purple,/35,no,no
+Airborne Silver,Orange,/25,no,no
+Airborne Silver,Ice FOTL,/22,no,no
+Airborne Silver,Gold,/10,no,no
+Airborne Silver,Gold Lazer,/10,no,no
+Airborne Silver,Green,/5,no,no
+Airborne Silver,Black,1/1,no,no
+Airborne Silver,Black Lazer,1/1,no,no
+Crusade Silver,Blue Plaid,,no,no
+Crusade Silver,Lazer,,no,no
+Crusade Silver,Red Plaid,,no,no
+Crusade Silver,Pandora,/210,no,no
+Crusade Silver,White,/149,no,no
+Crusade Silver,Red,/99,no,no
+Crusade Silver,Pink,/75,no,no
+Crusade Silver,Blue,/50,no,no
+Crusade Silver,Purple,/35,no,no
+Crusade Silver,Orange,/25,no,no
+Crusade Silver,Ice FOTL,/22,no,no
+Crusade Silver,Gold,/10,no,no
+Crusade Silver,Gold Lazer,/10,no,no
+Crusade Silver,Green,/5,no,no
+Crusade Silver,Black,1/1,no,no
+Crusade Silver,Black Lazer,1/1,no,no
+Stellar Rookies Silver,Blue Plaid,,no,no
+Stellar Rookies Silver,Lazer,,no,no
+Stellar Rookies Silver,Red Plaid,,no,no
+Stellar Rookies Silver,Pandora,/210,no,no
+Stellar Rookies Silver,White,/149,no,no
+Stellar Rookies Silver,Red,/99,no,no
+Stellar Rookies Silver,Pink,/75,no,no
+Stellar Rookies Silver,Blue,/50,no,no
+Stellar Rookies Silver,Purple,/35,no,no
+Stellar Rookies Silver,Orange,/25,no,no
+Stellar Rookies Silver,Ice FOTL,/22,no,no
+Stellar Rookies Silver,Gold,/10,no,no
+Stellar Rookies Silver,Gold Lazer,/10,no,no
+Stellar Rookies Silver,Green,/5,no,no
+Stellar Rookies Silver,Black,1/1,no,no
+Stellar Rookies Silver,Black Lazer,1/1,no,no
+Thrillers Silver,Blue Plaid,,no,no
+Thrillers Silver,Lazer,,no,no
+Thrillers Silver,Red Plaid,,no,no
+Thrillers Silver,Pandora,/210,no,no
+Thrillers Silver,White,/149,no,no
+Thrillers Silver,Red,/99,no,no
+Thrillers Silver,Pink,/75,no,no
+Thrillers Silver,Blue,/50,no,no
+Thrillers Silver,Purple,/35,no,no
+Thrillers Silver,Orange,/25,no,no
+Thrillers Silver,Ice FOTL,/22,no,no
+Thrillers Silver,Gold,/10,no,no
+Thrillers Silver,Gold Lazer,/10,no,no
+Thrillers Silver,Green,/5,no,no
+Thrillers Silver,Black,1/1,no,no
+Thrillers Silver,Black Lazer,1/1,no,no
+Artistry in Motion,Preferred,,no,no
+Artistry in Motion,Orange,/125,no,no
+Artistry in Motion,True Blue,/49,no,no
+Artistry in Motion,Purple,/35,no,no
+Artistry in Motion,Green,/25,no,no
+Artistry in Motion,Red & Blue,/15,no,no
+Artistry in Motion,Gold,/10,no,no
+Artistry in Motion,Black & Blue,/5,no,no
+Artistry in Motion,Platinum,1/1,no,no
+Draft Class,Preferred,,no,no
+Draft Class,Orange,/125,no,no
+Draft Class,True Blue,/49,no,no
+Draft Class,Purple,/35,no,no
+Draft Class,Green,/25,no,no
+Draft Class,Red & Blue,/15,no,no
+Draft Class,Gold,/10,no,no
+Draft Class,Black & Blue,/5,no,no
+Draft Class,Platinum,1/1,no,no
+Rookie Exclusive,Preferred,,no,no
+Rookie Exclusive,Orange,/125,no,no
+Rookie Exclusive,True Blue,/49,no,no
+Rookie Exclusive,Purple,/35,no,no
+Rookie Exclusive,Green,/25,no,no
+Rookie Exclusive,Red & Blue,/15,no,no
+Rookie Exclusive,Gold,/10,no,no
+Rookie Exclusive,Black & Blue,/5,no,no
+Rookie Exclusive,Platinum,1/1,no,no
+Rookie Rush,Preferred,,no,no
+Rookie Rush,Orange,/125,no,no
+Rookie Rush,True Blue,/49,no,no
+Rookie Rush,Purple,/35,no,no
+Rookie Rush,Green,/25,no,no
+Rookie Rush,Red & Blue,/15,no,no
+Rookie Rush,Gold,/10,no,no
+Rookie Rush,Black & Blue,/5,no,no
+Rookie Rush,Platinum,1/1,no,no
+Touchdown Club,Preferred,,no,no
+Touchdown Club,Orange,/125,no,no
+Touchdown Club,True Blue,/49,no,no
+Touchdown Club,Purple,/35,no,no
+Touchdown Club,Green,/25,no,no
+Touchdown Club,Red & Blue,/15,no,no
+Touchdown Club,Gold,/10,no,no
+Touchdown Club,Black & Blue,/5,no,no
+Touchdown Club,Platinum,1/1,no,no

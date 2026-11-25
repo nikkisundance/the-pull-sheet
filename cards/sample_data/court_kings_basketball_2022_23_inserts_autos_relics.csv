@@ -1,0 +1,589 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+BS-1,Brush Strokes,Aaron Nesmith,Indiana Pacers,no,yes,no,Serial numbered /75
+BS-2,Brush Strokes,Aleksej Pokusevski,Oklahoma City Thunder,no,yes,no,Serial numbered /75
+BS-3,Brush Strokes,Anfernee Simons,Portland Trail Blazers,no,yes,no,Serial numbered /75
+BS-4,Brush Strokes,Antawn Jamison,Golden State Warriors,no,yes,no,Serial numbered /75
+BS-5,Brush Strokes,CJ McCollum,New Orleans Pelicans,no,yes,no,Serial numbered /75
+BS-6,Brush Strokes,Coby White,Chicago Bulls,no,yes,no,Serial numbered /25
+BS-7,Brush Strokes,Dale Ellis,Seattle SuperSonics,no,yes,no,Serial numbered /75
+BS-8,Brush Strokes,Danny Green,Memphis Grizzlies,no,yes,no,Serial numbered /75
+BS-9,Brush Strokes,Derek Fisher,Los Angeles Lakers,no,yes,no,Serial numbered /75
+BS-10,Brush Strokes,Elton Brand,Philadelphia 76ers,no,yes,no,Serial numbered /75
+BS-11,Brush Strokes,Glen Rice,Miami Heat,no,yes,no,Serial numbered /75
+BS-12,Brush Strokes,Grant Williams,Boston Celtics,no,yes,no,Serial numbered /75
+BS-13,Brush Strokes,Jeff Green,Denver Nuggets,no,yes,no,Serial numbered /75
+BS-14,Brush Strokes,Keldon Johnson,San Antonio Spurs,no,yes,no,Serial numbered /1
+BS-15,Brush Strokes,George McGinnis,Indiana Pacers,no,yes,no,Serial numbered /75
+BS-16,Brush Strokes,Lonnie Walker IV,Los Angeles Lakers,no,yes,no,Serial numbered /75
+BS-17,Brush Strokes,Michael Porter Jr.,Denver Nuggets,no,yes,no,Serial numbered /49
+BS-18,Brush Strokes,Nickeil Alexander-Walker,Utah Jazz,no,yes,no,Serial numbered /75
+BS-19,Brush Strokes,Robert Horry,Los Angeles Lakers,no,yes,no,Serial numbered /75
+BS-20,Brush Strokes,Spencer Dinwiddie,Dallas Mavericks,no,yes,no,Serial numbered /75
+BS-21,Brush Strokes,Tony Parker,San Antonio Spurs,no,yes,no,Serial numbered /75
+BS-22,Brush Strokes,Vince Carter,Toronto Raptors,no,yes,no,Serial numbered /75
+BS-23,Brush Strokes,Ayo Dosunmu,Chicago Bulls,no,yes,no,Serial numbered /75
+BS-24,Brush Strokes,Moses Moody,Golden State Warriors,no,yes,no,Serial numbered /75
+BS-25,Brush Strokes,Josh Giddey,Oklahoma City Thunder,no,yes,no,Serial numbered /75
+BS-26,Brush Strokes,Jalen Green,Houston Rockets,no,yes,no,Serial numbered /75
+BS-27,Brush Strokes,Jalen Suggs,Orlando Magic,no,yes,no,Serial numbered /75
+BS-28,Brush Strokes,Buddy Hield,Indiana Pacers,no,yes,no,Serial numbered /1
+BS-29,Brush Strokes,Derrick White,Boston Celtics,no,yes,no,Serial numbered /75
+BS-30,Brush Strokes,Alex Caruso,Chicago Bulls,no,yes,no,Serial numbered /75
+FP-1,Fresh Paint,Jabari Smith Jr.,Houston Rockets,yes,yes,no,Serial numbered /199
+FP-2,Fresh Paint,Jaden Ivey,Detroit Pistons,yes,yes,no,Serial numbered /199
+FP-3,Fresh Paint,Paolo Banchero,Orlando Magic,yes,yes,no,Serial numbered /199
+FP-4,Fresh Paint,Jaden Hardy,Dallas Mavericks,yes,yes,no,Serial numbered /199
+FP-5,Fresh Paint,Jalen Duren,Detroit Pistons,yes,yes,no,Serial numbered /199
+FP-6,Fresh Paint,Johnny Davis,Washington Wizards,yes,yes,no,Serial numbered /199
+FP-7,Fresh Paint,Keegan Murray,Sacramento Kings,yes,yes,no,Serial numbered /199
+FP-8,Fresh Paint,Shaedon Sharpe,Portland Trail Blazers,yes,yes,no,Serial numbered /199
+FP-9,Fresh Paint,AJ Griffin,Atlanta Hawks,yes,yes,no,Serial numbered /199
+FP-10,Fresh Paint,Bennedict Mathurin,Indiana Pacers,yes,yes,no,Serial numbered /199
+FP-11,Fresh Paint,TyTy Washington Jr.,Houston Rockets,yes,yes,no,Serial numbered /199
+FP-12,Fresh Paint,Dyson Daniels,New Orleans Pelicans,yes,yes,no,Serial numbered /199
+FP-13,Fresh Paint,Jeremy Sochan,San Antonio Spurs,yes,yes,no,Serial numbered /199
+FP-14,Fresh Paint,Ousmane Dieng,Oklahoma City Thunder,yes,yes,no,Serial numbered /199
+FP-15,Fresh Paint,Ochai Agbaji,Utah Jazz,yes,yes,no,Serial numbered /199
+FP-16,Fresh Paint,Blake Wesley,San Antonio Spurs,yes,yes,no,Serial numbered /199
+FP-17,Fresh Paint,Mark Williams,Charlotte Hornets,yes,yes,no,Serial numbered /199
+FP-18,Fresh Paint,Tari Eason,Houston Rockets,yes,yes,no,Serial numbered /199
+FP-19,Fresh Paint,Jalen Williams,Oklahoma City Thunder,yes,yes,no,Serial numbered /199
+FP-20,Fresh Paint,Walker Kessler,Utah Jazz,yes,yes,no,Serial numbered /199
+FP-21,Fresh Paint,Nikola Jovic,Miami Heat,yes,yes,no,Serial numbered /199
+FP-23,Fresh Paint,Kennedy Chandler,Memphis Grizzlies,yes,yes,no,Serial numbered /199
+FP-24,Fresh Paint,Wendell Moore Jr.,Minnesota Timberwolves,yes,yes,no,Serial numbered /199
+FP-25,Fresh Paint,E.J. Liddell,New Orleans Pelicans,yes,yes,no,Serial numbered /199
+FP-26,Fresh Paint,Jake LaRavia,Memphis Grizzlies,yes,yes,no,Serial numbered /199
+FP-27,Fresh Paint,Malaki Branham,San Antonio Spurs,yes,yes,no,Serial numbered /199
+FP-28,Fresh Paint,MarJon Beauchamp,Milwaukee Bucks,yes,yes,no,Serial numbered /199
+FP-29,Fresh Paint,Christian Braun,Denver Nuggets,yes,yes,no,Serial numbered /199
+FP-30,Fresh Paint,David Roddy,Memphis Grizzlies,yes,yes,no,Serial numbered /199
+FP-31,Fresh Paint,Max Christie,Los Angeles Lakers,yes,yes,no,Serial numbered /199
+FP-32,Fresh Paint,Andrew Nembhard,Indiana Pacers,yes,yes,no,Serial numbered /199
+FP-33,Fresh Paint,Caleb Houstan,Orlando Magic,yes,yes,no,Serial numbered /199
+FP-34,Fresh Paint,Christian Koloko,Toronto Raptors,yes,yes,no,Serial numbered /199
+FP-35,Fresh Paint,Trevor Keels,New York Knicks,yes,yes,no,Serial numbered /199
+FP-36,Fresh Paint,Isaiah Mobley,Cleveland Cavaliers,yes,yes,no,Serial numbered /199
+FP-37,Fresh Paint,Moussa Diabate,Los Angeles Clippers,yes,yes,no,Serial numbered /199
+FP-38,Fresh Paint,Jabari Walker,Portland Trail Blazers,yes,yes,no,Serial numbered /199
+FP-39,Fresh Paint,Chet Holmgren,Oklahoma City Thunder,yes,yes,no,Serial numbered /75
+FP-40,Fresh Paint,Patrick Baldwin Jr.,Golden State Warriors,yes,yes,no,Serial numbered /8
+FP-41,Fresh Paint,Scotty Pippen Jr.,Los Angeles Lakers,yes,yes,no,Serial numbered /199
+FP-42,Fresh Paint,Collin Gillespie,Denver Nuggets,yes,yes,no,Serial numbered /199
+FP-43,Fresh Paint,Johnny Juzang,Utah Jazz,yes,yes,no,Serial numbered /199
+FP-44,Fresh Paint,Kenneth Lofton Jr.,Memphis Grizzlies,yes,yes,no,Serial numbered /199
+FP-45,Fresh Paint,Michael Foster Jr.,Philadelphia 76ers,yes,yes,no,Serial numbered /199
+HA-1,Heir Apparent,Chet Holmgren,Oklahoma City Thunder,yes,yes,no,Serial numbered /199
+HA-2,Heir Apparent,Nikola Jovic,Miami Heat,yes,yes,no,Serial numbered /199
+HA-4,Heir Apparent,Kennedy Chandler,Memphis Grizzlies,yes,yes,no,Serial numbered /199
+HA-5,Heir Apparent,Wendell Moore Jr.,Minnesota Timberwolves,yes,yes,no,Serial numbered /199
+HA-6,Heir Apparent,E.J. Liddell,New Orleans Pelicans,yes,yes,no,Serial numbered /199
+HA-7,Heir Apparent,Jake LaRavia,Memphis Grizzlies,yes,yes,no,Serial numbered /199
+HA-8,Heir Apparent,Malaki Branham,San Antonio Spurs,yes,yes,no,Serial numbered /199
+HA-9,Heir Apparent,MarJon Beauchamp,Milwaukee Bucks,yes,yes,no,Serial numbered /199
+HA-10,Heir Apparent,Christian Braun,Denver Nuggets,yes,yes,no,Serial numbered /199
+HA-11,Heir Apparent,TyTy Washington Jr.,Houston Rockets,yes,yes,no,Serial numbered /199
+HA-12,Heir Apparent,Dyson Daniels,New Orleans Pelicans,yes,yes,no,Serial numbered /199
+HA-13,Heir Apparent,Jeremy Sochan,San Antonio Spurs,yes,yes,no,Serial numbered /199
+HA-14,Heir Apparent,Ousmane Dieng,Oklahoma City Thunder,yes,yes,no,Serial numbered /199
+HA-15,Heir Apparent,Ochai Agbaji,Utah Jazz,yes,yes,no,Serial numbered /199
+HA-16,Heir Apparent,Blake Wesley,San Antonio Spurs,yes,yes,no,Serial numbered /199
+HA-17,Heir Apparent,Mark Williams,Charlotte Hornets,yes,yes,no,Serial numbered /199
+HA-18,Heir Apparent,Andrew Nembhard,Indiana Pacers,yes,yes,no,Serial numbered /199
+HA-19,Heir Apparent,Caleb Houstan,Orlando Magic,yes,yes,no,Serial numbered /199
+HA-20,Heir Apparent,Christian Koloko,Toronto Raptors,yes,yes,no,Serial numbered /199
+HA-21,Heir Apparent,Trevor Keels,New York Knicks,yes,yes,no,Serial numbered /199
+HA-22,Heir Apparent,Isaiah Mobley,Cleveland Cavaliers,yes,yes,no,Serial numbered /199
+HA-23,Heir Apparent,Moussa Diabate,Los Angeles Clippers,yes,yes,no,Serial numbered /199
+HA-24,Heir Apparent,Scotty Pippen Jr.,Los Angeles Lakers,yes,yes,no,Serial numbered /199
+HA-25,Heir Apparent,Paolo Banchero,Orlando Magic,yes,yes,no,Serial numbered /199
+HA-26,Heir Apparent,Jaden Hardy,Dallas Mavericks,yes,yes,no,Serial numbered /199
+HA-27,Heir Apparent,Jalen Duren,Detroit Pistons,yes,yes,no,Serial numbered /199
+HA-28,Heir Apparent,Johnny Davis,Washington Wizards,yes,yes,no,Serial numbered /199
+HA-29,Heir Apparent,Keegan Murray,Sacramento Kings,yes,yes,no,Serial numbered /199
+HA-30,Heir Apparent,Tari Eason,Houston Rockets,yes,yes,no,Serial numbered /199
+HA-31,Heir Apparent,Jalen Williams,Oklahoma City Thunder,yes,yes,no,Serial numbered /199
+HA-32,Heir Apparent,Walker Kessler,Utah Jazz,yes,yes,no,Serial numbered /199
+HA-33,Heir Apparent,David Roddy,Memphis Grizzlies,yes,yes,no,Serial numbered /199
+HA-34,Heir Apparent,Max Christie,Los Angeles Lakers,yes,yes,no,Serial numbered /199
+HA-35,Heir Apparent,Patrick Baldwin Jr.,Golden State Warriors,yes,yes,no,Serial numbered /8
+HA-36,Heir Apparent,Jabari Smith Jr.,Houston Rockets,yes,yes,no,Serial numbered /199
+HA-37,Heir Apparent,Jaden Ivey,Detroit Pistons,yes,yes,no,Serial numbered /199
+HA-38,Heir Apparent,Shaedon Sharpe,Portland Trail Blazers,yes,yes,no,Serial numbered /199
+HA-39,Heir Apparent,AJ Griffin,Atlanta Hawks,yes,yes,no,Serial numbered /199
+HA-40,Heir Apparent,Bennedict Mathurin,Indiana Pacers,yes,yes,no,Serial numbered /199
+HA-41,Heir Apparent,Ron Harper Jr.,Toronto Raptors,yes,yes,no,Serial numbered /199
+HA-42,Heir Apparent,Alondes Williams,Brooklyn Nets,yes,yes,no,Serial numbered /199
+HA-43,Heir Apparent,Jabari Walker,Portland Trail Blazers,yes,yes,no,Serial numbered /199
+HA-44,Heir Apparent,Peyton Watson,Denver Nuggets,yes,yes,no,Serial numbered /199
+HA-45,Heir Apparent,Jaylin Williams,Oklahoma City Thunder,yes,yes,no,Serial numbered /199
+II-1,Impressionist Ink,Antawn Jamison,Golden State Warriors,no,yes,no,Serial numbered /75
+II-2,Impressionist Ink,Avery Johnson,San Antonio Spurs,no,yes,no,Serial numbered /75
+II-3,Impressionist Ink,B.J. Armstrong,Chicago Bulls,no,yes,no,Serial numbered /75
+II-4,Impressionist Ink,Brook Lopez,Milwaukee Bucks,no,yes,no,Serial numbered /75
+II-5,Impressionist Ink,Cameron Payne,Phoenix Suns,no,yes,no,Serial numbered /75
+II-6,Impressionist Ink,Carlos Boozer,Utah Jazz,no,yes,no,Serial numbered /75
+II-7,Impressionist Ink,Zach Randolph,Memphis Grizzlies,no,yes,no,Serial numbered /75
+II-8,Impressionist Ink,De'Aaron Fox,Sacramento Kings,no,yes,no,Serial numbered /75
+II-9,Impressionist Ink,Dejounte Murray,Atlanta Hawks,no,yes,no,Serial numbered /75
+II-10,Impressionist Ink,Desmond Bane,Memphis Grizzlies,no,yes,no,Serial numbered /75
+II-11,Impressionist Ink,Jalen Brunson,New York Knicks,no,yes,no,Serial numbered /75
+II-12,Impressionist Ink,Jason Terry,Dallas Mavericks,no,yes,no,Serial numbered /75
+II-13,Impressionist Ink,Jeff Green,Denver Nuggets,no,yes,no,Serial numbered /75
+II-14,Impressionist Ink,Jordan Clarkson,Utah Jazz,no,yes,no,Serial numbered /75
+II-15,Impressionist Ink,Keldon Johnson,San Antonio Spurs,no,yes,no,Serial numbered /1
+II-16,Impressionist Ink,Matt Barnes,Los Angeles Clippers,no,yes,no,Serial numbered /75
+II-17,Impressionist Ink,Michael Porter Jr.,Denver Nuggets,no,yes,no,Serial numbered /35
+II-18,Impressionist Ink,Onyeka Okongwu,Atlanta Hawks,no,yes,no,Serial numbered /75
+II-19,Impressionist Ink,Rick Fox,Los Angeles Lakers,no,yes,no,Serial numbered /75
+II-20,Impressionist Ink,Sam Cassell,Milwaukee Bucks,no,yes,no,Serial numbered /75
+II-21,Impressionist Ink,Shawn Kemp,Seattle SuperSonics,no,yes,no,Serial numbered /75
+II-22,Impressionist Ink,Jonathan Kuminga,Golden State Warriors,no,yes,no,Serial numbered /75
+II-23,Impressionist Ink,Isaiah Jackson,Indiana Pacers,no,yes,no,Serial numbered /35
+II-24,Impressionist Ink,Alperen Sengun,Houston Rockets,no,yes,no,Serial numbered /75
+II-25,Impressionist Ink,Cameron Thomas,Brooklyn Nets,no,yes,no,Serial numbered /75
+II-26,Impressionist Ink,Franz Wagner,Orlando Magic,no,yes,no,Serial numbered /75
+II-27,Impressionist Ink,Scottie Barnes,Toronto Raptors,no,yes,no,Serial numbered /75
+II-28,Impressionist Ink,Trey Murphy III,New Orleans Pelicans,no,yes,no,Serial numbered /75
+II-30,Impressionist Ink,Rudy Gobert,Minnesota Timberwolves,no,yes,no,Serial numbered /25
+LPS-1,Legacy Portrait Signatures,Jayson Tatum,Boston Celtics,no,yes,no,Serial numbered /99
+LPS-2,Legacy Portrait Signatures,Ray Allen,Seattle SuperSonics,no,yes,no,Serial numbered /99
+LPS-3,Legacy Portrait Signatures,Paul Pierce,Boston Celtics,no,yes,no,Serial numbered /99
+LPS-5,Legacy Portrait Signatures,Anfernee Hardaway,Orlando Magic,no,yes,no,Serial numbered /99
+LPS-6,Legacy Portrait Signatures,Dwyane Wade,Miami Heat,no,yes,no,Serial numbered /99
+LPS-7,Legacy Portrait Signatures,Manu Ginobili,San Antonio Spurs,no,yes,no,Serial numbered /99
+LPS-8,Legacy Portrait Signatures,Anthony Edwards,Minnesota Timberwolves,no,yes,no,Serial numbered /99
+LPS-9,Legacy Portrait Signatures,Ja Morant,Memphis Grizzlies,no,yes,no,Serial numbered /99
+LPS-10,Legacy Portrait Signatures,Luka Doncic,Dallas Mavericks,no,yes,no,Serial numbered /99
+MS-1,Masterstrokes,Al Horford,Boston Celtics,no,yes,no,Serial numbered /75
+MS-2,Masterstrokes,Aleksej Pokusevski,Oklahoma City Thunder,no,yes,no,Serial numbered /75
+MS-3,Masterstrokes,Amar'e Stoudemire,Phoenix Suns,no,yes,no,Serial numbered /75
+MS-4,Masterstrokes,Anfernee Simons,Portland Trail Blazers,no,yes,no,Serial numbered /75
+MS-5,Masterstrokes,Avery Johnson,San Antonio Spurs,no,yes,no,Serial numbered /75
+MS-6,Masterstrokes,B.J. Armstrong,Chicago Bulls,no,yes,no,Serial numbered /75
+MS-7,Masterstrokes,Brook Lopez,Milwaukee Bucks,no,yes,no,Serial numbered /75
+MS-8,Masterstrokes,Cameron Payne,Phoenix Suns,no,yes,no,Serial numbered /75
+MS-9,Masterstrokes,Charlie Ward,New York Knicks,no,yes,no,Serial numbered /75
+MS-10,Masterstrokes,Collin Sexton,Utah Jazz,no,yes,no,Serial numbered /75
+MS-11,Masterstrokes,Derrick White,Boston Celtics,no,yes,no,Serial numbered /75
+MS-12,Masterstrokes,Elton Brand,Philadelphia 76ers,no,yes,no,Serial numbered /75
+MS-13,Masterstrokes,Harold Miner,Miami Heat,no,yes,no,Serial numbered /75
+MS-14,Masterstrokes,Jason Williams,Sacramento Kings,no,yes,no,Serial numbered /75
+MS-15,Masterstrokes,Jerry Stackhouse,Philadelphia 76ers,no,yes,no,Serial numbered /75
+MS-16,Masterstrokes,John Lucas,Houston Rockets,no,yes,no,Serial numbered /75
+MS-17,Masterstrokes,Karl-Anthony Towns,Minnesota Timberwolves,no,yes,no,Serial numbered /75
+MS-18,Masterstrokes,Kevin Willis,Atlanta Hawks,no,yes,no,Serial numbered /75
+MS-19,Masterstrokes,Khris Middleton,Milwaukee Bucks,no,yes,no,Serial numbered /25
+MS-20,Masterstrokes,Latrell Sprewell,New York Knicks,no,yes,no,Serial numbered /75
+MS-21,Masterstrokes,Luguentz Dort,Oklahoma City Thunder,no,yes,no,Serial numbered /75
+MS-22,Masterstrokes,Luke Kennard,Los Angeles Clippers,no,yes,no,Serial numbered /75
+MS-23,Masterstrokes,Mitch Richmond,Sacramento Kings,no,yes,no,Serial numbered /75
+MS-24,Masterstrokes,Moses Brown,Los Angeles Clippers,no,yes,no,Serial numbered /75
+MS-25,Masterstrokes,Myles Turner,Indiana Pacers,no,yes,no,Serial numbered /75
+MS-26,Masterstrokes,Nickeil Alexander-Walker,Utah Jazz,no,yes,no,Serial numbered /75
+MS-27,Masterstrokes,Pat Connaughton,Milwaukee Bucks,no,yes,no,Serial numbered /75
+MS-28,Masterstrokes,Rick Fox,Los Angeles Lakers,no,yes,no,Serial numbered /75
+MS-29,Masterstrokes,Robert Williams III,Boston Celtics,no,yes,no,Serial numbered /75
+MS-30,Masterstrokes,Robin Lopez,Cleveland Cavaliers,no,yes,no,Serial numbered /75
+MS-31,Masterstrokes,Sam Cassell,Milwaukee Bucks,no,yes,no,Serial numbered /75
+MS-32,Masterstrokes,Wendell Carter Jr.,Orlando Magic,no,yes,no,Serial numbered /75
+MS-33,Masterstrokes,Davion Mitchell,Sacramento Kings,no,yes,no,Serial numbered /75
+MS-34,Masterstrokes,Corey Kispert,Washington Wizards,no,yes,no,Serial numbered /75
+MS-35,Masterstrokes,Ziaire Williams,Memphis Grizzlies,no,yes,no,Serial numbered /75
+MS-36,Masterstrokes,Keon Johnson,Los Angeles Clippers,no,yes,no,Serial numbered /75
+MS-37,Masterstrokes,Jalen Johnson,Atlanta Hawks,no,yes,no,Serial numbered /75
+MS-39,Masterstrokes,Josh Christopher,Houston Rockets,no,yes,no,Serial numbered /75
+MS-40,Masterstrokes,Evan Mobley,Cleveland Cavaliers,no,yes,no,Serial numbered /75
+AN-1,Art Nouveau,Ochai Agbaji,Utah Jazz,yes,no,yes,
+AN-2,Art Nouveau,Ousmane Dieng,Oklahoma City Thunder,yes,no,yes,
+AN-3,Art Nouveau,Jalen Williams,Oklahoma City Thunder,yes,no,yes,
+AN-4,Art Nouveau,Johnny Davis,Washington Wizards,yes,no,yes,
+AN-5,Art Nouveau,Jeremy Sochan,San Antonio Spurs,yes,no,yes,
+AN-6,Art Nouveau,Jabari Smith Jr.,Houston Rockets,yes,no,yes,
+AN-7,Art Nouveau,Chet Holmgren,Oklahoma City Thunder,yes,no,yes,
+AN-8,Art Nouveau,Keegan Murray,Sacramento Kings,yes,no,yes,
+AN-9,Art Nouveau,Dyson Daniels,New Orleans Pelicans,yes,no,yes,
+AN-10,Art Nouveau,Paolo Banchero,Orlando Magic,yes,no,yes,
+AN-11,Art Nouveau,Shaedon Sharpe,Portland Trail Blazers,yes,no,yes,
+AN-12,Art Nouveau,Jaden Ivey,Detroit Pistons,yes,no,yes,
+AN-13,Art Nouveau,Jalen Duren,Detroit Pistons,yes,no,yes,
+AN-14,Art Nouveau,Bennedict Mathurin,Indiana Pacers,yes,no,yes,
+AN-15,Art Nouveau,AJ Griffin,Atlanta Hawks,yes,no,yes,
+AN-16,Art Nouveau,Bradley Beal,Washington Wizards,no,no,yes,
+AN-17,Art Nouveau,Brandon Ingram,New Orleans Pelicans,no,no,yes,
+AN-18,Art Nouveau,Darius Garland,Cleveland Cavaliers,no,no,yes,
+AN-19,Art Nouveau,Fred VanVleet,Toronto Raptors,no,no,yes,
+AN-20,Art Nouveau,Jaylen Brown,Boston Celtics,no,no,yes,
+AN-21,Art Nouveau,Jimmy Butler,Miami Heat,no,no,yes,
+AN-22,Art Nouveau,Chris Paul,Phoenix Suns,no,no,yes,
+AN-23,Art Nouveau,Jrue Holiday,Milwaukee Bucks,no,no,yes,
+AN-24,Art Nouveau,Julius Randle,New York Knicks,no,no,yes,
+AN-25,Art Nouveau,Khris Middleton,Milwaukee Bucks,no,no,yes,
+AN-26,Art Nouveau,Kyrie Irving,Brooklyn Nets,no,no,yes,
+AN-27,Art Nouveau,Pascal Siakam,Toronto Raptors,no,no,yes,
+AN-28,Art Nouveau,Paul George,Los Angeles Clippers,no,no,yes,
+AN-29,Art Nouveau,RJ Barrett,New York Knicks,no,no,yes,
+AN-30,Art Nouveau,Tobias Harris,Philadelphia 76ers,no,no,yes,
+AN-31,Art Nouveau,Klay Thompson,Golden State Warriors,no,no,yes,
+AN-32,Art Nouveau,Karl-Anthony Towns,Minnesota Timberwolves,no,no,yes,
+AN-33,Art Nouveau,John Collins,Atlanta Hawks,no,no,yes,
+AN-34,Art Nouveau,Joel Embiid,Philadelphia 76ers,no,no,yes,
+AN-35,Art Nouveau,James Wiseman,Golden State Warriors,no,no,yes,
+AN-36,Art Nouveau,Michael Porter Jr.,Denver Nuggets,no,no,yes,
+AN-37,Art Nouveau,Deandre Ayton,Phoenix Suns,no,no,yes,
+AN-38,Art Nouveau,De'Aaron Fox,Sacramento Kings,no,no,yes,
+AN-39,Art Nouveau,Bam Adebayo,Miami Heat,no,no,yes,
+AN-40,Art Nouveau,Al Horford,Boston Celtics,no,no,yes,
+AE-1,Artistic Endeavors,Zion Williamson,New Orleans Pelicans,no,no,yes,
+AE-2,Artistic Endeavors,Nikola Jokic,Denver Nuggets,no,no,yes,
+AE-3,Artistic Endeavors,Luka Doncic,Dallas Mavericks,no,no,yes,
+AE-4,Artistic Endeavors,LeBron James,Los Angeles Lakers,no,no,yes,
+AE-5,Artistic Endeavors,LaMelo Ball,Charlotte Hornets,no,no,yes,
+AE-6,Artistic Endeavors,Kevin Durant,Brooklyn Nets,no,no,yes,
+AE-7,Artistic Endeavors,Jayson Tatum,Boston Celtics,no,no,yes,
+AE-8,Artistic Endeavors,Devin Booker,Phoenix Suns,no,no,yes,
+AE-9,Artistic Endeavors,Damian Lillard,Portland Trail Blazers,no,no,yes,
+AE-10,Artistic Endeavors,Cade Cunningham,Detroit Pistons,no,no,yes,
+AE-11,Artistic Endeavors,Anthony Edwards,Minnesota Timberwolves,no,no,yes,
+AE-12,Artistic Endeavors,Giannis Antetokounmpo,Milwaukee Bucks,no,no,yes,
+AE-13,Artistic Endeavors,Ja Morant,Memphis Grizzlies,no,no,yes,
+AE-14,Artistic Endeavors,Jalen Green,Houston Rockets,no,no,yes,
+AE-15,Artistic Endeavors,Stephen Curry,Golden State Warriors,no,no,yes,
+AE-16,Artistic Endeavors,Paolo Banchero,Orlando Magic,yes,no,yes,
+AE-17,Artistic Endeavors,Chet Holmgren,Oklahoma City Thunder,yes,no,yes,
+AE-18,Artistic Endeavors,Jabari Smith Jr.,Houston Rockets,yes,no,yes,
+AE-19,Artistic Endeavors,Keegan Murray,Sacramento Kings,yes,no,yes,
+AE-20,Artistic Endeavors,Jaden Ivey,Detroit Pistons,yes,no,yes,
+REM-1,Rookie Expression Memorabilia,Jake LaRavia,Memphis Grizzlies,yes,no,yes,
+REM-2,Rookie Expression Memorabilia,Bennedict Mathurin,Indiana Pacers,yes,no,yes,
+REM-3,Rookie Expression Memorabilia,Dalen Terry,Chicago Bulls,yes,no,yes,
+REM-4,Rookie Expression Memorabilia,TyTy Washington Jr.,Houston Rockets,yes,no,yes,
+REM-5,Rookie Expression Memorabilia,Jaden Ivey,Detroit Pistons,yes,no,yes,
+REM-6,Rookie Expression Memorabilia,Kennedy Chandler,Memphis Grizzlies,yes,no,yes,
+REM-7,Rookie Expression Memorabilia,Johnny Davis,Washington Wizards,yes,no,yes,
+REM-8,Rookie Expression Memorabilia,MarJon Beauchamp,Milwaukee Bucks,yes,no,yes,
+REM-9,Rookie Expression Memorabilia,Christian Braun,Denver Nuggets,yes,no,yes,
+REM-10,Rookie Expression Memorabilia,Peyton Watson,Denver Nuggets,yes,no,yes,
+REM-11,Rookie Expression Memorabilia,Ousmane Dieng,Oklahoma City Thunder,yes,no,yes,
+REM-12,Rookie Expression Memorabilia,Tari Eason,Houston Rockets,yes,no,yes,
+REM-13,Rookie Expression Memorabilia,Christian Koloko,Toronto Raptors,yes,no,yes,
+REM-14,Rookie Expression Memorabilia,Jabari Smith Jr.,Houston Rockets,yes,no,yes,
+REM-15,Rookie Expression Memorabilia,Jaden Hardy,Dallas Mavericks,yes,no,yes,
+REM-16,Rookie Expression Memorabilia,Max Christie,Los Angeles Lakers,yes,no,yes,
+REM-17,Rookie Expression Memorabilia,Wendell Moore Jr.,Minnesota Timberwolves,yes,no,yes,
+REM-18,Rookie Expression Memorabilia,Trevor Keels,New York Knicks,yes,no,yes,
+REM-19,Rookie Expression Memorabilia,Blake Wesley,San Antonio Spurs,yes,no,yes,
+REM-20,Rookie Expression Memorabilia,E.J. Liddell,New Orleans Pelicans,yes,no,yes,
+REM-21,Rookie Expression Memorabilia,Isaiah Mobley,Cleveland Cavaliers,yes,no,yes,
+REM-22,Rookie Expression Memorabilia,Chet Holmgren,Oklahoma City Thunder,yes,no,yes,
+REM-23,Rookie Expression Memorabilia,Jalen Duren,Detroit Pistons,yes,no,yes,
+REM-24,Rookie Expression Memorabilia,David Roddy,Memphis Grizzlies,yes,no,yes,
+REM-25,Rookie Expression Memorabilia,Dyson Daniels,New Orleans Pelicans,yes,no,yes,
+REM-26,Rookie Expression Memorabilia,Moussa Diabate,Los Angeles Clippers,yes,no,yes,
+REM-27,Rookie Expression Memorabilia,Patrick Baldwin Jr.,Golden State Warriors,yes,no,yes,
+REM-28,Rookie Expression Memorabilia,Mark Williams,Charlotte Hornets,yes,no,yes,
+REM-29,Rookie Expression Memorabilia,Shaedon Sharpe,Portland Trail Blazers,yes,no,yes,
+REM-30,Rookie Expression Memorabilia,Ochai Agbaji,Utah Jazz,yes,no,yes,
+REM-31,Rookie Expression Memorabilia,Keegan Murray,Sacramento Kings,yes,no,yes,
+REM-32,Rookie Expression Memorabilia,Malaki Branham,San Antonio Spurs,yes,no,yes,
+REM-33,Rookie Expression Memorabilia,Jeremy Sochan,San Antonio Spurs,yes,no,yes,
+REM-34,Rookie Expression Memorabilia,AJ Griffin,Atlanta Hawks,yes,no,yes,
+REM-35,Rookie Expression Memorabilia,Andrew Nembhard,Indiana Pacers,yes,no,yes,
+REM-36,Rookie Expression Memorabilia,Jalen Williams,Oklahoma City Thunder,yes,no,yes,
+REM-37,Rookie Expression Memorabilia,Caleb Houstan,Orlando Magic,yes,no,yes,
+REM-38,Rookie Expression Memorabilia,Walker Kessler,Utah Jazz,yes,no,yes,
+REM-39,Rookie Expression Memorabilia,Nikola Jovic,Miami Heat,yes,no,yes,
+REM-40,Rookie Expression Memorabilia,Paolo Banchero,Orlando Magic,yes,no,yes,
+ACR-1,Acetate Rookies,Dyson Daniels,New Orleans Pelicans,yes,no,no,
+ACR-2,Acetate Rookies,Jeremy Sochan,San Antonio Spurs,yes,no,no,
+ACR-3,Acetate Rookies,AJ Griffin,Atlanta Hawks,yes,no,no,
+ACR-4,Acetate Rookies,MarJon Beauchamp,Milwaukee Bucks,yes,no,no,
+ACR-5,Acetate Rookies,Patrick Baldwin Jr.,Golden State Warriors,yes,no,no,
+ACR-6,Acetate Rookies,Ochai Agbaji,Utah Jazz,yes,no,no,
+ACR-7,Acetate Rookies,Blake Wesley,San Antonio Spurs,yes,no,no,
+ACR-8,Acetate Rookies,Wendell Moore Jr.,Minnesota Timberwolves,yes,no,no,
+ACR-9,Acetate Rookies,Paolo Banchero,Orlando Magic,yes,no,no,
+ACR-10,Acetate Rookies,Dalen Terry,Chicago Bulls,yes,no,no,
+ACR-11,Acetate Rookies,Bennedict Mathurin,Indiana Pacers,yes,no,no,
+ACR-12,Acetate Rookies,Mark Williams,Charlotte Hornets,yes,no,no,
+ACR-13,Acetate Rookies,Jalen Duren,Detroit Pistons,yes,no,no,
+ACR-14,Acetate Rookies,Jalen Williams,Oklahoma City Thunder,yes,no,no,
+ACR-15,Acetate Rookies,Jabari Smith Jr.,Houston Rockets,yes,no,no,
+ACR-16,Acetate Rookies,Malaki Branham,San Antonio Spurs,yes,no,no,
+ACR-17,Acetate Rookies,Jake LaRavia,Memphis Grizzlies,yes,no,no,
+ACR-18,Acetate Rookies,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,
+ACR-19,Acetate Rookies,Chet Holmgren,Oklahoma City Thunder,yes,no,no,
+ACR-20,Acetate Rookies,Jaden Ivey,Detroit Pistons,yes,no,no,
+ACR-21,Acetate Rookies,Nikola Jovic,Miami Heat,yes,no,no,
+ACR-22,Acetate Rookies,Tari Eason,Houston Rockets,yes,no,no,
+ACR-23,Acetate Rookies,Keegan Murray,Sacramento Kings,yes,no,no,
+ACR-24,Acetate Rookies,Johnny Davis,Washington Wizards,yes,no,no,
+ACR-25,Acetate Rookies,Ousmane Dieng,Oklahoma City Thunder,yes,no,no,
+AIM-1,Artistry in Motion,Kevin Durant,Brooklyn Nets,no,no,no,
+AIM-2,Artistry in Motion,Jalen Green,Houston Rockets,no,no,no,
+AIM-3,Artistry in Motion,LaMelo Ball,Charlotte Hornets,no,no,no,
+AIM-4,Artistry in Motion,Tracy McGrady,Toronto Raptors,no,no,no,
+AIM-5,Artistry in Motion,Magic Johnson,Los Angeles Lakers,no,no,no,
+AIM-6,Artistry in Motion,James Harden,Philadelphia 76ers,no,no,no,
+AIM-7,Artistry in Motion,Kawhi Leonard,Los Angeles Clippers,no,no,no,
+AIM-8,Artistry in Motion,Trae Young,Atlanta Hawks,no,no,no,
+AIM-9,Artistry in Motion,Anfernee Hardaway,Orlando Magic,no,no,no,
+AIM-10,Artistry in Motion,Paul Pierce,Boston Celtics,no,no,no,
+AIM-11,Artistry in Motion,Clyde Drexler,Portland Trail Blazers,no,no,no,
+AIM-12,Artistry in Motion,Donovan Mitchell,Cleveland Cavaliers,no,no,no,
+AIM-13,Artistry in Motion,Jayson Tatum,Boston Celtics,no,no,no,
+AIM-14,Artistry in Motion,Isiah Thomas,Detroit Pistons,no,no,no,
+AIM-15,Artistry in Motion,Cade Cunningham,Detroit Pistons,no,no,no,
+AIM-16,Artistry in Motion,Hakeem Olajuwon,Houston Rockets,no,no,no,
+AIM-17,Artistry in Motion,Devin Booker,Phoenix Suns,no,no,no,
+AIM-18,Artistry in Motion,Dominique Wilkins,Atlanta Hawks,no,no,no,
+AIM-19,Artistry in Motion,Bradley Beal,Washington Wizards,no,no,no,
+AIM-20,Artistry in Motion,Giannis Antetokounmpo,Milwaukee Bucks,no,no,no,
+AIM-21,Artistry in Motion,Dwyane Wade,Miami Heat,no,no,no,
+AIM-22,Artistry in Motion,Ja Morant,Memphis Grizzlies,no,no,no,
+AIM-23,Artistry in Motion,Damian Lillard,Portland Trail Blazers,no,no,no,
+AIM-24,Artistry in Motion,Anthony Edwards,Minnesota Timberwolves,no,no,no,
+AIM-25,Artistry in Motion,Vince Carter,Toronto Raptors,no,no,no,
+AIM-26,Artistry in Motion,Luka Doncic,Dallas Mavericks,no,no,no,
+AIM-27,Artistry in Motion,Zion Williamson,New Orleans Pelicans,no,no,no,
+AIM-28,Artistry in Motion,Scottie Barnes,Toronto Raptors,no,no,no,
+AIM-29,Artistry in Motion,LeBron James,Los Angeles Lakers,no,no,no,
+AIM-30,Artistry in Motion,Stephen Curry,Golden State Warriors,no,no,no,
+AUR-1,Aurora,Luka Doncic,Dallas Mavericks,no,no,no,
+AUR-2,Aurora,Scottie Barnes,Toronto Raptors,no,no,no,
+AUR-3,Aurora,Giannis Antetokounmpo,Milwaukee Bucks,no,no,no,
+AUR-4,Aurora,Ja Morant,Memphis Grizzlies,no,no,no,
+AUR-5,Aurora,LaMelo Ball,Charlotte Hornets,no,no,no,
+AUR-6,Aurora,LeBron James,Los Angeles Lakers,no,no,no,
+AUR-7,Aurora,Cade Cunningham,Detroit Pistons,no,no,no,
+AUR-8,Aurora,Jayson Tatum,Boston Celtics,no,no,no,
+AUR-9,Aurora,Anthony Edwards,Minnesota Timberwolves,no,no,no,
+AUR-10,Aurora,Stephen Curry,Golden State Warriors,no,no,no,
+AUR-11,Aurora,Zion Williamson,New Orleans Pelicans,no,no,no,
+AUR-12,Aurora,Bennedict Mathurin,Indiana Pacers,yes,no,no,
+AUR-13,Aurora,Jaden Ivey,Detroit Pistons,yes,no,no,
+AUR-14,Aurora,Keegan Murray,Sacramento Kings,yes,no,no,
+AUR-15,Aurora,Paolo Banchero,Orlando Magic,yes,no,no,
+AUR-16,Aurora,Jabari Smith Jr.,Houston Rockets,yes,no,no,
+AUR-17,Aurora,Chet Holmgren,Oklahoma City Thunder,yes,no,no,
+BLS-1,Blank Slate,Anthony Edwards,Minnesota Timberwolves,no,no,no,
+BLS-2,Blank Slate,Ja Morant,Memphis Grizzlies,no,no,no,
+BLS-3,Blank Slate,Stephen Curry,Golden State Warriors,no,no,no,
+BLS-4,Blank Slate,Jayson Tatum,Boston Celtics,no,no,no,
+BLS-5,Blank Slate,Luka Doncic,Dallas Mavericks,no,no,no,
+BLS-6,Blank Slate,Cade Cunningham,Detroit Pistons,no,no,no,
+BLS-7,Blank Slate,LaMelo Ball,Charlotte Hornets,no,no,no,
+BLS-8,Blank Slate,Kevin Durant,Brooklyn Nets,no,no,no,
+BLS-9,Blank Slate,Giannis Antetokounmpo,Milwaukee Bucks,no,no,no,
+BLS-10,Blank Slate,Trae Young,Atlanta Hawks,no,no,no,
+BLS-11,Blank Slate,Scottie Barnes,Toronto Raptors,no,no,no,
+BLS-12,Blank Slate,Kawhi Leonard,Los Angeles Clippers,no,no,no,
+BLS-13,Blank Slate,LeBron James,Los Angeles Lakers,no,no,no,
+BLS-14,Blank Slate,Nikola Jokic,Denver Nuggets,no,no,no,
+BLS-15,Blank Slate,Zion Williamson,New Orleans Pelicans,no,no,no,
+BLS-16,Blank Slate,Bennedict Mathurin,Indiana Pacers,yes,no,no,
+BLS-17,Blank Slate,Dyson Daniels,New Orleans Pelicans,yes,no,no,
+BLS-18,Blank Slate,Chet Holmgren,Oklahoma City Thunder,yes,no,no,
+BLS-19,Blank Slate,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,
+BLS-20,Blank Slate,Jaden Ivey,Detroit Pistons,yes,no,no,
+BLS-21,Blank Slate,Jabari Smith Jr.,Houston Rockets,yes,no,no,
+BLS-22,Blank Slate,Johnny Davis,Washington Wizards,yes,no,no,
+BLS-23,Blank Slate,Keegan Murray,Sacramento Kings,yes,no,no,
+BLS-24,Blank Slate,Jeremy Sochan,San Antonio Spurs,yes,no,no,
+BLS-25,Blank Slate,Paolo Banchero,Orlando Magic,yes,no,no,
+BLS-26,Blank Slate,Charles Barkley,Phoenix Suns,no,no,no,
+BLS-27,Blank Slate,Shaquille O'Neal,Miami Heat,no,no,no,
+BLS-28,Blank Slate,Steve Nash,Phoenix Suns,no,no,no,
+BLS-29,Blank Slate,Anfernee Hardaway,Orlando Magic,no,no,no,
+BLS-30,Blank Slate,Tracy McGrady,Toronto Raptors,no,no,no,
+DE-1,Double Exposure,Jalen Green,Houston Rockets,no,no,no,
+DE-2,Double Exposure,Giannis Antetokounmpo,Milwaukee Bucks,no,no,no,
+DE-3,Double Exposure,Stephen Curry,Golden State Warriors,no,no,no,
+DE-4,Double Exposure,Devin Booker,Phoenix Suns,no,no,no,
+DE-5,Double Exposure,Shaquille O'Neal,Los Angeles Lakers,no,no,no,
+DE-6,Double Exposure,Chet Holmgren,Oklahoma City Thunder,yes,no,no,
+DE-7,Double Exposure,Paolo Banchero,Orlando Magic,yes,no,no,
+DE-8,Double Exposure,James Harden,Philadelphia 76ers,no,no,no,
+DE-9,Double Exposure,Jayson Tatum,Boston Celtics,no,no,no,
+DE-10,Double Exposure,Donovan Mitchell,Cleveland Cavaliers,no,no,no,
+DE-11,Double Exposure,Kawhi Leonard,Los Angeles Clippers,no,no,no,
+DE-12,Double Exposure,Zion Williamson,New Orleans Pelicans,no,no,no,
+DE-13,Double Exposure,Trae Young,Atlanta Hawks,no,no,no,
+DE-14,Double Exposure,Ja Morant,Memphis Grizzlies,no,no,no,
+DE-15,Double Exposure,Cade Cunningham,Detroit Pistons,no,no,no,
+DE-16,Double Exposure,Damian Lillard,Portland Trail Blazers,no,no,no,
+DE-17,Double Exposure,Luka Doncic,Dallas Mavericks,no,no,no,
+DE-18,Double Exposure,Keegan Murray,Sacramento Kings,yes,no,no,
+DE-19,Double Exposure,LaMelo Ball,Charlotte Hornets,no,no,no,
+DE-20,Double Exposure,Allen Iverson,Philadelphia 76ers,no,no,no,
+DE-21,Double Exposure,Scottie Barnes,Toronto Raptors,no,no,no,
+DE-22,Double Exposure,Bradley Beal,Washington Wizards,no,no,no,
+DE-23,Double Exposure,Kevin Durant,Brooklyn Nets,no,no,no,
+DE-24,Double Exposure,Jaden Ivey,Detroit Pistons,yes,no,no,
+DE-25,Double Exposure,LeBron James,Los Angeles Lakers,no,no,no,
+DE-26,Double Exposure,Jabari Smith Jr.,Houston Rockets,yes,no,no,
+DE-27,Double Exposure,Magic Johnson,Los Angeles Lakers,no,no,no,
+DE-28,Double Exposure,Dirk Nowitzki,Dallas Mavericks,no,no,no,
+DE-29,Double Exposure,Larry Bird,Boston Celtics,no,no,no,
+DE-30,Double Exposure,Anthony Edwards,Minnesota Timberwolves,no,no,no,
+DTI-1,Dressed to Impress,Jayson Tatum,Boston Celtics,no,no,no,
+DTI-2,Dressed to Impress,James Harden,Philadelphia 76ers,no,no,no,
+DTI-3,Dressed to Impress,Nikola Jokic,Denver Nuggets,no,no,no,
+DTI-4,Dressed to Impress,Chris Paul,Phoenix Suns,no,no,no,
+DTI-5,Dressed to Impress,Dejounte Murray,San Antonio Spurs,no,no,no,
+DTI-6,Dressed to Impress,LaMelo Ball,Charlotte Hornets,no,no,no,
+DTI-7,Dressed to Impress,Russell Westbrook,Oklahoma City Thunder,no,no,no,
+DTI-8,Dressed to Impress,Devin Booker,Phoenix Suns,no,no,no,
+DTI-9,Dressed to Impress,Paolo Banchero,Orlando Magic,yes,no,no,
+DTI-10,Dressed to Impress,Chet Holmgren,Oklahoma City Thunder,yes,no,no,
+FS-1,First Steps,Paolo Banchero,Orlando Magic,yes,no,no,
+FS-2,First Steps,Chet Holmgren,Oklahoma City Thunder,yes,no,no,
+FS-3,First Steps,Jabari Smith Jr.,Houston Rockets,yes,no,no,
+FS-4,First Steps,Keegan Murray,Sacramento Kings,yes,no,no,
+FS-5,First Steps,Jaden Ivey,Detroit Pistons,yes,no,no,
+FS-6,First Steps,Bennedict Mathurin,Indiana Pacers,yes,no,no,
+FS-7,First Steps,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,
+FS-8,First Steps,Dyson Daniels,New Orleans Pelicans,yes,no,no,
+FS-9,First Steps,Tari Eason,Houston Rockets,yes,no,no,
+FS-10,First Steps,Jalen Duren,Detroit Pistons,yes,no,no,
+MAE-1,Maestros,Luka Doncic,Dallas Mavericks,no,no,no,
+MAE-2,Maestros,Bradley Beal,Washington Wizards,no,no,no,
+MAE-3,Maestros,Josh Giddey,Oklahoma City Thunder,no,no,no,
+MAE-4,Maestros,Paolo Banchero,Orlando Magic,yes,no,no,
+MAE-5,Maestros,Keegan Murray,Sacramento Kings,yes,no,no,
+MAE-6,Maestros,Damian Lillard,Portland Trail Blazers,no,no,no,
+MAE-7,Maestros,Giannis Antetokounmpo,Milwaukee Bucks,no,no,no,
+MAE-8,Maestros,Kevin Durant,Brooklyn Nets,no,no,no,
+MAE-9,Maestros,James Harden,Philadelphia 76ers,no,no,no,
+MAE-10,Maestros,Jaden Ivey,Detroit Pistons,yes,no,no,
+MAE-11,Maestros,Donovan Mitchell,Cleveland Cavaliers,no,no,no,
+MAE-12,Maestros,Collin Sexton,Utah Jazz,no,no,no,
+MAE-13,Maestros,Nikola Jokic,Denver Nuggets,no,no,no,
+MAE-14,Maestros,DeMar DeRozan,Chicago Bulls,no,no,no,
+MAE-15,Maestros,Jimmy Butler,Miami Heat,no,no,no,
+MAE-16,Maestros,LeBron James,Los Angeles Lakers,no,no,no,
+MAE-17,Maestros,Ja Morant,Memphis Grizzlies,no,no,no,
+MAE-18,Maestros,Jalen Green,Houston Rockets,no,no,no,
+MAE-19,Maestros,Anthony Edwards,Minnesota Timberwolves,no,no,no,
+MAE-20,Maestros,Scottie Barnes,Toronto Raptors,no,no,no,
+MAE-21,Maestros,Cade Cunningham,Detroit Pistons,no,no,no,
+MAE-22,Maestros,Kawhi Leonard,Los Angeles Clippers,no,no,no,
+MAE-23,Maestros,Tyrese Haliburton,Indiana Pacers,no,no,no,
+MAE-24,Maestros,Zion Williamson,New Orleans Pelicans,no,no,no,
+MAE-25,Maestros,Jabari Smith Jr.,Houston Rockets,yes,no,no,
+MAE-26,Maestros,Stephen Curry,Golden State Warriors,no,no,no,
+MAE-27,Maestros,Jayson Tatum,Boston Celtics,no,no,no,
+MAE-28,Maestros,LaMelo Ball,Charlotte Hornets,no,no,no,
+MAE-29,Maestros,Devin Booker,Phoenix Suns,no,no,no,
+MAE-30,Maestros,Trae Young,Atlanta Hawks,no,no,no,
+MOS-1,Modern Strokes,Dejounte Murray,Atlanta Hawks,no,no,no,
+MOS-2,Modern Strokes,Shai Gilgeous-Alexander,Oklahoma City Thunder,no,no,no,
+MOS-3,Modern Strokes,DeMar DeRozan,Chicago Bulls,no,no,no,
+MOS-4,Modern Strokes,RJ Barrett,New York Knicks,no,no,no,
+MOS-5,Modern Strokes,Kawhi Leonard,Los Angeles Clippers,no,no,no,
+MOS-6,Modern Strokes,Tyrese Maxey,Philadelphia 76ers,no,no,no,
+MOS-7,Modern Strokes,James Harden,Philadelphia 76ers,no,no,no,
+MOS-8,Modern Strokes,Damian Lillard,Portland Trail Blazers,no,no,no,
+MOS-9,Modern Strokes,Ja Morant,Memphis Grizzlies,no,no,no,
+MOS-10,Modern Strokes,Jayson Tatum,Boston Celtics,no,no,no,
+MOS-11,Modern Strokes,LeBron James,Los Angeles Lakers,no,no,no,
+MOS-12,Modern Strokes,Tyrese Haliburton,Indiana Pacers,no,no,no,
+MOS-13,Modern Strokes,Trae Young,Atlanta Hawks,no,no,no,
+MOS-14,Modern Strokes,Jamal Murray,Denver Nuggets,no,no,no,
+MOS-15,Modern Strokes,Cade Cunningham,Detroit Pistons,no,no,no,
+MOS-16,Modern Strokes,Jalen Green,Houston Rockets,no,no,no,
+MOS-17,Modern Strokes,De'Aaron Fox,Sacramento Kings,no,no,no,
+MOS-18,Modern Strokes,Fred VanVleet,Toronto Raptors,no,no,no,
+MOS-19,Modern Strokes,Paul George,Los Angeles Clippers,no,no,no,
+MOS-20,Modern Strokes,CJ McCollum,New Orleans Pelicans,no,no,no,
+MOS-21,Modern Strokes,Anthony Edwards,Minnesota Timberwolves,no,no,no,
+MOS-22,Modern Strokes,Devin Booker,Phoenix Suns,no,no,no,
+MOS-23,Modern Strokes,Stephen Curry,Golden State Warriors,no,no,no,
+MOS-24,Modern Strokes,Kevin Durant,Brooklyn Nets,no,no,no,
+MOS-25,Modern Strokes,Darius Garland,Cleveland Cavaliers,no,no,no,
+MOS-26,Modern Strokes,LaMelo Ball,Charlotte Hornets,no,no,no,
+MOS-27,Modern Strokes,Kyrie Irving,Brooklyn Nets,no,no,no,
+MOS-28,Modern Strokes,Jaylen Brown,Boston Celtics,no,no,no,
+MOS-29,Modern Strokes,Donovan Mitchell,Cleveland Cavaliers,no,no,no,
+MOS-30,Modern Strokes,Luka Doncic,Dallas Mavericks,no,no,no,
+PBN-1,Paint by Number,Trae Young,Atlanta Hawks,no,no,no,
+PBN-2,Paint by Number,Ja Morant,Memphis Grizzlies,no,no,no,
+PBN-3,Paint by Number,Jayson Tatum,Boston Celtics,no,no,no,
+PBN-4,Paint by Number,Giannis Antetokounmpo,Milwaukee Bucks,no,no,no,
+PBN-5,Paint by Number,LaMelo Ball,Charlotte Hornets,no,no,no,
+PBN-6,Paint by Number,LeBron James,Los Angeles Lakers,no,no,no,
+PBN-7,Paint by Number,Kevin Durant,Brooklyn Nets,no,no,no,
+PBN-8,Paint by Number,Stephen Curry,Golden State Warriors,no,no,no,
+PBN-9,Paint by Number,Luka Doncic,Dallas Mavericks,no,no,no,
+PBN-10,Paint by Number,Zion Williamson,New Orleans Pelicans,no,no,no,
+REX-1,Rookie Exclusive,Paolo Banchero,Orlando Magic,yes,no,no,
+SOA-1,State of the Art,Giannis Antetokounmpo,Milwaukee Bucks,no,no,no,
+SOA-2,State of the Art,LeBron James,Los Angeles Lakers,no,no,no,
+SOA-3,State of the Art,Zion Williamson,New Orleans Pelicans,no,no,no,
+SOA-4,State of the Art,Ja Morant,Memphis Grizzlies,no,no,no,
+SOA-5,State of the Art,Stephen Curry,Golden State Warriors,no,no,no,
+SOA-6,State of the Art,Luka Doncic,Dallas Mavericks,no,no,no,
+SOA-7,State of the Art,Jayson Tatum,Boston Celtics,no,no,no,
+SOA-8,State of the Art,Jabari Smith Jr.,Houston Rockets,yes,no,no,
+SOA-9,State of the Art,Paolo Banchero,Orlando Magic,yes,no,no,
+SOA-10,State of the Art,Chet Holmgren,Oklahoma City Thunder,yes,no,no,
+WC-1,Water Color,Nikola Jokic,Denver Nuggets,no,no,no,
+WC-2,Water Color,Stephen Curry,Golden State Warriors,no,no,no,
+WC-3,Water Color,Allen Iverson,Philadelphia 76ers,no,no,no,
+WC-4,Water Color,Ja Morant,Memphis Grizzlies,no,no,no,
+WC-5,Water Color,Dirk Nowitzki,Dallas Mavericks,no,no,no,
+WC-6,Water Color,Luka Doncic,Dallas Mavericks,no,no,no,
+WC-7,Water Color,Josh Giddey,Oklahoma City Thunder,no,no,no,
+WC-8,Water Color,Damian Lillard,Portland Trail Blazers,no,no,no,
+WC-9,Water Color,James Harden,Philadelphia 76ers,no,no,no,
+WC-10,Water Color,Kyrie Irving,Brooklyn Nets,no,no,no,
+WC-11,Water Color,Anthony Edwards,Minnesota Timberwolves,no,no,no,
+WC-12,Water Color,Zion Williamson,New Orleans Pelicans,no,no,no,
+WC-13,Water Color,Charles Barkley,Philadelphia 76ers,no,no,no,
+WC-14,Water Color,Kevin Garnett,Minnesota Timberwolves,no,no,no,
+WC-15,Water Color,Kevin Durant,Brooklyn Nets,no,no,no,
+WC-16,Water Color,Larry Bird,Boston Celtics,no,no,no,
+WC-17,Water Color,Devin Booker,Phoenix Suns,no,no,no,
+WC-18,Water Color,Cade Cunningham,Detroit Pistons,no,no,no,
+WC-19,Water Color,Zach LaVine,Chicago Bulls,no,no,no,
+WC-20,Water Color,LaMelo Ball,Charlotte Hornets,no,no,no,
+WC-21,Water Color,Kawhi Leonard,Los Angeles Clippers,no,no,no,
+WC-22,Water Color,Anthony Davis,Los Angeles Lakers,no,no,no,
+WC-23,Water Color,Jalen Green,Houston Rockets,no,no,no,
+WC-24,Water Color,Jayson Tatum,Boston Celtics,no,no,no,
+WC-25,Water Color,Bradley Beal,Washington Wizards,no,no,no,
+WC-26,Water Color,Giannis Antetokounmpo,Milwaukee Bucks,no,no,no,
+WC-27,Water Color,Donovan Mitchell,Cleveland Cavaliers,no,no,no,
+WC-28,Water Color,LeBron James,Los Angeles Lakers,no,no,no,
+WC-29,Water Color,Trae Young,Atlanta Hawks,no,no,no,
+WC-30,Water Color,Scottie Barnes,Toronto Raptors,no,no,no,
+WIP-1,Works in Progress,Chet Holmgren,Oklahoma City Thunder,yes,no,no,
+WIP-2,Works in Progress,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,
+WIP-3,Works in Progress,Jake LaRavia,Memphis Grizzlies,yes,no,no,
+WIP-4,Works in Progress,Patrick Baldwin Jr.,Golden State Warriors,yes,no,no,
+WIP-5,Works in Progress,Jabari Smith Jr.,Houston Rockets,yes,no,no,
+WIP-6,Works in Progress,Nikola Jovic,Miami Heat,yes,no,no,
+WIP-7,Works in Progress,David Roddy,Memphis Grizzlies,yes,no,no,
+WIP-8,Works in Progress,Jaden Ivey,Detroit Pistons,yes,no,no,
+WIP-9,Works in Progress,Dalen Terry,Chicago Bulls,yes,no,no,
+WIP-10,Works in Progress,Wendell Moore Jr.,Minnesota Timberwolves,yes,no,no,
+WIP-11,Works in Progress,Ousmane Dieng,Oklahoma City Thunder,yes,no,no,
+WIP-12,Works in Progress,Jalen Williams,Oklahoma City Thunder,yes,no,no,
+WIP-13,Works in Progress,Blake Wesley,San Antonio Spurs,yes,no,no,
+WIP-14,Works in Progress,Malaki Branham,San Antonio Spurs,yes,no,no,
+WIP-15,Works in Progress,Keegan Murray,Sacramento Kings,yes,no,no,
+WIP-16,Works in Progress,Dyson Daniels,New Orleans Pelicans,yes,no,no,
+WIP-17,Works in Progress,Mark Williams,Charlotte Hornets,yes,no,no,
+WIP-18,Works in Progress,AJ Griffin,Atlanta Hawks,yes,no,no,
+WIP-19,Works in Progress,Jalen Duren,Detroit Pistons,yes,no,no,
+WIP-20,Works in Progress,Christian Braun,Denver Nuggets,yes,no,no,
+WIP-21,Works in Progress,TyTy Washington Jr.,Houston Rockets,yes,no,no,
+WIP-22,Works in Progress,Paolo Banchero,Orlando Magic,yes,no,no,
+WIP-23,Works in Progress,Peyton Watson,Denver Nuggets,yes,no,no,
+WIP-24,Works in Progress,Jeremy Sochan,San Antonio Spurs,yes,no,no,
+WIP-25,Works in Progress,Bennedict Mathurin,Indiana Pacers,yes,no,no,
+WIP-26,Works in Progress,Johnny Davis,Washington Wizards,yes,no,no,
+WIP-27,Works in Progress,MarJon Beauchamp,Milwaukee Bucks,yes,no,no,
+WIP-28,Works in Progress,Tari Eason,Houston Rockets,yes,no,no,
+WIP-29,Works in Progress,Jaden Hardy,Dallas Mavericks,yes,no,no,
+WIP-30,Works in Progress,Ochai Agbaji,Utah Jazz,yes,no,no,

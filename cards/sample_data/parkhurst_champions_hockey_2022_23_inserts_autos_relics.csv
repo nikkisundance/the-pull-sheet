@@ -1,0 +1,1042 @@
+card_number,subset,player_name,team,is_rookie,is_autograph,is_relic,notes
+102,Autographs,Sam Reinhart,Florida Panthers,no,yes,no,
+105,Autographs,Drake Batherson,Ottawa Senators,no,yes,no,
+106,Autographs,Nick Suzuki,Montreal Canadiens,no,yes,no,SP
+107,Autographs,Mats Zuccarello,Minnesota Wild,no,yes,no,
+108,Autographs,Colton Parayko,St. Louis Blues,no,yes,no,SP
+109,Autographs,Joe Pavelski,Dallas Stars,no,yes,no,
+111,Autographs,Jordan Eberle,Seattle Kraken,no,yes,no,
+112,Autographs,Zach Hyman,Edmonton Oilers,no,yes,no,
+117,Autographs,Tomas Hertl,San Jose Sharks,no,yes,no,
+118,Autographs,Cam Atkinson,Philadelphia Flyers,no,yes,no,
+125,Autographs,Thomas Chabot,Ottawa Senators,no,yes,no,
+127,Autographs,Connor Hellebuyck,Winnipeg Jets,no,yes,no,
+128,Autographs,Tyler Toffoli,Calgary Flames,no,yes,no,
+129,Autographs,Kevin Fiala,Minnesota Wild,no,yes,no,/15
+131,Autographs,Teuvo Teravainen,Carolina Hurricanes,no,yes,no,
+132,Autographs,Charlie Coyle,Boston Bruins,no,yes,no,
+135,Autographs,Nikolaj Ehlers,Winnipeg Jets,no,yes,no,
+136,Autographs,Brendan Gallagher,Montreal Canadiens,no,yes,no,
+137,Autographs,Roope Hintz,Dallas Stars,no,yes,no,SP
+138,Autographs,Brent Burns,San Jose Sharks,no,yes,no,/15
+140,Autographs,Robert Thomas,St. Louis Blues,no,yes,no,/15
+143,Autographs,Josh Bailey,New York Islanders,no,yes,no,
+145,Autographs,Alex Nedeljkovic,Detroit Red Wings,no,yes,no,
+148,Autographs,Pius Suter,Detroit Red Wings,no,yes,no,
+149,Autographs,Carter Hart,Philadelphia Flyers,no,yes,no,SP
+150,Autographs,Marc-Andre Fleury,Minnesota Wild,no,yes,no,SSP
+152,Autographs,Jake Oettinger,Dallas Stars,no,yes,no,SP
+154,Autographs,Sean Monahan,Calgary Flames,no,yes,no,/15
+155,Autographs,Boone Jenner,Columbus Blue Jackets,no,yes,no,
+157,Autographs,Jared McCann,Seattle Kraken,no,yes,no,
+159,Autographs,Elvis Merzlikins,Columbus Blue Jackets,no,yes,no,
+160,Autographs,Philipp Grubauer,Seattle Kraken,no,yes,no,
+163,Autographs,Alexander Barabanov,San Jose Sharks,no,yes,no,
+165,Autographs,Tim Stutzle,Ottawa Senators,no,yes,no,SP
+166,Autographs,Yanni Gourde,Seattle Kraken,no,yes,no,
+168,Autographs,Mike Smith,Edmonton Oilers,no,yes,no,
+169,Autographs,Jack Hughes,New Jersey Devils,no,yes,no,SP
+170,Autographs,Kirby Dach,Chicago Blackhawks,no,yes,no,/15
+171,Autographs,Victor Olofsson,Buffalo Sabres,no,yes,no,
+173,Autographs,Brock Nelson,New York Islanders,no,yes,no,SP
+175,Autographs,Dylan Cozens,Buffalo Sabres,no,yes,no,
+177,Autographs,Jean-Gabriel Pageau,New York Islanders,no,yes,no,
+178,Autographs,Ryan McLeod,Edmonton Oilers,no,yes,no,
+179,Autographs,Anders Lee,New York Islanders,no,yes,no,
+181,Autographs,Aleksander Barkov,Florida Panthers,no,yes,no,
+182,Autographs,Alex Ovechkin,Washington Capitals,no,yes,no,
+183,Autographs,Andrei Svechnikov,Carolina Hurricanes,no,yes,no,SP
+184,Autographs,Andrei Vasilevskiy,Tampa Bay Lightning,no,yes,no,SP
+185,Autographs,Brad Marchand,Boston Bruins,no,yes,no,SP
+186,Autographs,Brady Tkachuk,Ottawa Senators,no,yes,no,SP
+189,Autographs,Jeff Petry,Montreal Canadiens,no,yes,no,/15
+190,Autographs,Connor McDavid,Edmonton Oilers,no,yes,no,SSP
+193,Autographs,J.T. Miller,Vancouver Canucks,no,yes,no,
+195,Autographs,Jacob Markstrom,Calgary Flames,no,yes,no,
+198,Autographs,Andrew Copp,New York Rangers,no,yes,no,/15
+200,Autographs,Auston Matthews,Toronto Maple Leafs,no,yes,no,SSP
+201,Autographs,Jonathan Huberdeau,Calgary Flames,no,yes,no,
+203,Autographs,Kris Letang,Pittsburgh Penguins,no,yes,no,
+204,Autographs,Kyle Connor,Winnipeg Jets,no,yes,no,SP
+205,Autographs,Leon Draisaitl,Edmonton Oilers,no,yes,no,SSP
+206,Autographs,Mark Stone,Vegas Golden Knights,no,yes,no,
+207,Autographs,Matthew Tkachuk,Florida Panthers,no,yes,no,SP
+209,Autographs,Quinn Hughes,Vancouver Canucks,no,yes,no,
+212,Autographs,Sidney Crosby,Pittsburgh Penguins,no,yes,no,SSP
+215,Autographs,Tristan Jarry,Pittsburgh Penguins,no,yes,no,
+216,Autographs,Brayden Schenn,St. Louis Blues,no,yes,no,
+217,Autographs,Lucas Raymond,Detroit Red Wings,no,yes,no,SP
+221,Autographs,Anton Lundell,Florida Panthers,no,yes,no,
+222,Autographs,Michael Bunting,Toronto Maple Leafs,no,yes,no,
+226,Autographs,Seth Jarvis,Carolina Hurricanes,no,yes,no,
+227,Autographs,Quinton Byfield,Los Angeles Kings,no,yes,no,
+231,Autographs,Cole Sillinger,Columbus Blue Jackets,no,yes,no,SP
+232,Autographs,Alex Iafallo,Los Angeles Kings,no,yes,no,
+233,Autographs,Jeremy Swayman,Boston Bruins,no,yes,no,
+237,Autographs,Darcy Kuemper,Washington Capitals,no,yes,no,
+238,Autographs,Karel Vejmelka,Arizona Coyotes,no,yes,no,
+241,Autographs,Gabriel Landeskog,Colorado Avalanche,no,yes,no,SP
+242,Autographs,Alexis Lafreniere,New York Rangers,no,yes,no,
+243,Autographs,Cole Perfetti,Winnipeg Jets,no,yes,no,
+245,Autographs,Johnny Gaudreau,Columbus Blue Jackets,no,yes,no,
+246,Autographs,Jordan Kyrou,St. Louis Blues,no,yes,no,
+247,Autographs,Tanner Jeannot,Nashville Predators,no,yes,no,
+256,Autographs,Timo Meier,San Jose Sharks,no,yes,no,
+261,Rookies Autographs,Samuel Fagemo,Los Angeles Kings,yes,yes,no,
+262,Rookies Autographs,Braden Schneider,New York Rangers,yes,yes,no,
+263,Rookies Autographs,Fredrik Karlstrom,Dallas Stars,yes,yes,no,
+264,Rookies Autographs,Bobby Brink,Philadelphia Flyers,yes,yes,no,
+267,Rookies Autographs,Isaac Ratcliffe,Philadelphia Flyers,yes,yes,no,
+268,Rookies Autographs,Mads Sogaard,Ottawa Senators,yes,yes,no,
+269,Rookies Autographs,Noah Cates,Philadelphia Flyers,yes,yes,no,
+271,Rookies Autographs,Alex Vlasic,Chicago Blackhawks,yes,yes,no,
+272,Rookies Autographs,Zack Hayes,Vegas Golden Knights,yes,yes,no,
+274,Rookies Autographs,Thomas Bordeleau,San Jose Sharks,yes,yes,no,
+277,Rookies Autographs,Matias Maccelli,Arizona Coyotes,yes,yes,no,
+278,Rookies Autographs,Mark Kastelic,Ottawa Senators,yes,yes,no,
+279,Rookies Autographs,Dylan Samberg,Winnipeg Jets,yes,yes,no,
+280,Rookies Autographs,Pyotr Kochetkov,Carolina Hurricanes,yes,yes,no,
+281,Rookies Autographs,Nikita Okhotiuk,New Jersey Devils,yes,yes,no,
+282,Rookies Autographs,Erik Kallgren,Toronto Maple Leafs,yes,yes,no,
+283,Rookies Autographs,Marc McLaughlin,Boston Bruins,yes,yes,no,
+284,Rookies Autographs,Nick Blankenburg,Columbus Blue Jackets,yes,yes,no,
+286,Rookies Autographs,Reilly Walsh,New Jersey Devils,yes,yes,no,
+287,Rookies Autographs,Ronnie Attard,Philadelphia Flyers,yes,yes,no,
+288,Rookies Autographs,Brayden Tracey,Anaheim Ducks,yes,yes,no,
+289,Rookies Autographs,Kaedan Korczak,Vegas Golden Knights,yes,yes,no,
+290,Rookies Autographs,Vladislav Kolyachonok,Arizona Coyotes,yes,yes,no,
+291,Rookies Autographs,Trey Fix-Wolansky,Columbus Blue Jackets,yes,yes,no,
+292,Rookies Autographs,Michael Eyssimont,Winnipeg Jets,yes,yes,no,
+293,Rookies Autographs,Ben Meyers,Colorado Avalanche,yes,yes,no,
+294,Rookies Autographs,Filip Hallander,Pittsburgh Penguins,yes,yes,no,
+295,Rookies Autographs,Jack McBain,Arizona Coyotes,yes,yes,no,
+296,Rookies Autographs,Jordan Spence,Los Angeles Kings,yes,yes,no,
+297,Rookies Autographs,Nick Abruzzese,Toronto Maple Leafs,yes,yes,no,
+298,Rookies Autographs,Chase Pearson,Detroit Red Wings,yes,yes,no,
+299,Rookies Autographs,Valtteri Puustinen,Pittsburgh Penguins,yes,yes,no,
+300,Rookies Autographs,Jordan Harris,Montreal Canadiens,yes,yes,no,
+301,Rookies SP Autographs,Juraj Slafkovsky,Montreal Canadiens,yes,yes,no,SP
+302,Rookies SP Autographs,Samuel Poulin,Pittsburgh Penguins,yes,yes,no,
+303,Rookies SP Autographs,Brandt Clarke,Los Angeles Kings,yes,yes,no,
+304,Rookies SP Autographs,Elmer Soderblom,Detroit Red Wings,yes,yes,no,
+305,Rookies SP Autographs,Andrei Kuzmenko,Vancouver Canucks,yes,yes,no,
+306,Rookies SP Autographs,Shane Wright,Seattle Kraken,yes,yes,no,SP
+308,Rookies SP Autographs,Oskar Olausson,Colorado Avalanche,yes,yes,no,
+309,Rookies SP Autographs,Arber Xhekaj,Montreal Canadiens,yes,yes,no,
+310,Rookies SP Autographs,David Jiricek,Columbus Blue Jackets,yes,yes,no,
+311,Rookies SP Autographs,Lukas Dostal,Anaheim Ducks,yes,yes,no,
+312,Rookies SP Autographs,Dylan Guenther,Arizona Coyotes,yes,yes,no,
+313,Rookies SP Autographs,Jonatan Berggren,Detroit Red Wings,yes,yes,no,
+314,Rookies SP Autographs,Jake Sanderson,Ottawa Senators,yes,yes,no,
+315,Rookies SP Autographs,Kaiden Guhle,Montreal Canadiens,yes,yes,no,
+316,Rookies SP Autographs,Wyatt Johnston,Dallas Stars,yes,yes,no,
+317,Rookies SP Autographs,Dylan Holloway,Edmonton Oilers,yes,yes,no,
+318,Rookies SP Autographs,Lukas Reichel,Chicago Blackhawks,yes,yes,no,
+319,Rookies SP Autographs,Jacob Perreault,Anaheim Ducks,yes,yes,no,
+320,Rookies SP Autographs,Marco Rossi,Minnesota Wild,yes,yes,no,SP
+321,Rookies SP Autographs,Kent Johnson,Columbus Blue Jackets,yes,yes,no,
+322,Rookies SP Autographs,Jack Quinn,Buffalo Sabres,yes,yes,no,
+323,Rookies SP Autographs,Matty Beniers,Seattle Kraken,yes,yes,no,
+324,Rookies SP Autographs,Matt Boldy,Minnesota Wild,yes,yes,no,SP
+325,Rookies SP Autographs,Owen Power,Buffalo Sabres,yes,yes,no,SP
+326,Legends SP Autographs,Wayne Gretzky,Edmonton Oilers,no,yes,no,SP
+327,Legends SP Autographs,Ray Bourque,Boston Bruins,no,yes,no,
+328,Legends SP Autographs,Mark Messier,New York Rangers,no,yes,no,
+331,Legends SP Autographs,Dominik Hasek,Buffalo Sabres,no,yes,no,
+332,Legends SP Autographs,Martin Brodeur,New Jersey Devils,no,yes,no,
+334,Legends SP Autographs,Peter Forsberg,Colorado Avalanche,no,yes,no,
+335,Legends SP Autographs,Peter Bondra,Washington Capitals,no,yes,no,
+336,Legends SP Autographs,Lanny McDonald,Calgary Flames,no,yes,no,
+337,Legends SP Autographs,Doug Gilmour,Toronto Maple Leafs,no,yes,no,
+340,Legends SP Autographs,Bobby Orr,Boston Bruins,no,yes,no,SP
+341,Legends SP Autographs,Patrick Roy,Montreal Canadiens,no,yes,no,SP
+345,Legends SP Autographs,Gordie Howe,Detroit Red Wings,no,yes,no,SSP
+347,Legends SP Autographs,Teemu Selanne,Anaheim Ducks,no,yes,no,
+348,Legends SP Autographs,Marcel Dionne,Los Angeles Kings,no,yes,no,
+349,Legends SP Autographs,Mario Lemieux,Pittsburgh Penguins,no,yes,no,
+101,Jersey Relics,Mark Scheifele,Winnipeg Jets,no,no,yes,
+102,Jersey Relics,Sam Reinhart,Florida Panthers,no,no,yes,
+103,Jersey Relics,Conor Garland,Vancouver Canucks,no,no,yes,
+104,Jersey Relics,Claude Giroux,Florida Panthers,no,no,yes,
+105,Jersey Relics,Drake Batherson,Ottawa Senators,no,no,yes,
+106,Jersey Relics,Nick Suzuki,Montreal Canadiens,no,no,yes,
+107,Jersey Relics,Mats Zuccarello,Minnesota Wild,no,no,yes,
+108,Jersey Relics,Colton Parayko,St. Louis Blues,no,no,yes,
+109,Jersey Relics,Joe Pavelski,Dallas Stars,no,no,yes,
+111,Jersey Relics,Jordan Eberle,Seattle Kraken,no,no,yes,
+112,Jersey Relics,Zach Hyman,Edmonton Oilers,no,no,yes,
+113,Jersey Relics,John Gibson,Anaheim Ducks,no,no,yes,
+114,Jersey Relics,Taylor Hall,Boston Bruins,no,no,yes,
+115,Jersey Relics,Anze Kopitar,Los Angeles Kings,no,no,yes,
+116,Jersey Relics,Tyler Bertuzzi,Detroit Red Wings,no,no,yes,
+117,Jersey Relics,Tomas Hertl,San Jose Sharks,no,no,yes,
+118,Jersey Relics,Cam Atkinson,Philadelphia Flyers,no,no,yes,
+120,Jersey Relics,Jesper Bratt,New Jersey Devils,no,no,yes,
+121,Jersey Relics,Carey Price,Montreal Canadiens,no,no,yes,
+122,Jersey Relics,Patrick Kane,Chicago Blackhawks,no,no,yes,
+123,Jersey Relics,Elias Lindholm,Calgary Flames,no,no,yes,
+124,Jersey Relics,Mathew Barzal,New York Islanders,no,no,yes,
+125,Jersey Relics,Thomas Chabot,Ottawa Senators,no,no,yes,
+126,Jersey Relics,Jason Robertson,Dallas Stars,no,no,yes,
+127,Jersey Relics,Connor Hellebuyck,Winnipeg Jets,no,no,yes,
+128,Jersey Relics,Tyler Toffoli,Calgary Flames,no,no,yes,
+129,Jersey Relics,Kevin Fiala,Minnesota Wild,no,no,yes,
+130,Jersey Relics,Samuel Girard,Colorado Avalanche,no,no,yes,
+131,Jersey Relics,Teuvo Teravainen,Carolina Hurricanes,no,no,yes,
+132,Jersey Relics,Charlie Coyle,Boston Bruins,no,no,yes,
+133,Jersey Relics,Tom Wilson,Washington Capitals,no,no,yes,
+134,Jersey Relics,Jack Roslovic,Columbus Blue Jackets,no,no,yes,
+135,Jersey Relics,Nikolaj Ehlers,Winnipeg Jets,no,no,yes,
+136,Jersey Relics,Brendan Gallagher,Montreal Canadiens,no,no,yes,
+137,Jersey Relics,Roope Hintz,Dallas Stars,no,no,yes,
+138,Jersey Relics,Brent Burns,San Jose Sharks,no,no,yes,
+139,Jersey Relics,Jonathan Marchessault,Vegas Golden Knights,no,no,yes,
+140,Jersey Relics,Robert Thomas,St. Louis Blues,no,no,yes,
+141,Jersey Relics,Josh Anderson,Montreal Canadiens,no,no,yes,
+142,Jersey Relics,Jesse Puljujarvi,Edmonton Oilers,no,no,yes,
+143,Jersey Relics,Josh Bailey,New York Islanders,no,no,yes,
+144,Jersey Relics,Dougie Hamilton,New Jersey Devils,no,no,yes,
+145,Jersey Relics,Alex Nedeljkovic,Detroit Red Wings,no,no,yes,
+146,Jersey Relics,Ryan O'Reilly,St. Louis Blues,no,no,yes,
+147,Jersey Relics,Martin Necas,Carolina Hurricanes,no,no,yes,
+149,Jersey Relics,Carter Hart,Philadelphia Flyers,no,no,yes,
+150,Jersey Relics,Marc-Andre Fleury,Minnesota Wild,no,no,yes,
+151,Jersey Relics,Brock Boeser,Vancouver Canucks,no,no,yes,
+152,Jersey Relics,Jake Oettinger,Dallas Stars,no,no,yes,
+153,Jersey Relics,Ilya Sorokin,New York Islanders,no,no,yes,
+154,Jersey Relics,Sean Monahan,Calgary Flames,no,no,yes,
+155,Jersey Relics,Boone Jenner,Columbus Blue Jackets,no,no,yes,
+156,Jersey Relics,Troy Terry,Anaheim Ducks,no,no,yes,
+157,Jersey Relics,Jared McCann,Seattle Kraken,no,no,yes,
+159,Jersey Relics,Elvis Merzlikins,Columbus Blue Jackets,no,no,yes,
+160,Jersey Relics,Philipp Grubauer,Seattle Kraken,no,no,yes,
+161,Jersey Relics,Miro Heiskanen,Dallas Stars,no,no,yes,
+163,Jersey Relics,Alexander Barabanov,San Jose Sharks,no,no,yes,
+164,Jersey Relics,Shayne Gostisbehere,Arizona Coyotes,no,no,yes,
+165,Jersey Relics,Tim Stutzle,Ottawa Senators,no,no,yes,
+166,Jersey Relics,Yanni Gourde,Seattle Kraken,no,no,yes,
+168,Jersey Relics,Mike Smith,Edmonton Oilers,no,no,yes,
+169,Jersey Relics,Jack Hughes,New Jersey Devils,no,no,yes,
+170,Jersey Relics,Kirby Dach,Chicago Blackhawks,no,no,yes,
+171,Jersey Relics,Victor Olofsson,Buffalo Sabres,no,no,yes,
+172,Jersey Relics,John Klingberg,Dallas Stars,no,no,yes,
+173,Jersey Relics,Brock Nelson,New York Islanders,no,no,yes,
+175,Jersey Relics,Dylan Cozens,Buffalo Sabres,no,no,yes,
+176,Jersey Relics,Connor McMichael,Washington Capitals,no,no,yes,
+177,Jersey Relics,Jean-Gabriel Pageau,New York Islanders,no,no,yes,
+179,Jersey Relics,Anders Lee,New York Islanders,no,no,yes,
+180,Jersey Relics,Adam Fox,New York Rangers,no,no,yes,
+181,Jersey Relics,Aleksander Barkov,Florida Panthers,no,no,yes,
+182,Jersey Relics,Alex Ovechkin,Washington Capitals,no,no,yes,
+183,Jersey Relics,Andrei Svechnikov,Carolina Hurricanes,no,no,yes,
+184,Jersey Relics,Andrei Vasilevskiy,Tampa Bay Lightning,no,no,yes,
+185,Jersey Relics,Brad Marchand,Boston Bruins,no,no,yes,
+186,Jersey Relics,Brady Tkachuk,Ottawa Senators,no,no,yes,
+187,Jersey Relics,Brayden Point,Tampa Bay Lightning,no,no,yes,
+188,Jersey Relics,Cale Makar,Colorado Avalanche,no,no,yes,
+189,Jersey Relics,Jeff Petry,Montreal Canadiens,no,no,yes,
+190,Jersey Relics,Connor McDavid,Edmonton Oilers,no,no,yes,
+191,Jersey Relics,Devon Toews,Colorado Avalanche,no,no,yes,
+192,Jersey Relics,Igor Shesterkin,New York Rangers,no,no,yes,
+193,Jersey Relics,J.T. Miller,Vancouver Canucks,no,no,yes,
+195,Jersey Relics,Jacob Markstrom,Calgary Flames,no,no,yes,
+196,Jersey Relics,Jake Guentzel,Pittsburgh Penguins,no,no,yes,
+197,Jersey Relics,John Tavares,Toronto Maple Leafs,no,no,yes,
+199,Jersey Relics,Ryan Nugent-Hopkins,Edmonton Oilers,no,no,yes,
+200,Jersey Relics,Auston Matthews,Toronto Maple Leafs,no,no,yes,
+201,Jersey Relics,Jonathan Huberdeau,Calgary Flames,no,no,yes,
+202,Jersey Relics,Kirill Kaprizov,Minnesota Wild,no,no,yes,
+203,Jersey Relics,Kris Letang,Pittsburgh Penguins,no,no,yes,
+204,Jersey Relics,Kyle Connor,Winnipeg Jets,no,no,yes,
+205,Jersey Relics,Leon Draisaitl,Edmonton Oilers,no,no,yes,
+206,Jersey Relics,Mark Stone,Vegas Golden Knights,no,no,yes,
+207,Jersey Relics,Matthew Tkachuk,Florida Panthers,no,no,yes,
+208,Jersey Relics,Nathan MacKinnon,Colorado Avalanche,no,no,yes,
+209,Jersey Relics,Quinn Hughes,Vancouver Canucks,no,no,yes,
+210,Jersey Relics,Roman Josi,Nashville Predators,no,no,yes,
+211,Jersey Relics,Sergei Bobrovsky,Florida Panthers,no,no,yes,
+212,Jersey Relics,Sidney Crosby,Pittsburgh Penguins,no,no,yes,
+213,Jersey Relics,Steven Stamkos,Tampa Bay Lightning,no,no,yes,
+214,Jersey Relics,Thatcher Demko,Vancouver Canucks,no,no,yes,
+215,Jersey Relics,Tristan Jarry,Pittsburgh Penguins,no,no,yes,
+216,Jersey Relics,Brayden Schenn,St. Louis Blues,no,no,yes,
+217,Jersey Relics,Lucas Raymond,Detroit Red Wings,no,no,yes,
+218,Jersey Relics,Trevor Zegras,Anaheim Ducks,no,no,yes,
+219,Jersey Relics,Moritz Seider,Detroit Red Wings,no,no,yes,
+220,Jersey Relics,Cole Caufield,Montreal Canadiens,no,no,yes,
+221,Jersey Relics,Anton Lundell,Florida Panthers,no,no,yes,
+222,Jersey Relics,Michael Bunting,Toronto Maple Leafs,no,no,yes,
+223,Jersey Relics,Dawson Mercer,New Jersey Devils,no,no,yes,
+224,Jersey Relics,Jamie Drysdale,Anaheim Ducks,no,no,yes,
+226,Jersey Relics,Seth Jarvis,Carolina Hurricanes,no,no,yes,
+227,Jersey Relics,Quinton Byfield,Los Angeles Kings,no,no,yes,
+228,Jersey Relics,Alex Newhook,Colorado Avalanche,no,no,yes,
+229,Jersey Relics,Spencer Knight,Florida Panthers,no,no,yes,
+230,Jersey Relics,Philip Tomasino,Nashville Predators,no,no,yes,
+231,Jersey Relics,Cole Sillinger,Columbus Blue Jackets,no,no,yes,
+233,Jersey Relics,Jeremy Swayman,Boston Bruins,no,no,yes,
+234,Jersey Relics,Artemi Panarin,New York Rangers,no,no,yes,
+235,Jersey Relics,Charlie McAvoy,Boston Bruins,no,no,yes,
+236,Jersey Relics,Mitch Marner,Toronto Maple Leafs,no,no,yes,
+237,Jersey Relics,Darcy Kuemper,Washington Capitals,no,no,yes,
+238,Jersey Relics,Karel Vejmelka,Arizona Coyotes,no,no,yes,
+239,Jersey Relics,Evgeni Malkin,Pittsburgh Penguins,no,no,yes,
+240,Jersey Relics,Frederik Andersen,Carolina Hurricanes,no,no,yes,
+241,Jersey Relics,Gabriel Landeskog,Colorado Avalanche,no,no,yes,
+242,Jersey Relics,Alexis Lafreniere,New York Rangers,no,no,yes,
+243,Jersey Relics,Cole Perfetti,Winnipeg Jets,no,no,yes,
+244,Jersey Relics,William Karlsson,Vegas Golden Knights,no,no,yes,
+245,Jersey Relics,Johnny Gaudreau,Columbus Blue Jackets,no,no,yes,
+246,Jersey Relics,Jordan Kyrou,St. Louis Blues,no,no,yes,
+247,Jersey Relics,Tanner Jeannot,Nashville Predators,no,no,yes,
+248,Jersey Relics,Morgan Rielly,Toronto Maple Leafs,no,no,yes,
+249,Jersey Relics,Mikko Rantanen,Colorado Avalanche,no,no,yes,
+250,Jersey Relics,Chris Kreider,New York Rangers,no,no,yes,
+251,Jersey Relics,Rasmus Dahlin,Buffalo Sabres,no,no,yes,
+252,Jersey Relics,Nazem Kadri,Calgary Flames,no,no,yes,
+253,Jersey Relics,Nikita Kucherov,Tampa Bay Lightning,no,no,yes,
+254,Jersey Relics,Patrice Bergeron,Boston Bruins,no,no,yes,
+255,Jersey Relics,Sebastian Aho,Carolina Hurricanes,no,no,yes,
+256,Jersey Relics,Timo Meier,San Jose Sharks,no,no,yes,
+257,Jersey Relics,Victor Hedman,Tampa Bay Lightning,no,no,yes,
+258,Jersey Relics,Vladimir Tarasenko,St. Louis Blues,no,no,yes,
+259,Jersey Relics,William Nylander,Toronto Maple Leafs,no,no,yes,
+260,Jersey Relics,Josh Morrissey,Winnipeg Jets,no,no,yes,
+261,Rookies Jersey Relics,Samuel Fagemo,Los Angeles Kings,yes,no,yes,
+262,Rookies Jersey Relics,Braden Schneider,New York Rangers,yes,no,yes,
+263,Rookies Jersey Relics,Fredrik Karlstrom,Dallas Stars,yes,no,yes,
+264,Rookies Jersey Relics,Bobby Brink,Philadelphia Flyers,yes,no,yes,
+267,Rookies Jersey Relics,Isaac Ratcliffe,Philadelphia Flyers,yes,no,yes,
+268,Rookies Jersey Relics,Mads Sogaard,Ottawa Senators,yes,no,yes,
+269,Rookies Jersey Relics,Noah Cates,Philadelphia Flyers,yes,no,yes,
+271,Rookies Jersey Relics,Alex Vlasic,Chicago Blackhawks,yes,no,yes,
+272,Rookies Jersey Relics,Zack Hayes,Vegas Golden Knights,yes,no,yes,
+274,Rookies Jersey Relics,Thomas Bordeleau,San Jose Sharks,yes,no,yes,
+277,Rookies Jersey Relics,Matias Maccelli,Arizona Coyotes,yes,no,yes,
+278,Rookies Jersey Relics,Mark Kastelic,Ottawa Senators,yes,no,yes,
+279,Rookies Jersey Relics,Dylan Samberg,Winnipeg Jets,yes,no,yes,
+280,Rookies Jersey Relics,Pyotr Kochetkov,Carolina Hurricanes,yes,no,yes,
+281,Rookies Jersey Relics,Nikita Okhotiuk,New Jersey Devils,yes,no,yes,
+282,Rookies Jersey Relics,Erik Kallgren,Toronto Maple Leafs,yes,no,yes,
+283,Rookies Jersey Relics,Marc McLaughlin,Boston Bruins,yes,no,yes,
+284,Rookies Jersey Relics,Nick Blankenburg,Columbus Blue Jackets,yes,no,yes,
+286,Rookies Jersey Relics,Reilly Walsh,New Jersey Devils,yes,no,yes,
+287,Rookies Jersey Relics,Ronnie Attard,Philadelphia Flyers,yes,no,yes,
+288,Rookies Jersey Relics,Brayden Tracey,Anaheim Ducks,yes,no,yes,
+289,Rookies Jersey Relics,Kaedan Korczak,Vegas Golden Knights,yes,no,yes,
+290,Rookies Jersey Relics,Vladislav Kolyachonok,Arizona Coyotes,yes,no,yes,
+291,Rookies Jersey Relics,Trey Fix-Wolansky,Columbus Blue Jackets,yes,no,yes,
+292,Rookies Jersey Relics,Michael Eyssimont,Winnipeg Jets,yes,no,yes,
+293,Rookies Jersey Relics,Ben Meyers,Colorado Avalanche,yes,no,yes,
+294,Rookies Jersey Relics,Filip Hallander,Pittsburgh Penguins,yes,no,yes,
+295,Rookies Jersey Relics,Jack McBain,Arizona Coyotes,yes,no,yes,
+296,Rookies Jersey Relics,Jordan Spence,Los Angeles Kings,yes,no,yes,
+297,Rookies Jersey Relics,Nick Abruzzese,Toronto Maple Leafs,yes,no,yes,
+298,Rookies Jersey Relics,Chase Pearson,Detroit Red Wings,yes,no,yes,
+299,Rookies Jersey Relics,Valtteri Puustinen,Pittsburgh Penguins,yes,no,yes,
+300,Rookies Jersey Relics,Jordan Harris,Montreal Canadiens,yes,no,yes,
+301,Rookies SP Jersey Relics,Juraj Slafkovsky,Montreal Canadiens,yes,no,yes,
+302,Rookies SP Jersey Relics,Samuel Poulin,Pittsburgh Penguins,yes,no,yes,
+303,Rookies SP Jersey Relics,Brandt Clarke,Los Angeles Kings,yes,no,yes,
+304,Rookies SP Jersey Relics,Elmer Soderblom,Detroit Red Wings,yes,no,yes,
+305,Rookies SP Jersey Relics,Andrei Kuzmenko,Vancouver Canucks,yes,no,yes,
+306,Rookies SP Jersey Relics,Shane Wright,Seattle Kraken,yes,no,yes,
+307,Rookies SP Jersey Relics,Simon Holmstrom,New York Islanders,yes,no,yes,
+309,Rookies SP Jersey Relics,Arber Xhekaj,Montreal Canadiens,yes,no,yes,
+310,Rookies SP Jersey Relics,David Jiricek,Columbus Blue Jackets,yes,no,yes,
+311,Rookies SP Jersey Relics,Lukas Dostal,Anaheim Ducks,yes,no,yes,
+312,Rookies SP Jersey Relics,Dylan Guenther,Arizona Coyotes,yes,no,yes,
+313,Rookies SP Jersey Relics,Jonatan Berggren,Detroit Red Wings,yes,no,yes,
+314,Rookies SP Jersey Relics,Jake Sanderson,Ottawa Senators,yes,no,yes,
+315,Rookies SP Jersey Relics,Kaiden Guhle,Montreal Canadiens,yes,no,yes,
+316,Rookies SP Jersey Relics,Wyatt Johnston,Dallas Stars,yes,no,yes,
+317,Rookies SP Jersey Relics,Dylan Holloway,Edmonton Oilers,yes,no,yes,
+318,Rookies SP Jersey Relics,Lukas Reichel,Chicago Blackhawks,yes,no,yes,
+319,Rookies SP Jersey Relics,Jacob Perreault,Anaheim Ducks,yes,no,yes,
+320,Rookies SP Jersey Relics,Marco Rossi,Minnesota Wild,yes,no,yes,
+321,Rookies SP Jersey Relics,Kent Johnson,Columbus Blue Jackets,yes,no,yes,
+322,Rookies SP Jersey Relics,Jack Quinn,Buffalo Sabres,yes,no,yes,
+323,Rookies SP Jersey Relics,Matty Beniers,Seattle Kraken,yes,no,yes,
+324,Rookies SP Jersey Relics,Matt Boldy,Minnesota Wild,yes,no,yes,
+325,Rookies SP Jersey Relics,Owen Power,Buffalo Sabres,yes,no,yes,
+327,Legends SP Jersey Relics,Ray Bourque,Boston Bruins,no,no,yes,
+329,Legends SP Jersey Relics,Jaromir Jagr,Pittsburgh Penguins,no,no,yes,
+330,Legends SP Jersey Relics,Steve Yzerman,Detroit Red Wings,no,no,yes,
+332,Legends SP Jersey Relics,Martin Brodeur,New Jersey Devils,no,no,yes,
+334,Legends SP Jersey Relics,Peter Forsberg,Colorado Avalanche,no,no,yes,
+338,Legends SP Jersey Relics,Paul Coffey,Edmonton Oilers,no,no,yes,
+341,Legends SP Jersey Relics,Patrick Roy,Montreal Canadiens,no,no,yes,
+342,Legends SP Jersey Relics,Brett Hull,St. Louis Blues,no,no,yes,
+347,Legends SP Jersey Relics,Teemu Selanne,Anaheim Ducks,no,no,yes,
+101,Patch Relics,Mark Scheifele,Winnipeg Jets,no,no,yes,/25
+102,Patch Relics,Sam Reinhart,Florida Panthers,no,yes,yes,/25
+103,Patch Relics,Conor Garland,Vancouver Canucks,no,no,yes,/25
+105,Patch Relics,Drake Batherson,Ottawa Senators,no,yes,yes,/25
+106,Patch Relics,Nick Suzuki,Montreal Canadiens,no,yes,yes,/25
+107,Patch Relics,Mats Zuccarello,Minnesota Wild,no,yes,yes,/25
+108,Patch Relics,Colton Parayko,St. Louis Blues,no,no,yes,/25
+109,Patch Relics,Joe Pavelski,Dallas Stars,no,yes,yes,/25
+111,Patch Relics,Jordan Eberle,Seattle Kraken,no,no,yes,/25
+112,Patch Relics,Zach Hyman,Edmonton Oilers,no,no,yes,/25
+114,Patch Relics,Taylor Hall,Boston Bruins,no,no,yes,/25
+116,Patch Relics,Tyler Bertuzzi,Detroit Red Wings,no,no,yes,/25
+117,Patch Relics,Tomas Hertl,San Jose Sharks,no,no,yes,/25
+118,Patch Relics,Cam Atkinson,Philadelphia Flyers,no,yes,yes,/25
+120,Patch Relics,Jesper Bratt,New Jersey Devils,no,no,yes,/25
+121,Patch Relics,Carey Price,Montreal Canadiens,no,yes,yes,/25
+122,Patch Relics,Patrick Kane,Chicago Blackhawks,no,no,yes,/25
+123,Patch Relics,Elias Lindholm,Calgary Flames,no,no,yes,/25
+124,Patch Relics,Mathew Barzal,New York Islanders,no,no,yes,/25
+125,Patch Relics,Thomas Chabot,Ottawa Senators,no,no,yes,/25
+127,Patch Relics,Connor Hellebuyck,Winnipeg Jets,no,yes,yes,/25
+128,Patch Relics,Tyler Toffoli,Calgary Flames,no,yes,yes,/25
+130,Patch Relics,Samuel Girard,Colorado Avalanche,no,no,yes,/25
+131,Patch Relics,Teuvo Teravainen,Carolina Hurricanes,no,yes,yes,/25
+132,Patch Relics,Charlie Coyle,Boston Bruins,no,yes,yes,/25
+133,Patch Relics,Tom Wilson,Washington Capitals,no,no,yes,/25
+134,Patch Relics,Jack Roslovic,Columbus Blue Jackets,no,no,yes,/25
+135,Patch Relics,Nikolaj Ehlers,Winnipeg Jets,no,yes,yes,/25
+136,Patch Relics,Brendan Gallagher,Montreal Canadiens,no,yes,yes,/25
+137,Patch Relics,Roope Hintz,Dallas Stars,no,no,yes,/25
+139,Patch Relics,Jonathan Marchessault,Vegas Golden Knights,no,yes,yes,/25
+140,Patch Relics,Robert Thomas,St. Louis Blues,no,no,yes,/25
+141,Patch Relics,Josh Anderson,Montreal Canadiens,no,no,yes,/25
+142,Patch Relics,Jesse Puljujarvi,Edmonton Oilers,no,no,yes,/25
+143,Patch Relics,Josh Bailey,New York Islanders,no,yes,yes,/25
+144,Patch Relics,Dougie Hamilton,New Jersey Devils,no,no,yes,/25
+145,Patch Relics,Alex Nedeljkovic,Detroit Red Wings,no,yes,yes,/25
+146,Patch Relics,Ryan O'Reilly,St. Louis Blues,no,no,yes,/25
+147,Patch Relics,Martin Necas,Carolina Hurricanes,no,no,yes,/25
+149,Patch Relics,Carter Hart,Philadelphia Flyers,no,yes,yes,/25
+150,Patch Relics,Marc-Andre Fleury,Minnesota Wild,no,yes,yes,/25
+152,Patch Relics,Jake Oettinger,Dallas Stars,no,yes,yes,/25
+153,Patch Relics,Ilya Sorokin,New York Islanders,no,no,yes,/25
+155,Patch Relics,Boone Jenner,Columbus Blue Jackets,no,no,yes,/25
+157,Patch Relics,Jared McCann,Seattle Kraken,no,no,yes,/25
+159,Patch Relics,Elvis Merzlikins,Columbus Blue Jackets,no,yes,yes,/25
+160,Patch Relics,Philipp Grubauer,Seattle Kraken,no,no,yes,/25
+161,Patch Relics,Miro Heiskanen,Dallas Stars,no,yes,yes,/25
+163,Patch Relics,Alexander Barabanov,San Jose Sharks,no,yes,yes,/25
+164,Patch Relics,Shayne Gostisbehere,Arizona Coyotes,no,no,yes,/25
+165,Patch Relics,Tim Stutzle,Ottawa Senators,no,yes,yes,/25
+166,Patch Relics,Yanni Gourde,Seattle Kraken,no,no,yes,/25
+169,Patch Relics,Jack Hughes,New Jersey Devils,no,no,yes,/25
+171,Patch Relics,Victor Olofsson,Buffalo Sabres,no,no,yes,/25
+173,Patch Relics,Brock Nelson,New York Islanders,no,no,yes,/25
+175,Patch Relics,Dylan Cozens,Buffalo Sabres,no,no,yes,/25
+176,Patch Relics,Connor McMichael,Washington Capitals,no,no,yes,/25
+177,Patch Relics,Jean-Gabriel Pageau,New York Islanders,no,no,yes,/25
+179,Patch Relics,Anders Lee,New York Islanders,no,yes,yes,/25
+180,Patch Relics,Adam Fox,New York Rangers,no,no,yes,/25
+181,Patch Relics,Aleksander Barkov,Florida Panthers,no,yes,yes,/25
+182,Patch Relics,Alex Ovechkin,Washington Capitals,no,yes,yes,/25
+183,Patch Relics,Andrei Svechnikov,Carolina Hurricanes,no,yes,yes,/25
+184,Patch Relics,Andrei Vasilevskiy,Tampa Bay Lightning,no,yes,yes,/25
+185,Patch Relics,Brad Marchand,Boston Bruins,no,yes,yes,/25
+186,Patch Relics,Brady Tkachuk,Ottawa Senators,no,yes,yes,/25
+187,Patch Relics,Brayden Point,Tampa Bay Lightning,no,no,yes,/25
+188,Patch Relics,Cale Makar,Colorado Avalanche,no,yes,yes,/25
+190,Patch Relics,Connor McDavid,Edmonton Oilers,no,yes,yes,/25
+191,Patch Relics,Devon Toews,Colorado Avalanche,no,no,yes,/25
+192,Patch Relics,Igor Shesterkin,New York Rangers,no,no,yes,/25
+195,Patch Relics,Jacob Markstrom,Calgary Flames,no,yes,yes,/25
+196,Patch Relics,Jake Guentzel,Pittsburgh Penguins,no,yes,yes,/25
+197,Patch Relics,John Tavares,Toronto Maple Leafs,no,yes,yes,/25
+200,Patch Relics,Auston Matthews,Toronto Maple Leafs,no,yes,yes,/25
+202,Patch Relics,Kirill Kaprizov,Minnesota Wild,no,no,yes,/25
+203,Patch Relics,Kris Letang,Pittsburgh Penguins,no,yes,yes,/25
+204,Patch Relics,Kyle Connor,Winnipeg Jets,no,yes,yes,/25
+205,Patch Relics,Leon Draisaitl,Edmonton Oilers,no,yes,yes,/25
+206,Patch Relics,Mark Stone,Vegas Golden Knights,no,yes,yes,/25
+208,Patch Relics,Nathan MacKinnon,Colorado Avalanche,no,no,yes,/25
+209,Patch Relics,Quinn Hughes,Vancouver Canucks,no,yes,yes,/25
+212,Patch Relics,Sidney Crosby,Pittsburgh Penguins,no,yes,yes,/25
+215,Patch Relics,Tristan Jarry,Pittsburgh Penguins,no,no,yes,/25
+216,Patch Relics,Brayden Schenn,St. Louis Blues,no,no,yes,/25
+217,Patch Relics,Lucas Raymond,Detroit Red Wings,no,yes,yes,/25
+221,Patch Relics,Anton Lundell,Florida Panthers,no,no,yes,/25
+222,Patch Relics,Michael Bunting,Toronto Maple Leafs,no,no,yes,/25
+223,Patch Relics,Dawson Mercer,New Jersey Devils,no,yes,yes,/25
+227,Patch Relics,Quinton Byfield,Los Angeles Kings,no,yes,yes,/25
+231,Patch Relics,Cole Sillinger,Columbus Blue Jackets,no,yes,yes,/25
+233,Patch Relics,Jeremy Swayman,Boston Bruins,no,yes,yes,/25
+234,Patch Relics,Artemi Panarin,New York Rangers,no,no,yes,/25
+235,Patch Relics,Charlie McAvoy,Boston Bruins,no,no,yes,/25
+236,Patch Relics,Mitch Marner,Toronto Maple Leafs,no,no,yes,/25
+238,Patch Relics,Karel Vejmelka,Arizona Coyotes,no,no,yes,/25
+239,Patch Relics,Evgeni Malkin,Pittsburgh Penguins,no,no,yes,/25
+240,Patch Relics,Frederik Andersen,Carolina Hurricanes,no,no,yes,/25
+241,Patch Relics,Gabriel Landeskog,Colorado Avalanche,no,yes,yes,/25
+242,Patch Relics,Alexis Lafreniere,New York Rangers,no,yes,yes,/25
+243,Patch Relics,Cole Perfetti,Winnipeg Jets,no,yes,yes,/25
+244,Patch Relics,William Karlsson,Vegas Golden Knights,no,yes,yes,/25
+246,Patch Relics,Jordan Kyrou,St. Louis Blues,no,yes,yes,/25
+247,Patch Relics,Tanner Jeannot,Nashville Predators,no,yes,yes,/25
+248,Patch Relics,Morgan Rielly,Toronto Maple Leafs,no,no,yes,/25
+249,Patch Relics,Mikko Rantanen,Colorado Avalanche,no,yes,yes,/25
+250,Patch Relics,Chris Kreider,New York Rangers,no,no,yes,/25
+254,Patch Relics,Patrice Bergeron,Boston Bruins,no,no,yes,/25
+256,Patch Relics,Timo Meier,San Jose Sharks,no,yes,yes,/25
+260,Patch Relics,Andrew Copp,Detroit Red Wings,no,no,yes,/25
+261,Rookies Patch Relics,Samuel Fagemo,Los Angeles Kings,yes,yes,yes,/35
+262,Rookies Patch Relics,Braden Schneider,New York Rangers,yes,yes,yes,/35
+263,Rookies Patch Relics,Fredrik Karlstrom,Dallas Stars,yes,yes,yes,/35
+264,Rookies Patch Relics,Bobby Brink,Philadelphia Flyers,yes,yes,yes,/35
+267,Rookies Patch Relics,Isaac Ratcliffe,Philadelphia Flyers,yes,yes,yes,/35
+268,Rookies Patch Relics,Mads Sogaard,Ottawa Senators,yes,yes,yes,/35
+269,Rookies Patch Relics,Noah Cates,Philadelphia Flyers,yes,yes,yes,/35
+271,Rookies Patch Relics,Alex Vlasic,Chicago Blackhawks,yes,yes,yes,/35
+272,Rookies Patch Relics,Zack Hayes,Vegas Golden Knights,yes,yes,yes,/35
+274,Rookies Patch Relics,Thomas Bordeleau,San Jose Sharks,yes,yes,yes,/35
+277,Rookies Patch Relics,Matias Maccelli,Arizona Coyotes,yes,yes,yes,/35
+278,Rookies Patch Relics,Mark Kastelic,Ottawa Senators,yes,yes,yes,/35
+279,Rookies Patch Relics,Dylan Samberg,Winnipeg Jets,yes,yes,yes,/35
+280,Rookies Patch Relics,Pyotr Kochetkov,Carolina Hurricanes,yes,yes,yes,/35
+281,Rookies Patch Relics,Nikita Okhotiuk,New Jersey Devils,yes,yes,yes,/35
+282,Rookies Patch Relics,Erik Kallgren,Toronto Maple Leafs,yes,yes,yes,/35
+283,Rookies Patch Relics,Marc McLaughlin,Boston Bruins,yes,yes,yes,/35
+284,Rookies Patch Relics,Nick Blankenburg,Columbus Blue Jackets,yes,yes,yes,/35
+286,Rookies Patch Relics,Reilly Walsh,New Jersey Devils,yes,yes,yes,/35
+287,Rookies Patch Relics,Ronnie Attard,Philadelphia Flyers,yes,yes,yes,/35
+288,Rookies Patch Relics,Brayden Tracey,Anaheim Ducks,yes,yes,yes,/35
+289,Rookies Patch Relics,Kaedan Korczak,Vegas Golden Knights,yes,yes,yes,/35
+290,Rookies Patch Relics,Vladislav Kolyachonok,Arizona Coyotes,yes,yes,yes,/35
+291,Rookies Patch Relics,Trey Fix-Wolansky,Columbus Blue Jackets,yes,yes,yes,/35
+292,Rookies Patch Relics,Michael Eyssimont,Winnipeg Jets,yes,yes,yes,/35
+293,Rookies Patch Relics,Ben Meyers,Colorado Avalanche,yes,yes,yes,/35
+294,Rookies Patch Relics,Filip Hallander,Pittsburgh Penguins,yes,yes,yes,/35
+295,Rookies Patch Relics,Jack McBain,Arizona Coyotes,yes,yes,yes,/35
+297,Rookies Patch Relics,Nick Abruzzese,Toronto Maple Leafs,yes,yes,yes,/35
+298,Rookies Patch Relics,Chase Pearson,Detroit Red Wings,yes,yes,yes,/35
+299,Rookies Patch Relics,Valtteri Puustinen,Pittsburgh Penguins,yes,yes,yes,/35
+300,Rookies Patch Relics,Jordan Harris,Montreal Canadiens,yes,yes,yes,/35
+301,Rookies SP Patch Relics,Juraj Slafkovsky,Montreal Canadiens,yes,yes,yes,/35
+302,Rookies SP Patch Relics,Samuel Poulin,Pittsburgh Penguins,yes,yes,yes,/35
+303,Rookies SP Patch Relics,Brandt Clarke,Los Angeles Kings,yes,yes,yes,/35
+304,Rookies SP Patch Relics,Elmer Soderblom,Detroit Red Wings,yes,yes,yes,/35
+305,Rookies SP Patch Relics,Andrei Kuzmenko,Vancouver Canucks,yes,yes,yes,/35
+306,Rookies SP Patch Relics,Shane Wright,Seattle Kraken,yes,yes,yes,/35
+309,Rookies SP Patch Relics,Arber Xhekaj,Montreal Canadiens,yes,yes,yes,/35
+310,Rookies SP Patch Relics,David Jiricek,Columbus Blue Jackets,yes,yes,yes,/35
+311,Rookies SP Patch Relics,Lukas Dostal,Anaheim Ducks,yes,yes,yes,/35
+312,Rookies SP Patch Relics,Dylan Guenther,Arizona Coyotes,yes,yes,yes,/35
+313,Rookies SP Patch Relics,Jonatan Berggren,Detroit Red Wings,yes,yes,yes,/35
+314,Rookies SP Patch Relics,Jake Sanderson,Ottawa Senators,yes,yes,yes,/35
+315,Rookies SP Patch Relics,Kaiden Guhle,Montreal Canadiens,yes,yes,yes,/35
+316,Rookies SP Patch Relics,Wyatt Johnston,Dallas Stars,yes,yes,yes,/35
+317,Rookies SP Patch Relics,Dylan Holloway,Edmonton Oilers,yes,yes,yes,/35
+318,Rookies SP Patch Relics,Lukas Reichel,Chicago Blackhawks,yes,yes,yes,/35
+319,Rookies SP Patch Relics,Jacob Perreault,Anaheim Ducks,yes,yes,yes,/35
+320,Rookies SP Patch Relics,Marco Rossi,Minnesota Wild,yes,yes,yes,/35
+321,Rookies SP Patch Relics,Kent Johnson,Columbus Blue Jackets,yes,yes,yes,/35
+322,Rookies SP Patch Relics,Jack Quinn,Buffalo Sabres,yes,yes,yes,/35
+323,Rookies SP Patch Relics,Matty Beniers,Seattle Kraken,yes,yes,yes,/35
+324,Rookies SP Patch Relics,Matt Boldy,Minnesota Wild,yes,yes,yes,/35
+325,Rookies SP Patch Relics,Owen Power,Buffalo Sabres,yes,yes,yes,/35
+327,Legends SP Patch Relics,Ray Bourque,Boston Bruins,no,yes,yes,/10
+331,Legends SP Patch Relics,Dominik Hasek,Buffalo Sabres,no,yes,yes,/10
+335,Legends SP Patch Relics,Peter Bondra,Washington Capitals,no,yes,yes,/10
+348,Legends SP Patch Relics,Marcel Dionne,Los Angeles Kings,no,yes,yes,/10
+349,Legends SP Patch Relics,Mario Lemieux,Pittsburgh Penguins,no,yes,yes,/10
+182,Photo Variations,Alex Ovechkin,Washington Capitals,no,no,no,
+184,Photo Variations,Andrei Vasilevskiy,Tampa Bay Lightning,no,no,no,
+188,Photo Variations,Cale Makar,Colorado Avalanche,no,no,no,
+190,Photo Variations,Connor McDavid,Edmonton Oilers,no,no,no,
+192,Photo Variations,Igor Shesterkin,New York Rangers,no,no,no,
+200,Photo Variations,Auston Matthews,Toronto Maple Leafs,no,no,no,
+201,Photo Variations,Jonathan Huberdeau,Calgary Flames,no,no,no,
+202,Photo Variations,Kirill Kaprizov,Minnesota Wild,no,no,no,
+205,Photo Variations,Leon Draisaitl,Edmonton Oilers,no,no,no,
+207,Photo Variations,Matthew Tkachuk,Calgary Flames,no,no,no,
+208,Photo Variations,Nathan MacKinnon,Colorado Avalanche,no,no,no,
+212,Photo Variations,Sidney Crosby,Pittsburgh Penguins,no,no,no,
+213,Photo Variations,Steven Stamkos,Tampa Bay Lightning,no,no,no,
+317,Photo Variations,Dylan Holloway,Edmonton Oilers,yes,no,no,
+320,Photo Variations,Marco Rossi,Minnesota Wild,yes,no,no,
+321,Photo Variations,Kent Johnson,Columbus Blue Jackets,yes,no,no,
+322,Photo Variations,Jack Quinn,Buffalo Sabres,yes,no,no,
+323,Photo Variations,Matty Beniers,Seattle Kraken,yes,no,no,
+324,Photo Variations,Matt Boldy,Minnesota Wild,yes,no,no,
+325,Photo Variations,Owen Power,Buffalo Sabres,yes,no,no,
+370,Photo Variations,Lukas Reichel,Chicago Blackhawks,yes,no,no,
+190,Photo Variations Achievements,Connor McDavid,Edmonton Oilers,no,no,no,ePack exclusive
+212,Photo Variations Achievements,Sidney Crosby,Pittsburgh Penguins,no,no,no,ePack exclusive
+324,Photo Variations Achievements,Matt Boldy,Minnesota Wild,yes,no,no,ePack exclusive
+325,Photo Variations Achievements,Owen Power,Buffalo Sabres,yes,no,no,ePack exclusive
+R-1,'51 Retros,Sam Reinhart,Florida Panthers,no,no,no,
+R-2,'51 Retros,Cale Makar,Colorado Avalanche,no,no,no,
+R-3,'51 Retros,Tyler Bertuzzi,Detroit Red Wings,no,no,no,
+R-4,'51 Retros,Jeremy Swayman,Boston Bruins,no,no,no,
+R-5,'51 Retros,Yanni Gourde,Seattle Kraken,no,no,no,
+R-6,'51 Retros,Tom Wilson,Washington Capitals,no,no,no,
+R-7,'51 Retros,Mathew Barzal,New York Islanders,no,no,no,
+R-8,'51 Retros,J.T. Miller,Vancouver Canucks,no,no,no,
+R-9,'51 Retros,Carter Hart,Philadelphia Flyers,no,no,no,
+R-10,'51 Retros,Anze Kopitar,Los Angeles Kings,no,no,no,
+R-11,'51 Retros,Patrick Kane,Chicago Blackhawks,no,no,no,
+R-12,'51 Retros,Sean Durzi,Los Angeles Kings,no,no,no,
+R-13,'51 Retros,Josh Norris,Ottawa Senators,no,no,no,
+R-14,'51 Retros,Joe Pavelski,Dallas Stars,no,no,no,
+R-15,'51 Retros,Mark Scheifele,Winnipeg Jets,no,no,no,
+R-16,'51 Retros,Tim Stutzle,Ottawa Senators,no,no,no,
+R-17,'51 Retros,Lucas Raymond,Detroit Red Wings,no,no,no,
+R-18,'51 Retros,Trevor Zegras,Anaheim Ducks,no,no,no,
+R-19,'51 Retros,Eeli Tolvanen,Nashville Predators,no,no,no,
+R-20,'51 Retros,Miro Heiskanen,Dallas Stars,no,no,no,
+R-21,'51 Retros,Sidney Crosby,Pittsburgh Penguins,no,no,no,
+R-22,'51 Retros,Elias Lindholm,Calgary Flames,no,no,no,
+R-23,'51 Retros,Pierre-Luc Dubois,Winnipeg Jets,no,no,no,
+R-24,'51 Retros,Nick Suzuki,Montreal Canadiens,no,no,no,
+R-25,'51 Retros,Jason Robertson,Dallas Stars,no,no,no,
+R-26,'51 Retros,Brad Marchand,Boston Bruins,no,no,no,
+R-27,'51 Retros,Josh Anderson,Montreal Canadiens,no,no,no,
+R-28,'51 Retros,Tristan Jarry,Pittsburgh Penguins,no,no,no,
+R-29,'51 Retros,Josh Morrissey,Winnipeg Jets,no,no,no,
+R-30,'51 Retros,Aleksander Barkov,Florida Panthers,no,no,no,
+R-31,'51 Retros,Mats Zuccarello,Minnesota Wild,no,no,no,
+R-32,'51 Retros,Jared McCann,Seattle Kraken,no,no,no,
+R-33,'51 Retros,Boone Jenner,Columbus Blue Jackets,no,no,no,
+R-34,'51 Retros,Dylan Cozens,Buffalo Sabres,no,no,no,
+R-35,'51 Retros,Alex Iafallo,Los Angeles Kings,no,no,no,
+R-36,'51 Retros,Torey Krug,St. Louis Blues,no,no,no,
+R-37,'51 Retros,Gabriel Landeskog,Colorado Avalanche,no,no,no,
+R-38,'51 Retros,Robert Thomas,St. Louis Blues,no,no,no,
+R-39,'51 Retros,Jesse Puljujarvi,Edmonton Oilers,no,no,no,
+R-40,'51 Retros,Seth Jarvis,Carolina Hurricanes,no,no,no,
+R-41,'51 Retros,Brock Nelson,New York Islanders,no,no,no,
+R-42,'51 Retros,Michael Bunting,Toronto Maple Leafs,no,no,no,
+R-43,'51 Retros,Andrew Copp,Detroit Red Wings,no,no,no,
+R-44,'51 Retros,Drake Batherson,Ottawa Senators,no,no,no,
+R-45,'51 Retros,Brent Burns,Carolina Hurricanes,no,no,no,
+R-46,'51 Retros,Troy Terry,Anaheim Ducks,no,no,no,
+R-47,'51 Retros,Alex Ovechkin,Washington Capitals,no,no,no,
+R-48,'51 Retros,Tanner Jeannot,Nashville Predators,no,no,no,
+R-49,'51 Retros,Jonathan Marchessault,Vegas Golden Knights,no,no,no,
+R-50,'51 Retros,Karel Vejmelka,Arizona Coyotes,no,no,no,
+R-51,'51 Retros,Marco Rossi,Minnesota Wild,yes,no,no,
+R-52,'51 Retros,Matty Beniers,Seattle Kraken,yes,no,no,
+R-53,'51 Retros,Jacob Perreault,Anaheim Ducks,yes,no,no,
+R-54,'51 Retros,Lukas Reichel,Chicago Blackhawks,yes,no,no,
+R-55,'51 Retros,Jack Quinn,Buffalo Sabres,yes,no,no,
+R-56,'51 Retros,Matt Boldy,Minnesota Wild,yes,no,no,
+R-57,'51 Retros,Owen Power,Buffalo Sabres,yes,no,no,
+R-58,'51 Retros,Kent Johnson,Columbus Blue Jackets,yes,no,no,
+R-59,'51 Retros,Mark Kastelic,Ottawa Senators,yes,no,no,
+R-60,'51 Retros,Braden Schneider,New York Rangers,yes,no,no,
+R-61,'51 Retros,Marc McLaughlin,Boston Bruins,yes,no,no,
+R-62,'51 Retros,Alex Vlasic,Chicago Blackhawks,yes,no,no,
+R-63,'51 Retros,Samuel Fagemo,Los Angeles Kings,yes,no,no,
+R-64,'51 Retros,Isaac Ratcliffe,Philadelphia Flyers,yes,no,no,
+R-65,'51 Retros,Kaedan Korczak,Vegas Golden Knights,yes,no,no,
+R-66,'51 Retros,Dylan Samberg,Winnipeg Jets,yes,no,no,
+R-67,'51 Retros,Mads Sogaard,Ottawa Senators,yes,no,no,
+R-68,'51 Retros,Jordan Spence,Los Angeles Kings,yes,no,no,
+R-69,'51 Retros,Thomas Bordeleau,San Jose Sharks,yes,no,no,
+R-70,'51 Retros,Pyotr Kochetkov,Carolina Hurricanes,yes,no,no,
+R-71,'51 Retros,Dylan Holloway,Edmonton Oilers,yes,no,no,
+R-72,'51 Retros,Nick Abruzzese,Toronto Maple Leafs,yes,no,no,
+R-73,'51 Retros,Bobby Brink,Philadelphia Flyers,yes,no,no,
+R-74,'51 Retros,Jack McBain,Arizona Coyotes,yes,no,no,
+R-75,'51 Retros,Jordan Harris,Montreal Canadiens,yes,no,no,
+R-76,'51 Retros,Lukas Dostal,Anaheim Ducks,yes,no,no,
+R-77,'51 Retros,Reilly Walsh,New Jersey Devils,yes,no,no,
+R-78,'51 Retros,Matias Maccelli,Arizona Coyotes,yes,no,no,
+R-79,'51 Retros,Trey Fix-Wolansky,Columbus Blue Jackets,yes,no,no,
+R-80,'51 Retros,Erik Kallgren,Toronto Maple Leafs,yes,no,no,
+R-81,'51 Retros,Paul Coffey,Edmonton Oilers,no,no,no,
+R-82,'51 Retros,Doug Wilson,Chicago Blackhawks,no,no,no,
+R-83,'51 Retros,Ron Hextall,Philadelphia Flyers,no,no,no,
+R-84,'51 Retros,Marcel Dionne,Los Angeles Kings,no,no,no,
+R-85,'51 Retros,Saku Koivu,Montreal Canadiens,no,no,no,
+R-86,'51 Retros,Brett Hull,St. Louis Blues,no,no,no,
+R-87,'51 Retros,Martin Brodeur,New Jersey Devils,no,no,no,
+R-88,'51 Retros,Shayne Corson,Montreal Canadiens,no,no,no,
+R-89,'51 Retros,Cliff Ronning,Vancouver Canucks,no,no,no,
+R-90,'51 Retros,Peter Bondra,Washington Capitals,no,no,no,
+R-91,'51 Retros,Peter Forsberg,Colorado Avalanche,no,no,no,
+R-92,'51 Retros,Lanny McDonald,Calgary Flames,no,no,no,
+R-93,'51 Retros,John Vanbiesbrouck,New York Rangers,no,no,no,
+R-94,'51 Retros,Jonathan Cheechoo,San Jose Sharks,no,no,no,
+R-95,'51 Retros,Mike Gartner,Washington Capitals,no,no,no,
+R-96,'51 Retros,Wayne Gretzky,Edmonton Oilers,no,no,no,
+R-97,'51 Retros,Jarome Iginla,Calgary Flames,no,no,no,
+R-98,'51 Retros,Bobby Orr,Boston Bruins,no,no,no,
+R-99,'51 Retros,Bob Bourne,New York Islanders,no,no,no,
+R-100,'51 Retros,Bernie Nicholls,Los Angeles Kings,no,no,no,
+R-1,'51 Retros Autographs,Sam Reinhart,Florida Panthers,no,yes,no,
+R-2,'51 Retros Autographs,Cale Makar,Colorado Avalanche,no,yes,no,/5
+R-4,'51 Retros Autographs,Jeremy Swayman,Boston Bruins,no,yes,no,
+R-5,'51 Retros Autographs,Yanni Gourde,Seattle Kraken,no,yes,no,
+R-9,'51 Retros Autographs,Carter Hart,Philadelphia Flyers,no,yes,no,
+R-12,'51 Retros Autographs,Sean Durzi,Los Angeles Kings,no,yes,no,
+R-13,'51 Retros Autographs,Josh Norris,Ottawa Senators,no,yes,no,
+R-14,'51 Retros Autographs,Joe Pavelski,Dallas Stars,no,yes,no,
+R-16,'51 Retros Autographs,Tim Stutzle,Ottawa Senators,no,yes,no,
+R-17,'51 Retros Autographs,Lucas Raymond,Detroit Red Wings,no,yes,no,
+R-20,'51 Retros Autographs,Miro Heiskanen,Dallas Stars,no,yes,no,
+R-21,'51 Retros Autographs,Sidney Crosby,Pittsburgh Penguins,no,yes,no,SP
+R-24,'51 Retros Autographs,Nick Suzuki,Montreal Canadiens,no,yes,no,
+R-26,'51 Retros Autographs,Brad Marchand,Boston Bruins,no,yes,no,SP
+R-28,'51 Retros Autographs,Tristan Jarry,Pittsburgh Penguins,no,yes,no,
+R-30,'51 Retros Autographs,Aleksander Barkov,Florida Panthers,no,yes,no,
+R-31,'51 Retros Autographs,Mats Zuccarello,Minnesota Wild,no,yes,no,
+R-32,'51 Retros Autographs,Jared McCann,Seattle Kraken,no,yes,no,
+R-33,'51 Retros Autographs,Boone Jenner,Columbus Blue Jackets,no,yes,no,
+R-34,'51 Retros Autographs,Dylan Cozens,Buffalo Sabres,no,yes,no,
+R-35,'51 Retros Autographs,Alex Iafallo,Los Angeles Kings,no,yes,no,
+R-36,'51 Retros Autographs,Torey Krug,St. Louis Blues,no,yes,no,
+R-37,'51 Retros Autographs,Gabriel Landeskog,Colorado Avalanche,no,yes,no,SP
+R-38,'51 Retros Autographs,Robert Thomas,St. Louis Blues,no,yes,no,
+R-42,'51 Retros Autographs,Michael Bunting,Toronto Maple Leafs,no,yes,no,SP
+R-43,'51 Retros Autographs,Andrew Copp,Detroit Red Wings,no,yes,no,/5
+R-44,'51 Retros Autographs,Drake Batherson,Ottawa Senators,no,yes,no,
+R-45,'51 Retros Autographs,Brent Burns,Carolina Hurricanes,no,yes,no,SP
+R-47,'51 Retros Autographs,Alex Ovechkin,Washington Capitals,no,yes,no,SP
+R-48,'51 Retros Autographs,Tanner Jeannot,Nashville Predators,no,yes,no,
+R-49,'51 Retros Autographs,Jonathan Marchessault,Vegas Golden Knights,no,yes,no,
+R-50,'51 Retros Autographs,Karel Vejmelka,Arizona Coyotes,no,yes,no,
+R-51,'51 Retros Rookies Autographs,Marco Rossi,Minnesota Wild,yes,yes,no,SP
+R-52,'51 Retros Rookies Autographs,Matty Beniers,Seattle Kraken,yes,yes,no,SP
+R-53,'51 Retros Rookies Autographs,Jacob Perreault,Anaheim Ducks,yes,yes,no,SP
+R-54,'51 Retros Rookies Autographs,Lukas Reichel,Chicago Blackhawks,yes,yes,no,SP
+R-55,'51 Retros Rookies Autographs,Jack Quinn,Buffalo Sabres,yes,yes,no,SP
+R-56,'51 Retros Rookies Autographs,Matt Boldy,Minnesota Wild,yes,yes,no,SP
+R-57,'51 Retros Rookies Autographs,Owen Power,Buffalo Sabres,yes,yes,no,SP
+R-58,'51 Retros Rookies Autographs,Kent Johnson,Columbus Blue Jackets,yes,yes,no,SP
+R-59,'51 Retros Rookies Autographs,Mark Kastelic,Ottawa Senators,yes,yes,no,
+R-60,'51 Retros Rookies Autographs,Braden Schneider,New York Rangers,yes,yes,no,
+R-61,'51 Retros Rookies Autographs,Marc McLaughlin,Boston Bruins,yes,yes,no,
+R-62,'51 Retros Rookies Autographs,Alex Vlasic,Chicago Blackhawks,yes,yes,no,
+R-63,'51 Retros Rookies Autographs,Samuel Fagemo,Los Angeles Kings,yes,yes,no,
+R-64,'51 Retros Rookies Autographs,Isaac Ratcliffe,Philadelphia Flyers,yes,yes,no,
+R-65,'51 Retros Rookies Autographs,Kaedan Korczak,Vegas Golden Knights,yes,yes,no,
+R-66,'51 Retros Rookies Autographs,Dylan Samberg,Winnipeg Jets,yes,yes,no,
+R-67,'51 Retros Rookies Autographs,Mads Sogaard,Ottawa Senators,yes,yes,no,
+R-68,'51 Retros Rookies Autographs,Jordan Spence,Los Angeles Kings,yes,yes,no,
+R-69,'51 Retros Rookies Autographs,Thomas Bordeleau,San Jose Sharks,yes,yes,no,
+R-70,'51 Retros Rookies Autographs,Pyotr Kochetkov,Carolina Hurricanes,yes,yes,no,
+R-71,'51 Retros Rookies Autographs,Dylan Holloway,Edmonton Oilers,yes,yes,no,
+R-72,'51 Retros Rookies Autographs,Nick Abruzzese,Toronto Maple Leafs,yes,yes,no,
+R-73,'51 Retros Rookies Autographs,Bobby Brink,Philadelphia Flyers,yes,yes,no,
+R-74,'51 Retros Rookies Autographs,Jack McBain,Arizona Coyotes,yes,yes,no,
+R-75,'51 Retros Rookies Autographs,Jordan Harris,Montreal Canadiens,yes,yes,no,
+R-76,'51 Retros Rookies Autographs,Lukas Dostal,Anaheim Ducks,yes,yes,no,
+R-77,'51 Retros Rookies Autographs,Reilly Walsh,New Jersey Devils,yes,yes,no,
+R-78,'51 Retros Rookies Autographs,Matias Maccelli,Arizona Coyotes,yes,yes,no,
+R-79,'51 Retros Rookies Autographs,Trey Fix-Wolansky,Columbus Blue Jackets,yes,yes,no,
+R-80,'51 Retros Rookies Autographs,Erik Kallgren,Toronto Maple Leafs,yes,yes,no,
+R-83,'51 Retros Legends Autographs,Ron Hextall,Philadelphia Flyers,no,yes,no,
+R-84,'51 Retros Legends Autographs,Marcel Dionne,Los Angeles Kings,no,yes,no,
+R-85,'51 Retros Legends Autographs,Saku Koivu,Montreal Canadiens,no,yes,no,
+R-87,'51 Retros Legends Autographs,Martin Brodeur,New Jersey Devils,no,yes,no,
+R-88,'51 Retros Legends Autographs,Shayne Corson,Montreal Canadiens,no,yes,no,
+R-90,'51 Retros Legends Autographs,Peter Bondra,Washington Capitals,no,yes,no,
+R-91,'51 Retros Legends Autographs,Peter Forsberg,Colorado Avalanche,no,yes,no,
+R-92,'51 Retros Legends Autographs,Lanny McDonald,Calgary Flames,no,yes,no,
+R-93,'51 Retros Legends Autographs,John Vanbiesbrouck,New York Rangers,no,yes,no,
+R-94,'51 Retros Legends Autographs,Jonathan Cheechoo,San Jose Sharks,no,yes,no,
+R-95,'51 Retros Legends Autographs,Mike Gartner,Washington Capitals,no,yes,no,
+R-96,'51 Retros Legends Autographs,Wayne Gretzky,Edmonton Oilers,no,yes,no,SSP
+R-97,'51 Retros Legends Autographs,Jarome Iginla,Calgary Flames,no,yes,no,
+R-98,'51 Retros Legends Autographs,Bobby Orr,Boston Bruins,no,yes,no,SSP
+R-100,'51 Retros Legends Autographs,Bernie Nicholls,Los Angeles Kings,no,yes,no,
+29,1951-52 Parkhurst Autograph Buybacks Redemption,Milt Schmidt,Boston Bruins,no,yes,no,Vintage card buyback redemption; Hobby/ePack exclusive
+32,1951-52 Parkhurst Autograph Buybacks Redemption,Ray Barry,Boston Bruins,no,yes,no,Vintage card buyback redemption; Hobby/ePack exclusive
+37,1951-52 Parkhurst Autograph Buybacks Redemption,Bill Gadsby,Chicago Blackhawks,no,yes,no,Vintage card buyback redemption; Hobby/ePack exclusive
+45,1951-52 Parkhurst Autograph Buybacks Redemption,Fred Hucul,Chicago Blackhawks,no,yes,no,Vintage card buyback redemption; Hobby/ePack exclusive
+51,1951-52 Parkhurst Autograph Buybacks Redemption,Pete Babando,Chicago Blackhawks,no,yes,no,Vintage card buyback redemption; Hobby/ePack exclusive
+54,1951-52 Parkhurst Autograph Buybacks Redemption,Marty Pavelich,Detroit Red Wings,no,yes,no,Vintage card buyback redemption; Hobby/ePack exclusive
+63,1951-52 Parkhurst Autograph Buybacks Redemption,Alex Delvecchio,Detroit Red Wings,no,yes,no,Vintage card buyback redemption; Hobby/ePack exclusive
+71,1951-52 Parkhurst Autograph Buybacks Redemption,Danny Lewicki,Toronto Maple Leafs,no,yes,no,Vintage card buyback redemption; Hobby/ePack exclusive
+95,1951-52 Parkhurst Autograph Buybacks Redemption,Paul Ronty,New York Rangers,no,yes,no,Vintage card buyback redemption; Hobby/ePack exclusive
+FB-1,50s Flashbacks,Color TV Introduced,,no,no,no,
+FB-2,50s Flashbacks,Electricity from Nuclear Power,,no,no,no,
+FB-3,50s Flashbacks,Harry Truman 33rd President,,no,no,no,
+FB-4,50s Flashbacks,The Great Flood of Kansas,,no,no,no,
+FB-5,50s Flashbacks,Laysan Albatross is Hatched,,no,no,no,
+FB-6,50s Flashbacks,Banana Cream Pie,,no,no,no,
+FB-7,50s Flashbacks,Coast-to-Coast Direct Dialing,,no,no,no,
+FB-8,50s Flashbacks,Leidse Astronomers,,no,no,no,
+FB-9,50s Flashbacks,1st North Pole Jet Crossing,,no,no,no,
+FB-10,50s Flashbacks,United Nations Publishes Stamps,,no,no,no,
+FB-11,50s Flashbacks,Video Tape Recorder Invented,,no,no,no,
+FB-12,50s Flashbacks,Power Steering Invented,,no,no,no,
+FB-13,50s Flashbacks,Gordie Howe wins Art Ross Trophy,Detroit Red Wings,no,no,no,
+FB-14,50s Flashbacks,X-Ray Machine,,no,no,no,
+FB-15,50s Flashbacks,Gallon of Gas $0.27,,no,no,no,
+AS-1,All-Star Legends,Wayne Gretzky,Los Angeles Kings,no,no,no,
+AS-2,All-Star Legends,Gordie Howe,Detroit Red Wings,no,no,no,
+AS-3,All-Star Legends,Bobby Orr,Boston Bruins,no,no,no,
+AS-4,All-Star Legends,Mario Lemieux,Pittsburgh Penguins,no,no,no,
+AS-5,All-Star Legends,Mike Bossy,New York Islanders,no,no,no,
+AS-6,All-Star Legends,Teemu Selanne,Anaheim Ducks,no,no,no,
+AS-7,All-Star Legends,Steve Yzerman,Detroit Red Wings,no,no,no,
+AS-8,All-Star Legends,Bobby Hull,Chicago Blackhawks,no,no,no,
+AS-9,All-Star Legends,Guy Lafleur,Montreal Canadiens,no,no,no,
+AS-10,All-Star Legends,Jaromir Jagr,Pittsburgh Penguins,no,no,no,
+AS-11,All-Star Legends,Stan Mikita,Chicago Blackhawks,no,no,no,
+AS-12,All-Star Legends,Mark Messier,Edmonton Oilers,no,no,no,
+AS-13,All-Star Legends,Phil Esposito,Boston Bruins,no,no,no,
+AS-14,All-Star Legends,Marcel Dionne,Los Angeles Kings,no,no,no,
+AS-15,All-Star Legends,Paul Coffey,Edmonton Oilers,no,no,no,
+AS-16,All-Star Legends,Ray Bourque,Boston Bruins,no,no,no,
+AS-17,All-Star Legends,Martin Brodeur,New Jersey Devils,no,no,no,
+AS-18,All-Star Legends,Brian Leetch,New York Rangers,no,no,no,
+AS-19,All-Star Legends,Pat LaFontaine,New York Islanders,no,no,no,
+AS-20,All-Star Legends,Patrick Roy,Montreal Canadiens,no,no,no,
+AS-22,All-Star Legends Achievements,Gordie Howe,Detroit Red Wings,no,no,no,ePack exclusive
+AS-26,All-Star Legends Achievements,Guy Lafleur,Montreal Canadiens,no,no,no,ePack exclusive
+AS-21,All-Star Legends Auto Achievements,Wayne Gretzky,Los Angeles Kings,no,yes,no,ePack exclusive; /25
+AS-23,All-Star Legends Auto Achievements,Martin Brodeur,New Jersey Devils,no,yes,no,ePack exclusive; /25
+AS-24,All-Star Legends Auto Achievements,Mario Lemieux,Pittsburgh Penguins,no,yes,no,ePack exclusive; /25
+AS-25,All-Star Legends Auto Achievements,Bobby Orr,Boston Bruins,no,yes,no,ePack exclusive; /25
+JH-1,Jukebox Heroes,Alex Ovechkin,Washington Capitals,no,no,no,
+JH-2,Jukebox Heroes,Connor McDavid,Edmonton Oilers,no,no,no,
+JH-3,Jukebox Heroes,Nathan MacKinnon,Colorado Avalanche,no,no,no,
+JH-4,Jukebox Heroes,Kirill Kaprizov,Minnesota Wild,no,no,no,
+JH-5,Jukebox Heroes,Sidney Crosby,Pittsburgh Penguins,no,no,no,
+JH-6,Jukebox Heroes,Auston Matthews,Toronto Maple Leafs,no,no,no,
+JH-7,Jukebox Heroes,Jack Hughes,New Jersey Devils,no,no,no,
+JH-8,Jukebox Heroes,Jonathan Huberdeau,Florida Panthers,no,no,no,
+JH-9,Jukebox Heroes,Leon Draisaitl,Edmonton Oilers,no,no,no,
+JH-10,Jukebox Heroes,Miro Heiskanen,Dallas Stars,no,no,no,
+JH-11,Jukebox Heroes,Sebastian Aho,Carolina Hurricanes,no,no,no,
+JH-12,Jukebox Heroes,Patrick Kane,Chicago Blackhawks,no,no,no,
+JH-13,Jukebox Heroes,Brad Marchand,Boston Bruins,no,no,no,
+JH-14,Jukebox Heroes,Matthew Tkachuk,Calgary Flames,no,no,no,
+JH-15,Jukebox Heroes,Lucas Raymond,Detroit Red Wings,no,no,no,
+JH-16,Jukebox Heroes,Brady Tkachuk,Ottawa Senators,no,no,no,
+JH-17,Jukebox Heroes,Cole Caufield,Montreal Canadiens,no,no,no,
+JH-18,Jukebox Heroes,Quinn Hughes,Vancouver Canucks,no,no,no,
+JH-19,Jukebox Heroes,Jason Robertson,Dallas Stars,no,no,no,
+JH-20,Jukebox Heroes,Nikita Kucherov,Tampa Bay Lightning,no,no,no,
+JH-1,Jukebox Heroes Autographs,Alex Ovechkin,Washington Capitals,no,yes,no,/10; Hobby/ePack exclusive
+JH-2,Jukebox Heroes Autographs,Connor McDavid,Edmonton Oilers,no,yes,no,/10; Hobby/ePack exclusive
+JH-8,Jukebox Heroes Autographs,Jonathan Huberdeau,Florida Panthers,no,yes,no,/25; Hobby/ePack exclusive
+JH-9,Jukebox Heroes Autographs,Leon Draisaitl,Edmonton Oilers,no,yes,no,/10; Hobby/ePack exclusive
+JH-10,Jukebox Heroes Autographs,Miro Heiskanen,Dallas Stars,no,yes,no,/25; Hobby/ePack exclusive
+JH-13,Jukebox Heroes Autographs,Brad Marchand,Boston Bruins,no,yes,no,/25; Hobby/ePack exclusive
+JH-14,Jukebox Heroes Autographs,Matthew Tkachuk,Calgary Flames,no,yes,no,/10; Hobby/ePack exclusive
+JH-15,Jukebox Heroes Autographs,Lucas Raymond,Detroit Red Wings,no,yes,no,/25; Hobby/ePack exclusive
+JH-16,Jukebox Heroes Autographs,Brady Tkachuk,Ottawa Senators,no,yes,no,/10; Hobby/ePack exclusive
+JH-18,Jukebox Heroes Autographs,Quinn Hughes,Vancouver Canucks,no,yes,no,/25; Hobby/ePack exclusive
+TR-1,Tomorrow's Riches,Trevor Zegras,Anaheim Ducks,no,no,no,
+TR-2,Tomorrow's Riches,Cole Caufield,Montreal Canadiens,no,no,no,
+TR-3,Tomorrow's Riches,Jeremy Swayman,Boston Bruins,no,no,no,
+TR-4,Tomorrow's Riches,Moritz Seider,Detroit Red Wings,no,no,no,
+TR-5,Tomorrow's Riches,Mason McTavish,Anaheim Ducks,no,no,no,
+TR-6,Tomorrow's Riches,Tanner Jeannot,Nashville Predators,no,no,no,
+TR-7,Tomorrow's Riches,William Eklund,San Jose Sharks,no,no,no,
+TR-8,Tomorrow's Riches,Matt Boldy,Minnesota Wild,yes,no,no,
+TR-9,Tomorrow's Riches,Quinton Byfield,Los Angeles Kings,no,no,no,
+TR-10,Tomorrow's Riches,Spencer Knight,Florida Panthers,no,no,no,
+TR-11,Tomorrow's Riches,Kent Johnson,Columbus Blue Jackets,yes,no,no,
+TR-12,Tomorrow's Riches,Jack Quinn,Buffalo Sabres,yes,no,no,
+TR-13,Tomorrow's Riches,Jamie Drysdale,Anaheim Ducks,no,no,no,
+TR-14,Tomorrow's Riches,Alex Newhook,Colorado Avalanche,no,no,no,
+TR-15,Tomorrow's Riches,Dawson Mercer,New Jersey Devils,no,no,no,
+TR-16,Tomorrow's Riches,Alex Turcotte,Los Angeles Kings,no,no,no,
+TR-17,Tomorrow's Riches,Lucas Raymond,Detroit Red Wings,no,no,no,
+TR-18,Tomorrow's Riches,Seth Jarvis,Carolina Hurricanes,no,no,no,
+TR-19,Tomorrow's Riches,Philip Tomasino,Nashville Predators,no,no,no,
+TR-20,Tomorrow's Riches,Cole Perfetti,Winnipeg Jets,no,no,no,
+TR-21,Tomorrow's Riches,Cole Sillinger,Columbus Blue Jackets,no,no,no,
+TR-22,Tomorrow's Riches,Marco Rossi,Minnesota Wild,yes,no,no,
+TR-23,Tomorrow's Riches,Alexander Holtz,New Jersey Devils,no,no,no,
+TR-24,Tomorrow's Riches,Cam York,Philadelphia Flyers,no,no,no,
+TR-25,Tomorrow's Riches,Vasily Podkolzin,Vancouver Canucks,no,no,no,
+TR-26,Tomorrow's Riches,Lukas Reichel,Chicago Blackhawks,yes,no,no,
+TR-27,Tomorrow's Riches,Owen Power,Buffalo Sabres,yes,no,no,
+TR-28,Tomorrow's Riches,Matty Beniers,Seattle Kraken,yes,no,no,
+TR-29,Tomorrow's Riches,Anton Lundell,Florida Panthers,no,no,no,
+TR-30,Tomorrow's Riches,Braden Schneider,New York Rangers,yes,no,no,
+TR-3,Tomorrow's Riches Autographs,Jeremy Swayman,Boston Bruins,no,yes,no,/35; Hobby/ePack exclusive
+TR-5,Tomorrow's Riches Autographs,Mason McTavish,Anaheim Ducks,no,yes,no,/35; Hobby/ePack exclusive
+TR-6,Tomorrow's Riches Autographs,Tanner Jeannot,Nashville Predators,no,yes,no,/35; Hobby/ePack exclusive
+TR-7,Tomorrow's Riches Autographs,William Eklund,San Jose Sharks,no,yes,no,/35; Hobby/ePack exclusive
+TR-8,Tomorrow's Riches Autographs,Matt Boldy,Minnesota Wild,yes,yes,no,/35; Hobby/ePack exclusive
+TR-9,Tomorrow's Riches Autographs,Quinton Byfield,Los Angeles Kings,no,yes,no,/35; Hobby/ePack exclusive
+TR-11,Tomorrow's Riches Autographs,Kent Johnson,Columbus Blue Jackets,yes,yes,no,/35; Hobby/ePack exclusive
+TR-12,Tomorrow's Riches Autographs,Jack Quinn,Buffalo Sabres,yes,yes,no,/35; Hobby/ePack exclusive
+TR-15,Tomorrow's Riches Autographs,Dawson Mercer,New Jersey Devils,no,yes,no,/35; Hobby/ePack exclusive
+TR-16,Tomorrow's Riches Autographs,Alex Turcotte,Los Angeles Kings,no,yes,no,/35; Hobby/ePack exclusive
+TR-17,Tomorrow's Riches Autographs,Lucas Raymond,Detroit Red Wings,no,yes,no,/35; Hobby/ePack exclusive
+TR-20,Tomorrow's Riches Autographs,Cole Perfetti,Winnipeg Jets,no,yes,no,/35; Hobby/ePack exclusive
+TR-21,Tomorrow's Riches Autographs,Cole Sillinger,Columbus Blue Jackets,no,yes,no,/35; Hobby/ePack exclusive
+TR-22,Tomorrow's Riches Autographs,Marco Rossi,Minnesota Wild,yes,yes,no,/35; Hobby/ePack exclusive
+TR-23,Tomorrow's Riches Autographs,Alexander Holtz,New Jersey Devils,no,yes,no,/35; Hobby/ePack exclusive
+TR-25,Tomorrow's Riches Autographs,Vasily Podkolzin,Vancouver Canucks,no,yes,no,/35; Hobby/ePack exclusive
+TR-26,Tomorrow's Riches Autographs,Lukas Reichel,Chicago Blackhawks,yes,yes,no,/35; Hobby/ePack exclusive
+TR-27,Tomorrow's Riches Autographs,Owen Power,Buffalo Sabres,yes,yes,no,/35; Hobby/ePack exclusive
+TR-28,Tomorrow's Riches Autographs,Matty Beniers,Seattle Kraken,yes,yes,no,/35; Hobby/ePack exclusive
+TR-29,Tomorrow's Riches Autographs,Anton Lundell,Florida Panthers,no,yes,no,/35; Hobby/ePack exclusive
+TR-30,Tomorrow's Riches Autographs,Braden Schneider,New York Rangers,yes,yes,no,/35; Hobby/ePack exclusive
+WI-1,Wire Images,Ryan Donato,Seattle Kraken,no,no,no,
+WI-2,Wire Images,Alexis Lafreniere,New York Rangers,no,no,no,
+WI-3,Wire Images,Jordan Eberle,Seattle Kraken,no,no,no,
+WI-4,Wire Images,Igor Shesterkin,New York Rangers,no,no,no,
+WI-5,Wire Images,Marc McLaughlin,Boston Bruins,yes,no,no,
+WI-6,Wire Images,Carey Price,Montreal Canadiens,no,no,no,
+WI-7,Wire Images,Lucas Raymond,Detroit Red Wings,no,no,no,
+WI-8,Wire Images,Moritz Seider,Detroit Red Wings,no,no,no,
+WI-9,Wire Images,Seth Jarvis,Carolina Hurricanes,no,no,no,
+WI-10,Wire Images,Miro Heiskanen,Dallas Stars,no,no,no,
+WI-11,Wire Images,Matthew Tkachuk,Calgary Flames,no,no,no,
+WI-12,Wire Images,Jake Guentzel,Pittsburgh Penguins,no,no,no,
+WI-13,Wire Images,Brad Marchand,Boston Bruins,no,no,no,
+WI-14,Wire Images,Sean Durzi,Los Angeles Kings,no,no,no,
+WI-15,Wire Images,Matt Boldy,Minnesota Wild,yes,no,no,
+WI-16,Wire Images,Jason Robertson,Dallas Stars,no,no,no,
+WI-17,Wire Images,Sidney Crosby,Pittsburgh Penguins,no,no,no,
+WI-18,Wire Images,Timo Meier,San Jose Sharks,no,no,no,
+WI-19,Wire Images,Alex Ovechkin,Washington Capitals,no,no,no,
+WI-20,Wire Images,Jonathan Huberdeau,Florida Panthers,no,no,no,
+WI-21,Wire Images,Kirill Kaprizov,Minnesota Wild,no,no,no,
+WI-22,Wire Images,Artemi Panarin,New York Rangers,no,no,no,
+WI-23,Wire Images,Marc-Andre Fleury,Chicago Blackhawks,no,no,no,
+WI-24,Wire Images,Tanner Jeannot,Nashville Predators,no,no,no,
+WI-25,Wire Images,Cale Makar,Colorado Avalanche,no,no,no,
+WI-26,Wire Images,Connor McDavid,Edmonton Oilers,no,no,no,
+WI-27,Wire Images,Jack Hughes,New Jersey Devils,no,no,no,
+WI-28,Wire Images,Claude Giroux,Philadelphia Flyers,no,no,no,
+WI-29,Wire Images,Steven Stamkos,Tampa Bay Lightning,no,no,no,
+WI-30,Wire Images,Patrice Bergeron,Boston Bruins,no,no,no,
+WI-31,Wire Images,Auston Matthews,Toronto Maple Leafs,no,no,no,
+WI-32,Wire Images,Andrei Vasilevskiy,Tampa Bay Lightning,no,no,no,
+WI-33,Wire Images,Trevor Zegras,Anaheim Ducks,no,no,no,
+WI-34,Wire Images,Mitch Marner,Toronto Maple Leafs,no,no,no,
+WI-35,Wire Images,Artturi Lehkonen,Colorado Avalanche,no,no,no,
+WI-2,Wire Images Autographs,Alexis Lafreniere,New York Rangers,no,yes,no,
+WI-3,Wire Images Autographs,Jordan Eberle,Seattle Kraken,no,yes,no,
+WI-5,Wire Images Autographs,Marc McLaughlin,Boston Bruins,yes,yes,no,
+WI-6,Wire Images Autographs,Carey Price,Montreal Canadiens,no,yes,no,SSP
+WI-10,Wire Images Autographs,Miro Heiskanen,Dallas Stars,no,yes,no,
+WI-11,Wire Images Autographs,Matthew Tkachuk,Calgary Flames,no,yes,no,
+WI-12,Wire Images Autographs,Jake Guentzel,Pittsburgh Penguins,no,yes,no,
+WI-13,Wire Images Autographs,Brad Marchand,Boston Bruins,no,yes,no,SP
+WI-14,Wire Images Autographs,Sean Durzi,Los Angeles Kings,no,yes,no,
+WI-15,Wire Images Autographs,Matt Boldy,Minnesota Wild,yes,yes,no,
+WI-18,Wire Images Autographs,Timo Meier,San Jose Sharks,no,yes,no,
+WI-19,Wire Images Autographs,Alex Ovechkin,Washington Capitals,no,yes,no,SSP
+WI-20,Wire Images Autographs,Jonathan Huberdeau,Florida Panthers,no,yes,no,
+WI-23,Wire Images Autographs,Marc-Andre Fleury,Chicago Blackhawks,no,yes,no,SP
+WI-24,Wire Images Autographs,Tanner Jeannot,Nashville Predators,no,yes,no,
+WI-25,Wire Images Autographs,Cale Makar,Colorado Avalanche,no,yes,no,SP
+WI-26,Wire Images Autographs,Connor McDavid,Edmonton Oilers,no,yes,no,SSP
+WI-27,Wire Images Autographs,Jack Hughes,New Jersey Devils,no,yes,no,
+WI-31,Wire Images Autographs,Auston Matthews,Toronto Maple Leafs,no,yes,no,SSP
+WI-32,Wire Images Autographs,Andrei Vasilevskiy,Tampa Bay Lightning,no,yes,no,SP
+MBA-AB,MEM-orable Booklets Autograph Patch,Aleksander Barkov,Florida Panthers,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-AH,MEM-orable Booklets Autograph Patch,Alexander Holtz,New Jersey Devils,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-AL,MEM-orable Booklets Autograph Patch,Alexis Lafreniere,New York Rangers,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-AM,MEM-orable Booklets Autograph Patch,Auston Matthews,Toronto Maple Leafs,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-AV,MEM-orable Booklets Autograph Patch,Andrei Vasilevskiy,Tampa Bay Lightning,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-BM,MEM-orable Booklets Autograph Patch,Brad Marchand,Boston Bruins,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-CM,MEM-orable Booklets Autograph Patch,Connor McDavid,Edmonton Oilers,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-IS,MEM-orable Booklets Autograph Patch,Igor Shesterkin,New York Rangers,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-JE,MEM-orable Booklets Autograph Patch,Joel Eriksson Ek,Minnesota Wild,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-JN,MEM-orable Booklets Autograph Patch,Josh Norris,Ottawa Senators,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-JP,MEM-orable Booklets Autograph Patch,Joe Pavelski,Dallas Stars,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-JS,MEM-orable Booklets Autograph Patch,Juuse Saros,Nashville Predators,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-LD,MEM-orable Booklets Autograph Patch,Leon Draisaitl,Edmonton Oilers,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-LE,MEM-orable Booklets Autograph Patch,Anders Lee,New York Islanders,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-MC,MEM-orable Booklets Autograph Patch,Connor McMichael,Washington Capitals,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-MG,MEM-orable Booklets Autograph Patch,Matt Grzelcyk,Boston Bruins,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-MH,MEM-orable Booklets Autograph Patch,Miro Heiskanen,Dallas Stars,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-MM,MEM-orable Booklets Autograph Patch,Mark Messier,,no,yes,yes,"/10; Planned redemption in Hobby; random insert in ePack; All-Star Team card (Mark Messier, not tied to a single NHL club on this card)"
+MBA-NM,MEM-orable Booklets Autograph Patch,Nathan MacKinnon,Colorado Avalanche,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-NS,MEM-orable Booklets Autograph Patch,Nick Suzuki,Montreal Canadiens,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-PA,MEM-orable Booklets Autograph Patch,Colton Parayko,St. Louis Blues,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-PT,MEM-orable Booklets Autograph Patch,Philip Tomasino,Nashville Predators,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-TS,MEM-orable Booklets Autograph Patch,Tim Stutzle,Ottawa Senators,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBA-TZ,MEM-orable Booklets Autograph Patch,Trevor Zegras,Anaheim Ducks,no,yes,yes,/10; Planned redemption in Hobby; random insert in ePack
+MBRA-BO,MEM-orable Booklets Rookie Autograph Patch,Matt Boldy,Minnesota Wild,yes,yes,yes,/25; Planned redemption in Hobby; random insert in ePack
+MBRA-JQ,MEM-orable Booklets Rookie Autograph Patch,Jack Quinn,Buffalo Sabres,yes,yes,yes,/25; Planned redemption in Hobby; random insert in ePack
+MBRA-KJ,MEM-orable Booklets Rookie Autograph Patch,Kent Johnson,Columbus Blue Jackets,yes,yes,yes,/25; Planned redemption in Hobby; random insert in ePack
+MBRA-MB,MEM-orable Booklets Rookie Autograph Patch,Matty Beniers,Seattle Kraken,yes,yes,yes,/25; Planned redemption in Hobby; random insert in ePack
+MBRA-MM,MEM-orable Booklets Rookie Autograph Patch,Marc McLaughlin,Boston Bruins,yes,yes,yes,/25; Planned redemption in Hobby; random insert in ePack
+MBRA-OP,MEM-orable Booklets Rookie Autograph Patch,Owen Power,Buffalo Sabres,yes,yes,yes,/25; Planned redemption in Hobby; random insert in ePack
+MBRA-PK,MEM-orable Booklets Rookie Autograph Patch,Pyotr Kochetkov,Carolina Hurricanes,yes,yes,yes,/25; Planned redemption in Hobby; random insert in ePack
+MBC-BG,MEM-orable Booklets Cuts,Butch Goring,Los Angeles Kings,no,yes,no,/3; Cut signature; planned redemption in Hobby; random insert in ePack
+MBC-BH,MEM-orable Booklets Cuts,Bobby Hull,Chicago Blackhawks,no,yes,no,/3; Cut signature; planned redemption in Hobby; random insert in ePack
+MBC-BN,MEM-orable Booklets Cuts,Bob Nystrom,New York Islanders,no,yes,no,/2; Cut signature; planned redemption in Hobby; random insert in ePack
+MBC-FM,MEM-orable Booklets Cuts,Frank Mahovlich,Toronto Maple Leafs,no,yes,no,/1; Cut signature; planned redemption in Hobby; random insert in ePack
+MBC-GH,MEM-orable Booklets Cuts,Gordie Howe,Detroit Red Wings,no,yes,no,/3; Cut signature; planned redemption in Hobby; random insert in ePack
+MBC-GL,MEM-orable Booklets Cuts,Guy Lafleur,Montreal Canadiens,no,yes,no,/3; Cut signature; planned redemption in Hobby; random insert in ePack
+MBC-JB,MEM-orable Booklets Cuts,Jean Beliveau,Montreal Canadiens,no,yes,no,/3; Cut signature; planned redemption in Hobby; random insert in ePack
+MBC-MD,MEM-orable Booklets Cuts,Marcel Dionne,Los Angeles Kings,no,yes,no,/1; Cut signature; planned redemption in Hobby; random insert in ePack
+MBC-PC,MEM-orable Booklets Cuts,Paul Coffey,Pittsburgh Penguins,no,yes,no,/3; Cut signature; planned redemption in Hobby; random insert in ePack
+MBC-TE,MEM-orable Booklets Cuts,Tony Esposito,Chicago Blackhawks,no,yes,no,/2; Cut signature; planned redemption in Hobby; random insert in ePack
+PC-AA,Parkhurst Cuts,Al Arbour,New York Islanders,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-AB,Parkhurst Cuts,Andy Bathgate,New York Rangers,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-AD,Parkhurst Cuts,Alex Delvecchio,Detroit Red Wings,no,yes,no,/3; Vintage cut signature; Hobby/ePack exclusive
+PC-AP,Parkhurst Cuts,Syl Apps,Toronto Maple Leafs,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-AS,Parkhurst Cuts,Allan Stanley,Toronto Maple Leafs,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-BB,Parkhurst Cuts,Bob Baun,Toronto Maple Leafs,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-BC,Parkhurst Cuts,Bill Collins,Minnesota North Stars,no,yes,no,/5; Vintage cut signature; Hobby/ePack exclusive
+PC-BN,Parkhurst Cuts,Bob Nevin,Toronto Maple Leafs,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-BP,Parkhurst Cuts,Barclay Plager,St. Louis Blues,no,yes,no,/4; Vintage cut signature; Hobby/ePack exclusive
+PC-BT,Parkhurst Cuts,Bob Turner,Montreal Canadiens,no,yes,no,/4; Vintage cut signature; Hobby/ePack exclusive
+PC-BU,Parkhurst Cuts,Butch Bouchard,Montreal Canadiens,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-CB,Parkhurst Cuts,Connie Broden,Montreal Canadiens,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-CG,Parkhurst Cuts,Cal Gardner,Boston Bruins,no,yes,no,/5; Vintage cut signature; Hobby/ePack exclusive
+PC-CL,Parkhurst Cuts,Bobby Clarke,Philadelphia Flyers,no,yes,no,/3; Vintage cut signature; Hobby/ePack exclusive
+PC-CP,Parkhurst Cuts,Cliff Pennington,Montreal Canadiens,no,yes,no,/5; Vintage cut signature; Hobby/ePack exclusive
+PC-CR,Parkhurst Cuts,Chuck Rayner,New York Rangers,no,yes,no,/4; Vintage cut signature; Hobby/ePack exclusive
+PC-DC,Parkhurst Cuts,Dave Creighton,Boston Bruins,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-DD,Parkhurst Cuts,Dan Daoust,Toronto Maple Leafs,no,yes,no,/3; Vintage cut signature; Hobby/ePack exclusive
+PC-DK,Parkhurst Cuts,Dave Keon,Toronto Maple Leafs,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-DR,Parkhurst Cuts,Dave Dryden,Buffalo Sabres,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-DU,Parkhurst Cuts,Dick Duff,Toronto Maple Leafs,no,yes,no,/4; Vintage cut signature; Hobby/ePack exclusive
+PC-EC,Parkhurst Cuts,Ed Chadwick,Toronto Maple Leafs,no,yes,no,/5; Vintage cut signature; Hobby/ePack exclusive
+PC-EF,Parkhurst Cuts,Emile Francis,New York Rangers,no,yes,no,/4; Vintage cut signature; Hobby/ePack exclusive
+PC-EG,Parkhurst Cuts,Ed Giacomin,New York Rangers,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-FB,Parkhurst Cuts,Frank Brimsek,Boston Bruins,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-FM,Parkhurst Cuts,Frank Mathers,Toronto Maple Leafs,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-FS,Parkhurst Cuts,Floyd Smith,Detroit Red Wings,no,yes,no,/4; Vintage cut signature; Hobby/ePack exclusive
+PC-GI,Parkhurst Cuts,Rod Gilbert,New York Rangers,no,yes,no,/3; Vintage cut signature; Hobby/ePack exclusive
+PC-GP,Parkhurst Cuts,Gilbert Perreault,Buffalo Sabres,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-GW,Parkhurst Cuts,Gump Worsley,Montreal Canadiens,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-HC,Parkhurst Cuts,Herb Carnegie,Quebec Aces,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-HD,Parkhurst Cuts,Hap Day,Toronto Maple Leafs,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-HH,Parkhurst Cuts,Harry Howell,New York Rangers,no,yes,no,/3; Vintage cut signature; Hobby/ePack exclusive
+PC-JB,Parkhurst Cuts,Johnny Bower,Toronto Maple Leafs,no,yes,no,/3; Vintage cut signature; Hobby/ePack exclusive
+PC-JC,Parkhurst Cuts,Jack Church,Toronto Maple Leafs,no,yes,no,/3; Vintage cut signature; Hobby/ePack exclusive
+PC-JK,Parkhurst Cuts,Jari Kurri,Edmonton Oilers,no,yes,no,/3; Vintage cut signature; Hobby/ePack exclusive
+PC-JM,Parkhurst Cuts,Jim Morrison,Toronto Maple Leafs,no,yes,no,/5; Vintage cut signature; Hobby/ePack exclusive
+PC-KC,Parkhurst Cuts,King Clancy,Toronto Maple Leafs,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-KL,Parkhurst Cuts,Joe Klukay,Toronto Maple Leafs,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-KS,Parkhurst Cuts,Ken Schinkel,Pittsburgh Penguins,no,yes,no,/4; Vintage cut signature; Hobby/ePack exclusive
+PC-LB,Parkhurst Cuts,Leo Boivin,Boston Bruins,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-MI,Parkhurst Cuts,Joe Micheletti,St. Louis Blues,no,yes,no,/4; Vintage cut signature; Hobby/ePack exclusive
+PC-MN,Parkhurst Cuts,Mats Naslund,Montreal Canadiens,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-NU,Parkhurst Cuts,Norm Ullman,Detroit Red Wings,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-OL,Parkhurst Cuts,Bert Olmstead,Montreal Canadiens,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-PA,Parkhurst Cuts,Brad Park,Boston Bruins,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-PB,Parkhurst Cuts,Pete Babando,Boston Bruins,no,yes,no,/5; Vintage cut signature; Hobby/ePack exclusive
+PC-PO,Parkhurst Cuts,Bud Poile,Toronto Maple Leafs,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-PQ,Parkhurst Cuts,Pat Quinn,Toronto Maple Leafs,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-RE,Parkhurst Cuts,Ron Ellis,Toronto Maple Leafs,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-RG,Parkhurst Cuts,Ray Getliffe,Montreal Canadiens,no,yes,no,/5; Vintage cut signature; Hobby/ePack exclusive
+PC-RH,Parkhurst Cuts,Red Horner,Toronto Maple Leafs,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-RK,Parkhurst Cuts,Red Kelly,Detroit Red Wings,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-RS,Parkhurst Cuts,Red Sullivan,New York Rangers,no,yes,no,/5; Vintage cut signature; Hobby/ePack exclusive
+PC-RV,Parkhurst Cuts,Rogie Vachon,Los Angeles Kings,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-SA,Parkhurst Cuts,Sid Abel,Detroit Red Wings,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-SC,Parkhurst Cuts,Ron Schock,Pittsburgh Penguins,no,yes,no,/4; Vintage cut signature; Hobby/ePack exclusive
+PC-SE,Parkhurst Cuts,Frank Selke,Toronto Maple Leafs,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-SM,Parkhurst Cuts,Stan Mikita,Chicago Blackhawks,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-SS,Parkhurst Cuts,Sid Smith,Toronto Maple Leafs,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-SV,Parkhurst Cuts,Steve Vickers,New York Rangers,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-SW,Parkhurst Cuts,Sweeney Schriner,Toronto Maple Leafs,no,yes,no,/1; Vintage cut signature; Hobby/ePack exclusive
+PC-TH,Parkhurst Cuts,Terry Harper,Montreal Canadiens,no,yes,no,/4; Vintage cut signature; Hobby/ePack exclusive
+PC-TI,Parkhurst Cuts,Ted Irvine,New York Rangers,no,yes,no,/4; Vintage cut signature; Hobby/ePack exclusive
+PC-TJ,Parkhurst Cuts,Tom Johnson,Montreal Canadiens,no,yes,no,/4; Vintage cut signature; Hobby/ePack exclusive
+PC-TL,Parkhurst Cuts,Ted Lindsay,Detroit Red Wings,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-VH,Parkhurst Cuts,Vic Hadfield,New York Rangers,no,yes,no,/5; Vintage cut signature; Hobby/ePack exclusive
+PC-VL,Parkhurst Cuts,Vic Lynn,Toronto Maple Leafs,no,yes,no,/3; Vintage cut signature; Hobby/ePack exclusive
+PC-WB,Parkhurst Cuts,Wally Boyer,Pittsburgh Penguins,no,yes,no,/5; Vintage cut signature; Hobby/ePack exclusive
+PC-WC,Parkhurst Cuts,Wayne Cashman,Boston Bruins,no,yes,no,/3; Vintage cut signature; Hobby/ePack exclusive
+PC-WD,Parkhurst Cuts,Woody Dumart,Boston Bruins,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive
+PC-WO,Parkhurst Cuts,Willie O'Ree,Boston Bruins,no,yes,no,/3; Vintage cut signature; Hobby/ePack exclusive
+PC-YC,Parkhurst Cuts,Yvan Cournoyer,Montreal Canadiens,no,yes,no,/2; Vintage cut signature; Hobby/ePack exclusive

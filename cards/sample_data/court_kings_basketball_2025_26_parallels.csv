@@ -1,0 +1,140 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Artist Proof,,no,no
+Base,Canvas,,no,no
+Base,Red & Blue,199,no,no
+Base,Ruby,149,no,no
+Base,Pink,99,no,no
+Base,Amber,75,no,no
+Base,Violet,49,no,no
+Base,Sapphire,25,no,no
+Base,Jade,15,no,no
+Base,Gold,10,no,no
+Base,Obsidian,8,no,no
+Base,Masterpiece,1,no,no
+Rookies,Rookies II,,no,no
+Rookies,Rookies III,,no,no
+Rookies,Rookies IV,,no,no
+Rookies,Rookies 0,,no,no
+Brush Strokes,Jade,,yes,no
+Brush Strokes,Ruby,49,yes,no
+Brush Strokes,Amber,35,yes,no
+Brush Strokes,Violet,25,yes,no
+Brush Strokes,Sapphire,15,yes,no
+Brush Strokes,Obsidian,8,yes,no
+Brush Strokes,Masterpiece,1,yes,no
+Canvas Autographs,Jade,,yes,no
+Canvas Autographs,Ruby,49,yes,no
+Canvas Autographs,Amber,35,yes,no
+Canvas Autographs,Violet,25,yes,no
+Canvas Autographs,Sapphire,15,yes,no
+Canvas Autographs,Obsidian,8,yes,no
+Canvas Autographs,Masterpiece,1,yes,no
+Fresh Paint,Jade,,yes,no
+Fresh Paint,Ruby,49,yes,no
+Fresh Paint,Amber,35,yes,no
+Fresh Paint,Violet,25,yes,no
+Fresh Paint,Sapphire,15,yes,no
+Fresh Paint,Obsidian,8,yes,no
+Fresh Paint,Masterpiece,1,yes,no
+Heir Apparent,Jade,,yes,no
+Heir Apparent,Ruby,49,yes,no
+Heir Apparent,Amber,35,yes,no
+Heir Apparent,Violet,25,yes,no
+Heir Apparent,Sapphire,15,yes,no
+Heir Apparent,Obsidian,8,yes,no
+Heir Apparent,Masterpiece,1,yes,no
+Legacy Portrait Signatures,Jade,,yes,no
+Legacy Portrait Signatures,Amber,35,yes,no
+Legacy Portrait Signatures,Violet,25,yes,no
+Legacy Portrait Signatures,Sapphire,15,yes,no
+Legacy Portrait Signatures,Obsidian,8,yes,no
+Legacy Portrait Signatures,Masterpiece,1,yes,no
+Masterstrokes,Jade,,yes,no
+Masterstrokes,Ruby,49,yes,no
+Masterstrokes,Amber,35,yes,no
+Masterstrokes,Violet,25,yes,no
+Masterstrokes,Sapphire,15,yes,no
+Masterstrokes,Obsidian,8,yes,no
+Masterstrokes,Masterpiece,1,yes,no
+Portrait Signatures,Jade,,yes,no
+Portrait Signatures,Ruby,49,yes,no
+Portrait Signatures,Amber,35,yes,no
+Portrait Signatures,Violet,25,yes,no
+Portrait Signatures,Sapphire,15,yes,no
+Portrait Signatures,Obsidian,8,yes,no
+Portrait Signatures,Masterpiece,1,yes,no
+Rookie Jersey Autographs,Violet,49,yes,no
+Rookie Jersey Autographs,Sapphire,25,yes,no
+Rookie Jersey Autographs,Gold,10,yes,no
+Rookie Jersey Autographs,Masterpiece,1,yes,no
+Art Nouveau Relics,Amber,75,no,yes
+Art Nouveau Relics,Violet,49,no,yes
+Art Nouveau Relics,Sapphire,25,no,yes
+Art Nouveau Relics,Gold,10,no,yes
+Art Nouveau Relics,Masterpiece,1,no,yes
+Artistic Endeavors Relics,Amber,75,no,yes
+Artistic Endeavors Relics,Violet,49,no,yes
+Artistic Endeavors Relics,Sapphire,25,no,yes
+Artistic Endeavors Relics,Gold,10,no,yes
+Artistic Endeavors Relics,Masterpiece,1,no,yes
+Debut Showcase Memorabilia,Amber,75,no,yes
+Debut Showcase Memorabilia,Violet,49,no,yes
+Debut Showcase Memorabilia,Sapphire,25,no,yes
+Debut Showcase Memorabilia,Gold,10,no,yes
+Debut Showcase Memorabilia,Masterpiece,1,no,yes
+Artistry in Motion,Ruby,149,no,no
+Artistry in Motion,Pink,99,no,no
+Artistry in Motion,Amber,75,no,no
+Artistry in Motion,Violet,49,no,no
+Artistry in Motion,Sapphire,25,no,no
+Artistry in Motion,Jade,15,no,no
+Artistry in Motion,Gold,10,no,no
+Artistry in Motion,Obsidian,8,no,no
+Artistry in Motion,Masterpiece,1,no,no
+First Steps,Ruby,149,no,no
+First Steps,Pink,99,no,no
+First Steps,Amber,75,no,no
+First Steps,Violet,49,no,no
+First Steps,Sapphire,25,no,no
+First Steps,Jade,15,no,no
+First Steps,Gold,10,no,no
+First Steps,Obsidian,8,no,no
+First Steps,Masterpiece,1,no,no
+Self Expression,Ruby,149,no,no
+Self Expression,Pink,99,no,no
+Self Expression,Amber,75,no,no
+Self Expression,Violet,49,no,no
+Self Expression,Sapphire,25,no,no
+Self Expression,Jade,15,no,no
+Self Expression,Gold,10,no,no
+Self Expression,Obsidian,8,no,no
+Self Expression,Masterpiece,1,no,no
+Studio,Ruby,149,no,no
+Studio,Pink,99,no,no
+Studio,Amber,75,no,no
+Studio,Violet,49,no,no
+Studio,Sapphire,25,no,no
+Studio,Jade,15,no,no
+Studio,Gold,10,no,no
+Studio,Obsidian,8,no,no
+Studio,Masterpiece,1,no,no
+Water Color,Ruby,149,no,no
+Water Color,Pink,99,no,no
+Water Color,Amber,75,no,no
+Water Color,Violet,49,no,no
+Water Color,Sapphire,25,no,no
+Water Color,Jade,15,no,no
+Water Color,Gold,10,no,no
+Water Color,Obsidian,8,no,no
+Water Color,Masterpiece,1,no,no
+Works In Progress,Ruby,149,no,no
+Works In Progress,Pink,99,no,no
+Works In Progress,Amber,75,no,no
+Works In Progress,Violet,49,no,no
+Works In Progress,Sapphire,25,no,no
+Works In Progress,Jade,15,no,no
+Works In Progress,Gold,10,no,no
+Works In Progress,Obsidian,8,no,no
+Works In Progress,Masterpiece,1,no,no
+2025 Select All-Star Game Instant Access,Gold,10,no,no
+2025 Select All-Star Game Instant Access,Galaxy,1,no,no
