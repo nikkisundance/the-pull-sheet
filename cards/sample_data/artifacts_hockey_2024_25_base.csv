@@ -1,0 +1,241 @@
+card_number,subset,players,team,is_rookie,notes
+1,Veterans,Quinton Byfield,Los Angeles Kings,no,
+2,Veterans,Carter Verhaeghe,Florida Panthers,no,
+3,Veterans,Ryan Strome,Anaheim Ducks,no,
+4,Veterans,Victor Hedman,Tampa Bay Lightning,no,
+5,Veterans,Moritz Seider,Detroit Red Wings,no,
+6,Veterans,Brandon Saad,St. Louis Blues,no,
+7,Veterans,Linus Ullmark,Ottawa Senators,no,
+8,Veterans,William Nylander,Toronto Maple Leafs,no,
+9,Veterans,Mitch Marner,Toronto Maple Leafs,no,
+10,Veterans,Tyler Seguin,Dallas Stars,no,
+11,Veterans,Mario Ferraro,San Jose Sharks,no,
+12,Veterans,Jaden Schwartz,Seattle Kraken,no,
+13,Veterans,Nathan MacKinnon,Colorado Avalanche,no,
+14,Veterans,Teuvo Teravainen,Chicago Blackhawks,no,
+15,Veterans,Dawson Mercer,New Jersey Devils,no,
+16,Veterans,Mark Scheifele,Winnipeg Jets,no,
+17,Veterans,Troy Terry,Anaheim Ducks,no,
+18,Veterans,Chandler Stephenson,Seattle Kraken,no,
+19,Veterans,Jason Robertson,Dallas Stars,no,
+20,Veterans,Zach Hyman,Edmonton Oilers,no,
+21,Veterans,Jaccob Slavin,Carolina Hurricanes,no,
+22,Veterans,Matty Beniers,Seattle Kraken,no,
+23,Veterans,Kirill Marchenko,Columbus Blue Jackets,no,
+24,Veterans,Drew Doughty,Los Angeles Kings,no,
+25,Veterans,Josh Morrissey,Winnipeg Jets,no,
+26,Veterans,Robert Thomas,St. Louis Blues,no,
+27,Veterans,Adrian Kempe,Los Angeles Kings,no,
+28,Veterans,Steven Stamkos,Nashville Predators,no,
+29,Veterans,Thatcher Demko,Vancouver Canucks,no,
+30,Veterans,Blake Coleman,Calgary Flames,no,
+31,Veterans,Tom Wilson,Washington Capitals,no,
+32,Veterans,Brock Nelson,New York Islanders,no,
+33,Veterans,Conor Garland,Vancouver Canucks,no,
+34,Veterans,Devon Toews,Colorado Avalanche,no,
+35,Veterans,Lucas Raymond,Detroit Red Wings,no,
+36,Veterans,Luke Hughes,New Jersey Devils,no,
+37,Veterans,Owen Power,Buffalo Sabres,no,
+38,Veterans,Anze Kopitar,Los Angeles Kings,no,
+39,Veterans,Adam Fantilli,Columbus Blue Jackets,no,
+40,Veterans,Yanni Gourde,Seattle Kraken,no,
+41,Veterans,Mika Zibanejad,New York Rangers,no,
+42,Veterans,Clayton Keller,Arizona Coyotes,no,
+43,Veterans,Mark Stone,Vegas Golden Knights,no,
+44,Veterans,Yegor Sharangovich,Calgary Flames,no,
+45,Veterans,Artemi Panarin,New York Rangers,no,
+46,Veterans,Evander Kane,Edmonton Oilers,no,
+47,Veterans,Rasmus Dahlin,Buffalo Sabres,no,
+48,Veterans,Alex Pietrangelo,Vegas Golden Knights,no,
+49,Veterans,Roman Josi,Nashville Predators,no,
+50,Veterans,Cam Fowler,Anaheim Ducks,no,
+51,Veterans,Philipp Kurashev,Chicago Blackhawks,no,
+52,Veterans,Ryan O'Reilly,Nashville Predators,no,
+53,Veterans,Charlie McAvoy,Boston Bruins,no,
+54,Veterans,Mikael Granlund,San Jose Sharks,no,
+55,Veterans,Kris Letang,Pittsburgh Penguins,no,
+56,Veterans,Adam Fox,New York Rangers,no,
+57,Veterans,J.T. Miller,Vancouver Canucks,no,
+58,Veterans,Morgan Rielly,Toronto Maple Leafs,no,
+59,Veterans,Nick Schmaltz,Arizona Coyotes,no,
+60,Veterans,Henri Jokiharju,Buffalo Sabres,no,
+61,Veterans,Claude Giroux,Ottawa Senators,no,
+62,Veterans,Taylor Raddysh,Chicago Blackhawks,no,
+63,Veterans,Colton Parayko,St. Louis Blues,no,
+64,Veterans,Cole Caufield,Montreal Canadiens,no,
+65,Veterans,Sean Couturier,Philadelphia Flyers,no,
+66,Veterans,Gabe Vilardi,Winnipeg Jets,no,
+67,Veterans,Tyson Foerster,Philadelphia Flyers,no,
+68,Veterans,Erik Karlsson,Pittsburgh Penguins,no,
+69,Veterans,Evgeni Malkin,Pittsburgh Penguins,no,
+70,Veterans,Brendan Gallagher,Montreal Canadiens,no,
+71,Veterans,Matias Maccelli,Arizona Coyotes,no,
+72,Veterans,Alex DeBrincat,Detroit Red Wings,no,
+73,Veterans,Seth Jones,Chicago Blackhawks,no,
+74,Veterans,Jake Sanderson,Ottawa Senators,no,
+75,Veterans,Kaiden Guhle,Montreal Canadiens,no,
+76,Veterans,John Carlson,Washington Capitals,no,
+77,Veterans,Nico Hischier,New Jersey Devils,no,
+78,Veterans,Noah Dobson,New York Islanders,no,
+79,Veterans,Dylan Strome,Washington Capitals,no,
+80,Veterans,Mikko Rantanen,Colorado Avalanche,no,
+81,Veterans,David Pastrnak,Boston Bruins,no,
+82,Veterans,Kyle Connor,Winnipeg Jets,no,
+83,Veterans,Aaron Ekblad,Florida Panthers,no,
+84,Veterans,Filip Forsberg,Nashville Predators,no,
+85,Veterans,Sergei Bobrovsky,Florida Panthers,no,
+86,Veterans,Josh Norris,Ottawa Senators,no,
+87,Veterans,Jonathan Huberdeau,Calgary Flames,no,
+88,Veterans,Zach Werenski,Columbus Blue Jackets,no,
+89,Veterans,Jake Neighbours,St. Louis Blues,no,
+90,Veterans,Sam Reinhart,Florida Panthers,no,
+91,Veterans,Joel Farabee,Philadelphia Flyers,no,
+92,Veterans,Joe Pavelski,Dallas Stars,no,
+93,Veterans,Anders Lee,New York Islanders,no,
+94,Veterans,Ivan Barbashev,Vegas Golden Knights,no,
+95,Veterans,Patrick Kane,Detroit Red Wings,no,
+96,Veterans,Patrik Laine,Columbus Blue Jackets,no,
+97,Veterans,Brent Burns,Carolina Hurricanes,no,
+98,Veterans,Ryan Nugent-Hopkins,Edmonton Oilers,no,
+99,Veterans,Nazem Kadri,Calgary Flames,no,
+100,Veterans,Owen Tippett,Philadelphia Flyers,no,
+101,Goalies,Devon Levi,Buffalo Sabres,no,Numbered /699
+102,Goalies,Samuel Montembeault,Montreal Canadiens,no,Numbered /699
+103,Goalies,Juuse Saros,Nashville Predators,no,Numbered /699
+104,Goalies,Petr Mrazek,Chicago Blackhawks,no,Numbered /699
+105,Goalies,Stuart Skinner,Edmonton Oilers,no,Numbered /699
+106,Goalies,Tristan Jarry,Pittsburgh Penguins,no,Numbered /699
+107,Goalies,Logan Thompson,Washington Capitals,no,Numbered /699
+108,Goalies,Philipp Grubauer,Seattle Kraken,no,Numbered /699
+109,Goalies,Jordan Binnington,St. Louis Blues,no,Numbered /699
+110,Goalies,Filip Gustavsson,Minnesota Wild,no,Numbered /699
+111,Goalies,Jacob Markstrom,New Jersey Devils,no,Numbered /699
+112,Goalies,Joseph Woll,Toronto Maple Leafs,no,Numbered /699
+113,Goalies,Darcy Kuemper,Los Angeles Kings,no,Numbered /699
+114,Goalies,Igor Shesterkin,New York Rangers,no,Numbered /699
+115,Goalies,Yaroslav Askarov,Nashville Predators,no,Numbered /699
+116,Goalies,Ilya Sorokin,New York Islanders,no,Numbered /699
+117,Goalies,Jake Oettinger,Dallas Stars,no,Numbered /699
+118,Goalies,Jeremy Swayman,Boston Bruins,no,Numbered /699
+119,Goalies,Andrei Vasilevskiy,Tampa Bay Lightning,no,Numbered /699
+120,Goalies,Marc-Andre Fleury,Minnesota Wild,no,Numbered /699
+121,Stars,Logan Cooley,Arizona Coyotes,no,Numbered /699
+122,Stars,Leo Carlsson,Anaheim Ducks,no,Numbered /699
+123,Stars,Tage Thompson,Buffalo Sabres,no,Numbered /699
+124,Stars,Brad Marchand,Boston Bruins,no,Numbered /699
+125,Stars,Wyatt Johnston,Dallas Stars,no,Numbered /699
+126,Stars,Matthew Tkachuk,Florida Panthers,no,Numbered /699
+127,Stars,Brady Tkachuk,Ottawa Senators,no,Numbered /699
+128,Stars,Elias Pettersson,Vancouver Canucks,no,Numbered /699
+129,Stars,Mason McTavish,Anaheim Ducks,no,Numbered /699
+130,Stars,Luke Evangelista,Nashville Predators,no,Numbered /699
+131,Stars,Sebastian Aho,Carolina Hurricanes,no,Numbered /699
+132,Stars,William Eklund,San Jose Sharks,no,Numbered /699
+133,Stars,Seth Jarvis,Carolina Hurricanes,no,Numbered /699
+134,Stars,Jordan Kyrou,St. Louis Blues,no,Numbered /699
+135,Stars,Marco Rossi,Minnesota Wild,no,Numbered /699
+136,Stars,Dylan Larkin,Detroit Red Wings,no,Numbered /699
+137,Stars,Tim Stutzle,Ottawa Senators,no,Numbered /699
+138,Stars,Johnny Gaudreau,Columbus Blue Jackets,no,Numbered /699
+139,Stars,Shane Wright,Seattle Kraken,no,Numbered /699
+140,Stars,Alexis Lafreniere,New York Rangers,no,Numbered /699
+141,Stars,Quinn Hughes,Vancouver Canucks,no,Numbered /699
+142,Stars,Dylan Cozens,Buffalo Sabres,no,Numbered /699
+143,Stars,Aleksander Barkov,Florida Panthers,no,Numbered /699
+144,Stars,Timo Meier,New Jersey Devils,no,Numbered /699
+145,Stars,Travis Konecny,Philadelphia Flyers,no,Numbered /699
+146,Stars,Mathew Barzal,New York Islanders,no,Numbered /699
+147,Stars,Kirill Kaprizov,Minnesota Wild,no,Numbered /699
+148,Stars,Cale Makar,Colorado Avalanche,no,Numbered /699
+149,Stars,Jack Hughes,New Jersey Devils,no,Numbered /699
+150,Stars,Sidney Crosby,Pittsburgh Penguins,no,Numbered /699
+151,Stars,Connor Bedard,Chicago Blackhawks,no,Numbered /699
+152,Stars,Connor McDavid,Edmonton Oilers,no,Numbered /699
+153,Stars,Auston Matthews,Toronto Maple Leafs,no,Numbered /699
+154,Stars,Leon Draisaitl,Edmonton Oilers,no,Numbered /699
+155,Stars,Alex Ovechkin,Washington Capitals,no,Numbered /699
+156,Legends,Tony Twist,Quebec Nordiques,no,Numbered /599; retired/historic player
+157,Legends,Bill Ranford,Edmonton Oilers,no,Numbered /599; retired/historic player
+158,Legends,Rick Nash,New York Rangers,no,Numbered /599; retired/historic player
+159,Legends,Rod Brind'Amour,Philadelphia Flyers,no,Numbered /599; retired/historic player
+160,Legends,Keith Primeau,Philadelphia Flyers,no,Numbered /599; retired/historic player
+161,Legends,Derek Sanderson,St. Louis Blues,no,Numbered /599; retired/historic player
+162,Legends,Mike Gartner,New York Rangers,no,Numbered /599; retired/historic player
+163,Legends,Paul Coffey,Carolina Hurricanes,no,Numbered /599; retired/historic player
+164,Legends,Ray Bourque,Boston Bruins,no,Numbered /599; retired/historic player
+165,Legends,Teemu Selanne,Anaheim Ducks,no,Numbered /599; retired/historic player
+166,Legends,Ron Francis,Pittsburgh Penguins,no,Numbered /599; retired/historic player
+167,Legends,Trevor Linden,Vancouver Canucks,no,Numbered /599; retired/historic player
+168,Legends,Jarome Iginla,Colorado Avalanche,no,Numbered /599; retired/historic player
+169,Legends,Martin Brodeur,New Jersey Devils,no,Numbered /599; retired/historic player
+170,Legends,Wayne Gretzky,New York Rangers,no,Numbered /599; retired/historic player
+171,Rookies,Brennan Othmann,New York Rangers,yes,Numbered /999
+172,Rookies,Jesper Wallstedt,Minnesota Wild,yes,Numbered /999
+173,Rookies,Brendan Brisson,Vegas Golden Knights,yes,Numbered /999
+174,Rookies,Josh Doan,Arizona Coyotes,yes,Numbered /999
+175,Rookies,Logan Stankoven,Dallas Stars,yes,Numbered /999
+176,Rookies,Joshua Roy,Montreal Canadiens,yes,Numbered /999
+177,Rookies,Lukas Cormier,Vegas Golden Knights,yes,Numbered /999
+178,Rookies,Zach Dean,St. Louis Blues,yes,Numbered /999
+179,Rookies,Shakir Mukhamadullin,San Jose Sharks,yes,Numbered /999
+180,Rookies,Olen Zellweger,Anaheim Ducks,yes,Numbered /999
+181,Rookies,Arshdeep Bains,Vancouver Canucks,yes,Numbered /999
+182,Rookies,Zachary Bolduc,St. Louis Blues,yes,Numbered /999
+183,Rookies,Mason Morelli,Vegas Golden Knights,yes,Numbered /999
+184,Rookies,Vasily Ponomarev,Carolina Hurricanes,yes,Numbered /999
+185,Rookies,Zack Ostapchuk,Ottawa Senators,yes,Numbered /999
+186,Rookies,Devin Cooley,San Jose Sharks,yes,Numbered /999
+187,Rookies,Landon Slaggert,Chicago Blackhawks,yes,Numbered /999
+188,Rookies,Emil Lilleberg,Tampa Bay Lightning,yes,Numbered /999
+189,Rookies,Marshall Rifai,Toronto Maple Leafs,yes,Numbered /999
+190,Rookies,Jason Polin,Colorado Avalanche,yes,Numbered /999
+191,Rookies,Marat Khusnutdinov,Minnesota Wild,yes,Numbered /999
+192,Rookies,Brian Halonen,New Jersey Devils,yes,Numbered /999
+193,Rookies,Maxwell Crozier,Tampa Bay Lightning,yes,Numbered /999
+194,Rookies,Liam Ohgren,Minnesota Wild,yes,Numbered /999
+195,Rookies,Gage Goncalves,Tampa Bay Lightning,yes,Numbered /999
+196,Rookies,Akil Thomas,Los Angeles Kings,yes,Numbered /999
+197,Rookies,Logan Morrison,Seattle Kraken,yes,Numbered /999
+198,Rookies,Graeme Clarke,New Jersey Devils,yes,Numbered /999
+199,Rookies,Cutter Gauthier,Anaheim Ducks,yes,Numbered /999
+200,Rookies,Frank Nazar,Chicago Blackhawks,yes,Numbered /999
+201,Rookie Redemptions,Jackson LaCombe,Anaheim Ducks,yes,Numbered /899; Hobby-exclusive redemption card
+202,Rookie Redemptions,Maveric Lamoureux,Utah Hockey Club,yes,Numbered /899; Hobby-exclusive redemption card
+203,Rookie Redemptions,Fabian Lysell,Boston Bruins,yes,Numbered /899; Hobby-exclusive redemption card
+204,Rookie Redemptions,Tyson Kozak,Buffalo Sabres,yes,Numbered /899; Hobby-exclusive redemption card
+205,Rookie Redemptions,Samuel Honzek,Calgary Flames,yes,Numbered /899; Hobby-exclusive redemption card
+206,Rookie Redemptions,Jackson Blake,Carolina Hurricanes,yes,Numbered /899; Hobby-exclusive redemption card
+207,Rookie Redemptions,Nolan Allan,Chicago Blackhawks,yes,Numbered /899; Hobby-exclusive redemption card
+208,Rookie Redemptions,Ivan Ivan,Colorado Avalanche,yes,Numbered /899; Hobby-exclusive redemption card
+209,Rookie Redemptions,Denton Mateychuk,Columbus Blue Jackets,yes,Numbered /899; Hobby-exclusive redemption card
+210,Rookie Redemptions,Mavrik Bourque,Dallas Stars,yes,Numbered /899; Hobby-exclusive redemption card
+211,Rookie Redemptions,Sebastian Cossa,Detroit Red Wings,yes,Numbered /899; Hobby-exclusive redemption card
+212,Rookie Redemptions,Noah Philp,Edmonton Oilers,yes,Numbered /899; Hobby-exclusive redemption card
+213,Rookie Redemptions,Patrick Giles,Florida Panthers,yes,Numbered /899; Hobby-exclusive redemption card
+214,Rookie Redemptions,Andre Lee,Los Angeles Kings,yes,Numbered /899; Hobby-exclusive redemption card
+215,Rookie Redemptions,Michael Milne,Minnesota Wild,yes,Numbered /899; Hobby-exclusive redemption card
+216,Rookie Redemptions,Lane Hutson,Montreal Canadiens,yes,Numbered /899; Hobby-exclusive redemption card
+217,Rookie Redemptions,Zachary L'Heureux,Nashville Predators,yes,Numbered /899; Hobby-exclusive redemption card
+218,Rookie Redemptions,Seamus Casey,New Jersey Devils,yes,Numbered /899; Hobby-exclusive redemption card
+219,Rookie Redemptions,Maxim Tsyplakov,New York Islanders,yes,Numbered /899; Hobby-exclusive redemption card
+220,Rookie Redemptions,Matt Rempe,New York Rangers,yes,Numbered /899; Hobby-exclusive redemption card
+221,Rookie Redemptions,Tyler Kleven,Ottawa Senators,yes,Numbered /899; Hobby-exclusive redemption card
+222,Rookie Redemptions,Matvei Michkov,Philadelphia Flyers,yes,Numbered /899; Hobby-exclusive redemption card
+223,Rookie Redemptions,Owen Pickering,Pittsburgh Penguins,yes,Numbered /899; Hobby-exclusive redemption card
+224,Rookie Redemptions,Macklin Celebrini,San Jose Sharks,yes,Numbered /899; Hobby-exclusive redemption card
+225,Rookie Redemptions,Ryker Evans,Seattle Kraken,yes,Numbered /899; Hobby-exclusive redemption card
+226,Rookie Redemptions,Corey Schueneman,St. Louis Blues,yes,Numbered /899; Hobby-exclusive redemption card
+227,Rookie Redemptions,Conor Geekie,Tampa Bay Lightning,yes,Numbered /899; Hobby-exclusive redemption card
+228,Rookie Redemptions,Nikita Grebenkin,Toronto Maple Leafs,yes,Numbered /899; Hobby-exclusive redemption card
+229,Rookie Redemptions,Jonathan Lekkerimaki,Vancouver Canucks,yes,Numbered /899; Hobby-exclusive redemption card
+230,Rookie Redemptions,Callahan Burke,Vegas Golden Knights,yes,Numbered /899; Hobby-exclusive redemption card
+231,Rookie Redemptions,Pierrick Dube,Washington Capitals,yes,Numbered /899; Hobby-exclusive redemption card
+232,Rookie Redemptions,Brad Lambert,Winnipeg Jets,yes,Numbered /899; Hobby-exclusive redemption card
+233,Rookie Redemptions,Will Smith,San Jose Sharks,yes,Numbered /899; Hobby-exclusive redemption card. Source listed team as 'Dallas Sharks' (typo); corrected to San Jose Sharks per matching SP4 variant listing.
+234,Rookie Redemptions,Jakub Dobes,Montreal Canadiens,yes,Numbered /899; Hobby-exclusive redemption card
+235,Rookie Redemptions,Jett Luchanko,Philadelphia Flyers,yes,Numbered /899; Hobby-exclusive redemption card
+236,Rookie Redemptions,Calum Ritchie,Colorado Avalanche,yes,Numbered /899; Hobby-exclusive redemption card
+237,Rookie Redemptions,Luca Del Bel Belluz,Columbus Blue Jackets,yes,Numbered /899; Hobby-exclusive redemption card
+238,Rookie Redemptions,Joel Blomqvist,Pittsburgh Penguins,yes,Numbered /899; Hobby-exclusive redemption card
+239,Rookie Redemptions,Nikolai Kovalenko,Colorado Avalanche,yes,Numbered /899; Hobby-exclusive redemption card
+240,Rookie Redemptions,Ivan Fedotov,Philadelphia Flyers,yes,Numbered /899; Hobby-exclusive redemption card

@@ -1,0 +1,475 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+AT-1,Antiquity (Acetate),Connor McDavid,Edmonton Oilers,no,no,no,Odds 1:100 Hobby
+AT-2,Antiquity (Acetate),Auston Matthews,Toronto Maple Leafs,no,no,no,Odds 1:100 Hobby
+AT-3,Antiquity (Acetate),Sidney Crosby,Pittsburgh Penguins,no,no,no,Odds 1:100 Hobby
+AT-4,Antiquity (Acetate),Alex Ovechkin,Washington Capitals,no,no,no,Odds 1:100 Hobby
+AT-5,Antiquity (Acetate),Nikita Kucherov,Tampa Bay Lightning,no,no,no,Odds 1:100 Hobby
+AT-6,Antiquity (Acetate),Jack Hughes,New Jersey Devils,no,no,no,Odds 1:100 Hobby
+AT-7,Antiquity (Acetate),Leon Draisaitl,Edmonton Oilers,no,no,no,Odds 1:100 Hobby
+AT-8,Antiquity (Acetate),Connor Bedard,Chicago Blackhawks,no,no,no,Odds 1:100 Hobby
+AT-9,Antiquity (Acetate),Marc-Andre Fleury,Minnesota Wild,no,no,no,Odds 1:100 Hobby
+AT-10,Antiquity (Acetate),Nathan MacKinnon,Colorado Avalanche,no,no,no,Odds 1:100 Hobby
+AT-11,Antiquity (Acetate),Kirill Kaprizov,Minnesota Wild,no,no,no,Odds 1:100 Hobby
+AT-12,Antiquity (Acetate),Quinn Hughes,Vancouver Canucks,no,no,no,Odds 1:100 Hobby
+AT-13,Antiquity (Acetate),Mitch Marner,Toronto Maple Leafs,no,no,no,Odds 1:100 Hobby
+AT-14,Antiquity (Acetate),Brad Marchand,Boston Bruins,no,no,no,Odds 1:100 Hobby
+AT-15,Antiquity (Acetate),Cale Makar,Colorado Avalanche,no,no,no,Odds 1:100 Hobby
+AT-16,Antiquity (Acetate),Nick Suzuki,Montreal Canadiens,no,no,no,Odds 1:100 Hobby
+AT-17,Antiquity (Acetate),Jason Robertson,Dallas Stars,no,no,no,Odds 1:100 Hobby
+AT-18,Antiquity (Acetate),Andrei Vasilevskiy,Tampa Bay Lightning,no,no,no,Odds 1:100 Hobby
+AT-19,Antiquity (Acetate),Igor Shesterkin,New York Rangers,no,no,no,Odds 1:100 Hobby
+AT-20,Antiquity (Acetate),Elias Pettersson,Vancouver Canucks,no,no,no,Odds 1:100 Hobby
+ATR-1,Antiquity Rookies (Acetate),Brendan Brisson,Vegas Golden Knights,yes,no,no,Odds 1:100 Hobby
+ATR-2,Antiquity Rookies (Acetate),Brennan Othmann,New York Rangers,yes,no,no,Odds 1:100 Hobby
+ATR-3,Antiquity Rookies (Acetate),Olen Zellweger,Anaheim Ducks,yes,no,no,Odds 1:100 Hobby
+ATR-4,Antiquity Rookies (Acetate),Logan Stankoven,Dallas Stars,yes,no,no,Odds 1:100 Hobby
+ATR-5,Antiquity Rookies (Acetate),Zach Dean,St. Louis Blues,yes,no,no,Odds 1:100 Hobby
+ATR-6,Antiquity Rookies (Acetate),Macklin Celebrini,Team Canada,yes,no,no,Odds 1:100 Hobby
+ATR-7,Antiquity Rookies (Acetate),Jesper Wallstedt,Minnesota Wild,yes,no,no,Odds 1:100 Hobby
+ATR-8,Antiquity Rookies (Acetate),Frank Nazar,Chicago Blackhawks,yes,no,no,Odds 1:100 Hobby
+ATR-9,Antiquity Rookies (Acetate),Joshua Roy,Montreal Canadiens,yes,no,no,Odds 1:100 Hobby
+ATR-10,Antiquity Rookies (Acetate),Cutter Gauthier,Anaheim Ducks,yes,no,no,Odds 1:100 Hobby
+A-AF,Aurum,Adam Fantilli,Columbus Blue Jackets,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-AM,Aurum,Auston Matthews,Toronto Maple Leafs,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-BF,Aurum,Brock Faber,Minnesota Wild,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-BM,Aurum,Brad Marchand,Boston Bruins,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-CB,Aurum,Connor Bedard,Chicago Blackhawks,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-CC,Aurum,Cole Caufield,Montreal Canadiens,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-CM,Aurum,Connor McDavid,Edmonton Oilers,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-DP,Aurum,David Pastrnak,Boston Bruins,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-EP,Aurum,Elias Pettersson,Vancouver Canucks,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-IS,Aurum,Igor Shesterkin,New York Rangers,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-JE,Aurum,Jack Eichel,Vegas Golden Knights,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-JH,Aurum,Jack Hughes,New Jersey Devils,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-JR,Aurum,Jason Robertson,Dallas Stars,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-KK,Aurum,Kirill Kaprizov,Minnesota Wild,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-LC,Aurum,Leo Carlsson,Anaheim Ducks,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-LD,Aurum,Leon Draisaitl,Edmonton Oilers,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-LH,Aurum,Luke Hughes,New Jersey Devils,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-MA,Aurum,Cale Makar,Colorado Avalanche,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-MB,Aurum,Matty Beniers,Seattle Kraken,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-MF,Aurum,Marc-Andre Fleury,Minnesota Wild,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-MI,Aurum,Mitch Marner,Toronto Maple Leafs,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-NK,Aurum,Nikita Kucherov,Tampa Bay Lightning,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-NM,Aurum,Nathan MacKinnon,Colorado Avalanche,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-PK,Aurum,Patrick Kane,Detroit Red Wings,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-QH,Aurum,Quinn Hughes,Vancouver Canucks,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-RD,Aurum,Rasmus Dahlin,Buffalo Sabres,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-SC,Aurum,Sidney Crosby,Pittsburgh Penguins,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-SK,Aurum,Steven Stamkos,Nashville Predators,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-TS,Aurum,Tim Stutzle,Ottawa Senators,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-WJ,Aurum,Wyatt Johnston,Dallas Stars,no,no,no,Odds 1:20 Hobby; Purple parallel /25
+A-JD,Aurum Rookies,Josh Doan,Arizona Coyotes,yes,no,no,"Tier 1, 1:160 Hobby; Purple parallel /15 or /10"
+A-JO,Aurum Rookies,Joshua Roy,Montreal Canadiens,yes,no,no,"Tier 1, 1:160 Hobby; Purple parallel /15 or /10"
+A-JW,Aurum Rookies,Jesper Wallstedt,Minnesota Wild,yes,no,no,"Tier 1, 1:160 Hobby; Purple parallel /15 or /10"
+A-SM,Aurum Rookies,Frank Nazar,Chicago Blackhawks,yes,no,no,"Tier 1, 1:160 Hobby; Purple parallel /15 or /10"
+A-ZB,Aurum Rookies,Zachary Bolduc,St. Louis Blues,yes,no,no,"Tier 1, 1:160 Hobby; Purple parallel /15 or /10"
+A-ZD,Aurum Rookies,Zach Dean,St. Louis Blues,yes,no,no,"Tier 1, 1:160 Hobby; Purple parallel /15 or /10"
+A-CG,Aurum Rookies,Cutter Gauthier,Anaheim Ducks,yes,no,no,"Tier 2, 1:320 Hobby; Purple parallel /15 or /10"
+A-LS,Aurum Rookies,Logan Stankoven,Dallas Stars,yes,no,no,"Tier 2, 1:320 Hobby; Purple parallel /15 or /10"
+A-MC,Aurum Rookies,Macklin Celebrini,San Jose Sharks,yes,no,no,"Tier 2, 1:320 Hobby; Purple parallel /15 or /10"
+A-OZ,Aurum Rookies,Olen Zellweger,Anaheim Ducks,yes,no,no,"Tier 2, 1:320 Hobby; Purple parallel /15 or /10"
+A-GH,Aurum Legends,Gordie Howe,Detroit Red Wings,no,no,no,"Legends, 1:640 Hobby; Purple parallel /10"
+A-ML,Aurum Legends,Mario Lemieux,Pittsburgh Penguins,no,no,no,"Legends, 1:640 Hobby; Purple parallel /10"
+A-PR,Aurum Legends,Patrick Roy,Colorado Avalanche,no,no,no,"Legends, 1:640 Hobby; Purple parallel /10"
+A-WG,Aurum Legends,Wayne Gretzky,Edmonton Oilers,no,no,no,"Legends, 1:640 Hobby; Purple parallel /10"
+A-LE,Aurum Legends,Mario Lemieux,All Star Team,no,no,no,"Legends All-Stars, 1:640 Hobby; Purple parallel /10"
+A-MM,Aurum Legends,Mark Messier,All Star Team,no,no,no,"Legends All-Stars, 1:640 Hobby; Purple parallel /10"
+A-PC,Aurum Legends,Paul Coffey,All Star Team,no,no,no,"Legends All-Stars, 1:640 Hobby; Purple parallel /10"
+A-SY,Aurum Legends,Steve Yzerman,All Star Team,no,no,no,"Legends All-Stars, 1:640 Hobby; Purple parallel /10"
+A-GA,Aurum UD Bounty Prizing,Cutter Gauthier,Anaheim Ducks,yes,no,no,Bounty redemption prize
+A-ST,Aurum UD Bounty Prizing,Logan Stankoven,Dallas Stars,yes,no,no,Bounty redemption prize
+AB-AM,Aurum Bounty Set,Auston Matthews,Toronto Maple Leafs,no,no,no,Numbered /25; UD Bounty prizing
+AB-AO,Aurum Bounty Set,Alex Ovechkin,Washington Capitals,no,no,no,Numbered /25; UD Bounty prizing
+AB-CB,Aurum Bounty Set,Connor Bedard,Chicago Blackhawks,no,no,no,Numbered /25; UD Bounty prizing
+AB-CM,Aurum Bounty Set,Connor McDavid,Edmonton Oilers,no,no,no,Numbered /25; UD Bounty prizing
+AB-DP,Aurum Bounty Set,David Pastrnak,Boston Bruins,no,no,no,Numbered /25; UD Bounty prizing
+AB-JH,Aurum Bounty Set,Jack Hughes,New Jersey Devils,no,no,no,Numbered /25; UD Bounty prizing
+AB-JR,Aurum Bounty Set,Jason Robertson,Dallas Stars,no,no,no,Numbered /25; UD Bounty prizing
+AB-LD,Aurum Bounty Set,Leon Draisaitl,Edmonton Oilers,no,no,no,Numbered /25; UD Bounty prizing
+AB-MA,Aurum Bounty Set,Cale Makar,Colorado Avalanche,no,no,no,Numbered /25; UD Bounty prizing
+AB-NK,Aurum Bounty Set,Nikita Kucherov,Tampa Bay Lightning,no,no,no,Numbered /25; UD Bounty prizing
+AB-NM,Aurum Bounty Set,Nathan MacKinnon,Colorado Avalanche,no,no,no,Numbered /25; UD Bounty prizing
+AB-SC,Aurum Bounty Set,Sidney Crosby,Pittsburgh Penguins,no,no,no,Numbered /25; UD Bounty prizing
+ABA-CB,Aurum Bounty Auto,Connor Bedard,Chicago Blackhawks,no,yes,no,"Bounty prizing, 1 card"
+ABA-OB,Aurum Bounty Dual Auto,Connor Bedard;Bobby Orr,,no,yes,no,"Bounty prizing. Bedard-Blackhawks, Orr-Bruins (different teams)"
+AS-AF,Aurum Signatures,Adam Fantilli,Columbus Blue Jackets,no,yes,no,"Numbered 1/1, no base version; Hobby exclusive"
+AS-AL,Aurum Signatures,Alexis Lafreniere,New York Rangers,no,yes,no,Numbered /25; Hobby exclusive
+AS-BO,Aurum Signatures,Brennan Othmann,New York Rangers,yes,yes,no,Numbered /25; Hobby exclusive
+AS-CE,Aurum Signatures,Macklin Celebrini,San Jose Sharks,yes,yes,no,Numbered /25; Hobby exclusive
+AS-CG,Aurum Signatures,Cutter Gauthier,Anaheim Ducks,yes,yes,no,Numbered /25; Hobby exclusive
+AS-DH,Aurum Signatures,Dominik Hasek,Buffalo Sabres,no,yes,no,Numbered /25; Hobby exclusive
+AS-EP,Aurum Signatures,Elias Pettersson,Vancouver Canucks,no,yes,no,Numbered /25; Hobby exclusive
+AS-FN,Aurum Signatures,Frank Nazar,Chicago Blackhawks,yes,yes,no,Numbered /25; Hobby exclusive
+AS-JS,Aurum Signatures,Juraj Slafkovsky,Montreal Canadiens,no,yes,no,Numbered /25; Hobby exclusive
+AS-KK,Aurum Signatures,Kirill Kaprizov,Minnesota Wild,no,yes,no,Numbered /25; Hobby exclusive
+AS-LC,Aurum Signatures,Leo Carlsson,Anaheim Ducks,no,yes,no,Numbered /25; Hobby exclusive
+AS-LD,Aurum Signatures,Leon Draisaitl,Edmonton Oilers,no,yes,no,Numbered /25; Hobby exclusive
+AS-LS,Aurum Signatures,Logan Stankoven,Dallas Stars,yes,yes,no,Numbered /25; Hobby exclusive
+AS-MA,Aurum Signatures,Cale Makar,Colorado Avalanche,no,yes,no,Numbered /25; Hobby exclusive
+AS-MB,Aurum Signatures,Martin Brodeur,New Jersey Devils,no,yes,no,Numbered /25; Hobby exclusive
+AS-ML,Aurum Signatures,Mario Lemieux,Pittsburgh Penguins,no,yes,no,Numbered /25; Hobby exclusive
+AS-MM,Aurum Signatures,Mark Messier,New York Rangers,no,yes,no,Numbered /25; Hobby exclusive
+AS-NK,Aurum Signatures,Nikita Kucherov,Tampa Bay Lightning,no,yes,no,Numbered /25; Hobby exclusive
+AS-NL,Aurum Signatures,Nicklas Lidstrom,Detroit Red Wings,no,yes,no,Numbered /25; Hobby exclusive
+AS-OZ,Aurum Signatures,Olen Zellweger,Anaheim Ducks,yes,yes,no,Numbered /25; Hobby exclusive
+AS-QH,Aurum Signatures,Quinn Hughes,Vancouver Canucks,no,yes,no,Numbered /25; Hobby exclusive
+AS-SY,Aurum Signatures,Steve Yzerman,Detroit Red Wings,no,yes,no,Numbered /25; Hobby exclusive
+AS-WG,Aurum Signatures,Wayne Gretzky,Edmonton Oilers,no,yes,no,"Numbered 1/1, no base version; Hobby exclusive"
+ASD-AS,Aurum Signatures Duals,Sebastian Aho;Andrei Svechnikov,Carolina Hurricanes,no,yes,no,Numbered /5; Hobby exclusive
+ASD-BK,Aurum Signatures Duals,Kirill Kaprizov;Matt Boldy,Minnesota Wild,no,yes,no,Numbered /5; Hobby exclusive
+ASD-MD,Aurum Signatures Duals,Connor McDavid;Leon Draisaitl,Edmonton Oilers,no,yes,no,Numbered /5; Hobby exclusive
+ASD-MM,Aurum Signatures Duals,Auston Matthews;Mitch Marner,Toronto Maple Leafs,no,yes,no,Numbered /5; Hobby exclusive
+ASD-SF,Aurum Signatures Duals,Peter Forsberg;Joe Sakic,Colorado Avalanche,no,yes,no,"Numbered 1/1, no base version; Hobby exclusive"
+ASD-SS,Aurum Signatures Duals,Nick Suzuki;Juraj Slafkovsky,Montreal Canadiens,no,yes,no,Numbered /5; Hobby exclusive
+ASD-TT,Aurum Signatures Duals,Brady Tkachuk;Matthew Tkachuk,,no,yes,no,"Numbered /5; Tkachuk brothers - Brady Senators, Matthew Panthers (different teams); Hobby exclusive"
+ASD-YL,Aurum Signatures Duals,Steve Yzerman;Nicklas Lidstrom,Detroit Red Wings,no,yes,no,Numbered /5; Hobby exclusive
+AF-AR,Auto Facts,Alexander Romanov,New York Islanders,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-AX,Auto Facts,Arber Xhekaj,Montreal Canadiens,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-BB,Auto Facts,Bobby Brink,Philadelphia Flyers,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-CC,Auto Facts,Connor Clifton,Buffalo Sabres,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-CI,Auto Facts,Connor Ingram,Arizona Coyotes,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-CT,Auto Facts,Calvin Thurkauf,Columbus Blue Jackets,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-DB,Auto Facts,Drake Batherson,Ottawa Senators,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-DG,Auto Facts,Dennis Gilbert,Calgary Flames,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-DH,Auto Facts,Dylan Holloway,Edmonton Oilers,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-DS,Auto Facts,Dylan Samberg,Winnipeg Jets,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-ED,Auto Facts,Evgenii Dadonov,Dallas Stars,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-ES,Auto Facts,Elmer Soderblom,Detroit Red Wings,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-IL,Auto Facts,Isac Lundestrom,Anaheim Ducks,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-IR,Auto Facts,Isak Rosen,Buffalo Sabres,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-JE,Auto Facts,Joel Eriksson Ek,Minnesota Wild,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-JM,Auto Facts,Jack McBain,Arizona Coyotes,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-JU,Auto Facts,Juuso Parssinen,Nashville Predators,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-JW,Auto Facts,Jake Walman,San Jose Sharks,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-KK,Auto Facts,Kasperi Kapanen,St. Louis Blues,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-LU,Auto Facts,Tristan Luneau,Anaheim Ducks,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-MI,Auto Facts,Jacob Middleton,Minnesota Wild,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-MP,Auto Facts,Matthew Phillips,Washington Capitals,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-MS,Auto Facts,Matt Savoie,Edmonton Oilers,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-NA,Auto Facts,Nils Aman,Vancouver Canucks,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-NH,Auto Facts,Nils Hoglander,Vancouver Canucks,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-NL,Auto Facts,Nils Lundkvist,New York Rangers,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-NP,Auto Facts,Nick Perbix,Tampa Bay Lightning,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-OL,Auto Facts,Oskar Lindblom,San Jose Sharks,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-PA,Auto Facts,Jean-Gabriel Pageau,New York Islanders,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-PO,Auto Facts,Martin Pospisil,Calgary Flames,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-RE,Auto Facts,Ryker Evans,Seattle Kraken,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-RS,Auto Facts,Ryan Strome,Anaheim Ducks,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-SH,Auto Facts,Simon Holmstrom,New York Islanders,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-SW,Auto Facts,Shane Wright,Seattle Kraken,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-TK,Auto Facts,Torey Krug,St. Louis Blues,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-TL,Auto Facts,Timothy Liljegren,Toronto Maple Leafs,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-TR,Auto Facts,Taylor Raddysh,Chicago Blackhawks,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+AF-TT,Auto Facts,Teuvo Teravainen,Chicago Blackhawks,no,yes,no,"Odds 1:50 Hobby, 1:1,000 Blaster"
+EE-AD,Esteemed Endorsements,Alex Delvecchio,Detroit Red Wings,no,yes,no,Numbered /28; Hobby exclusive 'living set'
+EE-DS,Esteemed Endorsements,Darryl Sittler,Toronto Maple Leafs,no,yes,no,Numbered /28; Hobby exclusive 'living set'
+EE-DT,Esteemed Endorsements,Devon Toews,Colorado Avalanche,no,yes,no,Numbered /28; Hobby exclusive 'living set'
+EE-JC,Esteemed Endorsements,John Carlson,Washington Capitals,no,yes,no,Numbered /28; Hobby exclusive 'living set'
+EE-MB,Esteemed Endorsements,Martin Brodeur,New Jersey Devils,no,yes,no,Numbered /28; Hobby exclusive 'living set'
+EE-TA,Esteemed Endorsements,Tony Amonte,Chicago Blackhawks,no,yes,no,Numbered /28; Hobby exclusive 'living set'
+EE-TW,Esteemed Endorsements,Tiger Williams,Vancouver Canucks,no,yes,no,Numbered /28; Hobby exclusive 'living set'
+FS-AB,Fresco Signatures,Aleksander Barkov,Florida Panthers,no,yes,no,"Odds 1:150 Hobby, 1:2,000 Blaster"
+FS-BN,Fresco Signatures,Brock Nelson,New York Islanders,no,yes,no,"Odds 1:150 Hobby, 1:2,000 Blaster"
+FS-CM,Fresco Signatures,Connor McDavid,Edmonton Oilers,no,yes,no,"Odds 1:150 Hobby, 1:2,000 Blaster (SSP)"
+FS-CS,Fresco Signatures,Cole Sillinger,Columbus Blue Jackets,no,yes,no,"Odds 1:150 Hobby, 1:2,000 Blaster"
+FS-JC,Fresco Signatures,John Carlson,Washington Capitals,no,yes,no,"Odds 1:150 Hobby, 1:2,000 Blaster"
+FS-JQ,Fresco Signatures,Jack Quinn,Buffalo Sabres,no,yes,no,"Odds 1:150 Hobby, 1:2,000 Blaster"
+FS-KH,Fresco Signatures,Kevin Hayes,Pittsburgh Penguins,no,yes,no,"Odds 1:150 Hobby, 1:2,000 Blaster"
+FS-KM,Fresco Signatures,Kirill Marchenko,Columbus Blue Jackets,no,yes,no,"Odds 1:150 Hobby, 1:2,000 Blaster"
+FS-SG,Fresco Signatures,Samuel Girard,Colorado Avalanche,no,yes,no,"Odds 1:150 Hobby, 1:2,000 Blaster"
+FS-TM,Fresco Signatures,Trevor Moore,Los Angeles Kings,no,yes,no,"Odds 1:150 Hobby, 1:2,000 Blaster"
+FS-TN,Fresco Signatures,Thomas Novak,Nashville Predators,no,yes,no,"Odds 1:150 Hobby, 1:2,000 Blaster"
+FS-VD,Fresco Signatures,Vince Dunn,Seattle Kraken,no,yes,no,"Odds 1:150 Hobby, 1:2,000 Blaster"
+FS-WJ,Fresco Signatures,Wyatt Johnston,Dallas Stars,no,yes,no,"Odds 1:150 Hobby, 1:2,000 Blaster"
+O-BB,Orchestrators Signatures,Brock Boeser,Vancouver Canucks,no,yes,no,Numbered /25; Hobby exclusive
+O-CB,Orchestrators Signatures,Connor Bedard,Chicago Blackhawks,no,yes,no,Numbered /25; Hobby exclusive
+O-CM,Orchestrators Signatures,Connor McDavid,Edmonton Oilers,no,yes,no,Numbered /25; Hobby exclusive
+O-GU,Orchestrators Signatures,Jake Guentzel,Tampa Bay Lightning,no,yes,no,Numbered /25; Hobby exclusive
+O-MM,Orchestrators Signatures,Mitch Marner,Toronto Maple Leafs,no,yes,no,Numbered /25; Hobby exclusive
+O-MN,Orchestrators Signatures,Martin Necas,Carolina Hurricanes,no,yes,no,Numbered /25; Hobby exclusive
+O-RH,Orchestrators Signatures,Roope Hintz,Dallas Stars,no,yes,no,Numbered /25; Hobby exclusive
+O-RN,Orchestrators Signatures,Ryan Nugent-Hopkins,Edmonton Oilers,no,yes,no,Numbered /25; Hobby exclusive
+O-TT,Orchestrators Signatures,Tage Thompson,Buffalo Sabres,no,yes,no,Numbered /25; Hobby exclusive
+SOS-AB,Signs of Success Auto,Aleksander Barkov,Florida Panthers,no,yes,no,Numbered /49; Hobby exclusive
+SOS-AM,Signs of Success Auto,Auston Matthews,Toronto Maple Leafs,no,yes,no,Numbered /15; Hobby exclusive
+SOS-AO,Signs of Success Auto,Alex Ovechkin,Washington Capitals,no,yes,no,Numbered /15; Hobby exclusive
+SOS-CB,Signs of Success Auto,Connor Bedard,Chicago Blackhawks,no,yes,no,Numbered /15; Hobby exclusive
+SOS-CZ,Signs of Success Auto,Connor Zary,Calgary Flames,no,yes,no,Numbered /49; Hobby exclusive
+SOS-IS,Signs of Success Auto,Ilya Sorokin,New York Islanders,no,yes,no,Numbered /49; Hobby exclusive
+SOS-LC,Signs of Success Auto,Leo Carlsson,Anaheim Ducks,no,yes,no,Numbered /49; Hobby exclusive
+SOS-MK,Signs of Success Auto,Matthew Knies,Toronto Maple Leafs,no,yes,no,Numbered /49; Hobby exclusive
+SOS-MR,Signs of Success Auto,Mikko Rantanen,Colorado Avalanche,no,yes,no,Numbered /49; Hobby exclusive
+SOS-PM,Signs of Success Auto,Pavel Mintyukov,Anaheim Ducks,no,yes,no,Numbered /49; Hobby exclusive
+SS-AK,Storied Scripts,Andrei Kuzmenko,Vancouver Canucks,no,yes,no,"Numbered /25; Hobby exclusive; subject line ""Hat Trick - 11/3/22"""
+SS-CS,Storied Scripts,Chandler Stephenson,Vegas Golden Knights,no,yes,no,"Numbered /25; Hobby exclusive; subject line ""2023 Stanley Cup"""
+SS-DS,Storied Scripts,Darryl Sittler,Toronto Maple Leafs,no,yes,no,"Numbered /25; Hobby exclusive; subject line ""The Deep Blue C"""
+SS-GF,Storied Scripts,Grant Fuhr,Edmonton Oilers,no,yes,no,"Numbered /25; Hobby exclusive; subject line ""4x Stanley Cups"""
+SS-LR,Storied Scripts,Larry Robinson,Montreal Canadiens,no,yes,no,"Numbered /25; Hobby exclusive; subject line ""6 Cups, 2 Norris"""
+SS-NH,Storied Scripts,Nico Hischier,New Jersey Devils,no,yes,no,"Numbered /25; Hobby exclusive; subject line ""1st Overall Pick - 2017"""
+SS-SB,Storied Scripts,Scotty Bowman,Detroit Red Wings,no,yes,no,"Numbered /25; Hobby exclusive; subject line ""9x Stanley Cups"""
+SS-TT,Storied Scripts,Tage Thompson,Buffalo Sabres,no,yes,no,"Numbered /25; Hobby exclusive; subject line ""5 Goals - 12/7/22"""
+TTR-FN,Top Tier Rookie Signatures,Frank Nazar,Chicago Blackhawks,yes,yes,no,"Odds 1:1,000 Hobby"
+TTR-BO,Top Tier Rookie Signatures,Brennan Othmann,New York Rangers,yes,yes,no,"Odds 1:1,000 Hobby"
+TTR-CG,Top Tier Rookie Signatures,Cutter Gauthier,Anaheim Ducks,yes,yes,no,"Odds 1:1,000 Hobby (SP)"
+TTR-DC,Top Tier Rookie Signatures,Devin Cooley,San Jose Sharks,yes,yes,no,"Odds 1:1,000 Hobby"
+TTR-JD,Top Tier Rookie Signatures,Josh Doan,Arizona Coyotes,yes,yes,no,"Odds 1:1,000 Hobby"
+TTR-JR,Top Tier Rookie Signatures,Joshua Roy,Montreal Canadiens,yes,yes,no,"Odds 1:1,000 Hobby"
+TTR-JW,Top Tier Rookie Signatures,Jesper Wallstedt,Minnesota Wild,yes,yes,no,"Odds 1:1,000 Hobby (SP)"
+TTR-LH,Top Tier Rookie Signatures,Lane Hutson,Montreal Canadiens,yes,yes,no,"Odds 1:1,000 Hobby"
+TTR-LS,Top Tier Rookie Signatures,Logan Stankoven,Dallas Stars,yes,yes,no,"Odds 1:1,000 Hobby"
+TTR-MR,Top Tier Rookie Signatures,Matt Rempe,New York Rangers,yes,yes,no,"Odds 1:1,000 Hobby"
+TTR-OZ,Top Tier Rookie Signatures,Olen Zellweger,Anaheim Ducks,yes,yes,no,"Odds 1:1,000 Hobby"
+TTR-SM,Top Tier Rookie Signatures,Shakir Mukhamadullin,San Jose Sharks,yes,yes,no,"Odds 1:1,000 Hobby (SP)"
+AI-MB,Admirable Impressions Auto Patch,Mikael Backlund,Calgary Flames,no,yes,yes,Numbered /24; Hobby exclusive 'living set'
+AI-MF,Admirable Impressions Auto Patch,Marc-Andre Fleury,Minnesota Wild,no,yes,yes,Numbered /24; Hobby exclusive 'living set'
+AI-TH,Admirable Impressions Auto Patch,Tomas Hertl,San Jose Sharks,no,yes,yes,Numbered /24; Hobby exclusive 'living set'
+SA-BM,Signature Apparel Auto Patch,Brad Marchand,Boston Bruins,no,yes,yes,Numbered /36; Hobby exclusive 'living set'
+SA-CB,Signature Apparel Auto Patch,Connor Bedard,Chicago Blackhawks,no,yes,yes,Numbered /12; Hobby exclusive 'living set'
+SA-CG,Signature Apparel Auto Patch,Cutter Gauthier,Anaheim Ducks,no,yes,yes,Numbered /36; Hobby exclusive 'living set'
+SA-LH,Signature Apparel Auto Patch,Luke Hughes,New Jersey Devils,no,yes,yes,Numbered /12; Hobby exclusive 'living set'
+SA-LS,Signature Apparel Auto Patch,Logan Stankoven,Dallas Stars,no,yes,yes,Numbered /36; Hobby exclusive 'living set'
+SA-MB,Signature Apparel Auto Patch,Martin Brodeur,New Jersey Devils,no,yes,yes,Numbered /12; Hobby exclusive 'living set'
+SA-TS,Signature Apparel Auto Patch,Tim Stutzle,Ottawa Senators,no,yes,yes,Numbered /36; Hobby exclusive 'living set'
+SM-AK,Silky Mitts Auto Glove Relics,Anze Kopitar,Los Angeles Kings,no,yes,yes,Numbered /25; Hobby exclusive
+SM-BT,Silky Mitts Auto Glove Relics,Bryan Trottier,New York Islanders,no,yes,yes,Numbered /25; Hobby exclusive
+SM-GL,Silky Mitts Auto Glove Relics,Guy Lafleur,New York Rangers,no,yes,yes,Numbered /25; Hobby exclusive
+SM-JQ,Silky Mitts Auto Glove Relics,Jonathan Quick,New York Rangers,no,yes,yes,Numbered /25; Hobby exclusive
+SM-NK,Silky Mitts Auto Glove Relics,Nikita Kucherov,Tampa Bay Lightning,no,yes,yes,Numbered /25; Hobby exclusive
+SM-SW,Silky Mitts Auto Glove Relics,Shane Wright,Seattle Kraken,no,yes,yes,Numbered /25; Hobby exclusive
+AA-AD,Arena Artifacts Seat Relics,Andre Dupont,Philadelphia Flyers,no,no,yes,Numbered /67; seat relic from Spectrum Arena (1967-1996); Hobby exclusive
+AA-BB,Arena Artifacts Seat Relics,Bill Barber,Philadelphia Flyers,no,no,yes,Numbered /67; seat relic from Spectrum Arena (1967-1996); Hobby exclusive
+AA-BC,Arena Artifacts Seat Relics,Bobby Clarke,Philadelphia Flyers,no,no,yes,Numbered /67; seat relic from Spectrum Arena (1967-1996); Hobby exclusive
+AA-BP,Arena Artifacts Seat Relics,Bernie Parent,Philadelphia Flyers,no,no,yes,Numbered /67; seat relic from Spectrum Arena (1967-1996); Hobby exclusive
+AA-DS,Arena Artifacts Seat Relics,Dave Schultz,Philadelphia Flyers,no,no,yes,Numbered /67; seat relic from Spectrum Arena (1967-1996); Hobby exclusive
+AA-GD,Arena Artifacts Seat Relics,Gary Dornhoefer,Philadelphia Flyers,no,no,yes,Numbered /67; seat relic from Spectrum Arena (1967-1996); Hobby exclusive
+AA-LE,Arena Artifacts Seat Relics,Reggie Leach,Philadelphia Flyers,no,no,yes,Numbered /67; seat relic from Spectrum Arena (1967-1996); Hobby exclusive
+AA-OK,Arena Artifacts Seat Relics,Orest Kindrachuk,Philadelphia Flyers,no,no,yes,Numbered /67; seat relic from Spectrum Arena (1967-1996); Hobby exclusive
+AA-PH,Arena Artifacts Seat Relics,Paul Holmgren,Philadelphia Flyers,no,no,yes,Numbered /67; seat relic from Spectrum Arena (1967-1996); Hobby exclusive
+AA-RL,Arena Artifacts Seat Relics,Ross Lonsberry,Philadelphia Flyers,no,no,yes,Numbered /67; seat relic from Spectrum Arena (1967-1996); Hobby exclusive
+IA-AB,Inaugural Access Ticket,Aaron Broten,New Jersey Devils,no,no,yes,Numbered /8; authentic ticket stub relic; Hobby exclusive
+IA-BA,Inaugural Access Ticket,Brent Ashton,New Jersey Devils,no,no,yes,Numbered /8; authentic ticket stub relic; Hobby exclusive
+IA-BC,Inaugural Access Ticket,Bill Collins,Minnesota North Stars,no,no,yes,Numbered /2; authentic ticket stub relic; Hobby exclusive
+IA-BH,Inaugural Access Ticket,Brian Hayward,San Jose Sharks,no,no,yes,Numbered /8; authentic ticket stub relic; Hobby exclusive
+IA-BP,Inaugural Access Ticket,Bernie Parent,Philadelphia Flyers,no,no,yes,Numbered /5; authentic ticket stub relic; Hobby exclusive
+IA-BS,Inaugural Access Ticket,Brad Shaw,Ottawa Senators,no,no,yes,Numbered /9; authentic ticket stub relic; Hobby exclusive
+IA-BW,Inaugural Access Ticket,Blake Wheeler,Winnipeg Jets,no,no,yes,Numbered /10; authentic ticket stub relic; Hobby exclusive
+IA-CK,Inaugural Access Ticket,Chris Kontos,Tampa Bay Lightning,no,no,yes,Numbered /3; authentic ticket stub relic; Hobby exclusive
+IA-CS,Inaugural Access Ticket,Charlie Simmer,Cleveland Barons,no,no,yes,Numbered /5; authentic ticket stub relic; Hobby exclusive
+IA-DB,Inaugural Access Ticket,Dan Bouchard,Atlanta Flames,no,no,yes,Numbered /5; authentic ticket stub relic; Hobby exclusive
+IA-DW,Inaugural Access Ticket,Doug Wilson,San Jose Sharks,no,no,yes,Numbered /8; authentic ticket stub relic; Hobby exclusive
+IA-EK,Inaugural Access Ticket,Evander Kane,Winnipeg Jets,no,no,yes,Numbered /9; authentic ticket stub relic; Hobby exclusive
+IA-FK,Inaugural Access Ticket,Filip Kuba,Minnesota Wild,no,no,yes,Numbered /9; authentic ticket stub relic; Hobby exclusive
+IA-GC,Inaugural Access Ticket,Guy Charron,Kansas City Scouts,no,no,yes,Numbered /5; authentic ticket stub relic; Hobby exclusive
+IA-GH,Inaugural Access Ticket,Guy Hebert,Anaheim Mighty Ducks,no,no,yes,Numbered /49; authentic ticket stub relic; Hobby exclusive
+IA-GO,Inaugural Access Ticket,Michel Goulet,Quebec Nordiques,no,no,yes,Numbered /4; authentic ticket stub relic; Hobby exclusive
+IA-GR,Inaugural Access Ticket,Glenn Resch,New Jersey Devils,no,no,yes,Numbered /8; authentic ticket stub relic; Hobby exclusive
+IA-GV,Inaugural Access Ticket,Garry Valk,Anaheim Mighty Ducks,no,no,yes,Numbered /48; authentic ticket stub relic; Hobby exclusive
+IA-HO,Inaugural Access Ticket,Gordie Howe,Hartford Whalers,no,no,yes,Numbered /6; authentic ticket stub relic; Hobby exclusive
+IA-HU,Inaugural Access Ticket,Bobby Hull,Winnipeg Jets,no,no,yes,Numbered /5; authentic ticket stub relic; Hobby exclusive
+IA-JR,Inaugural Access Ticket,Jeremy Roenick,Phoenix Coyotes,no,no,yes,Numbered /7; authentic ticket stub relic; Hobby exclusive
+IA-JS,Inaugural Access Ticket,Joe Sakic,Colorado Avalanche,no,no,yes,Numbered /7; authentic ticket stub relic; Hobby exclusive
+IA-JW,Inaugural Access Ticket,John Wensink,New Jersey Devils,no,no,yes,Numbered /8; authentic ticket stub relic; Hobby exclusive
+IA-KN,Inaugural Access Ticket,Kent Nilsson,Calgary Flames,no,no,yes,Numbered /2; authentic ticket stub relic; Hobby exclusive
+IA-KP,Inaugural Access Ticket,Keith Primeau,Carolina Hurricanes,no,no,yes,Numbered /7; authentic ticket stub relic; Hobby exclusive
+IA-KT,Inaugural Access Ticket,Keith Tkachuk,Phoenix Coyotes,no,no,yes,Numbered /7; authentic ticket stub relic; Hobby exclusive
+IA-MD,Inaugural Access Ticket,Marc Denis,Columbus Blue Jackets,no,no,yes,Numbered /8; authentic ticket stub relic; Hobby exclusive
+IA-MG,Inaugural Access Ticket,Mike Gartner,Phoenix Coyotes,no,no,yes,Numbered /7; authentic ticket stub relic; Hobby exclusive
+IA-MM,Inaugural Access Ticket,Mike Modano,Dallas Stars,no,no,yes,Numbered /18; authentic ticket stub relic; Hobby exclusive
+IA-NE,Inaugural Access Ticket,Nelson Emerson,Atlanta Thrashers,no,no,yes,Numbered /8; authentic ticket stub relic; Hobby exclusive
+IA-PF,Inaugural Access Ticket,Peter Forsberg,Colorado Avalanche,no,no,yes,Numbered /7; authentic ticket stub relic; Hobby exclusive
+IA-RF,Inaugural Access Ticket,Ray Ferraro,Atlanta Thrashers,no,no,yes,Numbered /8; authentic ticket stub relic; Hobby exclusive
+IA-RL,Inaugural Access Ticket,Ronald Low,Washington Capitals,no,no,yes,Numbered /7; authentic ticket stub relic; Hobby exclusive
+IA-RZ,Inaugural Access Ticket,Rob Zettler,San Jose Sharks,no,no,yes,Numbered /9; authentic ticket stub relic; Hobby exclusive
+IA-SD,Inaugural Access Ticket,Shane Doan,Phoenix Coyotes,no,no,yes,Numbered /7; authentic ticket stub relic; Hobby exclusive
+IA-SG,Inaugural Access Ticket,Stu Grimson,Anaheim Mighty Ducks,no,no,yes,Numbered /49; authentic ticket stub relic; Hobby exclusive
+IA-SM,Inaugural Access Ticket,Scott Mellanby,Florida Panthers,no,no,yes,Numbered /8; authentic ticket stub relic; Hobby exclusive
+IA-TV,Inaugural Access Ticket,Tomas Vokoun,Nashville Predators,no,no,yes,Numbered /3; authentic ticket stub relic; Hobby exclusive
+IA-TY,Inaugural Access Ticket,Terry Yake,Anaheim Mighty Ducks,no,no,yes,Numbered /48; authentic ticket stub relic; Hobby exclusive
+IA-WG,Inaugural Access Ticket,Wayne Gretzky,Edmonton Oilers,no,no,yes,Numbered /2; authentic ticket stub relic; Hobby exclusive
+NR-1,NHL Remnants,Trevor Zegras,Anaheim Ducks,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-2,NHL Remnants,Clayton Keller,Arizona Coyotes,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-3,NHL Remnants,David Pastrnak,Boston Bruins,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-4,NHL Remnants,Rasmus Dahlin,Buffalo Sabres,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-5,NHL Remnants,Nazem Kadri,Calgary Flames,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-6,NHL Remnants,Andrei Svechnikov,Carolina Hurricanes,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-7,NHL Remnants,Kevin Korchinski,Chicago Blackhawks,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-8,NHL Remnants,Nathan MacKinnon,Colorado Avalanche,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-10,NHL Remnants,Wyatt Johnston,Dallas Stars,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-11,NHL Remnants,Alex DeBrincat,Detroit Red Wings,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-12,NHL Remnants,Connor McDavid,Edmonton Oilers,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-13,NHL Remnants,Aleksander Barkov,Florida Panthers,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-14,NHL Remnants,Adrian Kempe,Los Angeles Kings,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-15,NHL Remnants,Kirill Kaprizov,Minnesota Wild,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-16,NHL Remnants,Cole Caufield,Montreal Canadiens,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-17,NHL Remnants,Roman Josi,Nashville Predators,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-18,NHL Remnants,Jack Hughes,New Jersey Devils,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-19,NHL Remnants,Ilya Sorokin,New York Islanders,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-20,NHL Remnants,Artemi Panarin,New York Rangers,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-21,NHL Remnants,Claude Giroux,Ottawa Senators,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-22,NHL Remnants,Travis Konecny,Philadelphia Flyers,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-23,NHL Remnants,Evgeni Malkin,Pittsburgh Penguins,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-24,NHL Remnants,Mikael Granlund,San Jose Sharks,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-25,NHL Remnants,Jaden Schwartz,Seattle Kraken,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-26,NHL Remnants,Robert Thomas,St. Louis Blues,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-27,NHL Remnants,Steven Stamkos,Tampa Bay Lightning,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-28,NHL Remnants,William Nylander,Toronto Maple Leafs,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-29,NHL Remnants,Thatcher Demko,Vancouver Canucks,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-30,NHL Remnants,Alex Pietrangelo,Vegas Golden Knights,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-31,NHL Remnants,Darcy Kuemper,Los Angeles Kings,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+NR-32,NHL Remnants,Mark Scheifele,Winnipeg Jets,no,no,yes,"Odds 1:50 Hobby, 1:100 Blaster; game-worn gear; Premium parallel /25 (Hobby)"
+SM-AF,Silky Mitts Glove Relics,Adam Fantilli,Columbus Blue Jackets,no,no,yes,"Odds 1:1,200 Hobby"
+SM-AK,Silky Mitts Glove Relics,Anze Kopitar,Los Angeles Kings,no,no,yes,"Odds 1:1,200 Hobby"
+SM-BT,Silky Mitts Glove Relics,Bryan Trottier,New York Islanders,no,no,yes,"Odds 1:1,200 Hobby"
+SM-DD,Silky Mitts Glove Relics,Drew Doughty,Los Angeles Kings,no,no,yes,"Odds 1:1,200 Hobby"
+SM-DH,Silky Mitts Glove Relics,Dale Hawerchuk,Buffalo Sabres,no,no,yes,"Odds 1:1,200 Hobby"
+SM-GL,Silky Mitts Glove Relics,Guy Lafleur,New York Rangers,no,no,yes,"Odds 1:1,200 Hobby"
+SM-JQ,Silky Mitts Glove Relics,Jonathan Quick,New York Rangers,no,no,yes,"Odds 1:1,200 Hobby"
+SM-JT,Silky Mitts Glove Relics,John Tavares,Toronto Maple Leafs,no,no,yes,"Odds 1:1,200 Hobby"
+SM-NK,Silky Mitts Glove Relics,Nikita Kucherov,Tampa Bay Lightning,no,no,yes,"Odds 1:1,200 Hobby"
+SM-SW,Silky Mitts Glove Relics,Shane Wright,Seattle Kraken,no,no,yes,"Odds 1:1,200 Hobby"
+SM-TS,Silky Mitts Glove Relics,Teemu Selanne,Anaheim Ducks,no,no,yes,"Odds 1:1,200 Hobby"
+SM-ZH,Silky Mitts Glove Relics,Zach Hyman,Edmonton Oilers,no,no,yes,"Odds 1:1,200 Hobby"
+SD-14A,Stanley Cup Showdown Jersey Relics,Anze Kopitar,Los Angeles Kings,no,no,yes,Odds 1:200 Hobby; jersey relic from 2014 Stanley Cup Final; Patch parallel /25
+SD-14B,Stanley Cup Showdown Jersey Relics,Mats Zuccarello,Minnesota Wild,no,no,yes,Odds 1:200 Hobby; jersey relic from 2014 Stanley Cup Final; Patch parallel /25
+SD-14C,Stanley Cup Showdown Jersey Relics,Drew Doughty,Los Angeles Kings,no,no,yes,Odds 1:200 Hobby; jersey relic from 2014 Stanley Cup Final; Patch parallel /25
+SD-14D,Stanley Cup Showdown Jersey Relics,Cam Talbot,Los Angeles Kings,no,no,yes,Odds 1:200 Hobby; jersey relic from 2014 Stanley Cup Final; Patch parallel /25
+SD-15A,Stanley Cup Showdown Jersey Relics,Patrick Kane,Chicago Blackhawks,no,no,yes,Odds 1:200 Hobby; jersey relic from 2015 Stanley Cup Final; Patch parallel /25
+SD-15B,Stanley Cup Showdown Jersey Relics,Victor Hedman,Tampa Bay Lightning,no,no,yes,Odds 1:200 Hobby; jersey relic from 2015 Stanley Cup Final; Patch parallel /25
+SD-15C,Stanley Cup Showdown Jersey Relics,Corey Crawford,New Jersey Devils,no,no,yes,Odds 1:200 Hobby; jersey relic from 2015 Stanley Cup Final; Patch parallel /25
+SD-15D,Stanley Cup Showdown Jersey Relics,Tyler Johnson,Tampa Bay Lightning,no,no,yes,Odds 1:200 Hobby; jersey relic from 2015 Stanley Cup Final; Patch parallel /25
+SD-16A,Stanley Cup Showdown Jersey Relics,Sidney Crosby,Pittsburgh Penguins,no,no,yes,Odds 1:200 Hobby; jersey relic from 2016 Stanley Cup Final; Patch parallel /25
+SD-16B,Stanley Cup Showdown Jersey Relics,Joe Thornton,San Jose Sharks,no,no,yes,Odds 1:200 Hobby; jersey relic from 2016 Stanley Cup Final; Patch parallel /25
+SD-16C,Stanley Cup Showdown Jersey Relics,Evgeni Malkin,Pittsburgh Penguins,no,no,yes,Odds 1:200 Hobby; jersey relic from 2016 Stanley Cup Final; Patch parallel /25
+SD-16D,Stanley Cup Showdown Jersey Relics,Joe Pavelski,San Jose Sharks,no,no,yes,Odds 1:200 Hobby; jersey relic from 2016 Stanley Cup Final; Patch parallel /25
+SD-18A,Stanley Cup Showdown Jersey Relics,Marc-Andre Fleury,Vegas Golden Knights,no,no,yes,Odds 1:200 Hobby; jersey relic from 2018 Stanley Cup Final; Patch parallel /25
+SD-18B,Stanley Cup Showdown Jersey Relics,Alex Ovechkin,Washington Capitals,no,no,yes,Odds 1:200 Hobby; jersey relic from 2018 Stanley Cup Final; Patch parallel /25
+SD-18C,Stanley Cup Showdown Jersey Relics,William Karlsson,Vegas Golden Knights,no,no,yes,Odds 1:200 Hobby; jersey relic from 2018 Stanley Cup Final; Patch parallel /25
+SD-18D,Stanley Cup Showdown Jersey Relics,Evgeny Kuznetsov,Washington Capitals,no,no,yes,Odds 1:200 Hobby; jersey relic from 2018 Stanley Cup Final; Patch parallel /25
+SD-19A,Stanley Cup Showdown Jersey Relics,Ryan O'Reilly,Nashville Predators,no,no,yes,Odds 1:200 Hobby; jersey relic from 2019 Stanley Cup Final; Patch parallel /25
+SD-19B,Stanley Cup Showdown Jersey Relics,David Pastrnak,Boston Bruins,no,no,yes,Odds 1:200 Hobby; jersey relic from 2019 Stanley Cup Final; Patch parallel /25
+SD-19C,Stanley Cup Showdown Jersey Relics,Vladimir Tarasenko,St. Louis Blues,no,no,yes,Odds 1:200 Hobby; jersey relic from 2019 Stanley Cup Final; Patch parallel /25
+SD-19D,Stanley Cup Showdown Jersey Relics,Brad Marchand,Boston Bruins,no,no,yes,Odds 1:200 Hobby; jersey relic from 2019 Stanley Cup Final; Patch parallel /25
+SD-22A,Stanley Cup Showdown Jersey Relics,Nathan MacKinnon,Colorado Avalanche,no,no,yes,Odds 1:200 Hobby; jersey relic from 2022 Stanley Cup Final; Patch parallel /25
+SD-22B,Stanley Cup Showdown Jersey Relics,Nikita Kucherov,Tampa Bay Lightning,no,no,yes,Odds 1:200 Hobby; jersey relic from 2022 Stanley Cup Final; Patch parallel /25
+SD-22C,Stanley Cup Showdown Jersey Relics,Cale Makar,Colorado Avalanche,no,no,yes,Odds 1:200 Hobby; jersey relic from 2022 Stanley Cup Final; Patch parallel /25
+SD-22D,Stanley Cup Showdown Jersey Relics,Steven Stamkos,Tampa Bay Lightning,no,no,yes,Odds 1:200 Hobby; jersey relic from 2022 Stanley Cup Final; Patch parallel /25
+T2-ANA,Tundra Teammates Duos,Mason McTavish;Trevor Zegras,Anaheim Ducks,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-BOS,Tundra Teammates Duos,David Pastrnak;Brad Marchand,Boston Bruins,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-BRU,Tundra Teammates Duos,Jeremy Swayman;Charlie McAvoy,Boston Bruins,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-COL,Tundra Teammates Duos,Nathan MacKinnon;Cale Makar,Colorado Avalanche,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-DET,Tundra Teammates Duos,Lucas Raymond;Dylan Larkin,Detroit Red Wings,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-DEV,Tundra Teammates Duos,Jack Hughes;Luke Hughes,New Jersey Devils,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-EDM,Tundra Teammates Duos,Zach Hyman;Ryan Nugent-Hopkins,Edmonton Oilers,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-FLA,Tundra Teammates Duos,Sam Reinhart;Matthew Tkachuk,Florida Panthers,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-LAK,Tundra Teammates Duos,Anze Kopitar;Drew Doughty,Los Angeles Kings,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-MTL,Tundra Teammates Duos,Cole Caufield;Juraj Slafkovsky,Montreal Canadiens,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-NJD,Tundra Teammates Duos,Dawson Mercer;Timo Meier,New Jersey Devils,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-NYI,Tundra Teammates Duos,Mathew Barzal;Brock Nelson,New York Islanders,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-NYR,Tundra Teammates Duos,Artemi Panarin;Alexis Lafreniere,New York Rangers,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-OIL,Tundra Teammates Duos,Connor McDavid;Leon Draisaitl,Edmonton Oilers,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-RGR,Tundra Teammates Duos,Igor Shesterkin;Jonathan Quick,New York Rangers,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-SEA,Tundra Teammates Duos,Jaden Schwartz;Yanni Gourde,Seattle Kraken,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-TOR,Tundra Teammates Duos,Auston Matthews;Mitch Marner,Toronto Maple Leafs,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T2-PITT,Tundra Teammates Duos,Erik Karlsson;Kris Letang,Pittsburgh Penguins,no,no,no,Numbered /249; Hobby exclusive; Premium parallel /25
+T4-BASJ,Tundra Teammates Quads,Sebastian Aho;Andrei Svechnikov;Brent Burns;Seth Jarvis,Carolina Hurricanes,no,no,no,Numbered /49; Hobby exclusive; Premium parallel /10
+T4-ESBT,Tundra Teammates Quads,Jack Eichel;Mark Stone;Ivan Barbashev;Shea Theodore,Vegas Golden Knights,no,no,no,Numbered /49; Hobby exclusive; Premium parallel /10
+T4-FPLS,Tundra Teammates Quads,Artemi Panarin;Alexis Lafreniere;Adam Fox;Igor Shesterkin,New York Rangers,no,no,no,Numbered /49; Hobby exclusive; Premium parallel /10
+T4-KDFB,Tundra Teammates Quads,Anze Kopitar;Kevin Fiala;Quinton Byfield;Drew Doughty,Los Angeles Kings,no,no,no,Numbered /49; Hobby exclusive; Premium parallel /10
+T4-LDSR,Tundra Teammates Quads,Moritz Seider;Lucas Raymond;Dylan Larkin;Alex DeBrincat,Detroit Red Wings,no,no,no,Numbered /49; Hobby exclusive; Premium parallel /10
+T4-MBPH,Tundra Teammates Quads,Quinn Hughes;Elias Pettersson;Brock Boeser;J.T. Miller,Vancouver Canucks,no,no,no,Numbered /49; Hobby exclusive; Premium parallel /10
+T4-MRMG,Tundra Teammates Quads,Nathan MacKinnon;Cale Makar;Mikko Rantanen;Alexandar Georgiev,Colorado Avalanche,no,no,no,Numbered /49; Hobby exclusive; Premium parallel /10
+T4-PHKV,Tundra Teammates Quads,Nikita Kucherov;Andrei Vasilevskiy;Victor Hedman;Brayden Point,Tampa Bay Lightning,no,no,no,Numbered /49; Hobby exclusive; Premium parallel /10
+T4-RBKF,Tundra Teammates Quads,Matt Boldy;Kirill Kaprizov;Brock Faber;Marco Rossi,Minnesota Wild,no,no,no,Numbered /49; Hobby exclusive; Premium parallel /10
+T4-RHOJ,Tundra Teammates Quads,Jason Robertson;Wyatt Johnston;Jake Oettinger;Roope Hintz,Dallas Stars,no,no,no,Numbered /49; Hobby exclusive; Premium parallel /10
+T4-RNMM,Tundra Teammates Quads,Auston Matthews;Mitch Marner;William Nylander;Morgan Rielly,Toronto Maple Leafs,no,no,no,Numbered /49; Hobby exclusive; Premium parallel /10
+T4-SHCP,Tundra Teammates Quads,Kyle Connor;Mark Scheifele;Cole Perfetti;Connor Hellebuyck,Winnipeg Jets,no,no,no,Numbered /49; Hobby exclusive; Premium parallel /10
+201,2023 Clear Cut Rookies Update,Leo Carlsson,Anaheim Ducks,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+202,2023 Clear Cut Rookies Update,Logan Cooley,Arizona Coyotes,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+203,2023 Clear Cut Rookies Update,Matthew Poitras,Boston Bruins,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+204,2023 Clear Cut Rookies Update,Zach Benson,Buffalo Sabres,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+205,2023 Clear Cut Rookies Update,Connor Zary,Calgary Flames,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+206,2023 Clear Cut Rookies Update,Jack Drury,Carolina Hurricanes,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+207,2023 Clear Cut Rookies Update,Connor Bedard,Chicago Blackhawks,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+208,2023 Clear Cut Rookies Update,Ondrej Pavel,Colorado Avalanche,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+209,2023 Clear Cut Rookies Update,Adam Fantilli,Columbus Blue Jackets,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+210,2023 Clear Cut Rookies Update,Matt Murray,Dallas Stars,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+211,2023 Clear Cut Rookies Update,Jonatan Berggren,Detroit Red Wings,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+212,2023 Clear Cut Rookies Update,Raphael Lavoie,Edmonton Oilers,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+213,2023 Clear Cut Rookies Update,Mackie Samoskevich,Florida Panthers,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+214,2023 Clear Cut Rookies Update,Alex Laferriere,Los Angeles Kings,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+215,2023 Clear Cut Rookies Update,Daemon Hunt,Minnesota Wild,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+216,2023 Clear Cut Rookies Update,Lucas Condotta,Montreal Canadiens,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+217,2023 Clear Cut Rookies Update,Egor Afanasyev,Nashville Predators,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+218,2023 Clear Cut Rookies Update,Simon Nemec,New Jersey Devils,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+219,2023 Clear Cut Rookies Update,William Dufour,New York Islanders,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+220,2023 Clear Cut Rookies Update,Will Cuylle,New York Rangers,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+221,2023 Clear Cut Rookies Update,Roby Jarventie,Ottawa Senators,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+222,2023 Clear Cut Rookies Update,Elliot Desnoyers,Philadelphia Flyers,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+223,2023 Clear Cut Rookies Update,Jonathan Gruden,Pittsburgh Penguins,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+224,2023 Clear Cut Rookies Update,Ty Emberson,San Jose Sharks,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+225,2023 Clear Cut Rookies Update,Tye Kartye,Seattle Kraken,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+226,2023 Clear Cut Rookies Update,Hugh McGing,St. Louis Blues,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+227,2023 Clear Cut Rookies Update,Waltteri Merela,Tampa Bay Lightning,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+228,2023 Clear Cut Rookies Update,Fraser Minten,Toronto Maple Leafs,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+229,2023 Clear Cut Rookies Update,Arturs Silovs,Vancouver Canucks,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+230,2023 Clear Cut Rookies Update,Jiri Patera,Vegas Golden Knights,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+231,2023 Clear Cut Rookies Update,Vincent Iorio,Washington Capitals,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+232,2023 Clear Cut Rookies Update,Morgan Barron,Winnipeg Jets,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+233,2023 Clear Cut Rookies Update,Pavel Mintyukov,Anaheim Ducks,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+234,2023 Clear Cut Rookies Update,Tristan Luneau,Anaheim Ducks,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+235,2023 Clear Cut Rookies Update,John Beecher,Boston Bruins,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+236,2023 Clear Cut Rookies Update,Mason Lohrei,Boston Bruins,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+237,2023 Clear Cut Rookies Update,Matt Savoie,Edmonton Oilers,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+238,2023 Clear Cut Rookies Update,Ryan Johnson,Buffalo Sabres,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+239,2023 Clear Cut Rookies Update,Martin Pospisil,Calgary Flames,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+240,2023 Clear Cut Rookies Update,Walker Duehr,Calgary Flames,yes,no,no,"Odds 1:55 Hobby; bonus update set, previous rookie class"
+EE-AM,Update Autographs,Auston Matthews,Toronto Maple Leafs,no,yes,no,2022 Update - Esteemed Endorsements /28; Hobby exclusive
+AI-AK,Update Autographs,Anze Kopitar,Los Angeles Kings,no,yes,no,2023 Update - Admirable Impressions /24; Hobby exclusive
+AWA-AV,Update Autographs,Andrei Vasilevskiy,Tampa Bay Lightning,no,yes,no,2023 Update - Award Winners Autographs /25; Hobby exclusive
+EE-CM,Update Autographs,Connor McDavid,Edmonton Oilers,no,yes,no,"2023 Update - Esteemed Endorsements ""3x Hart"" /28; Hobby exclusive"
+EE-MR,Update Autographs,Mikko Rantanen,Colorado Avalanche,no,yes,no,"2023 Update - Esteemed Endorsements ""Go Avs Go"" /28; Hobby exclusive"
+SA-LD,Update Autographs,Leon Draisaitl,Edmonton Oilers,no,yes,no,2023 Update - Signature Apparel /12; Hobby exclusive
+SA-MR,Update Autographs,Mikko Rantanen,Colorado Avalanche,no,yes,no,2023 Update - Signature Apparel /36; Hobby exclusive
+SS-AV,Update Autographs,Andrei Vasilevskiy,Tampa Bay Lightning,no,yes,no,2023 Update - Storied Scripts /25; Hobby exclusive
+SS-PR,Update Autographs,Pekka Rinne,Nashville Predators,no,yes,no,2023 Update - Storied Scripts /25; Hobby exclusive
+TTR-CB,Update Autographs,Connor Bedard,Chicago Blackhawks,yes,yes,no,"2023 Update - Top Tier Rookie Signatures SSP, 1:2,000 Hobby; Hobby exclusive"
+TTR-CZ,Update Autographs,Connor Zary,Calgary Flames,yes,yes,no,"2023 Update - Top Tier Rookie Signatures, 1:2,000 Hobby; Hobby exclusive"
+TTR-LE,Update Autographs,Luke Evangelista,Nashville Predators,yes,yes,no,"2023 Update - Top Tier Rookie Signatures, 1:2,000 Hobby; Hobby exclusive"
+TTR-MK,Update Autographs,Matthew Knies,Toronto Maple Leafs,yes,yes,no,"2023 Update - Top Tier Rookie Signatures SP, 1:2,000 Hobby; Hobby exclusive"
+TTR-MP,Update Autographs,Matthew Poitras,Boston Bruins,yes,yes,no,"2023 Update - Top Tier Rookie Signatures, 1:2,000 Hobby; Hobby exclusive"
+I,Material Rookie Relic Redemptions,Macklin Celebrini,San Jose Sharks,yes,no,yes,Numbered /399 or less (Gold/Emerald/Purple/Black versions); Hobby exclusive
+II,Material Rookie Relic Redemptions,Matvei Michkov,Philadelphia Flyers,yes,no,yes,Numbered /399 or less (Gold/Emerald/Purple/Black versions); Hobby exclusive
+III,Material Rookie Relic Redemptions,Lane Hutson,Montreal Canadiens,yes,no,yes,Numbered /399 or less (Gold/Emerald/Purple/Black versions); Hobby exclusive
+IV,Material Rookie Relic Redemptions,Will Smith,San Jose Sharks,yes,no,yes,Numbered /399 or less (Gold/Emerald/Purple/Black versions); Hobby exclusive
+V,Material Rookie Relic Redemptions,Denton Mateychuk,Columbus Blue Jackets,yes,no,yes,Numbered /399 or less (Gold/Emerald/Purple/Black versions); Hobby exclusive
+VI,Material Rookie Relic Redemptions,Sebastian Cossa,Detroit Red Wings,yes,no,yes,Numbered /399 or less (Gold/Emerald/Purple/Black versions); Hobby exclusive
+I,Auto Material Rookie Relic Redemptions,Macklin Celebrini,San Jose Sharks,yes,yes,yes,Numbered /35 or less (Gold/Emerald/Purple/Black versions); Hobby exclusive
+II,Auto Material Rookie Relic Redemptions,Matvei Michkov,Philadelphia Flyers,yes,yes,yes,Numbered /35 or less (Gold/Emerald/Purple/Black versions); Hobby exclusive
+III,Auto Material Rookie Relic Redemptions,Lane Hutson,Montreal Canadiens,yes,yes,yes,Numbered /35 or less (Gold/Emerald/Purple/Black versions); Hobby exclusive
+IV,Auto Material Rookie Relic Redemptions,Will Smith,San Jose Sharks,yes,yes,yes,Numbered /35 or less (Gold/Emerald/Purple/Black versions); Hobby exclusive
+V,Auto Material Rookie Relic Redemptions,Denton Mateychuk,Columbus Blue Jackets,yes,yes,yes,Numbered /35 or less (Gold/Emerald/Purple/Black versions); Hobby exclusive
+VI,Auto Material Rookie Relic Redemptions,Sebastian Cossa,Detroit Red Wings,yes,yes,yes,Numbered /35 or less (Gold/Emerald/Purple/Black versions); Hobby exclusive
+I,Silver Rookie Auto Redemptions,Macklin Celebrini,San Jose Sharks,yes,yes,no,Tier 1; Hobby exclusive redemption
+II,Silver Rookie Auto Redemptions,Matvei Michkov,Philadelphia Flyers,yes,yes,no,Tier 1; Hobby exclusive redemption
+III,Silver Rookie Auto Redemptions,Lane Hutson,Montreal Canadiens,yes,yes,no,Tier 1; Hobby exclusive redemption
+IV,Silver Rookie Auto Redemptions,Will Smith,San Jose Sharks,yes,yes,no,Tier 1; Hobby exclusive redemption
+V,Silver Rookie Auto Redemptions,Denton Mateychuk,Columbus Blue Jackets,yes,yes,no,Tier 1; Hobby exclusive redemption
+VI,Silver Rookie Auto Redemptions,Sebastian Cossa,Detroit Red Wings,yes,yes,no,Tier 1; Hobby exclusive redemption
+VII,Silver Rookie Auto Redemptions,Mavrik Bourque,Dallas Stars,yes,yes,no,Tier 2; Hobby exclusive redemption
+VIII,Silver Rookie Auto Redemptions,Maxim Tsyplakov,New York Islanders,yes,yes,no,Tier 2; Hobby exclusive redemption
+IX,Silver Rookie Auto Redemptions,Matt Rempe,New York Rangers,yes,yes,no,Tier 2; Hobby exclusive redemption
+X,Silver Rookie Auto Redemptions,Conor Geekie,Tampa Bay Lightning,yes,yes,no,Tier 2; Hobby exclusive redemption
+XI,Silver Rookie Auto Redemptions,Jakub Dobes,Montreal Canadiens,yes,yes,no,Tier 2; Hobby exclusive redemption
+XII,Silver Rookie Auto Redemptions,Jett Luchanko,Philadelphia Flyers,yes,yes,no,Tier 2; Hobby exclusive redemption
+XIII,Silver Rookie Auto Redemptions,Fabian Lysell,Boston Bruins,yes,yes,no,Tier 3; Hobby exclusive redemption
+XIV,Silver Rookie Auto Redemptions,Samuel Honzek,Calgary Flames,yes,yes,no,Tier 3; Hobby exclusive redemption
+XV,Silver Rookie Auto Redemptions,Jackson Blake,Carolina Hurricanes,yes,yes,no,Tier 3; Hobby exclusive redemption
+XVI,Silver Rookie Auto Redemptions,Zachary L'Heureux,Nashville Predators,yes,yes,no,Tier 3; Hobby exclusive redemption
+XVII,Silver Rookie Auto Redemptions,Jonathan Lekkerimaki,Vancouver Canucks,yes,yes,no,Tier 3; Hobby exclusive redemption
+XVIII,Silver Rookie Auto Redemptions,Calum Ritchie,Colorado Avalanche,yes,yes,no,Tier 3; Hobby exclusive redemption
+SP1,Horizontal Photo Variant Auto Rookie Redemptions,Macklin Celebrini,San Jose Sharks,yes,yes,no,Numbered /25; Hobby exclusive
+SP2,Horizontal Photo Variant Auto Rookie Redemptions,Matvei Michkov,Philadelphia Flyers,yes,yes,no,Numbered /25; Hobby exclusive
+SP3,Horizontal Photo Variant Auto Rookie Redemptions,Lane Hutson,Montreal Canadiens,yes,yes,no,Numbered /25; Hobby exclusive
+SP4,Horizontal Photo Variant Auto Rookie Redemptions,Will Smith,San Jose Sharks,yes,yes,no,Numbered /25; Hobby exclusive
+SP5,Horizontal Photo Variant Auto Rookie Redemptions,Denton Mateychuk,Columbus Blue Jackets,yes,yes,no,Numbered /25; Hobby exclusive
