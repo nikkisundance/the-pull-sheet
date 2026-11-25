@@ -51,6 +51,12 @@
     --chip-border: rgba(0, 0, 0, 0.1);
 
     --radius: 10px;
+
+    /* The Pull Sheet - brand palette */
+    --tps-navy: #1E2A4A;
+    --tps-red: #B91C1C;
+    --tps-red-hover: #991B1B;
+    --tps-gold: #FBBF24;
 }
 
 * { box-sizing: border-box; }
@@ -69,7 +75,19 @@ body {
     padding: 0 1.5rem 3rem;
 }
 
-a { color: var(--accent); text-decoration: none; }
+a { color: var(--tps-red); text-decoration: none; }
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
 a:hover { text-decoration: underline; }
 
 header.site-header {
@@ -94,21 +112,19 @@ header.site-header .header-row {
 header.site-header a.brand {
     display: flex;
     align-items: center;
-    gap: 0.55rem;
-    color: var(--primary);
-    text-decoration: none;
     flex-shrink: 0;
 }
 
 header.site-header a.brand:hover { text-decoration: none; }
 
-header.site-header .brand-mark { flex-shrink: 0; }
+header.site-header .brand-mark {
+    height: 40px;
+    width: auto;
+    display: block;
+}
 
-header.site-header .brand-text {
-    font-size: 1.25rem;
-    font-weight: 700;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
+@media (max-width: 640px) {
+    header.site-header .brand-mark { height: 32px; }
 }
 
 .search-form {
@@ -138,13 +154,13 @@ header.site-header .brand-text {
     padding: 0.45rem 0.9rem;
     border: none;
     border-radius: 6px;
-    background: var(--primary);
+    background: var(--tps-red);
     color: var(--primary-ink);
     cursor: pointer;
     flex-shrink: 0;
 }
 
-.search-form button:hover { background: #4361b8; }
+.search-form button:hover { background: var(--tps-red-hover); }
 
 .back-link {
     display: inline-block;
@@ -153,7 +169,7 @@ header.site-header .brand-text {
     color: var(--text-muted);
 }
 
-h1, h2, h3 { letter-spacing: -0.01em; color: var(--text); }
+h1, h2, h3 { letter-spacing: -0.01em; color: var(--tps-navy); }
 
 h2.page-title {
     font-size: 1.6rem;
@@ -164,6 +180,8 @@ h2.page-title {
     color: var(--text-muted);
     margin: 0 0 1.5rem;
 }
+
+.hero-subtitle { margin-top: 1.5rem; }
 
 /* Sport quick-filter pills */
 .sport-pills {
@@ -237,12 +255,12 @@ form.filters button {
     padding: 0.45rem 0.9rem;
     border: none;
     border-radius: 6px;
-    background: var(--primary);
+    background: var(--tps-red);
     color: var(--primary-ink);
     cursor: pointer;
 }
 
-form.filters button:hover { background: #4361b8; }
+form.filters button:hover { background: var(--tps-red-hover); }
 
 /* Set tile grid */
 .set-grid {

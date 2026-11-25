@@ -3,8 +3,8 @@
 {% block title %}Sets - The Pull Sheet{% endblock %}
 
 {% block content %}
-<h2 class="page-title">The Pull Sheet</h2>
-<p class="subtitle">Full checklists, parallels, and print runs for every set &mdash; browse by sport, manufacturer, or year.</p>
+<h1 class="sr-only">The Pull Sheet</h1>
+<p class="subtitle hero-subtitle">Full checklists, parallels, and print runs for every set &mdash; browse by sport, manufacturer, or year.</p>
 
 <div class="sport-pills">
     <a class="sport-pill {% if not selected_sport %}active{% endif %}" href="{% url 'cards:set_list' %}">All sports</a>
