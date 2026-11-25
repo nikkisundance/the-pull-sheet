@@ -1,0 +1,838 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+C121,UD Canvas,Trevor Zegras,Anaheim Ducks,no,no,no,
+C122,UD Canvas,Kevin Shattenkirk,Anaheim Ducks,no,no,no,
+C123,UD Canvas,Clayton Keller,Arizona Coyotes,no,no,no,
+C124,UD Canvas,Nick Ritchie,Arizona Coyotes,no,no,no,
+C125,UD Canvas,Dysin Mayo,Arizona Coyotes,no,no,no,
+C126,UD Canvas,Brad Marchand,Boston Bruins,no,no,no,
+C127,UD Canvas,Linus Ullmark,Boston Bruins,no,no,no,
+C128,UD Canvas,Taylor Hall,Boston Bruins,no,no,no,
+C129,UD Canvas,Alex Tuch,Buffalo Sabres,no,no,no,
+C130,UD Canvas,Tage Thompson,Buffalo Sabres,no,no,no,
+C131,UD Canvas,Milan Lucic,Calgary Flames,no,no,no,
+C132,UD Canvas,Tyler Toffoli,Calgary Flames,no,no,no,
+C133,UD Canvas,Andrew Mangiapane,Calgary Flames,no,no,no,
+C134,UD Canvas,Elias Lindholm,Calgary Flames,no,no,no,
+C135,UD Canvas,Andrei Svechnikov,Carolina Hurricanes,no,no,no,
+C136,UD Canvas,Sebastian Aho,Carolina Hurricanes,no,no,no,
+C137,UD Canvas,Seth Jones,Chicago Blackhawks,no,no,no,
+C138,UD Canvas,Philipp Kurashev,Chicago Blackhawks,no,no,no,
+C139,UD Canvas,Gabriel Landeskog,Colorado Avalanche,no,no,no,
+C140,UD Canvas,Mikko Rantanen,Colorado Avalanche,no,no,no,
+C141,UD Canvas,Valeri Nichushkin,Colorado Avalanche,no,no,no,
+C142,UD Canvas,Patrik Laine,Columbus Blue Jackets,no,no,no,
+C143,UD Canvas,Jakub Voracek,Columbus Blue Jackets,no,no,no,
+C144,UD Canvas,Zach Werenski,Columbus Blue Jackets,no,no,no,
+C145,UD Canvas,Miro Heiskanen,Dallas Stars,no,no,no,
+C146,UD Canvas,Joe Pavelski,Dallas Stars,no,no,no,
+C147,UD Canvas,Jake Oettinger,Dallas Stars,no,no,no,
+C148,UD Canvas,Roope Hintz,Dallas Stars,no,no,no,
+C149,UD Canvas,Lucas Raymond,Detroit Red Wings,no,no,no,
+C150,UD Canvas,Tyler Bertuzzi,Detroit Red Wings,no,no,no,
+C151,UD Canvas,Robby Fabbri,Detroit Red Wings,no,no,no,
+C152,UD Canvas,Evander Kane,San Jose Sharks,no,no,no,
+C153,UD Canvas,Leon Draisaitl,Edmonton Oilers,no,no,no,
+C154,UD Canvas,Zach Hyman,Edmonton Oilers,no,no,no,
+C155,UD Canvas,Darnell Nurse,Edmonton Oilers,no,no,no,
+C156,UD Canvas,Sergei Bobrovsky,Florida Panthers,no,no,no,
+C157,UD Canvas,Sam Bennett,Florida Panthers,no,no,no,
+C158,UD Canvas,Aleksander Barkov,Florida Panthers,no,no,no,
+C159,UD Canvas,Drew Doughty,Los Angeles Kings,no,no,no,
+C160,UD Canvas,Viktor Arvidsson,Los Angeles Kings,no,no,no,
+C161,UD Canvas,Kirill Kaprizov,Minnesota Wild,no,no,no,
+C162,UD Canvas,Joel Eriksson Ek,Minnesota Wild,no,no,no,
+C163,UD Canvas,Ryan Hartman,Minnesota Wild,no,no,no,
+C164,UD Canvas,Marcus Foligno,Minnesota Wild,no,no,no,
+C165,UD Canvas,Mats Zuccarello,Minnesota Wild,no,no,no,
+C166,UD Canvas,Cole Caufield,Montreal Canadiens,no,no,no,
+C167,UD Canvas,Josh Anderson,Montreal Canadiens,no,no,no,
+C168,UD Canvas,Ryan Johansen,Nashville Predators,no,no,no,
+C169,UD Canvas,Philip Tomasino,Nashville Predators,no,no,no,
+C170,UD Canvas,Dawson Mercer,New Jersey Devils,no,no,no,
+C171,UD Canvas,Jesper Bratt,New Jersey Devils,no,no,no,
+C172,UD Canvas,Yegor Sharangovich,New Jersey Devils,no,no,no,
+C173,UD Canvas,Anders Lee,New York Islanders,no,no,no,
+C174,UD Canvas,Mathew Barzal,New York Islanders,no,no,no,
+C175,UD Canvas,Igor Shesterkin,New York Rangers,no,no,no,
+C176,UD Canvas,Artemi Panarin,New York Rangers,no,no,no,
+C177,UD Canvas,Alexis Lafreniere,New York Rangers,no,no,no,
+C178,UD Canvas,Brady Tkachuk,Ottawa Senators,no,no,no,
+C179,UD Canvas,Tim Stutzle,Ottawa Senators,no,no,no,
+C180,UD Canvas,Alex Formenton,Ottawa Senators,no,no,no,
+C181,UD Canvas,Carter Hart,Philadelphia Flyers,no,no,no,
+C182,UD Canvas,Joel Farabee,Philadelphia Flyers,no,no,no,
+C183,UD Canvas,Travis Konecny,Philadelphia Flyers,no,no,no,
+C184,UD Canvas,Cam Atkinson,Philadelphia Flyers,no,no,no,
+C185,UD Canvas,Jeff Carter,Pittsburgh Penguins,no,no,no,
+C186,UD Canvas,Tristan Jarry,Pittsburgh Penguins,no,no,no,
+C187,UD Canvas,Mario Ferraro,San Jose Sharks,no,no,no,
+C188,UD Canvas,Philipp Grubauer,Seattle Kraken,no,no,no,
+C189,UD Canvas,Jaden Schwartz,Seattle Kraken,no,no,no,
+C190,UD Canvas,Jordan Eberle,Seattle Kraken,no,no,no,
+C191,UD Canvas,Alexander Wennberg,Seattle Kraken,no,no,no,
+C192,UD Canvas,Brayden Schenn,St. Louis Blues,no,no,no,
+C193,UD Canvas,Ryan O'Reilly,St. Louis Blues,no,no,no,
+C194,UD Canvas,Ivan Barbashev,St. Louis Blues,no,no,no,
+C195,UD Canvas,Nikita Kucherov,Tampa Bay Lightning,no,no,no,
+C196,UD Canvas,Steven Stamkos,Tampa Bay Lightning,no,no,no,
+C197,UD Canvas,Mitch Marner,Toronto Maple Leafs,no,no,no,
+C198,UD Canvas,Alex Kerfoot,Toronto Maple Leafs,no,no,no,
+C199,UD Canvas,Elias Pettersson,Vancouver Canucks,no,no,no,
+C200,UD Canvas,Jack Eichel,Vegas Golden Knights,no,no,no,
+C201,UD Canvas,William Karlsson,Vegas Golden Knights,no,no,no,
+C202,UD Canvas,Chandler Stephenson,Vegas Golden Knights,no,no,no,
+C203,UD Canvas,Alex Ovechkin,Washington Capitals,no,no,no,
+C204,UD Canvas,T.J. Oshie,Washington Capitals,no,no,no,
+C205,UD Canvas,Conor Sheary,Washington Capitals,no,no,no,
+C206,UD Canvas,Mark Scheifele,Winnipeg Jets,no,no,no,
+C207,UD Canvas,Connor Hellebuyck,Winnipeg Jets,no,no,no,
+C208,UD Canvas,Nikolaj Ehlers,Winnipeg Jets,no,no,no,
+C209,UD Canvas,Blake Wheeler,Winnipeg Jets,no,no,no,
+C210,UD Canvas,Igor Shesterkin;Sergei Bobrovsky,,no,no,no,Checklist card; Shesterkin (New York Rangers) and Bobrovsky (Florida Panthers) play for different teams
+C211,UD Canvas Young Guns,Juraj Slafkovsky,Montreal Canadiens,yes,no,no,
+C212,UD Canvas Young Guns,Pavol Regenda,Anaheim Ducks,yes,no,no,
+C213,UD Canvas Young Guns,Samuel Poulin,Pittsburgh Penguins,yes,no,no,
+C214,UD Canvas Young Guns,Nils Aman,Vancouver Canucks,yes,no,no,
+C215,UD Canvas Young Guns,Brandon Biro,Buffalo Sabres,yes,no,no,
+C216,UD Canvas Young Guns,Michael Eyssimont,Winnipeg Jets,yes,no,no,
+C217,UD Canvas Young Guns,Cole Reinhardt,Ottawa Senators,yes,no,no,
+C218,UD Canvas Young Guns,Wyatt Johnston,Dallas Stars,yes,no,no,
+C219,UD Canvas Young Guns,Dylan Holloway,Edmonton Oilers,yes,no,no,
+C220,UD Canvas Young Guns,Mitchell Chaffee,Minnesota Wild,yes,no,no,
+C221,UD Canvas Young Guns,Nikita Okhotiuk,New Jersey Devils,yes,no,no,
+C222,UD Canvas Young Guns,Andrei Kuzmenko,Vancouver Canucks,yes,no,no,
+C223,UD Canvas Young Guns,Jake Sanderson,Ottawa Senators,yes,no,no,
+C224,UD Canvas Young Guns,Jakub Lauko,Boston Bruins,yes,no,no,
+C225,UD Canvas Young Guns,Filip Roos,Chicago Blackhawks,yes,no,no,
+C226,UD Canvas Young Guns,Brandt Clarke,Los Angeles Kings,yes,no,no,
+C227,UD Canvas Young Guns,David Jiricek,Columbus Blue Jackets,yes,no,no,
+C228,UD Canvas Young Guns,Shane Wright,Seattle Kraken,yes,no,no,
+C229,UD Canvas Young Guns,Hunter Drew,Anaheim Ducks,yes,no,no,
+C230,UD Canvas Young Guns,Filip Hallander,Pittsburgh Penguins,yes,no,no,
+C231,UD Canvas Young Guns,Linus Hogberg,Philadelphia Flyers,yes,no,no,
+C232,UD Canvas Young Guns,Kaiden Guhle,Montreal Canadiens,yes,no,no,
+C233,UD Canvas Young Guns,Reilly Walsh,New Jersey Devils,yes,no,no,
+C234,UD Canvas Young Guns,Cole Koepke,Tampa Bay Lightning,yes,no,no,
+C235,UD Canvas Young Guns,Elmer Soderblom,Detroit Red Wings,yes,no,no,
+C236,UD Canvas Young Guns,Arber Xhekaj,Montreal Canadiens,yes,no,no,
+C237,UD Canvas Young Guns,Filip Kral,Toronto Maple Leafs,yes,no,no,
+C238,UD Canvas Young Guns,Ronnie Attard,Philadelphia Flyers,yes,no,no,
+C239,UD Canvas Young Guns,Dylan Guenther,Arizona Coyotes,yes,no,no,
+C240,UD Canvas Young Guns,Dylan Guenther;Jake Sanderson,,no,no,no,Checklist card; Guenther (Arizona Coyotes) and Sanderson (Ottawa Senators) play for different teams
+C241,UD Canvas Retired,King Clancy,Toronto Maple Leafs,no,no,no,Retired NHL legend
+C242,UD Canvas Retired,Eric Lindros,Philadelphia Flyers,no,no,no,Retired NHL legend
+C243,UD Canvas Retired,Glenn Hall,Chicago Blackhawks,no,no,no,Retired NHL legend
+C244,UD Canvas Retired,Mike Richter,New York Rangers,no,no,no,Retired NHL legend
+C245,UD Canvas Retired,Bobby Clarke,Philadelphia Flyers,no,no,no,Retired NHL legend
+C246,UD Canvas Retired,Ray Bourque,Boston Bruins,no,no,no,Retired NHL legend
+C247,UD Canvas Retired,Henri Richard,Montreal Canadiens,no,no,no,Retired NHL legend
+C248,UD Canvas Retired,Joe Sakic,Colorado Avalanche,no,no,no,Retired NHL legend
+C249,UD Canvas Retired,Borje Salming,Toronto Maple Leafs,no,no,no,Retired NHL legend
+C250,UD Canvas Retired,Luc Robitaille,Los Angeles Kings,no,no,no,Retired NHL legend
+C251,UD Canvas Retired,Bernie Geoffrion,Montreal Canadiens,no,no,no,Retired NHL legend
+C252,UD Canvas Retired,Rick Nash,Columbus Blue Jackets,no,no,no,Retired NHL legend
+C253,UD Canvas Retired,Mark Messier,Edmonton Oilers,no,no,no,Retired NHL legend
+C254,UD Canvas Retired,Al MacInnis,St. Louis Blues,no,no,no,Retired NHL legend
+C255,UD Canvas Retired,Tony Esposito,Chicago Blackhawks,no,no,no,Retired NHL legend
+C256,UD Canvas Program of Excellence,Dylan Guenther,Arizona Coyotes,yes,no,no,
+C257,UD Canvas Program of Excellence,Kaiden Guhle,Montreal Canadiens,yes,no,no,
+C258,UD Canvas Program of Excellence,Isaac Ratcliffe,Philadelphia Flyers,yes,no,no,
+C259,UD Canvas Program of Excellence,Brandt Clarke,Los Angeles Kings,yes,no,no,
+C260,UD Canvas Program of Excellence,Brayden Tracey,Anaheim Ducks,yes,no,no,
+C261,UD Canvas Program of Excellence,Jordan Spence,Los Angeles Kings,yes,no,no,
+C262,UD Canvas Program of Excellence,Owen Power,Buffalo Sabres,yes,no,no,
+C263,UD Canvas Program of Excellence,Braden Schneider,New York Rangers,yes,no,no,
+C264,UD Canvas Program of Excellence,Wyatt Johnston,Dallas Stars,yes,no,no,
+C265,UD Canvas Program of Excellence,Shane Wright,Seattle Kraken,yes,no,no,
+C266,UD Canvas Program of Excellence,Jack Quinn,Buffalo Sabres,yes,no,no,
+C267,UD Canvas Program of Excellence,Kaedan Korczak,Vegas Golden Knights,yes,no,no,
+C268,UD Canvas Program of Excellence,Dylan Holloway,Edmonton Oilers,yes,no,no,
+C269,UD Canvas Program of Excellence,Kent Johnson,Columbus Blue Jackets,yes,no,no,
+C270,UD Canvas Program of Excellence,Eric Lindros,Philadelphia Flyers,no,no,no,Retired NHL legend included in this insert
+CH-1,UD Canvas Season Highlight Achievements,Alex Ovechkin,Washington Capitals,no,no,no,ePack exclusive
+CH-2,UD Canvas Season Highlight Achievements,Auston Matthews,Toronto Maple Leafs,no,no,no,ePack exclusive
+252,Base Snow Spray Autographs,John Gibson,Anaheim Ducks,no,yes,no,Unannounced autograph insert
+264,Base Snow Spray Autographs,Jeremy Swayman,Boston Bruins,no,yes,no,Unannounced autograph insert
+271,Base Snow Spray Autographs,Tage Thompson,Buffalo Sabres,no,yes,no,Unannounced autograph insert
+282,Base Snow Spray Autographs,Dan Vladar,Calgary Flames,no,yes,no,Unannounced autograph insert
+286,Base Snow Spray Autographs,Jaccob Slavin,Carolina Hurricanes,no,yes,no,Unannounced autograph insert
+300,Base Snow Spray Autographs,Bowen Byram,Colorado Avalanche,no,yes,no,Unannounced autograph insert
+310,Base Snow Spray Autographs,Joe Pavelski,Dallas Stars,no,yes,no,Unannounced autograph insert
+336,Base Snow Spray Autographs,Arthur Kaliyev,Los Angeles Kings,no,yes,no,Unannounced autograph insert
+362,Base Snow Spray Autographs,Anders Lee,New York Islanders,no,yes,no,Unannounced autograph insert
+393,Base Snow Spray Autographs,Tomas Hertl,San Jose Sharks,no,yes,no,Unannounced autograph insert
+428,Base Snow Spray Autographs,Bo Horvat,Vancouver Canucks,no,yes,no,Unannounced autograph insert
+439,Base Snow Spray Autographs,Tom Wilson,Washington Capitals,no,yes,no,Unannounced autograph insert
+CA-CM,UD Canvas Signatures,Connor McDavid,Edmonton Oilers,no,yes,no,Serial numbered #/15
+RM-BC,Rookie Materials,Brandt Clarke,Los Angeles Kings,yes,no,yes,
+RM-BE,Rookie Materials,Matty Beniers,Seattle Kraken,yes,no,yes,
+RM-BM,Rookie Materials,Ben Meyers,Colorado Avalanche,yes,no,yes,
+RM-BR,Rookie Materials,Bobby Brink,Philadelphia Flyers,yes,no,yes,
+RM-BS,Rookie Materials,Braden Schneider,New York Rangers,yes,no,yes,
+RM-DG,Rookie Materials,Dylan Guenther,Arizona Coyotes,yes,no,yes,
+RM-DH,Rookie Materials,Dylan Holloway,Edmonton Oilers,yes,no,yes,
+RM-DS,Rookie Materials,Dylan Samberg,Winnipeg Jets,yes,no,yes,
+RM-FH,Rookie Materials,Filip Hallander,Pittsburgh Penguins,yes,no,yes,
+RM-JH,Rookie Materials,Jordan Harris,Montreal Canadiens,yes,no,yes,
+RM-JM,Rookie Materials,Jack McBain,Arizona Coyotes,yes,no,yes,Patch parallel not issued for this player
+RM-JP,Rookie Materials,Jacob Perreault,Anaheim Ducks,yes,no,yes,
+RM-JQ,Rookie Materials,Jack Quinn,Buffalo Sabres,yes,no,yes,
+RM-JS,Rookie Materials,Juraj Slafkovsky,Montreal Canadiens,yes,no,yes,
+RM-KJ,Rookie Materials,Kent Johnson,Columbus Blue Jackets,yes,no,yes,
+RM-LD,Rookie Materials,Lukas Dostal,Anaheim Ducks,yes,no,yes,
+RM-LR,Rookie Materials,Lukas Reichel,Chicago Blackhawks,yes,no,yes,
+RM-MB,Rookie Materials,Matt Boldy,Minnesota Wild,yes,no,yes,
+RM-MM,Rookie Materials,Matias Maccelli,Arizona Coyotes,yes,no,yes,
+RM-MR,Rookie Materials,Marco Rossi,Minnesota Wild,yes,no,yes,
+RM-MS,Rookie Materials,Mads Sogaard,Ottawa Senators,yes,no,yes,
+RM-NB,Rookie Materials,Nick Blankenburg,Columbus Blue Jackets,yes,no,yes,
+RM-NO,Rookie Materials,Nikita Okhotiuk,New Jersey Devils,yes,no,yes,
+RM-OP,Rookie Materials,Owen Power,Buffalo Sabres,yes,no,yes,
+RM-RA,Rookie Materials,Ronnie Attard,Philadelphia Flyers,yes,no,yes,
+RM-SA,Rookie Materials,Jake Sanderson,Ottawa Senators,yes,no,yes,
+RM-SF,Rookie Materials,Samuel Fagemo,Los Angeles Kings,yes,no,yes,
+RM-SW,Rookie Materials,Shane Wright,Seattle Kraken,yes,no,yes,
+RM-TB,Rookie Materials,Thomas Bordeleau,San Jose Sharks,yes,no,yes,
+RM-VK,Rookie Materials,Vladislav Kolyachonok,Arizona Coyotes,yes,no,yes,
+RT-BC,Rookie Materials Retro,Brandt Clarke,Los Angeles Kings,yes,no,yes,Retail/Tin exclusive
+RT-BE,Rookie Materials Retro,Matty Beniers,Seattle Kraken,yes,no,yes,Retail/Tin exclusive
+RT-BM,Rookie Materials Retro,Ben Meyers,Colorado Avalanche,yes,no,yes,Retail/Tin exclusive
+RT-BR,Rookie Materials Retro,Bobby Brink,Philadelphia Flyers,yes,no,yes,Retail/Tin exclusive
+RT-BS,Rookie Materials Retro,Braden Schneider,New York Rangers,yes,no,yes,Retail/Tin exclusive
+RT-DG,Rookie Materials Retro,Dylan Guenther,Arizona Coyotes,yes,no,yes,Retail/Tin exclusive
+RT-DH,Rookie Materials Retro,Dylan Holloway,Edmonton Oilers,yes,no,yes,Retail/Tin exclusive
+RT-DS,Rookie Materials Retro,Dylan Samberg,Winnipeg Jets,yes,no,yes,Retail/Tin exclusive
+RT-FH,Rookie Materials Retro,Filip Hallander,Pittsburgh Penguins,yes,no,yes,Retail/Tin exclusive
+RT-JH,Rookie Materials Retro,Jordan Harris,Montreal Canadiens,yes,no,yes,Retail/Tin exclusive
+RT-JP,Rookie Materials Retro,Jacob Perreault,Anaheim Ducks,yes,no,yes,Retail/Tin exclusive
+RT-JQ,Rookie Materials Retro,Jack Quinn,Buffalo Sabres,yes,no,yes,Retail/Tin exclusive
+RT-JS,Rookie Materials Retro,Juraj Slafkovsky,Montreal Canadiens,yes,no,yes,Retail/Tin exclusive
+RT-KJ,Rookie Materials Retro,Kent Johnson,Columbus Blue Jackets,yes,no,yes,Retail/Tin exclusive
+RT-LD,Rookie Materials Retro,Lukas Dostal,Anaheim Ducks,yes,no,yes,Retail/Tin exclusive
+RT-LR,Rookie Materials Retro,Lukas Reichel,Chicago Blackhawks,yes,no,yes,Retail/Tin exclusive
+RT-MB,Rookie Materials Retro,Matt Boldy,Minnesota Wild,yes,no,yes,Retail/Tin exclusive
+RT-MM,Rookie Materials Retro,Matias Maccelli,Arizona Coyotes,yes,no,yes,Retail/Tin exclusive
+RT-MR,Rookie Materials Retro,Marco Rossi,Minnesota Wild,yes,no,yes,Retail/Tin exclusive
+RT-MS,Rookie Materials Retro,Mads Sogaard,Ottawa Senators,yes,no,yes,Retail/Tin exclusive
+RT-NB,Rookie Materials Retro,Nick Blankenburg,Columbus Blue Jackets,yes,no,yes,Retail/Tin exclusive
+RT-NO,Rookie Materials Retro,Nikita Okhotiuk,New Jersey Devils,yes,no,yes,Retail/Tin exclusive
+RT-OP,Rookie Materials Retro,Owen Power,Buffalo Sabres,yes,no,yes,Retail/Tin exclusive
+RT-RA,Rookie Materials Retro,Ronnie Attard,Philadelphia Flyers,yes,no,yes,Retail/Tin exclusive
+RT-SA,Rookie Materials Retro,Jake Sanderson,Ottawa Senators,yes,no,yes,Retail/Tin exclusive
+RT-SF,Rookie Materials Retro,Samuel Fagemo,Los Angeles Kings,yes,no,yes,Retail/Tin exclusive
+RT-SW,Rookie Materials Retro,Shane Wright,Seattle Kraken,yes,no,yes,Retail/Tin exclusive
+RT-TB,Rookie Materials Retro,Thomas Bordeleau,San Jose Sharks,yes,no,yes,Retail/Tin exclusive
+RRM-AD,Retro Rookie Materials Veterans Flashbacks,Alex DeBrincat,Chicago Blackhawks,no,no,yes,Veteran flashback relic
+RRM-AE,Retro Rookie Materials Veterans Flashbacks,Aaron Ekblad,Florida Panthers,no,no,yes,Veteran flashback relic
+RRM-AF,Retro Rookie Materials Veterans Flashbacks,Adam Fox,New York Rangers,no,no,yes,Veteran flashback relic
+RRM-AV,Retro Rookie Materials Veterans Flashbacks,Andrei Vasilevskiy,Tampa Bay Lightning,no,no,yes,Veteran flashback relic
+RRM-BB,Retro Rookie Materials Veterans Flashbacks,Brock Boeser,Vancouver Canucks,no,no,yes,Veteran flashback relic
+RRM-BT,Retro Rookie Materials Veterans Flashbacks,Brady Tkachuk,Ottawa Senators,no,no,yes,Veteran flashback relic
+RRM-CA,Retro Rookie Materials Veterans Flashbacks,Cale Makar,Colorado Avalanche,no,no,yes,Veteran flashback relic
+RRM-DL,Retro Rookie Materials Veterans Flashbacks,Dylan Larkin,Detroit Red Wings,no,no,yes,Veteran flashback relic
+RRM-JE,Retro Rookie Materials Veterans Flashbacks,Jack Eichel,Buffalo Sabres,no,no,yes,Veteran flashback relic
+RRM-JG,Retro Rookie Materials Veterans Flashbacks,Johnny Gaudreau,Calgary Flames,no,no,yes,Veteran flashback relic
+RRM-JK,Retro Rookie Materials Veterans Flashbacks,Jordan Kyrou,St. Louis Blues,no,no,yes,Veteran flashback relic
+RRM-JO,Retro Rookie Materials Veterans Flashbacks,Jake Oettinger,Dallas Stars,no,no,yes,Veteran flashback relic
+RRM-JR,Retro Rookie Materials Veterans Flashbacks,Jason Robertson,Dallas Stars,no,no,yes,Veteran flashback relic
+RRM-MC,Retro Rookie Materials Veterans Flashbacks,Charlie McAvoy,Boston Bruins,no,no,yes,Veteran flashback relic
+RRM-MM,Retro Rookie Materials Veterans Flashbacks,Mitch Marner,Toronto Maple Leafs,no,no,yes,Veteran flashback relic
+RRM-MT,Retro Rookie Materials Veterans Flashbacks,Matthew Tkachuk,Calgary Flames,no,no,yes,Veteran flashback relic
+RRM-NM,Retro Rookie Materials Veterans Flashbacks,Nathan MacKinnon,Colorado Avalanche,no,no,yes,Veteran flashback relic
+RRM-PD,Retro Rookie Materials Veterans Flashbacks,Pierre-Luc Dubois,Winnipeg Jets,no,no,yes,Veteran flashback relic
+RRM-QH,Retro Rookie Materials Veterans Flashbacks,Quinn Hughes,Vancouver Canucks,no,no,yes,Veteran flashback relic
+RRM-AF,Rookie Materials Retro Flashback Achievements,Adam Fox,New York Rangers,no,no,yes,ePack exclusive; veteran flashback relic
+RRM-BP,Rookie Materials Retro Flashback Achievements,Brayden Point,Tampa Bay Lightning,no,no,yes,ePack exclusive; veteran flashback relic
+RRM-CA,Rookie Materials Retro Flashback Achievements,Cale Makar,Colorado Avalanche,no,no,yes,ePack exclusive; veteran flashback relic
+RRM-CM,Rookie Materials Retro Flashback Achievements,Connor McDavid,Edmonton Oilers,no,no,yes,ePack exclusive; veteran flashback relic
+RRM-JH,Rookie Materials Retro Flashback Achievements,Jack Hughes,New Jersey Devils,no,no,yes,ePack exclusive; veteran flashback relic
+RRM-JR,Rookie Materials Retro Flashback Achievements,Jason Robertson,Dallas Stars,no,no,yes,ePack exclusive; veteran flashback relic
+RRM-NM,Rookie Materials Retro Flashback Achievements,Nathan MacKinnon,Colorado Avalanche,no,no,yes,ePack exclusive; veteran flashback relic
+YGRA-1,1991-92 Young Guns Retro Achievements,Matty Beniers,Seattle Kraken,yes,no,no,ePack exclusive
+YGRA-2,1991-92 Young Guns Retro Achievements,Thomas Bordeleau,San Jose Sharks,yes,no,no,ePack exclusive
+YGRA-3,1991-92 Young Guns Retro Achievements,Marco Rossi,Minnesota Wild,yes,no,no,ePack exclusive
+YGRA-4,1991-92 Young Guns Retro Achievements,Owen Power,Buffalo Sabres,yes,no,no,ePack exclusive
+YGRA-5,1991-92 Young Guns Retro Achievements,Juraj Slafkovsky,Montreal Canadiens,yes,no,no,ePack exclusive
+YGRA-6,1991-92 Young Guns Retro Achievements,Kent Johnson,Columbus Blue Jackets,yes,no,no,ePack exclusive
+YGRA-7,1991-92 Young Guns Retro Achievements,Shane Wright,Seattle Kraken,yes,no,no,ePack exclusive
+YGRA-8,1991-92 Young Guns Retro Achievements,Matt Boldy,Minnesota Wild,no,no,no,"ePack exclusive; Boldy's rookie season was 2021-22, not current"
+YGRA-1,1991-92 Young Guns Retro Exclusives Achievement,Matty Beniers,Seattle Kraken,yes,no,no,ePack exclusive
+RDT-11,1994-95 Rookie Tribute Die Cuts,Jack McBain,Arizona Coyotes,yes,no,no,Mega Box/Blaster exclusive
+RDT-12,1994-95 Rookie Tribute Die Cuts,Andrei Kuzmenko,Vancouver Canucks,yes,no,no,Mega Box/Blaster exclusive
+RDT-13,1994-95 Rookie Tribute Die Cuts,Dylan Holloway,Edmonton Oilers,yes,no,no,Mega Box/Blaster exclusive
+RDT-14,1994-95 Rookie Tribute Die Cuts,Juraj Slafkovsky,Montreal Canadiens,yes,no,no,Mega Box/Blaster exclusive
+RDT-15,1994-95 Rookie Tribute Die Cuts,Jake Sanderson,Ottawa Senators,yes,no,no,Mega Box/Blaster exclusive
+RDT-16,1994-95 Rookie Tribute Die Cuts,Brandt Clarke,Los Angeles Kings,yes,no,no,Mega Box/Blaster exclusive
+RDT-17,1994-95 Rookie Tribute Die Cuts,Dylan Guenther,Arizona Coyotes,yes,no,no,Mega Box/Blaster exclusive
+RDT-18,1994-95 Rookie Tribute Die Cuts,Wyatt Johnston,Dallas Stars,yes,no,no,Mega Box/Blaster exclusive
+RDT-19,1994-95 Rookie Tribute Die Cuts,Shane Wright,Seattle Kraken,yes,no,no,Mega Box/Blaster exclusive
+RDT-20,1994-95 Rookie Tribute Die Cuts,Nick Abruzzese,Toronto Maple Leafs,yes,no,no,Mega Box/Blaster exclusive
+FYGA-1,2010-11 French Young Guns Exclusives Achievement,Shane Wright,Seattle Kraken,yes,no,no,ePack exclusive
+RC-16,2022-23 Rookie Class Commemorative Class,Shane Wright,Seattle Kraken,yes,no,no,Target Mega/Blaster exclusive
+RC-17,2022-23 Rookie Class Commemorative Class,Jack Quinn,Buffalo Sabres,yes,no,no,Target Mega/Blaster exclusive
+RC-18,2022-23 Rookie Class Commemorative Class,Dylan Holloway,Edmonton Oilers,yes,no,no,Target Mega/Blaster exclusive
+RC-19,2022-23 Rookie Class Commemorative Class,Jack McBain,Arizona Coyotes,yes,no,no,Target Mega/Blaster exclusive
+RC-20,2022-23 Rookie Class Commemorative Class,Wyatt Johnston,Dallas Stars,yes,no,no,Target Mega/Blaster exclusive
+RC-21,2022-23 Rookie Class Commemorative Class,Mads Sogaard,Ottawa Senators,yes,no,no,Target Mega/Blaster exclusive
+RC-22,2022-23 Rookie Class Commemorative Class,Nick Abruzzese,Toronto Maple Leafs,yes,no,no,Target Mega/Blaster exclusive
+RC-23,2022-23 Rookie Class Commemorative Class,Pavol Regenda,Anaheim Ducks,yes,no,no,Target Mega/Blaster exclusive
+RC-24,2022-23 Rookie Class Commemorative Class,Dylan Guenther,Arizona Coyotes,yes,no,no,Target Mega/Blaster exclusive
+RC-25,2022-23 Rookie Class Commemorative Class,Jordan Harris,Montreal Canadiens,yes,no,no,Target Mega/Blaster exclusive
+RC-26,2022-23 Rookie Class Commemorative Class,Brandt Clarke,Los Angeles Kings,yes,no,no,Target Mega/Blaster exclusive
+RC-27,2022-23 Rookie Class Commemorative Class,Andrei Kuzmenko,Vancouver Canucks,yes,no,no,Target Mega/Blaster exclusive
+RC-28,2022-23 Rookie Class Commemorative Class,Jake Sanderson,Ottawa Senators,yes,no,no,Target Mega/Blaster exclusive
+RC-29,2022-23 Rookie Class Commemorative Class,Matias Maccelli,Arizona Coyotes,yes,no,no,Target Mega/Blaster exclusive
+RC-30,2022-23 Rookie Class Commemorative Class,Juraj Slafkovsky,Montreal Canadiens,yes,no,no,Target Mega/Blaster exclusive
+CC-1,Calder Candidates,Matty Beniers,Seattle Kraken,yes,no,no,
+CC-2,Calder Candidates,Lukas Reichel,Chicago Blackhawks,yes,no,no,
+CC-3,Calder Candidates,Thomas Bordeleau,San Jose Sharks,yes,no,no,
+CC-4,Calder Candidates,Brandt Clarke,Los Angeles Kings,yes,no,no,
+CC-5,Calder Candidates,Kaiden Guhle,Montreal Canadiens,yes,no,no,
+CC-6,Calder Candidates,Dylan Guenther,Arizona Coyotes,yes,no,no,
+CC-7,Calder Candidates,Juraj Slafkovsky,Montreal Canadiens,yes,no,no,
+CC-8,Calder Candidates,Kent Johnson,Columbus Blue Jackets,yes,no,no,
+CC-9,Calder Candidates,Dylan Holloway,Edmonton Oilers,yes,no,no,
+CC-10,Calder Candidates,Marco Rossi,Minnesota Wild,yes,no,no,
+CC-11,Calder Candidates,Owen Power,Buffalo Sabres,yes,no,no,
+CC-12,Calder Candidates,Jake Sanderson,Ottawa Senators,yes,no,no,
+CC-13,Calder Candidates,Shane Wright,Seattle Kraken,yes,no,no,
+DC1,Day with the Cup,Nikita Kucherov,Tampa Bay Lightning,no,no,no,
+DC2,Day with the Cup,Carter Verhaeghe,Tampa Bay Lightning,no,no,no,
+DC3,Day with the Cup,Victor Hedman,Tampa Bay Lightning,no,no,no,
+DC4,Day with the Cup,Erik Cernak,Tampa Bay Lightning,no,no,no,
+DC5,Day with the Cup,Barclay Goodrow,Tampa Bay Lightning,no,no,no,
+DC6,Day with the Cup,Mathieu Joseph,Tampa Bay Lightning,no,no,no,
+DC7,Day with the Cup,Mikhail Sergachev,Tampa Bay Lightning,no,no,no,
+DC8,Day with the Cup,Ryan McDonagh,Tampa Bay Lightning,no,no,no,
+DC9,Day with the Cup,Andrei Vasilevskiy,Tampa Bay Lightning,no,no,no,
+DC10,Day with the Cup,Brayden Point,Tampa Bay Lightning,no,no,no,
+DC11,Day with the Cup,Tyler Johnson,Tampa Bay Lightning,no,no,no,
+DC12,Day with the Cup,Yanni Gourde,Tampa Bay Lightning,no,no,no,
+DC13,Day with the Cup,Patrick Maroon,Tampa Bay Lightning,no,no,no,
+DC14,Day with the Cup,Ondrej Palat,Tampa Bay Lightning,no,no,no,
+DC15,Day with the Cup,Blake Coleman,Tampa Bay Lightning,no,no,no,
+DC16,Day with the Cup,Steven Stamkos,Tampa Bay Lightning,no,no,no,
+DZ-51,Dazzlers,Brandt Clarke,Los Angeles Kings,yes,no,no,
+DZ-52,Dazzlers,Jacob Perreault,Anaheim Ducks,yes,no,no,
+DZ-53,Dazzlers,Braden Schneider,New York Rangers,yes,no,no,
+DZ-54,Dazzlers,Vladislav Kolyachonok,Arizona Coyotes,yes,no,no,
+DZ-55,Dazzlers,Pavol Regenda,Anaheim Ducks,yes,no,no,
+DZ-56,Dazzlers,Filip Hallander,Pittsburgh Penguins,yes,no,no,
+DZ-57,Dazzlers,Thomas Bordeleau,San Jose Sharks,yes,no,no,
+DZ-58,Dazzlers,Fredrik Karlstrom,Dallas Stars,yes,no,no,
+DZ-59,Dazzlers,Nikita Okhotiuk,New Jersey Devils,yes,no,no,
+DZ-60,Dazzlers,Marc McLaughlin,Boston Bruins,yes,no,no,
+DZ-61,Dazzlers,Linus Hogberg,Philadelphia Flyers,yes,no,no,
+DZ-62,Dazzlers,Nils Aman,Vancouver Canucks,yes,no,no,
+DZ-63,Dazzlers,Lukas Reichel,Chicago Blackhawks,yes,no,no,
+DZ-64,Dazzlers,Shane Wright,Seattle Kraken,yes,no,no,
+DZ-65,Dazzlers,Jack Quinn,Buffalo Sabres,yes,no,no,
+DZ-66,Dazzlers,Cole Koepke,Tampa Bay Lightning,yes,no,no,
+DZ-67,Dazzlers,Jordan Spence,Los Angeles Kings,yes,no,no,
+DZ-68,Dazzlers,Jack McBain,Arizona Coyotes,yes,no,no,
+DZ-69,Dazzlers,Andrei Kuzmenko,Vancouver Canucks,yes,no,no,
+DZ-70,Dazzlers,Filip Roos,Chicago Blackhawks,yes,no,no,
+DZ-71,Dazzlers,Nick Blankenburg,Columbus Blue Jackets,yes,no,no,
+DZ-72,Dazzlers,Nick Abruzzese,Toronto Maple Leafs,yes,no,no,
+DZ-73,Dazzlers,Dylan Guenther,Arizona Coyotes,yes,no,no,
+DZ-74,Dazzlers,Ben Meyers,Colorado Avalanche,yes,no,no,
+DZ-75,Dazzlers,Jordan Harris,Montreal Canadiens,yes,no,no,
+DZ-76,Dazzlers,Elmer Soderblom,Detroit Red Wings,yes,no,no,
+DZ-77,Dazzlers,Jake Sanderson,Ottawa Senators,yes,no,no,
+DZ-78,Dazzlers,Reilly Walsh,New Jersey Devils,yes,no,no,
+DZ-79,Dazzlers,Carson Meyer,Columbus Blue Jackets,yes,no,no,
+DZ-80,Dazzlers,Lukas Dostal,Anaheim Ducks,yes,no,no,
+DZ-81,Dazzlers,Wyatt Johnston,Dallas Stars,yes,no,no,
+DZ-82,Dazzlers,Matias Maccelli,Arizona Coyotes,yes,no,no,
+DZ-83,Dazzlers,Isaac Ratcliffe,Philadelphia Flyers,yes,no,no,
+DZ-84,Dazzlers,Kaiden Guhle,Montreal Canadiens,yes,no,no,
+DZ-85,Dazzlers,Mark Kastelic,Ottawa Senators,yes,no,no,
+DZ-86,Dazzlers,Zack Hayes,Vegas Golden Knights,yes,no,no,
+DZ-87,Dazzlers,Samuel Fagemo,Los Angeles Kings,yes,no,no,
+DZ-88,Dazzlers,Juraj Slafkovsky,Montreal Canadiens,yes,no,no,
+DZ-89,Dazzlers,Trey Fix-Wolansky,Columbus Blue Jackets,yes,no,no,
+DZ-90,Dazzlers,Valtteri Puustinen,Pittsburgh Penguins,yes,no,no,
+DZ-91,Dazzlers,Viktor Lodin,Ottawa Senators,yes,no,no,
+DZ-92,Dazzlers,Erik Kallgren,Toronto Maple Leafs,yes,no,no,
+DZ-93,Dazzlers,Bobby Brink,Philadelphia Flyers,yes,no,no,
+DZ-94,Dazzlers,Dylan Samberg,Winnipeg Jets,yes,no,no,
+DZ-95,Dazzlers,Pyotr Kochetkov,Carolina Hurricanes,yes,no,no,
+DZ-96,Dazzlers,Nathan Smith,Arizona Coyotes,yes,no,no,
+DZ-97,Dazzlers,Brayden Tracey,Anaheim Ducks,yes,no,no,
+DZ-98,Dazzlers,Jake Christiansen,Columbus Blue Jackets,yes,no,no,
+DZ-99,Dazzlers,Noah Cates,Philadelphia Flyers,yes,no,no,
+DZ-100,Dazzlers,Dylan Holloway,Edmonton Oilers,yes,no,no,
+F-17,Fanimation,Clayton Keller,Arizona Coyotes,no,no,no,Checklist unannounced/partial per source
+F-18,Fanimation,Jesper Bratt,New Jersey Devils,no,no,no,Checklist unannounced/partial per source
+F-19,Fanimation,Ilya Sorokin,New York Islanders,no,no,no,Checklist unannounced/partial per source
+F-20,Fanimation,Artemi Panarin,New York Rangers,no,no,no,Checklist unannounced/partial per source
+F-21,Fanimation,Brady Tkachuk,Ottawa Senators,no,no,no,Checklist unannounced/partial per source
+F-22,Fanimation,Carter Hart,Philadelphia Flyers,no,no,no,Checklist unannounced/partial per source
+F-23,Fanimation,Sidney Crosby,Pittsburgh Penguins,no,no,no,Checklist unannounced/partial per source
+F-24,Fanimation,Timo Meier,San Jose Sharks,no,no,no,Checklist unannounced/partial per source
+F-25,Fanimation,Jared McCann,Seattle Kraken,no,no,no,Checklist unannounced/partial per source
+F-26,Fanimation,Jordan Kyrou,St. Louis Blues,no,no,no,Checklist unannounced/partial per source
+F-27,Fanimation,Brayden Point,Tampa Bay Lightning,no,no,no,Checklist unannounced/partial per source
+F-28,Fanimation,Auston Matthews,Toronto Maple Leafs,no,no,no,Checklist unannounced/partial per source
+F-29,Fanimation,Thatcher Demko,Vancouver Canucks,no,no,no,Checklist unannounced/partial per source
+F-30,Fanimation,Jack Eichel,Vegas Golden Knights,no,no,no,Checklist unannounced/partial per source
+F-31,Fanimation,Cole Caufield,Montreal Canadiens,no,no,no,Checklist unannounced/partial per source
+F-32,Fanimation,Kyle Connor,Winnipeg Jets,no,no,no,Checklist unannounced/partial per source
+F-1,Fluorescence Gold,Elmer Soderblom,Detroit Red Wings,yes,no,no,Base insert serial numbered #/150
+F-2,Fluorescence Gold,Marc McLaughlin,Boston Bruins,yes,no,no,Base insert serial numbered #/150
+F-3,Fluorescence Gold,Lukas Reichel,Chicago Blackhawks,yes,no,no,Base insert serial numbered #/150
+F-4,Fluorescence Gold,Matias Maccelli,Arizona Coyotes,yes,no,no,Base insert serial numbered #/150
+F-5,Fluorescence Gold,Fredrik Karlstrom,Dallas Stars,yes,no,no,Base insert serial numbered #/150
+F-6,Fluorescence Gold,Hayden Hodgson,Philadelphia Flyers,yes,no,no,Base insert serial numbered #/150
+F-7,Fluorescence Gold,Thomas Bordeleau,San Jose Sharks,yes,no,no,Base insert serial numbered #/150
+F-8,Fluorescence Gold,Jack Quinn,Buffalo Sabres,yes,no,no,Base insert serial numbered #/150
+F-9,Fluorescence Gold,Jordan Spence,Los Angeles Kings,yes,no,no,Base insert serial numbered #/150
+F-10,Fluorescence Gold,Nick Blankenburg,Columbus Blue Jackets,yes,no,no,Base insert serial numbered #/150
+F-11,Fluorescence Gold,Kaedan Korczak,Vegas Golden Knights,yes,no,no,Base insert serial numbered #/150
+F-12,Fluorescence Gold,Nils Aman,Vancouver Canucks,yes,no,no,Base insert serial numbered #/150
+F-13,Fluorescence Gold,Samuel Fagemo,Los Angeles Kings,yes,no,no,Base insert serial numbered #/150
+F-14,Fluorescence Gold,Mads Sogaard,Ottawa Senators,yes,no,no,Base insert serial numbered #/150
+F-15,Fluorescence Gold,Arber Xhekaj,Montreal Canadiens,yes,no,no,Base insert serial numbered #/150
+F-16,Fluorescence Gold,Ben Meyers,Colorado Avalanche,yes,no,no,Base insert serial numbered #/150
+F-17,Fluorescence Gold,Isaac Ratcliffe,Philadelphia Flyers,yes,no,no,Base insert serial numbered #/150
+F-18,Fluorescence Gold,Pyotr Kochetkov,Carolina Hurricanes,yes,no,no,Base insert serial numbered #/150
+F-19,Fluorescence Gold,Braden Schneider,New York Rangers,yes,no,no,Base insert serial numbered #/150
+F-20,Fluorescence Gold,Dylan Holloway,Edmonton Oilers,yes,no,no,Base insert serial numbered #/150
+F-21,Fluorescence Gold,Juraj Slafkovsky,Montreal Canadiens,yes,no,no,Base insert serial numbered #/150
+F-22,Fluorescence Gold,Trey Fix-Wolansky,Columbus Blue Jackets,yes,no,no,Base insert serial numbered #/150
+F-23,Fluorescence Gold,Shane Wright,Seattle Kraken,yes,no,no,Base insert serial numbered #/150
+F-24,Fluorescence Gold,Chase Pearson,Detroit Red Wings,yes,no,no,Base insert serial numbered #/150
+F-25,Fluorescence Gold,Wyatt Johnston,Dallas Stars,yes,no,no,Base insert serial numbered #/150
+F-26,Fluorescence Gold,Matt Boldy,Minnesota Wild,yes,no,no,Base insert serial numbered #/150
+F-27,Fluorescence Gold,Olle Lycksell,Philadelphia Flyers,yes,no,no,Base insert serial numbered #/150
+F-28,Fluorescence Gold,Kaiden Guhle,Montreal Canadiens,yes,no,no,Base insert serial numbered #/150
+F-29,Fluorescence Gold,Nathan Smith,Arizona Coyotes,yes,no,no,Base insert serial numbered #/150
+F-30,Fluorescence Gold,Filip Roos,Chicago Blackhawks,yes,no,no,Base insert serial numbered #/150
+F-31,Fluorescence Gold,Jacob Perreault,Anaheim Ducks,yes,no,no,Base insert serial numbered #/150
+F-32,Fluorescence Gold,Kent Johnson,Columbus Blue Jackets,yes,no,no,Base insert serial numbered #/150
+F-33,Fluorescence Gold,Erik Kallgren,Toronto Maple Leafs,yes,no,no,Base insert serial numbered #/150
+F-34,Fluorescence Gold,Owen Power,Buffalo Sabres,yes,no,no,Base insert serial numbered #/150
+F-35,Fluorescence Gold,Brandt Clarke,Los Angeles Kings,yes,no,no,Base insert serial numbered #/150
+F-36,Fluorescence Gold,Jakub Lauko,Boston Bruins,yes,no,no,Base insert serial numbered #/150
+F-37,Fluorescence Gold,Lukas Dostal,Anaheim Ducks,yes,no,no,Base insert serial numbered #/150
+F-38,Fluorescence Gold,Dylan Samberg,Winnipeg Jets,yes,no,no,Base insert serial numbered #/150
+F-39,Fluorescence Gold,Nick Abruzzese,Toronto Maple Leafs,yes,no,no,Base insert serial numbered #/150
+F-40,Fluorescence Gold,Jack McBain,Arizona Coyotes,yes,no,no,Base insert serial numbered #/150
+F-41,Fluorescence Gold,Noah Cates,Philadelphia Flyers,yes,no,no,Base insert serial numbered #/150
+F-42,Fluorescence Gold,Jordan Harris,Montreal Canadiens,yes,no,no,Base insert serial numbered #/150
+F-43,Fluorescence Gold,Marco Rossi,Minnesota Wild,yes,no,no,Base insert serial numbered #/150
+F-44,Fluorescence Gold,Cole Koepke,Tampa Bay Lightning,yes,no,no,Base insert serial numbered #/150
+F-45,Fluorescence Gold,Jake Sanderson,Ottawa Senators,yes,no,no,Base insert serial numbered #/150
+F-46,Fluorescence Gold,Michael Eyssimont,Winnipeg Jets,yes,no,no,Base insert serial numbered #/150
+F-47,Fluorescence Gold,Andrei Kuzmenko,Vancouver Canucks,yes,no,no,Base insert serial numbered #/150
+F-48,Fluorescence Gold,Matty Beniers,Seattle Kraken,yes,no,no,Base insert serial numbered #/150
+F-49,Fluorescence Gold,Pavol Regenda,Anaheim Ducks,yes,no,no,Base insert serial numbered #/150
+F-50,Fluorescence Gold,Dylan Guenther,Arizona Coyotes,yes,no,no,Base insert serial numbered #/150
+HL-1,Highlighters,Cole Perfetti,Winnipeg Jets,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-2,Highlighters,Jeff Carter,Pittsburgh Penguins,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-3,Highlighters,Craig Anderson,Buffalo Sabres,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-4,Highlighters,Jason Robertson,Dallas Stars,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-5,Highlighters,Thatcher Demko,Vancouver Canucks,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-6,Highlighters,Anton Lundell,Florida Panthers,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-7,Highlighters,Jordan Eberle,Seattle Kraken,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-8,Highlighters,Sidney Crosby,Pittsburgh Penguins,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-9,Highlighters,Logan Couture,San Jose Sharks,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-10,Highlighters,Quinton Byfield,Los Angeles Kings,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-11,Highlighters,Auston Matthews,Toronto Maple Leafs,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-12,Highlighters,Scott Wedgewood,Dallas Stars,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-13,Highlighters,Igor Shesterkin,New York Rangers,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-14,Highlighters,Marc-Andre Fleury,Minnesota Wild,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-15,Highlighters,Cole Sillinger,Columbus Blue Jackets,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-16,Highlighters,Pierre-Luc Dubois,Winnipeg Jets,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-17,Highlighters,Robert Thomas,St. Louis Blues,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-18,Highlighters,Joonas Donskoi,Seattle Kraken,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-19,Highlighters,Jack Hughes,New Jersey Devils,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-20,Highlighters,Lucas Raymond,Detroit Red Wings,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-21,Highlighters,Jordan Kyrou,St. Louis Blues,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-22,Highlighters,Chris Kreider,New York Rangers,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-23,Highlighters,Corey Perry,Tampa Bay Lightning,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-24,Highlighters,Karel Vejmelka,Arizona Coyotes,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HL-25,Highlighters,Trevor Zegras,Anaheim Ducks,no,no,no,"Hobby/ePack exclusive, 1:192 packs"
+HR51,Honor Roll,Nick Blankenburg,Columbus Blue Jackets,yes,no,no,
+HR52,Honor Roll,Reilly Walsh,New Jersey Devils,yes,no,no,
+HR53,Honor Roll,Jordan Harris,Montreal Canadiens,yes,no,no,
+HR54,Honor Roll,Brayden Tracey,Anaheim Ducks,yes,no,no,
+HR55,Honor Roll,Elmer Soderblom,Detroit Red Wings,yes,no,no,
+HR56,Honor Roll,Ronnie Attard,Philadelphia Flyers,yes,no,no,
+HR57,Honor Roll,Trey Fix-Wolansky,Columbus Blue Jackets,yes,no,no,
+HR58,Honor Roll,Jacob Perreault,Anaheim Ducks,yes,no,no,
+HR59,Honor Roll,Matty Beniers,Seattle Kraken,yes,no,no,
+HR60,Honor Roll,Matias Maccelli,Arizona Coyotes,yes,no,no,
+HR61,Honor Roll,Noah Cates,Philadelphia Flyers,yes,no,no,
+HR62,Honor Roll,Mads Sogaard,Ottawa Senators,yes,no,no,
+HR63,Honor Roll,Filip Hallander,Pittsburgh Penguins,yes,no,no,
+HR64,Honor Roll,Brandt Clarke,Los Angeles Kings,yes,no,no,
+HR65,Honor Roll,Owen Power,Buffalo Sabres,yes,no,no,
+HR66,Honor Roll,Ben Meyers,Colorado Avalanche,yes,no,no,
+HR67,Honor Roll,Jack McBain,Arizona Coyotes,yes,no,no,
+HR68,Honor Roll,Kaiden Guhle,Montreal Canadiens,yes,no,no,
+HR69,Honor Roll,Nick Abruzzese,Toronto Maple Leafs,yes,no,no,
+HR70,Honor Roll,Kaedan Korczak,Vegas Golden Knights,yes,no,no,
+HR71,Honor Roll,Dylan Guenther,Arizona Coyotes,yes,no,no,
+HR72,Honor Roll,Dylan Samberg,Winnipeg Jets,yes,no,no,
+HR73,Honor Roll,Carson Meyer,Columbus Blue Jackets,yes,no,no,
+HR74,Honor Roll,Nathan Smith,Arizona Coyotes,yes,no,no,
+HR75,Honor Roll,Dylan Holloway,Edmonton Oilers,yes,no,no,
+HR76,Honor Roll,Bobby Brink,Philadelphia Flyers,yes,no,no,
+HR77,Honor Roll,Jordan Spence,Los Angeles Kings,yes,no,no,
+HR78,Honor Roll,Jake Sanderson,Ottawa Senators,yes,no,no,
+HR79,Honor Roll,Wyatt Johnston,Dallas Stars,yes,no,no,
+HR80,Honor Roll,Valtteri Puustinen,Pittsburgh Penguins,yes,no,no,
+HR81,Honor Roll,Fredrik Karlstrom,Dallas Stars,yes,no,no,
+HR82,Honor Roll,Nils Aman,Vancouver Canucks,yes,no,no,
+HR83,Honor Roll,Kent Johnson,Columbus Blue Jackets,yes,no,no,
+HR84,Honor Roll,Alex Vlasic,Chicago Blackhawks,yes,no,no,
+HR85,Honor Roll,Cole Koepke,Tampa Bay Lightning,yes,no,no,
+HR86,Honor Roll,Andrei Kuzmenko,Vancouver Canucks,yes,no,no,
+HR87,Honor Roll,Jack Quinn,Buffalo Sabres,yes,no,no,
+HR88,Honor Roll,Vladislav Kolyachonok,Arizona Coyotes,yes,no,no,
+HR89,Honor Roll,Marc McLaughlin,Boston Bruins,yes,no,no,
+HR90,Honor Roll,Michael Eyssimont,Winnipeg Jets,yes,no,no,
+HR91,Honor Roll,Jakub Galvas,Chicago Blackhawks,yes,no,no,
+HR92,Honor Roll,Chase Pearson,Detroit Red Wings,yes,no,no,
+HR93,Honor Roll,Pyotr Kochetkov,Carolina Hurricanes,yes,no,no,
+HR94,Honor Roll,Shane Wright,Seattle Kraken,yes,no,no,
+HR95,Honor Roll,Mark Kastelic,Ottawa Senators,yes,no,no,
+HR96,Honor Roll,Nikita Okhotiuk,New Jersey Devils,yes,no,no,
+HR97,Honor Roll,Hayden Hodgson,Philadelphia Flyers,yes,no,no,
+HR98,Honor Roll,Thomas Bordeleau,San Jose Sharks,yes,no,no,
+HR99,Honor Roll,Samuel Fagemo,Los Angeles Kings,yes,no,no,
+HR100,Honor Roll,Juraj Slafkovsky,Montreal Canadiens,yes,no,no,
+PZ-1,Instant Impressions,Alex Ovechkin,Washington Capitals,no,no,no,
+PZ-2,Instant Impressions,Taylor Hall,Boston Bruins,no,no,no,
+PZ-3,Instant Impressions,J.T. Compher,Colorado Avalanche,no,no,no,
+PZ-4,Instant Impressions,Warren Foegele,Edmonton Oilers,no,no,no,
+PZ-5,Instant Impressions,Pierre-Luc Dubois,Winnipeg Jets,no,no,no,
+PZ-6,Instant Impressions,Joe Pavelski,Dallas Stars,no,no,no,
+PZ-7,Instant Impressions,Carter Hart,Philadelphia Flyers,no,no,no,
+PZ-8,Instant Impressions,Cole Caufield,Montreal Canadiens,no,no,no,
+PZ-9,Instant Impressions,Ryan O'Reilly,St. Louis Blues,no,no,no,
+PZ-10,Instant Impressions,Kirill Kaprizov,Minnesota Wild,no,no,no,
+PZ-11,Instant Impressions,Anthony Duclair,Florida Panthers,no,no,no,
+PZ-12,Instant Impressions,Brian Elliott,Tampa Bay Lightning,no,no,no,
+PZ-13,Instant Impressions,Patrice Bergeron,Boston Bruins,no,no,no,
+PZ-14,Instant Impressions,Sebastian Aho,Carolina Hurricanes,no,no,no,
+PZ-15,Instant Impressions,Andre Burakovsky,Seattle Kraken,no,no,no,
+PZ-16,Instant Impressions,Brady Tkachuk,Ottawa Senators,no,no,no,
+PZ-17,Instant Impressions,Johnny Gaudreau,Columbus Blue Jackets,no,no,no,
+PZ-18,Instant Impressions,Ryan Nugent-Hopkins,Edmonton Oilers,no,no,no,
+PZ-19,Instant Impressions,Jared Spurgeon,Minnesota Wild,no,no,no,
+PZ-20,Instant Impressions,Charlie McAvoy,Boston Bruins,no,no,no,
+PZ-21,Instant Impressions,Steven Stamkos,Tampa Bay Lightning,no,no,no,
+PZ-22,Instant Impressions,Andrei Svechnikov,Carolina Hurricanes,no,no,no,
+PZ-23,Instant Impressions,Blake Wheeler,Winnipeg Jets,no,no,no,
+PZ-24,Instant Impressions,Dylan Cozens,Buffalo Sabres,no,no,no,
+PZ-25,Instant Impressions,Mitch Marner,Toronto Maple Leafs,no,no,no,
+PZ-26,Instant Impressions,Jordan Binnington,St. Louis Blues,no,no,no,
+PZ-27,Instant Impressions,Milan Lucic,Calgary Flames,no,no,no,
+PZ-28,Instant Impressions,Jake Guentzel,Pittsburgh Penguins,no,no,no,
+PZ-29,Instant Impressions,Brent Burns,Carolina Hurricanes,no,no,no,
+PZ-30,Instant Impressions,Blake Coleman,Calgary Flames,no,no,no,
+PZ-31,Instant Impressions,Tyler Seguin,Dallas Stars,no,no,no,
+PZ-32,Instant Impressions,John Tavares,Toronto Maple Leafs,no,no,no,
+PZ-33,Instant Impressions,Corey Perry,Tampa Bay Lightning,no,no,no,
+PZ-34,Instant Impressions,Brad Marchand,Boston Bruins,no,no,no,
+PZ-35,Instant Impressions,Marc-Andre Fleury,Minnesota Wild,no,no,no,
+PZ-36,Instant Impressions,Dylan Larkin,Detroit Red Wings,no,no,no,
+PZ-37,Instant Impressions,Miro Heiskanen,Dallas Stars,no,no,no,
+PZ-38,Instant Impressions,Juuse Saros,Nashville Predators,no,no,no,
+PZ-39,Instant Impressions,Anze Kopitar,Los Angeles Kings,no,no,no,
+PZ-40,Instant Impressions,Nicklas Backstrom,Washington Capitals,no,no,no,
+PZ-41,Instant Impressions,Zemgus Girgensons,Buffalo Sabres,no,no,no,
+PZ-42,Instant Impressions,Leon Draisaitl,Edmonton Oilers,no,no,no,
+PZ-43,Instant Impressions,Nathan MacKinnon,Colorado Avalanche,no,no,no,
+PZ-44,Instant Impressions,David Pastrnak,Boston Bruins,no,no,no,
+PZ-45,Instant Impressions,Patrick Kane,Chicago Blackhawks,no,no,no,
+PZ-46,Instant Impressions,Sergei Bobrovsky,Florida Panthers,no,no,no,
+PZ-47,Instant Impressions,Evgeni Malkin,Pittsburgh Penguins,no,no,no,
+PZ-48,Instant Impressions,Brenden Dillon,Winnipeg Jets,no,no,no,
+PZ-49,Instant Impressions,Tanner Jeannot,Nashville Predators,no,no,no,
+PZ-50,Instant Impressions,Artemi Panarin,New York Rangers,no,no,no,
+LB-1,Lunch Box Legends,Cole Caufield,Montreal Canadiens,no,no,no,
+LB-2,Lunch Box Legends,Trevor Zegras,Anaheim Ducks,no,no,no,
+LB-3,Lunch Box Legends,Patrick Kane,Chicago Blackhawks,no,no,no,
+LB-4,Lunch Box Legends,Elias Pettersson,Vancouver Canucks,no,no,no,
+LB-5,Lunch Box Legends,Alex Ovechkin,Washington Capitals,no,no,no,
+LB-6,Lunch Box Legends,Timo Meier,San Jose Sharks,no,no,no,
+LB-7,Lunch Box Legends,Mikhail Sergachev,Tampa Bay Lightning,no,no,no,
+LB-8,Lunch Box Legends,Clayton Keller,Arizona Coyotes,no,no,no,
+LB-9,Lunch Box Legends,Charlie McAvoy,Boston Bruins,no,no,no,
+LB-10,Lunch Box Legends,Elias Lindholm,Calgary Flames,no,no,no,
+LB-11,Lunch Box Legends,Cale Makar,Colorado Avalanche,no,no,no,
+LB-12,Lunch Box Legends,Brady Tkachuk,Ottawa Senators,no,no,no,
+LB-13,Lunch Box Legends,Jordan Kyrou,St. Louis Blues,no,no,no,
+LB-14,Lunch Box Legends,Quinton Byfield,Los Angeles Kings,no,no,no,
+LB-15,Lunch Box Legends,Jason Robertson,Dallas Stars,no,no,no,
+LB-16,Lunch Box Legends,Kirill Kaprizov,Minnesota Wild,no,no,no,
+LB-17,Lunch Box Legends,Jack Eichel,Vegas Golden Knights,no,no,no,
+LB-18,Lunch Box Legends,Sebastian Aho,Carolina Hurricanes,no,no,no,
+LB-19,Lunch Box Legends,Mitch Marner,Toronto Maple Leafs,no,no,no,
+LB-20,Lunch Box Legends,Connor McDavid,Edmonton Oilers,no,no,no,
+LB-21,Lunch Box Legends,Tage Thompson,Buffalo Sabres,no,no,no,
+LB-22,Lunch Box Legends,Jake Guentzel,Pittsburgh Penguins,no,no,no,
+LB-23,Lunch Box Legends,Aleksander Barkov,Florida Panthers,no,no,no,
+LB-24,Lunch Box Legends,Kyle Connor,Winnipeg Jets,no,no,no,
+LB-25,Lunch Box Legends,Jack Hughes,New Jersey Devils,no,no,no,
+LB-26,Lunch Box Legends,Filip Forsberg,Nashville Predators,no,no,no,
+LB-27,Lunch Box Legends,Moritz Seider,Detroit Red Wings,no,no,no,
+LB-28,Lunch Box Legends,Patrik Laine,Columbus Blue Jackets,no,no,no,
+LB-29,Lunch Box Legends,Adam Fox,New York Rangers,no,no,no,
+LB-30,Lunch Box Legends,Jared McCann,Seattle Kraken,no,no,no,
+M-A,Mastery Achievements,Trevor Zegras,Anaheim Ducks,no,no,no,ePack exclusive
+M-B,Mastery Achievements,Nathan MacKinnon,Colorado Avalanche,no,no,no,ePack exclusive
+M-C,Mastery Achievements,Mark Stone,Vegas Golden Knights,no,no,no,ePack exclusive
+M-D,Mastery Achievements,Kirill Kaprizov,Minnesota Wild,no,no,no,ePack exclusive
+M-E,Mastery Achievements,Kent Johnson,Columbus Blue Jackets,yes,no,no,ePack exclusive
+M-F,Mastery Achievements,Matty Beniers,Seattle Kraken,yes,no,no,ePack exclusive
+M-G,Mastery Achievements,Gordie Howe,Detroit Red Wings,no,no,no,ePack exclusive ; retired NHL legend
+M-H,Mastery Achievements,Matt Boldy,Minnesota Wild,no,no,no,ePack exclusive
+M-I,Mastery Achievements,Matt Boldy;Matty Beniers,,no,yes,no,"Dual autograph card; ePack exclusive. Beniers is a 2022-23 rookie, Boldy is not (rookie season 2021-22); players on different teams (Wild/Kraken)"
+NF-1,NHL Firsts,Marc McLaughlin,Boston Bruins,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-2,NHL Firsts,Lukas Reichel,Chicago Blackhawks,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-3,NHL Firsts,Erik Kallgren,Toronto Maple Leafs,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-4,NHL Firsts,Braden Schneider,New York Rangers,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-5,NHL Firsts,Jack Quinn,Buffalo Sabres,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-6,NHL Firsts,Thomas Bordeleau,San Jose Sharks,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-7,NHL Firsts,Dylan Holloway,Edmonton Oilers,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-8,NHL Firsts,Matty Beniers,Seattle Kraken,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-9,NHL Firsts,Noah Cates,Philadelphia Flyers,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-10,NHL Firsts,Jordan Spence,Los Angeles Kings,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-11,NHL Firsts,Marco Rossi,Minnesota Wild,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-12,NHL Firsts,Mads Sogaard,Ottawa Senators,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-13,NHL Firsts,Jordan Harris,Montreal Canadiens,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-14,NHL Firsts,Kent Johnson,Columbus Blue Jackets,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-15,NHL Firsts,Isaac Ratcliffe,Philadelphia Flyers,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-16,NHL Firsts,Nick Abruzzese,Toronto Maple Leafs,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-17,NHL Firsts,Matias Maccelli,Arizona Coyotes,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-18,NHL Firsts,Owen Power,Buffalo Sabres,yes,no,no,"ePack exclusive, 1:72 packs"
+NF-19,NHL Firsts Achievements,Matt Boldy,Minnesota Wild,no,no,no,"Boldy's rookie season was 2021-22, not current; NF-19V is a variation"
+NF-19V,NHL Firsts Achievements,Matt Boldy,Minnesota Wild,no,no,no,"Boldy's rookie season was 2021-22, not current; NF-19V is a variation"
+R-11,O-Pee-Chee Glossy Rookies,Dylan Holloway,Edmonton Oilers,yes,no,no,Tins exclusive
+R-12,O-Pee-Chee Glossy Rookies,Andrei Kuzmenko,Vancouver Canucks,yes,no,no,Tins exclusive
+R-13,O-Pee-Chee Glossy Rookies,Jack McBain,Arizona Coyotes,yes,no,no,Tins exclusive
+R-14,O-Pee-Chee Glossy Rookies,Jake Sanderson,Ottawa Senators,yes,no,no,Tins exclusive
+R-15,O-Pee-Chee Glossy Rookies,Thomas Bordeleau,San Jose Sharks,yes,no,no,Tins exclusive
+R-16,O-Pee-Chee Glossy Rookies,Shane Wright,Seattle Kraken,yes,no,no,Tins exclusive
+R-17,O-Pee-Chee Glossy Rookies,Jack Quinn,Buffalo Sabres,yes,no,no,Tins exclusive
+R-18,O-Pee-Chee Glossy Rookies,Dylan Guenther,Arizona Coyotes,yes,no,no,Tins exclusive
+R-19,O-Pee-Chee Glossy Rookies,Brandt Clarke,Los Angeles Kings,yes,no,no,Tins exclusive
+R-20,O-Pee-Chee Glossy Rookies,Juraj Slafkovsky,Montreal Canadiens,yes,no,no,Tins exclusive
+PC-31,Population Count 1000,Braden Schneider,New York Rangers,yes,no,no,"Base insert serial numbered #/1,000"
+PC-32,Population Count 1000,Carson Meyer,Columbus Blue Jackets,yes,no,no,"Base insert serial numbered #/1,000"
+PC-33,Population Count 1000,Ben Meyers,Colorado Avalanche,yes,no,no,"Base insert serial numbered #/1,000"
+PC-34,Population Count 1000,Jake Sanderson,Ottawa Senators,yes,no,no,"Base insert serial numbered #/1,000"
+PC-35,Population Count 1000,Marc McLaughlin,Boston Bruins,yes,no,no,"Base insert serial numbered #/1,000"
+PC-36,Population Count 1000,Jordan Spence,Los Angeles Kings,yes,no,no,"Base insert serial numbered #/1,000"
+PC-37,Population Count 1000,Pyotr Kochetkov,Carolina Hurricanes,yes,no,no,"Base insert serial numbered #/1,000"
+PC-38,Population Count 1000,Valtteri Puustinen,Pittsburgh Penguins,yes,no,no,"Base insert serial numbered #/1,000"
+PC-39,Population Count 1000,Hayden Hodgson,Philadelphia Flyers,yes,no,no,"Base insert serial numbered #/1,000"
+PC-40,Population Count 1000,Kaedan Korczak,Vegas Golden Knights,yes,no,no,"Base insert serial numbered #/1,000"
+PC-41,Population Count 1000,Dylan Guenther,Arizona Coyotes,yes,no,no,"Base insert serial numbered #/1,000"
+PC-42,Population Count 1000,Noah Cates,Philadelphia Flyers,yes,no,no,"Base insert serial numbered #/1,000"
+PC-43,Population Count 1000,Nick Abruzzese,Toronto Maple Leafs,yes,no,no,"Base insert serial numbered #/1,000"
+PC-44,Population Count 1000,Matias Maccelli,Arizona Coyotes,yes,no,no,"Base insert serial numbered #/1,000"
+PC-45,Population Count 1000,Lukas Reichel,Chicago Blackhawks,yes,no,no,"Base insert serial numbered #/1,000"
+PC-46,Population Count 1000,Nick Blankenburg,Columbus Blue Jackets,yes,no,no,"Base insert serial numbered #/1,000"
+PC-47,Population Count 1000,Shane Wright,Seattle Kraken,yes,no,no,"Base insert serial numbered #/1,000"
+PC-48,Population Count 1000,Brandt Clarke,Los Angeles Kings,yes,no,no,"Base insert serial numbered #/1,000"
+PC-49,Population Count 1000,Trey Fix-Wolansky,Columbus Blue Jackets,yes,no,no,"Base insert serial numbered #/1,000"
+PC-50,Population Count 1000,Kaiden Guhle,Montreal Canadiens,yes,no,no,"Base insert serial numbered #/1,000"
+PC-51,Population Count 1000,Jack Quinn,Buffalo Sabres,yes,no,no,"Base insert serial numbered #/1,000"
+PC-52,Population Count 1000,Dylan Samberg,Winnipeg Jets,yes,no,no,"Base insert serial numbered #/1,000"
+PC-53,Population Count 1000,Juraj Slafkovsky,Montreal Canadiens,yes,no,no,"Base insert serial numbered #/1,000"
+PC-54,Population Count 1000,Jacob Perreault,Anaheim Ducks,yes,no,no,"Base insert serial numbered #/1,000"
+PC-55,Population Count 1000,Dylan Holloway,Edmonton Oilers,yes,no,no,"Base insert serial numbered #/1,000"
+PC-56,Population Count 1000,Cole Koepke,Tampa Bay Lightning,yes,no,no,"Base insert serial numbered #/1,000"
+PC-57,Population Count 1000,Filip Hallander,Pittsburgh Penguins,yes,no,no,"Base insert serial numbered #/1,000"
+PC-58,Population Count 1000,Nathan Smith,Arizona Coyotes,yes,no,no,"Base insert serial numbered #/1,000"
+PC-59,Population Count 1000,Thomas Bordeleau,San Jose Sharks,yes,no,no,"Base insert serial numbered #/1,000"
+PC-60,Population Count 1000,Andrei Kuzmenko,Vancouver Canucks,yes,no,no,"Base insert serial numbered #/1,000"
+P-41,UD Portraits Rookies,Nick Abruzzese,Toronto Maple Leafs,yes,no,no,
+P-42,UD Portraits Rookies,Nick Blankenburg,Columbus Blue Jackets,yes,no,no,
+P-43,UD Portraits Rookies,Jacob Perreault,Anaheim Ducks,yes,no,no,
+P-44,UD Portraits Rookies,Kaedan Korczak,Vegas Golden Knights,yes,no,no,
+P-45,UD Portraits Rookies,Pyotr Kochetkov,Carolina Hurricanes,yes,no,no,
+P-46,UD Portraits Rookies,Elmer Soderblom,Detroit Red Wings,yes,no,no,
+P-47,UD Portraits Rookies,Michael Eyssimont,Winnipeg Jets,yes,no,no,
+P-48,UD Portraits Rookies,Jordan Spence,Los Angeles Kings,yes,no,no,
+P-49,UD Portraits Rookies,Ben Meyers,Colorado Avalanche,yes,no,no,
+P-50,UD Portraits Rookies,Mitchell Chaffee,Minnesota Wild,yes,no,no,
+P-51,UD Portraits Rookies,Valtteri Puustinen,Pittsburgh Penguins,yes,no,no,
+P-52,UD Portraits Rookies,Lukas Dostal,Anaheim Ducks,yes,no,no,
+P-53,UD Portraits Rookies,Nathan Smith,Arizona Coyotes,yes,no,no,
+P-54,UD Portraits Rookies,Jake Christiansen,Columbus Blue Jackets,yes,no,no,
+P-55,UD Portraits Rookies,Mark Kastelic,Ottawa Senators,yes,no,no,
+P-56,UD Portraits Rookies,Cole Koepke,Tampa Bay Lightning,yes,no,no,
+P-57,UD Portraits Rookies,Samuel Fagemo,Los Angeles Kings,yes,no,no,
+P-58,UD Portraits Rookies,Jordan Harris,Montreal Canadiens,yes,no,no,
+P-59,UD Portraits Rookies,Carson Meyer,Columbus Blue Jackets,yes,no,no,
+P-60,UD Portraits Rookies,Matias Maccelli,Arizona Coyotes,yes,no,no,
+P-61,UD Portraits Rookies,Brayden Tracey,Anaheim Ducks,yes,no,no,
+P-62,UD Portraits Rookies,Hayden Hodgson,Philadelphia Flyers,yes,no,no,
+P-63,UD Portraits Rookies,Nikita Okhotiuk,New Jersey Devils,yes,no,no,
+P-64,UD Portraits Rookies,Jacob Moverare,Los Angeles Kings,yes,no,no,
+P-65,UD Portraits Rookies,Mads Sogaard,Ottawa Senators,yes,no,no,
+P-66,UD Portraits Rookies,Adam Raska,San Jose Sharks,yes,no,no,
+P-67,UD Portraits Rookies,Dylan Samberg,Winnipeg Jets,yes,no,no,
+P-68,UD Portraits Rookies,Trey Fix-Wolansky,Columbus Blue Jackets,yes,no,no,
+P-69,UD Portraits Rookies,Jakub Galvas,Chicago Blackhawks,yes,no,no,
+P-70,UD Portraits Rookies,Bobby Brink,Philadelphia Flyers,yes,no,no,
+P-71,UD Portraits Rookies,Brandt Clarke,Los Angeles Kings,yes,no,no,
+P-72,UD Portraits Rookies,Thomas Bordeleau,San Jose Sharks,yes,no,no,
+P-73,UD Portraits Rookies,Dylan Holloway,Edmonton Oilers,yes,no,no,
+P-74,UD Portraits Rookies,Juraj Slafkovsky,Montreal Canadiens,yes,no,no,
+P-75,UD Portraits Rookies,Wyatt Johnston,Dallas Stars,yes,no,no,
+P-76,UD Portraits Rookies,Shane Wright,Seattle Kraken,yes,no,no,
+P-77,UD Portraits Rookies,Andrei Kuzmenko,Vancouver Canucks,yes,no,no,
+P-78,UD Portraits Rookies,Jack Quinn,Buffalo Sabres,yes,no,no,
+P-79,UD Portraits Rookies,Jake Sanderson,Ottawa Senators,yes,no,no,
+P-80,UD Portraits Rookies,Dylan Guenther,Arizona Coyotes,yes,no,no,
+WT-1,Welcome To,(Team Card),Anaheim Ducks,no,no,no,"Team-themed insert card, no individual player"
+WT-2,Welcome To,(Team Card),Arizona Coyotes,no,no,no,"Team-themed insert card, no individual player"
+WT-3,Welcome To,(Team Card),Boston Bruins,no,no,no,"Team-themed insert card, no individual player"
+WT-4,Welcome To,(Team Card),Buffalo Sabres,no,no,no,"Team-themed insert card, no individual player"
+WT-5,Welcome To,(Team Card),Calgary Flames,no,no,no,"Team-themed insert card, no individual player"
+WT-6,Welcome To,(Team Card),Carolina Hurricanes,no,no,no,"Team-themed insert card, no individual player"
+WT-7,Welcome To,(Team Card),Chicago Blackhawks,no,no,no,"Team-themed insert card, no individual player"
+WT-8,Welcome To,(Team Card),Colorado Avalanche,no,no,no,"Team-themed insert card, no individual player"
+WT-9,Welcome To,(Team Card),Columbus Blue Jackets,no,no,no,"Team-themed insert card, no individual player"
+WT-10,Welcome To,(Team Card),Dallas Stars,no,no,no,"Team-themed insert card, no individual player"
+WT-11,Welcome To,(Team Card),Detroit Red Wings,no,no,no,"Team-themed insert card, no individual player"
+WT-12,Welcome To,(Team Card),Edmonton Oilers,no,no,no,"Team-themed insert card, no individual player"
+WT-13,Welcome To,(Team Card),Florida Panthers,no,no,no,"Team-themed insert card, no individual player"
+WT-14,Welcome To,(Team Card),Los Angeles Kings,no,no,no,"Team-themed insert card, no individual player"
+WT-15,Welcome To,(Team Card),Minnesota Wild,no,no,no,"Team-themed insert card, no individual player"
+WT-16,Welcome To,(Team Card),Montreal Canadiens,no,no,no,"Team-themed insert card, no individual player"
+WT-17,Welcome To,(Team Card),Nashville Predators,no,no,no,"Team-themed insert card, no individual player"
+WT-18,Welcome To,(Team Card),New Jersey Devils,no,no,no,"Team-themed insert card, no individual player"
+WT-19,Welcome To,(Team Card),New York Islanders,no,no,no,"Team-themed insert card, no individual player"
+WT-20,Welcome To,(Team Card),New York Rangers,no,no,no,"Team-themed insert card, no individual player"
+WT-21,Welcome To,(Team Card),Ottawa Senators,no,no,no,"Team-themed insert card, no individual player"
+WT-22,Welcome To,(Team Card),Philadelphia Flyers,no,no,no,"Team-themed insert card, no individual player"
+WT-23,Welcome To,(Team Card),Pittsburgh Penguins,no,no,no,"Team-themed insert card, no individual player"
+WT-24,Welcome To,(Team Card),San Jose Sharks,no,no,no,"Team-themed insert card, no individual player"
+WT-25,Welcome To,(Team Card),Seattle Kraken,no,no,no,"Team-themed insert card, no individual player"
+WT-26,Welcome To,(Team Card),St. Louis Blues,no,no,no,"Team-themed insert card, no individual player"
+WT-27,Welcome To,(Team Card),Tampa Bay Lightning,no,no,no,"Team-themed insert card, no individual player"
+WT-28,Welcome To,(Team Card),Toronto Maple Leafs,no,no,no,"Team-themed insert card, no individual player"
+WT-29,Welcome To,(Team Card),Vancouver Canucks,no,no,no,"Team-themed insert card, no individual player"
+WT-30,Welcome To,(Team Card),Vegas Golden Knights,no,no,no,"Team-themed insert card, no individual player"
+WT-31,Welcome To,(Team Card),Washington Capitals,no,no,no,"Team-themed insert card, no individual player"
+WT-32,Welcome To,(Team Card),Winnipeg Jets,no,no,no,"Team-themed insert card, no individual player"
+WH-1,White House Visit,(Team Card),Tampa Bay Lightning,no,no,no,"Team-themed insert card, no individual player; unannounced checklist"
+WHR-1,White House Visit,Sidney Crosby,Pittsburgh Penguins,no,no,no,"Retro Achievement, ePack only"
+WG-1,World Junior Grads,Patrik Laine,Columbus Blue Jackets,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-2,World Junior Grads,Leon Draisaitl,Edmonton Oilers,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-3,World Junior Grads,Filip Forsberg,Nashville Predators,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-4,World Junior Grads,David Pastrnak,Boston Bruins,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-5,World Junior Grads,Roope Hintz,Dallas Stars,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-6,World Junior Grads,Thatcher Demko,Vancouver Canucks,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-7,World Junior Grads,Mikhail Sergachev,Tampa Bay Lightning,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-8,World Junior Grads,Auston Matthews,Toronto Maple Leafs,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-9,World Junior Grads,Lucas Raymond,Detroit Red Wings,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-10,World Junior Grads,Elias Pettersson,Vancouver Canucks,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-11,World Junior Grads,Andrei Vasilevskiy,Tampa Bay Lightning,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-12,World Junior Grads,Jordan Kyrou,St. Louis Blues,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-13,World Junior Grads,Tim Stutzle,Ottawa Senators,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-14,World Junior Grads,Timo Meier,San Jose Sharks,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-15,World Junior Grads,Jack Eichel,Vegas Golden Knights,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-16,World Junior Grads,Juuse Saros,Nashville Predators,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-17,World Junior Grads,Cale Makar,Colorado Avalanche,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-18,World Junior Grads,Nikolaj Ehlers,Winnipeg Jets,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-19,World Junior Grads,Martin Necas,Carolina Hurricanes,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-20,World Junior Grads,Cole Caufield,Montreal Canadiens,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-21,World Junior Grads,Kirill Kaprizov,Minnesota Wild,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-22,World Junior Grads,Moritz Seider,Detroit Red Wings,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-23,World Junior Grads,Miro Heiskanen,Dallas Stars,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-24,World Junior Grads,Quinn Hughes,Vancouver Canucks,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+WG-25,World Junior Grads,Connor McDavid,Edmonton Oilers,no,no,no,"Honors past World Junior Championship alumni, not current rookies"
+101,Upper Deck MVP Colors & Contours Update,Andrei Kuzmenko,Vancouver Canucks,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+102,Upper Deck MVP Colors & Contours Update,Nathan Smith,Arizona Coyotes,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+103,Upper Deck MVP Colors & Contours Update,Thomas Bordeleau,San Jose Sharks,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+104,Upper Deck MVP Colors & Contours Update,Michael Eyssimont,Winnipeg Jets,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+105,Upper Deck MVP Colors & Contours Update,Brandt Clarke,Los Angeles Kings,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+106,Upper Deck MVP Colors & Contours Update,Pavol Regenda,Anaheim Ducks,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+107,Upper Deck MVP Colors & Contours Update,Kaedan Korczak,Vegas Golden Knights,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+108,Upper Deck MVP Colors & Contours Update,Elmer Soderblom,Detroit Red Wings,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+109,Upper Deck MVP Colors & Contours Update,Nikita Okhotiuk,New Jersey Devils,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+110,Upper Deck MVP Colors & Contours Update,Marc McLaughlin,Boston Bruins,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+111,Upper Deck MVP Colors & Contours Update,Filip Roos,Chicago Blackhawks,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+112,Upper Deck MVP Colors & Contours Update,Adam Raska,San Jose Sharks,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+113,Upper Deck MVP Colors & Contours Update,Hayden Hodgson,Philadelphia Flyers,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+114,Upper Deck MVP Colors & Contours Update,Mads Sogaard,Ottawa Senators,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+115,Upper Deck MVP Colors & Contours Update,Jordan Spence,Los Angeles Kings,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+116,Upper Deck MVP Colors & Contours Update,Trey Fix-Wolansky,Columbus Blue Jackets,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+117,Upper Deck MVP Colors & Contours Update,Nils Aman,Vancouver Canucks,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+118,Upper Deck MVP Colors & Contours Update,Nick Abruzzese,Toronto Maple Leafs,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+119,Upper Deck MVP Colors & Contours Update,Jordan Harris,Montreal Canadiens,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+120,Upper Deck MVP Colors & Contours Update,Dylan Samberg,Winnipeg Jets,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+121,Upper Deck MVP Colors & Contours Update,Alex Vlasic,Chicago Blackhawks,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+122,Upper Deck MVP Colors & Contours Update,Isaac Ratcliffe,Philadelphia Flyers,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+123,Upper Deck MVP Colors & Contours Update,Mark Kastelic,Ottawa Senators,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+124,Upper Deck MVP Colors & Contours Update,Jack McBain,Arizona Coyotes,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+125,Upper Deck MVP Colors & Contours Update,Fredrik Karlstrom,Dallas Stars,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+126,Upper Deck MVP Colors & Contours Update,Jakub Lauko,Boston Bruins,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+127,Upper Deck MVP Colors & Contours Update,Cole Koepke,Toronto Maple Leafs,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+128,Upper Deck MVP Colors & Contours Update,Matias Maccelli,Arizona Coyotes,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+129,Upper Deck MVP Colors & Contours Update,Jake Sanderson,Ottawa Senators,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+130,Upper Deck MVP Colors & Contours Update,Lukas Dostal,Anaheim Ducks,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+131,Upper Deck MVP Colors & Contours Update,Noah Cates,Philadelphia Flyers,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+132,Upper Deck MVP Colors & Contours Update,Kaiden Guhle,Montreal Canadiens,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+133,Upper Deck MVP Colors & Contours Update,Pyotr Kochetkov,Carolina Hurricanes,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+134,Upper Deck MVP Colors & Contours Update,Shane Wright,Seattle Kraken,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+135,Upper Deck MVP Colors & Contours Update,Nick Blankenburg,Columbus Blue Jackets,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+136,Upper Deck MVP Colors & Contours Update,Chase Pearson,Detroit Red Wings,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+137,Upper Deck MVP Colors & Contours Update,Matty Beniers,Seattle Kraken,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+138,Upper Deck MVP Colors & Contours Update,Dylan Holloway,Edmonton Oilers,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+139,Upper Deck MVP Colors & Contours Update,Samuel Fagemo,Los Angeles Kings,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+140,Upper Deck MVP Colors & Contours Update,Owen Power,Buffalo Sabres,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+141,Upper Deck MVP Colors & Contours Update,Erik Kallgren,Toronto Maple Leafs,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+142,Upper Deck MVP Colors & Contours Update,Ben Meyers,Colorado Avalanche,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+143,Upper Deck MVP Colors & Contours Update,Dylan Guenther,Arizona Coyotes,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+144,Upper Deck MVP Colors & Contours Update,Kent Johnson,Columbus Blue Jackets,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+145,Upper Deck MVP Colors & Contours Update,Arber Xhekaj,Montreal Canadiens,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+146,Upper Deck MVP Colors & Contours Update,Wyatt Johnston,Dallas Stars,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+147,Upper Deck MVP Colors & Contours Update,Olle Lycksell,Philadelphia Flyers,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+148,Upper Deck MVP Colors & Contours Update,Vladislav Kolyachonok,Arizona Coyotes,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+149,Upper Deck MVP Colors & Contours Update,Braden Schneider,New York Rangers,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+150,Upper Deck MVP Colors & Contours Update,Juraj Slafkovsky,Montreal Canadiens,yes,no,no,"Standalone Update product insert, serial numbered #/250"
+256,Base Penalty Box Photo Variation,Kevin Shattenkirk,Anaheim Ducks,no,no,no,Photo variation of base card; player shown in/near the penalty box
+265,Base Penalty Box Photo Variation,Taylor Hall,Boston Bruins,no,no,no,Photo variation of base card; player shown in/near the penalty box
+272,Base Penalty Box Photo Variation,Rasmus Asplund,Buffalo Sabres,no,no,no,Photo variation of base card; player shown in/near the penalty box
+279,Base Penalty Box Photo Variation,Elias Lindholm,Calgary Flames,no,no,no,Photo variation of base card; player shown in/near the penalty box
+297,Base Penalty Box Photo Variation,Nathan MacKinnon,Colorado Avalanche,no,no,no,Photo variation of base card; player shown in/near the penalty box
+314,Base Penalty Box Photo Variation,Robby Fabbri,Detroit Red Wings,no,no,no,Photo variation of base card; player shown in/near the penalty box
+327,Base Penalty Box Photo Variation,Anthony Duclair,Florida Panthers,no,no,no,Photo variation of base card; player shown in/near the penalty box
+337,Base Penalty Box Photo Variation,Quinton Byfield,Los Angeles Kings,no,no,no,Photo variation of base card; player shown in/near the penalty box
+340,Base Penalty Box Photo Variation,Jordan Greenway,Minnesota Wild,no,no,no,Photo variation of base card; player shown in/near the penalty box
+344,Base Penalty Box Photo Variation,Nick Suzuki,Montreal Canadiens,no,no,no,Photo variation of base card; player shown in/near the penalty box
+345,Base Penalty Box Photo Variation,Matt Dumba,Minnesota Wild,no,no,no,Photo variation of base card; player shown in/near the penalty box
+362,Base Penalty Box Photo Variation,Anders Lee,New York Islanders,no,no,no,Photo variation of base card; player shown in/near the penalty box
+385,Base Penalty Box Photo Variation,James van Riemsdyk,Philadelphia Flyers,no,no,no,Photo variation of base card; player shown in/near the penalty box
+387,Base Penalty Box Photo Variation,Sidney Crosby,Pittsburgh Penguins,no,no,no,Photo variation of base card; player shown in/near the penalty box
+388,Base Penalty Box Photo Variation,Kris Letang,Pittsburgh Penguins,no,no,no,Photo variation of base card; player shown in/near the penalty box
+406,Base Penalty Box Photo Variation,Torey Krug,St. Louis Blues,no,no,no,Photo variation of base card; player shown in/near the penalty box
+428,Base Penalty Box Photo Variation,Bo Horvat,Vancouver Canucks,no,no,no,Photo variation of base card; player shown in/near the penalty box
+429,Base Penalty Box Photo Variation,Brock Boeser,Vancouver Canucks,no,no,no,Photo variation of base card; player shown in/near the penalty box
+439,Base Penalty Box Photo Variation,Tom Wilson,Washington Capitals,no,no,no,Photo variation of base card; player shown in/near the penalty box
+251,Base Swagnificent Photo Variation,Trevor Zegras,Anaheim Ducks,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+297,Base Swagnificent Photo Variation,Nathan MacKinnon,Colorado Avalanche,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+303,Base Swagnificent Photo Variation,Patrik Laine,Columbus Blue Jackets,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+309,Base Swagnificent Photo Variation,Roope Hintz,Dallas Stars,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+319,Base Swagnificent Photo Variation,Leon Draisaitl,Edmonton Oilers,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+327,Base Swagnificent Photo Variation,Anthony Duclair,Florida Panthers,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+333,Base Swagnificent Photo Variation,Anze Kopitar,Los Angeles Kings,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+359,Base Swagnificent Photo Variation,Filip Forsberg,Nashville Predators,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+373,Base Swagnificent Photo Variation,Adam Fox,New York Rangers,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+377,Base Swagnificent Photo Variation,Brady Tkachuk,Ottawa Senators,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+405,Base Swagnificent Photo Variation,Ryan O'Reilly,St. Louis Blues,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+413,Base Swagnificent Photo Variation,Nikita Kucherov,Tampa Bay Lightning,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+417,Base Swagnificent Photo Variation,Auston Matthews,Toronto Maple Leafs,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+425,Base Swagnificent Photo Variation,Elias Pettersson,Vancouver Canucks,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+431,Base Swagnificent Photo Variation,Jonathan Marchessault,Vegas Golden Knights,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment
+443,Base Swagnificent Photo Variation,Mark Scheifele,Winnipeg Jets,no,no,no,Photo variation of base card with foil 'Swagnificent' title treatment

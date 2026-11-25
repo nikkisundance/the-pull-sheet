@@ -1,0 +1,201 @@
+card_number,subset,players,team,is_rookie,notes
+1,Base,Bobby Witt Jr.,Kansas City Royals,no,
+2,Base,Henry Davis,Pittsburgh Pirates,no,
+3,Base,George Brett,Kansas City Royals,no,
+4,Base,Cool Papa Bell,Homestead Grays,no,
+5,Base,Willie McCovey,San Francisco Giants,no,
+6,Base,Alex Rodriguez,Seattle Mariners,no,
+7,Base,Mickey Mantle,New York Yankees,no,
+8,Base,Tomoyuki Sugano,Yomiuri Giants,no,
+9,Base,Sammy Sosa,Chicago Cubs,no,
+10,Base,Adam Wainwright,St. Louis Cardinals,no,
+11,Base,Emerson Hancock,Seattle Mariners,no,
+12,Base,Scott Rolen,Philadelphia Phillies,no,
+13,Base,Frank Thomas,Chicago White Sox,no,
+14,Base,Heston Kjerstad,Baltimore Orioles,no,
+15,Base,Colton Cowser,Baltimore Orioles,no,
+16,Base,Jackie Robinson,Brooklyn Dodgers,no,
+17,Base,Larry Walker,Colorado Rockies,no,
+18,Base,Elly De La Cruz,Cincinnati Reds,no,
+19,Base,Eury Perez,Miami Marlins,no,
+20,Base,Robin Yount,Milwaukee Brewers,no,
+21,Base,Ken Griffey Jr.,Seattle Mariners,no,
+22,Base,George Sisler,St. Louis Browns,no,
+23,Base,Tim Wakefield,Boston Red Sox,no,
+24,Base,Nick Gonzales,Pittsburgh Pirates,no,
+25,Base,Rickey Henderson,Oakland A's,no,
+26,Base,Zach Neto,Los Angeles Angels,no,
+27,Base,Bartolo Colon,Los Angeles Angels,no,
+28,Base,Noelvi Marte,Cincinnati Reds,no,
+29,Base,Brooks Robinson,Baltimore Orioles,no,
+30,Base,Endy Rodriguez,Pittsburgh Pirates,no,
+31,Base,Mike Schmidt,Philadelphia Phillies,no,
+32,Base,Joe Jackson,Chicago White Sox,no,
+33,Base,Bob Gibson,St. Louis Cardinals,no,
+34,Base,Jay Buhner,Seattle Mariners,no,
+35,Base,Ivan Rodriguez,Texas Rangers,no,
+36,Base,Cal Ripken,Baltimore Orioles,no,
+37,Base,Abner Uribe,Milwaukee Brewers,no,
+38,Base,Phil Rizzuto,New York Yankees,no,
+39,Base,Edouard Julien,Minnesota Twins,no,
+40,Base,Junior Caminero,Tampa Bay Rays,no,
+41,Base,Roger Clemens,Boston Red Sox,no,
+42,Base,Nolan Ryan,California Angels,no,
+43,Base,David Wright,New York Mets,no,
+44,Base,Jim Thome,Cleveland Indians,no,
+45,Base,Gavin Williams,Cleveland Guardians,no,
+46,Base,Ozzie Smith,St. Louis Cardinals,no,
+47,Base,David Ortiz,Boston Red Sox,no,
+48,Base,Tom Seaver,New York Mets,no,
+49,Base,Gavin Stone,Los Angeles Dodgers,no,
+50,Base,Greg Maddux,Atlanta Braves,no,
+51,Base,Wade Boggs,Boston Red Sox,no,
+52,Base,Nick Loftin,Kansas City Royals,no,
+53,Base,Mark McGwire,Oakland A's,no,
+54,Base,Rod Carew,Minnesota Twins,no,
+55,Base,Brandon Pfaadt,Arizona Diamondbacks,no,
+56,Base,Sal Frelick,Milwaukee Brewers,no,
+57,Base,Jordan Westburg,Baltimore Orioles,no,
+58,Base,Francisco Alvarez,New York Mets,no,
+59,Base,Austin Wells,New York Yankees,no,
+60,Base,Eric Davis,Cincinnati Reds,no,
+61,Base,Johnny Bench,Cincinnati Reds,no,
+62,Base,Grayson Rodriguez,Baltimore Orioles,no,
+63,Base,Kyle Harrison,San Francisco Giants,no,
+64,Base,Pete Rose,Cincinnati Reds,no,
+65,Base,Pedro Martinez,Montreal Expos,no,
+66,Base,Randy Johnson,Seattle Mariners,no,
+67,Base,Dwight Gooden,New York Mets,no,
+68,Base,AJ Smith-Shawver,Atlanta Braves,no,
+69,Base,Bobby Miller,Los Angeles Dodgers,no,
+70,Base,Tyler Soderstrom,Oakland A's,no,
+71,Base,Johnny Damon,Boston Red Sox,no,
+72,Base,Lou Brock,St. Louis Cardinals,no,
+73,Base,Kirby Puckett,Minnesota Twins,no,
+74,Base,Evan Carter,Texas Rangers,no,
+75,Base,Ichiro,Seattle Mariners,no,
+76,Base,Albert Pujols,St. Louis Cardinals,no,
+77,Base,Luis Matos,San Francisco Giants,no,
+78,Base,Quinn Priester,Pittsburgh Pirates,no,
+79,Base,Bill Madlock,Pittsburgh Pirates,no,
+80,Base,Masataka Yoshida,Boston Red Sox,no,
+81,Base,Mariano Rivera,New York Yankees,no,
+82,Base,Seiya Suzuki,Chicago Cubs,no,
+83,Base,Zack Gelof,Oakland A's,no,
+84,Base,Johan Santana,Minnesota Twins,no,
+85,Base,Pete Crow-Armstrong,Chicago Cubs,no,
+86,Base,Ryan Braun,Milwaukee Brewers,no,
+87,Base,Don Mattingly,New York Yankees,no,
+88,Base,Emmet Sheehan,Los Angeles Dodgers,no,
+89,Base,Ronny Mauricio,New York Mets,no,
+90,Base,Jose Canseco,Oakland A's,no,
+91,Base,Everson Pereira,New York Yankees,no,
+92,Base,Mike Piazza,New York Mets,no,
+93,Base,Masyn Winn,St. Louis Cardinals,no,
+94,Base,Jordan Lawlar,Arizona Diamondbacks,no,
+95,Base,Willie Mays,San Francisco Giants,no,
+96,Base,Nolan Schanuel,Los Angeles Angels,no,
+97,Base,Buster Posey,San Francisco Giants,no,
+98,Base,Edgar Martinez,Seattle Mariners,no,
+99,Base,Joe Torre,New York Yankees,no,
+100,Base,Bobby Valentine,New York Mets,no,
+101,Rated Prospect,Aidan Miller,Philadelphia Phillies,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+102,Rated Prospect,Jackson Merrill,San Diego Padres,yes,
+103,Rated Prospect,Druw Jones,Arizona Diamondbacks,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+104,Rated Prospect,Chase Davis,St. Louis Cardinals,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+105,Rated Prospect,Robby Snelling,San Diego Padres,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+106,Rated Prospect,Andrew Walters,Cleveland Guardians,yes,
+107,Rated Prospect,Tommy Troy,Arizona Diamondbacks,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+108,Rated Prospect,Ralphy Velazquez,Cleveland Guardians,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+109,Rated Prospect,Alex Ramirez,New York Mets,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+110,Rated Prospect,Kevin Parada,New York Mets,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+111,Rated Prospect,Ty Floyd,Cincinnati Reds,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+112,Rated Prospect,Jaxon Wiggins,Chicago Cubs,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+113,Rated Prospect,Josue De Paula,Los Angeles Dodgers,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+114,Rated Prospect,Nazzan Zanetello,Boston Red Sox,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+115,Rated Prospect,Brice Matthews,Houston Astros,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+116,Rated Prospect,Blake Mitchell,Kansas City Royals,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+117,Rated Prospect,Robert Hassell,Washington Nationals,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+118,Rated Prospect,Colin Houck,New York Mets,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+119,Rated Prospect,Mac Horvath,Baltimore Orioles,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+120,Rated Prospect,Tyler Black,Milwaukee Brewers,yes,
+121,Rated Prospect,Mick Abel,Philadelphia Phillies,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+122,Rated Prospect,Roman Anthony,Boston Red Sox,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+123,Rated Prospect,Xavier Isaac,Tampa Bay Rays,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+124,Rated Prospect,Ethan Salas,San Diego Padres,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+125,Rated Prospect,Hurston Waldrep,Atlanta Braves,yes,
+126,Rated Prospect,Drew Gilbert,New York Mets,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+127,Rated Prospect,Josh Knoth,Milwaukee Brewers,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+128,Rated Prospect,Ceddanne Rafaela,Boston Red Sox,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+129,Rated Prospect,Leo De Vries,International,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+130,Rated Prospect,Ricky Tiedemann,Toronto Blue Jays,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+131,Rated Prospect,Paul Skenes,Pittsburgh Pirates,yes,
+132,Rated Prospect,Zac Veen,Colorado Rockies,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+133,Rated Prospect,Cade Horton,Chicago Cubs,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+134,Rated Prospect,Bryce Eldridge,San Francisco Giants,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+135,Rated Prospect,Brock Wilken,Milwaukee Brewers,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+136,Rated Prospect,Dylan Crews,Washington Nationals,yes,
+137,Rated Prospect,Marcelo Mayer,Boston Red Sox,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+138,Rated Prospect,Harry Ford,Seattle Mariners,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+139,Rated Prospect,Cole Young,Seattle Mariners,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+140,Rated Prospect,Kemp Alderman,Miami Marlins,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+141,Rated Prospect,Rayne Doncon,Los Angeles Dodgers,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+142,Rated Prospect,Yiddi Cappe,Miami Marlins,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+143,Rated Prospect,Lazaro Montes,Seattle Mariners,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+144,Rated Prospect,Coby Mayo,Baltimore Orioles,yes,
+145,Rated Prospect,Roderick Arias,New York Yankees,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+146,Rated Prospect,Kevin Alcantara,Chicago Cubs,yes,
+147,Rated Prospect,Thomas White,Miami Marlins,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+148,Rated Prospect,Tai Peete,Seattle Mariners,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+149,Rated Prospect,Jace Jung,Detroit Tigers,yes,
+150,Rated Prospect,Enrique Bradfield Jr.,Baltimore Orioles,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+151,Rated Prospect,Brock Porter,Texas Rangers,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+152,Rated Prospect,Luke Keaschall,Minnesota Twins,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+153,Rated Prospect,Colt Keith,Detroit Tigers,yes,
+154,Rated Prospect,Brooks Lee,Minnesota Twins,yes,
+155,Rated Prospect,Carson Whisenhunt,San Francisco Giants,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+156,Rated Prospect,Jonny Farmelo,Seattle Mariners,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+157,Rated Prospect,Alonzo Tredwell,Houston Astros,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+158,Rated Prospect,Jett Williams,New York Mets,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+159,Rated Prospect,Kendall George,Los Angeles Dodgers,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+160,Rated Prospect,Sebastian Walcott,Texas Rangers,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+161,Rated Prospect,Elijah Green,Washington Nationals,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+162,Rated Prospect,Colson Montgomery,Chicago White Sox,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+163,Rated Prospect,Charlee Soto,Minnesota Twins,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+164,Rated Prospect,Justin Crawford,Philadelphia Phillies,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+165,Rated Prospect,Bubba Chandler,Pittsburgh Pirates,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+166,Rated Prospect,Rhett Lowder,Cincinnati Reds,yes,
+167,Rated Prospect,Kyle Teel,Boston Red Sox,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+168,Rated Prospect,Felnin Celesten,Seattle Mariners,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+169,Rated Prospect,Adael Amador,Colorado Rockies,yes,
+170,Rated Prospect,Noah Schultz,Chicago White Sox,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+171,Rated Prospect,Brayden Taylor,Tampa Bay Rays,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+172,Rated Prospect,Diego Cartaya,Los Angeles Dodgers,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+173,Rated Prospect,Colt Emerson,Seattle Mariners,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+174,Rated Prospect,Noble Meyer,Miami Marlins,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+175,Rated Prospect,Luisangel Acuna,New York Mets,yes,
+176,Rated Prospect,Won-Bin Cho,St. Louis Cardinals,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+177,Rated Prospect,Termarr Johnson,Pittsburgh Pirates,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+178,Rated Prospect,Dillon Head,San Diego Padres,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+179,Rated Prospect,Carson Williams,Tampa Bay Rays,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+180,Rated Prospect,Orelvis Martinez,Toronto Blue Jays,yes,
+181,Rated Prospect,Jacob Wilson,Oakland A's,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+182,Rated Prospect,Gabriel Gonzalez,Minnesota Twins,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+183,Rated Prospect,Max Muncy,Oakland A's,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+184,Rated Prospect,Jackson Holliday,Baltimore Orioles,yes,
+185,Rated Prospect,Cam Collier,Cincinnati Reds,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+186,Rated Prospect,Ivan Melendez,Arizona Diamondbacks,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+187,Rated Prospect,James Wood,Washington Nationals,yes,
+188,Rated Prospect,Brady House,Washington Nationals,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+189,Rated Prospect,Reggie Crawford,San Francisco Giants,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+190,Rated Prospect,Owen Murphy,Atlanta Braves,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+191,Rated Prospect,Dalton Rushing,Los Angeles Dodgers,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+192,Rated Prospect,Yohandy Morales,Washington Nationals,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+193,Rated Prospect,Jackson Chourio,Milwaukee Brewers,yes,
+194,Rated Prospect,Samuel Zavala,San Diego Padres,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+195,Rated Prospect,Miguel Bleis,Boston Red Sox,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+196,Rated Prospect,Myles Naylor,Oakland A's,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+197,Rated Prospect,Daniel Espino,Cleveland Guardians,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+198,Rated Prospect,Kevin McGonigle,Detroit Tigers,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+199,Rated Prospect,Chase Dollander,Colorado Rockies,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
+200,Rated Prospect,Brando Mayea,New York Yankees,no,Rated Prospect (pre-MLB-debut prospect card as of 2024); not an official rookie card
