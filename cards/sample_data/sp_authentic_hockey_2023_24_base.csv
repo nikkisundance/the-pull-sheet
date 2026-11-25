@@ -1,0 +1,201 @@
+card_number,subset,players,team,is_rookie,notes
+1,Base,Connor McDavid,Edmonton Oilers,no,
+2,Base,Sidney Crosby,Pittsburgh Penguins,no,
+3,Base,Alex Ovechkin,Washington Capitals,no,
+4,Base,Auston Matthews,Toronto Maple Leafs,no,
+5,Base,Leon Draisaitl,Edmonton Oilers,no,
+6,Base,Marc-Andre Fleury,Minnesota Wild,no,
+7,Base,Cale Makar,Colorado Avalanche,no,
+8,Base,John Tavares,Toronto Maple Leafs,no,
+9,Base,Igor Shesterkin,New York Rangers,no,
+10,Base,Tim Stutzle,Ottawa Senators,no,
+11,Base,Brad Marchand,Boston Bruins,no,
+12,Base,Andrei Vasilevskiy,Tampa Bay Lightning,no,
+13,Base,Anze Kopitar,Los Angeles Kings,no,
+14,Base,Matty Beniers,Seattle Kraken,no,
+15,Base,Jack Eichel,Vegas Golden Knights,no,
+16,Base,Dylan Cozens,Buffalo Sabres,no,
+17,Base,Alexis Lafreniere,New York Rangers,no,
+18,Base,Cole Caufield,Montreal Canadiens,no,
+19,Base,Jonathan Huberdeau,Calgary Flames,no,
+20,Base,Sebastian Aho,Carolina Hurricanes,no,
+21,Base,Andrei Svechnikov,Carolina Hurricanes,no,
+22,Base,Juraj Slafkovsky,Montreal Canadiens,no,
+23,Base,Brent Burns,Carolina Hurricanes,no,
+24,Base,Mikko Rantanen,Colorado Avalanche,no,
+25,Base,Joe Pavelski,Dallas Stars,no,
+26,Base,Aleksander Barkov,Florida Panthers,no,
+27,Base,Matthew Tkachuk,Florida Panthers,no,
+28,Base,Nick Suzuki,Montreal Canadiens,no,
+29,Base,Nico Hischier,New Jersey Devils,no,
+30,Base,Tage Thompson,Buffalo Sabres,no,
+31,Base,Brady Tkachuk,Ottawa Senators,no,
+32,Base,Noah Cates,Philadelphia Flyers,no,
+33,Base,Jake Guentzel,Pittsburgh Penguins,no,
+34,Base,Jonathan Quick,New York Rangers,no,
+35,Base,Jeremy Swayman,Boston Bruins,no,
+36,Base,Jake Oettinger,Dallas Stars,no,
+37,Base,Ilya Sorokin,New York Islanders,no,
+38,Base,Brock Boeser,Vancouver Canucks,no,
+39,Base,Roman Josi,Nashville Predators,no,
+40,Base,Clayton Keller,Arizona Coyotes,no,
+41,Base,Shane Pinto,Ottawa Senators,no,
+42,Base,Miro Heiskanen,Dallas Stars,no,
+43,Base,Ryan Nugent-Hopkins,Edmonton Oilers,no,
+44,Base,Mark Stone,Vegas Golden Knights,no,
+45,Base,Jonathan Marchessault,Vegas Golden Knights,no,
+46,Base,J.T. Miller,Vancouver Canucks,no,
+47,Base,Kyle Connor,Winnipeg Jets,no,
+48,Base,Troy Terry,Anaheim Ducks,no,
+49,Base,Jacob Markstrom,Calgary Flames,no,
+50,Base,Teuvo Teravainen,Carolina Hurricanes,no,
+51,Base,Seth Jarvis,Carolina Hurricanes,no,
+52,Base,Zach Hyman,Edmonton Oilers,no,
+53,Base,Kevin Fiala,Los Angeles Kings,no,
+54,Base,Mats Zuccarello,Minnesota Wild,no,
+55,Base,Brendan Gallagher,Montreal Canadiens,no,
+56,Base,Timo Meier,New Jersey Devils,no,
+57,Base,Brock Nelson,New York Islanders,no,
+58,Base,Josh Norris,Ottawa Senators,no,
+59,Base,Robert Thomas,St. Louis Blues,no,
+60,Base,Jordan Kyrou,St. Louis Blues,no,
+61,Base,Chandler Stephenson,Vegas Golden Knights,no,
+62,Base,Evgeny Kuznetsov,Washington Capitals,no,
+63,Base,Cole Perfetti,Winnipeg Jets,no,
+64,Base,Matt Boldy,Minnesota Wild,no,
+65,Base,Kirby Dach,Montreal Canadiens,no,
+66,Base,Joel Eriksson Ek,Minnesota Wild,no,
+67,Base,Torey Krug,St. Louis Blues,no,
+68,Base,Anton Lundell,Florida Panthers,no,
+69,Base,Sam Reinhart,Florida Panthers,no,
+70,Base,Juuse Saros,Nashville Predators,no,
+71,Base,Bo Horvat,New York Islanders,no,
+72,Base,Jordan Eberle,Seattle Kraken,no,
+73,Base,Roope Hintz,Dallas Stars,no,
+74,Base,Kent Johnson,Columbus Blue Jackets,no,
+75,Base,Matias Maccelli,Arizona Coyotes,no,
+76,Base,David Pastrnak,Boston Bruins,no,
+77,Base,David Perron,Detroit Red Wings,no,
+78,Base,Patrik Laine,Columbus Blue Jackets,no,
+79,Base,Jack Hughes,New Jersey Devils,no,
+80,Base,Alex Tuch,Buffalo Sabres,no,
+81,Base,Mason McTavish,Anaheim Ducks,no,
+82,Base,Bowen Byram,Colorado Avalanche,no,
+83,Base,K'Andre Miller,New York Rangers,no,
+84,Base,Steven Stamkos,Tampa Bay Lightning,no,
+85,Base,Tristan Jarry,Pittsburgh Penguins,no,
+86,Base,David Jiricek,Columbus Blue Jackets,no,
+87,Base,Nathan MacKinnon,Colorado Avalanche,no,
+88,Base,Nazem Kadri,Calgary Flames,no,
+89,Base,Philipp Grubauer,Seattle Kraken,no,
+90,Base,Dylan Larkin,Detroit Red Wings,no,
+91,Base,Mathew Barzal,New York Islanders,no,
+92,Base,Travis Konecny,Philadelphia Flyers,no,
+93,Base,Trevor Zegras,Anaheim Ducks,no,
+94,Base,Nikolaj Ehlers,Winnipeg Jets,no,
+95,Base,Mikey Anderson,Los Angeles Kings,no,
+96,Base,Mitch Marner,Toronto Maple Leafs,no,
+97,Base,Kirill Kaprizov,Minnesota Wild,no,
+98,Base,Elias Pettersson,Vancouver Canucks,no,
+99,Base,Brayden Point,Tampa Bay Lightning,no,
+100,Base,Moritz Seider,Detroit Red Wings,no,
+101,Future Watch,Luke Hughes,New Jersey Devils,yes,On-card autographed rookie card (Future Watch /999)
+102,Future Watch,Ridly Greig,Ottawa Senators,yes,On-card autographed rookie card (Future Watch /999)
+103,Future Watch,Devon Levi,Buffalo Sabres,yes,On-card autographed rookie card (Future Watch /999)
+104,Future Watch,Will Cuylle,New York Rangers,yes,On-card autographed rookie card (Future Watch /999)
+105,Future Watch,Marco Kasper,Detroit Red Wings,yes,On-card autographed rookie card (Future Watch /999)
+106,Future Watch,Adam Fantilli,Columbus Blue Jackets,yes,On-card autographed rookie card (Future Watch /999)
+107,Future Watch,Matthew Knies,Toronto Maple Leafs,yes,On-card autographed rookie card (Future Watch /999)
+108,Future Watch,Matthew Coronato,Calgary Flames,yes,On-card autographed rookie card (Future Watch /999)
+109,Future Watch,Brock Faber,Minnesota Wild,yes,On-card autographed rookie card (Future Watch /999)
+110,Future Watch,Connor Bedard,Chicago Blackhawks,yes,On-card autographed rookie card (Future Watch /999)
+111,Future Watch,Dustin Wolf,Calgary Flames,yes,On-card autographed rookie card (Future Watch /999)
+112,Future Watch,Sean Farrell,Montreal Canadiens,yes,On-card autographed rookie card (Future Watch /999)
+113,Future Watch,Owen Beck,Montreal Canadiens,yes,On-card autographed rookie card (Future Watch /999)
+114,Future Watch,Jakob Pelletier,Calgary Flames,yes,On-card autographed rookie card (Future Watch /999)
+115,Future Watch,Tyson Foerster,Philadelphia Flyers,yes,On-card autographed rookie card (Future Watch /999)
+116,Future Watch,Yaroslav Askarov,Nashville Predators,yes,On-card autographed rookie card (Future Watch /999)
+117,Future Watch,Luke Evangelista,Nashville Predators,yes,On-card autographed rookie card (Future Watch /999)
+118,Future Watch,Hugh McGing,St. Louis Blues,yes,On-card autographed rookie card (Future Watch /999)
+119,Future Watch,Milos Kelemen,Arizona Coyotes,yes,On-card autographed rookie card (Future Watch /999)
+120,Future Watch,Olle Eriksson Ek,Anaheim Ducks,yes,On-card autographed rookie card (Future Watch /999)
+121,Future Watch,Walker Duehr,Calgary Flames,yes,On-card autographed rookie card (Future Watch /999)
+122,Future Watch,Egor Afanasyev,Nashville Predators,yes,On-card autographed rookie card (Future Watch /999)
+123,Future Watch,David Gust,Chicago Blackhawks,yes,On-card autographed rookie card (Future Watch /999)
+124,Future Watch,Lukas Rousek,Buffalo Sabres,yes,On-card autographed rookie card (Future Watch /999)
+125,Future Watch,Matt Murray,Dallas Stars,yes,On-card autographed rookie card (Future Watch /999)
+126,Future Watch,Samuel Bolduc,New York Islanders,yes,On-card autographed rookie card (Future Watch /999)
+127,Future Watch,Tye Kartye,Seattle Kraken,yes,On-card autographed rookie card (Future Watch /999)
+128,Future Watch,Billy Sweezey,Columbus Blue Jackets,yes,Unsigned Future Watch rookie card (Future Watch /999)
+129,Future Watch,Bobby McMann,Toronto Maple Leafs,yes,On-card autographed rookie card (Future Watch /999)
+130,Future Watch,Matthew Kessel,St. Louis Blues,yes,On-card autographed rookie card (Future Watch /999)
+131,Future Watch,Akito Hirose,Vancouver Canucks,yes,On-card autographed rookie card (Future Watch /999)
+132,Future Watch,Vincent Iorio,Washington Capitals,yes,On-card autographed rookie card (Future Watch /999)
+133,Future Watch,Vincent Desharnais,Edmonton Oilers,yes,On-card autographed rookie card (Future Watch /999)
+134,Future Watch,Jaxson Stauber,Chicago Blackhawks,yes,On-card autographed rookie card (Future Watch /999)
+135,Future Watch,Danil Gushchin,San Jose Sharks,yes,On-card autographed rookie card (Future Watch /999)
+136,Future Watch,Nick Swaney,Minnesota Wild,yes,On-card autographed rookie card (Future Watch /999)
+137,Future Watch,Wyatt Kaiser,Chicago Blackhawks,yes,On-card autographed rookie card (Future Watch /999)
+138,Future Watch,Leevi Merilainen,Ottawa Senators,yes,On-card autographed rookie card (Future Watch /999)
+139,Future Watch,Tristen Robins,San Jose Sharks,yes,On-card autographed rookie card (Future Watch /999)
+140,Future Watch,Jonathan Gruden,Pittsburgh Penguins,yes,On-card autographed rookie card (Future Watch /999)
+141,Future Watch,Joona Koppanen,Boston Bruins,yes,On-card autographed rookie card (Future Watch /999)
+142,Future Watch,Luke Philp,Chicago Blackhawks,yes,On-card autographed rookie card (Future Watch /999)
+143,Future Watch,Elliot Desnoyers,Philadelphia Flyers,yes,On-card autographed rookie card (Future Watch /999)
+144,Future Watch,Aidan McDonough,Vancouver Canucks,yes,On-card autographed rookie card (Future Watch /999)
+145,Future Watch,Jiri Patera,Vegas Golden Knights,yes,On-card autographed rookie card (Future Watch /999)
+146,Future Watch,Adam Ginning,Philadelphia Flyers,yes,On-card autographed rookie card (Future Watch /999)
+147,Future Watch,Nikita Nesterenko,Anaheim Ducks,yes,On-card autographed rookie card (Future Watch /999)
+148,Future Watch,Arnaud Durandeau,New York Islanders,yes,On-card autographed rookie card (Future Watch /999)
+149,Future Watch,Jake Livingstone,Nashville Predators,yes,On-card autographed rookie card (Future Watch /999)
+150,Future Watch,Cole Guttman,Chicago Blackhawks,yes,On-card autographed rookie card (Future Watch /999)
+151,Future Watch,Simon Edvinsson,Detroit Red Wings,yes,On-card autographed rookie card (Future Watch /999)
+152,Future Watch,John Beecher,Boston Bruins,yes,On-card autographed rookie card (Future Watch /999)
+153,Future Watch,Kevin Korchinski,Chicago Blackhawks,yes,On-card autographed rookie card (Future Watch /999)
+154,Future Watch,Mackie Samoskevich,Florida Panthers,yes,On-card autographed rookie card (Future Watch /999)
+155,Future Watch,Jet Greaves,Columbus Blue Jackets,yes,On-card autographed rookie card (Future Watch /999)
+156,Future Watch,Connor Zary,Calgary Flames,yes,On-card autographed rookie card (Future Watch /999)
+157,Future Watch,Michael Kesselring,Arizona Coyotes,yes,On-card autographed rookie card (Future Watch /999)
+158,Future Watch,Zach Benson,Buffalo Sabres,yes,On-card autographed rookie card (Future Watch /999)
+159,Future Watch,Matt Savoie,Buffalo Sabres,yes,On-card autographed rookie card (Future Watch /999)
+160,Future Watch,Henry Thrun,San Jose Sharks,yes,On-card autographed rookie card (Future Watch /999)
+161,Future Watch,Uvis Balinskis,Florida Panthers,yes,On-card autographed rookie card (Future Watch /999)
+162,Future Watch,Samuel Knazko,Columbus Blue Jackets,yes,On-card autographed rookie card (Future Watch /999)
+163,Future Watch,Daemon Hunt,Minnesota Wild,yes,Unsigned Future Watch rookie card (Future Watch /999)
+164,Future Watch,Matt Tomkins,Tampa Bay Lightning,yes,Unsigned Future Watch rookie card (Future Watch /999)
+165,Future Watch,Tyler Kleven,Ottawa Senators,yes,On-card autographed rookie card (Future Watch /999)
+166,Future Watch,Marc Del Gaizo,Nashville Predators,yes,Unsigned Future Watch rookie card (Future Watch /999)
+167,Future Watch,Cole McWard,Vancouver Canucks,yes,On-card autographed rookie card (Future Watch /999)
+168,Future Watch,Fraser Minten,Toronto Maple Leafs,yes,On-card autographed rookie card (Future Watch /999)
+169,Future Watch,Mason Lohrei,Boston Bruins,yes,Unsigned Future Watch rookie card (Future Watch /999)
+170,Future Watch,Jackson LaCombe,Anaheim Ducks,yes,On-card autographed rookie card (Future Watch /999)
+171,Future Watch,Raphael Lavoie,Edmonton Oilers,yes,On-card autographed rookie card (Future Watch /999)
+172,Future Watch,Hunter McKown,Columbus Blue Jackets,yes,On-card autographed rookie card (Future Watch /999)
+173,Future Watch,Roby Jarventie,Ottawa Senators,yes,Unsigned Future Watch rookie card (Future Watch /999)
+174,Future Watch,John Ludvig,Pittsburgh Penguins,yes,Unsigned Future Watch rookie card (Future Watch /999)
+175,Future Watch,Drew Helleson,Anaheim Ducks,yes,Unsigned Future Watch rookie card (Future Watch /999)
+176,Future Watch,Leo Carlsson,Anaheim Ducks,yes,On-card autographed rookie card (Future Watch /999)
+177,Future Watch,Matthew Poitras,Boston Bruins,yes,On-card autographed rookie card (Future Watch /999)
+178,Future Watch,Ryan Johnson,Buffalo Sabres,yes,Unsigned Future Watch rookie card (Future Watch /999)
+179,Future Watch,Nikolas Matinpalo,Ottawa Senators,yes,Unsigned Future Watch rookie card (Future Watch /999)
+180,Future Watch,Stanislav Svozil,Columbus Blue Jackets,yes,On-card autographed rookie card (Future Watch /999)
+181,Future Watch,Alex Laferriere,Los Angeles Kings,yes,On-card autographed rookie card (Future Watch /999)
+182,Future Watch,Emil Andrae,Philadelphia Flyers,yes,Unsigned Future Watch rookie card (Future Watch /999)
+183,Future Watch,Pavel Mintyukov,Anaheim Ducks,yes,On-card autographed rookie card (Future Watch /999)
+184,Future Watch,Ryan Shea,Pittsburgh Penguins,yes,Unsigned Future Watch rookie card (Future Watch /999)
+185,Future Watch,Logan Cooley,Arizona Coyotes,yes,On-card autographed rookie card (Future Watch /999)
+186,Future Watch,Ryan Winterton,Seattle Kraken,yes,Unsigned Future Watch rookie card (Future Watch /999)
+187,Future Watch,Tristan Luneau,Anaheim Ducks,yes,On-card autographed rookie card (Future Watch /999)
+188,Future Watch,Ty Emberson,San Jose Sharks,yes,Unsigned Future Watch rookie card (Future Watch /999)
+189,Future Watch,Justin Sourdif,Florida Panthers,yes,On-card autographed rookie card (Future Watch /999)
+190,Future Watch,William Dufour,New York Islanders,yes,On-card autographed rookie card (Future Watch /999)
+191,Future Watch,Simon Nemec,New Jersey Devils,yes,On-card autographed rookie card (Future Watch /999)
+192,Future Watch,Dmitri Voronkov,Columbus Blue Jackets,yes,Unsigned Future Watch rookie card (Future Watch /999)
+193,Future Watch,Isak Rosen,Buffalo Sabres,yes,On-card autographed rookie card (Future Watch /999)
+194,Future Watch,Ryker Evans,Seattle Kraken,yes,On-card autographed rookie card (Future Watch /999)
+195,Future Watch,Jayden Struble,Montreal Canadiens,yes,Unsigned Future Watch rookie card (Future Watch /999)
+196,Future Watch,Ilya Solovyov,Calgary Flames,yes,On-card autographed rookie card (Future Watch /999)
+197,Future Watch,Jiri Kulich,Buffalo Sabres,yes,On-card autographed rookie card (Future Watch /999)
+198,Future Watch,Ivan Miroshnichenko,Washington Capitals,yes,On-card autographed rookie card (Future Watch /999)
+199,Future Watch,Martin Pospisil,Calgary Flames,yes,On-card autographed rookie card (Future Watch /999)
+200,Future Watch,Connor Bedard,Chicago Blackhawks,yes,Exists only in parallel form on the real checklist; no standard /999 print

@@ -1,0 +1,101 @@
+subset,name,print_run,is_autograph,is_relic
+Season Ticket,Retail,,no,no
+Season Ticket,Game Ticket Bronze,,no,no
+Season Ticket,Game Ticket Green,,no,no
+Season Ticket,Game Ticket Red,,no,no
+Season Ticket,Play-In Ticket,,no,no
+Season Ticket,Premium Edition,,no,no
+Season Ticket,Playoff Ticket,249,no,no
+Season Ticket,Game Ticket Pink,199,no,no
+Season Ticket,First Round Ticket,149,no,no
+Season Ticket,Semifinal Ticket,99,no,no
+Season Ticket,Ticket Stub,77 or less,no,no
+Season Ticket,Conference Finals Ticket,75,no,no
+Season Ticket,Game Ticket Blue,49,no,no
+Season Ticket,The Finals Ticket,49,no,no
+Season Ticket,Cracked Ice Ticket,25,no,no
+Season Ticket,Game Ticket Purple,25,no,no
+Season Ticket,Opening Night Ticket FOTL,25,no,no
+Season Ticket,Game 7 Ticket,7,no,no
+Season Ticket,Championship Ticket,1,no,no
+Rookie Ticket Autographs,Premium Edition,,yes,no
+Rookie Ticket Autographs,Premium Edition Green Shimmer,,yes,no
+Rookie Ticket Autographs,Playoff Ticket,99,yes,no
+Rookie Ticket Autographs,The Finals Ticket,49,yes,no
+Rookie Ticket Autographs,Ticket Stub,46 or less,yes,no
+Rookie Ticket Autographs,Cracked Ice Ticket,25,yes,no
+Rookie Ticket Autographs,Premium Edition Blue FOTL,21,yes,no
+Rookie Ticket Autographs,Clear Ticket,10,yes,no
+Rookie Ticket Autographs,Premium Edition Gold,10,yes,no
+Rookie Ticket Autographs,Premium Edition Red FOTL,5,yes,no
+Rookie Ticket Autographs,Championship Ticket,1,yes,no
+Rookie Ticket Autographs,Premium Edition Gold Vinyl,1,yes,no
+Veteran Ticket,Premium Edition,,yes,no
+Veteran Ticket,Premium Edition Green Shimmer,,yes,no
+Veteran Ticket,Ticket Stub,77 or less,yes,no
+Veteran Ticket,Playoff Ticket,75,yes,no
+Veteran Ticket,The Finals Ticket,49,yes,no
+Veteran Ticket,Cracked Ice Ticket,25,yes,no
+Veteran Ticket,Premium Edition Blue FOTL,21,yes,no
+Veteran Ticket,Clear Ticket,10,yes,no
+Veteran Ticket,Premium Edition Gold,10,yes,no
+Veteran Ticket,Premium Edition Red FOTL,5,yes,no
+Veteran Ticket,Championship Ticket,1,yes,no
+Veteran Ticket,Premium Edition Gold Vinyl,1,yes,no
+Rookie Ticket Autographs Retail,Playoff Ticket,99,yes,no
+Veteran Ticket Retail,Playoff Ticket,99,yes,no
+Rookie Ticket Autographs Retail,Ticket Stub,55 or less,yes,no
+Veteran Ticket Retail,Ticket Stub,55 or less,yes,no
+Rookie Ticket Autographs Retail,The Finals Ticket,49,yes,no
+Veteran Ticket Retail,The Finals Ticket,49,yes,no
+Rookie Ticket Autographs Retail,Cracked Ice Ticket,25,yes,no
+Veteran Ticket Retail,Cracked Ice Ticket,25,yes,no
+Rookie Ticket Autographs Retail,Championship Ticket,1,yes,no
+Veteran Ticket Retail,Championship Ticket,1,yes,no
+Contenders Autographs,Red,49,yes,no
+NBA Ink Autographs,Red,49,yes,no
+Contenders Autographs,Bronze,25,yes,no
+NBA Ink Autographs,Bronze,25,yes,no
+Contenders Autographs,Gold,10,yes,no
+NBA Ink Autographs,Gold,10,yes,no
+Contenders Autographs,Platinum,1,yes,no
+NBA Ink Autographs,Platinum,1,yes,no
+Legendary Contenders Autographs,Red,49,yes,no
+Legendary Contenders Autographs,Bronze,25,yes,no
+Legendary Contenders Autographs,Gold,10,yes,no
+Legendary Contenders Autographs,Platinum,1,yes,no
+MVP Contenders Autographs,Red,25,yes,no
+MVP Contenders Autographs,Bronze,15,yes,no
+MVP Contenders Autographs,Gold,10,yes,no
+MVP Contenders Autographs,Platinum,1,yes,no
+Rookie Ticket Swatches,Prime,10,no,yes
+Rookie Ticket Swatches,Tag,1,no,yes
+Rookie Ticket Dual Swatches,Prime,10,no,yes
+Rookie Ticket Dual Swatches,Tag,1,no,yes
+2023 Draft Class Contenders,Cracked Ice,25,no,no
+2023 Draft Class Contenders,Championship Edition,1,no,no
+Crown Jewels,Cracked Ice,25,no,no
+Crown Jewels,Championship Edition,1,no,no
+Historic Draft Class Contenders,Cracked Ice,25,no,no
+Historic Draft Class Contenders,Championship Edition,1,no,no
+Game Night Ticket,Cracked Ice,25,no,no
+Game Night Ticket,Championship Edition,1,no,no
+License to Dominate,Cracked Ice,25,no,no
+License to Dominate,Championship Edition,1,no,no
+Lottery Ticket,Playoff Edition,99,no,no
+Lottery Ticket,Cracked Ice,25,no,no
+Lottery Ticket,Championship Edition,1,no,no
+Rookie of the Year Contenders,Playoff Edition,99,no,no
+Rookie of the Year Contenders,Cracked Ice,25,no,no
+Rookie of the Year Contenders,Championship Edition,1,no,no
+Suite Shots,Playoff Edition,99,no,no
+Suite Shots,Cracked Ice,25,no,no
+Suite Shots,Championship Edition,1,no,no
+Supernatural,Playoff Edition,99,no,no
+Supernatural,Cracked Ice,25,no,no
+Supernatural,Championship Edition,1,no,no
+Superstar Die-Cuts,Playoff Edition,99,no,no
+Superstar Die-Cuts,Cracked Ice,25,no,no
+Superstar Die-Cuts,Championship Edition,1,no,no
+Rookie Stallions,Cracked Ice,25,no,no
+Rookie Stallions,Championship Edition,1,no,no

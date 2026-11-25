@@ -1,0 +1,1536 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+101,Future Watch Acetate,Luke Hughes,New Jersey Devils,yes,no,no,
+102,Future Watch Acetate,Ridly Greig,Ottawa Senators,yes,no,no,
+103,Future Watch Acetate,Devon Levi,Buffalo Sabres,yes,no,no,
+104,Future Watch Acetate,Will Cuylle,New York Rangers,yes,no,no,
+105,Future Watch Acetate,Marco Kasper,Detroit Red Wings,yes,no,no,
+106,Future Watch Acetate,Adam Fantilli,Columbus Blue Jackets,yes,no,no,
+107,Future Watch Acetate,Matthew Knies,Toronto Maple Leafs,yes,no,no,
+108,Future Watch Acetate,Matthew Coronato,Calgary Flames,yes,no,no,
+109,Future Watch Acetate,Brock Faber,Minnesota Wild,yes,no,no,
+110,Future Watch Acetate,Connor Bedard,Chicago Blackhawks,yes,no,no,
+111,Future Watch Acetate,Dustin Wolf,Calgary Flames,yes,no,no,
+112,Future Watch Acetate,Sean Farrell,Montreal Canadiens,yes,no,no,
+113,Future Watch Acetate,Owen Beck,Montreal Canadiens,yes,no,no,
+114,Future Watch Acetate,Jakob Pelletier,Calgary Flames,yes,no,no,
+115,Future Watch Acetate,Tyson Foerster,Philadelphia Flyers,yes,no,no,
+116,Future Watch Acetate,Yaroslav Askarov,Nashville Predators,yes,no,no,
+117,Future Watch Acetate,Luke Evangelista,Nashville Predators,yes,no,no,
+121,Future Watch Acetate,Walker Duehr,Calgary Flames,yes,no,no,
+124,Future Watch Acetate,Lukas Rousek,Buffalo Sabres,yes,no,no,
+125,Future Watch Acetate,Matt Murray,Dallas Stars,yes,no,no,
+126,Future Watch Acetate,Samuel Bolduc,New York Islanders,yes,no,no,
+127,Future Watch Acetate,Tye Kartye,Seattle Kraken,yes,no,no,
+131,Future Watch Acetate,Akito Hirose,Vancouver Canucks,yes,no,no,
+132,Future Watch Acetate,Vincent Iorio,Washington Capitals,yes,no,no,
+133,Future Watch Acetate,Vincent Desharnais,Edmonton Oilers,yes,no,no,
+135,Future Watch Acetate,Danil Gushchin,San Jose Sharks,yes,no,no,
+138,Future Watch Acetate,Leevi Merilainen,Ottawa Senators,yes,no,no,
+145,Future Watch Acetate,Jiri Patera,Vegas Golden Knights,yes,no,no,
+151,Future Watch Acetate,Simon Edvinsson,Detroit Red Wings,yes,no,no,
+152,Future Watch Acetate,John Beecher,Boston Bruins,yes,no,no,
+153,Future Watch Acetate,Kevin Korchinski,Chicago Blackhawks,yes,no,no,
+154,Future Watch Acetate,Mackie Samoskevich,Florida Panthers,yes,no,no,
+156,Future Watch Acetate,Connor Zary,Calgary Flames,yes,no,no,
+157,Future Watch Acetate,Michael Kesselring,Arizona Coyotes,yes,no,no,
+158,Future Watch Acetate,Zach Benson,Buffalo Sabres,yes,no,no,
+159,Future Watch Acetate,Matt Savoie,Buffalo Sabres,yes,no,no,
+168,Future Watch Acetate,Fraser Minten,Toronto Maple Leafs,yes,no,no,
+169,Future Watch Acetate,Mason Lohrei,Boston Bruins,yes,no,no,
+170,Future Watch Acetate,Jackson LaCombe,Anaheim Ducks,yes,no,no,
+171,Future Watch Acetate,Raphael Lavoie,Edmonton Oilers,yes,no,no,
+176,Future Watch Acetate,Leo Carlsson,Anaheim Ducks,yes,no,no,
+177,Future Watch Acetate,Matthew Poitras,Boston Bruins,yes,no,no,
+178,Future Watch Acetate,Ryan Johnson,Buffalo Sabres,yes,no,no,
+180,Future Watch Acetate,Stanislav Svozil,Columbus Blue Jackets,yes,no,no,
+181,Future Watch Acetate,Alex Laferriere,Los Angeles Kings,yes,no,no,
+183,Future Watch Acetate,Pavel Mintyukov,Anaheim Ducks,yes,no,no,
+185,Future Watch Acetate,Logan Cooley,Arizona Coyotes,yes,no,no,
+188,Future Watch Acetate,Ty Emberson,San Jose Sharks,yes,no,no,
+189,Future Watch Acetate,Justin Sourdif,Florida Panthers,yes,no,no,
+190,Future Watch Acetate,William Dufour,New York Islanders,yes,no,no,
+4,Base Limited Auto,Auston Matthews,Toronto Maple Leafs,no,yes,no,
+6,Base Limited Auto,Marc-Andre Fleury,Minnesota Wild,no,yes,no,
+10,Base Limited Auto,Tim Stutzle,Ottawa Senators,no,yes,no,
+11,Base Limited Auto,Brad Marchand,Boston Bruins,no,yes,no,
+12,Base Limited Auto,Andrei Vasilevskiy,Tampa Bay Lightning,no,yes,no,
+14,Base Limited Auto,Matty Beniers,Seattle Kraken,no,yes,no,
+17,Base Limited Auto,Alexis Lafreniere,New York Rangers,no,yes,no,
+19,Base Limited Auto,Jonathan Huberdeau,Calgary Flames,no,yes,no,
+21,Base Limited Auto,Andrei Svechnikov,Carolina Hurricanes,no,yes,no,
+22,Base Limited Auto,Juraj Slafkovsky,Montreal Canadiens,no,yes,no,
+23,Base Limited Auto,Brent Burns,Carolina Hurricanes,no,yes,no,
+24,Base Limited Auto,Mikko Rantanen,Colorado Avalanche,no,yes,no,
+25,Base Limited Auto,Joe Pavelski,Dallas Stars,no,yes,no,
+27,Base Limited Auto,Matthew Tkachuk,Florida Panthers,no,yes,no,
+29,Base Limited Auto,Nico Hischier,New Jersey Devils,no,yes,no,
+30,Base Limited Auto,Tage Thompson,Buffalo Sabres,no,yes,no,
+31,Base Limited Auto,Brady Tkachuk,Ottawa Senators,no,yes,no,
+32,Base Limited Auto,Noah Cates,Philadelphia Flyers,no,yes,no,
+33,Base Limited Auto,Jake Guentzel,Pittsburgh Penguins,no,yes,no,
+35,Base Limited Auto,Jeremy Swayman,Boston Bruins,no,yes,no,
+36,Base Limited Auto,Jake Oettinger,Dallas Stars,no,yes,no,
+37,Base Limited Auto,Ilya Sorokin,New York Islanders,no,yes,no,
+38,Base Limited Auto,Brock Boeser,Vancouver Canucks,no,yes,no,
+41,Base Limited Auto,Shane Pinto,Ottawa Senators,no,yes,no,
+42,Base Limited Auto,Miro Heiskanen,Dallas Stars,no,yes,no,
+44,Base Limited Auto,Mark Stone,Vegas Golden Knights,no,yes,no,
+45,Base Limited Auto,Jonathan Marchessault,Vegas Golden Knights,no,yes,no,
+47,Base Limited Auto,Kyle Connor,Winnipeg Jets,no,yes,no,
+48,Base Limited Auto,Troy Terry,Anaheim Ducks,no,yes,no,
+49,Base Limited Auto,Jacob Markstrom,Calgary Flames,no,yes,no,
+50,Base Limited Auto,Teuvo Teravainen,Carolina Hurricanes,no,yes,no,
+53,Base Limited Auto,Kevin Fiala,Los Angeles Kings,no,yes,no,
+57,Base Limited Auto,Brock Nelson,New York Islanders,no,yes,no,
+59,Base Limited Auto,Robert Thomas,St. Louis Blues,no,yes,no,
+60,Base Limited Auto,Jordan Kyrou,St. Louis Blues,no,yes,no,
+61,Base Limited Auto,Chandler Stephenson,Vegas Golden Knights,no,yes,no,
+63,Base Limited Auto,Cole Perfetti,Winnipeg Jets,no,yes,no,
+64,Base Limited Auto,Matt Boldy,Minnesota Wild,no,yes,no,
+66,Base Limited Auto,Joel Eriksson Ek,Minnesota Wild,no,yes,no,
+67,Base Limited Auto,Torey Krug,St. Louis Blues,no,yes,no,
+68,Base Limited Auto,Anton Lundell,Florida Panthers,no,yes,no,
+69,Base Limited Auto,Sam Reinhart,Florida Panthers,no,yes,no,
+70,Base Limited Auto,Juuse Saros,Nashville Predators,no,yes,no,
+72,Base Limited Auto,Jordan Eberle,Seattle Kraken,no,yes,no,
+73,Base Limited Auto,Roope Hintz,Dallas Stars,no,yes,no,
+74,Base Limited Auto,Kent Johnson,Columbus Blue Jackets,no,yes,no,
+77,Base Limited Auto,David Perron,Detroit Red Wings,no,yes,no,
+80,Base Limited Auto,Alex Tuch,Buffalo Sabres,no,yes,no,
+83,Base Limited Auto,K'Andre Miller,New York Rangers,no,yes,no,
+85,Base Limited Auto,Tristan Jarry,Pittsburgh Penguins,no,yes,no,
+89,Base Limited Auto,Philipp Grubauer,Seattle Kraken,no,yes,no,
+92,Base Limited Auto,Travis Konecny,Philadelphia Flyers,no,yes,no,
+95,Base Limited Auto,Mikey Anderson,Los Angeles Kings,no,yes,no,
+97,Base Limited Auto,Kirill Kaprizov,Minnesota Wild,no,yes,no,
+98,Base Limited Auto,Elias Pettersson,Vancouver Canucks,no,yes,no,
+6,Base Mystery Black Auto,Marc-Andre Fleury,Minnesota Wild,no,yes,no,
+10,Base Mystery Black Auto,Tim Stutzle,Ottawa Senators,no,yes,no,
+11,Base Mystery Black Auto,Brad Marchand,Boston Bruins,no,yes,no,
+12,Base Mystery Black Auto,Andrei Vasilevskiy,Tampa Bay Lightning,no,yes,no,
+14,Base Mystery Black Auto,Matty Beniers,Seattle Kraken,no,yes,no,
+17,Base Mystery Black Auto,Alexis Lafreniere,New York Rangers,no,yes,no,
+19,Base Mystery Black Auto,Jonathan Huberdeau,Calgary Flames,no,yes,no,
+21,Base Mystery Black Auto,Andrei Svechnikov,Carolina Hurricanes,no,yes,no,
+22,Base Mystery Black Auto,Juraj Slafkovsky,Montreal Canadiens,no,yes,no,
+23,Base Mystery Black Auto,Brent Burns,Carolina Hurricanes,no,yes,no,
+24,Base Mystery Black Auto,Mikko Rantanen,Colorado Avalanche,no,yes,no,
+25,Base Mystery Black Auto,Joe Pavelski,Dallas Stars,no,yes,no,
+27,Base Mystery Black Auto,Matthew Tkachuk,Florida Panthers,no,yes,no,
+29,Base Mystery Black Auto,Nico Hischier,New Jersey Devils,no,yes,no,
+30,Base Mystery Black Auto,Tage Thompson,Buffalo Sabres,no,yes,no,
+31,Base Mystery Black Auto,Brady Tkachuk,Ottawa Senators,no,yes,no,
+35,Base Mystery Black Auto,Jeremy Swayman,Boston Bruins,no,yes,no,
+36,Base Mystery Black Auto,Jake Oettinger,Dallas Stars,no,yes,no,
+37,Base Mystery Black Auto,Ilya Sorokin,New York Islanders,no,yes,no,
+38,Base Mystery Black Auto,Brock Boeser,Vancouver Canucks,no,yes,no,
+41,Base Mystery Black Auto,Shane Pinto,Ottawa Senators,no,yes,no,
+42,Base Mystery Black Auto,Miro Heiskanen,Dallas Stars,no,yes,no,
+44,Base Mystery Black Auto,Mark Stone,Vegas Golden Knights,no,yes,no,
+45,Base Mystery Black Auto,Jonathan Marchessault,Vegas Golden Knights,no,yes,no,
+47,Base Mystery Black Auto,Kyle Connor,Winnipeg Jets,no,yes,no,
+48,Base Mystery Black Auto,Troy Terry,Anaheim Ducks,no,yes,no,
+49,Base Mystery Black Auto,Jacob Markstrom,Calgary Flames,no,yes,no,
+50,Base Mystery Black Auto,Teuvo Teravainen,Carolina Hurricanes,no,yes,no,
+53,Base Mystery Black Auto,Kevin Fiala,Los Angeles Kings,no,yes,no,
+57,Base Mystery Black Auto,Brock Nelson,New York Islanders,no,yes,no,
+59,Base Mystery Black Auto,Robert Thomas,St. Louis Blues,no,yes,no,
+60,Base Mystery Black Auto,Jordan Kyrou,St. Louis Blues,no,yes,no,
+61,Base Mystery Black Auto,Chandler Stephenson,Vegas Golden Knights,no,yes,no,
+64,Base Mystery Black Auto,Matt Boldy,Minnesota Wild,no,yes,no,
+66,Base Mystery Black Auto,Joel Eriksson Ek,Minnesota Wild,no,yes,no,
+67,Base Mystery Black Auto,Torey Krug,St. Louis Blues,no,yes,no,
+69,Base Mystery Black Auto,Sam Reinhart,Florida Panthers,no,yes,no,
+70,Base Mystery Black Auto,Juuse Saros,Nashville Predators,no,yes,no,
+72,Base Mystery Black Auto,Jordan Eberle,Seattle Kraken,no,yes,no,
+73,Base Mystery Black Auto,Roope Hintz,Dallas Stars,no,yes,no,
+74,Base Mystery Black Auto,Kent Johnson,Columbus Blue Jackets,no,yes,no,
+77,Base Mystery Black Auto,David Perron,Detroit Red Wings,no,yes,no,
+80,Base Mystery Black Auto,Alex Tuch,Buffalo Sabres,no,yes,no,
+83,Base Mystery Black Auto,K'Andre Miller,New York Rangers,no,yes,no,
+89,Base Mystery Black Auto,Philipp Grubauer,Seattle Kraken,no,yes,no,
+92,Base Mystery Black Auto,Travis Konecny,Philadelphia Flyers,no,yes,no,
+95,Base Mystery Black Auto,Mikey Anderson,Los Angeles Kings,no,yes,no,
+97,Base Mystery Black Auto,Kirill Kaprizov,Minnesota Wild,no,yes,no,
+98,Base Mystery Black Auto,Elias Pettersson,Vancouver Canucks,no,yes,no,
+1,Base Limited Auto Patch,Connor McDavid,Edmonton Oilers,no,yes,yes,Numbered /10
+4,Base Limited Auto Patch,Auston Matthews,Toronto Maple Leafs,no,yes,yes,Numbered /10
+6,Base Limited Auto Patch,Marc-Andre Fleury,Minnesota Wild,no,yes,yes,Numbered /25
+7,Base Limited Auto Patch,Cale Makar,Colorado Avalanche,no,yes,yes,Numbered /25
+10,Base Limited Auto Patch,Tim Stutzle,Ottawa Senators,no,yes,yes,Numbered /25
+11,Base Limited Auto Patch,Brad Marchand,Boston Bruins,no,yes,yes,Numbered /25
+12,Base Limited Auto Patch,Andrei Vasilevskiy,Tampa Bay Lightning,no,yes,yes,Numbered /25
+14,Base Limited Auto Patch,Matty Beniers,Seattle Kraken,no,yes,yes,Numbered /25
+17,Base Limited Auto Patch,Alexis Lafreniere,New York Rangers,no,yes,yes,Numbered /50
+19,Base Limited Auto Patch,Jonathan Huberdeau,Calgary Flames,no,yes,yes,Numbered /50
+21,Base Limited Auto Patch,Andrei Svechnikov,Carolina Hurricanes,no,yes,yes,Numbered /50
+22,Base Limited Auto Patch,Juraj Slafkovsky,Montreal Canadiens,no,yes,yes,Numbered /50
+23,Base Limited Auto Patch,Brent Burns,Carolina Hurricanes,no,yes,yes,Numbered /50
+24,Base Limited Auto Patch,Mikko Rantanen,Colorado Avalanche,no,yes,yes,Numbered /50
+25,Base Limited Auto Patch,Joe Pavelski,Dallas Stars,no,yes,yes,Numbered /50
+27,Base Limited Auto Patch,Matthew Tkachuk,Florida Panthers,no,yes,yes,Numbered /50
+28,Base Limited Auto Patch,Nick Suzuki,Montreal Canadiens,no,yes,yes,Numbered /50
+29,Base Limited Auto Patch,Nico Hischier,New Jersey Devils,no,yes,yes,Numbered /50
+31,Base Limited Auto Patch,Brady Tkachuk,Ottawa Senators,no,yes,yes,Numbered /50
+32,Base Limited Auto Patch,Noah Cates,Philadelphia Flyers,no,yes,yes,Numbered /50
+33,Base Limited Auto Patch,Jake Guentzel,Pittsburgh Penguins,no,yes,yes,Numbered /50
+35,Base Limited Auto Patch,Jeremy Swayman,Boston Bruins,no,yes,yes,Numbered /50
+36,Base Limited Auto Patch,Jake Oettinger,Dallas Stars,no,yes,yes,Numbered /50
+37,Base Limited Auto Patch,Ilya Sorokin,New York Islanders,no,yes,yes,Numbered /50
+38,Base Limited Auto Patch,Brock Boeser,Vancouver Canucks,no,yes,yes,Numbered /50
+41,Base Limited Auto Patch,Shane Pinto,Ottawa Senators,no,yes,yes,Numbered /50
+42,Base Limited Auto Patch,Miro Heiskanen,Dallas Stars,no,yes,yes,Numbered /50
+44,Base Limited Auto Patch,Mark Stone,Vegas Golden Knights,no,yes,yes,Numbered /50
+45,Base Limited Auto Patch,Jonathan Marchessault,Vegas Golden Knights,no,yes,yes,Numbered /50
+47,Base Limited Auto Patch,Kyle Connor,Winnipeg Jets,no,yes,yes,Numbered /100
+48,Base Limited Auto Patch,Troy Terry,Anaheim Ducks,no,yes,yes,Numbered /100
+49,Base Limited Auto Patch,Jacob Markstrom,Calgary Flames,no,yes,yes,Numbered /100
+50,Base Limited Auto Patch,Teuvo Teravainen,Carolina Hurricanes,no,yes,yes,Numbered /100
+53,Base Limited Auto Patch,Kevin Fiala,Los Angeles Kings,no,yes,yes,Numbered /100
+56,Base Limited Auto Patch,Timo Meier,New Jersey Devils,no,yes,yes,Numbered /100
+57,Base Limited Auto Patch,Brock Nelson,New York Islanders,no,yes,yes,Numbered /100
+59,Base Limited Auto Patch,Robert Thomas,St. Louis Blues,no,yes,yes,Numbered /100
+60,Base Limited Auto Patch,Jordan Kyrou,St. Louis Blues,no,yes,yes,Numbered /100
+61,Base Limited Auto Patch,Chandler Stephenson,Vegas Golden Knights,no,yes,yes,Numbered /100
+63,Base Limited Auto Patch,Cole Perfetti,Winnipeg Jets,no,yes,yes,Numbered /100
+67,Base Limited Auto Patch,Torey Krug,St. Louis Blues,no,yes,yes,Numbered /100
+68,Base Limited Auto Patch,Anton Lundell,Florida Panthers,no,yes,yes,Numbered /100
+69,Base Limited Auto Patch,Sam Reinhart,Florida Panthers,no,yes,yes,Numbered /100
+70,Base Limited Auto Patch,Juuse Saros,Nashville Predators,no,yes,yes,Numbered /100
+72,Base Limited Auto Patch,Jordan Eberle,Seattle Kraken,no,yes,yes,Numbered /100
+73,Base Limited Auto Patch,Roope Hintz,Dallas Stars,no,yes,yes,Numbered /100
+74,Base Limited Auto Patch,Kent Johnson,Columbus Blue Jackets,no,yes,yes,Numbered /100
+101,Future Watch Limited Auto Patch,Luke Hughes,New Jersey Devils,yes,yes,yes,Numbered /100
+102,Future Watch Limited Auto Patch,Ridly Greig,Ottawa Senators,yes,yes,yes,Numbered /100
+103,Future Watch Limited Auto Patch,Devon Levi,Buffalo Sabres,yes,yes,yes,Numbered /100
+104,Future Watch Limited Auto Patch,Will Cuylle,New York Rangers,yes,yes,yes,Numbered /100
+105,Future Watch Limited Auto Patch,Marco Kasper,Detroit Red Wings,yes,yes,yes,Numbered /100
+106,Future Watch Limited Auto Patch,Adam Fantilli,Columbus Blue Jackets,yes,yes,yes,Numbered /100
+107,Future Watch Limited Auto Patch,Matthew Knies,Toronto Maple Leafs,yes,yes,yes,Numbered /100
+108,Future Watch Limited Auto Patch,Matthew Coronato,Calgary Flames,yes,yes,yes,Numbered /100
+109,Future Watch Limited Auto Patch,Brock Faber,Minnesota Wild,yes,yes,yes,Numbered /100
+110,Future Watch Limited Auto Patch,Connor Bedard,Chicago Blackhawks,yes,yes,yes,Numbered /100
+111,Future Watch Limited Auto Patch,Dustin Wolf,Calgary Flames,yes,yes,yes,Numbered /100
+112,Future Watch Limited Auto Patch,Sean Farrell,Montreal Canadiens,yes,yes,yes,Numbered /100
+114,Future Watch Limited Auto Patch,Jakob Pelletier,Calgary Flames,yes,yes,yes,Numbered /100
+115,Future Watch Limited Auto Patch,Tyson Foerster,Philadelphia Flyers,yes,yes,yes,Numbered /100
+116,Future Watch Limited Auto Patch,Yaroslav Askarov,Nashville Predators,yes,yes,yes,Numbered /100
+117,Future Watch Limited Auto Patch,Luke Evangelista,Nashville Predators,yes,yes,yes,Numbered /100
+118,Future Watch Limited Auto Patch,Hugh McGing,St. Louis Blues,yes,yes,yes,Numbered /100
+119,Future Watch Limited Auto Patch,Milos Kelemen,Arizona Coyotes,yes,yes,yes,Numbered /100
+120,Future Watch Limited Auto Patch,Olle Eriksson Ek,Anaheim Ducks,yes,yes,yes,Numbered /100
+121,Future Watch Limited Auto Patch,Walker Duehr,Calgary Flames,yes,yes,yes,Numbered /100
+122,Future Watch Limited Auto Patch,Egor Afanasyev,Nashville Predators,yes,yes,yes,Numbered /100
+125,Future Watch Limited Auto Patch,Matt Murray,Dallas Stars,yes,yes,yes,Numbered /100
+126,Future Watch Limited Auto Patch,Samuel Bolduc,New York Islanders,yes,yes,yes,Numbered /100
+127,Future Watch Limited Auto Patch,Tye Kartye,Seattle Kraken,yes,yes,yes,Numbered /100
+128,Future Watch Limited Auto Patch,Billy Sweezey,Columbus Blue Jackets,yes,yes,yes,Numbered /100
+129,Future Watch Limited Auto Patch,Bobby McMann,Toronto Maple Leafs,yes,yes,yes,Numbered /100
+130,Future Watch Limited Auto Patch,Matthew Kessel,St. Louis Blues,yes,yes,yes,Numbered /100
+131,Future Watch Limited Auto Patch,Akito Hirose,Vancouver Canucks,yes,yes,yes,Numbered /100
+132,Future Watch Limited Auto Patch,Vincent Iorio,Washington Capitals,yes,yes,yes,Numbered /100
+133,Future Watch Limited Auto Patch,Vincent Desharnais,Edmonton Oilers,yes,yes,yes,Numbered /100
+134,Future Watch Limited Auto Patch,Jaxson Stauber,Chicago Blackhawks,yes,yes,yes,Numbered /100
+136,Future Watch Limited Auto Patch,Nick Swaney,Minnesota Wild,yes,yes,yes,Numbered /100
+137,Future Watch Limited Auto Patch,Wyatt Kaiser,Chicago Blackhawks,yes,yes,yes,Numbered /100
+138,Future Watch Limited Auto Patch,Leevi Merilainen,Ottawa Senators,yes,yes,yes,Numbered /100
+139,Future Watch Limited Auto Patch,Tristen Robins,San Jose Sharks,yes,yes,yes,Numbered /100
+140,Future Watch Limited Auto Patch,Jonathan Gruden,Pittsburgh Penguins,yes,yes,yes,Numbered /100
+141,Future Watch Limited Auto Patch,Joona Koppanen,Boston Bruins,yes,yes,yes,Numbered /100
+143,Future Watch Limited Auto Patch,Elliot Desnoyers,Philadelphia Flyers,yes,yes,yes,Numbered /100
+144,Future Watch Limited Auto Patch,Aidan McDonough,Vancouver Canucks,yes,yes,yes,Numbered /100
+145,Future Watch Limited Auto Patch,Jiri Patera,Vegas Golden Knights,yes,yes,yes,Numbered /100
+146,Future Watch Limited Auto Patch,Adam Ginning,Philadelphia Flyers,yes,yes,yes,Numbered /100
+147,Future Watch Limited Auto Patch,Nikita Nesterenko,Anaheim Ducks,yes,yes,yes,Numbered /100
+148,Future Watch Limited Auto Patch,Arnaud Durandeau,New York Islanders,yes,yes,yes,Numbered /100
+149,Future Watch Limited Auto Patch,Jake Livingstone,Nashville Predators,yes,yes,yes,Numbered /100
+150,Future Watch Limited Auto Patch,Cole Guttman,Chicago Blackhawks,yes,yes,yes,Numbered /100
+151,Future Watch Limited Auto Patch,Simon Edvinsson,Detroit Red Wings,yes,yes,yes,Numbered /100
+152,Future Watch Limited Auto Patch,John Beecher,Boston Bruins,yes,yes,yes,Numbered /100
+153,Future Watch Limited Auto Patch,Kevin Korchinski,Chicago Blackhawks,yes,yes,yes,Numbered /100
+154,Future Watch Limited Auto Patch,Mackie Samoskevich,Florida Panthers,yes,yes,yes,Numbered /100
+155,Future Watch Limited Auto Patch,Jet Greaves,Columbus Blue Jackets,yes,yes,yes,Numbered /100
+156,Future Watch Limited Auto Patch,Connor Zary,Calgary Flames,yes,yes,yes,Numbered /100
+157,Future Watch Limited Auto Patch,Michael Kesselring,Arizona Coyotes,yes,yes,yes,Numbered /100
+158,Future Watch Limited Auto Patch,Zach Benson,Buffalo Sabres,yes,yes,yes,Numbered /100
+159,Future Watch Limited Auto Patch,Matt Savoie,Buffalo Sabres,yes,yes,yes,Numbered /100
+160,Future Watch Limited Auto Patch,Henry Thrun,San Jose Sharks,yes,yes,yes,Numbered /100
+162,Future Watch Limited Auto Patch,Samuel Knazko,Columbus Blue Jackets,yes,yes,yes,Numbered /100
+165,Future Watch Limited Auto Patch,Tyler Kleven,Ottawa Senators,yes,yes,yes,Numbered /100
+167,Future Watch Limited Auto Patch,Cole McWard,Vancouver Canucks,yes,yes,yes,Numbered /100
+168,Future Watch Limited Auto Patch,Fraser Minten,Toronto Maple Leafs,yes,yes,yes,Numbered /100
+171,Future Watch Limited Auto Patch,Raphael Lavoie,Edmonton Oilers,yes,yes,yes,Numbered /100
+176,Future Watch Limited Auto Patch,Leo Carlsson,Anaheim Ducks,yes,yes,yes,Numbered /100
+177,Future Watch Limited Auto Patch,Matthew Poitras,Boston Bruins,yes,yes,yes,Numbered /100
+180,Future Watch Limited Auto Patch,Stanislav Svozil,Columbus Blue Jackets,yes,yes,yes,Numbered /100
+181,Future Watch Limited Auto Patch,Alex Laferriere,Los Angeles Kings,yes,yes,yes,Numbered /100
+183,Future Watch Limited Auto Patch,Pavel Mintyukov,Anaheim Ducks,yes,yes,yes,Numbered /100
+185,Future Watch Limited Auto Patch,Logan Cooley,Arizona Coyotes,yes,yes,yes,Numbered /100
+190,Future Watch Limited Auto Patch,William Dufour,New York Islanders,yes,yes,yes,Numbered /100
+101,Future Watch Mystery Black,Luke Hughes,New Jersey Devils,yes,yes,no,On-card autograph
+102,Future Watch Mystery Black,Ridly Greig,Ottawa Senators,yes,yes,no,On-card autograph
+103,Future Watch Mystery Black,Devon Levi,Buffalo Sabres,yes,yes,no,On-card autograph
+104,Future Watch Mystery Black,Will Cuylle,New York Rangers,yes,yes,no,On-card autograph
+105,Future Watch Mystery Black,Marco Kasper,Detroit Red Wings,yes,yes,no,On-card autograph
+106,Future Watch Mystery Black,Adam Fantilli,Columbus Blue Jackets,yes,yes,no,On-card autograph
+107,Future Watch Mystery Black,Matthew Knies,Toronto Maple Leafs,yes,yes,no,On-card autograph
+108,Future Watch Mystery Black,Matthew Coronato,Calgary Flames,yes,yes,no,On-card autograph
+110,Future Watch Mystery Black,Connor Bedard,Chicago Blackhawks,yes,yes,no,On-card autograph
+111,Future Watch Mystery Black,Dustin Wolf,Calgary Flames,yes,yes,no,On-card autograph
+112,Future Watch Mystery Black,Sean Farrell,Montreal Canadiens,yes,yes,no,On-card autograph
+113,Future Watch Mystery Black,Owen Beck,Montreal Canadiens,yes,yes,no,On-card autograph
+114,Future Watch Mystery Black,Jakob Pelletier,Calgary Flames,yes,yes,no,On-card autograph
+115,Future Watch Mystery Black,Tyson Foerster,Philadelphia Flyers,yes,yes,no,On-card autograph
+116,Future Watch Mystery Black,Yaroslav Askarov,Nashville Predators,yes,yes,no,On-card autograph
+117,Future Watch Mystery Black,Luke Evangelista,Nashville Predators,yes,yes,no,On-card autograph
+118,Future Watch Mystery Black,Hugh McGing,St. Louis Blues,yes,yes,no,On-card autograph
+119,Future Watch Mystery Black,Milos Kelemen,Arizona Coyotes,yes,yes,no,On-card autograph
+120,Future Watch Mystery Black,Olle Eriksson Ek,Anaheim Ducks,yes,yes,no,On-card autograph
+121,Future Watch Mystery Black,Walker Duehr,Calgary Flames,yes,yes,no,On-card autograph
+122,Future Watch Mystery Black,Egor Afanasyev,Nashville Predators,yes,yes,no,On-card autograph
+123,Future Watch Mystery Black,David Gust,Chicago Blackhawks,yes,yes,no,On-card autograph
+125,Future Watch Mystery Black,Matt Murray,Dallas Stars,yes,yes,no,On-card autograph
+126,Future Watch Mystery Black,Samuel Bolduc,New York Islanders,yes,yes,no,On-card autograph
+127,Future Watch Mystery Black,Tye Kartye,Seattle Kraken,yes,yes,no,On-card autograph
+128,Future Watch Mystery Black,Billy Sweezey,Columbus Blue Jackets,yes,no,no,
+129,Future Watch Mystery Black,Bobby McMann,Toronto Maple Leafs,yes,yes,no,On-card autograph
+130,Future Watch Mystery Black,Matthew Kessel,St. Louis Blues,yes,yes,no,On-card autograph
+131,Future Watch Mystery Black,Akito Hirose,Vancouver Canucks,yes,yes,no,On-card autograph
+132,Future Watch Mystery Black,Vincent Iorio,Washington Capitals,yes,yes,no,On-card autograph
+133,Future Watch Mystery Black,Vincent Desharnais,Edmonton Oilers,yes,yes,no,On-card autograph
+134,Future Watch Mystery Black,Jaxson Stauber,Chicago Blackhawks,yes,yes,no,On-card autograph
+136,Future Watch Mystery Black,Nick Swaney,Minnesota Wild,yes,yes,no,On-card autograph
+137,Future Watch Mystery Black,Wyatt Kaiser,Chicago Blackhawks,yes,yes,no,On-card autograph
+138,Future Watch Mystery Black,Leevi Merilainen,Ottawa Senators,yes,yes,no,On-card autograph
+139,Future Watch Mystery Black,Tristen Robins,San Jose Sharks,yes,yes,no,On-card autograph
+140,Future Watch Mystery Black,Jonathan Gruden,Pittsburgh Penguins,yes,yes,no,On-card autograph
+141,Future Watch Mystery Black,Joona Koppanen,Boston Bruins,yes,yes,no,On-card autograph
+142,Future Watch Mystery Black,Luke Philp,Chicago Blackhawks,yes,yes,no,On-card autograph
+143,Future Watch Mystery Black,Elliot Desnoyers,Philadelphia Flyers,yes,yes,no,On-card autograph
+144,Future Watch Mystery Black,Aidan McDonough,Vancouver Canucks,yes,yes,no,On-card autograph
+145,Future Watch Mystery Black,Jiri Patera,Vegas Golden Knights,yes,yes,no,On-card autograph
+146,Future Watch Mystery Black,Adam Ginning,Philadelphia Flyers,yes,yes,no,On-card autograph
+147,Future Watch Mystery Black,Nikita Nesterenko,Anaheim Ducks,yes,yes,no,On-card autograph
+148,Future Watch Mystery Black,Arnaud Durandeau,New York Islanders,yes,yes,no,On-card autograph
+149,Future Watch Mystery Black,Jake Livingstone,Nashville Predators,yes,yes,no,On-card autograph
+150,Future Watch Mystery Black,Cole Guttman,Chicago Blackhawks,yes,yes,no,On-card autograph
+151,Future Watch Mystery Black,Simon Edvinsson,Detroit Red Wings,yes,yes,no,On-card autograph
+152,Future Watch Mystery Black,John Beecher,Boston Bruins,yes,yes,no,On-card autograph
+153,Future Watch Mystery Black,Kevin Korchinski,Chicago Blackhawks,yes,yes,no,On-card autograph
+154,Future Watch Mystery Black,Mackie Samoskevich,Florida Panthers,yes,yes,no,On-card autograph
+155,Future Watch Mystery Black,Jet Greaves,Columbus Blue Jackets,yes,yes,no,On-card autograph
+156,Future Watch Mystery Black,Connor Zary,Calgary Flames,yes,yes,no,On-card autograph
+157,Future Watch Mystery Black,Michael Kesselring,Arizona Coyotes,yes,yes,no,On-card autograph
+158,Future Watch Mystery Black,Zach Benson,Buffalo Sabres,yes,yes,no,On-card autograph
+159,Future Watch Mystery Black,Matt Savoie,Buffalo Sabres,yes,yes,no,On-card autograph
+160,Future Watch Mystery Black,Henry Thrun,San Jose Sharks,yes,yes,no,On-card autograph
+162,Future Watch Mystery Black,Samuel Knazko,Columbus Blue Jackets,yes,yes,no,On-card autograph
+163,Future Watch Mystery Black,Daemon Hunt,Minnesota Wild,yes,no,no,
+164,Future Watch Mystery Black,Matt Tomkins,Tampa Bay Lightning,yes,no,no,
+165,Future Watch Mystery Black,Tyler Kleven,Ottawa Senators,yes,yes,no,On-card autograph
+166,Future Watch Mystery Black,Marc Del Gaizo,Nashville Predators,yes,no,no,
+167,Future Watch Mystery Black,Cole McWard,Vancouver Canucks,yes,yes,no,On-card autograph
+168,Future Watch Mystery Black,Fraser Minten,Toronto Maple Leafs,yes,yes,no,On-card autograph
+169,Future Watch Mystery Black,Mason Lohrei,Boston Bruins,yes,no,no,
+170,Future Watch Mystery Black,Jackson LaCombe,Anaheim Ducks,yes,yes,no,On-card autograph
+171,Future Watch Mystery Black,Raphael Lavoie,Edmonton Oilers,yes,yes,no,On-card autograph
+173,Future Watch Mystery Black,Roby Jarventie,Ottawa Senators,yes,no,no,
+174,Future Watch Mystery Black,John Ludvig,Pittsburgh Penguins,yes,no,no,
+175,Future Watch Mystery Black,Drew Helleson,Anaheim Ducks,yes,no,no,
+176,Future Watch Mystery Black,Leo Carlsson,Anaheim Ducks,yes,yes,no,On-card autograph
+177,Future Watch Mystery Black,Matthew Poitras,Boston Bruins,yes,yes,no,On-card autograph
+178,Future Watch Mystery Black,Ryan Johnson,Buffalo Sabres,yes,no,no,
+179,Future Watch Mystery Black,Nikolas Matinpalo,Ottawa Senators,yes,no,no,
+180,Future Watch Mystery Black,Stanislav Svozil,Columbus Blue Jackets,yes,yes,no,On-card autograph
+181,Future Watch Mystery Black,Alex Laferriere,Los Angeles Kings,yes,yes,no,On-card autograph
+182,Future Watch Mystery Black,Emil Andrae,Philadelphia Flyers,yes,no,no,
+183,Future Watch Mystery Black,Pavel Mintyukov,Anaheim Ducks,yes,yes,no,On-card autograph
+184,Future Watch Mystery Black,Ryan Shea,Pittsburgh Penguins,yes,no,no,
+185,Future Watch Mystery Black,Logan Cooley,Arizona Coyotes,yes,yes,no,On-card autograph
+186,Future Watch Mystery Black,Ryan Winterton,Seattle Kraken,yes,no,no,
+187,Future Watch Mystery Black,Tristan Luneau,Anaheim Ducks,yes,yes,no,On-card autograph
+188,Future Watch Mystery Black,Ty Emberson,San Jose Sharks,yes,no,no,
+190,Future Watch Mystery Black,William Dufour,New York Islanders,yes,yes,no,On-card autograph
+102,Future Watch Limited Auto Patch Mystery Black,Ridly Greig,Ottawa Senators,yes,yes,yes,Numbered /1
+103,Future Watch Limited Auto Patch Mystery Black,Devon Levi,Buffalo Sabres,yes,yes,yes,Numbered /1
+104,Future Watch Limited Auto Patch Mystery Black,Will Cuylle,New York Rangers,yes,yes,yes,Numbered /1
+106,Future Watch Limited Auto Patch Mystery Black,Adam Fantilli,Columbus Blue Jackets,yes,yes,yes,Numbered /1
+107,Future Watch Limited Auto Patch Mystery Black,Matthew Knies,Toronto Maple Leafs,yes,yes,yes,Numbered /1
+108,Future Watch Limited Auto Patch Mystery Black,Matthew Coronato,Calgary Flames,yes,yes,yes,Numbered /1
+110,Future Watch Limited Auto Patch Mystery Black,Connor Bedard,Chicago Blackhawks,yes,yes,yes,Numbered /1
+111,Future Watch Limited Auto Patch Mystery Black,Dustin Wolf,Calgary Flames,yes,yes,yes,Numbered /1
+112,Future Watch Limited Auto Patch Mystery Black,Sean Farrell,Montreal Canadiens,yes,yes,yes,Numbered /1
+114,Future Watch Limited Auto Patch Mystery Black,Jakob Pelletier,Calgary Flames,yes,yes,yes,Numbered /1
+115,Future Watch Limited Auto Patch Mystery Black,Tyson Foerster,Philadelphia Flyers,yes,yes,yes,Numbered /1
+116,Future Watch Limited Auto Patch Mystery Black,Yaroslav Askarov,Nashville Predators,yes,yes,yes,Numbered /1
+117,Future Watch Limited Auto Patch Mystery Black,Luke Evangelista,Nashville Predators,yes,yes,yes,Numbered /1
+119,Future Watch Limited Auto Patch Mystery Black,Milos Kelemen,Arizona Coyotes,yes,yes,yes,Numbered /1
+120,Future Watch Limited Auto Patch Mystery Black,Olle Eriksson Ek,Anaheim Ducks,yes,yes,yes,Numbered /1
+121,Future Watch Limited Auto Patch Mystery Black,Walker Duehr,Calgary Flames,yes,yes,yes,Numbered /1
+122,Future Watch Limited Auto Patch Mystery Black,Egor Afanasyev,Nashville Predators,yes,yes,yes,Numbered /1
+123,Future Watch Limited Auto Patch Mystery Black,David Gust,Chicago Blackhawks,yes,yes,yes,Numbered /1
+125,Future Watch Limited Auto Patch Mystery Black,Matt Murray,Dallas Stars,yes,yes,yes,Numbered /1
+126,Future Watch Limited Auto Patch Mystery Black,Samuel Bolduc,New York Islanders,yes,yes,yes,Numbered /1
+127,Future Watch Limited Auto Patch Mystery Black,Tye Kartye,Seattle Kraken,yes,yes,yes,Numbered /1
+128,Future Watch Limited Auto Patch Mystery Black,Billy Sweezey,Columbus Blue Jackets,yes,yes,yes,Numbered /1
+129,Future Watch Limited Auto Patch Mystery Black,Bobby McMann,Toronto Maple Leafs,yes,yes,yes,Numbered /1
+130,Future Watch Limited Auto Patch Mystery Black,Matthew Kessel,St. Louis Blues,yes,yes,yes,Numbered /1
+131,Future Watch Limited Auto Patch Mystery Black,Akito Hirose,Vancouver Canucks,yes,yes,yes,Numbered /1
+132,Future Watch Limited Auto Patch Mystery Black,Vincent Iorio,Washington Capitals,yes,yes,yes,Numbered /1
+133,Future Watch Limited Auto Patch Mystery Black,Vincent Desharnais,Edmonton Oilers,yes,yes,yes,Numbered /1
+136,Future Watch Limited Auto Patch Mystery Black,Nick Swaney,Minnesota Wild,yes,yes,yes,Numbered /1
+137,Future Watch Limited Auto Patch Mystery Black,Wyatt Kaiser,Chicago Blackhawks,yes,yes,yes,Numbered /1
+138,Future Watch Limited Auto Patch Mystery Black,Leevi Merilainen,Ottawa Senators,yes,yes,yes,Numbered /1
+141,Future Watch Limited Auto Patch Mystery Black,Joona Koppanen,Boston Bruins,yes,yes,yes,Numbered /1
+142,Future Watch Limited Auto Patch Mystery Black,Luke Philp,Chicago Blackhawks,yes,yes,yes,Numbered /1
+143,Future Watch Limited Auto Patch Mystery Black,Elliot Desnoyers,Philadelphia Flyers,yes,yes,yes,Numbered /1
+144,Future Watch Limited Auto Patch Mystery Black,Aidan McDonough,Vancouver Canucks,yes,yes,yes,Numbered /1
+145,Future Watch Limited Auto Patch Mystery Black,Jiri Patera,Vegas Golden Knights,yes,yes,yes,Numbered /1
+146,Future Watch Limited Auto Patch Mystery Black,Adam Ginning,Philadelphia Flyers,yes,yes,yes,Numbered /1
+147,Future Watch Limited Auto Patch Mystery Black,Nikita Nesterenko,Anaheim Ducks,yes,yes,yes,Numbered /1
+148,Future Watch Limited Auto Patch Mystery Black,Arnaud Durandeau,New York Islanders,yes,yes,yes,Numbered /1
+149,Future Watch Limited Auto Patch Mystery Black,Jake Livingstone,Nashville Predators,yes,yes,yes,Numbered /1
+150,Future Watch Limited Auto Patch Mystery Black,Cole Guttman,Chicago Blackhawks,yes,yes,yes,Numbered /1
+151,Future Watch Limited Auto Patch Mystery Black,Simon Edvinsson,Detroit Red Wings,yes,yes,yes,Numbered /1
+152,Future Watch Limited Auto Patch Mystery Black,John Beecher,Boston Bruins,yes,yes,yes,"Numbered /1; Inscribed ""10/11/2013"""
+153,Future Watch Limited Auto Patch Mystery Black,Kevin Korchinski,Chicago Blackhawks,yes,yes,yes,Numbered /1
+154,Future Watch Limited Auto Patch Mystery Black,Mackie Samoskevich,Florida Panthers,yes,yes,yes,Numbered /1
+155,Future Watch Limited Auto Patch Mystery Black,Jet Greaves,Columbus Blue Jackets,yes,yes,yes,Numbered /1
+156,Future Watch Limited Auto Patch Mystery Black,Connor Zary,Calgary Flames,yes,yes,yes,Numbered /1
+157,Future Watch Limited Auto Patch Mystery Black,Michael Kesselring,Arizona Coyotes,yes,yes,yes,Numbered /1
+158,Future Watch Limited Auto Patch Mystery Black,Zach Benson,Buffalo Sabres,yes,yes,yes,Numbered /1
+159,Future Watch Limited Auto Patch Mystery Black,Matt Savoie,Buffalo Sabres,yes,yes,yes,Numbered /1
+160,Future Watch Limited Auto Patch Mystery Black,Henry Thrun,San Jose Sharks,yes,yes,yes,Numbered /1
+162,Future Watch Limited Auto Patch Mystery Black,Samuel Knazko,Columbus Blue Jackets,yes,yes,yes,Numbered /1
+165,Future Watch Limited Auto Patch Mystery Black,Tyler Kleven,Ottawa Senators,yes,yes,yes,Numbered /1
+167,Future Watch Limited Auto Patch Mystery Black,Cole McWard,Vancouver Canucks,yes,yes,yes,Numbered /1
+168,Future Watch Limited Auto Patch Mystery Black,Fraser Minten,Toronto Maple Leafs,yes,yes,yes,Numbered /1
+171,Future Watch Limited Auto Patch Mystery Black,Raphael Lavoie,Edmonton Oilers,yes,yes,yes,Numbered /1
+176,Future Watch Limited Auto Patch Mystery Black,Leo Carlsson,Anaheim Ducks,yes,yes,yes,Numbered /1
+177,Future Watch Limited Auto Patch Mystery Black,Matthew Poitras,Boston Bruins,yes,yes,yes,Numbered /1
+180,Future Watch Limited Auto Patch Mystery Black,Stanislav Svozil,Columbus Blue Jackets,yes,yes,yes,Numbered /1
+181,Future Watch Limited Auto Patch Mystery Black,Alex Laferriere,Los Angeles Kings,yes,yes,yes,Numbered /1
+183,Future Watch Limited Auto Patch Mystery Black,Pavel Mintyukov,Anaheim Ducks,yes,yes,yes,Numbered /1
+185,Future Watch Limited Auto Patch Mystery Black,Logan Cooley,Arizona Coyotes,yes,yes,yes,Numbered /1
+190,Future Watch Limited Auto Patch Mystery Black,William Dufour,New York Islanders,yes,yes,yes,Numbered /1
+101,Base Autographed Future Watch Inscribed,Luke Hughes,New Jersey Devils,yes,yes,no,"Numbered /50; Inscribed ""4/11/23"""
+102,Base Autographed Future Watch Inscribed,Ridly Greig,Ottawa Senators,yes,yes,no,"Numbered /50; Inscribed ""1/25/23"""
+103,Base Autographed Future Watch Inscribed,Devon Levi,Buffalo Sabres,yes,yes,no,"Numbered /50; Inscribed ""3/31/23"""
+104,Base Autographed Future Watch Inscribed,Will Cuylle,New York Rangers,yes,yes,no,"Numbered /50; Inscribed ""1/25/23"""
+105,Base Autographed Future Watch Inscribed,Marco Kasper,Detroit Red Wings,yes,yes,no,"Numbered /50; Inscribed ""4/02/23"""
+106,Base Autographed Future Watch Inscribed,Adam Fantilli,Columbus Blue Jackets,yes,yes,no,"Numbered /50; Inscribed ""10/12/23"""
+107,Base Autographed Future Watch Inscribed,Matthew Knies,Toronto Maple Leafs,yes,yes,no,"Numbered /50; Inscribed ""4/10/23"""
+108,Base Autographed Future Watch Inscribed,Matthew Coronato,Calgary Flames,yes,yes,no,"Numbered /50; Inscribed ""4/12/23"""
+110,Base Autographed Future Watch Inscribed,Connor Bedard,Chicago Blackhawks,yes,yes,no,"Numbered /50; Inscribed ""10/10/23"""
+111,Base Autographed Future Watch Inscribed,Dustin Wolf,Calgary Flames,yes,yes,no,"Numbered /50; Inscribed ""4/12/23"""
+112,Base Autographed Future Watch Inscribed,Sean Farrell,Montreal Canadiens,yes,yes,no,"Numbered /50; Inscribed ""3/28/23"""
+113,Base Autographed Future Watch Inscribed,Owen Beck,Montreal Canadiens,yes,yes,no,"Numbered /50; Inscribed ""1/28/23"""
+114,Base Autographed Future Watch Inscribed,Jakob Pelletier,Calgary Flames,yes,yes,no,"Numbered /50; Inscribed ""1/21/23"""
+115,Base Autographed Future Watch Inscribed,Tyson Foerster,Philadelphia Flyers,yes,yes,no,"Numbered /50; Inscribed ""3/09/23"""
+116,Base Autographed Future Watch Inscribed,Yaroslav Askarov,Nashville Predators,yes,yes,no,"Numbered /50; Inscribed ""1/12/23"""
+117,Base Autographed Future Watch Inscribed,Luke Evangelista,Nashville Predators,yes,yes,no,"Numbered /50; Inscribed ""2/28/23"""
+118,Base Autographed Future Watch Inscribed,Hugh McGing,St. Louis Blues,yes,yes,no,"Numbered /50; Inscribed ""4/12/23"""
+119,Base Autographed Future Watch Inscribed,Milos Kelemen,Arizona Coyotes,yes,yes,no,"Numbered /50; Inscribed ""1/24/23"""
+120,Base Autographed Future Watch Inscribed,Olle Eriksson Ek,Anaheim Ducks,yes,yes,no,"Numbered /50; Inscribed ""4/08/23"""
+121,Base Autographed Future Watch Inscribed,Walker Duehr,Calgary Flames,yes,yes,no,"Numbered /50; Inscribed ""11/04/21"""
+122,Base Autographed Future Watch Inscribed,Egor Afanasyev,Nashville Predators,yes,yes,no,"Numbered /50; Inscribed ""3/11/23"""
+123,Base Autographed Future Watch Inscribed,David Gust,Chicago Blackhawks,yes,yes,no,"Numbered /50; Inscribed ""2/25/23"""
+124,Base Autographed Future Watch Inscribed,Lukas Rousek,Buffalo Sabres,yes,yes,no,"Numbered /50; Inscribed ""3/27/23"""
+125,Base Autographed Future Watch Inscribed,Matt Murray,Dallas Stars,yes,yes,no,"Numbered /50; Inscribed ""3/02/23"""
+126,Base Autographed Future Watch Inscribed,Samuel Bolduc,New York Islanders,yes,yes,no,"Numbered /50; Inscribed ""1/23/23"""
+127,Base Autographed Future Watch Inscribed,Tye Kartye,Seattle Kraken,yes,yes,no,"Numbered /50; Inscribed ""4/26/23"""
+129,Base Autographed Future Watch Inscribed,Bobby McMann,Toronto Maple Leafs,yes,yes,no,"Numbered /50; Inscribed ""1/11/23"""
+130,Base Autographed Future Watch Inscribed,Matthew Kessel,St. Louis Blues,yes,yes,no,"Numbered /50; Inscribed ""4/02/23"""
+131,Base Autographed Future Watch Inscribed,Akito Hirose,Vancouver Canucks,yes,yes,no,"Numbered /50; Inscribed ""4/02/23"""
+132,Base Autographed Future Watch Inscribed,Vincent Iorio,Washington Capitals,yes,yes,no,"Numbered /50; Inscribed ""3/04/23"""
+133,Base Autographed Future Watch Inscribed,Vincent Desharnais,Edmonton Oilers,yes,yes,no,"Numbered /50; Inscribed ""1/11/23"""
+134,Base Autographed Future Watch Inscribed,Jaxson Stauber,Chicago Blackhawks,yes,yes,no,"Numbered /50; Inscribed ""1/21/23"""
+136,Base Autographed Future Watch Inscribed,Nick Swaney,Minnesota Wild,yes,yes,no,"Numbered /50; Inscribed ""4/13/23"""
+137,Base Autographed Future Watch Inscribed,Wyatt Kaiser,Chicago Blackhawks,yes,yes,no,"Numbered /50; Inscribed ""3/18/2023"""
+138,Base Autographed Future Watch Inscribed,Leevi Merilainen,Ottawa Senators,yes,yes,no,"Numbered /50; Inscribed ""4/04/23"""
+139,Base Autographed Future Watch Inscribed,Tristen Robins,San Jose Sharks,yes,yes,no,"Numbered /50; Inscribed ""4/10/23"""
+140,Base Autographed Future Watch Inscribed,Jonathan Gruden,Pittsburgh Penguins,yes,yes,no,"Numbered /50; Inscribed ""1/16/23"""
+141,Base Autographed Future Watch Inscribed,Joona Koppanen,Boston Bruins,yes,yes,no,"Numbered /50; Inscribed ""1/12/23"""
+142,Base Autographed Future Watch Inscribed,Luke Philp,Chicago Blackhawks,yes,yes,no,"Numbered /50; Inscribed ""1/24/23"""
+143,Base Autographed Future Watch Inscribed,Elliot Desnoyers,Philadelphia Flyers,yes,yes,no,"Numbered /50; Inscribed ""2/25/23"""
+144,Base Autographed Future Watch Inscribed,Aidan McDonough,Vancouver Canucks,yes,yes,no,"Numbered /50; Inscribed ""3/26/23"""
+145,Base Autographed Future Watch Inscribed,Jiri Patera,Vegas Golden Knights,yes,yes,no,"Numbered /50; Inscribed ""3/12/23"""
+146,Base Autographed Future Watch Inscribed,Adam Ginning,Philadelphia Flyers,yes,yes,no,"Numbered /50; Inscribed ""4/11/23"""
+147,Base Autographed Future Watch Inscribed,Nikita Nesterenko,Anaheim Ducks,yes,yes,no,"Numbered /50; Inscribed ""3/21/23"""
+148,Base Autographed Future Watch Inscribed,Arnaud Durandeau,New York Islanders,yes,yes,no,"Numbered /50; Inscribed ""2/20/23"""
+149,Base Autographed Future Watch Inscribed,Jake Livingstone,Nashville Predators,yes,yes,no,"Numbered /50; Inscribed ""4/06/23"""
+150,Base Autographed Future Watch Inscribed,Cole Guttman,Chicago Blackhawks,yes,yes,no,"Numbered /50; Inscribed ""2/15/23"""
+151,Base Autographed Future Watch Inscribed,Simon Edvinsson,Detroit Red Wings,yes,yes,no,"Numbered /50; Inscribed ""3/18/23"""
+152,Base Autographed Future Watch Inscribed,John Beecher,Boston Bruins,yes,yes,no,"Numbered /50; Inscribed ""10/11/23"""
+153,Base Autographed Future Watch Inscribed,Kevin Korchinski,Chicago Blackhawks,yes,yes,no,"Numbered /50; Inscribed ""10/10/23"""
+154,Base Autographed Future Watch Inscribed,Mackie Samoskevich,Florida Panthers,yes,yes,no,"Numbered /50; Inscribed ""10/12/23"""
+155,Base Autographed Future Watch Inscribed,Jet Greaves,Columbus Blue Jackets,yes,yes,no,"Numbered /50; Inscribed ""4/4/23"""
+156,Base Autographed Future Watch Inscribed,Connor Zary,Calgary Flames,yes,yes,no,"Numbered /50; Inscribed ""11/01/23"""
+157,Base Autographed Future Watch Inscribed,Michael Kesselring,Arizona Coyotes,yes,yes,no,"Numbered /50; Inscribed ""3/03/23"""
+158,Base Autographed Future Watch Inscribed,Zach Benson,Buffalo Sabres,yes,yes,no,"Numbered /50; Inscribed ""10/12/23"""
+159,Base Autographed Future Watch Inscribed,Matt Savoie,Buffalo Sabres,yes,yes,no,"Numbered /50; Inscribed ""11/11/23"""
+160,Base Autographed Future Watch Inscribed,Henry Thrun,San Jose Sharks,yes,yes,no,"Numbered /50; Inscribed ""3/30/23"""
+162,Base Autographed Future Watch Inscribed,Samuel Knazko,Columbus Blue Jackets,yes,yes,no,"Numbered /50; Inscribed ""4/13/23"""
+165,Base Autographed Future Watch Inscribed,Tyler Kleven,Ottawa Senators,yes,yes,no,"Numbered /50; Inscribed ""3/30/23"""
+167,Base Autographed Future Watch Inscribed,Cole McWard,Vancouver Canucks,yes,yes,no,"Numbered /50; Inscribed ""4/06/23"""
+168,Base Autographed Future Watch Inscribed,Fraser Minten,Toronto Maple Leafs,yes,yes,no,"Numbered /50; Inscribed ""10/11/23"""
+170,Base Autographed Future Watch Inscribed,Jackson LaCombe,Anaheim Ducks,yes,yes,no,"Numbered /50; Inscribed ""4/11/23"""
+171,Base Autographed Future Watch Inscribed,Raphael Lavoie,Edmonton Oilers,yes,yes,no,"Numbered /50; Inscribed ""11/04/23"""
+172,Base Autographed Future Watch Inscribed,Hunter McKown,Columbus Blue Jackets,yes,yes,no,"Numbered /50; Inscribed ""3/24/23"""
+176,Base Autographed Future Watch Inscribed,Leo Carlsson,Anaheim Ducks,yes,yes,no,"Numbered /50; Inscribed ""10/19/23"""
+177,Base Autographed Future Watch Inscribed,Matthew Poitras,Boston Bruins,yes,yes,no,"Numbered /50; Inscribed ""10/11/23"""
+180,Base Autographed Future Watch Inscribed,Stanislav Svozil,Columbus Blue Jackets,yes,yes,no,"Numbered /50; Inscribed ""4/13/23"""
+181,Base Autographed Future Watch Inscribed,Alex Laferriere,Los Angeles Kings,yes,yes,no,"Numbered /50; Inscribed ""10/11/23"""
+183,Base Autographed Future Watch Inscribed,Pavel Mintyukov,Anaheim Ducks,yes,yes,no,"Numbered /50; Inscribed ""10/14/23"""
+185,Base Autographed Future Watch Inscribed,Logan Cooley,Arizona Coyotes,yes,yes,no,"Numbered /50; Inscribed ""10/13/23"""
+187,Base Autographed Future Watch Inscribed,Tristan Luneau,Anaheim Ducks,yes,yes,no,"Numbered /50; Inscribed ""10/19/23"""
+190,Base Autographed Future Watch Inscribed,William Dufour,New York Islanders,yes,yes,no,"Numbered /50; Inscribed ""1/18/23"""
+191,Base Autographed Future Watch Inscribed,Simon Nemec,New Jersey Devils,yes,yes,no,"Numbered /50; Inscribed ""12/01/23"""
+193,Base Autographed Future Watch Inscribed,Isak Rosen,Buffalo Sabres,yes,yes,no,"Numbered /50; Inscribed ""11/25/23"""
+194,Base Autographed Future Watch Inscribed,Ryker Evans,Seattle Kraken,yes,yes,no,"Numbered /50; Inscribed ""12/07/23"""
+196,Base Autographed Future Watch Inscribed,Ilya Solovyov,Calgary Flames,yes,yes,no,"Numbered /50; Inscribed ""10/26/23"""
+198,Base Autographed Future Watch Inscribed,Ivan Miroshnichenko,Washington Capitals,yes,yes,no,"Numbered /50; Inscribed ""12/20/23"""
+101,2013-14 Retro Future Watch Auto Patch,Luke Hughes,New Jersey Devils,yes,yes,yes,Numbered /25
+102,2013-14 Retro Future Watch Auto Patch,Ridly Greig,Ottawa Senators,yes,yes,yes,Numbered /50
+103,2013-14 Retro Future Watch Auto Patch,Devon Levi,Buffalo Sabres,yes,yes,yes,Numbered /50
+104,2013-14 Retro Future Watch Auto Patch,Will Cuylle,New York Rangers,yes,yes,yes,Numbered /100
+105,2013-14 Retro Future Watch Auto Patch,Marco Kasper,Detroit Red Wings,yes,yes,yes,Numbered /50
+106,2013-14 Retro Future Watch Auto Patch,Adam Fantilli,Columbus Blue Jackets,yes,yes,yes,Numbered /25
+107,2013-14 Retro Future Watch Auto Patch,Matthew Knies,Toronto Maple Leafs,yes,yes,yes,Numbered /50
+108,2013-14 Retro Future Watch Auto Patch,Matthew Coronato,Calgary Flames,yes,yes,yes,Numbered /100
+109,2013-14 Retro Future Watch Auto Patch,Brock Faber,Minnesota Wild,yes,yes,yes,Numbered /100
+110,2013-14 Retro Future Watch Auto Patch,Connor Bedard,Chicago Blackhawks,yes,yes,yes,Numbered /25
+111,2013-14 Retro Future Watch Auto Patch,Dustin Wolf,Calgary Flames,yes,yes,yes,Numbered /100
+112,2013-14 Retro Future Watch Auto Patch,Sean Farrell,Montreal Canadiens,yes,yes,yes,Numbered /100
+114,2013-14 Retro Future Watch Auto Patch,Jakob Pelletier,Calgary Flames,yes,yes,yes,Numbered /100
+115,2013-14 Retro Future Watch Auto Patch,Tyson Foerster,Philadelphia Flyers,yes,yes,yes,Numbered /50
+116,2013-14 Retro Future Watch Auto Patch,Yaroslav Askarov,Nashville Predators,yes,yes,yes,Numbered /100
+117,2013-14 Retro Future Watch Auto Patch,Luke Evangelista,Nashville Predators,yes,yes,yes,Numbered /100
+127,2013-14 Retro Future Watch Auto Patch,Tye Kartye,Seattle Kraken,yes,yes,yes,Numbered /100
+137,2013-14 Retro Future Watch Auto Patch,Wyatt Kaiser,Chicago Blackhawks,yes,yes,yes,Numbered /100
+138,2013-14 Retro Future Watch Auto Patch,Leevi Merilainen,Ottawa Senators,yes,yes,yes,Numbered /100
+147,2013-14 Retro Future Watch Auto Patch,Nikita Nesterenko,Anaheim Ducks,yes,yes,yes,Numbered /100
+151,2013-14 Retro Future Watch Auto Patch,Simon Edvinsson,Detroit Red Wings,yes,yes,yes,Numbered /50
+185,2013-14 Retro Future Watch Auto Patch,Logan Cooley,Arizona Coyotes,yes,yes,yes,Numbered /25
+190,2013-14 Retro Future Watch Auto Patch,William Dufour,New York Islanders,yes,yes,yes,Numbered /100
+RFWA2-1,2003-04 Retro Future Watch Auto,William Dufour,New York Islanders,yes,yes,no,Numbered /399
+RFWA2-4,2003-04 Retro Future Watch Auto,Leevi Merilainen,Ottawa Senators,yes,yes,no,Numbered /399
+RFWA2-5,2003-04 Retro Future Watch Auto,Stanislav Svozil,Columbus Blue Jackets,yes,yes,no,Numbered /399
+RFWA2-6,2003-04 Retro Future Watch Auto,Tye Kartye,Seattle Kraken,yes,yes,no,Numbered /399
+RFWA2-7,2003-04 Retro Future Watch Auto,Jackson LaCombe,Anaheim Ducks,yes,yes,no,Numbered /399
+RFWA2-8,2003-04 Retro Future Watch Auto,Aidan McDonough,Vancouver Canucks,yes,yes,no,Numbered /399
+RFWA2-9,2003-04 Retro Future Watch Auto,Arnaud Durandeau,New York Islanders,yes,yes,no,Numbered /399
+RFWA2-10,2003-04 Retro Future Watch Auto,Vincent Desharnais,Edmonton Oilers,yes,yes,no,Numbered /399
+RFWA2-11,2003-04 Retro Future Watch Auto,Nikita Nesterenko,Anaheim Ducks,yes,yes,no,Numbered /399
+RFWA2-12,2003-04 Retro Future Watch Auto,Akito Hirose,Vancouver Canucks,yes,yes,no,Numbered /399
+RFWA2-13,2003-04 Retro Future Watch Auto,Elliot Desnoyers,Philadelphia Flyers,yes,yes,no,Numbered /399
+RFWA2-14,2003-04 Retro Future Watch Auto,Vincent Iorio,Washington Capitals,yes,yes,no,Numbered /399
+RFWA2-15,2003-04 Retro Future Watch Auto,Tristen Robins,San Jose Sharks,yes,yes,no,Numbered /399
+RFWA2-16,2003-04 Retro Future Watch Auto,Wyatt Kaiser,Chicago Blackhawks,yes,yes,no,Numbered /399
+RFWA2-19,2003-04 Retro Future Watch Auto,Luke Philp,Chicago Blackhawks,yes,yes,no,Numbered /399
+RFWA2-20,2003-04 Retro Future Watch Auto,Matt Murray,Dallas Stars,yes,yes,no,Numbered /399
+RFWA2-21,2003-04 Retro Future Watch Auto,Adam Ginning,Philadelphia Flyers,yes,yes,no,Numbered /399
+RFWA2-22,2003-04 Retro Future Watch Auto,Samuel Bolduc,New York Islanders,yes,yes,no,Numbered /399
+RFWA2-23,2003-04 Retro Future Watch Auto,Jake Livingstone,Nashville Predators,yes,yes,no,Numbered /399
+RFWA2-24,2003-04 Retro Future Watch Auto,Henry Thrun,San Jose Sharks,yes,yes,no,Numbered /399
+RFWA2-25,2003-04 Retro Future Watch Auto,Tyler Kleven,Ottawa Senators,yes,yes,no,Numbered /399
+RFWA2-26,2003-04 Retro Future Watch Auto,Jet Greaves,Columbus Blue Jackets,yes,yes,no,Numbered /399
+RFWA2-27,2003-04 Retro Future Watch Auto,Jiri Patera,Vegas Golden Knights,yes,yes,no,Numbered /399
+RFWA2-28,2003-04 Retro Future Watch Auto,Bobby McMann,Toronto Maple Leafs,yes,yes,no,Numbered /399
+RFWA2-29,2003-04 Retro Future Watch Auto,David Gust,Chicago Blackhawks,yes,yes,no,Numbered /399
+RFWA2-30,2003-04 Retro Future Watch Auto,Cole Guttman,Chicago Blackhawks,yes,yes,no,Numbered /399
+RFWA2-31,2003-04 Retro Future Watch Auto,Joona Koppanen,Boston Bruins,yes,yes,no,Numbered /399
+RFWA2-32,2003-04 Retro Future Watch Auto,Walker Duehr,Calgary Flames,yes,yes,no,Numbered /399
+RFWA2-33,2003-04 Retro Future Watch Auto,Michael Kesselring,Arizona Coyotes,yes,yes,no,Numbered /399
+RFWA2-34,2003-04 Retro Future Watch Auto,Nick Swaney,Minnesota Wild,yes,yes,no,Numbered /399
+RFWA2-35,2003-04 Retro Future Watch Auto,Jonathan Gruden,Pittsburgh Penguins,yes,yes,no,Numbered /399
+RFWA2-36,2003-04 Retro Future Watch Auto,Egor Afanasyev,Nashville Predators,yes,yes,no,Numbered /399
+RFWA2-37,2003-04 Retro Future Watch Auto,Hugh McGing,St. Louis Blues,yes,yes,no,Numbered /399
+RFWA2-38,2003-04 Retro Future Watch Auto,Milos Kelemen,Arizona Coyotes,yes,yes,no,Numbered /399
+RFWA2-39,2003-04 Retro Future Watch Auto,Cole McWard,Vancouver Canucks,yes,yes,no,Numbered /399
+RFWA2-40,2003-04 Retro Future Watch Auto,Matthew Kessel,St. Louis Blues,yes,yes,no,Numbered /399
+RFWA2-41,2003-04 Retro Future Watch Auto,Samuel Knazko,Columbus Blue Jackets,yes,yes,no,Numbered /399
+RFWA2-42,2003-04 Retro Future Watch Auto,Jaxson Stauber,Chicago Blackhawks,yes,yes,no,Numbered /399
+RFWA2-43,2003-04 Retro Future Watch Auto,Olle Eriksson Ek,Anaheim Ducks,yes,yes,no,Numbered /399
+RFWA2-44,2003-04 Retro Future Watch Auto,Billy Sweezey,Columbus Blue Jackets,yes,yes,no,Numbered /399
+RFWA2-45,2003-04 Retro Future Watch Auto,Leo Carlsson,Anaheim Ducks,yes,yes,no,Numbered /99
+RFWA2-46,2003-04 Retro Future Watch Auto,Connor Zary,Calgary Flames,yes,yes,no,Numbered /99
+RFWA2-47,2003-04 Retro Future Watch Auto,Matthew Poitras,Boston Bruins,yes,yes,no,Numbered /99
+RFWA2-48,2003-04 Retro Future Watch Auto,Zach Benson,Buffalo Sabres,yes,yes,no,Numbered /99
+RFWA2-49,2003-04 Retro Future Watch Auto,Matt Savoie,Buffalo Sabres,yes,yes,no,Numbered /99
+RFWA2-50,2003-04 Retro Future Watch Auto,Pavel Mintyukov,Anaheim Ducks,yes,yes,no,Numbered /99
+RFWA2-51,2003-04 Retro Future Watch Auto,Connor Bedard,Chicago Blackhawks,yes,yes,no,Numbered /99
+RFWA2-52,2003-04 Retro Future Watch Auto,Matthew Coronato,Calgary Flames,yes,yes,no,Numbered /399
+RFWA2-53,2003-04 Retro Future Watch Auto,Ridly Greig,Ottawa Senators,yes,yes,no,Numbered /99
+RFWA2-54,2003-04 Retro Future Watch Auto,Dustin Wolf,Calgary Flames,yes,yes,no,Numbered /399
+RFWA2-56,2003-04 Retro Future Watch Auto,Will Cuylle,New York Rangers,yes,yes,no,Numbered /399
+RFWA2-57,2003-04 Retro Future Watch Auto,Marco Kasper,Detroit Red Wings,yes,yes,no,Numbered /99
+RFWA2-58,2003-04 Retro Future Watch Auto,Sean Farrell,Montreal Canadiens,yes,yes,no,Numbered /399
+RFWA2-59,2003-04 Retro Future Watch Auto,Tyson Foerster,Philadelphia Flyers,yes,yes,no,Numbered /99
+RFWA2-60,2003-04 Retro Future Watch Auto,Logan Cooley,Arizona Coyotes,yes,yes,no,Numbered /99
+RFWA2-61,2003-04 Retro Future Watch Auto,Jakob Pelletier,Calgary Flames,yes,yes,no,Numbered /399
+RFWA2-62,2003-04 Retro Future Watch Auto,Matthew Knies,Toronto Maple Leafs,yes,yes,no,Numbered /99
+RFWA2-63,2003-04 Retro Future Watch Auto,Yaroslav Askarov,Nashville Predators,yes,yes,no,Numbered /99
+RFWA2-64,2003-04 Retro Future Watch Auto,Simon Edvinsson,Detroit Red Wings,yes,yes,no,Numbered /99
+RFWA2-65,2003-04 Retro Future Watch Auto,Devon Levi,Buffalo Sabres,yes,yes,no,Numbered /99
+RFWA2-67,2003-04 Retro Future Watch Auto,Luke Evangelista,Nashville Predators,yes,yes,no,Numbered /99
+RFWA2-68,2003-04 Retro Future Watch Auto,Adam Fantilli,Columbus Blue Jackets,yes,yes,no,Numbered /99
+SOTT1-AG,2003-04 Retro Sign of the Times,Adam Graves,New York Rangers,no,yes,no,
+SOTT1-AT,2003-04 Retro Sign of the Times,Alex Tuch,Buffalo Sabres,no,yes,no,
+SOTT1-AV,2003-04 Retro Sign of the Times,Andrei Vasilevskiy,Tampa Bay Lightning,no,yes,no,
+SOTT1-AX,2003-04 Retro Sign of the Times,Arber Xhekaj,Montreal Canadiens,no,yes,no,
+SOTT1-BA,2003-04 Retro Sign of the Times,Mikael Backlund,Calgary Flames,no,yes,no,
+SOTT1-BB,2003-04 Retro Sign of the Times,Brent Burns,Carolina Hurricanes,no,yes,no,
+SOTT1-BU,2003-04 Retro Sign of the Times,Michael Bunting,Toronto Maple Leafs,no,yes,no,
+SOTT1-CC,2003-04 Retro Sign of the Times,Chris Chelios,Detroit Red Wings,no,yes,no,
+SOTT1-CM,2003-04 Retro Sign of the Times,Connor McDavid,Edmonton Oilers,no,yes,no,
+SOTT1-CN,2003-04 Retro Sign of the Times,Cam Neely,Boston Bruins,no,yes,no,
+SOTT1-CP,2003-04 Retro Sign of the Times,Colton Parayko,St. Louis Blues,no,yes,no,
+SOTT1-CV,2003-04 Retro Sign of the Times,Carter Verhaeghe,Florida Panthers,no,yes,no,
+SOTT1-DH,2003-04 Retro Sign of the Times,Dany Heatley,Atlanta Thrashers,no,yes,no,
+SOTT1-DT,2003-04 Retro Sign of the Times,Dave Taylor,Los Angeles Kings,no,yes,no,
+SOTT1-FG,2003-04 Retro Sign of the Times,Filip Gustavsson,Minnesota Wild,no,yes,no,
+SOTT1-HA,2003-04 Retro Sign of the Times,Dominik Hasek,Detroit Red Wings,no,yes,no,
+SOTT1-HC,2003-04 Retro Sign of the Times,Connor Hellebuyck,Winnipeg Jets,no,yes,no,
+SOTT1-HE,2003-04 Retro Sign of the Times,Tomas Hertl,San Jose Sharks,no,yes,no,
+SOTT1-HU,2003-04 Retro Sign of the Times,Jonathan Huberdeau,Calgary Flames,no,yes,no,
+SOTT1-IS,2003-04 Retro Sign of the Times,Ilya Sorokin,New York Islanders,no,yes,no,
+SOTT1-JA,2003-04 Retro Sign of the Times,Jake Neighbours,St. Louis Blues,no,yes,no,
+SOTT1-JP,2003-04 Retro Sign of the Times,Joe Pavelski,Dallas Stars,no,yes,no,
+SOTT1-JS,2003-04 Retro Sign of the Times,Juuse Saros,Nashville Predators,no,yes,no,
+SOTT1-JW,2003-04 Retro Sign of the Times,Joseph Woll,Toronto Maple Leafs,no,yes,no,
+SOTT1-JY,2003-04 Retro Sign of the Times,Jesse Ylonen,Montreal Canadiens,no,yes,no,
+SOTT1-JZ,2003-04 Retro Sign of the Times,Jason Zucker,Pittsburgh Penguins,no,yes,no,
+SOTT1-KM,2003-04 Retro Sign of the Times,K'Andre Miller,New York Rangers,no,yes,no,
+SOTT1-KS,2003-04 Retro Sign of the Times,Kiefer Sherwood,Nashville Predators,no,yes,no,
+SOTT1-LT,2003-04 Retro Sign of the Times,Logan Thompson,Vegas Golden Knights,no,yes,no,
+SOTT1-MA,2003-04 Retro Sign of the Times,Mikey Anderson,Los Angeles Kings,no,yes,no,
+SOTT1-MB,2003-04 Retro Sign of the Times,Matt Boldy,Minnesota Wild,no,yes,no,
+SOTT1-MC,2003-04 Retro Sign of the Times,Jared McCann,Seattle Kraken,no,yes,no,
+SOTT1-MF,2003-04 Retro Sign of the Times,Mario Ferraro,San Jose Sharks,no,yes,no,
+SOTT1-ML,2003-04 Retro Sign of the Times,Mario Lemieux,Pittsburgh Penguins,no,yes,no,
+SOTT1-MR,2003-04 Retro Sign of the Times,Mikko Rantanen,Colorado Avalanche,no,yes,no,
+SOTT1-ND,2003-04 Retro Sign of the Times,Noah Dobson,New York Islanders,no,yes,no,
+SOTT1-NH,2003-04 Retro Sign of the Times,Nico Hischier,New Jersey Devils,no,yes,no,
+SOTT1-NP,2003-04 Retro Sign of the Times,Nick Perbix,Tampa Bay Lightning,no,yes,no,
+SOTT1-PB,2003-04 Retro Sign of the Times,Patrice Bergeron,Boston Bruins,no,yes,no,
+SOTT1-PK,2003-04 Retro Sign of the Times,Peyton Krebs,Buffalo Sabres,no,yes,no,
+SOTT1-RB,2003-04 Retro Sign of the Times,Ray Bourque,Colorado Avalanche,no,yes,no,
+SOTT1-RC,2003-04 Retro Sign of the Times,Ross Colton,Tampa Bay Lightning,no,yes,no,
+SOTT1-RO,2003-04 Retro Sign of the Times,Marco Rossi,Minnesota Wild,no,yes,no,
+SOTT1-RT,2003-04 Retro Sign of the Times,Robert Thomas,St. Louis Blues,no,yes,no,
+SOTT1-SG,2003-04 Retro Sign of the Times,Samuel Girard,Colorado Avalanche,no,yes,no,
+SOTT1-SL,2003-04 Retro Sign of the Times,Juraj Slafkovsky,Montreal Canadiens,no,yes,no,
+SOTT1-SW,2003-04 Retro Sign of the Times,Jeremy Swayman,Boston Bruins,no,yes,no,
+SOTT1-TE,2003-04 Retro Sign of the Times,Teuvo Teravainen,Carolina Hurricanes,no,yes,no,
+SOTT1-TH,2003-04 Retro Sign of the Times,Tyce Thompson,New Jersey Devils,no,yes,no,
+SOTT1-TJ,2003-04 Retro Sign of the Times,Tristan Jarry,Pittsburgh Penguins,no,yes,no,
+SOTT1-TK,2003-04 Retro Sign of the Times,Torey Krug,St. Louis Blues,no,yes,no,
+SOTT1-TT,2003-04 Retro Sign of the Times,Tage Thompson,Buffalo Sabres,no,yes,no,
+SOTT1-WE,2003-04 Retro Sign of the Times,William Eklund,San Jose Sharks,no,yes,no,
+SOTT1-WG,2003-04 Retro Sign of the Times,Wayne Gretzky,Los Angeles Kings,no,yes,no,
+SOTT1-WJ,2003-04 Retro Sign of the Times,Wyatt Johnston,Dallas Stars,no,yes,no,
+RFWA-AD,2013-14 Retro Autographed Future Watch,Arnaud Durandeau,New York Islanders,yes,yes,no,Numbered /699
+RFWA-AF,2013-14 Retro Autographed Future Watch,Adam Fantilli,Columbus Blue Jackets,yes,yes,no,Numbered /199
+RFWA-AG,2013-14 Retro Autographed Future Watch,Adam Ginning,Philadelphia Flyers,yes,yes,no,Numbered /699
+RFWA-AH,2013-14 Retro Autographed Future Watch,Akito Hirose,Vancouver Canucks,yes,yes,no,Numbered /699
+RFWA-AL,2013-14 Retro Autographed Future Watch,Alex Laferriere,Los Angeles Kings,yes,yes,no,Numbered /699
+RFWA-AM,2013-14 Retro Autographed Future Watch,Aidan McDonough,Vancouver Canucks,yes,yes,no,Numbered /699
+RFWA-BM,2013-14 Retro Autographed Future Watch,Bobby McMann,Toronto Maple Leafs,yes,yes,no,Numbered /699
+RFWA-BS,2013-14 Retro Autographed Future Watch,Billy Sweezey,Columbus Blue Jackets,yes,yes,no,Numbered /699
+RFWA-CA,2013-14 Retro Autographed Future Watch,Leo Carlsson,Anaheim Ducks,yes,yes,no,Numbered /199
+RFWA-CB,2013-14 Retro Autographed Future Watch,Connor Bedard,Chicago Blackhawks,yes,yes,no,Numbered /199
+RFWA-CG,2013-14 Retro Autographed Future Watch,Cole Guttman,Chicago Blackhawks,yes,yes,no,Numbered /699
+RFWA-CM,2013-14 Retro Autographed Future Watch,Cole McWard,Vancouver Canucks,yes,yes,no,Numbered /699
+RFWA-CZ,2013-14 Retro Autographed Future Watch,Connor Zary,Calgary Flames,yes,yes,no,Numbered /699
+RFWA-DL,2013-14 Retro Autographed Future Watch,Devon Levi,Buffalo Sabres,yes,yes,no,Numbered /199
+RFWA-DU,2013-14 Retro Autographed Future Watch,William Dufour,New York Islanders,yes,yes,no,Numbered /699
+RFWA-DW,2013-14 Retro Autographed Future Watch,Dustin Wolf,Calgary Flames,yes,yes,no,Numbered /199
+RFWA-EA,2013-14 Retro Autographed Future Watch,Egor Afanasyev,Nashville Predators,yes,yes,no,Numbered /699
+RFWA-ED,2013-14 Retro Autographed Future Watch,Elliot Desnoyers,Philadelphia Flyers,yes,yes,no,Numbered /699
+RFWA-FM,2013-14 Retro Autographed Future Watch,Fraser Minten,Toronto Maple Leafs,yes,yes,no,Numbered /699
+RFWA-GR,2013-14 Retro Autographed Future Watch,Jonathan Gruden,Pittsburgh Penguins,yes,yes,no,Numbered /699
+RFWA-GU,2013-14 Retro Autographed Future Watch,David Gust,Chicago Blackhawks,yes,yes,no,Numbered /699
+RFWA-HT,2013-14 Retro Autographed Future Watch,Henry Thrun,San Jose Sharks,yes,yes,no,Numbered /699
+RFWA-HU,2013-14 Retro Autographed Future Watch,Hugh McGing,St. Louis Blues,yes,yes,no,Numbered /699
+RFWA-IS,2013-14 Retro Autographed Future Watch,Ilya Solovyov,Calgary Flames,yes,yes,no,Numbered /699
+RFWA-JB,2013-14 Retro Autographed Future Watch,John Beecher,Boston Bruins,yes,yes,no,Numbered /699
+RFWA-JG,2013-14 Retro Autographed Future Watch,Jet Greaves,Columbus Blue Jackets,yes,yes,no,Numbered /699
+RFWA-JK,2013-14 Retro Autographed Future Watch,Joona Koppanen,Boston Bruins,yes,yes,no,Numbered /699
+RFWA-JL,2013-14 Retro Autographed Future Watch,Jake Livingstone,Nashville Predators,yes,yes,no,Numbered /699
+RFWA-JP,2013-14 Retro Autographed Future Watch,Jakob Pelletier,Calgary Flames,yes,yes,no,Numbered /699
+RFWA-JS,2013-14 Retro Autographed Future Watch,Jaxson Stauber,Chicago Blackhawks,yes,yes,no,Numbered /699
+RFWA-KA,2013-14 Retro Autographed Future Watch,Marco Kasper,Detroit Red Wings,yes,yes,no,Numbered /199
+RFWA-KE,2013-14 Retro Autographed Future Watch,Matthew Kessel,St. Louis Blues,yes,yes,no,Numbered /699
+RFWA-KK,2013-14 Retro Autographed Future Watch,Kevin Korchinski,Chicago Blackhawks,yes,yes,no,Numbered /199
+RFWA-KL,2013-14 Retro Autographed Future Watch,Tyler Kleven,Ottawa Senators,yes,yes,no,Numbered /699
+RFWA-KM,2013-14 Retro Autographed Future Watch,Milos Kelemen,Arizona Coyotes,yes,yes,no,Numbered /699
+RFWA-LA,2013-14 Retro Autographed Future Watch,Jackson LaCombe,Anaheim Ducks,yes,yes,no,Numbered /699
+RFWA-LC,2013-14 Retro Autographed Future Watch,Logan Cooley,Arizona Coyotes,yes,yes,no,Numbered /199
+RFWA-LE,2013-14 Retro Autographed Future Watch,Luke Evangelista,Nashville Predators,yes,yes,no,Numbered /199
+RFWA-LM,2013-14 Retro Autographed Future Watch,Leevi Merilainen,Ottawa Senators,yes,yes,no,Numbered /699
+RFWA-LP,2013-14 Retro Autographed Future Watch,Luke Philp,Chicago Blackhawks,yes,yes,no,Numbered /699
+RFWA-MC,2013-14 Retro Autographed Future Watch,Matthew Coronato,Calgary Flames,yes,yes,no,Numbered /199
+RFWA-MI,2013-14 Retro Autographed Future Watch,Michael Kesselring,Arizona Coyotes,yes,yes,no,Numbered /699
+RFWA-MK,2013-14 Retro Autographed Future Watch,Matthew Knies,Toronto Maple Leafs,yes,yes,no,Numbered /199
+RFWA-MM,2013-14 Retro Autographed Future Watch,Matt Murray,Dallas Stars,yes,yes,no,Numbered /699
+RFWA-MP,2013-14 Retro Autographed Future Watch,Matthew Poitras,Boston Bruins,yes,yes,no,Numbered /199
+RFWA-MS,2013-14 Retro Autographed Future Watch,Matt Savoie,Buffalo Sabres,yes,yes,no,Numbered /199
+RFWA-NN,2013-14 Retro Autographed Future Watch,Nikita Nesterenko,Anaheim Ducks,yes,yes,no,Numbered /699
+RFWA-NS,2013-14 Retro Autographed Future Watch,Nick Swaney,Minnesota Wild,yes,yes,no,Numbered /699
+RFWA-OE,2013-14 Retro Autographed Future Watch,Olle Eriksson Ek,Anaheim Ducks,yes,yes,no,Numbered /699
+RFWA-PA,2013-14 Retro Autographed Future Watch,Jiri Patera,Vegas Golden Knights,yes,yes,no,Numbered /699
+RFWA-PM,2013-14 Retro Autographed Future Watch,Pavel Mintyukov,Anaheim Ducks,yes,yes,no,Numbered /199
+RFWA-RA,2013-14 Retro Autographed Future Watch,Raphael Lavoie,Edmonton Oilers,yes,yes,no,Numbered /699
+RFWA-RG,2013-14 Retro Autographed Future Watch,Ridly Greig,Ottawa Senators,yes,yes,no,Numbered /199
+RFWA-SA,2013-14 Retro Autographed Future Watch,Mackie Samoskevich,Florida Panthers,yes,yes,no,Numbered /699
+RFWA-SB,2013-14 Retro Autographed Future Watch,Samuel Bolduc,New York Islanders,yes,yes,no,Numbered /699
+RFWA-SE,2013-14 Retro Autographed Future Watch,Simon Edvinsson,Detroit Red Wings,yes,yes,no,Numbered /199
+RFWA-SF,2013-14 Retro Autographed Future Watch,Sean Farrell,Montreal Canadiens,yes,yes,no,Numbered /699
+RFWA-SK,2013-14 Retro Autographed Future Watch,Samuel Knazko,Columbus Blue Jackets,yes,yes,no,Numbered /699
+RFWA-SS,2013-14 Retro Autographed Future Watch,Stanislav Svozil,Columbus Blue Jackets,yes,yes,no,Numbered /699
+RFWA-TF,2013-14 Retro Autographed Future Watch,Tyson Foerster,Philadelphia Flyers,yes,yes,no,Numbered /199
+RFWA-TK,2013-14 Retro Autographed Future Watch,Tye Kartye,Seattle Kraken,yes,yes,no,Numbered /699
+RFWA-TL,2013-14 Retro Autographed Future Watch,Tristan Luneau,Anaheim Ducks,yes,yes,no,Numbered /699
+RFWA-TR,2013-14 Retro Autographed Future Watch,Tristen Robins,San Jose Sharks,yes,yes,no,Numbered /699
+RFWA-VD,2013-14 Retro Autographed Future Watch,Vincent Desharnais,Edmonton Oilers,yes,yes,no,Numbered /699
+RFWA-WC,2013-14 Retro Autographed Future Watch,Will Cuylle,New York Rangers,yes,yes,no,Numbered /699
+RFWA-WD,2013-14 Retro Autographed Future Watch,Walker Duehr,Calgary Flames,yes,yes,no,Numbered /699
+RFWA-WK,2013-14 Retro Autographed Future Watch,Wyatt Kaiser,Chicago Blackhawks,yes,yes,no,Numbered /699
+RFWA-YA,2013-14 Retro Autographed Future Watch,Yaroslav Askarov,Nashville Predators,yes,yes,no,Numbered /199
+RFWA-ZB,2013-14 Retro Autographed Future Watch,Zach Benson,Buffalo Sabres,yes,yes,no,Numbered /199
+C-AF,Chirography,Adam Fantilli,Columbus Blue Jackets,no,yes,no,
+C-AL,Chirography,Alexis Lafreniere,New York Rangers,no,yes,no,
+C-AR,Chirography,Artturi Lehkonen,Colorado Avalanche,no,yes,no,
+C-BM,Chirography,Ben Meyers,Colorado Avalanche,no,yes,no,
+C-CA,Chirography,Cam Atkinson,Philadelphia Flyers,no,yes,no,
+C-CC,Chirography,Connor Clifton,Boston Bruins,no,yes,no,
+C-CP,Chirography,Cole Perfetti,Winnipeg Jets,no,yes,no,
+C-CS,Chirography,Chandler Stephenson,Vegas Golden Knights,no,yes,no,
+C-CV,Chirography,Carter Verhaeghe,Florida Panthers,no,yes,no,
+C-FV,Chirography,Frank Vatrano,Anaheim Ducks,no,yes,no,
+C-JE,Chirography,Jordan Eberle,Seattle Kraken,no,yes,no,
+C-JG,Chirography,Jake Guentzel,Pittsburgh Penguins,no,yes,no,
+C-JP,Chirography,JJ Peterka,Buffalo Sabres,no,yes,no,
+C-KJ,Chirography,Kent Johnson,Columbus Blue Jackets,no,yes,no,
+C-KN,Chirography,Matthew Knies,Toronto Maple Leafs,no,yes,no,
+C-LC,Chirography,Logan Cooley,Arizona Coyotes,no,yes,no,
+C-LE,Chirography,Anders Lee,New York Islanders,no,yes,no,
+C-LR,Chirography,Lukas Reichel,Chicago Blackhawks,no,yes,no,
+C-LT,Chirography,Logan Thompson,Vegas Golden Knights,no,yes,no,
+C-MC,Chirography,Matthew Coronato,Calgary Flames,no,yes,no,
+C-MK,Chirography,Marco Kasper,Detroit Red Wings,no,yes,no,
+C-MN,Chirography,Martin Necas,Carolina Hurricanes,no,yes,no,
+C-MR,Chirography,Marco Rossi,Minnesota Wild,no,yes,no,
+C-MT,Chirography,Matthew Tkachuk,Florida Panthers,no,yes,no,
+C-NC,Chirography,Noah Cates,Philadelphia Flyers,no,yes,no,
+C-RT,Chirography,Robert Thomas,St. Louis Blues,no,yes,no,
+C-SA,Chirography,Juuse Saros,Nashville Predators,no,yes,no,
+C-SE,Chirography,Simon Edvinsson,Detroit Red Wings,no,yes,no,
+C-SK,Chirography,Spencer Knight,Florida Panthers,no,yes,no,
+C-SP,Chirography,Shane Pinto,Ottawa Senators,no,yes,no,
+C-TH,Chirography,Tomas Hertl,San Jose Sharks,no,yes,no,
+C-TR,Chirography,Taylor Raddysh,Chicago Blackhawks,no,yes,no,
+C-WE,Chirography,William Eklund,San Jose Sharks,no,yes,no,
+SPC-AL,Curated Signatures,Alexis Lafreniere,New York Rangers,no,yes,no,Numbered /25
+SPC-AM,Curated Signatures,Auston Matthews,Toronto Maple Leafs,no,yes,no,Numbered /10
+SPC-AN,Curated Signatures,Mikey Anderson,Los Angeles Kings,no,yes,no,Numbered /299
+SPC-AR,Curated Signatures,Aatu Raty,Vancouver Canucks,no,yes,no,Numbered /299
+SPC-AS,Curated Signatures,Andrei Svechnikov,Carolina Hurricanes,no,yes,no,Numbered /99
+SPC-AT,Curated Signatures,Alex Tuch,Buffalo Sabres,no,yes,no,Numbered /99
+SPC-AV,Curated Signatures,Andrei Vasilevskiy,Tampa Bay Lightning,no,yes,no,Numbered /25
+SPC-BC,Curated Signatures,Brandt Clarke,Los Angeles Kings,no,yes,no,Numbered /99
+SPC-BE,Curated Signatures,Matty Beniers,Seattle Kraken,no,yes,no,Numbered /25
+SPC-BJ,Curated Signatures,Boone Jenner,Columbus Blue Jackets,no,yes,no,Numbered /299
+SPC-BM,Curated Signatures,Brad Marchand,Boston Bruins,no,yes,no,Numbered /25
+SPC-CD,Curated Signatures,Connor Dewar,Minnesota Wild,no,yes,no,Numbered /299
+SPC-CM,Curated Signatures,Casey Mittelstadt,Buffalo Sabres,no,yes,no,Numbered /299
+SPC-CO,Curated Signatures,Connor McDavid,Edmonton Oilers,no,yes,no,Numbered /10
+SPC-CP,Curated Signatures,Colton Parayko,St. Louis Blues,no,yes,no,Numbered /99
+SPC-DG,Curated Signatures,Dylan Guenther,Arizona Coyotes,no,yes,no,Numbered /99
+SPC-DM,Curated Signatures,Dawson Mercer,New Jersey Devils,no,yes,no,Numbered /99
+SPC-DP,Curated Signatures,David Perron,Detroit Red Wings,no,yes,no,Numbered /299
+SPC-DT,Curated Signatures,Devon Toews,Colorado Avalanche,no,yes,no,Numbered /299
+SPC-EK,Curated Signatures,Joel Eriksson Ek,Minnesota Wild,no,yes,no,Numbered /299
+SPC-FG,Curated Signatures,Filip Gustavsson,Minnesota Wild,no,yes,no,Numbered /99
+SPC-FR,Curated Signatures,Filip Roos,Chicago Blackhawks,no,yes,no,Numbered /299
+SPC-FV,Curated Signatures,Frank Vatrano,Anaheim Ducks,no,yes,no,Numbered /299
+SPC-GV,Curated Signatures,Gabe Vilardi,Winnipeg Jets,no,yes,no,Numbered /99
+SPC-IS,Curated Signatures,Ilya Samsonov,Toronto Maple Leafs,no,yes,no,Numbered /99
+SPC-JA,Curated Signatures,Jack McBain,Arizona Coyotes,no,yes,no,Numbered /299
+SPC-JE,Curated Signatures,Jordan Eberle,Seattle Kraken,no,yes,no,Numbered /99
+SPC-JH,Curated Signatures,Jonathan Huberdeau,Calgary Flames,no,yes,no,Numbered /99
+SPC-JK,Curated Signatures,Jordan Kyrou,St. Louis Blues,no,yes,no,Numbered /25
+SPC-JM,Curated Signatures,Jared McCann,Seattle Kraken,no,yes,no,Numbered /99
+SPC-JN,Curated Signatures,Jake Neighbours,St. Louis Blues,no,yes,no,Numbered /99
+SPC-JP,Curated Signatures,JJ Peterka,Buffalo Sabres,no,yes,no,Numbered /99
+SPC-JS,Curated Signatures,Jake Sanderson,Ottawa Senators,no,yes,no,Numbered /99
+SPC-JY,Curated Signatures,Jesse Ylonen,Montreal Canadiens,no,yes,no,Numbered /299
+SPC-KH,Curated Signatures,Kevin Hayes,St. Louis Blues,no,yes,no,Numbered /299
+SPC-KJ,Curated Signatures,Kent Johnson,Columbus Blue Jackets,no,yes,no,Numbered /99
+SPC-KM,Curated Signatures,K'Andre Miller,New York Rangers,no,yes,no,Numbered /99
+SPC-KS,Curated Signatures,Kiefer Sherwood,Nashville Predators,no,yes,no,Numbered /299
+SPC-LR,Curated Signatures,Lukas Reichel,Chicago Blackhawks,no,yes,no,Numbered /99
+SPC-LT,Curated Signatures,Logan Thompson,Vegas Golden Knights,no,yes,no,Numbered /299
+SPC-MA,Curated Signatures,Jacob Markstrom,Calgary Flames,no,yes,no,Numbered /99
+SPC-MB,Curated Signatures,Mikael Backlund,Calgary Flames,no,yes,no,Numbered /299
+SPC-ME,Curated Signatures,Ben Meyers,Colorado Avalanche,no,yes,no,Numbered /299
+SPC-MF,Curated Signatures,Mario Ferraro,San Jose Sharks,no,yes,no,Numbered /299
+SPC-MJ,Curated Signatures,Jacob Middleton,Minnesota Wild,no,yes,no,Numbered /299
+SPC-MM,Curated Signatures,Mason Marchment,Dallas Stars,no,yes,no,Numbered /299
+SPC-MR,Curated Signatures,Marco Rossi,Minnesota Wild,no,yes,no,Numbered /299
+SPC-MT,Curated Signatures,Matthew Tkachuk,Florida Panthers,no,yes,no,Numbered /25
+SPC-ND,Curated Signatures,Noah Dobson,New York Islanders,no,yes,no,Numbered /299
+SPC-NL,Curated Signatures,Nils Lundkvist,Dallas Stars,no,yes,no,Numbered /299
+SPC-PA,Curated Signatures,Juuso Parssinen,Nashville Predators,no,yes,no,Numbered /299
+SPC-PC,Curated Signatures,Pheonix Copley,Los Angeles Kings,no,yes,no,Numbered /299
+SPC-PE,Curated Signatures,Cole Perfetti,Winnipeg Jets,no,yes,no,Numbered /99
+SPC-PG,Curated Signatures,Philipp Grubauer,Seattle Kraken,no,yes,no,Numbered /299
+SPC-PJ,Curated Signatures,Jeff Petry,Detroit Red Wings,no,yes,no,Numbered /299
+SPC-PK,Curated Signatures,Peyton Krebs,Buffalo Sabres,no,yes,no,Numbered /299
+SPC-RC,Curated Signatures,Ross Colton,Colorado Avalanche,no,yes,no,Numbered /299
+SPC-RH,Curated Signatures,Roope Hintz,Dallas Stars,no,yes,no,Numbered /99
+SPC-RR,Curated Signatures,Ryan Reaves,Toronto Maple Leafs,no,yes,no,Numbered /299
+SPC-SK,Curated Signatures,Spencer Knight,Florida Panthers,no,yes,no,Numbered /299
+SPC-SO,Curated Signatures,Ilya Sorokin,New York Islanders,no,yes,no,Numbered /25
+SPC-SP,Curated Signatures,Jared Spurgeon,Minnesota Wild,no,yes,no,Numbered /299
+SPC-SR,Curated Signatures,Sam Reinhart,Florida Panthers,no,yes,no,Numbered /99
+SPC-SW,Curated Signatures,Jeremy Swayman,Boston Bruins,no,yes,no,Numbered /99
+SPC-TH,Curated Signatures,Tyce Thompson,New Jersey Devils,no,yes,no,Numbered /299
+SPC-TJ,Curated Signatures,Tristan Jarry,Pittsburgh Penguins,no,yes,no,Numbered /99
+SPC-TR,Curated Signatures,Taylor Raddysh,Chicago Blackhawks,no,yes,no,Numbered /299
+SPC-TT,Curated Signatures,Tage Thompson,Buffalo Sabres,no,yes,no,Numbered /99
+SPC-WJ,Curated Signatures,Wyatt Johnston,Dallas Stars,no,yes,no,Numbered /99
+E-AT,Evolve Autographs,Alex Tuch,Buffalo Sabres,no,yes,no,
+E-CM,Evolve Autographs,Connor McDavid,Edmonton Oilers,no,yes,no,
+E-CV,Evolve Autographs,Carter Verhaeghe,Florida Panthers,no,yes,no,
+E-JM,Evolve Autographs,Jared McCann,Seattle Kraken,no,yes,no,
+E-JP,Evolve Autographs,Joe Pavelski,Dallas Stars,no,yes,no,
+E-KF,Evolve Autographs,Kevin Fiala,Los Angeles Kings,no,yes,no,
+E-MA,Evolve Autographs,Jonathan Marchessault,Vegas Golden Knights,no,yes,no,
+E-PB,Evolve Autographs,Patrice Bergeron,Boston Bruins,no,yes,no,
+E-RO,Evolve Autographs,Ryan O'Reilly,Toronto Maple Leafs,no,yes,no,
+E-SR,Evolve Autographs,Sam Reinhart,Florida Panthers,no,yes,no,
+E-TM,Evolve Autographs,Timo Meier,New Jersey Devils,no,yes,no,
+E-TT,Evolve Autographs,Tage Thompson,Buffalo Sabres,no,yes,no,
+LL-EL,Lectern Legends Signatures,Eric Lindros,Philadelphia Flyers,no,yes,no,Numbered /15
+LL-JI,Lectern Legends Signatures,Jarome Iginla,Calgary Flames,no,yes,no,Numbered /15
+LL-MD,Lectern Legends Signatures,Marcel Dionne,Los Angeles Kings,no,yes,no,Numbered /15
+LL-ML,Lectern Legends Signatures,Mario Lemieux,Pittsburgh Penguins,no,yes,no,Numbered /15
+LL-PR,Lectern Legends Signatures,Patrick Roy,Colorado Avalanche,no,yes,no,Numbered /15
+LL-SY,Lectern Legends Signatures,Steve Yzerman,Detroit Red Wings,no,yes,no,Numbered /15
+LL-WG,Lectern Legends Signatures,Wayne Gretzky,Edmonton Oilers,no,yes,no,Numbered /15
+MD-AT,Marks of Distinction Auto,Alex Tuch,Buffalo Sabres,no,yes,no,Numbered /25
+MD-AV,Marks of Distinction Auto,Andrei Vasilevskiy,Tampa Bay Lightning,no,yes,no,Numbered /25
+MD-BB,Marks of Distinction Auto,Brock Boeser,Vancouver Canucks,no,yes,no,Numbered /25
+MD-CB,Marks of Distinction Auto,Connor Bedard,Chicago Blackhawks,no,yes,no,Numbered /25
+MD-JE,Marks of Distinction Auto,Jack Eichel,Vegas Golden Knights,no,yes,no,Numbered /25
+MD-JO,Marks of Distinction Auto,Jake Oettinger,Dallas Stars,no,yes,no,Numbered /25
+MD-KC,Marks of Distinction Auto,Kyle Connor,Winnipeg Jets,no,yes,no,Numbered /25
+MD-LC,Marks of Distinction Auto,Logan Cooley,Arizona Coyotes,no,yes,no,Numbered /25
+MD-MB,Marks of Distinction Auto,Matty Beniers,Seattle Kraken,no,yes,no,Numbered /25
+MD-MF,Marks of Distinction Auto,Marc-Andre Fleury,Minnesota Wild,no,yes,no,Numbered /25
+MD-MH,Marks of Distinction Auto,Miro Heiskanen,Dallas Stars,no,yes,no,Numbered /25
+MD-MK,Marks of Distinction Auto,Matthew Knies,Toronto Maple Leafs,no,yes,no,Numbered /25
+MD-MR,Marks of Distinction Auto,Mikko Rantanen,Colorado Avalanche,no,yes,no,Numbered /25
+MD-MS,Marks of Distinction Auto,Mark Stone,Vegas Golden Knights,no,yes,no,Numbered /25
+MD-MT,Marks of Distinction Auto,Matthew Tkachuk,Florida Panthers,no,yes,no,Numbered /25
+MD-RO,Marks of Distinction Auto,Ryan O'Reilly,Nashville Predators,no,yes,no,Numbered /25
+MD-TF,Marks of Distinction Auto,Tyson Foerster,Philadelphia Flyers,no,yes,no,Numbered /25
+MD-TS,Marks of Distinction Auto,Tim Stutzle,Ottawa Senators,no,yes,no,Numbered /25
+MD-TT,Marks of Distinction Auto,Tage Thompson,Buffalo Sabres,no,yes,no,Numbered /25
+P-3,Pageantry Auto,Andrei Svechnikov,Carolina Hurricanes,no,yes,no,
+P-4,Pageantry Auto,Logan Thompson,Vegas Golden Knights,no,yes,no,
+P-6,Pageantry Auto,Jonatan Berggren,Detroit Red Wings,no,yes,no,
+P-9,Pageantry Auto,Kaiden Guhle,Montreal Canadiens,no,yes,no,
+P-10,Pageantry Auto,Philipp Grubauer,Seattle Kraken,no,yes,no,
+P-12,Pageantry Auto,Connor Dewar,Minnesota Wild,no,yes,no,
+P-15,Pageantry Auto,David Perron,Detroit Red Wings,no,yes,no,
+P-16,Pageantry Auto,John Carlson,Washington Capitals,no,yes,no,
+P-17,Pageantry Auto,Jared McCann,Seattle Kraken,no,yes,no,
+P-18,Pageantry Auto,Mikko Rantanen,Colorado Avalanche,no,yes,no,
+P-19,Pageantry Auto,Filip Roos,Chicago Blackhawks,no,yes,no,
+P-20,Pageantry Auto,Dawson Mercer,New Jersey Devils,no,yes,no,
+P-21,Pageantry Auto,Filip Gustavsson,Minnesota Wild,no,yes,no,
+P-22,Pageantry Auto,K'Andre Miller,New York Rangers,no,yes,no,
+P-23,Pageantry Auto,Casey Mittelstadt,Buffalo Sabres,no,yes,no,
+P-25,Pageantry Auto,Colton Parayko,St. Louis Blues,no,yes,no,
+P-26,Pageantry Auto,Brock Boeser,Vancouver Canucks,no,yes,no,
+P-27,Pageantry Auto,Mario Ferraro,San Jose Sharks,no,yes,no,
+P-28,Pageantry Auto,Tristan Jarry,Pittsburgh Penguins,no,yes,no,
+P-33,Pageantry Auto,Jacob Middleton,Minnesota Wild,no,yes,no,
+P-34,Pageantry Auto,Cole Sillinger,Columbus Blue Jackets,no,yes,no,
+P-36,Pageantry Auto,Brady Tkachuk,Ottawa Senators,no,yes,no,
+P-38,Pageantry Auto,Chandler Stephenson,Vegas Golden Knights,no,yes,no,
+P-39,Pageantry Auto,Mikey Anderson,Los Angeles Kings,no,yes,no,
+P-43,Pageantry Auto,Ryan Reaves,Toronto Maple Leafs,no,yes,no,
+P-46,Pageantry Auto,Mason Marchment,Dallas Stars,no,yes,no,
+P-47,Pageantry Auto,Connor Clifton,Boston Bruins,no,yes,no,
+P-48,Pageantry Auto,Nick Perbix,Tampa Bay Lightning,no,yes,no,
+P-49,Pageantry Auto,Peyton Krebs,Buffalo Sabres,no,yes,no,
+P-50,Pageantry Auto,Kyle Connor,Winnipeg Jets,no,yes,no,
+P-53,Pageantry Auto,Gerry Cheevers,Boston Bruins,no,yes,no,
+P-54,Pageantry Auto,Mike Modano,Dallas Stars,no,yes,no,
+P-55,Pageantry Auto,Andy Moog,Edmonton Oilers,no,yes,no,
+P-56,Pageantry Auto,Patrice Bergeron,Boston Bruins,no,yes,no,
+P-57,Pageantry Auto,Ryan Getzlaf,Anaheim Ducks,no,yes,no,
+P-58,Pageantry Auto,Marcel Dionne,Los Angeles Kings,no,yes,no,
+P-59,Pageantry Auto,Larry Robinson,Montreal Canadiens,no,yes,no,
+P-60,Pageantry Auto,Rogie Vachon,Los Angeles Kings,no,yes,no,
+P-61,Pageantry Auto,Connor Bedard,Chicago Blackhawks,no,yes,no,
+P-62,Pageantry Auto,Adam Fantilli,Columbus Blue Jackets,no,yes,no,
+P-63,Pageantry Auto,Logan Cooley,Arizona Coyotes,no,yes,no,
+P-64,Pageantry Auto,Matthew Knies,Toronto Maple Leafs,no,yes,no,
+P-65,Pageantry Auto,Ridly Greig,Ottawa Senators,no,yes,no,
+P-66,Pageantry Auto,Simon Edvinsson,Detroit Red Wings,no,yes,no,
+P-67,Pageantry Auto,Pavel Mintyukov,Anaheim Ducks,no,yes,no,
+P-68,Pageantry Auto,Luke Hughes,New Jersey Devils,no,yes,no,Numbered /1
+P-69,Pageantry Auto,Tyson Foerster,Philadelphia Flyers,no,yes,no,
+P-70,Pageantry Auto,Yaroslav Askarov,Nashville Predators,no,yes,no,
+P-71,Pageantry Auto,Devon Levi,Buffalo Sabres,no,yes,no,
+P-72,Pageantry Auto,Will Cuylle,New York Rangers,no,yes,no,
+P-73,Pageantry Auto,Akito Hirose,Vancouver Canucks,no,yes,no,
+P-75,Pageantry Auto,Sean Farrell,Montreal Canadiens,no,yes,no,
+P-76,Pageantry Auto,Matthew Kessel,St. Louis Blues,no,yes,no,
+P-77,Pageantry Auto,Dustin Wolf,Calgary Flames,no,yes,no,
+P-78,Pageantry Auto,Leo Carlsson,Anaheim Ducks,no,yes,no,
+P-79,Pageantry Auto,Tye Kartye,Seattle Kraken,no,yes,no,
+P-81,Pageantry Auto,Matthew Poitras,Boston Bruins,no,yes,no,
+P-82,Pageantry Auto,Arnaud Durandeau,New York Islanders,no,yes,no,
+P-83,Pageantry Auto,Matthew Coronato,Calgary Flames,no,yes,no,
+P-84,Pageantry Auto,William Dufour,New York Islanders,no,yes,no,
+P-85,Pageantry Auto,Vincent Desharnais,Edmonton Oilers,no,yes,no,
+P-86,Pageantry Auto,Zach Benson,Buffalo Sabres,no,yes,no,
+P-88,Pageantry Auto,Jakob Pelletier,Calgary Flames,no,yes,no,
+P-90,Pageantry Auto,Marco Kasper,Detroit Red Wings,no,yes,no,
+SOTT-AL,Sign of the Times Auto,Anders Lee,New York Islanders,no,yes,no,
+SOTT-AM,Sign of the Times Auto,Auston Matthews,Toronto Maple Leafs,no,yes,no,
+SOTT-AN,Sign of the Times Auto,Alex Newhook,Montreal Canadiens,no,yes,no,
+SOTT-AX,Sign of the Times Auto,Arber Xhekaj,Montreal Canadiens,no,yes,no,
+SOTT-BA,Sign of the Times Auto,Mikael Backlund,Calgary Flames,no,yes,no,
+SOTT-BM,Sign of the Times Auto,Ben Meyers,Colorado Avalanche,no,yes,no,
+SOTT-CA,Sign of the Times Auto,Cam Atkinson,Philadelphia Flyers,no,yes,no,
+SOTT-CC,Sign of the Times Auto,Connor Clifton,Buffalo Sabres,no,yes,no,
+SOTT-CD,Sign of the Times Auto,Connor Dewar,Minnesota Wild,no,yes,no,
+SOTT-CP,Sign of the Times Auto,Cal Petersen,Los Angeles Kings,no,yes,no,
+SOTT-CS,Sign of the Times Auto,Chandler Stephenson,Vegas Golden Knights,no,yes,no,
+SOTT-DG,Sign of the Times Auto,Dylan Guenther,Arizona Coyotes,no,yes,no,
+SOTT-DP,Sign of the Times Auto,David Perron,Detroit Red Wings,no,yes,no,
+SOTT-DT,Sign of the Times Auto,Devon Toews,Colorado Avalanche,no,yes,no,
+SOTT-EB,Sign of the Times Auto,Jordan Eberle,Seattle Kraken,no,yes,no,
+SOTT-FG,Sign of the Times Auto,Filip Gustavsson,Minnesota Wild,no,yes,no,
+SOTT-FR,Sign of the Times Auto,Filip Roos,Chicago Blackhawks,no,yes,no,
+SOTT-GV,Sign of the Times Auto,Gabe Vilardi,Winnipeg Jets,no,yes,no,
+SOTT-JE,Sign of the Times Auto,Joel Eriksson Ek,Minnesota Wild,no,yes,no,
+SOTT-JH,Sign of the Times Auto,Jonathan Huberdeau,Calgary Flames,no,yes,no,
+SOTT-JJ,Sign of the Times Auto,JJ Peterka,Buffalo Sabres,no,yes,no,
+SOTT-JN,Sign of the Times Auto,Jake Neighbours,St. Louis Blues,no,yes,no,
+SOTT-JP,Sign of the Times Auto,Jeff Petry,Detroit Red Wings,no,yes,no,
+SOTT-JS,Sign of the Times Auto,Juuse Saros,Nashville Predators,no,yes,no,
+SOTT-JW,Sign of the Times Auto,Joseph Woll,Toronto Maple Leafs,no,yes,no,
+SOTT-JY,Sign of the Times Auto,Jesse Ylonen,Montreal Canadiens,no,yes,no,
+SOTT-JZ,Sign of the Times Auto,Jason Zucker,Arizona Coyotes,no,yes,no,
+SOTT-KF,Sign of the Times Auto,Kevin Fiala,Los Angeles Kings,no,yes,no,
+SOTT-KK,Sign of the Times Auto,Kasperi Kapanen,St. Louis Blues,no,yes,no,
+SOTT-KL,Sign of the Times Auto,Kevin Labanc,San Jose Sharks,no,yes,no,
+SOTT-KM,Sign of the Times Auto,K'Andre Miller,New York Rangers,no,yes,no,
+SOTT-KS,Sign of the Times Auto,Kiefer Sherwood,Nashville Predators,no,yes,no,
+SOTT-LR,Sign of the Times Auto,Lukas Reichel,Chicago Blackhawks,no,yes,no,
+SOTT-LT,Sign of the Times Auto,Logan Thompson,Vegas Golden Knights,no,yes,no,
+SOTT-LU,Sign of the Times Auto,Anton Lundell,Florida Panthers,no,yes,no,
+SOTT-MA,Sign of the Times Auto,Mikey Anderson,Los Angeles Kings,no,yes,no,
+SOTT-MB,Sign of the Times Auto,Michael Bunting,Carolina Hurricanes,no,yes,no,
+SOTT-ME,Sign of the Times Auto,Mason Marchment,Dallas Stars,no,yes,no,
+SOTT-MF,Sign of the Times Auto,Mario Ferraro,San Jose Sharks,no,yes,no,
+SOTT-MH,Sign of the Times Auto,Miro Heiskanen,Dallas Stars,no,yes,no,
+SOTT-MI,Sign of the Times Auto,Jacob Middleton,Minnesota Wild,no,yes,no,
+SOTT-MJ,Sign of the Times Auto,Jack McBain,Arizona Coyotes,no,yes,no,
+SOTT-MN,Sign of the Times Auto,Martin Necas,Carolina Hurricanes,no,yes,no,
+SOTT-NC,Sign of the Times Auto,Noah Cates,Philadelphia Flyers,no,yes,no,
+SOTT-NH,Sign of the Times Auto,Nico Hischier,New Jersey Devils,no,yes,no,
+SOTT-NL,Sign of the Times Auto,Nils Lundkvist,Dallas Stars,no,yes,no,
+SOTT-NP,Sign of the Times Auto,Nick Perbix,Tampa Bay Lightning,no,yes,no,
+SOTT-PA,Sign of the Times Auto,Juuso Parssinen,Nashville Predators,no,yes,no,
+SOTT-PC,Sign of the Times Auto,Pheonix Copley,Los Angeles Kings,no,yes,no,
+SOTT-PE,Sign of the Times Auto,Cole Perfetti,Winnipeg Jets,no,yes,no,
+SOTT-PG,Sign of the Times Auto,Philipp Grubauer,Seattle Kraken,no,yes,no,
+SOTT-PK,Sign of the Times Auto,Peyton Krebs,Buffalo Sabres,no,yes,no,
+SOTT-RC,Sign of the Times Auto,Ross Colton,Colorado Avalanche,no,yes,no,
+SOTT-RS,Sign of the Times Auto,Ryan Strome,Anaheim Ducks,no,yes,no,
+SOTT-SG,Sign of the Times Auto,Samuel Girard,Colorado Avalanche,no,yes,no,
+SOTT-SK,Sign of the Times Auto,Spencer Knight,Florida Panthers,no,yes,no,
+SOTT-SR,Sign of the Times Auto,Sam Reinhart,Florida Panthers,no,yes,no,
+SOTT-TE,Sign of the Times Auto,Troy Terry,Anaheim Ducks,no,yes,no,
+SOTT-TH,Sign of the Times Auto,Tyce Thompson,New Jersey Devils,no,yes,no,
+SOTT-TK,Sign of the Times Auto,Torey Krug,St. Louis Blues,no,yes,no,
+SOTT-TR,Sign of the Times Auto,Taylor Raddysh,Chicago Blackhawks,no,yes,no,
+SOTT-TS,Sign of the Times Auto,Tim Stutzle,Ottawa Senators,no,yes,no,
+SOTT-TT,Sign of the Times Auto,Teuvo Teravainen,Carolina Hurricanes,no,yes,no,
+SOTT-AL,Sign of the Times Mystery Black,Anders Lee,New York Islanders,no,yes,no,Numbered /49
+SOTT-AN,Sign of the Times Mystery Black,Alex Newhook,Montreal Canadiens,no,yes,no,Numbered /25
+SOTT-AX,Sign of the Times Mystery Black,Arber Xhekaj,Montreal Canadiens,no,yes,no,Numbered /49
+SOTT-BA,Sign of the Times Mystery Black,Mikael Backlund,Calgary Flames,no,yes,no,Numbered /25
+SOTT-BJ,Sign of the Times Mystery Black,Boone Jenner,Columbus Blue Jackets,no,yes,no,Numbered /49
+SOTT-BM,Sign of the Times Mystery Black,Ben Meyers,Colorado Avalanche,no,yes,no,Numbered /49
+SOTT-CA,Sign of the Times Mystery Black,Cam Atkinson,Philadelphia Flyers,no,yes,no,Numbered /49
+SOTT-CC,Sign of the Times Mystery Black,Connor Clifton,Buffalo Sabres,no,yes,no,Numbered /49
+SOTT-CD,Sign of the Times Mystery Black,Connor Dewar,Minnesota Wild,no,yes,no,Numbered /49
+SOTT-CP,Sign of the Times Mystery Black,Cal Petersen,Los Angeles Kings,no,yes,no,Numbered /49
+SOTT-CS,Sign of the Times Mystery Black,Chandler Stephenson,Vegas Golden Knights,no,yes,no,Numbered /49
+SOTT-DG,Sign of the Times Mystery Black,Dylan Guenther,Arizona Coyotes,no,yes,no,Numbered /25
+SOTT-DP,Sign of the Times Mystery Black,David Perron,Detroit Red Wings,no,yes,no,Numbered /49
+SOTT-DT,Sign of the Times Mystery Black,Devon Toews,Colorado Avalanche,no,yes,no,Numbered /49
+SOTT-EB,Sign of the Times Mystery Black,Jordan Eberle,Seattle Kraken,no,yes,no,Numbered /49
+SOTT-FG,Sign of the Times Mystery Black,Filip Gustavsson,Minnesota Wild,no,yes,no,Numbered /25
+SOTT-FR,Sign of the Times Mystery Black,Filip Roos,Chicago Blackhawks,no,yes,no,Numbered /49
+SOTT-GV,Sign of the Times Mystery Black,Gabe Vilardi,Winnipeg Jets,no,yes,no,Numbered /25
+SOTT-JE,Sign of the Times Mystery Black,Joel Eriksson Ek,Minnesota Wild,no,yes,no,Numbered /49
+SOTT-JH,Sign of the Times Mystery Black,Jonathan Huberdeau,Calgary Flames,no,yes,no,Numbered /25
+SOTT-JJ,Sign of the Times Mystery Black,JJ Peterka,Buffalo Sabres,no,yes,no,Numbered /25
+SOTT-JN,Sign of the Times Mystery Black,Jake Neighbours,St. Louis Blues,no,yes,no,Numbered /25
+SOTT-JP,Sign of the Times Mystery Black,Jeff Petry,Detroit Red Wings,no,yes,no,Numbered /49
+SOTT-JS,Sign of the Times Mystery Black,Juuse Saros,Nashville Predators,no,yes,no,Numbered /49
+SOTT-JW,Sign of the Times Mystery Black,Joseph Woll,Toronto Maple Leafs,no,yes,no,Numbered /49
+SOTT-JY,Sign of the Times Mystery Black,Jesse Ylonen,Montreal Canadiens,no,yes,no,Numbered /49
+SOTT-JZ,Sign of the Times Mystery Black,Jason Zucker,Arizona Coyotes,no,yes,no,Numbered /49
+SOTT-KF,Sign of the Times Mystery Black,Kevin Fiala,Los Angeles Kings,no,yes,no,Numbered /49
+SOTT-KK,Sign of the Times Mystery Black,Kasperi Kapanen,St. Louis Blues,no,yes,no,Numbered /49
+SOTT-KL,Sign of the Times Mystery Black,Kevin Labanc,San Jose Sharks,no,yes,no,Numbered /49
+SOTT-KM,Sign of the Times Mystery Black,K'Andre Miller,New York Rangers,no,yes,no,Numbered /49
+SOTT-KS,Sign of the Times Mystery Black,Kiefer Sherwood,Nashville Predators,no,yes,no,Numbered /49
+SOTT-LR,Sign of the Times Mystery Black,Lukas Reichel,Chicago Blackhawks,no,yes,no,Numbered /25
+SOTT-LT,Sign of the Times Mystery Black,Logan Thompson,Vegas Golden Knights,no,yes,no,Numbered /25
+SOTT-MA,Sign of the Times Mystery Black,Mikey Anderson,Los Angeles Kings,no,yes,no,Numbered /49
+SOTT-MB,Sign of the Times Mystery Black,Michael Bunting,Carolina Hurricanes,no,yes,no,Numbered /25
+SOTT-ME,Sign of the Times Mystery Black,Mason Marchment,Dallas Stars,no,yes,no,Numbered /49
+SOTT-MF,Sign of the Times Mystery Black,Mario Ferraro,San Jose Sharks,no,yes,no,Numbered /49
+SOTT-MH,Sign of the Times Mystery Black,Miro Heiskanen,Dallas Stars,no,yes,no,Numbered /25
+SOTT-MI,Sign of the Times Mystery Black,Jacob Middleton,Minnesota Wild,no,yes,no,Numbered /49
+SOTT-MJ,Sign of the Times Mystery Black,Jack McBain,Arizona Coyotes,no,yes,no,Numbered /49
+SOTT-MN,Sign of the Times Mystery Black,Martin Necas,Carolina Hurricanes,no,yes,no,Numbered /49
+SOTT-NC,Sign of the Times Mystery Black,Noah Cates,Philadelphia Flyers,no,yes,no,Numbered /49
+SOTT-NH,Sign of the Times Mystery Black,Nico Hischier,New Jersey Devils,no,yes,no,Numbered /25
+SOTT-NL,Sign of the Times Mystery Black,Nils Lundkvist,Dallas Stars,no,yes,no,Numbered /49
+SOTT-NP,Sign of the Times Mystery Black,Nick Perbix,Tampa Bay Lightning,no,yes,no,Numbered /49
+SOTT-PA,Sign of the Times Mystery Black,Juuso Parssinen,Nashville Predators,no,yes,no,Numbered /49
+SOTT-PC,Sign of the Times Mystery Black,Pheonix Copley,Los Angeles Kings,no,yes,no,Numbered /49
+SOTT-PE,Sign of the Times Mystery Black,Cole Perfetti,Winnipeg Jets,no,yes,no,Numbered /49
+SOTT-PG,Sign of the Times Mystery Black,Philipp Grubauer,Seattle Kraken,no,yes,no,Numbered /49
+SOTT-PK,Sign of the Times Mystery Black,Peyton Krebs,Buffalo Sabres,no,yes,no,Numbered /49
+SOTT-RC,Sign of the Times Mystery Black,Ross Colton,Colorado Avalanche,no,yes,no,Numbered /49
+SOTT-RS,Sign of the Times Mystery Black,Ryan Strome,Anaheim Ducks,no,yes,no,Numbered /49
+SOTT-SG,Sign of the Times Mystery Black,Samuel Girard,Colorado Avalanche,no,yes,no,Numbered /49
+SOTT-SK,Sign of the Times Mystery Black,Spencer Knight,Florida Panthers,no,yes,no,Numbered /25
+SOTT-SR,Sign of the Times Mystery Black,Sam Reinhart,Florida Panthers,no,yes,no,Numbered /49
+SOTT-TE,Sign of the Times Mystery Black,Troy Terry,Anaheim Ducks,no,yes,no,Numbered /25
+SOTT-TH,Sign of the Times Mystery Black,Tyce Thompson,New Jersey Devils,no,yes,no,Numbered /49
+SOTT-TK,Sign of the Times Mystery Black,Torey Krug,St. Louis Blues,no,yes,no,Numbered /49
+SOTT-TR,Sign of the Times Mystery Black,Taylor Raddysh,Chicago Blackhawks,no,yes,no,Numbered /49
+SOTT-TS,Sign of the Times Mystery Black,Tim Stutzle,Ottawa Senators,no,yes,no,Numbered /15
+SOTT-TT,Sign of the Times Mystery Black,Teuvo Teravainen,Carolina Hurricanes,no,yes,no,Numbered /25
+SOTTR-AF,Sign of the Times Rookies Auto,Adam Fantilli,Columbus Blue Jackets,yes,yes,no,
+SOTTR-CB,Sign of the Times Rookies Auto,Connor Bedard,Chicago Blackhawks,yes,yes,no,
+SOTTR-DL,Sign of the Times Rookies Auto,Devon Levi,Buffalo Sabres,yes,yes,no,
+SOTTR-DW,Sign of the Times Rookies Auto,Dustin Wolf,Calgary Flames,yes,yes,no,
+SOTTR-JP,Sign of the Times Rookies Auto,Jakob Pelletier,Calgary Flames,yes,yes,no,
+SOTTR-KN,Sign of the Times Rookies Auto,Matthew Knies,Toronto Maple Leafs,yes,yes,no,
+SOTTR-LC,Sign of the Times Rookies Auto,Leo Carlsson,Anaheim Ducks,yes,yes,no,
+SOTTR-MK,Sign of the Times Rookies Auto,Marco Kasper,Detroit Red Wings,yes,yes,no,
+SOTTR-RG,Sign of the Times Rookies Auto,Ridly Greig,Ottawa Senators,yes,yes,no,
+SOTTR-SB,Sign of the Times Rookies Auto,Samuel Bolduc,New York Islanders,yes,yes,no,
+SOTTR-SE,Sign of the Times Rookies Auto,Simon Edvinsson,Detroit Red Wings,yes,yes,no,
+SOTTR-TF,Sign of the Times Rookies Auto,Tyson Foerster,Philadelphia Flyers,yes,yes,no,
+SOTTR-WC,Sign of the Times Rookies Auto,Will Cuylle,New York Rangers,yes,yes,no,
+SOTTR-YA,Sign of the Times Rookies Auto,Yaroslav Askarov,Nashville Predators,yes,yes,no,
+SOTTR-AF,Sign of the Times Rookies Mystery Black,Adam Fantilli,Columbus Blue Jackets,yes,yes,no,"Numbered /25; Inscribed ""7/13/24"""
+SOTTR-CB,Sign of the Times Rookies Mystery Black,Connor Bedard,Chicago Blackhawks,yes,yes,no,"Numbered /25; Inscribed ""7/28/24"""
+SOTTR-DL,Sign of the Times Rookies Mystery Black,Devon Levi,Buffalo Sabres,yes,yes,no,"Numbered /25; Inscribed ""6/11/24"""
+SOTTR-DW,Sign of the Times Rookies Mystery Black,Dustin Wolf,Calgary Flames,yes,yes,no,"Numbered /25; Inscribed ""6/12/24"""
+SOTTR-JP,Sign of the Times Rookies Mystery Black,Jakob Pelletier,Calgary Flames,yes,yes,no,"Numbered /25; Inscribed ""6/06/24"""
+SOTTR-KN,Sign of the Times Rookies Mystery Black,Matthew Knies,Toronto Maple Leafs,yes,yes,no,"Numbered /25; Inscribed ""5/19/24"""
+SOTTR-LC,Sign of the Times Rookies Mystery Black,Leo Carlsson,Anaheim Ducks,yes,yes,no,"Numbered /25; Inscribed ""5/15/24"""
+SOTTR-LH,Sign of the Times Rookies Mystery Black,Luke Hughes,New Jersey Devils,yes,yes,no,Numbered /25
+SOTTR-MK,Sign of the Times Rookies Mystery Black,Marco Kasper,Detroit Red Wings,yes,yes,no,"Numbered /25; Inscribed ""2024/08/05"""
+SOTTR-RG,Sign of the Times Rookies Mystery Black,Ridly Greig,Ottawa Senators,yes,yes,no,"Numbered /25; Inscribed ""6/06/24"""
+SOTTR-SB,Sign of the Times Rookies Mystery Black,Samuel Bolduc,New York Islanders,yes,yes,no,"Numbered /25; Inscribed ""5/29/24"""
+SOTTR-SE,Sign of the Times Rookies Mystery Black,Simon Edvinsson,Detroit Red Wings,yes,yes,no,"Numbered /25; Inscribed ""8/7/24"""
+SOTTR-TF,Sign of the Times Rookies Mystery Black,Tyson Foerster,Philadelphia Flyers,yes,yes,no,"Numbered /25; Inscribed ""6/27/24"""
+SOTTR-WC,Sign of the Times Rookies Mystery Black,Will Cuylle,New York Rangers,yes,yes,no,"Numbered /25; Inscribed ""5/12/24"""
+SOTTR-YA,Sign of the Times Rookies Mystery Black,Yaroslav Askarov,Nashville Predators,yes,yes,no,"Numbered /25; Inscribed ""5/07/24"""
+UDA-AD,UD Authentics Autographs,Alex DeBrincat,Detroit Red Wings,no,yes,no,
+UDA-AL,UD Authentics Autographs,Artturi Lehkonen,Colorado Avalanche,no,yes,no,
+UDA-AM,UD Authentics Autographs,Auston Matthews,Toronto Maple Leafs,no,yes,no,
+UDA-AN,UD Authentics Autographs,Alex Newhook,Colorado Avalanche,no,yes,no,
+UDA-AR,UD Authentics Autographs,Aatu Raty,Vancouver Canucks,no,yes,no,
+UDA-AT,UD Authentics Autographs,Alex Tuch,Buffalo Sabres,no,yes,no,
+UDA-AV,UD Authentics Autographs,Andrei Vasilevskiy,Tampa Bay Lightning,no,yes,no,
+UDA-AX,UD Authentics Autographs,Arber Xhekaj,Montreal Canadiens,no,yes,no,
+UDA-BC,UD Authentics Autographs,Brandt Clarke,Los Angeles Kings,no,yes,no,
+UDA-BK,UD Authentics Autographs,Boris Katchouk,Chicago Blackhawks,no,yes,no,
+UDA-BM,UD Authentics Autographs,Brad Marchand,Boston Bruins,no,yes,no,
+UDA-BO,UD Authentics Autographs,Matt Boldy,Minnesota Wild,no,yes,no,
+UDA-BT,UD Authentics Autographs,Brady Tkachuk,Ottawa Senators,no,yes,no,
+UDA-BU,UD Authentics Autographs,Brent Burns,Carolina Hurricanes,no,yes,no,
+UDA-CC,UD Authentics Autographs,Connor Clifton,Boston Bruins,no,yes,no,
+UDA-CH,UD Authentics Autographs,Connor Hellebuyck,Winnipeg Jets,no,yes,no,
+UDA-CP,UD Authentics Autographs,Colton Parayko,St. Louis Blues,no,yes,no,
+UDA-CS,UD Authentics Autographs,Cole Sillinger,Columbus Blue Jackets,no,yes,no,
+UDA-CV,UD Authentics Autographs,Carter Verhaeghe,Florida Panthers,no,yes,no,
+UDA-DM,UD Authentics Autographs,Dawson Mercer,New Jersey Devils,no,yes,no,
+UDA-FG,UD Authentics Autographs,Filip Gustavsson,Minnesota Wild,no,yes,no,
+UDA-IS,UD Authentics Autographs,Ilya Sorokin,New York Islanders,no,yes,no,
+UDA-JK,UD Authentics Autographs,Jordan Kyrou,St. Louis Blues,no,yes,no,
+UDA-JM,UD Authentics Autographs,Jared McCann,Seattle Kraken,no,yes,no,
+UDA-JN,UD Authentics Autographs,Jake Neighbours,St. Louis Blues,no,yes,no,
+UDA-JO,UD Authentics Autographs,Jake Oettinger,Dallas Stars,no,yes,no,
+UDA-JP,UD Authentics Autographs,Jeff Petry,Pittsburgh Penguins,no,yes,no,
+UDA-JS,UD Authentics Autographs,Jake Sanderson,Ottawa Senators,no,yes,no,
+UDA-JU,UD Authentics Autographs,Juuse Saros,Nashville Predators,no,yes,no,
+UDA-KC,UD Authentics Autographs,Kyle Connor,Winnipeg Jets,no,yes,no,
+UDA-KG,UD Authentics Autographs,Kaiden Guhle,Montreal Canadiens,no,yes,no,
+UDA-LT,UD Authentics Autographs,Logan Thompson,Vegas Golden Knights,no,yes,no,
+UDA-MA,UD Authentics Autographs,Mikey Anderson,Los Angeles Kings,no,yes,no,
+UDA-MB,UD Authentics Autographs,Matty Beniers,Seattle Kraken,no,yes,no,
+UDA-MC,UD Authentics Autographs,Connor McDavid,Edmonton Oilers,no,yes,no,
+UDA-MF,UD Authentics Autographs,Marc-Andre Fleury,Minnesota Wild,no,yes,no,
+UDA-MH,UD Authentics Autographs,Miro Heiskanen,Dallas Stars,no,yes,no,
+UDA-MN,UD Authentics Autographs,Martin Necas,Carolina Hurricanes,no,yes,no,
+UDA-MR,UD Authentics Autographs,Mikko Rantanen,Colorado Avalanche,no,yes,no,
+UDA-MS,UD Authentics Autographs,Mark Stone,Vegas Golden Knights,no,yes,no,
+UDA-MT,UD Authentics Autographs,Matthew Tkachuk,Florida Panthers,no,yes,no,
+UDA-ND,UD Authentics Autographs,Noah Dobson,New York Islanders,no,yes,no,
+UDA-NH,UD Authentics Autographs,Nico Hischier,New Jersey Devils,no,yes,no,
+UDA-OP,UD Authentics Autographs,Owen Power,Buffalo Sabres,no,yes,no,
+UDA-PA,UD Authentics Autographs,Joe Pavelski,Dallas Stars,no,yes,no,
+UDA-PG,UD Authentics Autographs,Philipp Grubauer,Seattle Kraken,no,yes,no,
+UDA-PI,UD Authentics Autographs,Shane Pinto,Ottawa Senators,no,yes,no,
+UDA-QH,UD Authentics Autographs,Quinn Hughes,Vancouver Canucks,no,yes,no,
+UDA-RC,UD Authentics Autographs,Ross Colton,Tampa Bay Lightning,no,yes,no,
+UDA-RH,UD Authentics Autographs,Roope Hintz,Dallas Stars,no,yes,no,
+UDA-RT,UD Authentics Autographs,Robert Thomas,St. Louis Blues,no,yes,no,
+UDA-SJ,UD Authentics Autographs,Jared Spurgeon,Minnesota Wild,no,yes,no,
+UDA-SL,UD Authentics Autographs,Juraj Slafkovsky,Montreal Canadiens,no,yes,no,
+UDA-SP,UD Authentics Autographs,Shane Pinto,Ottawa Senators,no,yes,no,
+UDA-SW,UD Authentics Autographs,Jeremy Swayman,Boston Bruins,no,yes,no,
+UDA-TA,UD Authentics Autographs,Tage Thompson,Buffalo Sabres,no,yes,no,
+UDA-TH,UD Authentics Autographs,Tomas Hertl,San Jose Sharks,no,yes,no,
+UDA-TS,UD Authentics Autographs,Tim Stutzle,Ottawa Senators,no,yes,no,
+UDA-TT,UD Authentics Autographs,Teuvo Teravainen,Carolina Hurricanes,no,yes,no,
+UDA-WE,UD Authentics Autographs,William Eklund,San Jose Sharks,no,yes,no,
+UDA-WJ,UD Authentics Autographs,Wyatt Johnston,Dallas Stars,no,yes,no,
+UDAP-AL,UD Authentics Auto Patch,Alexis Lafreniere,New York Rangers,no,yes,yes,Numbered /49
+UDAP-AM,UD Authentics Auto Patch,Auston Matthews,Toronto Maple Leafs,no,yes,yes,Numbered /25
+UDAP-AS,UD Authentics Auto Patch,Andrei Svechnikov,Carolina Hurricanes,no,yes,yes,Numbered /49
+UDAP-BT,UD Authentics Auto Patch,Brady Tkachuk,Ottawa Senators,no,yes,yes,Numbered /49
+UDAP-CM,UD Authentics Auto Patch,Connor McDavid,Edmonton Oilers,no,yes,yes,Numbered /25
+UDAP-DH,UD Authentics Auto Patch,Dominik Hasek,Chicago Blackhawks,no,yes,yes,Numbered /25
+UDAP-HL,UD Authentics Auto Patch,Henrik Lundqvist,New York Rangers,no,yes,yes,Numbered /25
+UDAP-IS,UD Authentics Auto Patch,Ilya Sorokin,New York Islanders,no,yes,yes,Numbered /49
+UDAP-JH,UD Authentics Auto Patch,Jonathan Huberdeau,Calgary Flames,no,yes,yes,Numbered /49
+UDAP-JP,UD Authentics Auto Patch,Joe Pavelski,Dallas Stars,no,yes,yes,Numbered /49
+UDAP-JS,UD Authentics Auto Patch,Juraj Slafkovsky,Montreal Canadiens,no,yes,yes,Numbered /49
+UDAP-JT,UD Authentics Auto Patch,Joe Thornton,San Jose Sharks,no,yes,yes,Numbered /49
+UDAP-ML,UD Authentics Auto Patch,Mario Lemieux,Pittsburgh Penguins,no,yes,yes,Numbered /25
+UDAP-MT,UD Authentics Auto Patch,Matthew Tkachuk,Florida Panthers,no,yes,yes,Numbered /49
+UDAP-NS,UD Authentics Auto Patch,Nick Suzuki,Montreal Canadiens,no,yes,yes,Numbered /49
+UDAP-RB,UD Authentics Auto Patch,Ray Bourque,Boston Bruins,no,yes,yes,Numbered /25
+UDAP-SY,UD Authentics Auto Patch,Steve Yzerman,Detroit Red Wings,no,yes,yes,Numbered /25
+UDAP-TT,UD Authentics Auto Patch,Tage Thompson,Buffalo Sabres,no,yes,yes,Numbered /49
+UDAP-WG,UD Authentics Auto Patch,Wayne Gretzky,Los Angeles Kings,no,yes,yes,Numbered /25
+178,Acetate Retro Future Watch,Max Pacioretty,Montreal Canadiens,no,no,no,
+224,Acetate Retro Future Watch,Josh Bailey,New York Islanders,no,no,no,
+231,Acetate Retro Future Watch,Alex Pietrangelo,St. Louis Blues,no,no,no,
+237,Acetate Retro Future Watch,Claude Giroux,Florida Panthers,no,no,no,
+244,Acetate Retro Future Watch,Drew Doughty,Los Angeles Kings,no,no,no,
+247,Acetate Retro Future Watch,Steven Stamkos,Tampa Bay Lightning,no,no,no,
+276,Acetate Retro Future Watch,Vladimir Tarasenko,New York Rangers,no,no,no,
+279,Acetate Retro Future Watch,Jonathan Huberdeau,Calgary Flames,no,no,no,
+296,Acetate Retro Future Watch,John Gibson,Anaheim Ducks,no,no,no,
+308,Acetate Retro Future Watch,Tomas Hertl,San Jose Sharks,no,no,no,
+312,Acetate Retro Future Watch,Nathan MacKinnon,Colorado Avalanche,no,no,no,
+316,Acetate Retro Future Watch,Aleksander Barkov,Florida Panthers,no,no,no,
+221,Acetate Retro Future Watch,Jordan Binnington,St. Louis Blues,no,no,no,
+277,Acetate Retro Future Watch,Leon Draisaitl,Edmonton Oilers,no,no,no,
+282,Acetate Retro Future Watch,David Pastrnak,Boston Bruins,no,no,no,
+288,Acetate Retro Future Watch,Evgeny Kuznetsov,Washington Capitals,no,no,no,
+310,Acetate Retro Future Watch,Andrei Vasilevskiy,Tampa Bay Lightning,no,no,no,
+159,Acetate Retro Future Watch,Troy Terry,Anaheim Ducks,no,no,no,
+187,Acetate Retro Future Watch,Andrei Svechnikov,Carolina Hurricanes,no,no,no,
+188,Acetate Retro Future Watch,Robert Thomas,St. Louis Blues,no,no,no,
+189,Acetate Retro Future Watch,Elias Pettersson,Vancouver Canucks,no,no,no,
+200,Acetate Retro Future Watch,Brady Tkachuk,Ottawa Senators,no,no,no,
+208,Acetate Retro Future Watch,Jordan Kyrou,St. Louis Blues,no,no,no,
+218,Acetate Retro Future Watch,Drake Batherson,Ottawa Senators,no,no,no,
+230,Acetate Retro Future Watch,Rasmus Dahlin,Buffalo Sabres,no,no,no,
+FI-1,Future Icon,Connor Bedard,Chicago Blackhawks,yes,no,no,Numbered /399
+FI-2,Future Icon,Matthew Knies,Toronto Maple Leafs,yes,no,no,Numbered /399
+FI-3,Future Icon,Devon Levi,Buffalo Sabres,yes,no,no,Numbered /399
+FI-4,Future Icon,Ridly Greig,Ottawa Senators,yes,no,no,Numbered /399
+FI-5,Future Icon,Tyson Foerster,Philadelphia Flyers,yes,no,no,Numbered /399
+FI-6,Future Icon,Tye Kartye,Seattle Kraken,yes,no,no,Numbered /399
+FI-7,Future Icon,Brock Faber,Minnesota Wild,yes,no,no,Numbered /399
+FI-8,Future Icon,Danil Gushchin,San Jose Sharks,yes,no,no,Numbered /399
+FI-9,Future Icon,Dustin Wolf,Calgary Flames,yes,no,no,Numbered /399
+FI-10,Future Icon,Adam Fantilli,Columbus Blue Jackets,yes,no,no,Numbered /399
+FI-11,Future Icon,Stanislav Svozil,Columbus Blue Jackets,yes,no,no,Numbered /399
+FI-12,Future Icon,Yaroslav Askarov,Nashville Predators,yes,no,no,Numbered /399
+FI-13,Future Icon,Leo Carlsson,Anaheim Ducks,yes,no,no,Numbered /399
+FI-14,Future Icon,Sean Farrell,Montreal Canadiens,yes,no,no,Numbered /399
+FI-15,Future Icon,Luke Hughes,New Jersey Devils,yes,no,no,Numbered /399
+FI-16,Future Icon,Zach Benson,Buffalo Sabres,yes,no,no,Numbered /399
+FI-17,Future Icon,Jackson LaCombe,Anaheim Ducks,yes,no,no,Numbered /399
+FI-18,Future Icon,Jiri Patera,Vegas Golden Knights,yes,no,no,Numbered /399
+FI-19,Future Icon,Connor Zary,Calgary Flames,yes,no,no,Numbered /399
+FI-20,Future Icon,Logan Cooley,Arizona Coyotes,yes,no,no,Numbered /399
+FI-21,Future Icon,Aidan McDonough,Vancouver Canucks,yes,no,no,Numbered /399
+FI-22,Future Icon,Jakob Pelletier,Calgary Flames,yes,no,no,Numbered /399
+FI-23,Future Icon,Vincent Desharnais,Edmonton Oilers,yes,no,no,Numbered /399
+FI-24,Future Icon,Will Cuylle,New York Rangers,yes,no,no,Numbered /399
+FI-25,Future Icon,Marco Kasper,Detroit Red Wings,yes,no,no,Numbered /399
+FI-26,Future Icon,Vincent Iorio,Washington Capitals,yes,no,no,Numbered /399
+FI-27,Future Icon,William Dufour,New York Islanders,yes,no,no,Numbered /399
+FI-28,Future Icon,Matthew Coronato,Calgary Flames,yes,no,no,Numbered /399
+FI-29,Future Icon,Owen Beck,Montreal Canadiens,yes,no,no,Numbered /399
+FI-30,Future Icon,Joona Koppanen,Boston Bruins,yes,no,no,Numbered /399
+FI-31,Future Icon,Luke Evangelista,Nashville Predators,yes,no,no,Numbered /399
+FI-32,Future Icon,Simon Edvinsson,Detroit Red Wings,yes,no,no,Numbered /399
+HF-1,Holofoils,Connor McDavid,Edmonton Oilers,no,no,no,
+HF-2,Holofoils,Nikita Kucherov,Tampa Bay Lightning,no,no,no,
+HF-3,Holofoils,Kirill Kaprizov,Minnesota Wild,no,no,no,
+HF-4,Holofoils,Moritz Seider,Detroit Red Wings,no,no,no,
+HF-5,Holofoils,Connor Hellebuyck,Winnipeg Jets,no,no,no,
+HF-6,Holofoils,John Tavares,Toronto Maple Leafs,no,no,no,
+HF-7,Holofoils,Kirby Dach,Montreal Canadiens,no,no,no,
+HF-8,Holofoils,David Pastrnak,Boston Bruins,no,no,no,
+HF-9,Holofoils,Alex Ovechkin,Washington Capitals,no,no,no,
+HF-10,Holofoils,Matty Beniers,Seattle Kraken,no,no,no,
+HF-11,Holofoils,Nick Schmaltz,Arizona Coyotes,no,no,no,
+HF-12,Holofoils,Leon Draisaitl,Edmonton Oilers,no,no,no,
+HF-13,Holofoils,Nathan MacKinnon,Colorado Avalanche,no,no,no,
+HF-14,Holofoils,Ilya Sorokin,New York Islanders,no,no,no,
+HF-15,Holofoils,Mika Zibanejad,New York Rangers,no,no,no,
+HF-16,Holofoils,Sebastian Aho,Carolina Hurricanes,no,no,no,
+HF-17,Holofoils,Jack Eichel,Vegas Golden Knights,no,no,no,
+HF-18,Holofoils,Cole Caufield,Montreal Canadiens,no,no,no,
+HF-19,Holofoils,Matthew Tkachuk,Florida Panthers,no,no,no,
+HF-20,Holofoils,Jordan Kyrou,St. Louis Blues,no,no,no,
+HF-21,Holofoils,Cale Makar,Colorado Avalanche,no,no,no,
+HF-22,Holofoils,Pierre-Luc Dubois,Los Angeles Kings,no,no,no,
+HF-23,Holofoils,Trevor Zegras,Anaheim Ducks,no,no,no,
+HF-24,Holofoils,Quinn Hughes,Vancouver Canucks,no,no,no,
+HF-25,Holofoils,Auston Matthews,Toronto Maple Leafs,no,no,no,
+HF-26,Holofoils,Jason Robertson,Dallas Stars,no,no,no,
+HF-27,Holofoils,Rasmus Dahlin,Buffalo Sabres,no,no,no,
+HF-28,Holofoils,Tim Stutzle,Ottawa Senators,no,no,no,
+HF-29,Holofoils,Timo Meier,New Jersey Devils,no,no,no,
+HF-30,Holofoils,Sidney Crosby,Pittsburgh Penguins,no,no,no,
+HF-31,Holofoils,Connor Bedard,Chicago Blackhawks,no,no,no,
+HF-32,Holofoils,Brock Faber,Minnesota Wild,no,no,no,
+HF-33,Holofoils,Zach Benson,Buffalo Sabres,no,no,no,
+HF-34,Holofoils,Kevin Korchinski,Chicago Blackhawks,no,no,no,
+HF-35,Holofoils,Simon Edvinsson,Detroit Red Wings,no,no,no,
+HF-36,Holofoils,Matthew Knies,Toronto Maple Leafs,no,no,no,
+HF-37,Holofoils,Owen Beck,Montreal Canadiens,no,no,no,
+HF-38,Holofoils,Devon Levi,Buffalo Sabres,no,no,no,
+HF-39,Holofoils,Adam Fantilli,Columbus Blue Jackets,no,no,no,
+HF-40,Holofoils,Jakob Pelletier,Calgary Flames,no,no,no,
+HF-41,Holofoils,Tyson Foerster,Philadelphia Flyers,no,no,no,
+HF-42,Holofoils,Logan Cooley,Arizona Coyotes,no,no,no,
+HF-43,Holofoils,Matthew Coronato,Calgary Flames,no,no,no,
+HF-44,Holofoils,Luke Hughes,New Jersey Devils,no,no,no,
+HF-45,Holofoils,Yaroslav Askarov,Nashville Predators,no,no,no,
+HF-46,Holofoils,Pavel Mintyukov,Anaheim Ducks,no,no,no,
+HF-47,Holofoils,Luke Evangelista,Nashville Predators,no,no,no,
+HF-48,Holofoils,Dustin Wolf,Calgary Flames,no,no,no,
+HF-49,Holofoils,Matthew Poitras,Boston Bruins,no,no,no,
+HF-50,Holofoils,Ridly Greig,Ottawa Senators,no,no,no,
+P-1,Pageantry,Sidney Crosby,Pittsburgh Penguins,no,no,no,
+P-2,Pageantry,Evan Bouchard,Edmonton Oilers,no,no,no,
+P-3,Pageantry,Andrei Svechnikov,Carolina Hurricanes,no,no,no,
+P-4,Pageantry,Logan Thompson,Vegas Golden Knights,no,no,no,
+P-5,Pageantry,Cale Makar,Colorado Avalanche,no,no,no,
+P-6,Pageantry,Jonatan Berggren,Detroit Red Wings,no,no,no,
+P-7,Pageantry,Alexander Romanov,New York Islanders,no,no,no,
+P-8,Pageantry,Evgenii Dadonov,Dallas Stars,no,no,no,
+P-9,Pageantry,Kaiden Guhle,Montreal Canadiens,no,no,no,
+P-10,Pageantry,Philipp Grubauer,Seattle Kraken,no,no,no,
+P-11,Pageantry,Adrian Kempe,Los Angeles Kings,no,no,no,
+P-12,Pageantry,Connor Dewar,Minnesota Wild,no,no,no,
+P-13,Pageantry,Nikolaj Ehlers,Winnipeg Jets,no,no,no,
+P-14,Pageantry,Zach Hyman,Edmonton Oilers,no,no,no,
+P-15,Pageantry,David Perron,Detroit Red Wings,no,no,no,
+P-16,Pageantry,John Carlson,Washington Capitals,no,no,no,
+P-17,Pageantry,Jared McCann,Seattle Kraken,no,no,no,
+P-18,Pageantry,Mikko Rantanen,Colorado Avalanche,no,no,no,
+P-19,Pageantry,Filip Roos,Chicago Blackhawks,no,no,no,
+P-20,Pageantry,Dawson Mercer,New Jersey Devils,no,no,no,
+P-21,Pageantry,Filip Gustavsson,Minnesota Wild,no,no,no,
+P-22,Pageantry,K'Andre Miller,New York Rangers,no,no,no,
+P-23,Pageantry,Casey Mittelstadt,Buffalo Sabres,no,no,no,
+P-24,Pageantry,Bowen Byram,Colorado Avalanche,no,no,no,
+P-25,Pageantry,Colton Parayko,St. Louis Blues,no,no,no,
+P-26,Pageantry,Brock Boeser,Vancouver Canucks,no,no,no,
+P-27,Pageantry,Mario Ferraro,San Jose Sharks,no,no,no,
+P-28,Pageantry,Tristan Jarry,Pittsburgh Penguins,no,no,no,
+P-29,Pageantry,Darnell Nurse,Edmonton Oilers,no,no,no,
+P-30,Pageantry,Mats Zuccarello,Minnesota Wild,no,no,no,
+P-31,Pageantry,David Jiricek,Columbus Blue Jackets,no,no,no,
+P-32,Pageantry,Anton Lundell,Florida Panthers,no,no,no,
+P-33,Pageantry,Jacob Middleton,Minnesota Wild,no,no,no,
+P-34,Pageantry,Cole Sillinger,Columbus Blue Jackets,no,no,no,
+P-35,Pageantry,Nick Suzuki,Montreal Canadiens,no,no,no,
+P-36,Pageantry,Brady Tkachuk,Ottawa Senators,no,no,no,
+P-37,Pageantry,Dakota Joshua,Vancouver Canucks,no,no,no,
+P-38,Pageantry,Chandler Stephenson,Vegas Golden Knights,no,no,no,
+P-39,Pageantry,Mikey Anderson,Los Angeles Kings,no,no,no,
+P-40,Pageantry,J.T. Miller,Vancouver Canucks,no,no,no,
+P-41,Pageantry,Stuart Skinner,Edmonton Oilers,no,no,no,
+P-42,Pageantry,Grigori Denisenko,Florida Panthers,no,no,no,
+P-43,Pageantry,Ryan Reaves,Toronto Maple Leafs,no,no,no,
+P-44,Pageantry,Jalen Chatfield,Carolina Hurricanes,no,no,no,
+P-45,Pageantry,Yanni Gourde,Seattle Kraken,no,no,no,
+P-46,Pageantry,Mason Marchment,Dallas Stars,no,no,no,
+P-47,Pageantry,Connor Clifton,Boston Bruins,no,no,no,
+P-48,Pageantry,Nick Perbix,Tampa Bay Lightning,no,no,no,
+P-49,Pageantry,Peyton Krebs,Buffalo Sabres,no,no,no,
+P-50,Pageantry,Kyle Connor,Winnipeg Jets,no,no,no,
+P-51,Pageantry,Peter Forsberg,Colorado Avalanche,no,no,no,
+P-52,Pageantry,Teemu Selanne,Anaheim Ducks,no,no,no,
+P-53,Pageantry,Gerry Cheevers,Boston Bruins,no,no,no,
+P-54,Pageantry,Mike Modano,Dallas Stars,no,no,no,
+P-55,Pageantry,Andy Moog,Edmonton Oilers,no,no,no,
+P-56,Pageantry,Patrice Bergeron,Boston Bruins,no,no,no,
+P-57,Pageantry,Ryan Getzlaf,Anaheim Ducks,no,no,no,
+P-58,Pageantry,Marcel Dionne,Los Angeles Kings,no,no,no,
+P-59,Pageantry,Larry Robinson,Montreal Canadiens,no,no,no,
+P-60,Pageantry,Rogie Vachon,Los Angeles Kings,no,no,no,
+P-61,Pageantry,Connor Bedard,Chicago Blackhawks,no,no,no,
+P-62,Pageantry,Adam Fantilli,Columbus Blue Jackets,no,no,no,
+P-63,Pageantry,Logan Cooley,Arizona Coyotes,no,no,no,
+P-64,Pageantry,Matthew Knies,Toronto Maple Leafs,no,no,no,
+P-65,Pageantry,Ridly Greig,Ottawa Senators,no,no,no,
+P-66,Pageantry,Simon Edvinsson,Detroit Red Wings,no,no,no,
+P-67,Pageantry,Pavel Mintyukov,Anaheim Ducks,no,no,no,
+P-68,Pageantry,Luke Hughes,New Jersey Devils,no,no,no,
+P-69,Pageantry,Tyson Foerster,Philadelphia Flyers,no,no,no,
+P-70,Pageantry,Yaroslav Askarov,Nashville Predators,no,no,no,
+P-71,Pageantry,Devon Levi,Buffalo Sabres,no,no,no,
+P-72,Pageantry,Will Cuylle,New York Rangers,no,no,no,
+P-73,Pageantry,Akito Hirose,Vancouver Canucks,no,no,no,
+P-74,Pageantry,Danil Gushchin,San Jose Sharks,no,no,no,
+P-75,Pageantry,Sean Farrell,Montreal Canadiens,no,no,no,
+P-76,Pageantry,Matthew Kessel,St. Louis Blues,no,no,no,
+P-77,Pageantry,Dustin Wolf,Calgary Flames,no,no,no,
+P-78,Pageantry,Leo Carlsson,Anaheim Ducks,no,no,no,
+P-79,Pageantry,Tye Kartye,Seattle Kraken,no,no,no,
+P-80,Pageantry,Lukas Rousek,Buffalo Sabres,no,no,no,
+P-81,Pageantry,Matthew Poitras,Boston Bruins,no,no,no,
+P-82,Pageantry,Arnaud Durandeau,New York Islanders,no,no,no,
+P-83,Pageantry,Matthew Coronato,Calgary Flames,no,no,no,
+P-84,Pageantry,William Dufour,New York Islanders,no,no,no,
+P-85,Pageantry,Vincent Desharnais,Edmonton Oilers,no,no,no,
+P-86,Pageantry,Zach Benson,Buffalo Sabres,no,no,no,
+P-87,Pageantry,Owen Beck,Montreal Canadiens,no,no,no,
+P-88,Pageantry,Jakob Pelletier,Calgary Flames,no,no,no,
+P-89,Pageantry,Brock Faber,Minnesota Wild,no,no,no,
+P-90,Pageantry,Marco Kasper,Detroit Red Wings,no,no,no,
+S-1,Spectrum FX,Cale Makar,Colorado Avalanche,no,no,no,
+S-2,Spectrum FX,Alex Ovechkin,Washington Capitals,no,no,no,
+S-3,Spectrum FX,Kirill Kaprizov,Minnesota Wild,no,no,no,
+S-4,Spectrum FX,Tim Stutzle,Ottawa Senators,no,no,no,
+S-5,Spectrum FX,Johnny Gaudreau,Columbus Blue Jackets,no,no,no,
+S-6,Spectrum FX,Nick Suzuki,Montreal Canadiens,no,no,no,
+S-7,Spectrum FX,Elias Pettersson,Vancouver Canucks,no,no,no,
+S-8,Spectrum FX,Jack Hughes,New Jersey Devils,no,no,no,
+S-9,Spectrum FX,Auston Matthews,Toronto Maple Leafs,no,no,no,
+S-10,Spectrum FX,Cole Caufield,Montreal Canadiens,no,no,no,
+S-11,Spectrum FX,Jordan Kyrou,St. Louis Blues,no,no,no,
+S-12,Spectrum FX,Adam Fox,New York Rangers,no,no,no,
+S-13,Spectrum FX,Mark Stone,Vegas Golden Knights,no,no,no,
+S-14,Spectrum FX,Sebastian Aho,Carolina Hurricanes,no,no,no,
+S-15,Spectrum FX,Ilya Sorokin,New York Islanders,no,no,no,
+S-16,Spectrum FX,Kyle Connor,Winnipeg Jets,no,no,no,
+S-17,Spectrum FX,Matthew Tkachuk,Florida Panthers,no,no,no,
+S-18,Spectrum FX,Brad Marchand,Boston Bruins,no,no,no,
+S-19,Spectrum FX,Leon Draisaitl,Edmonton Oilers,no,no,no,
+S-20,Spectrum FX,Quinton Byfield,Los Angeles Kings,no,no,no,
+S-21,Spectrum FX,Seth Jones,Chicago Blackhawks,no,no,no,
+S-22,Spectrum FX,Nathan MacKinnon,Colorado Avalanche,no,no,no,
+S-23,Spectrum FX,Jonathan Huberdeau,Calgary Flames,no,no,no,
+S-24,Spectrum FX,Matty Beniers,Seattle Kraken,no,no,no,
+S-25,Spectrum FX,Connor McDavid,Edmonton Oilers,no,no,no,
+S-26,Spectrum FX,Mitch Marner,Toronto Maple Leafs,no,no,no,
+S-27,Spectrum FX,Steven Stamkos,Tampa Bay Lightning,no,no,no,
+S-28,Spectrum FX,David Pastrnak,Boston Bruins,no,no,no,
+S-29,Spectrum FX,Travis Konecny,Philadelphia Flyers,no,no,no,
+S-30,Spectrum FX,Filip Forsberg,Nashville Predators,no,no,no,
+S-31,Spectrum FX,Nikita Kucherov,Tampa Bay Lightning,no,no,no,
+S-32,Spectrum FX,Igor Shesterkin,New York Rangers,no,no,no,
+S-33,Spectrum FX,Dylan Larkin,Detroit Red Wings,no,no,no,
+S-34,Spectrum FX,Wyatt Johnston,Dallas Stars,no,no,no,
+S-35,Spectrum FX,Tage Thompson,Buffalo Sabres,no,no,no,
+S-36,Spectrum FX,Jesper Bratt,New Jersey Devils,no,no,no,
+S-37,Spectrum FX,Tomas Hertl,San Jose Sharks,no,no,no,
+S-38,Spectrum FX,Trevor Zegras,Anaheim Ducks,no,no,no,
+S-39,Spectrum FX,Clayton Keller,Arizona Coyotes,no,no,no,
+S-40,Spectrum FX,Sidney Crosby,Pittsburgh Penguins,no,no,no,
+S-41,Spectrum FX,Tye Kartye,Seattle Kraken,yes,no,no,Future Watch tier (Spectrum FX)
+S-42,Spectrum FX,Vincent Desharnais,Edmonton Oilers,yes,no,no,Future Watch tier (Spectrum FX)
+S-43,Spectrum FX,Michael Kesselring,Arizona Coyotes,yes,no,no,Future Watch tier (Spectrum FX)
+S-44,Spectrum FX,Samuel Bolduc,New York Islanders,yes,no,no,Future Watch tier (Spectrum FX)
+S-45,Spectrum FX,Akito Hirose,Vancouver Canucks,yes,no,no,Future Watch tier (Spectrum FX)
+S-46,Spectrum FX,William Dufour,New York Islanders,yes,no,no,Future Watch tier (Spectrum FX)
+S-47,Spectrum FX,Jiri Patera,Vegas Golden Knights,yes,no,no,Future Watch tier (Spectrum FX)
+S-48,Spectrum FX,Wyatt Kaiser,Chicago Blackhawks,yes,no,no,Future Watch tier (Spectrum FX)
+S-49,Spectrum FX,Jonathan Gruden,Pittsburgh Penguins,yes,no,no,Future Watch tier (Spectrum FX)
+S-50,Spectrum FX,Bobby McMann,Toronto Maple Leafs,yes,no,no,Future Watch tier (Spectrum FX)
+S-51,Spectrum FX,Lukas Rousek,Buffalo Sabres,yes,no,no,Future Watch tier (Spectrum FX)
+S-52,Spectrum FX,John Beecher,Boston Bruins,yes,no,no,Future Watch tier (Spectrum FX)
+S-53,Spectrum FX,Jet Greaves,Columbus Blue Jackets,yes,no,no,Future Watch tier (Spectrum FX)
+S-54,Spectrum FX,Vincent Iorio,Washington Capitals,yes,no,no,Future Watch tier (Spectrum FX)
+S-55,Spectrum FX,Danil Gushchin,San Jose Sharks,yes,no,no,Future Watch tier (Spectrum FX)
+S-56,Spectrum FX,Arnaud Durandeau,New York Islanders,yes,no,no,Future Watch tier (Spectrum FX)
+S-57,Spectrum FX,Stanislav Svozil,Columbus Blue Jackets,yes,no,no,Future Watch tier (Spectrum FX)
+S-58,Spectrum FX,Joona Koppanen,Boston Bruins,yes,no,no,Future Watch tier (Spectrum FX)
+S-59,Spectrum FX,Matt Murray,Dallas Stars,yes,no,no,Future Watch tier (Spectrum FX)
+S-60,Spectrum FX,Elliot Desnoyers,Philadelphia Flyers,yes,no,no,Future Watch tier (Spectrum FX)
+S-61,Spectrum FX,Cole Guttman,Chicago Blackhawks,yes,no,no,Future Watch tier (Spectrum FX)
+S-62,Spectrum FX,Justin Sourdif,Florida Panthers,yes,no,no,Future Watch tier (Spectrum FX)
+S-63,Spectrum FX,Leevi Merilainen,Ottawa Senators,yes,no,no,Future Watch tier (Spectrum FX)
+S-64,Spectrum FX,Sean Farrell,Montreal Canadiens,yes,no,no,Future Watch tier (Spectrum FX)
+S-65,Spectrum FX,Aidan McDonough,Vancouver Canucks,yes,no,no,Future Watch tier (Spectrum FX)
+S-66,Spectrum FX,Simon Nemec,New Jersey Devils,yes,no,no,Future Watch tier (Spectrum FX)
+S-67,Spectrum FX,Kevin Korchinski,Chicago Blackhawks,yes,no,no,Future Watch tier (Spectrum FX)
+S-68,Spectrum FX,Brock Faber,Minnesota Wild,yes,no,no,Future Watch tier (Spectrum FX)
+S-69,Spectrum FX,Ridly Greig,Ottawa Senators,yes,no,no,Future Watch tier (Spectrum FX)
+S-70,Spectrum FX,Owen Beck,Montreal Canadiens,yes,no,no,Future Watch tier (Spectrum FX)
+S-71,Spectrum FX,Yaroslav Askarov,Nashville Predators,yes,no,no,Future Watch tier (Spectrum FX)
+S-72,Spectrum FX,Pavel Mintyukov,Anaheim Ducks,yes,no,no,Future Watch tier (Spectrum FX)
+S-73,Spectrum FX,Luke Evangelista,Nashville Predators,yes,no,no,Future Watch tier (Spectrum FX)
+S-74,Spectrum FX,Matthew Coronato,Calgary Flames,yes,no,no,Future Watch tier (Spectrum FX)
+S-75,Spectrum FX,Simon Edvinsson,Detroit Red Wings,yes,no,no,Future Watch tier (Spectrum FX)
+S-76,Spectrum FX,Fraser Minten,Toronto Maple Leafs,yes,no,no,Future Watch tier (Spectrum FX)
+S-77,Spectrum FX,Marco Kasper,Detroit Red Wings,yes,no,no,Future Watch tier (Spectrum FX)
+S-78,Spectrum FX,Jakob Pelletier,Calgary Flames,yes,no,no,Future Watch tier (Spectrum FX)
+S-79,Spectrum FX,Will Cuylle,New York Rangers,yes,no,no,Future Watch tier (Spectrum FX)
+S-80,Spectrum FX,Jackson LaCombe,Anaheim Ducks,yes,no,no,Future Watch tier (Spectrum FX)
+S-81,Spectrum FX,Dustin Wolf,Calgary Flames,yes,no,no,Future Watch tier (Spectrum FX)
+S-82,Spectrum FX,Matthew Poitras,Boston Bruins,yes,no,no,Future Watch tier (Spectrum FX)
+S-83,Spectrum FX,Matt Savoie,Buffalo Sabres,yes,no,no,Future Watch tier (Spectrum FX)
+S-84,Spectrum FX,Leo Carlsson,Anaheim Ducks,yes,no,no,Future Watch tier (Spectrum FX)
+S-85,Spectrum FX,Matthew Knies,Toronto Maple Leafs,yes,no,no,Future Watch tier (Spectrum FX)
+S-86,Spectrum FX,Devon Levi,Buffalo Sabres,yes,no,no,Future Watch tier (Spectrum FX)
+S-87,Spectrum FX,Adam Fantilli,Columbus Blue Jackets,yes,no,no,Future Watch tier (Spectrum FX)
+S-88,Spectrum FX,Luke Hughes,New Jersey Devils,yes,no,no,Future Watch tier (Spectrum FX)
+S-89,Spectrum FX,Zach Benson,Buffalo Sabres,yes,no,no,Future Watch tier (Spectrum FX)
+S-90,Spectrum FX,Logan Cooley,Arizona Coyotes,yes,no,no,Future Watch tier (Spectrum FX)
+S-91,Spectrum FX,Connor Bedard,Chicago Blackhawks,yes,no,no,Future Watch tier (Spectrum FX)
+S-92,Spectrum FX,Connor McDavid,Edmonton Oilers,no,no,no,
+S-93,Spectrum FX,Alex Ovechkin,Washington Capitals,no,no,no,
+S-94,Spectrum FX,Sidney Crosby,Pittsburgh Penguins,no,no,no,
+S-95,Spectrum FX,Maurice Richard,Montreal Canadiens,no,no,no,
+S-96,Spectrum FX,Patrick Roy,Colorado Avalanche,no,no,no,
+S-97,Spectrum FX,Mario Lemieux,Pittsburgh Penguins,no,no,no,
+S-98,Spectrum FX,Logan Cooley,Arizona Coyotes,no,no,no,
+S-99,Spectrum FX,Adam Fantilli,Columbus Blue Jackets,no,no,no,
+S-100,Spectrum FX,Connor Bedard,Chicago Blackhawks,no,no,no,
+C-1,Collaborations,Connor McDavid; Leon Draisaitl,Edmonton Oilers,no,no,no,
+C-2,Collaborations,David Pastrnak; Brad Marchand,Boston Bruins,no,no,no,
+C-3,Collaborations,Kevin Korchinski; Connor Bedard,Chicago Blackhawks,no,no,no,
+C-4,Collaborations,Elias Lindholm; Nazem Kadri,Calgary Flames,no,no,no,
+C-5,Collaborations,Auston Matthews; John Tavares,Toronto Maple Leafs,no,no,no,
+C-6,Collaborations,Anze Kopitar; Quinton Byfield,Los Angeles Kings,no,no,no,
+C-7,Collaborations,Nathan MacKinnon; Mikko Rantanen,Colorado Avalanche,no,no,no,
+C-8,Collaborations,Dylan Larkin; Alex DeBrincat,Detroit Red Wings,no,no,no,
+C-9,Collaborations,Clayton Keller; Logan Cooley,Arizona Coyotes,no,no,no,
+C-10,Collaborations,Cole Caufield; Juraj Slafkovsky,Montreal Canadiens,no,no,no,
+C-11,Collaborations,Elias Pettersson; Andrei Kuzmenko,Vancouver Canucks,no,no,no,
+C-12,Collaborations,Patrik Laine; Adam Fantilli,Columbus Blue Jackets,no,no,no,
+C-13,Collaborations,Matty Beniers; Jared McCann,Seattle Kraken,no,no,no,
+C-14,Collaborations,Miro Heiskanen; Jason Robertson,Dallas Stars,no,no,no,
+C-15,Collaborations,Joel Farabee; Morgan Frost,Philadelphia Flyers,no,no,no,
+C-16,Collaborations,Victor Hedman; Mikhail Sergachev,Tampa Bay Lightning,no,no,no,
+C-17,Collaborations,Mathew Barzal; Bo Horvat,New York Islanders,no,no,no,
+C-18,Collaborations,Dylan Cozens; Zach Benson,Buffalo Sabres,no,no,no,
+C-19,Collaborations,Trevor Zegras; Leo Carlsson,Anaheim Ducks,no,no,no,
+C-20,Collaborations,Evgeny Kuznetsov; T.J. Oshie,Washington Capitals,no,no,no,
+C-21,Collaborations,Erik Karlsson; Kris Letang,Pittsburgh Penguins,no,no,no,
+C-22,Collaborations,Artemi Panarin; Chris Kreider,New York Rangers,no,no,no,
+C-23,Collaborations,Tim Stutzle; Claude Giroux,Ottawa Senators,no,no,no,
+C-24,Collaborations,Jack Hughes; Luke Hughes,New Jersey Devils,no,no,no,
+C-25,Collaborations,Tomas Hertl; William Eklund,San Jose Sharks,no,no,no,
+E-1,Evolve,Connor McDavid,Edmonton Oilers,no,no,no,
+E-2,Evolve,Alex Tuch,Buffalo Sabres,no,no,no,
+E-3,Evolve,Tyler Bertuzzi,Toronto Maple Leafs,no,no,no,
+E-4,Evolve,Steven Stamkos,Tampa Bay Lightning,no,no,no,
+E-5,Evolve,Kevin Fiala,Los Angeles Kings,no,no,no,
+E-6,Evolve,Patrice Bergeron,Boston Bruins,no,no,no,
+E-7,Evolve,Vladimir Tarasenko,Ottawa Senators,no,no,no,
+E-8,Evolve,Jared McCann,Seattle Kraken,no,no,no,
+E-9,Evolve,Mattias Ekholm,Edmonton Oilers,no,no,no,
+E-10,Evolve,Tage Thompson,Buffalo Sabres,no,no,no,
+E-11,Evolve,Mats Zuccarello,Minnesota Wild,no,no,no,
+E-12,Evolve,Tyler Toffoli,Calgary Flames,no,no,no,
+E-13,Evolve,Joe Pavelski,Dallas Stars,no,no,no,
+E-14,Evolve,Aleksander Barkov,Florida Panthers,no,no,no,
+E-15,Evolve,Sam Reinhart,Florida Panthers,no,no,no,
+E-16,Evolve,Matt Duchene,Nashville Predators,no,no,no,
+E-17,Evolve,J.T. Miller,Vancouver Canucks,no,no,no,
+E-18,Evolve,Timo Meier,New Jersey Devils,no,no,no,
+E-19,Evolve,Bo Horvat,New York Islanders,no,no,no,
+E-20,Evolve,Ryan O'Reilly,Toronto Maple Leafs,no,no,no,
+E-21,Evolve,Jack Eichel,Vegas Golden Knights,no,no,no,
+E-22,Evolve,Carter Verhaeghe,Florida Panthers,no,no,no,
+E-23,Evolve,Jonathan Marchessault,Vegas Golden Knights,no,no,no,
+E-24,Evolve,Erik Karlsson,Pittsburgh Penguins,no,no,no,
+E-25,Evolve,Patrick Kane,Detroit Red Wings,no,no,no,
+FF-1,Freshman Focus,Connor Bedard,Chicago Blackhawks,yes,no,no,
+FF-2,Freshman Focus,Leo Carlsson,Anaheim Ducks,yes,no,no,
+FF-3,Freshman Focus,Fraser Minten,Toronto Maple Leafs,yes,no,no,
+FF-4,Freshman Focus,Simon Edvinsson,Detroit Red Wings,yes,no,no,
+FF-5,Freshman Focus,Devon Levi,Buffalo Sabres,yes,no,no,
+FF-6,Freshman Focus,Matthew Knies,Toronto Maple Leafs,yes,no,no,
+FF-7,Freshman Focus,Adam Fantilli,Columbus Blue Jackets,yes,no,no,
+FF-8,Freshman Focus,Hugh McGing,St. Louis Blues,yes,no,no,
+FF-9,Freshman Focus,Kevin Korchinski,Chicago Blackhawks,yes,no,no,
+FF-10,Freshman Focus,Luke Evangelista,Nashville Predators,yes,no,no,
+FF-11,Freshman Focus,Sean Farrell,Montreal Canadiens,yes,no,no,
+FF-12,Freshman Focus,Luke Hughes,New Jersey Devils,yes,no,no,
+FF-13,Freshman Focus,Matt Murray,Dallas Stars,yes,no,no,
+FF-14,Freshman Focus,Tyson Foerster,Philadelphia Flyers,yes,no,no,
+FF-15,Freshman Focus,Cole Guttman,Chicago Blackhawks,yes,no,no,
+FF-16,Freshman Focus,Zach Benson,Buffalo Sabres,yes,no,no,
+FF-17,Freshman Focus,Aidan McDonough,Vancouver Canucks,yes,no,no,
+FF-18,Freshman Focus,Ridly Greig,Ottawa Senators,yes,no,no,
+FF-19,Freshman Focus,Wyatt Kaiser,Chicago Blackhawks,yes,no,no,
+FF-20,Freshman Focus,Michael Kesselring,Arizona Coyotes,yes,no,no,
+FF-21,Freshman Focus,Adam Ginning,Philadelphia Flyers,yes,no,no,
+FF-22,Freshman Focus,Tyler Kleven,Ottawa Senators,yes,no,no,
+FF-23,Freshman Focus,Yaroslav Askarov,Nashville Predators,yes,no,no,
+FF-24,Freshman Focus,Matthew Coronato,Calgary Flames,yes,no,no,
+FF-25,Freshman Focus,William Dufour,New York Islanders,yes,no,no,
+FF-26,Freshman Focus,Brock Faber,Minnesota Wild,yes,no,no,
+FF-27,Freshman Focus,Joona Koppanen,Boston Bruins,yes,no,no,
+FF-28,Freshman Focus,Walker Duehr,Calgary Flames,yes,no,no,
+FF-29,Freshman Focus,Nikita Nesterenko,Anaheim Ducks,yes,no,no,
+FF-30,Freshman Focus,Logan Cooley,Arizona Coyotes,yes,no,no,
+FF-31,Freshman Focus,Marco Kasper,Detroit Red Wings,yes,no,no,
+FF-32,Freshman Focus,Leevi Merilainen,Ottawa Senators,yes,no,no,
+FF-33,Freshman Focus,Jackson LaCombe,Anaheim Ducks,yes,no,no,
+FF-34,Freshman Focus,Vincent Desharnais,Edmonton Oilers,yes,no,no,
+FF-35,Freshman Focus,Akito Hirose,Vancouver Canucks,yes,no,no,
+FF-36,Freshman Focus,Pavel Mintyukov,Anaheim Ducks,yes,no,no,
+FF-37,Freshman Focus,Lukas Rousek,Buffalo Sabres,yes,no,no,
+FF-38,Freshman Focus,Samuel Bolduc,New York Islanders,yes,no,no,
+FF-39,Freshman Focus,Dustin Wolf,Calgary Flames,yes,no,no,
+FF-40,Freshman Focus,Matthew Poitras,Boston Bruins,yes,no,no,
+FF-41,Freshman Focus,Vincent Iorio,Washington Capitals,yes,no,no,
+FF-42,Freshman Focus,Stanislav Svozil,Columbus Blue Jackets,yes,no,no,
+FF-43,Freshman Focus,Jiri Patera,Vegas Golden Knights,yes,no,no,
+FF-44,Freshman Focus,John Beecher,Boston Bruins,yes,no,no,
+FF-45,Freshman Focus,Owen Beck,Montreal Canadiens,yes,no,no,
+FF-46,Freshman Focus,Danil Gushchin,San Jose Sharks,yes,no,no,
+FF-47,Freshman Focus,Will Cuylle,New York Rangers,yes,no,no,
+FF-48,Freshman Focus,Jonathan Gruden,Pittsburgh Penguins,yes,no,no,
+FF-49,Freshman Focus,Tye Kartye,Seattle Kraken,yes,no,no,
+FF-50,Freshman Focus,Jakob Pelletier,Calgary Flames,yes,no,no,
