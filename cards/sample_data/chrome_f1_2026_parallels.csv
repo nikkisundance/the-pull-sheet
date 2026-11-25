@@ -1,0 +1,549 @@
+subset,name,print_run,is_autograph,is_relic
+F1 Drivers,Pink Refractor,250,no,no
+F1 Drivers,Aqua Refractor,199,no,no
+F1 Drivers,Blue Refractor,150,no,no
+F1 Drivers,Green Refractor,99,no,no
+F1 Drivers,Purple Refractor,75,no,no
+F1 Drivers,Gold Refractor,50,no,no
+F1 Drivers,Orange Refractor,25,no,no
+F1 Drivers,Full Grid Refractor,22,no,no
+F1 Drivers,Black Refractor,10,no,no
+F1 Drivers,Red Refractor,5,no,no
+F1 Drivers,SuperFractor,1,no,no
+F1 Drivers,Printing Plates,1,no,no
+F1 Drivers,Prism Refractor,,no,no
+F1 Drivers,Blue Prism Refractor,150,no,no
+F1 Drivers,Green Prism Refractor,99,no,no
+F1 Drivers,Purple Prism Refractor,75,no,no
+F1 Drivers,Gold Prism Refractor,50,no,no
+F1 Drivers,Orange Prism Refractor,25,no,no
+F1 Drivers,Black Prism Refractor,10,no,no
+F1 Drivers,Red Prism Refractor,5,no,no
+F1 Drivers,Molten Mercury Refractor,15,no,no
+F1 Drivers,Checker Flag Refractor,,no,no
+F1 Drivers,Blue Checker Flag Refractor,150,no,no
+F1 Drivers,Green Checker Flag Refractor,99,no,no
+F1 Drivers,Purple Checker Flag Refractor,75,no,no
+F1 Drivers,Gold Checker Flag Refractor,50,no,no
+F1 Drivers,Orange Checker Flag Refractor,25,no,no
+F1 Drivers,Black Checker Flag Refractor,10,no,no
+F1 Drivers,Red Checker Flag Refractor,5,no,no
+F1 Drivers,B&W RayWave Refractor,,no,no
+F1 Drivers,Green RayWave Refractor,99,no,no
+F1 Drivers,Purple RayWave Refractor,75,no,no
+F1 Drivers,Gold RayWave Refractor,50,no,no
+F1 Drivers,Orange RayWave Refractor,25,no,no
+F1 Drivers,Black RayWave Refractor,10,no,no
+F1 Drivers,Red RayWave Refractor,5,no,no
+F2 Drivers,Pink Refractor,250,no,no
+F2 Drivers,Aqua Refractor,199,no,no
+F2 Drivers,Blue Refractor,150,no,no
+F2 Drivers,Green Refractor,99,no,no
+F2 Drivers,Purple Refractor,75,no,no
+F2 Drivers,Gold Refractor,50,no,no
+F2 Drivers,Orange Refractor,25,no,no
+F2 Drivers,Full Grid Refractor,22,no,no
+F2 Drivers,Black Refractor,10,no,no
+F2 Drivers,Red Refractor,5,no,no
+F2 Drivers,SuperFractor,1,no,no
+F2 Drivers,Printing Plates,1,no,no
+F2 Drivers,Prism Refractor,,no,no
+F2 Drivers,Blue Prism Refractor,150,no,no
+F2 Drivers,Green Prism Refractor,99,no,no
+F2 Drivers,Purple Prism Refractor,75,no,no
+F2 Drivers,Gold Prism Refractor,50,no,no
+F2 Drivers,Orange Prism Refractor,25,no,no
+F2 Drivers,Black Prism Refractor,10,no,no
+F2 Drivers,Red Prism Refractor,5,no,no
+F2 Drivers,Molten Mercury Refractor,15,no,no
+F2 Drivers,Checker Flag Refractor,,no,no
+F2 Drivers,Blue Checker Flag Refractor,150,no,no
+F2 Drivers,Green Checker Flag Refractor,99,no,no
+F2 Drivers,Purple Checker Flag Refractor,75,no,no
+F2 Drivers,Gold Checker Flag Refractor,50,no,no
+F2 Drivers,Orange Checker Flag Refractor,25,no,no
+F2 Drivers,Black Checker Flag Refractor,10,no,no
+F2 Drivers,Red Checker Flag Refractor,5,no,no
+F2 Drivers,B&W RayWave Refractor,,no,no
+F2 Drivers,Green RayWave Refractor,99,no,no
+F2 Drivers,Purple RayWave Refractor,75,no,no
+F2 Drivers,Gold RayWave Refractor,50,no,no
+F2 Drivers,Orange RayWave Refractor,25,no,no
+F2 Drivers,Black RayWave Refractor,10,no,no
+F2 Drivers,Red RayWave Refractor,5,no,no
+F3 Drivers,Pink Refractor,250,no,no
+F3 Drivers,Aqua Refractor,199,no,no
+F3 Drivers,Blue Refractor,150,no,no
+F3 Drivers,Green Refractor,99,no,no
+F3 Drivers,Purple Refractor,75,no,no
+F3 Drivers,Gold Refractor,50,no,no
+F3 Drivers,Orange Refractor,25,no,no
+F3 Drivers,Full Grid Refractor,22,no,no
+F3 Drivers,Black Refractor,10,no,no
+F3 Drivers,Red Refractor,5,no,no
+F3 Drivers,SuperFractor,1,no,no
+F3 Drivers,Printing Plates,1,no,no
+F3 Drivers,Prism Refractor,,no,no
+F3 Drivers,Blue Prism Refractor,150,no,no
+F3 Drivers,Green Prism Refractor,99,no,no
+F3 Drivers,Purple Prism Refractor,75,no,no
+F3 Drivers,Gold Prism Refractor,50,no,no
+F3 Drivers,Orange Prism Refractor,25,no,no
+F3 Drivers,Black Prism Refractor,10,no,no
+F3 Drivers,Red Prism Refractor,5,no,no
+F3 Drivers,Molten Mercury Refractor,15,no,no
+F3 Drivers,Checker Flag Refractor,,no,no
+F3 Drivers,Blue Checker Flag Refractor,150,no,no
+F3 Drivers,Green Checker Flag Refractor,99,no,no
+F3 Drivers,Purple Checker Flag Refractor,75,no,no
+F3 Drivers,Gold Checker Flag Refractor,50,no,no
+F3 Drivers,Orange Checker Flag Refractor,25,no,no
+F3 Drivers,Black Checker Flag Refractor,10,no,no
+F3 Drivers,Red Checker Flag Refractor,5,no,no
+F3 Drivers,B&W RayWave Refractor,,no,no
+F3 Drivers,Green RayWave Refractor,99,no,no
+F3 Drivers,Purple RayWave Refractor,75,no,no
+F3 Drivers,Gold RayWave Refractor,50,no,no
+F3 Drivers,Orange RayWave Refractor,25,no,no
+F3 Drivers,Black RayWave Refractor,10,no,no
+F3 Drivers,Red RayWave Refractor,5,no,no
+F1 Academy Drivers,Pink Refractor,250,no,no
+F1 Academy Drivers,Aqua Refractor,199,no,no
+F1 Academy Drivers,Blue Refractor,150,no,no
+F1 Academy Drivers,Green Refractor,99,no,no
+F1 Academy Drivers,Purple Refractor,75,no,no
+F1 Academy Drivers,Gold Refractor,50,no,no
+F1 Academy Drivers,Orange Refractor,25,no,no
+F1 Academy Drivers,Full Grid Refractor,22,no,no
+F1 Academy Drivers,Black Refractor,10,no,no
+F1 Academy Drivers,Red Refractor,5,no,no
+F1 Academy Drivers,SuperFractor,1,no,no
+F1 Academy Drivers,Printing Plates,1,no,no
+F1 Academy Drivers,Prism Refractor,,no,no
+F1 Academy Drivers,Blue Prism Refractor,150,no,no
+F1 Academy Drivers,Green Prism Refractor,99,no,no
+F1 Academy Drivers,Purple Prism Refractor,75,no,no
+F1 Academy Drivers,Gold Prism Refractor,50,no,no
+F1 Academy Drivers,Orange Prism Refractor,25,no,no
+F1 Academy Drivers,Black Prism Refractor,10,no,no
+F1 Academy Drivers,Red Prism Refractor,5,no,no
+F1 Academy Drivers,Molten Mercury Refractor,15,no,no
+F1 Academy Drivers,Checker Flag Refractor,,no,no
+F1 Academy Drivers,Blue Checker Flag Refractor,150,no,no
+F1 Academy Drivers,Green Checker Flag Refractor,99,no,no
+F1 Academy Drivers,Purple Checker Flag Refractor,75,no,no
+F1 Academy Drivers,Gold Checker Flag Refractor,50,no,no
+F1 Academy Drivers,Orange Checker Flag Refractor,25,no,no
+F1 Academy Drivers,Black Checker Flag Refractor,10,no,no
+F1 Academy Drivers,Red Checker Flag Refractor,5,no,no
+F1 Academy Drivers,B&W RayWave Refractor,,no,no
+F1 Academy Drivers,Green RayWave Refractor,99,no,no
+F1 Academy Drivers,Purple RayWave Refractor,75,no,no
+F1 Academy Drivers,Gold RayWave Refractor,50,no,no
+F1 Academy Drivers,Orange RayWave Refractor,25,no,no
+F1 Academy Drivers,Black RayWave Refractor,10,no,no
+F1 Academy Drivers,Red RayWave Refractor,5,no,no
+F1 Cars,Pink Refractor,250,no,no
+F1 Cars,Aqua Refractor,199,no,no
+F1 Cars,Blue Refractor,150,no,no
+F1 Cars,Green Refractor,99,no,no
+F1 Cars,Purple Refractor,75,no,no
+F1 Cars,Gold Refractor,50,no,no
+F1 Cars,Orange Refractor,25,no,no
+F1 Cars,Full Grid Refractor,22,no,no
+F1 Cars,Black Refractor,10,no,no
+F1 Cars,Red Refractor,5,no,no
+F1 Cars,SuperFractor,1,no,no
+F1 Cars,Printing Plates,1,no,no
+F1 Cars,Prism Refractor,,no,no
+F1 Cars,Blue Prism Refractor,150,no,no
+F1 Cars,Green Prism Refractor,99,no,no
+F1 Cars,Purple Prism Refractor,75,no,no
+F1 Cars,Gold Prism Refractor,50,no,no
+F1 Cars,Orange Prism Refractor,25,no,no
+F1 Cars,Black Prism Refractor,10,no,no
+F1 Cars,Red Prism Refractor,5,no,no
+F1 Cars,Molten Mercury Refractor,15,no,no
+F1 Cars,Checker Flag Refractor,,no,no
+F1 Cars,Blue Checker Flag Refractor,150,no,no
+F1 Cars,Green Checker Flag Refractor,99,no,no
+F1 Cars,Purple Checker Flag Refractor,75,no,no
+F1 Cars,Gold Checker Flag Refractor,50,no,no
+F1 Cars,Orange Checker Flag Refractor,25,no,no
+F1 Cars,Black Checker Flag Refractor,10,no,no
+F1 Cars,Red Checker Flag Refractor,5,no,no
+F1 Cars,B&W RayWave Refractor,,no,no
+F1 Cars,Green RayWave Refractor,99,no,no
+F1 Cars,Purple RayWave Refractor,75,no,no
+F1 Cars,Gold RayWave Refractor,50,no,no
+F1 Cars,Orange RayWave Refractor,25,no,no
+F1 Cars,Black RayWave Refractor,10,no,no
+F1 Cars,Red RayWave Refractor,5,no,no
+Grand Prix Winners,Pink Refractor,250,no,no
+Grand Prix Winners,Aqua Refractor,199,no,no
+Grand Prix Winners,Blue Refractor,150,no,no
+Grand Prix Winners,Green Refractor,99,no,no
+Grand Prix Winners,Purple Refractor,75,no,no
+Grand Prix Winners,Gold Refractor,50,no,no
+Grand Prix Winners,Orange Refractor,25,no,no
+Grand Prix Winners,Full Grid Refractor,22,no,no
+Grand Prix Winners,Black Refractor,10,no,no
+Grand Prix Winners,Red Refractor,5,no,no
+Grand Prix Winners,SuperFractor,1,no,no
+Grand Prix Winners,Printing Plates,1,no,no
+Grand Prix Winners,Prism Refractor,,no,no
+Grand Prix Winners,Blue Prism Refractor,150,no,no
+Grand Prix Winners,Green Prism Refractor,99,no,no
+Grand Prix Winners,Purple Prism Refractor,75,no,no
+Grand Prix Winners,Gold Prism Refractor,50,no,no
+Grand Prix Winners,Orange Prism Refractor,25,no,no
+Grand Prix Winners,Black Prism Refractor,10,no,no
+Grand Prix Winners,Red Prism Refractor,5,no,no
+Grand Prix Winners,Molten Mercury Refractor,15,no,no
+Grand Prix Winners,Checker Flag Refractor,,no,no
+Grand Prix Winners,Blue Checker Flag Refractor,150,no,no
+Grand Prix Winners,Green Checker Flag Refractor,99,no,no
+Grand Prix Winners,Purple Checker Flag Refractor,75,no,no
+Grand Prix Winners,Gold Checker Flag Refractor,50,no,no
+Grand Prix Winners,Orange Checker Flag Refractor,25,no,no
+Grand Prix Winners,Black Checker Flag Refractor,10,no,no
+Grand Prix Winners,Red Checker Flag Refractor,5,no,no
+Grand Prix Winners,B&W RayWave Refractor,,no,no
+Grand Prix Winners,Green RayWave Refractor,99,no,no
+Grand Prix Winners,Purple RayWave Refractor,75,no,no
+Grand Prix Winners,Gold RayWave Refractor,50,no,no
+Grand Prix Winners,Orange RayWave Refractor,25,no,no
+Grand Prix Winners,Black RayWave Refractor,10,no,no
+Grand Prix Winners,Red RayWave Refractor,5,no,no
+Grand Prix Driver of the Day,Pink Refractor,250,no,no
+Grand Prix Driver of the Day,Aqua Refractor,199,no,no
+Grand Prix Driver of the Day,Blue Refractor,150,no,no
+Grand Prix Driver of the Day,Green Refractor,99,no,no
+Grand Prix Driver of the Day,Purple Refractor,75,no,no
+Grand Prix Driver of the Day,Gold Refractor,50,no,no
+Grand Prix Driver of the Day,Orange Refractor,25,no,no
+Grand Prix Driver of the Day,Full Grid Refractor,22,no,no
+Grand Prix Driver of the Day,Black Refractor,10,no,no
+Grand Prix Driver of the Day,Red Refractor,5,no,no
+Grand Prix Driver of the Day,SuperFractor,1,no,no
+Grand Prix Driver of the Day,Printing Plates,1,no,no
+Grand Prix Driver of the Day,Prism Refractor,,no,no
+Grand Prix Driver of the Day,Blue Prism Refractor,150,no,no
+Grand Prix Driver of the Day,Green Prism Refractor,99,no,no
+Grand Prix Driver of the Day,Purple Prism Refractor,75,no,no
+Grand Prix Driver of the Day,Gold Prism Refractor,50,no,no
+Grand Prix Driver of the Day,Orange Prism Refractor,25,no,no
+Grand Prix Driver of the Day,Black Prism Refractor,10,no,no
+Grand Prix Driver of the Day,Red Prism Refractor,5,no,no
+Grand Prix Driver of the Day,Molten Mercury Refractor,15,no,no
+Grand Prix Driver of the Day,Checker Flag Refractor,,no,no
+Grand Prix Driver of the Day,Blue Checker Flag Refractor,150,no,no
+Grand Prix Driver of the Day,Green Checker Flag Refractor,99,no,no
+Grand Prix Driver of the Day,Purple Checker Flag Refractor,75,no,no
+Grand Prix Driver of the Day,Gold Checker Flag Refractor,50,no,no
+Grand Prix Driver of the Day,Orange Checker Flag Refractor,25,no,no
+Grand Prix Driver of the Day,Black Checker Flag Refractor,10,no,no
+Grand Prix Driver of the Day,Red Checker Flag Refractor,5,no,no
+Grand Prix Driver of the Day,B&W RayWave Refractor,,no,no
+Grand Prix Driver of the Day,Green RayWave Refractor,99,no,no
+Grand Prix Driver of the Day,Purple RayWave Refractor,75,no,no
+Grand Prix Driver of the Day,Gold RayWave Refractor,50,no,no
+Grand Prix Driver of the Day,Orange RayWave Refractor,25,no,no
+Grand Prix Driver of the Day,Black RayWave Refractor,10,no,no
+Grand Prix Driver of the Day,Red RayWave Refractor,5,no,no
+F1 Award Winners,Pink Refractor,250,no,no
+F1 Award Winners,Aqua Refractor,199,no,no
+F1 Award Winners,Blue Refractor,150,no,no
+F1 Award Winners,Green Refractor,99,no,no
+F1 Award Winners,Purple Refractor,75,no,no
+F1 Award Winners,Gold Refractor,50,no,no
+F1 Award Winners,Orange Refractor,25,no,no
+F1 Award Winners,Full Grid Refractor,22,no,no
+F1 Award Winners,Black Refractor,10,no,no
+F1 Award Winners,Red Refractor,5,no,no
+F1 Award Winners,SuperFractor,1,no,no
+F1 Award Winners,Printing Plates,1,no,no
+F1 Award Winners,Prism Refractor,,no,no
+F1 Award Winners,Blue Prism Refractor,150,no,no
+F1 Award Winners,Green Prism Refractor,99,no,no
+F1 Award Winners,Purple Prism Refractor,75,no,no
+F1 Award Winners,Gold Prism Refractor,50,no,no
+F1 Award Winners,Orange Prism Refractor,25,no,no
+F1 Award Winners,Black Prism Refractor,10,no,no
+F1 Award Winners,Red Prism Refractor,5,no,no
+F1 Award Winners,Molten Mercury Refractor,15,no,no
+F1 Award Winners,Checker Flag Refractor,,no,no
+F1 Award Winners,Blue Checker Flag Refractor,150,no,no
+F1 Award Winners,Green Checker Flag Refractor,99,no,no
+F1 Award Winners,Purple Checker Flag Refractor,75,no,no
+F1 Award Winners,Gold Checker Flag Refractor,50,no,no
+F1 Award Winners,Orange Checker Flag Refractor,25,no,no
+F1 Award Winners,Black Checker Flag Refractor,10,no,no
+F1 Award Winners,Red Checker Flag Refractor,5,no,no
+F1 Award Winners,B&W RayWave Refractor,,no,no
+F1 Award Winners,Green RayWave Refractor,99,no,no
+F1 Award Winners,Purple RayWave Refractor,75,no,no
+F1 Award Winners,Gold RayWave Refractor,50,no,no
+F1 Award Winners,Orange RayWave Refractor,25,no,no
+F1 Award Winners,Black RayWave Refractor,10,no,no
+F1 Award Winners,Red RayWave Refractor,5,no,no
+F1 Legends,Pink Refractor,250,no,no
+F1 Legends,Aqua Refractor,199,no,no
+F1 Legends,Blue Refractor,150,no,no
+F1 Legends,Green Refractor,99,no,no
+F1 Legends,Purple Refractor,75,no,no
+F1 Legends,Gold Refractor,50,no,no
+F1 Legends,Orange Refractor,25,no,no
+F1 Legends,Full Grid Refractor,22,no,no
+F1 Legends,Black Refractor,10,no,no
+F1 Legends,Red Refractor,5,no,no
+F1 Legends,SuperFractor,1,no,no
+F1 Legends,Printing Plates,1,no,no
+F1 Legends,Prism Refractor,,no,no
+F1 Legends,Blue Prism Refractor,150,no,no
+F1 Legends,Green Prism Refractor,99,no,no
+F1 Legends,Purple Prism Refractor,75,no,no
+F1 Legends,Gold Prism Refractor,50,no,no
+F1 Legends,Orange Prism Refractor,25,no,no
+F1 Legends,Black Prism Refractor,10,no,no
+F1 Legends,Red Prism Refractor,5,no,no
+F1 Legends,Molten Mercury Refractor,15,no,no
+F1 Legends,Checker Flag Refractor,,no,no
+F1 Legends,Blue Checker Flag Refractor,150,no,no
+F1 Legends,Green Checker Flag Refractor,99,no,no
+F1 Legends,Purple Checker Flag Refractor,75,no,no
+F1 Legends,Gold Checker Flag Refractor,50,no,no
+F1 Legends,Orange Checker Flag Refractor,25,no,no
+F1 Legends,Black Checker Flag Refractor,10,no,no
+F1 Legends,Red Checker Flag Refractor,5,no,no
+F1 Legends,B&W RayWave Refractor,,no,no
+F1 Legends,Green RayWave Refractor,99,no,no
+F1 Legends,Purple RayWave Refractor,75,no,no
+F1 Legends,Gold RayWave Refractor,50,no,no
+F1 Legends,Orange RayWave Refractor,25,no,no
+F1 Legends,Black RayWave Refractor,10,no,no
+F1 Legends,Red RayWave Refractor,5,no,no
+F1 Duo,Pink Refractor,250,no,no
+F1 Duo,Aqua Refractor,199,no,no
+F1 Duo,Blue Refractor,150,no,no
+F1 Duo,Green Refractor,99,no,no
+F1 Duo,Purple Refractor,75,no,no
+F1 Duo,Gold Refractor,50,no,no
+F1 Duo,Orange Refractor,25,no,no
+F1 Duo,Full Grid Refractor,22,no,no
+F1 Duo,Black Refractor,10,no,no
+F1 Duo,Red Refractor,5,no,no
+F1 Duo,SuperFractor,1,no,no
+F1 Duo,Printing Plates,1,no,no
+F1 Duo,Prism Refractor,,no,no
+F1 Duo,Blue Prism Refractor,150,no,no
+F1 Duo,Green Prism Refractor,99,no,no
+F1 Duo,Purple Prism Refractor,75,no,no
+F1 Duo,Gold Prism Refractor,50,no,no
+F1 Duo,Orange Prism Refractor,25,no,no
+F1 Duo,Black Prism Refractor,10,no,no
+F1 Duo,Red Prism Refractor,5,no,no
+F1 Duo,Molten Mercury Refractor,15,no,no
+F1 Duo,Checker Flag Refractor,,no,no
+F1 Duo,Blue Checker Flag Refractor,150,no,no
+F1 Duo,Green Checker Flag Refractor,99,no,no
+F1 Duo,Purple Checker Flag Refractor,75,no,no
+F1 Duo,Gold Checker Flag Refractor,50,no,no
+F1 Duo,Orange Checker Flag Refractor,25,no,no
+F1 Duo,Black Checker Flag Refractor,10,no,no
+F1 Duo,Red Checker Flag Refractor,5,no,no
+F1 Duo,B&W RayWave Refractor,,no,no
+F1 Duo,Green RayWave Refractor,99,no,no
+F1 Duo,Purple RayWave Refractor,75,no,no
+F1 Duo,Gold RayWave Refractor,50,no,no
+F1 Duo,Orange RayWave Refractor,25,no,no
+F1 Duo,Black RayWave Refractor,10,no,no
+F1 Duo,Red RayWave Refractor,5,no,no
+F1 Team Logo,Pink Refractor,250,no,no
+F1 Team Logo,Aqua Refractor,199,no,no
+F1 Team Logo,Blue Refractor,150,no,no
+F1 Team Logo,Green Refractor,99,no,no
+F1 Team Logo,Purple Refractor,75,no,no
+F1 Team Logo,Gold Refractor,50,no,no
+F1 Team Logo,Orange Refractor,25,no,no
+F1 Team Logo,Full Grid Refractor,22,no,no
+F1 Team Logo,Black Refractor,10,no,no
+F1 Team Logo,Red Refractor,5,no,no
+F1 Team Logo,SuperFractor,1,no,no
+F1 Team Logo,Printing Plates,1,no,no
+F1 Team Logo,Prism Refractor,,no,no
+F1 Team Logo,Blue Prism Refractor,150,no,no
+F1 Team Logo,Green Prism Refractor,99,no,no
+F1 Team Logo,Purple Prism Refractor,75,no,no
+F1 Team Logo,Gold Prism Refractor,50,no,no
+F1 Team Logo,Orange Prism Refractor,25,no,no
+F1 Team Logo,Black Prism Refractor,10,no,no
+F1 Team Logo,Red Prism Refractor,5,no,no
+F1 Team Logo,Molten Mercury Refractor,15,no,no
+F1 Team Logo,Checker Flag Refractor,,no,no
+F1 Team Logo,Blue Checker Flag Refractor,150,no,no
+F1 Team Logo,Green Checker Flag Refractor,99,no,no
+F1 Team Logo,Purple Checker Flag Refractor,75,no,no
+F1 Team Logo,Gold Checker Flag Refractor,50,no,no
+F1 Team Logo,Orange Checker Flag Refractor,25,no,no
+F1 Team Logo,Black Checker Flag Refractor,10,no,no
+F1 Team Logo,Red Checker Flag Refractor,5,no,no
+F1 Team Logo,B&W RayWave Refractor,,no,no
+F1 Team Logo,Green RayWave Refractor,99,no,no
+F1 Team Logo,Purple RayWave Refractor,75,no,no
+F1 Team Logo,Gold RayWave Refractor,50,no,no
+F1 Team Logo,Orange RayWave Refractor,25,no,no
+F1 Team Logo,Black RayWave Refractor,10,no,no
+F1 Team Logo,Red RayWave Refractor,5,no,no
+F1 Team Principals,Pink Refractor,250,no,no
+F1 Team Principals,Aqua Refractor,199,no,no
+F1 Team Principals,Blue Refractor,150,no,no
+F1 Team Principals,Green Refractor,99,no,no
+F1 Team Principals,Purple Refractor,75,no,no
+F1 Team Principals,Gold Refractor,50,no,no
+F1 Team Principals,Orange Refractor,25,no,no
+F1 Team Principals,Full Grid Refractor,22,no,no
+F1 Team Principals,Black Refractor,10,no,no
+F1 Team Principals,Red Refractor,5,no,no
+F1 Team Principals,SuperFractor,1,no,no
+F1 Team Principals,Printing Plates,1,no,no
+F1 Team Principals,Prism Refractor,,no,no
+F1 Team Principals,Blue Prism Refractor,150,no,no
+F1 Team Principals,Green Prism Refractor,99,no,no
+F1 Team Principals,Purple Prism Refractor,75,no,no
+F1 Team Principals,Gold Prism Refractor,50,no,no
+F1 Team Principals,Orange Prism Refractor,25,no,no
+F1 Team Principals,Black Prism Refractor,10,no,no
+F1 Team Principals,Red Prism Refractor,5,no,no
+F1 Team Principals,Molten Mercury Refractor,15,no,no
+F1 Team Principals,Checker Flag Refractor,,no,no
+F1 Team Principals,Blue Checker Flag Refractor,150,no,no
+F1 Team Principals,Green Checker Flag Refractor,99,no,no
+F1 Team Principals,Purple Checker Flag Refractor,75,no,no
+F1 Team Principals,Gold Checker Flag Refractor,50,no,no
+F1 Team Principals,Orange Checker Flag Refractor,25,no,no
+F1 Team Principals,Black Checker Flag Refractor,10,no,no
+F1 Team Principals,Red Checker Flag Refractor,5,no,no
+F1 Team Principals,B&W RayWave Refractor,,no,no
+F1 Team Principals,Green RayWave Refractor,99,no,no
+F1 Team Principals,Purple RayWave Refractor,75,no,no
+F1 Team Principals,Gold RayWave Refractor,50,no,no
+F1 Team Principals,Orange RayWave Refractor,25,no,no
+F1 Team Principals,Black RayWave Refractor,10,no,no
+F1 Team Principals,Red RayWave Refractor,5,no,no
+Chrome Autographs,Aqua Refractor,199,yes,no
+Chrome Autographs,Blue Refractor,150,yes,no
+Chrome Autographs,Green Refractor,99,yes,no
+Chrome Autographs,Purple Refractor,75,yes,no
+Chrome Autographs,Gold Refractor,50,yes,no
+Chrome Autographs,Orange Refractor,25,yes,no
+Chrome Autographs,Black Refractor,10,yes,no
+Chrome Autographs,Red Refractor,5,yes,no
+Chrome Autographs,SuperFractor,1,yes,no
+Chrome Autographs,Molten Mercury Refractor,15,yes,no
+Chrome Autographs,Gold Checker Flag Refractor,50,yes,no
+Chrome Autographs,Orange Checker Flag Refractor,25,yes,no
+Chrome Autographs,Black Checker Flag Refractor,10,yes,no
+Chrome Autographs,Red Checker Flag Refractor,5,yes,no
+Chrome Autographs,Orange RayWave Refractor,25,yes,no
+Chrome Autographs,Black RayWave Refractor,10,yes,no
+Chrome Autographs,Red RayWave Refractor,5,yes,no
+Futuro Chrome Autographs,Orange Refractor,25,yes,no
+Futuro Chrome Autographs,Black Refractor,10,yes,no
+Futuro Chrome Autographs,Red Refractor,5,yes,no
+Futuro Chrome Autographs,SuperFractor,1,yes,no
+Podium Triple Autographs,Black Refractor,10,yes,no
+Podium Triple Autographs,Red Refractor,5,yes,no
+Podium Triple Autographs,SuperFractor,1,yes,no
+Vuelta 1 Autographs,Purple Refractor,75,yes,no
+Vuelta 1 Autographs,Gold Refractor,50,yes,no
+Vuelta 1 Autographs,Orange Refractor,25,yes,no
+Vuelta 1 Autographs,Black Refractor,10,yes,no
+Vuelta 1 Autographs,Red Refractor,5,yes,no
+Vuelta 1 Autographs,SuperFractor,1,yes,no
+Abu Dhabi At Night,SuperFractor,1,no,no
+Austin to Mexico City,Aqua Refractor,199,no,no
+Austin to Mexico City,Blue Refractor,150,no,no
+Austin to Mexico City,Green Refractor,99,no,no
+Austin to Mexico City,Purple Refractor,75,no,no
+Austin to Mexico City,Gold Refractor,50,no,no
+Austin to Mexico City,Orange Refractor,25,no,no
+Austin to Mexico City,Black Refractor,10,no,no
+Austin to Mexico City,Red Refractor,5,no,no
+Austin to Mexico City,SuperFractor,1,no,no
+Chrome Anime,Black Refractor,10,no,no
+Chrome Anime,Red Refractor,5,no,no
+Chrome Anime,SuperFractor,1,no,no
+Dancing in the Rain,Aqua Refractor,199,no,no
+Dancing in the Rain,Blue Refractor,150,no,no
+Dancing in the Rain,Green Refractor,99,no,no
+Dancing in the Rain,Purple Refractor,75,no,no
+Dancing in the Rain,Gold Refractor,50,no,no
+Dancing in the Rain,Orange Refractor,25,no,no
+Dancing in the Rain,Black Refractor,10,no,no
+Dancing in the Rain,Red Refractor,5,no,no
+Dancing in the Rain,SuperFractor,1,no,no
+Futuro,Black Refractor,10,no,no
+Futuro,Red Refractor,5,no,no
+Futuro,SuperFractor,1,no,no
+Genesis,Black Refractor,10,no,no
+Genesis,Red Refractor,5,no,no
+Genesis,SuperFractor,1,no,no
+Helix,SuperFractor,1,no,no
+Helmet Collection,Aqua Refractor,199,no,no
+Helmet Collection,Blue Refractor,150,no,no
+Helmet Collection,Green Refractor,99,no,no
+Helmet Collection,Purple Refractor,75,no,no
+Helmet Collection,Gold Refractor,50,no,no
+Helmet Collection,Orange Refractor,25,no,no
+Helmet Collection,Black Refractor,10,no,no
+Helmet Collection,Red Refractor,5,no,no
+Helmet Collection,SuperFractor,1,no,no
+Helmet Collection Image Variations,SuperFractor,1,no,no
+Home Straight,Blue Checker Flag Refractor,150,no,no
+Home Straight,Green Checker Flag Refractor,99,no,no
+Home Straight,Purple Checker Flag Refractor,75,no,no
+Home Straight,Gold Checker Flag Refractor,50,no,no
+Home Straight,Orange Checker Flag Refractor,25,no,no
+Home Straight,Black Checker Flag Refractor,10,no,no
+Home Straight,Red Checker Flag Refractor,5,no,no
+Home Straight,SuperFractor,1,no,no
+Home Straight,Blue RayWave Refractor,150,no,no
+Home Straight,Green RayWave Refractor,99,no,no
+Home Straight,Purple RayWave Refractor,75,no,no
+Home Straight,Gold RayWave Refractor,50,no,no
+Home Straight,Orange RayWave Refractor,25,no,no
+Home Straight,Black RayWave Refractor,10,no,no
+Home Straight,Red RayWave Refractor,5,no,no
+Speed Wheels,Aqua Refractor,199,no,no
+Speed Wheels,Blue Refractor,150,no,no
+Speed Wheels,Green Refractor,99,no,no
+Speed Wheels,Purple Refractor,75,no,no
+Speed Wheels,Gold Refractor,50,no,no
+Speed Wheels,Orange Refractor,25,no,no
+Speed Wheels,Black Refractor,10,no,no
+Speed Wheels,Red Refractor,5,no,no
+Speed Wheels,SuperFractor,1,no,no
+Suit Up,Green Checker Flag Refractor,99,no,no
+Suit Up,Purple Checker Flag Refractor,75,no,no
+Suit Up,Gold Checker Flag Refractor,50,no,no
+Suit Up,Orange Checker Flag Refractor,25,no,no
+Suit Up,Black Checker Flag Refractor,10,no,no
+Suit Up,Red Checker Flag Refractor,5,no,no
+Suit Up,SuperFractor,1,no,no
+Suit Up,Green RayWave Refractor,99,no,no
+Suit Up,Purple RayWave Refractor,75,no,no
+Suit Up,Gold RayWave Refractor,50,no,no
+Suit Up,Orange RayWave Refractor,25,no,no
+Suit Up,Black RayWave Refractor,10,no,no
+Suit Up,Red RayWave Refractor,5,no,no
+The Grid,SuperFractor,1,no,no
+Women of the Paddock,Aqua Refractor,199,no,no
+Women of the Paddock,Blue Refractor,150,no,no
+Women of the Paddock,Green Refractor,99,no,no
+Women of the Paddock,Purple Refractor,75,no,no
+Women of the Paddock,Gold Refractor,50,no,no
+Women of the Paddock,Orange Refractor,25,no,no
+Women of the Paddock,Black Refractor,10,no,no
+Women of the Paddock,Red Refractor,5,no,no
+Women of the Paddock,SuperFractor,1,no,no

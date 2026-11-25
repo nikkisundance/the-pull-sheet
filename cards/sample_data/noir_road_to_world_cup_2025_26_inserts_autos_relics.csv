@@ -1,0 +1,897 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+1,A-List Signatures,Amir Richardson,Morocco,no,yes,no,Serial numbered /49
+2,A-List Signatures,Billy Gilmour,Scotland,no,yes,no,Serial numbered /99
+3,A-List Signatures,Aurelien Tchouameni,France,no,yes,no,Serial numbered /25
+4,A-List Signatures,Dani Carvajal,Spain,no,yes,no,Serial numbered /49
+7,A-List Signatures,Maximilian Beier,Germany,no,yes,no,Serial numbered /99
+8,A-List Signatures,Paulo Dybala,Argentina,no,yes,no,Serial numbered /25
+11,A-List Signatures,Johan Vasquez,Mexico,no,yes,no,Serial numbered /25
+12,A-List Signatures,Christian Pulisic,United States,no,yes,no,Serial numbered /25
+13,A-List Signatures,Olivier Giroud,France,no,yes,no,Serial numbered /25
+14,A-List Signatures,Miroslav Klose,Germany,no,yes,no,Serial numbered /25
+15,A-List Signatures,Lothar Matthaus,Germany,no,yes,no,Serial numbered /25
+16,A-List Signatures,Ciro Immobile,Italy,no,yes,no,Serial numbered /25
+17,A-List Signatures,Xabi Alonso,Spain,no,yes,no,Serial numbered /25
+19,A-List Signatures,Carlos Vela,Mexico,no,yes,no,Serial numbered /49
+20,A-List Signatures,Andrea Pirlo,Italy,no,yes,no,Serial numbered /25
+21,A-List Signatures,Alessandro Nesta,Italy,no,yes,no,Serial numbered /49
+22,A-List Signatures,Matthias Sammer,Germany,no,yes,no,Serial numbered /49
+23,A-List Signatures,Jens Lehmann,Germany,no,yes,no,Serial numbered /49
+24,A-List Signatures,Youri Djorkaeff,France,no,yes,no,Serial numbered /25
+25,A-List Signatures,Emile Heskey,England,no,yes,no,Serial numbered /99
+27,A-List Signatures,John Obi Mikel,Nigeria,no,yes,no,Serial numbered /99
+29,A-List Signatures,Angel Di Maria,Argentina,no,yes,no,Serial numbered /25
+30,A-List Signatures,Thierry Henry,France,no,yes,no,Serial numbered /20
+1,Auto Noir,Alex Iwobi,Nigeria,no,yes,no,Serial numbered /39
+2,Auto Noir,Shea Charles,Northern Ireland,no,yes,no,Serial numbered /99
+3,Auto Noir,Matty Cash,Poland,no,yes,no,Serial numbered /25
+4,Auto Noir,Andi Zeqiri,Switzerland,no,yes,no,Serial numbered /49
+5,Auto Noir,Yangel Herrera,Venezuela,no,yes,no,Serial numbered /25
+6,Auto Noir,Brennan Johnson,Cymru,no,yes,no,Serial numbered /49
+8,Auto Noir,Andres Iniesta,Spain,no,yes,no,Serial numbered /10
+9,Auto Noir,Moses Simon,Nigeria,no,yes,no,Serial numbered /49
+12,Auto Noir,Luis Figo,Portugal,no,yes,no,Serial numbered /10
+13,Auto Noir,Hugo Sanchez,Mexico,no,yes,no,Serial numbered /25
+14,Auto Noir,Carlos Vela,Mexico,no,yes,no,Serial numbered /49
+15,Auto Noir,Sepp Maier,Germany,no,yes,no,Serial numbered /25
+16,Auto Noir,Paolo Maldini,Italy,no,yes,no,Serial numbered /10
+17,Auto Noir,Bastian Schweinsteiger,Germany,no,yes,no,Serial numbered /25
+18,Auto Noir,Alessandro Nesta,Italy,no,yes,no,Serial numbered /49
+19,Auto Noir,Matthias Sammer,Germany,no,yes,no,Serial numbered /49
+20,Auto Noir,Andreas Moller,Germany,no,yes,no,Serial numbered /49
+21,Auto Noir,Youri Djorkaeff,France,no,yes,no,Serial numbered /25
+22,Auto Noir,David Trezeguet,France,no,yes,no,Serial numbered /25
+23,Auto Noir,Paul Ince,England,no,yes,no,Serial numbered /49
+24,Auto Noir,Henrik Larsson,Sweden,no,yes,no,Serial numbered /99
+25,Auto Noir,Peter Beardsley,England,no,yes,no,Serial numbered /49
+26,Auto Noir,Gary Lineker,England,no,yes,no,Serial numbered /25
+27,Auto Noir,Gareth Barry,England,no,yes,no,Serial numbered /49
+28,Auto Noir,Alan Shearer,England,no,yes,no,Serial numbered /10
+29,Auto Noir,Mario Yepes,Colombia,no,yes,no,Serial numbered /45
+30,Auto Noir,Careca,Brazil,no,yes,no,Serial numbered /45
+31,Auto Noir,Cafu,Brazil,no,yes,no,Serial numbered /45
+32,Auto Noir,Luis Malagon,Mexico,no,yes,no,Serial numbered /10
+33,Auto Noir,Gordon Strachan,Scotland,no,yes,no,Serial numbered /49
+34,Auto Noir,Javier Zanetti,Argentina,no,yes,no,Serial numbered /49
+35,Auto Noir,Craig Bellamy,Cymru,no,yes,no,Serial numbered /25
+36,Auto Noir,Graeme Souness,Scotland,no,yes,no,Serial numbered /25
+37,Auto Noir,Arkadiusz Milik,Poland,no,yes,no,Serial numbered /49
+38,Auto Noir,John Obi Mikel,Nigeria,no,yes,no,Serial numbered /49
+39,Auto Noir,Michael Laudrup,Denmark,no,yes,no,Serial numbered /49
+40,Auto Noir,Petr Cech,Czechia,no,yes,no,Serial numbered /49
+41,Auto Noir,Milan Baros,Czechia,no,yes,no,Serial numbered /49
+42,Auto Noir,Ivan Zamorano,Chile,no,yes,no,Serial numbered /49
+43,Auto Noir,Miroslav Klose,Germany,no,yes,no,Serial numbered /25
+44,Auto Noir,Gianluigi Buffon,Italy,no,yes,no,Serial numbered /25
+45,Auto Noir,Diego Forlan,Uruguay,no,yes,no,Serial numbered /25
+46,Auto Noir,Zlatan Ibrahimovic,Sweden,no,yes,no,Serial numbered /5
+47,Auto Noir,Sergio Aguero,Argentina,no,yes,no,Serial numbered /10
+48,Auto Noir,Steven Gerrard,England,no,yes,no,Serial numbered /10
+49,Auto Noir,Pele,Brazil,no,yes,no,Serial numbered /10
+50,Auto Noir,Franz Beckenbauer,Germany,no,yes,no,Serial numbered /10
+1,Auto Noir Color,Alexis Sanchez,Chile,no,yes,no,Serial numbered /49
+2,Auto Noir Color,Ethan Galbraith,Northern Ireland,no,yes,no,Serial numbered /99
+4,Auto Noir Color,Ademola Lookman,Nigeria,no,yes,no,Serial numbered /49
+5,Auto Noir Color,John McGinn,Scotland,no,yes,no,Serial numbered /5 (no base autograph tier for this parallel)
+6,Auto Noir Color,Assane Diao,Senegal,no,yes,no,Serial numbered /49
+7,Auto Noir Color,David Brooks,Cymru,no,yes,no,Serial numbered /25
+8,Auto Noir Color,Aurelien Tchouameni,France,no,yes,no,Serial numbered /25
+9,Auto Noir Color,Calvin Bassey,Nigeria,no,yes,no,Serial numbered /25
+10,Auto Noir Color,Nicola Zalewski,Poland,no,yes,no,Serial numbered /49
+12,Auto Noir Color,Billy Gilmour,Scotland,no,yes,no,Serial numbered /49
+13,Auto Noir Color,Kieffer Moore,Cymru,no,yes,no,Serial numbered /25
+15,Auto Noir Color,Jorge Campos,Mexico,no,yes,no,Serial numbered /49
+16,Auto Noir Color,Alessandro Del Piero,Italy,no,yes,no,Serial numbered /10
+17,Auto Noir Color,Lothar Matthaus,Germany,no,yes,no,Serial numbered /25
+18,Auto Noir Color,Robert Pires,France,no,yes,no,Serial numbered /25
+19,Auto Noir Color,Paul Scholes,England,no,yes,no,Serial numbered /25
+20,Auto Noir Color,Jamie Vardy,England,no,yes,no,Serial numbered /10 (no base autograph tier for this parallel)
+21,Auto Noir Color,Javier Aguirre,Mexico,no,yes,no,Serial numbered /49
+22,Auto Noir Color,Francesco Totti,Italy,no,yes,no,Serial numbered /10
+23,Auto Noir Color,Fabio Cannavaro,Italy,no,yes,no,Serial numbered /25
+24,Auto Noir Color,Juan Camilo Zuniga,Colombia,no,yes,no,Serial numbered /25
+25,Auto Noir Color,Ronaldo,Brazil,no,yes,no,Serial numbered /10
+26,Auto Noir Color,Roberto Firmino,Brazil,no,yes,no,Serial numbered /49
+27,Auto Noir Color,Roberto Carlos,Brazil,no,yes,no,Serial numbered /25
+28,Auto Noir Color,David Villa,Spain,no,yes,no,Serial numbered /49
+29,Auto Noir Color,Pavel Pardo,Mexico,no,yes,no,Serial numbered /49
+30,Auto Noir Color,David Silva,Spain,no,yes,no,Serial numbered /25
+31,Auto Noir Color,Javier Mascherano,Argentina,no,yes,no,Serial numbered /25
+32,Auto Noir Color,Gabriel Batistuta,Argentina,no,yes,no,Serial numbered /10
+33,Auto Noir Color,Gareth Bale,Cymru,no,yes,no,Serial numbered /10
+34,Auto Noir Color,Darwin Machis,Venezuela,no,yes,no,Serial numbered /25
+35,Auto Noir Color,Freddie Ljungberg,Sweden,no,yes,no,Serial numbered /25
+36,Auto Noir Color,Jerzy Dudek,Poland,no,yes,no,Serial numbered /25
+37,Auto Noir Color,Stuart Dallas,Northern Ireland,no,yes,no,Serial numbered /56
+39,Auto Noir Color,Jay-Jay Okocha,Nigeria,no,yes,no,Serial numbered /49
+40,Auto Noir Color,Pavel Nedved,Czechia,no,yes,no,Serial numbered /25
+41,Auto Noir Color,Eduardo,Croatia,no,yes,no,Serial numbered /45
+42,Auto Noir Color,Manuel Neuer,Germany,no,yes,no,Serial numbered /10
+44,Auto Noir Color,Gerard Pique,Spain,no,yes,no,Serial numbered /25
+45,Auto Noir Color,Fernando Torres,Spain,no,yes,no,Serial numbered /10
+46,Auto Noir Color,Kaka,Brazil,no,yes,no,Serial numbered /10
+47,Auto Noir Color,Carlos Tevez,Argentina,no,yes,no,Serial numbered /25
+48,Auto Noir Color,Zinedine Zidane,France,no,yes,no,Serial numbered /10
+50,Auto Noir Color,Diego Maradona,Argentina,no,yes,no,Serial numbered /1
+1,Autographed Memorabilia Black & White,Vini Jr.,Brazil,no,yes,yes,Serial numbered /10
+2,Autographed Memorabilia Black & White,Erling Haaland,Norway,no,yes,yes,Serial numbered /10
+3,Autographed Memorabilia Black & White,Christian Pulisic,United States,no,yes,yes,Serial numbered /10
+4,Autographed Memorabilia Black & White,Heung-Min Son,Korea Republic,no,yes,yes,Serial numbered /10
+5,Autographed Memorabilia Black & White,Lovro Majer,Croatia,no,yes,yes,Serial numbered /25
+6,Autographed Memorabilia Black & White,Joachim Andersen,Denmark,no,yes,yes,Serial numbered /49
+7,Autographed Memorabilia Black & White,Pape Matar Sarr,Senegal,no,yes,yes,Serial numbered /25
+9,Autographed Memorabilia Black & White,Emiliano Martinez,Argentina,no,yes,yes,Serial numbered /25
+10,Autographed Memorabilia Black & White,Gabriel,Brazil,no,yes,yes,Serial numbered /49
+11,Autographed Memorabilia Black & White,Leandro Paredes,Argentina,no,yes,yes,Serial numbered /49
+12,Autographed Memorabilia Black & White,Rodrygo,Brazil,no,yes,yes,Serial numbered /1 (no base autograph tier for this parallel)
+13,Autographed Memorabilia Black & White,Julian Alvarez,Argentina,no,yes,yes,Serial numbered /25
+14,Autographed Memorabilia Black & White,David Ospina,Colombia,no,yes,yes,Serial numbered /49
+15,Autographed Memorabilia Black & White,Rodrigo de Paul,Argentina,no,yes,yes,Serial numbered /49
+16,Autographed Memorabilia Black & White,Jhon Lucumi,Colombia,no,yes,yes,Serial numbered /49
+18,Autographed Memorabilia Black & White,Richard Rios,Colombia,no,yes,yes,Serial numbered /49
+19,Autographed Memorabilia Black & White,Declan Rice,England,no,yes,yes,Serial numbered /45
+20,Autographed Memorabilia Black & White,Marcus Rashford,England,no,yes,yes,Serial numbered /25
+21,Autographed Memorabilia Black & White,Gianluigi Donnarumma,Italy,no,yes,yes,Serial numbered /25
+22,Autographed Memorabilia Black & White,Mattia Zaccagni,Italy,no,yes,yes,Serial numbered /49
+23,Autographed Memorabilia Black & White,Warren Zaire-Emery,France,no,yes,yes,Serial numbered /25
+24,Autographed Memorabilia Black & White,Samuele Ricci,Italy,no,yes,yes,Serial numbered /25
+25,Autographed Memorabilia Black & White,Alexis Vega,Mexico,no,yes,yes,Serial numbered /25
+26,Autographed Memorabilia Black & White,Cesar Huerta,Mexico,no,yes,yes,Serial numbered /25
+27,Autographed Memorabilia Black & White,Jesus Gallardo,Mexico,no,yes,yes,Serial numbered /25
+28,Autographed Memorabilia Black & White,Uriel Antuna,Mexico,no,yes,yes,Serial numbered /99
+29,Autographed Memorabilia Black & White,Bruno Fernandes,Portugal,no,yes,yes,Serial numbered /10
+30,Autographed Memorabilia Black & White,Fabio Silva,Portugal,no,yes,yes,Serial numbered /49
+31,Autographed Memorabilia Black & White,Pedro Neto,Portugal,no,yes,yes,Serial numbered /49
+32,Autographed Memorabilia Black & White,Vitinha,Portugal,no,yes,yes,Serial numbered /25
+33,Autographed Memorabilia Black & White,Alvaro Morata,Spain,no,yes,yes,Serial numbered /49
+34,Autographed Memorabilia Black & White,Rodrigo Bentancur,Uruguay,no,yes,yes,Serial numbered /49
+35,Autographed Memorabilia Black & White,Dani Olmo,Spain,no,yes,yes,Serial numbered /49
+36,Autographed Memorabilia Black & White,David Raya,Spain,no,yes,yes,Serial numbered /25
+37,Autographed Memorabilia Black & White,Darwin Nunez,Uruguay,no,yes,yes,Serial numbered /25
+38,Autographed Memorabilia Black & White,Martin Zubimendi,Spain,no,yes,yes,Serial numbered /25
+39,Autographed Memorabilia Black & White,Mikel Oyarzabal,Spain,no,yes,yes,Serial numbered /25
+41,Autographed Memorabilia Black & White,Antonee Robinson,United States,no,yes,yes,Serial numbered /49
+42,Autographed Memorabilia Black & White,Benjamin Cremaschi,United States,no,yes,yes,Serial numbered /49
+43,Autographed Memorabilia Black & White,Ronald Araujo,Uruguay,no,yes,yes,Serial numbered /49
+44,Autographed Memorabilia Black & White,Edinson Cavani,Uruguay,no,yes,yes,Serial numbered /25
+45,Autographed Memorabilia Black & White,Gavi,Spain,no,yes,yes,Serial numbered /10
+46,Autographed Memorabilia Black & White,Goncalo Guedes,Portugal,no,yes,yes,Serial numbered /49
+47,Autographed Memorabilia Black & White,Giorgio Chiellini,Italy,no,yes,yes,Serial numbered /49
+48,Autographed Memorabilia Black & White,Ciro Immobile,Italy,no,yes,yes,Serial numbered /25
+49,Autographed Memorabilia Black & White,James Rodriguez,Colombia,no,yes,yes,Serial numbered /10
+50,Autographed Memorabilia Black & White,Angel Di Maria,Argentina,no,yes,yes,Serial numbered /10
+1,Autographed Memorabilia Color,Lionel Messi,Argentina,no,yes,yes,Serial numbered /10
+2,Autographed Memorabilia Color,Endrick,Brazil,no,yes,yes,Serial numbered /10
+3,Autographed Memorabilia Color,Harry Kane,England,no,yes,yes,Serial numbered /10
+4,Autographed Memorabilia Color,Pedri,Spain,no,yes,yes,Serial numbered /10
+5,Autographed Memorabilia Color,Robert Lewandowski,Poland,no,yes,yes,Serial numbered /10
+6,Autographed Memorabilia Color,Borna Sosa,Croatia,no,yes,yes,Serial numbered /66
+8,Autographed Memorabilia Color,Alexis Mac Allister,Argentina,no,yes,yes,Serial numbered /49
+9,Autographed Memorabilia Color,Cristian Romero,Argentina,no,yes,yes,Serial numbered /45
+10,Autographed Memorabilia Color,Bruno Guimaraes,Brazil,no,yes,yes,Serial numbered /49
+11,Autographed Memorabilia Color,William Saliba,France,no,yes,yes,Serial numbered /25
+12,Autographed Memorabilia Color,Lautaro Martinez,Argentina,no,yes,yes,Serial numbered /25
+13,Autographed Memorabilia Color,Eder Militao,Brazil,no,yes,yes,Serial numbered /49
+14,Autographed Memorabilia Color,Daniel Munoz,Colombia,no,yes,yes,Serial numbered /99
+15,Autographed Memorabilia Color,Davinson Sanchez,Colombia,no,yes,yes,Serial numbered /49
+16,Autographed Memorabilia Color,Jefferson Lerma,Colombia,no,yes,yes,Serial numbered /25
+17,Autographed Memorabilia Color,Luis Sinisterra,Colombia,no,yes,yes,Serial numbered /25
+18,Autographed Memorabilia Color,James Maddison,England,no,yes,yes,Serial numbered /5 (no base autograph tier for this parallel)
+19,Autographed Memorabilia Color,Kobbie Mainoo,England,no,yes,yes,Serial numbered /10
+20,Autographed Memorabilia Color,Kyle Walker,England,no,yes,yes,Serial numbered /25 (no base autograph tier for this parallel)
+21,Autographed Memorabilia Color,Ollie Watkins,England,no,yes,yes,Serial numbered /25
+22,Autographed Memorabilia Color,Moise Kean,Italy,no,yes,yes,Serial numbered /15 (no base autograph tier for this parallel)
+23,Autographed Memorabilia Color,Nicolo Fagioli,Italy,no,yes,yes,Serial numbered /49
+24,Autographed Memorabilia Color,Raoul Bellanova,Italy,no,yes,yes,Serial numbered /25
+25,Autographed Memorabilia Color,Cesar Montes,Mexico,no,yes,yes,Serial numbered /49
+26,Autographed Memorabilia Color,Johan Vasquez,Mexico,no,yes,yes,Serial numbered /25
+27,Autographed Memorabilia Color,Raul Jimenez,Mexico,no,yes,yes,Serial numbered /25
+28,Autographed Memorabilia Color,Martin Odegaard,Norway,no,yes,yes,Serial numbered /25
+29,Autographed Memorabilia Color,Bernardo Silva,Portugal,no,yes,yes,Serial numbered /31
+30,Autographed Memorabilia Color,Bradley Barcola,France,no,yes,yes,Serial numbered /49
+31,Autographed Memorabilia Color,Diogo Dalot,Portugal,no,yes,yes,Serial numbered /25
+32,Autographed Memorabilia Color,Goncalo Ramos,Portugal,no,yes,yes,Serial numbered /49
+33,Autographed Memorabilia Color,Rafael Leao,Portugal,no,yes,yes,Serial numbered /49
+34,Autographed Memorabilia Color,Ruben Dias,Portugal,no,yes,yes,Serial numbered /57
+35,Autographed Memorabilia Color,Aymeric Laporte,Spain,no,yes,yes,Serial numbered /49
+36,Autographed Memorabilia Color,Brahim Diaz,Morocco,no,yes,yes,Serial numbered /25
+37,Autographed Memorabilia Color,Federico Valverde,Uruguay,no,yes,yes,Serial numbered /10
+38,Autographed Memorabilia Color,Dani Vivian,Spain,no,yes,yes,Serial numbered /49
+39,Autographed Memorabilia Color,Lamine Yamal,Spain,no,yes,yes,Serial numbered /10
+41,Autographed Memorabilia Color,Yunus Musah,United States,no,yes,yes,Serial numbered /10 (no base autograph tier for this parallel)
+42,Autographed Memorabilia Color,Facundo Pellistri,Uruguay,no,yes,yes,Serial numbered /25
+43,Autographed Memorabilia Color,Paulo Dybala,Argentina,no,yes,yes,Serial numbered /10
+44,Autographed Memorabilia Color,Isco,Spain,no,yes,yes,Serial numbered /49
+45,Autographed Memorabilia Color,Ansu Fati,Spain,no,yes,yes,Serial numbered /49
+46,Autographed Memorabilia Color,Weston McKennie,United States,no,yes,yes,Serial numbered /10
+47,Autographed Memorabilia Color,Luis Suarez,Uruguay,no,yes,yes,Serial numbered /25
+48,Autographed Memorabilia Color,Olivier Giroud,France,no,yes,yes,Serial numbered /25
+49,Autographed Memorabilia Color,Ben Chilwell,England,no,yes,yes,Serial numbered /10
+50,Autographed Memorabilia Color,Thiago Silva,Brazil,no,yes,yes,Serial numbered /10
+1,Country Signatures,Pedri,Spain,no,yes,no,Serial numbered /25
+2,Country Signatures,Heung-Min Son,Korea Republic,no,yes,no,Serial numbered /10
+3,Country Signatures,Kylian Mbappe,France,no,yes,no,Serial numbered /25
+4,Country Signatures,Amir Richardson,Morocco,no,yes,no,Serial numbered /49
+5,Country Signatures,Pape Matar Sarr,Senegal,no,yes,no,Serial numbered /25
+8,Country Signatures,Rodrigo de Paul,Argentina,no,yes,no,Serial numbered /49
+10,Country Signatures,Lionel Messi,Argentina,no,yes,no,Serial numbered /25
+11,Country Signatures,Radamel Falcao,Colombia,no,yes,no,Serial numbered /25
+12,Country Signatures,Christian Pulisic,United States,no,yes,no,Serial numbered /25
+14,Country Signatures,Andres Guardado,Mexico,no,yes,no,Serial numbered /25
+16,Country Signatures,Jorge Campos,Mexico,no,yes,no,Serial numbered /49
+17,Country Signatures,Andrea Pirlo,Italy,no,yes,no,Serial numbered /25
+18,Country Signatures,Alessandro Del Piero,Italy,no,yes,no,Serial numbered /25
+19,Country Signatures,Sepp Maier,Germany,no,yes,no,Serial numbered /25
+20,Country Signatures,Lothar Matthaus,Germany,no,yes,no,Serial numbered /25
+21,Country Signatures,Youri Djorkaeff,France,no,yes,no,Serial numbered /25
+22,Country Signatures,Alan Shearer,England,no,yes,no,Serial numbered /25
+23,Country Signatures,Roberto Carlos,Brazil,no,yes,no,Serial numbered /25
+24,Country Signatures,Jay-Jay Okocha,Nigeria,no,yes,no,Serial numbered /49
+26,Country Signatures,Ivan Zamorano,Chile,no,yes,no,Serial numbered /49
+27,Country Signatures,Miroslav Klose,Germany,no,yes,no,Serial numbered /25
+29,Country Signatures,Diego Forlan,Uruguay,no,yes,no,Serial numbered /25
+30,Country Signatures,Zlatan Ibrahimovic,Sweden,no,yes,no,Serial numbered /5
+1,Freeze Frame Signatures,William Saliba,France,no,yes,no,Serial numbered /25
+2,Freeze Frame Signatures,Moses Simon,Nigeria,no,yes,no,Serial numbered /25
+4,Freeze Frame Signatures,Bruno Guimaraes,Brazil,no,yes,no,Serial numbered /49
+5,Freeze Frame Signatures,Richard Rios,Colombia,no,yes,no,Serial numbered /25
+7,Freeze Frame Signatures,Raul Jimenez,Mexico,no,yes,no,Serial numbered /25
+8,Freeze Frame Signatures,Diogo Dalot,Portugal,no,yes,no,Serial numbered /25
+9,Freeze Frame Signatures,Dani Carvajal,Spain,no,yes,no,Serial numbered /49
+10,Freeze Frame Signatures,Mikel Oyarzabal,Spain,no,yes,no,Serial numbered /25
+11,Freeze Frame Signatures,Alexis Vega,Mexico,no,yes,no,Serial numbered /25
+12,Freeze Frame Signatures,Ian Rush,Cymru,no,yes,no,Serial numbered /49
+14,Freeze Frame Signatures,Marcus Rashford,England,no,yes,no,Serial numbered /25
+15,Freeze Frame Signatures,Lovro Majer,Croatia,no,yes,no,Serial numbered /25
+16,Freeze Frame Signatures,Pablo Zabaleta,Argentina,no,yes,no,Serial numbered /25
+17,Freeze Frame Signatures,Angel Di Maria,Argentina,no,yes,no,Serial numbered /25
+18,Freeze Frame Signatures,Jamie Vardy,England,no,yes,no,Serial numbered /25
+19,Freeze Frame Signatures,Nicky Butt,England,no,yes,no,Serial numbered /99
+20,Freeze Frame Signatures,Mario Balotelli,Italy,no,yes,no,Serial numbered /25
+21,Freeze Frame Signatures,Rafael Marquez,Mexico,no,yes,no,Serial numbered /49
+22,Freeze Frame Signatures,Giorgio Chiellini,Italy,no,yes,no,Serial numbered /49
+23,Freeze Frame Signatures,Sami Khedira,Germany,no,yes,no,Serial numbered /99
+24,Freeze Frame Signatures,Oliver Neuville,Germany,no,yes,no,Serial numbered /99
+25,Freeze Frame Signatures,Robert Pires,France,no,yes,no,Serial numbered /25
+26,Freeze Frame Signatures,Sergino Dest,United States,no,yes,no,Serial numbered /25
+27,Freeze Frame Signatures,Paul Ince,England,no,yes,no,Serial numbered /49
+28,Freeze Frame Signatures,Gareth Barry,England,no,yes,no,Serial numbered /49
+29,Freeze Frame Signatures,Alan Shearer,England,no,yes,no,Serial numbered /25
+31,Freeze Frame Signatures,Gabriel Batistuta,Argentina,no,yes,no,Serial numbered /25
+32,Freeze Frame Signatures,Pavel Nedved,Czechia,no,yes,no,Serial numbered /25
+33,Freeze Frame Signatures,Manuel Neuer,Germany,no,yes,no,Serial numbered /25
+34,Freeze Frame Signatures,Sergio Aguero,Argentina,no,yes,no,Serial numbered /25
+35,Freeze Frame Signatures,Steven Gerrard,England,no,yes,no,Serial numbered /25
+2,Midnight Signatures,Billy Gilmour,Scotland,no,yes,no,Serial numbered /99
+3,Midnight Signatures,Julian Alvarez,Argentina,no,yes,no,Serial numbered /25
+9,Midnight Signatures,Alvaro Morata,Spain,no,yes,no,Serial numbered /49
+10,Midnight Signatures,Uriel Antuna,Mexico,no,yes,no,Serial numbered /25
+11,Midnight Signatures,Johan Vasquez,Mexico,no,yes,no,Serial numbered /25
+12,Midnight Signatures,Vanderson,Brazil,no,yes,no,Serial numbered /25
+13,Midnight Signatures,Benjamin Cremaschi,United States,no,yes,no,Serial numbered /49
+14,Midnight Signatures,Endrick,Brazil,no,yes,no,Serial numbered /10
+16,Midnight Signatures,Emiliano Martinez,Argentina,no,yes,no,Serial numbered /25
+18,Midnight Signatures,Milan Baros,Czechia,no,yes,no,Serial numbered /49
+19,Midnight Signatures,David Trezeguet,France,no,yes,no,Serial numbered /25
+20,Midnight Signatures,Tony Adams,England,no,yes,no,Serial numbered /99
+21,Midnight Signatures,Carlos Salcido,Mexico,no,yes,no,Serial numbered /99
+22,Midnight Signatures,Xabi Alonso,Spain,no,yes,no,Serial numbered /25
+23,Midnight Signatures,David Silva,Spain,no,yes,no,Serial numbered /25
+24,Midnight Signatures,Cesar Azpilicueta,Spain,no,yes,no,Serial numbered /49
+25,Midnight Signatures,Hugo Sanchez,Mexico,no,yes,no,Serial numbered /25
+26,Midnight Signatures,Paolo Maldini,Italy,no,yes,no,Serial numbered /25
+28,Midnight Signatures,Matthias Sammer,Germany,no,yes,no,Serial numbered /49
+29,Midnight Signatures,Ledley King,England,no,yes,no,Serial numbered /99
+31,Midnight Signatures,Roberto Firmino,Brazil,no,yes,no,Serial numbered /49
+32,Midnight Signatures,Javier Mascherano,Argentina,no,yes,no,Serial numbered /25
+33,Midnight Signatures,Jerzy Dudek,Poland,no,yes,no,Serial numbered /25
+34,Midnight Signatures,Gavi,Spain,no,yes,no,Serial numbered /25
+35,Midnight Signatures,Zinedine Zidane,France,no,yes,no,Serial numbered /25
+1,NEONoir Signatures,Robert Lewandowski,Poland,no,yes,no,Serial numbered /25
+2,NEONoir Signatures,Lovro Majer,Croatia,no,yes,no,Serial numbered /99
+3,NEONoir Signatures,Thomas Muller,Germany,no,yes,no,Serial numbered /99
+4,NEONoir Signatures,Kylian Mbappe,France,no,yes,no,Serial numbered /25
+7,NEONoir Signatures,Lautaro Martinez,Argentina,no,yes,no,Serial numbered /25
+8,NEONoir Signatures,Kobbie Mainoo,England,no,yes,no,Serial numbered /25
+12,NEONoir Signatures,Diogo Dalot,Portugal,no,yes,no,Serial numbered /25
+13,NEONoir Signatures,Martin Zubimendi,Spain,no,yes,no,Serial numbered /99
+15,NEONoir Signatures,Jesus Gallardo,Mexico,no,yes,no,Serial numbered /10
+19,NEONoir Signatures,Manuel Neuer,Germany,no,yes,no,Serial numbered /25
+20,NEONoir Signatures,Mario Balotelli,Italy,no,yes,no,Serial numbered /25
+21,NEONoir Signatures,Pavel Pardo,Mexico,no,yes,no,Serial numbered /49
+22,NEONoir Signatures,Rafael Marquez,Mexico,no,yes,no,Serial numbered /49
+23,NEONoir Signatures,Giuseppe Bergomi,Italy,no,yes,no,Serial numbered /25
+24,NEONoir Signatures,Francesco Totti,Italy,no,yes,no,Serial numbered /49
+25,NEONoir Signatures,Paul Breitner,Germany,no,yes,no,Serial numbered /25
+26,NEONoir Signatures,David Trezeguet,France,no,yes,no,Serial numbered /49
+27,NEONoir Signatures,Paul Ince,England,no,yes,no,Serial numbered /25
+28,NEONoir Signatures,Gary Lineker,England,no,yes,no,Serial numbered /25
+29,NEONoir Signatures,Jamie Vardy,England,no,yes,no,Serial numbered /99
+31,NEONoir Signatures,Javier Mascherano,Argentina,no,yes,no,Serial numbered /25
+33,NEONoir Signatures,Petr Cech,Czechia,no,yes,no,Serial numbered /25
+34,NEONoir Signatures,Toni Kroos,Germany,no,yes,no,Serial numbered /25
+35,NEONoir Signatures,Gavi,Spain,no,yes,no,Serial numbered /25
+1,Night Lights,Erling Haaland,Norway,no,yes,no,Serial numbered /31
+2,Night Lights,Christian Pulisic,United States,no,yes,no,Serial numbered /31
+3,Night Lights,Heung-Min Son,Korea Republic,no,yes,no,Serial numbered /16
+5,Night Lights,Emiliano Martinez,Argentina,no,yes,no,Serial numbered /36
+7,Night Lights,Eduardo Camavinga,France,no,yes,no,Serial numbered /36
+9,Night Lights,Martin Zubimendi,Spain,no,yes,no,Serial numbered /99
+11,Night Lights,Amir Richardson,Morocco,no,yes,no,Serial numbered /60
+12,Night Lights,Ian Rush,Cymru,no,yes,no,Serial numbered /75
+14,Night Lights,Vanderson,Brazil,no,yes,no,Serial numbered /36
+15,Night Lights,Javier Zanetti,Argentina,no,yes,no,Serial numbered /75
+16,Night Lights,Robert Pires,France,no,yes,no,Serial numbered /36
+17,Night Lights,Paul Breitner,Germany,no,yes,no,Serial numbered /75
+18,Night Lights,Pavel Pardo,Mexico,no,yes,no,Serial numbered /60
+20,Night Lights,Cesar Azpilicueta,Spain,no,yes,no,Serial numbered /75
+21,Night Lights,Carlos Vela,Mexico,no,yes,no,Serial numbered /60
+22,Night Lights,Fabio Cannavaro,Italy,no,yes,no,Serial numbered /36
+23,Night Lights,Tony Adams,England,no,yes,no,Serial numbered /99
+24,Night Lights,Paul Scholes,England,no,yes,no,Serial numbered /36
+25,Night Lights,Gary Lineker,England,no,yes,no,Serial numbered /36
+26,Night Lights,Manuel Neuer,Germany,no,yes,no,Serial numbered /36
+27,Night Lights,Sergio Aguero,Argentina,no,yes,no,Serial numbered /31
+28,Night Lights,Kaka,Brazil,no,yes,no,Serial numbered /31
+29,Night Lights,Thierry Henry,France,no,yes,no,Serial numbered /16
+30,Night Lights,Emile Heskey,England,no,yes,no,Serial numbered /99
+1,Shadow Signatures,Mikel Oyarzabal,Spain,no,yes,no,Serial numbered /25
+2,Shadow Signatures,John McGinn,Scotland,no,yes,no,Serial numbered /49
+3,Shadow Signatures,Aurelien Tchouameni,France,no,yes,no,Serial numbered /25
+5,Shadow Signatures,Erling Haaland,Norway,no,yes,no,Serial numbered /25
+8,Shadow Signatures,Guillermo Ochoa,Mexico,no,yes,no,Serial numbered /49
+9,Shadow Signatures,Cavan Sullivan,United States,no,yes,no,Serial numbered /45
+10,Shadow Signatures,Uriel Antuna,Mexico,no,yes,no,Serial numbered /99
+11,Shadow Signatures,Ian Rush,Cymru,no,yes,no,Serial numbered /49
+15,Shadow Signatures,Gary Lineker,England,no,yes,no,Serial numbered /25
+16,Shadow Signatures,Paul Ince,England,no,yes,no,Serial numbered /49
+17,Shadow Signatures,Mario Balotelli,Italy,no,yes,no,Serial numbered /25
+18,Shadow Signatures,Pavel Pardo,Mexico,no,yes,no,Serial numbered /49
+19,Shadow Signatures,David Silva,Spain,no,yes,no,Serial numbered /25
+20,Shadow Signatures,Fabio Cannavaro,Italy,no,yes,no,Serial numbered /25
+21,Shadow Signatures,Bernd Schneider,Germany,no,yes,no,Serial numbered /49
+22,Shadow Signatures,Robert Pires,France,no,yes,no,Serial numbered /25
+23,Shadow Signatures,Paul Scholes,England,no,yes,no,Serial numbered /25
+24,Shadow Signatures,Ledley King,England,no,yes,no,Serial numbered /25
+25,Shadow Signatures,Jamie Vardy,England,no,yes,no,Serial numbered /25
+26,Shadow Signatures,Gabriel Batistuta,Argentina,no,yes,no,Serial numbered /25
+27,Shadow Signatures,Jerzy Dudek,Poland,no,yes,no,Serial numbered /25
+29,Shadow Signatures,Milan Baros,Czechia,no,yes,no,Serial numbered /49
+30,Shadow Signatures,Zinedine Zidane,France,no,yes,no,Serial numbered /25
+1,Showrunner Signatures,Pedri,Spain,no,yes,no,Serial numbered /25
+2,Showrunner Signatures,Moses Simon,Nigeria,no,yes,no,Serial numbered /99
+3,Showrunner Signatures,Eduardo Camavinga,France,no,yes,no,Serial numbered /25
+4,Showrunner Signatures,Harry Kane,England,no,yes,no,Serial numbered /25
+6,Showrunner Signatures,John McGinn,Scotland,no,yes,no,Serial numbered /49
+9,Showrunner Signatures,Raphinha,Brazil,no,yes,no,Serial numbered /99
+11,Showrunner Signatures,Cavan Sullivan,United States,no,yes,no,Serial numbered /45
+12,Showrunner Signatures,Andres Guardado,Mexico,no,yes,no,Serial numbered /25
+13,Showrunner Signatures,Vanderson,Brazil,no,yes,no,Serial numbered /99
+14,Showrunner Signatures,William Saliba,France,no,yes,no,Serial numbered /25
+15,Showrunner Signatures,Gabriel Batistuta,Argentina,no,yes,no,Serial numbered /25
+16,Showrunner Signatures,Paul Scholes,England,no,yes,no,Serial numbered /25
+17,Showrunner Signatures,Fabio Cannavaro,Italy,no,yes,no,Serial numbered /25
+18,Showrunner Signatures,Fabrizio Ravanelli,Italy,no,yes,no,Serial numbered /10
+19,Showrunner Signatures,Luis Hernandez,Mexico,no,yes,no,Serial numbered /25
+21,Showrunner Signatures,Andres Iniesta,Spain,no,yes,no,Serial numbered /25
+22,Showrunner Signatures,Paolo Maldini,Italy,no,yes,no,Serial numbered /25
+23,Showrunner Signatures,Alessandro Del Piero,Italy,no,yes,no,Serial numbered /25
+24,Showrunner Signatures,Sami Khedira,Germany,no,yes,no,Serial numbered /99
+25,Showrunner Signatures,Bernd Schneider,Germany,no,yes,no,Serial numbered /49
+26,Showrunner Signatures,Djibril Cisse,France,no,yes,no,Serial numbered /49
+27,Showrunner Signatures,Tony Adams,England,no,yes,no,Serial numbered /99
+29,Showrunner Signatures,Roberto Firmino,Brazil,no,yes,no,Serial numbered /49
+30,Showrunner Signatures,Pablo Zabaleta,Argentina,no,yes,no,Serial numbered /99
+31,Showrunner Signatures,Javier Zanetti,Argentina,no,yes,no,Serial numbered /49
+33,Showrunner Signatures,Milan Baros,Czechia,no,yes,no,Serial numbered /49
+35,Showrunner Signatures,Thierry Henry,France,no,yes,no,Serial numbered /10
+2,Showtime Signatures,Alexis Sanchez,Chile,no,yes,no,Serial numbered /49
+3,Showtime Signatures,Ademola Lookman,Nigeria,no,yes,no,Serial numbered /99
+5,Showtime Signatures,Bradley Barcola,France,no,yes,no,Serial numbered /49
+6,Showtime Signatures,Emiliano Martinez,Argentina,no,yes,no,Serial numbered /25
+9,Showtime Signatures,Lautaro Martinez,Argentina,no,yes,no,Serial numbered /25
+10,Showtime Signatures,Dani Olmo,Spain,no,yes,no,Serial numbered /49
+11,Showtime Signatures,Antonee Robinson,United States,no,yes,no,Serial numbered /49
+12,Showtime Signatures,Vini Jr.,Brazil,no,yes,no,Serial numbered /25
+13,Showtime Signatures,Paulo Dybala,Argentina,no,yes,no,Serial numbered /25
+14,Showtime Signatures,Andres Guardado,Mexico,no,yes,no,Serial numbered /25
+15,Showtime Signatures,Johan Vasquez,Mexico,no,yes,no,Serial numbered /99
+16,Showtime Signatures,Richard Rios,Colombia,no,yes,no,Serial numbered /99
+18,Showtime Signatures,Petr Cech,Czechia,no,yes,no,Serial numbered /49
+19,Showtime Signatures,Fabrizio Ravanelli,Italy,no,yes,no,Serial numbered /10
+20,Showtime Signatures,Ciro Immobile,Italy,no,yes,no,Serial numbered /25
+21,Showtime Signatures,Luis Hernandez,Mexico,no,yes,no,Serial numbered /25
+22,Showtime Signatures,John Obi Mikel,Nigeria,no,yes,no,Serial numbered /99
+24,Showtime Signatures,Luis Figo,Portugal,no,yes,no,Serial numbered /25
+25,Showtime Signatures,Jorge Campos,Mexico,no,yes,no,Serial numbered /49
+27,Showtime Signatures,Oliver Neuville,Germany,no,yes,no,Serial numbered /25
+28,Showtime Signatures,Jens Lehmann,Germany,no,yes,no,Serial numbered /49
+29,Showtime Signatures,Djibril Cisse,France,no,yes,no,Serial numbered /49
+30,Showtime Signatures,Gareth Barry,England,no,yes,no,Serial numbered /49
+31,Showtime Signatures,Roberto Carlos,Brazil,no,yes,no,Serial numbered /25
+32,Showtime Signatures,Pablo Zabaleta,Argentina,no,yes,no,Serial numbered /99
+33,Showtime Signatures,Jay-Jay Okocha,Nigeria,no,yes,no,Serial numbered /49
+34,Showtime Signatures,Edinson Cavani,Uruguay,no,yes,no,Serial numbered /25
+35,Showtime Signatures,Zlatan Ibrahimovic,Sweden,no,yes,no,Serial numbered /5
+1,Snapshot Signatures,Lovro Majer,Croatia,no,yes,no,Serial numbered /99
+3,Snapshot Signatures,Pape Matar Sarr,Senegal,no,yes,no,Serial numbered /25
+5,Snapshot Signatures,Gareth Bale,Cymru,no,yes,no,Serial numbered /25
+6,Snapshot Signatures,Harry Kane,England,no,yes,no,Serial numbered /25
+7,Snapshot Signatures,Raphinha,Brazil,no,yes,no,Serial numbered /99
+8,Snapshot Signatures,Ferran Torres,Spain,no,yes,no,Serial numbered /25
+9,Snapshot Signatures,Thomas Muller,Germany,no,yes,no,Serial numbered /99
+10,Snapshot Signatures,Benjamin Cremaschi,United States,no,yes,no,Serial numbered /49
+13,Snapshot Signatures,Kylian Mbappe,France,no,yes,no,Serial numbered /25
+14,Snapshot Signatures,Jesus Gallardo,Mexico,no,yes,no,Serial numbered /99
+17,Snapshot Signatures,Vanderson,Brazil,no,yes,no,Serial numbered /99
+18,Snapshot Signatures,Emile Heskey,England,no,yes,no,Serial numbered /99
+19,Snapshot Signatures,Nicky Butt,England,no,yes,no,Serial numbered /25
+20,Snapshot Signatures,Youri Djorkaeff,France,no,yes,no,Serial numbered /25
+21,Snapshot Signatures,Toni Kroos,Germany,no,yes,no,Serial numbered /25
+22,Snapshot Signatures,Alessandro Del Piero,Italy,no,yes,no,Serial numbered /25
+23,Snapshot Signatures,Carlos Salcido,Mexico,no,yes,no,Serial numbered /25
+24,Snapshot Signatures,Andres Iniesta,Spain,no,yes,no,Serial numbered /25
+25,Snapshot Signatures,Hugo Sanchez,Mexico,no,yes,no,Serial numbered /25
+26,Snapshot Signatures,Giuseppe Bergomi,Italy,no,yes,no,Serial numbered /25
+27,Snapshot Signatures,Paul Breitner,Germany,no,yes,no,Serial numbered /49
+28,Snapshot Signatures,Andreas Moller,Germany,no,yes,no,Serial numbered /49
+29,Snapshot Signatures,Olivier Giroud,France,no,yes,no,Serial numbered /25
+30,Snapshot Signatures,James Milner,England,no,yes,no,Serial numbered /25
+31,Snapshot Signatures,Javier Zanetti,Argentina,no,yes,no,Serial numbered /49
+34,Snapshot Signatures,Ivan Zamorano,Chile,no,yes,no,Serial numbered /49
+35,Snapshot Signatures,Kaka,Brazil,no,yes,no,Serial numbered /25
+1,Sneaker Spotlight Signatures,Lionel Messi,Argentina,no,yes,no,Serial numbered /36
+2,Sneaker Spotlight Signatures,Gareth Bale,Cymru,no,yes,no,Serial numbered /36
+5,Sneaker Spotlight Signatures,Toni Kroos,Germany,no,yes,no,Serial numbered /31
+2,Spotlight Signatures Horizontal,Ademola Lookman,Nigeria,no,yes,no,Serial numbered /36
+4,Spotlight Signatures Horizontal,Endrick,Brazil,no,yes,no,Serial numbered /16
+5,Spotlight Signatures Horizontal,Julian Alvarez,Argentina,no,yes,no,Serial numbered /36
+6,Spotlight Signatures Horizontal,Bruno Guimaraes,Brazil,no,yes,no,Serial numbered /60
+7,Spotlight Signatures Horizontal,Richard Rios,Colombia,no,yes,no,Serial numbered /36
+8,Spotlight Signatures Horizontal,Marcus Rashford,England,no,yes,no,Serial numbered /36
+9,Spotlight Signatures Horizontal,Guillermo Ochoa,Mexico,no,yes,no,Serial numbered /75
+10,Spotlight Signatures Horizontal,Alvaro Morata,Spain,no,yes,no,Serial numbered /60
+11,Spotlight Signatures Horizontal,Benjamin Cremaschi,United States,no,yes,no,Serial numbered /60
+12,Spotlight Signatures Horizontal,Billy Gilmour,Scotland,no,yes,no,Serial numbered /99
+13,Spotlight Signatures Horizontal,Pape Matar Sarr,Senegal,no,yes,no,Serial numbered /25
+14,Spotlight Signatures Horizontal,Alexis Vega,Mexico,no,yes,no,Serial numbered /99
+18,Spotlight Signatures Horizontal,Sami Khedira,Germany,no,yes,no,Serial numbered /36
+19,Spotlight Signatures Horizontal,Mario Balotelli,Italy,no,yes,no,Serial numbered /31
+20,Spotlight Signatures Horizontal,Luis Figo,Portugal,no,yes,no,Serial numbered /36
+21,Spotlight Signatures Horizontal,Giorgio Chiellini,Italy,no,yes,no,Serial numbered /60
+22,Spotlight Signatures Horizontal,Francesco Totti,Italy,no,yes,no,Serial numbered /31
+23,Spotlight Signatures Horizontal,Sepp Maier,Germany,no,yes,no,Serial numbered /31
+24,Spotlight Signatures Horizontal,Andreas Moller,Germany,no,yes,no,Serial numbered /60
+25,Spotlight Signatures Horizontal,David Trezeguet,France,no,yes,no,Serial numbered /36
+26,Spotlight Signatures Horizontal,James Milner,England,no,yes,no,Serial numbered /36
+27,Spotlight Signatures Horizontal,Petr Cech,Czechia,no,yes,no,Serial numbered /60
+28,Spotlight Signatures Horizontal,Diego Forlan,Uruguay,no,yes,no,Serial numbered /36
+30,Spotlight Signatures Horizontal,Steven Gerrard,England,no,yes,no,Serial numbered /31
+1,Spotlight Signatures Vertical,Vini Jr.,Brazil,no,yes,no,Serial numbered /36
+3,Spotlight Signatures Vertical,Robert Lewandowski,Poland,no,yes,no,Serial numbered /31
+4,Spotlight Signatures Vertical,Alexis Sanchez,Chile,no,yes,no,Serial numbered /60
+6,Spotlight Signatures Vertical,Dani Olmo,Spain,no,yes,no,Serial numbered /60
+8,Spotlight Signatures Vertical,Maximilian Beier,Germany,no,yes,no,Serial numbered /36
+9,Spotlight Signatures Vertical,Rodrigo de Paul,Argentina,no,yes,no,Serial numbered /60
+10,Spotlight Signatures Vertical,Kobbie Mainoo,England,no,yes,no,Serial numbered /31
+12,Spotlight Signatures Vertical,Radamel Falcao,Colombia,no,yes,no,Serial numbered /36
+13,Spotlight Signatures Vertical,Raul Jimenez,Mexico,no,yes,no,Serial numbered /31
+15,Spotlight Signatures Vertical,Ferran Torres,Spain,no,yes,no,Serial numbered /36
+16,Spotlight Signatures Vertical,Antonee Robinson,United States,no,yes,no,Serial numbered /30
+17,Spotlight Signatures Vertical,John McGinn,Scotland,no,yes,no,Serial numbered /30
+18,Spotlight Signatures Vertical,Uriel Antuna,Mexico,no,yes,no,Serial numbered /99
+19,Spotlight Signatures Vertical,Bradley Barcola,France,no,yes,no,Serial numbered /60
+20,Spotlight Signatures Vertical,Jesus Gallardo,Mexico,no,yes,no,Serial numbered /25
+21,Spotlight Signatures Vertical,Cavan Sullivan,United States,no,yes,no,Serial numbered /51
+22,Spotlight Signatures Vertical,Jens Lehmann,Germany,no,yes,no,Serial numbered /75
+23,Spotlight Signatures Vertical,Fabrizio Ravanelli,Italy,no,yes,no,Serial numbered /25
+24,Spotlight Signatures Vertical,Ciro Immobile,Italy,no,yes,no,Serial numbered /31
+25,Spotlight Signatures Vertical,Luis Hernandez,Mexico,no,yes,no,Serial numbered /36
+26,Spotlight Signatures Vertical,Alessandro Nesta,Italy,no,yes,no,Serial numbered /60
+27,Spotlight Signatures Vertical,Lothar Matthaus,Germany,no,yes,no,Serial numbered /31
+28,Spotlight Signatures Vertical,Olivier Giroud,France,no,yes,no,Serial numbered /36
+29,Spotlight Signatures Vertical,Sergino Dest,United States,no,yes,no,Serial numbered /99
+31,Spotlight Signatures Vertical,John Obi Mikel,Nigeria,no,yes,no,Serial numbered /36
+32,Spotlight Signatures Vertical,Pavel Nedved,Czechia,no,yes,no,Serial numbered /31
+33,Spotlight Signatures Vertical,Miroslav Klose,Germany,no,yes,no,Serial numbered /31
+34,Spotlight Signatures Vertical,Edinson Cavani,Uruguay,no,yes,no,Serial numbered /36
+35,Spotlight Signatures Vertical,Angel Di Maria,Argentina,no,yes,no,Serial numbered /36
+1,Box Office Materials,Vini Jr.,Brazil,no,no,yes,Serial numbered /70
+2,Box Office Materials,Jamie Leweling,Germany,no,no,yes,Serial numbered /70
+3,Box Office Materials,Diogo Costa,Portugal,no,no,yes,Serial numbered /70
+4,Box Office Materials,Jae-sung Lee,Korea Republic,no,no,yes,Serial numbered /99
+5,Box Office Materials,Mateo Kovacic,Croatia,no,no,yes,Serial numbered /70
+6,Box Office Materials,Giovanni Reyna,United States,no,no,yes,Serial numbered /70
+7,Box Office Materials,Edson Alvarez,Mexico,no,no,yes,Serial numbered /70
+8,Box Office Materials,Ousmane Dembele,France,no,no,yes,Serial numbered /70
+9,Box Office Materials,Antonio Nusa,Norway,no,no,yes,Serial numbered /70
+10,Box Office Materials,Achraf Hakimi,Morocco,no,no,yes,Serial numbered /80
+11,Box Office Materials,Luis Suarez,Colombia,no,no,yes,Serial numbered /70
+12,Box Office Materials,Giovanni Di Lorenzo,Italy,no,no,yes,Serial numbered /70
+13,Box Office Materials,Jarrod Bowen,England,no,no,yes,Serial numbered /70
+14,Box Office Materials,Robert Lewandowski,Poland,no,no,yes,Serial numbered /70
+15,Box Office Materials,Ismaila Sarr,Senegal,no,no,yes,Serial numbered /70
+16,Box Office Materials,Julian Alvarez,Argentina,no,no,yes,Serial numbered /99
+17,Box Office Materials,Breel Embolo,Switzerland,no,no,yes,Serial numbered /70
+18,Box Office Materials,Manuel Ugarte,Uruguay,no,no,yes,Serial numbered /70
+19,Box Office Materials,Curtis Jones,England,no,no,yes,Serial numbered /70
+20,Box Office Materials,Ladislav Krejci,Czechia,no,no,yes,Serial numbered /70
+21,Box Office Materials,Pedri,Spain,no,no,yes,Serial numbered /70
+22,Box Office Materials,Matteo Politano,Italy,no,no,yes,Serial numbered /70
+23,Box Office Materials,Ricardo Pepi,United States,no,no,yes,Serial numbered /75
+24,Box Office Materials,Jonathan Tah,Germany,no,no,yes,Serial numbered /70
+25,Box Office Materials,Daniel James,Cymru,no,no,yes,Serial numbered /70
+26,Box Office Materials,Nicolas Jackson,Senegal,no,no,yes,Serial numbered /70
+27,Box Office Materials,Savinho,Brazil,no,no,yes,Serial numbered /70
+28,Box Office Materials,Alexander Isak,Sweden,no,no,yes,Serial numbered /70
+29,Box Office Materials,Jesper Lindstrom,Denmark,no,no,yes,Serial numbered /70
+30,Box Office Materials,Lionel Messi,Argentina,no,no,yes,Serial numbered /70
+31,Box Office Materials,Rafael Leao,Portugal,no,no,yes,Serial numbered /70
+32,Box Office Materials,Lukas Cerv,Czechia,no,no,yes,Serial numbered /70
+33,Box Office Materials,Yeremy Pino,Spain,no,no,yes,Serial numbered /70
+34,Box Office Materials,Luis Diaz,Colombia,no,no,yes,Serial numbered /70
+35,Box Office Materials,Federico Valverde,Uruguay,no,no,yes,Serial numbered /70
+1,Brand Logos,Anthony Gordon,England,no,no,yes,Serial numbered /1
+2,Brand Logos,Erling Haaland,Norway,no,no,yes,Serial numbered /1
+3,Brand Logos,Lionel Messi,Argentina,no,no,yes,Serial numbered /1
+4,Brand Logos,Viktor Gyokeres,Sweden,no,no,yes,Serial numbered /1
+5,Brand Logos,Vini Jr.,Brazil,no,no,yes,Serial numbered /1
+6,Brand Logos,Pedri,Spain,no,no,yes,Serial numbered /1
+7,Brand Logos,Ousmane Dembele,France,no,no,yes,Serial numbered /1
+8,Brand Logos,Raul Jimenez,Mexico,no,no,yes,Serial numbered /1
+9,Brand Logos,Leroy Sane,Germany,no,no,yes,Serial numbered /1
+10,Brand Logos,Patrik Schick,Czechia,no,no,yes,Serial numbered /1
+11,Brand Logos,Juan Fernando Quintero,Colombia,no,no,yes,Serial numbered /1
+12,Brand Logos,Davide Frattesi,Italy,no,no,yes,Serial numbered /1
+13,Brand Logos,Cristiano Ronaldo,Portugal,no,no,yes,Serial numbered /1
+14,Brand Logos,Florian Wirtz,Germany,no,no,yes,Serial numbered /1
+15,Brand Logos,Christian Eriksen,Denmark,no,no,yes,Serial numbered /1
+16,Brand Logos,Cole Palmer,England,no,no,yes,Serial numbered /1
+17,Brand Logos,Rodrygo,Brazil,no,no,yes,Serial numbered /1
+18,Brand Logos,Christian Pulisic,United States,no,no,yes,Serial numbered /1
+19,Brand Logos,Angel Di Maria,Argentina,no,no,yes,Serial numbered /1
+20,Brand Logos,Achraf Hakimi,Morocco,no,no,yes,Serial numbered /1
+21,Brand Logos,Michael Olise,France,no,no,yes,Serial numbered /1
+22,Brand Logos,Federico Valverde,Uruguay,no,no,yes,Serial numbered /1
+23,Brand Logos,Heung-Min Son,Korea Republic,no,no,yes,Serial numbered /1
+24,Brand Logos,Sadio Mane,Senegal,no,no,yes,Serial numbered /1
+25,Brand Logos,Luka Modric,Croatia,no,no,yes,Serial numbered /1
+1,Casting Call Materials,Lionel Messi,Argentina,no,no,yes,Serial numbered /70
+2,Casting Call Materials,Jhon Lucumi,Colombia,no,no,yes,Serial numbered /70
+3,Casting Call Materials,Sander Berge,Norway,no,no,yes,Serial numbered /70
+4,Casting Call Materials,Christian Eriksen,Denmark,no,no,yes,Serial numbered /70
+5,Casting Call Materials,Dejan Kulusevski,Sweden,no,no,yes,Serial numbered /70
+6,Casting Call Materials,Joshua Kimmich,Germany,no,no,yes,Serial numbered /70
+7,Casting Call Materials,Roberto Alvarado,Mexico,no,no,yes,Serial numbered /70
+8,Casting Call Materials,Pau Cubarsi,Spain,no,no,yes,Serial numbered /99
+9,Casting Call Materials,Dominik Livakovic,Croatia,no,no,yes,Serial numbered /70
+10,Casting Call Materials,Abde Ezzalzouli,Morocco,no,no,yes,Serial numbered /70
+11,Casting Call Materials,Rodrygo,Brazil,no,no,yes,Serial numbered /70
+12,Casting Call Materials,Hee-chan Hwang,Korea Republic,no,no,yes,Serial numbered /99
+13,Casting Call Materials,Lamine Camara,Senegal,no,no,yes,Serial numbered /70
+14,Casting Call Materials,Trent Alexander-Arnold,England,no,no,yes,Serial numbered /70
+15,Casting Call Materials,Josh Sargent,United States,no,no,yes,Serial numbered /70
+16,Casting Call Materials,Giacomo Raspadori,Italy,no,no,yes,Serial numbered /70
+17,Casting Call Materials,Alexis Mac Allister,Argentina,no,no,yes,Serial numbered /70
+18,Casting Call Materials,Rodrigo Bentancur,Uruguay,no,no,yes,Serial numbered /70
+19,Casting Call Materials,Kylian Mbappe,France,no,no,yes,Serial numbered /70
+20,Casting Call Materials,Robert Andrich,Germany,no,no,yes,Serial numbered /70
+21,Casting Call Materials,Ben Davies,Cymru,no,no,yes,Serial numbered /70
+22,Casting Call Materials,Richard Rios,Colombia,no,no,yes,Serial numbered /70
+23,Casting Call Materials,Mikel Merino,Spain,no,no,yes,Serial numbered /70
+24,Casting Call Materials,Mika Biereth,Denmark,no,no,yes,Serial numbered /70
+25,Casting Call Materials,Brenden Aaronson,United States,no,no,yes,Serial numbered /70
+26,Casting Call Materials,Pavel Sulc,Czechia,no,no,yes,Serial numbered /70
+27,Casting Call Materials,Cristiano Ronaldo,Portugal,no,no,yes,Serial numbered /99
+28,Casting Call Materials,Jules Kounde,France,no,no,yes,Serial numbered /70
+29,Casting Call Materials,Mathias Olivera,Uruguay,no,no,yes,Serial numbered /70
+30,Casting Call Materials,Che Adams,Scotland,no,no,yes,Serial numbered /70
+31,Casting Call Materials,Luis Malagon,Mexico,no,no,yes,Serial numbered /70
+32,Casting Call Materials,Andreas Schjelderup,Norway,no,no,yes,Serial numbered /70
+33,Casting Call Materials,Matheus Cunha,Brazil,no,no,yes,Serial numbered /70
+34,Casting Call Materials,Azzedine Ounahi,Morocco,no,no,yes,Serial numbered /70
+35,Casting Call Materials,Edouard Mendy,Senegal,no,no,yes,Serial numbered /70
+1,Elegant Decor Materials,Luka Modric,Croatia,no,no,yes,Serial numbered /70
+2,Elegant Decor Materials,Nico Williams,Spain,no,no,yes,Serial numbered /70
+3,Elegant Decor Materials,Randal Kolo Muani,France,no,no,yes,Serial numbered /70
+4,Elegant Decor Materials,Raul Jimenez,Mexico,no,no,yes,Serial numbered /70
+5,Elegant Decor Materials,Angel Correa,Argentina,no,no,yes,Serial numbered /70
+6,Elegant Decor Materials,Joe Scally,United States,no,no,yes,Serial numbered /70
+7,Elegant Decor Materials,In-Beom Hwang,Korea Republic,no,no,yes,Serial numbered /99
+8,Elegant Decor Materials,Morten Hjulmand,Denmark,no,no,yes,Serial numbered /70
+9,Elegant Decor Materials,Gianluigi Donnarumma,Italy,no,no,yes,Serial numbered /70
+10,Elegant Decor Materials,Jefferson Lerma,Colombia,no,no,yes,Serial numbered /70
+11,Elegant Decor Materials,Eberechi Eze,England,no,no,yes,Serial numbered /70
+12,Elegant Decor Materials,Ruben Dias,Portugal,no,no,yes,Serial numbered /70
+13,Elegant Decor Materials,Jamal Musiala,Germany,no,no,yes,Serial numbered /70
+14,Elegant Decor Materials,Martin Odegaard,Norway,no,no,yes,Serial numbered /70
+15,Elegant Decor Materials,Ismael Saibari,Morocco,no,no,yes,Serial numbered /70
+16,Elegant Decor Materials,Patrik Schick,Czechia,no,no,yes,Serial numbered /75
+17,Elegant Decor Materials,Orbelin Pineda,Mexico,no,no,yes,Serial numbered /70
+18,Elegant Decor Materials,Ante Budimir,Croatia,no,no,yes,Serial numbered /70
+19,Elegant Decor Materials,Kalidou Koulibaly,Senegal,no,no,yes,Serial numbered /70
+20,Elegant Decor Materials,Alessandro Bastoni,Italy,no,no,yes,Serial numbered /80
+21,Elegant Decor Materials,Heung-Min Son,Korea Republic,no,no,yes,Serial numbered /99
+22,Elegant Decor Materials,Vanderson,Brazil,no,no,yes,Serial numbered /70
+23,Elegant Decor Materials,Levi Colwill,England,no,no,yes,Serial numbered /70
+24,Elegant Decor Materials,David Moller Wolfe,Norway,no,no,yes,Serial numbered /70
+25,Elegant Decor Materials,Christian Norgaard,Denmark,no,no,yes,Serial numbered /70
+26,Elegant Decor Materials,Jose Maria Gimenez,Uruguay,no,no,yes,Serial numbered /70
+27,Elegant Decor Materials,Enzo Fernandez,Argentina,no,no,yes,Serial numbered /70
+28,Elegant Decor Materials,Pascal Gross,Germany,no,no,yes,Serial numbered /70
+29,Elegant Decor Materials,Brahim Diaz,Morocco,no,no,yes,Serial numbered /70
+30,Elegant Decor Materials,William Saliba,France,no,no,yes,Serial numbered /99
+1,Iconic Materials,Gustav Isaksen,Denmark,no,no,yes,Serial numbered /10
+2,Iconic Materials,Bernardo Silva,Portugal,no,no,yes,Serial numbered /10
+3,Iconic Materials,Jules Kounde,France,no,no,yes,Serial numbered /10
+4,Iconic Materials,Lautaro Martinez,Argentina,no,no,yes,Serial numbered /10
+5,Iconic Materials,Andreas Schjelderup,Norway,no,no,yes,Serial numbered /10
+6,Iconic Materials,Nicolo Barella,Italy,no,no,yes,Serial numbered /10
+7,Iconic Materials,Neco Williams,Cymru,no,no,yes,Serial numbered /10
+8,Iconic Materials,Vaclav Cerny,Czechia,no,no,yes,Serial numbered /1
+9,Iconic Materials,Noussair Mazraoui,Morocco,no,no,yes,Serial numbered /1
+10,Iconic Materials,Antonio Rudiger,Germany,no,no,yes,Serial numbered /1
+11,Iconic Materials,Harry Wilson,Cymru,no,no,yes,Serial numbered /10
+12,Iconic Materials,Sadio Mane,Senegal,no,no,yes,Serial numbered /1
+13,Iconic Materials,Ivan Perisic,Croatia,no,no,yes,Serial numbered /10
+14,Iconic Materials,Phil Foden,England,no,no,yes,Serial numbered /7
+15,Iconic Materials,Antonee Robinson,United States,no,no,yes,Serial numbered /5
+16,Iconic Materials,Jhon Duran,Colombia,no,no,yes,Serial numbered /10
+17,Iconic Materials,Edson Alvarez,Mexico,no,no,yes,Serial numbered /10
+18,Iconic Materials,Cristiano Ronaldo,Portugal,no,no,yes,Serial numbered /10
+19,Iconic Materials,Mika Biereth,Denmark,no,no,yes,Serial numbered /3
+20,Iconic Materials,Lamine Yamal,Spain,no,no,yes,Serial numbered /10
+21,Iconic Materials,Kang-in Lee,Korea Republic,no,no,yes,Serial numbered /1
+22,Iconic Materials,Savinho,Brazil,no,no,yes,Serial numbered /10
+23,Iconic Materials,Ronald Araujo,Uruguay,no,no,yes,Serial numbered /10
+24,Iconic Materials,Riccardo Calafiori,Italy,no,no,yes,Serial numbered /10
+25,Iconic Materials,Anthony Elanga,Sweden,no,no,yes,Serial numbered /6
+1,New Wave Jerseys,Nicolo Rovella,Italy,no,no,yes,Serial numbered /70
+2,New Wave Jerseys,Mike Maignan,France,no,no,yes,Serial numbered /70
+3,New Wave Jerseys,Yasin Ayari,Sweden,no,no,yes,Serial numbered /70
+4,New Wave Jerseys,Jhon Cordoba,Colombia,no,no,yes,Serial numbered /70
+5,New Wave Jerseys,Lewis Koumas,Cymru,no,no,yes,Serial numbered /70
+6,New Wave Jerseys,Thiago Almada,Argentina,no,no,yes,Serial numbered /70
+7,New Wave Jerseys,Kobbie Mainoo,England,no,no,yes,Serial numbered /70
+8,New Wave Jerseys,Aleksandar Pavlovic,Germany,no,no,yes,Serial numbered /99
+9,New Wave Jerseys,Dean Huijsen,Spain,no,no,yes,Serial numbered /70
+10,New Wave Jerseys,Endrick,Brazil,no,no,yes,Serial numbered /70
+11,New Wave Jerseys,Bradley Barcola,France,no,no,yes,Serial numbered /70
+12,New Wave Jerseys,Facundo Pellistri,Uruguay,no,no,yes,Serial numbered /70
+13,New Wave Jerseys,Patrick Dorgu,Denmark,no,no,yes,Serial numbered /70
+14,New Wave Jerseys,Petar Sucic,Croatia,no,no,yes,Serial numbered /70
+15,New Wave Jerseys,Jordan James,Cymru,no,no,yes,Serial numbered /70
+16,New Wave Jerseys,Gilberto Mora,Mexico,no,no,yes,Serial numbered /99
+17,New Wave Jerseys,Kevin Castano,Colombia,no,no,yes,Serial numbered /70
+18,New Wave Jerseys,Francisco Conceicao,Portugal,no,no,yes,Serial numbered /70
+19,New Wave Jerseys,Giuliano Simeone,Argentina,no,no,yes,Serial numbered /70
+20,New Wave Jerseys,Diego Luna,United States,no,no,yes,Serial numbered /99
+21,New Wave Jerseys,Bilal El Khannouss,Morocco,no,no,yes,Serial numbered /70
+22,New Wave Jerseys,Chris Fuhrich,Germany,no,no,yes,Serial numbered /70
+23,New Wave Jerseys,Scott McTominay,Scotland,no,no,yes,Serial numbered /70
+24,New Wave Jerseys,Jack McGlynn,United States,no,no,yes,Serial numbered /70
+25,New Wave Jerseys,Lukas Provod,Czechia,no,no,yes,Serial numbered /70
+26,New Wave Jerseys,Habib Diarra,Senegal,no,no,yes,Serial numbered /70
+27,New Wave Jerseys,Min-Hyuk Yang,Korea Republic,no,no,yes,Serial numbered /99
+28,New Wave Jerseys,Sandro Tonali,Italy,no,no,yes,Serial numbered /70
+29,New Wave Jerseys,Mateo Chavez,Mexico,no,no,yes,Serial numbered /70
+30,New Wave Jerseys,Lucas Beraldo,Brazil,no,no,yes,Serial numbered /70
+31,New Wave Jerseys,Joao Neves,Portugal,no,no,yes,Serial numbered /70
+32,New Wave Jerseys,Sindre Walle Egeli,Norway,no,no,yes,Serial numbered /70
+33,New Wave Jerseys,Myles Lewis-Skelly,England,no,no,yes,Serial numbered /70
+34,New Wave Jerseys,Brennan Johnson,Cymru,no,no,yes,Serial numbered /70
+35,New Wave Jerseys,Conrad Harder,Denmark,no,no,yes,Serial numbered /70
+1,Prequel Materials,Maximiliano Araujo,Uruguay,no,no,yes,Serial numbered /70
+2,Prequel Materials,Angelo Stiller,Germany,no,no,yes,Serial numbered /70
+3,Prequel Materials,Matej Sin,Czechia,no,no,yes,Serial numbered /70
+4,Prequel Materials,Bruno Fernandes,Portugal,no,no,yes,Serial numbered /70
+5,Prequel Materials,Mikkel Damsgaard,Denmark,no,no,yes,Serial numbered /70
+6,Prequel Materials,Christian Pulisic,United States,no,no,yes,Serial numbered /70
+7,Prequel Materials,Nicolas Otamendi,Argentina,no,no,yes,Serial numbered /70
+8,Prequel Materials,Moise Kean,Italy,no,no,yes,Serial numbered /70
+9,Prequel Materials,Lamine Yamal,Spain,no,no,yes,Serial numbered /70
+10,Prequel Materials,Aurelien Tchouameni,France,no,no,yes,Serial numbered /70
+11,Prequel Materials,Luis Diaz,Colombia,no,no,yes,Serial numbered /70
+12,Prequel Materials,Jude Bellingham,England,no,no,yes,Serial numbered /70
+13,Prequel Materials,Rasmus Hojlund,Denmark,no,no,yes,Serial numbered /70
+14,Prequel Materials,Erik Lira,Mexico,no,no,yes,Serial numbered /70
+15,Prequel Materials,Josip Stanisic,Croatia,no,no,yes,Serial numbered /70
+16,Prequel Materials,Goncalo Inacio,Portugal,no,no,yes,Serial numbered /70
+17,Prequel Materials,Bruno Guimaraes,Brazil,no,no,yes,Serial numbered /70
+18,Prequel Materials,Erling Haaland,Norway,no,no,yes,Serial numbered /70
+19,Prequel Materials,Tomas Soucek,Czechia,no,no,yes,Serial numbered /70
+20,Prequel Materials,Destiny Udogie,Italy,no,no,yes,Serial numbered /70
+21,Prequel Materials,Rodrigo de Paul,Argentina,no,no,yes,Serial numbered /70
+22,Prequel Materials,Timothy Weah,United States,no,no,yes,Serial numbered /70
+23,Prequel Materials,Camilo Vargas,Colombia,no,no,yes,Serial numbered /70
+24,Prequel Materials,Serge Gnabry,Germany,no,no,yes,Serial numbered /70
+25,Prequel Materials,Idrissa Gueye,Senegal,no,no,yes,Serial numbered /70
+26,Prequel Materials,Harry Wilson,Cymru,no,no,yes,Serial numbered /70
+27,Prequel Materials,Hyun-Jun Yang,Korea Republic,no,no,yes,Serial numbered /99
+28,Prequel Materials,Eliesse Ben Seghir,Morocco,no,no,yes,Serial numbered /70
+29,Prequel Materials,Desire Doue,France,no,no,yes,Serial numbered /70
+30,Prequel Materials,Anthony Gordon,England,no,no,yes,Serial numbered /70
+1,Screenplay Jerseys,Jhon Arias,Colombia,no,no,yes,Serial numbered /70
+2,Screenplay Jerseys,Luka Modric,Croatia,no,no,yes,Serial numbered /70
+3,Screenplay Jerseys,Kang-in Lee,Korea Republic,no,no,yes,Serial numbered /99
+4,Screenplay Jerseys,Declan Rice,England,no,no,yes,Serial numbered /70
+5,Screenplay Jerseys,Folarin Balogun,United States,no,no,yes,Serial numbered /70
+6,Screenplay Jerseys,Gabriel,Brazil,no,no,yes,Serial numbered /70
+7,Screenplay Jerseys,Nicolo Barella,Italy,no,no,yes,Serial numbered /70
+8,Screenplay Jerseys,Darwin Nunez,Uruguay,no,no,yes,Serial numbered /70
+9,Screenplay Jerseys,Tim Kleindienst,Germany,no,no,yes,Serial numbered /70
+10,Screenplay Jerseys,David Brooks,Cymru,no,no,yes,Serial numbered /70
+11,Screenplay Jerseys,Young-Woo Seol,Korea Republic,no,no,yes,Serial numbered /99
+12,Screenplay Jerseys,Alex Baena,Spain,no,no,yes,Serial numbered /70
+13,Screenplay Jerseys,Eduardo Camavinga,France,no,no,yes,Serial numbered /70
+14,Screenplay Jerseys,Israel Reyes,Mexico,no,no,yes,Serial numbered /70
+15,Screenplay Jerseys,Julian Ryerson,Norway,no,no,yes,Serial numbered /70
+16,Screenplay Jerseys,Emiliano Martinez,Argentina,no,no,yes,Serial numbered /70
+17,Screenplay Jerseys,Morgan Rogers,England,no,no,yes,Serial numbered /70
+18,Screenplay Jerseys,Victor Froholdt,Denmark,no,no,yes,Serial numbered /70
+19,Screenplay Jerseys,Jakub Kiwior,Poland,no,no,yes,Serial numbered /70
+20,Screenplay Jerseys,Johan Mojica,Colombia,no,no,yes,Serial numbered /70
+21,Screenplay Jerseys,Iliman Ndiaye,Senegal,no,no,yes,Serial numbered /70
+22,Screenplay Jerseys,Gabriel Martinelli,Brazil,no,no,yes,Serial numbered /99
+23,Screenplay Jerseys,Matej Kovar,Czechia,no,no,yes,Serial numbered /70
+24,Screenplay Jerseys,Michael Olise,France,no,no,yes,Serial numbered /70
+25,Screenplay Jerseys,Josko Gvardiol,Croatia,no,no,yes,Serial numbered /70
+26,Screenplay Jerseys,Tanner Tessmann,United States,no,no,yes,Serial numbered /70
+27,Screenplay Jerseys,Santiago Gimenez,Mexico,no,no,yes,Serial numbered /70
+28,Screenplay Jerseys,Pedro Neto,Portugal,no,no,yes,Serial numbered /70
+29,Screenplay Jerseys,Nico Schlotterbeck,Germany,no,no,yes,Serial numbered /70
+30,Screenplay Jerseys,Viktor Gyokeres,Sweden,no,no,yes,Serial numbered /70
+31,Screenplay Jerseys,Yassine Bounou,Morocco,no,no,yes,Serial numbered /70
+32,Screenplay Jerseys,Fabian Rieder,Switzerland,no,no,yes,Serial numbered /70
+33,Screenplay Jerseys,Mateo Retegui,Italy,no,no,yes,Serial numbered /70
+34,Screenplay Jerseys,Ethan Ampadu,Cymru,no,no,yes,Serial numbered /70
+35,Screenplay Jerseys,Nuno Mendes,Portugal,no,no,yes,Serial numbered /70
+1,Team Logos,Luka Modric,Croatia,no,no,yes,Serial numbered /9
+2,Team Logos,Bukayo Saka,England,no,no,yes,Serial numbered /10
+3,Team Logos,Andy Robertson,Scotland,no,no,yes,Serial numbered /8
+4,Team Logos,Randal Kolo Muani,France,no,no,yes,Serial numbered /10
+5,Team Logos,Yunus Musah,United States,no,no,yes,Serial numbered /7
+6,Team Logos,Santiago Gimenez,Mexico,no,no,yes,Serial numbered /5
+7,Team Logos,Alexis Mac Allister,Argentina,no,no,yes,Serial numbered /10
+8,Team Logos,Darwin Nunez,Uruguay,no,no,yes,Serial numbered /3
+10,Team Logos,Luis Diaz,Colombia,no,no,yes,Serial numbered /10
+11,Team Logos,Kai Havertz,Germany,no,no,yes,Serial numbered /2
+12,Team Logos,Nico Williams,Spain,no,no,yes,Serial numbered /10
+13,Team Logos,Tomas Soucek,Czechia,no,no,yes,Serial numbered /10
+14,Team Logos,Gianluigi Donnarumma,Italy,no,no,yes,Serial numbered /8
+15,Team Logos,Endrick,Brazil,no,no,yes,Serial numbered /10
+16,Team Logos,Bruno Fernandes,Portugal,no,no,yes,Serial numbered /10
+17,Team Logos,Kasper Schmeichel,Denmark,no,no,yes,Serial numbered /10
+18,Team Logos,Jefferson Lerma,Colombia,no,no,yes,Serial numbered /10
+19,Team Logos,Noah Okafor,Switzerland,no,no,yes,Serial numbered /10
+20,Team Logos,Martin Odegaard,Norway,no,no,yes,Serial numbered /10
+21,Team Logos,David Raum,Germany,no,no,yes,Serial numbered /9
+22,Team Logos,Brennan Johnson,Cymru,no,no,yes,Serial numbered /10
+23,Team Logos,Nicolas Jackson,Senegal,no,no,yes,Serial numbered /3
+24,Team Logos,Youssef En-Nesyri,Morocco,no,no,yes,Serial numbered /1
+25,Team Logos,Luis Romo,Mexico,no,no,yes,Serial numbered /10
+1,Tremendous Tags,Sebastian Szymanski,Poland,no,no,yes,Serial numbered /6
+2,Tremendous Tags,Alisson Becker,Brazil,no,no,yes,Serial numbered /10
+3,Tremendous Tags,Iliman Ndiaye,Senegal,no,no,yes,Serial numbered /8
+4,Tremendous Tags,Mike Maignan,France,no,no,yes,Serial numbered /10
+5,Tremendous Tags,Weston McKennie,United States,no,no,yes,Serial numbered /10
+6,Tremendous Tags,Vladimir Coufal,Czechia,no,no,yes,Serial numbered /10
+7,Tremendous Tags,Azzedine Ounahi,Morocco,no,no,yes,Serial numbered /8
+8,Tremendous Tags,Nico Paz,Argentina,no,no,yes,Serial numbered /10
+9,Tremendous Tags,Hyeon-gyu Oh,Korea Republic,no,no,yes,Serial numbered /10
+10,Tremendous Tags,Rasmus Hojlund,Denmark,no,no,yes,Serial numbered /10
+11,Tremendous Tags,Ethan Ampadu,Cymru,no,no,yes,Serial numbered /10
+12,Tremendous Tags,Desire Doue,France,no,no,yes,Serial numbered /10
+13,Tremendous Tags,Unai Simon,Spain,no,no,yes,Serial numbered /5
+14,Tremendous Tags,Jonathan Tah,Germany,no,no,yes,Serial numbered /10
+15,Tremendous Tags,Tyler Adams,United States,no,no,yes,Serial numbered /6
+16,Tremendous Tags,Jude Bellingham,England,no,no,yes,Serial numbered /10
+17,Tremendous Tags,Alessandro Bastoni,Italy,no,no,yes,Serial numbered /3
+18,Tremendous Tags,James Rodriguez,Colombia,no,no,yes,Serial numbered /10
+19,Tremendous Tags,Alexander Sorloth,Norway,no,no,yes,Serial numbered /10
+20,Tremendous Tags,Roberto Alvarado,Mexico,no,no,yes,Serial numbered /10
+21,Tremendous Tags,Josko Gvardiol,Croatia,no,no,yes,Serial numbered /5
+22,Tremendous Tags,Gabriel Martinelli,Brazil,no,no,yes,Serial numbered /10
+23,Tremendous Tags,Facundo Pellistri,Uruguay,no,no,yes,Serial numbered /10
+24,Tremendous Tags,Oliver Baumann,Germany,no,no,yes,Serial numbered /10
+25,Tremendous Tags,Vitinha,Portugal,no,no,yes,Serial numbered /10
+1,Critically Acclaimed,Julian Alvarez,Argentina,no,no,no,Serial numbered /30
+2,Critically Acclaimed,Mathew Ryan,Australia,no,no,no,Serial numbered /30
+3,Critically Acclaimed,Savinho,Brazil,no,no,no,Serial numbered /30
+4,Critically Acclaimed,Eduardo Vargas,Chile,no,no,no,Serial numbered /30
+5,Critically Acclaimed,Luis Suarez,Colombia,no,no,no,Serial numbered /30
+6,Critically Acclaimed,Josko Gvardiol,Croatia,no,no,no,Serial numbered /30
+7,Critically Acclaimed,Tomas Soucek,Czechia,no,no,no,Serial numbered /30
+8,Critically Acclaimed,Patrick Dorgu,Denmark,no,no,no,Serial numbered /30
+9,Critically Acclaimed,Cole Palmer,England,no,no,no,Serial numbered /30
+10,Critically Acclaimed,Lucas Bergvall,Sweden,no,no,no,Serial numbered /30
+11,Critically Acclaimed,Mateo Retegui,Italy,no,no,no,Serial numbered /30
+12,Critically Acclaimed,Randal Kolo Muani,France,no,no,no,Serial numbered /30
+13,Critically Acclaimed,Nuno Mendes,Portugal,no,no,no,Serial numbered /30
+14,Critically Acclaimed,Florian Wirtz,Germany,no,no,no,Serial numbered /30
+15,Critically Acclaimed,Gregor Kobel,Switzerland,no,no,no,Serial numbered /30
+16,Critically Acclaimed,Calvin Bassey,Nigeria,no,no,no,Serial numbered /30
+17,Critically Acclaimed,Martin Zubimendi,Spain,no,no,no,Serial numbered /30
+18,Critically Acclaimed,Ronald Araujo,Uruguay,no,no,no,Serial numbered /30
+19,Critically Acclaimed,Leroy Sane,Germany,no,no,no,Serial numbered /30
+20,Critically Acclaimed,Yassine Bounou,Morocco,no,no,no,Serial numbered /30
+1,Feature Length,Cristiano Ronaldo,Portugal,no,no,no,Serial numbered /30
+2,Feature Length,Che Adams,Scotland,no,no,no,Serial numbered /30
+3,Feature Length,Sadio Mane,Senegal,no,no,no,Serial numbered /30
+4,Feature Length,Lamine Yamal,Spain,no,no,no,Serial numbered /30
+5,Feature Length,Dejan Kulusevski,Sweden,no,no,no,Serial numbered /30
+6,Feature Length,Dan Ndoye,Switzerland,no,no,no,Serial numbered /30
+7,Feature Length,Yunus Musah,United States,no,no,no,Serial numbered /30
+8,Feature Length,Jose Maria Gimenez,Uruguay,no,no,no,Serial numbered /30
+9,Feature Length,Tomas Rincon,Venezuela,no,no,no,Serial numbered /30
+10,Feature Length,Ethan Ampadu,Cymru,no,no,no,Serial numbered /30
+11,Feature Length,Victor Boniface,Nigeria,no,no,no,Serial numbered /30
+12,Feature Length,Robin Koch,Germany,no,no,no,Serial numbered /30
+13,Feature Length,Lautaro Martinez,Argentina,no,no,no,Serial numbered /30
+14,Feature Length,Jackson Irvine,Australia,no,no,no,Serial numbered /30
+15,Feature Length,Nico Williams,Spain,no,no,no,Serial numbered /30
+16,Feature Length,Trent Alexander-Arnold,England,no,no,no,Serial numbered /30
+17,Feature Length,Jamal Musiala,Germany,no,no,no,Serial numbered /30
+18,Feature Length,Mike Maignan,France,no,no,no,Serial numbered /30
+19,Feature Length,Moise Kean,Italy,no,no,no,Serial numbered /30
+20,Feature Length,Endrick,Brazil,no,no,no,Serial numbered /30
+1,Motion Picture,Ousmane Dembele,France,no,no,no,Serial numbered /30
+2,Motion Picture,Nick Woltemade,Germany,no,no,no,Serial numbered /30
+3,Motion Picture,Riccardo Calafiori,Italy,no,no,no,Serial numbered /30
+4,Motion Picture,Heung-Min Son,Korea Republic,no,no,no,Serial numbered /30
+5,Motion Picture,Raul Jimenez,Mexico,no,no,no,Serial numbered /30
+6,Motion Picture,Ismael Saibari,Morocco,no,no,no,Serial numbered /30
+7,Motion Picture,Victor Osimhen,Nigeria,no,no,no,Serial numbered /30
+8,Motion Picture,Jamie Donley,Northern Ireland,no,no,no,Serial numbered /30
+9,Motion Picture,Antonio Nusa,Norway,no,no,no,Serial numbered /30
+10,Motion Picture,Nicola Zalewski,Poland,no,no,no,Serial numbered /30
+11,Motion Picture,Alexis Mac Allister,Argentina,no,no,no,Serial numbered /30
+12,Motion Picture,Bruno Fernandes,Portugal,no,no,no,Serial numbered /30
+13,Motion Picture,Hugo Larsson,Sweden,no,no,no,Serial numbered /30
+14,Motion Picture,Rodrygo,Brazil,no,no,no,Serial numbered /30
+15,Motion Picture,Maximilian Mittelstadt,Germany,no,no,no,Serial numbered /30
+16,Motion Picture,Timothy Weah,United States,no,no,no,Serial numbered /30
+17,Motion Picture,Bukayo Saka,England,no,no,no,Serial numbered /30
+18,Motion Picture,Federico Valverde,Uruguay,no,no,no,Serial numbered /30
+19,Motion Picture,Mikel Oyarzabal,Spain,no,no,no,Serial numbered /30
+20,Motion Picture,Breel Embolo,Switzerland,no,no,no,Serial numbered /30
+1,Sneaker Spotlight,Santiago Gimenez,Mexico,no,no,no,Serial numbered /30
+2,Sneaker Spotlight,Alexander Isak,Sweden,no,no,no,Serial numbered /30
+3,Sneaker Spotlight,Desire Doue,France,no,no,no,Serial numbered /30
+4,Sneaker Spotlight,Erling Haaland,Norway,no,no,no,Serial numbered /30
+5,Sneaker Spotlight,Serge Gnabry,Germany,no,no,no,Serial numbered /30
+6,Sneaker Spotlight,Min-Hyuk Yang,Korea Republic,no,no,no,Serial numbered /30
+7,Sneaker Spotlight,Granit Xhaka,Switzerland,no,no,no,Serial numbered /30
+8,Sneaker Spotlight,Vini Jr.,Brazil,no,no,no,Serial numbered /30
+9,Sneaker Spotlight,Patrik Schick,Czechia,no,no,no,Serial numbered /30
+10,Sneaker Spotlight,Lionel Messi,Argentina,no,no,no,Serial numbered /30
+11,Sneaker Spotlight,Fabian Ruiz,Spain,no,no,no,Serial numbered /30
+12,Sneaker Spotlight,Michael Olise,France,no,no,no,Serial numbered /30
+13,Sneaker Spotlight,Gianluigi Donnarumma,Italy,no,no,no,Serial numbered /30
+14,Sneaker Spotlight,Scott McTominay,Scotland,no,no,no,Serial numbered /30
+15,Sneaker Spotlight,Phil Foden,England,no,no,no,Serial numbered /30
+16,Sneaker Spotlight,Pascal Gross,Germany,no,no,no,Serial numbered /30
+17,Sneaker Spotlight,Brennan Johnson,Cymru,no,no,no,Serial numbered /30
+18,Sneaker Spotlight,Robert Lewandowski,Poland,no,no,no,Serial numbered /30
+19,Sneaker Spotlight,Luka Modric,Croatia,no,no,no,Serial numbered /30
+20,Sneaker Spotlight,Nico Paz,Argentina,no,no,no,Serial numbered /30
+1,Vintage Art,Joshua Kimmich,Germany,no,no,no,Serial numbered /30
+2,Vintage Art,Martin Odegaard,Norway,no,no,no,Serial numbered /30
+3,Vintage Art,Pedri,Spain,no,no,no,Serial numbered /30
+4,Vintage Art,Nicolo Barella,Italy,no,no,no,Serial numbered /30
+5,Vintage Art,Kang-in Lee,Korea Republic,no,no,no,Serial numbered /30
+6,Vintage Art,Jude Bellingham,England,no,no,no,Serial numbered /30
+7,Vintage Art,Luis Diaz,Colombia,no,no,no,Serial numbered /30
+8,Vintage Art,Ruben Vargas,Switzerland,no,no,no,Serial numbered /30
+9,Vintage Art,Achraf Hakimi,Morocco,no,no,no,Serial numbered /30
+10,Vintage Art,Rafael Leao,Portugal,no,no,no,Serial numbered /30
+11,Vintage Art,Kai Havertz,Germany,no,no,no,Serial numbered /30
+12,Vintage Art,Christian Pulisic,United States,no,no,no,Serial numbered /30
+13,Vintage Art,Jules Kounde,France,no,no,no,Serial numbered /30
+14,Vintage Art,Andrej Kramaric,Croatia,no,no,no,Serial numbered /30
+15,Vintage Art,Wilfred Ndidi,Nigeria,no,no,no,Serial numbered /30
+16,Vintage Art,Alexander Sorloth,Norway,no,no,no,Serial numbered /30
+17,Vintage Art,Viktor Gyokeres,Sweden,no,no,no,Serial numbered /30
+18,Vintage Art,Pele,Brazil,no,no,no,Serial numbered /30
+19,Vintage Art,Franz Beckenbauer,Germany,no,no,no,Serial numbered /30
+20,Vintage Art,Diego Maradona,Argentina,no,no,no,Serial numbered /30
