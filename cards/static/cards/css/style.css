@@ -225,6 +225,7 @@ h2.page-title {
 .sport-pill[data-sport="Hockey"]:not(.active):hover { border-color: rgba(8, 145, 178, 0.32); color: var(--aqua); }
 .sport-pill[data-sport="Tennis"]:not(.active):hover { border-color: rgba(22, 163, 74, 0.32); color: var(--green); }
 .sport-pill[data-sport="Wrestling"]:not(.active):hover { border-color: rgba(192, 38, 211, 0.32); color: var(--magenta); }
+.sport-pill[data-sport="Racing"]:not(.active):hover { border-color: rgba(234, 179, 8, 0.32); color: var(--yellow); }
 
 /* Filter bar */
 form.filters {
@@ -341,6 +342,7 @@ form.filters button:hover { background: var(--tps-red-hover); }
 .set-tile[data-sport="Hockey"] .sport-tag { background: var(--aqua); }
 .set-tile[data-sport="Tennis"] .sport-tag { background: var(--green); }
 .set-tile[data-sport="Wrestling"] .sport-tag { background: var(--magenta); }
+.set-tile[data-sport="Racing"] .sport-tag { background: var(--yellow); }
 
 .set-tile[data-sport="Football"]:hover { border-color: var(--rose-border); box-shadow: 0 6px 20px rgba(225, 29, 72, 0.12); }
 .set-tile[data-sport="Soccer"]:hover { border-color: var(--teal-border); box-shadow: 0 6px 20px rgba(13, 148, 136, 0.12); }
@@ -348,6 +350,7 @@ form.filters button:hover { background: var(--tps-red-hover); }
 .set-tile[data-sport="Basketball"]:hover { border-color: rgba(234, 88, 12, 0.32); box-shadow: 0 6px 20px rgba(234, 88, 12, 0.12); }
 .set-tile[data-sport="Tennis"]:hover { border-color: rgba(22, 163, 74, 0.32); box-shadow: 0 6px 20px rgba(22, 163, 74, 0.12); }
 .set-tile[data-sport="Wrestling"]:hover { border-color: rgba(192, 38, 211, 0.32); box-shadow: 0 6px 20px rgba(192, 38, 211, 0.12); }
+.set-tile[data-sport="Racing"]:hover { border-color: rgba(234, 179, 8, 0.32); box-shadow: 0 6px 20px rgba(234, 179, 8, 0.12); }
 
 .set-tile .set-name {
     font-size: 1.05rem;
