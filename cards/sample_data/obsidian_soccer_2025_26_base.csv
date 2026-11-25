@@ -1,0 +1,201 @@
+card_number,subset,players,team,is_rookie,notes
+1,Base,Lamine Yamal,FC Barcelona,no,Serial numbered /169
+2,Base,Robert Lewandowski,FC Barcelona,no,Serial numbered /169
+3,Base,Ferran Torres,FC Barcelona,no,Serial numbered /169
+4,Base,Raphinha,FC Barcelona,no,Serial numbered /169
+5,Base,Marcus Rashford,FC Barcelona,no,Serial numbered /169
+6,Base,Frenkie de Jong,FC Barcelona,no,Serial numbered /169
+7,Base,Pau Cubarsi,FC Barcelona,no,Serial numbered /169
+8,Base,Pedri,FC Barcelona,no,Serial numbered /169
+9,Base,Jules Kounde,FC Barcelona,no,Serial numbered /169
+10,Base,Joan Garcia,FC Barcelona,no,Serial numbered /169
+11,Base,Fermin Lopez,FC Barcelona,no,Serial numbered /169
+12,Base,Roony Bardghji,FC Barcelona,no,Serial numbered /169
+13,Base,Kylian Mbappe,Real Madrid,no,Serial numbered /169
+14,Base,Federico Valverde,Real Madrid,no,Serial numbered /169
+15,Base,Jude Bellingham,Real Madrid,no,Serial numbered /169
+16,Base,Vini Jr.,Real Madrid,no,Serial numbered /169
+17,Base,Trent Alexander-Arnold,Real Madrid,no,Serial numbered /169
+18,Base,Arda Guler,Real Madrid,no,Serial numbered /169
+19,Base,Thibaut Courtois,Real Madrid,no,Serial numbered /169
+20,Base,Alvaro Carreras,Real Madrid,no,Serial numbered /169
+21,Base,Dean Huijsen,Real Madrid,no,Serial numbered /169
+22,Base,Franco Mastantuono,Real Madrid,no,Serial numbered /169
+23,Base,Aurelien Tchouameni,Real Madrid,no,Serial numbered /169
+24,Base,Fran Gonzalez,Real Madrid,no,Serial numbered /169
+25,Base,Victor Froholdt,FC Porto,no,Serial numbered /169
+26,Base,Dominik Prpic,FC Porto,no,Serial numbered /169
+27,Base,Alberto Costa,FC Porto,no,Serial numbered /169
+28,Base,Francisco Moura,FC Porto,no,Serial numbered /169
+29,Base,Diogo Costa,FC Porto,no,Serial numbered /169
+30,Base,Samu Aghehowa,FC Porto,no,Serial numbered /169
+31,Base,Rodrigo Mora,FC Porto,no,Serial numbered /169
+32,Base,William Gomes,FC Porto,no,Serial numbered /169
+33,Base,Alan Varela,FC Porto,no,Serial numbered /169
+34,Base,Jakub Kiwior,FC Porto,no,Serial numbered /169
+35,Base,Mauro Junior,PSV Eindhoven,no,Serial numbered /169
+36,Base,Ruben van Bommel,PSV Eindhoven,no,Serial numbered /169
+37,Base,Matej Kovar,PSV Eindhoven,no,Serial numbered /169
+38,Base,Ismael Saibari,PSV Eindhoven,no,Serial numbered /169
+39,Base,Joey Veerman,PSV Eindhoven,no,Serial numbered /169
+40,Base,Sergino Dest,PSV Eindhoven,no,Serial numbered /169
+41,Base,Paul Wanner,PSV Eindhoven,no,Serial numbered /169
+42,Base,Ivan Perisic,PSV Eindhoven,no,Serial numbered /169
+43,Base,Malik Tillman,Bayer 04 Leverkusen,no,Serial numbered /169
+44,Base,Axel Tape,Bayer 04 Leverkusen,no,Serial numbered /169
+45,Base,Ernest Poku,Bayer 04 Leverkusen,no,Serial numbered /169
+46,Base,Ibrahim Maza,Bayer 04 Leverkusen,no,Serial numbered /169
+47,Base,Christian Kofane,Bayer 04 Leverkusen,no,Serial numbered /169
+48,Base,Ezequiel Fernandez,Bayer 04 Leverkusen,no,Serial numbered /169
+49,Base,Edmond Tapsoba,Bayer 04 Leverkusen,no,Serial numbered /169
+50,Base,Patrik Schick,Bayer 04 Leverkusen,no,Serial numbered /169
+51,Base,Alejandro Grimaldo,Bayer 04 Leverkusen,no,Serial numbered /169
+52,Base,Robert Andrich,Bayer 04 Leverkusen,no,Serial numbered /169
+53,Base,Giovanni Leoni,Liverpool FC,no,Serial numbered /169
+54,Base,Rio Ngumoha,Liverpool FC,no,Serial numbered /169
+55,Base,Florian Wirtz,Liverpool FC,no,Serial numbered /169
+56,Base,Mohamed Salah,Liverpool FC,no,Serial numbered /169
+57,Base,Alexander Isak,Liverpool FC,no,Serial numbered /169
+58,Base,Virgil van Dijk,Liverpool FC,no,Serial numbered /169
+59,Base,Hugo Ekitike,Liverpool FC,no,Serial numbered /169
+60,Base,Dominik Szoboszlai,Liverpool FC,no,Serial numbered /169
+61,Base,Ryan Gravenberch,Liverpool FC,no,Serial numbered /169
+62,Base,Cody Gakpo,Liverpool FC,no,Serial numbered /169
+63,Base,Alexis Mac Allister,Liverpool FC,no,Serial numbered /169
+64,Base,Alisson Becker,Liverpool FC,no,Serial numbered /169
+65,Base,Pedro (F),Flamengo,no,Serial numbered /169
+66,Base,Evertton Araujo,Flamengo,no,Serial numbered /169
+67,Base,Agustin Rossi,Flamengo,no,Serial numbered /169
+68,Base,Bruno Henrique,Flamengo,no,Serial numbered /169
+69,Base,Saul,Flamengo,no,Serial numbered /169
+70,Base,Nicolas de la Cruz,Flamengo,no,Serial numbered /169
+71,Base,Jorginho,Flamengo,no,Serial numbered /169
+72,Base,Giorgian de Arrascaeta,Flamengo,no,Serial numbered /169
+73,Base,Jorthy Mokio,AFC Ajax,no,Serial numbered /169
+74,Base,Josip Sutalo,AFC Ajax,no,Serial numbered /169
+75,Base,Sean Steur,AFC Ajax,no,Serial numbered /169
+76,Base,Wout Weghorst,AFC Ajax,no,Serial numbered /169
+77,Base,Mika Godts,AFC Ajax,no,Serial numbered /169
+78,Base,Vitezslav Jaros,AFC Ajax,no,Serial numbered /169
+79,Base,Davy Klaassen,AFC Ajax,no,Serial numbered /169
+80,Base,Oscar Gloukh,AFC Ajax,no,Serial numbered /169
+81,Base,Kiril Despodov,PAOK FC,no,Serial numbered /169
+82,Base,Christos Zafeiris,PAOK FC,no,Serial numbered /169
+83,Base,Greg Taylor,PAOK FC,no,Serial numbered /169
+84,Base,Giannis Konstantelias,PAOK FC,no,Serial numbered /169
+85,Base,Andrija Zivkovic,PAOK FC,no,Serial numbered /169
+86,Base,Jiri Pavlenka,PAOK FC,no,Serial numbered /169
+87,Base,Taison,PAOK FC,no,Serial numbered /169
+88,Base,Dejan Lovren,PAOK FC,no,Serial numbered /169
+89,Base,Ethan Nwaneri,Olympique de Marseille,no,Serial numbered /169
+90,Base,Igor Paixao,Olympique de Marseille,no,Serial numbered /169
+91,Base,Amine Gouiri,Olympique de Marseille,no,Serial numbered /169
+92,Base,Mason Greenwood,Olympique de Marseille,no,Serial numbered /169
+93,Base,Pierre-Emile Hojbjerg,Olympique de Marseille,no,Serial numbered /169
+94,Base,CJ Egan-Riley,Olympique de Marseille,no,Serial numbered /169
+95,Base,Geronimo Rulli,Olympique de Marseille,no,Serial numbered /169
+96,Base,Leonardo Balerdi,Olympique de Marseille,no,Serial numbered /169
+97,Base,Quinten Timber,Olympique de Marseille,no,Serial numbered /169
+98,Base,Timothy Weah,Olympique de Marseille,no,Serial numbered /169
+99,Base,Franjo Ivanovic,SL Benfica,no,Serial numbered /169
+100,Base,Joao Rego,SL Benfica,no,Serial numbered /169
+101,Base,Anisio Cabral,SL Benfica,no,Serial numbered /169
+102,Base,Richard Rios,SL Benfica,no,Serial numbered /169
+103,Base,Georgiy Sudakov,SL Benfica,no,Serial numbered /169
+104,Base,Anatoliy Trubin,SL Benfica,no,Serial numbered /169
+105,Base,Vangelis Pavlidis,SL Benfica,no,Serial numbered /169
+106,Base,Andreas Schjelderup,SL Benfica,no,Serial numbered /169
+107,Base,Tomas Araujo,SL Benfica,no,Serial numbered /169
+108,Base,Dodi Lukebakio,SL Benfica,no,Serial numbered /169
+109,Base,Alisson Santos,Sporting CP,no,Serial numbered /169
+110,Base,Fotis Ioannidis,Sporting CP,no,Serial numbered /169
+111,Base,Georgios Vagiannidis,Sporting CP,no,Serial numbered /169
+112,Base,Geovany Quenda,Sporting CP,no,Serial numbered /169
+113,Base,Pedro Goncalves,Sporting CP,no,Serial numbered /169
+114,Base,Morten Hjulmand,Sporting CP,no,Serial numbered /169
+115,Base,Luis Suarez (COL),Sporting CP,no,Serial numbered /169
+116,Base,Geny Catamo,Sporting CP,no,Serial numbered /169
+117,Base,Ousmane Diomande,Sporting CP,no,Serial numbered /169
+118,Base,Goncalo Inacio,Sporting CP,no,Serial numbered /169
+119,Base,Jordi Cortizo,Club Leon,no,Serial numbered /169
+120,Base,Angel Estrada,Club Leon,no,Serial numbered /169
+121,Base,Alfonso Alvarado,Club Leon,no,Serial numbered /169
+122,Base,Fernando Beltran,Club Leon,no,Serial numbered /169
+123,Base,Oscar Garcia,Club Leon,no,Serial numbered /169
+124,Base,Diber Cambindo,Club Leon,no,Serial numbered /169
+125,Base,Ivan Moreno,Club Leon,no,Serial numbered /169
+126,Base,Ismael Diaz,Club Leon,no,Serial numbered /169
+127,Base,Panagiotis Retsos,Olympiacos FC,no,Serial numbered /169
+128,Base,Ayoub El Kaabi,Olympiacos FC,no,Serial numbered /169
+129,Base,Diogo Nascimento,Olympiacos FC,no,Serial numbered /169
+130,Base,Mehdi Taremi,Olympiacos FC,no,Serial numbered /169
+131,Base,Lorenzo Scipioni,Olympiacos FC,no,Serial numbered /169
+132,Base,Santiago Hezze,Olympiacos FC,no,Serial numbered /169
+133,Base,Konstantinos Tzolakis,Olympiacos FC,no,Serial numbered /169
+134,Base,Christos Mouzakitis,Olympiacos FC,no,Serial numbered /169
+135,Base,Edinson Cavani,Boca Juniors,no,Serial numbered /169
+136,Base,Miguel Merentiel,Boca Juniors,no,Serial numbered /169
+137,Base,Williams Alarcon,Boca Juniors,no,Serial numbered /169
+138,Base,Milton Gimenez,Boca Juniors,no,Serial numbered /169
+139,Base,Lautaro Di Lollo,Boca Juniors,no,Serial numbered /169
+140,Base,Exequiel Zeballos,Boca Juniors,no,Serial numbered /169
+141,Base,Milton Delgado,Boca Juniors,no,Serial numbered /169
+142,Base,Agustin Marchesin,Boca Juniors,no,Serial numbered /169
+143,Base,Adam Gnezda Cerin,Panathinaikos,no,Serial numbered /169
+144,Base,Anastasios Bakasetas,Panathinaikos,no,Serial numbered /169
+145,Base,Facundo Pellistri,Panathinaikos,no,Serial numbered /169
+146,Base,Anass Zaroury,Panathinaikos,no,Serial numbered /169
+147,Base,Renato Sanches,Panathinaikos,no,Serial numbered /169
+148,Base,Pedro Chirivella,Panathinaikos,no,Serial numbered /169
+149,Base,Karol Swiderski,Panathinaikos,no,Serial numbered /169
+150,Base,Erik Palmer-Brown,Panathinaikos,no,Serial numbered /169
+151,Base,Nnamdi Collins,Eintracht Frankfurt,no,Serial numbered /169
+152,Base,Can Uzun,Eintracht Frankfurt,no,Serial numbered /169
+153,Base,Ritsu Doan,Eintracht Frankfurt,no,Serial numbered /169
+154,Base,Arthur Theate,Eintracht Frankfurt,no,Serial numbered /169
+155,Base,Fares Chaibi,Eintracht Frankfurt,no,Serial numbered /169
+156,Base,Robin Koch,Eintracht Frankfurt,no,Serial numbered /169
+157,Base,Jonathan Burkardt,Eintracht Frankfurt,no,Serial numbered /169
+158,Base,Hugo Larsson,Eintracht Frankfurt,no,Serial numbered /169
+159,Base,Jean-Matteo Bahoya,Eintracht Frankfurt,no,Serial numbered /169
+160,Base,Ansgar Knauff,Eintracht Frankfurt,no,Serial numbered /169
+161,Base,Lautaro Rivero,River Plate,no,Serial numbered /169
+162,Base,Franco Armani,River Plate,no,Serial numbered /169
+163,Base,Giuliano Galoppo,River Plate,no,Serial numbered /169
+164,Base,Gonzalo Montiel,River Plate,no,Serial numbered /169
+165,Base,Santiago Lencina,River Plate,no,Serial numbered /169
+166,Base,Facundo Colidio,River Plate,no,Serial numbered /169
+167,Base,Ian Subiabre,River Plate,no,Serial numbered /169
+168,Base,Sebastian Driussi,River Plate,no,Serial numbered /169
+169,Base,Marc Pubill,Atlético de Madrid,no,Serial numbered /169
+170,Base,David Hancko,Atlético de Madrid,no,Serial numbered /169
+171,Base,Antoine Griezmann,Atlético de Madrid,no,Serial numbered /169
+172,Base,Julian Alvarez,Atlético de Madrid,no,Serial numbered /169
+173,Base,Jan Oblak,Atlético de Madrid,no,Serial numbered /169
+174,Base,Johnny Cardoso,Atlético de Madrid,no,Serial numbered /169
+175,Base,Pablo Barrios,Atlético de Madrid,no,Serial numbered /169
+176,Base,Koke,Atlético de Madrid,no,Serial numbered /169
+177,Base,Alexander Sorloth,Atlético de Madrid,no,Serial numbered /169
+178,Base,Robin Le Normand,Atlético de Madrid,no,Serial numbered /169
+179,Base,Marcos Llorente,Atlético de Madrid,no,Serial numbered /169
+180,Base,Giuliano Simeone,Atlético de Madrid,no,Serial numbered /169
+181,Base,Pio Esposito,FC Internazionale Milano,no,Serial numbered /169
+182,Base,Petar Sucic,FC Internazionale Milano,no,Serial numbered /169
+183,Base,Ange-Yoan Bonny,FC Internazionale Milano,no,Serial numbered /169
+184,Base,Marcus Thuram,FC Internazionale Milano,no,Serial numbered /169
+185,Base,Lautaro Martinez,FC Internazionale Milano,no,Serial numbered /169
+186,Base,Federico Dimarco,FC Internazionale Milano,no,Serial numbered /169
+187,Base,Nicolo Barella,FC Internazionale Milano,no,Serial numbered /169
+188,Base,Denzel Dumfries,FC Internazionale Milano,no,Serial numbered /169
+189,Base,Hakan Calhanoglu,FC Internazionale Milano,no,Serial numbered /169
+190,Base,Manuel Akanji,FC Internazionale Milano,no,Serial numbered /169
+191,Base,Alessandro Bastoni,FC Internazionale Milano,no,Serial numbered /169
+192,Base,Davide Frattesi,FC Internazionale Milano,no,Serial numbered /169
+193,Base,Santiago Mele,CF Monterrey,no,Serial numbered /169
+194,Base,Anthony Martial,CF Monterrey,no,Serial numbered /169
+195,Base,Iker Fimbres,CF Monterrey,no,Serial numbered /169
+196,Base,Joaquin Moxica,CF Monterrey,no,Serial numbered /169
+197,Base,Tecatito Corona,CF Monterrey,no,Serial numbered /169
+198,Base,Sergio Canales,CF Monterrey,no,Serial numbered /169
+199,Base,Lucas Ocampos,CF Monterrey,no,Serial numbered /169
+200,Base,Oliver Torres,CF Monterrey,no,Serial numbered /169
