@@ -1,12 +1,7 @@
 """
-Local-only override for previewing templates before Postgres is available.
-Not used in normal development or production; not imported by anything else.
+Local-only settings module for the built-in browser preview.
+Connects to the same local Postgres database as the default settings
+(no separate copy to keep in sync). Not used in normal development or
+production; not imported by anything else.
 """
 from .settings import *  # noqa: F401,F403
-
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'preview.sqlite3',
-    }
-}
