@@ -1,0 +1,200 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+BA-AD1,Base Auto,Adrian Dantley,Utah Jazz,no,yes,no,,Basketball
+BA-AE1,Base Auto,Anthony Edwards,Minnesota Timberwolves,no,yes,no,,Basketball
+BA-AF1,Base Auto,Ansu Fati,Barcelona,no,yes,no,,Soccer
+BA-AG1,Base Auto,Antoine Griezmann,Atletico Madrid,no,yes,no,,Soccer
+BA-AH1,Base Auto,Anfernee Hardaway,Orlando Magic,no,yes,no,,Basketball
+BA-AI1,Base Auto,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+BA-AL1,Base Auto,Alisha Lehmann,Juventus,no,yes,no,,Soccer
+BA-AS1,Base Auto,Aryna Sabalenka,Belarus,no,yes,no,,Tennis
+BA-BB1,Base Auto,Brian Billick,Baltimore Ravens,no,yes,no,,Football
+BA-BD1,Base Auto,Baron Davis,Golden State Warriors,no,yes,no,,Basketball
+BA-BG1,Base Auto,Bob Golic,Cleveland Browns,no,yes,no,,Football
+BA-BH1,Base Auto,Becky Hammon,Las Vegas Aces,no,yes,no,,Basketball
+BA-BI1,Base Auto,Bucky Irving,Tampa Bay Buccaneers,yes,yes,no,,Football
+BA-BJ1,Base Auto,Bo Jackson,Los Angeles Raiders,no,yes,no,"Bo Jackson played both NFL and MLB at an elite level; sport/team assigned as Football/Raiders by convention, flagged as uncertain.",Football
+BA-BK1,Base Auto,Bernard King,New York Knicks,no,yes,no,,Basketball
+BA-BL1,Base Auto,Barry Larkin,Cincinnati Reds,no,yes,no,,Baseball
+BA-BM1,Base Auto,Bob McAdoo,Buffalo Braves,no,yes,no,,Basketball
+BA-BS1,Base Auto,Barry Sanders,Detroit Lions,no,yes,no,,Football
+BA-CA1,Base Auto,Carlos Alcaraz,Spain,no,yes,no,,Tennis
+BA-CB1,Base Auto,Carson Beck,,yes,yes,no,,Football
+BA-CD1,Base Auto,Clyde Drexler,Portland Trail Blazers,no,yes,no,,Basketball
+BA-CG1,Base Auto,Cito Gaston,Toronto Blue Jays,no,yes,no,,Baseball
+BA-CL1,Base Auto,Charles Leclerc,Ferrari,no,yes,no,,Racing
+BA-CN1,Base Auto,Chuck Norris,,no,yes,no,,Multi-Sport
+BA-DD1,Base Auto,Didier Drogba,Chelsea,no,yes,no,,Soccer
+BA-DF1,Base Auto,Dory Funk Jr.,,no,yes,no,,Wrestling
+BA-DH1,Base Auto,Dan Hampton,Chicago Bears,no,yes,no,,Football
+BA-DM1,Base Auto,Dale Murphy,Atlanta Braves,no,yes,no,,Baseball
+BA-DN1,Base Auto,Darwin Núñez,Liverpool,no,yes,no,,Soccer
+BA-DO1,Base Auto,David Ortiz,Boston Red Sox,no,yes,no,,Baseball
+BA-DP1,Base Auto,Drew Pearson,Dallas Cowboys,no,yes,no,,Football
+BA-DR1,Base Auto,Dennis Rodman,Chicago Bulls,no,yes,no,,Basketball
+BA-DS1,Base Auto,Detlef Schrempf,Seattle SuperSonics,no,yes,no,,Basketball
+BA-DV1,Base Auto,Dick Vitale,,no,yes,no,,Basketball
+BA-DW1,Base Auto,Dwight Howard,Orlando Magic,no,yes,no,,Basketball
+BA-EB1,Base Auto,Erin Blanchfield,Women's Flyweight,no,yes,no,,MMA
+BA-EC1,Base Auto,Elly De La Cruz,Cincinnati Reds,no,yes,no,,Baseball
+BA-EF1,Base Auto,Evan Ferguson,Brighton & Hove Albion,no,yes,no,,Soccer
+BA-EH1,Base Auto,Ethan Holliday,,yes,yes,no,,Baseball
+BA-ES1,Base Auto,Ethan Salas,,yes,yes,no,,Baseball
+BA-EW1,Base Auto,Everson Walls,Dallas Cowboys,no,yes,no,,Football
+BA-FB1,Base Auto,Fred Biletnikoff,Oakland Raiders,no,yes,no,,Football
+BA-FH1,Base Auto,Félix Hernández,Seattle Mariners,no,yes,no,,Baseball
+BA-FJ1,Base Auto,Ferguson Jenkins,Chicago Cubs,no,yes,no,,Baseball
+BA-FM1,Base Auto,Fred McGriff,Atlanta Braves,no,yes,no,,Baseball
+BA-FT1,Base Auto,Frank Thomas,Chicago White Sox,no,yes,no,,Baseball
+BA-GA1,Base Auto,Giannis Antetokounmpo,Milwaukee Bucks,no,yes,no,,Basketball
+BA-GB1,Base Auto,George Brett,Kansas City Royals,no,yes,no,,Baseball
+BA-GG1,Base Auto,Goose Gossage,New York Yankees,no,yes,no,,Baseball
+BA-GV1,Base Auto,Greg Valentine,,no,yes,no,,Wrestling
+BA-HE1,Base Auto,Herman Edwards,,no,yes,no,,Football
+BA-HH1,Base Auto,Hulk Hogan,,no,yes,no,,Wrestling
+BA-HO1,Base Auto,Hakeem Olajuwon,Houston Rockets,no,yes,no,,Basketball
+BA-I1,Base Auto,Ichiro,Seattle Mariners,no,yes,no,,Baseball
+BA-IT1,Base Auto,Isiah Thomas,Detroit Pistons,no,yes,no,,Basketball
+BA-JA1,Base Auto,Josh Allen,Buffalo Bills,no,yes,no,,Football
+BA-JB1,Base Auto,Johnny Bench,Cincinnati Reds,no,yes,no,,Baseball
+BA-JC1,Base Auto,Jose Canseco,Oakland Athletics,no,yes,no,,Baseball
+BA-JD1,Base Auto,Joe Dumars,Detroit Pistons,no,yes,no,,Basketball
+BA-JF1,Base Auto,Joao Felix,Barcelona,no,yes,no,,Soccer
+BA-JG1,Base Auto,Jack Grealish,Manchester City,no,yes,no,,Soccer
+BA-JH1,Base Auto,Jimmy Hart,,no,yes,no,,Wrestling
+BA-JJ1,Base Auto,Jaromír Jágr,Pittsburgh Penguins,no,yes,no,,Hockey
+BA-JK1,Base Auto,Jim Kelly,Buffalo Bills,no,yes,no,,Football
+BA-JL1,Base Auto,JuJu Lewis,,yes,yes,no,Source checklist lists two different subjects under card number BA-JL1 (JuJu Lewis and Jeanette Lee); kept as separate rows per source.,Football
+BA-JL1.2,Base Auto,Jeanette Lee,,no,yes,no,Source checklist lists two different subjects under card number BA-JL1 (JuJu Lewis and Jeanette Lee); kept as separate rows per source.,Billiards
+BA-JM1,Base Auto,Ja Morant,Memphis Grizzlies,no,yes,no,,Basketball
+BA-JN1,Base Auto,Jay Novacek,Dallas Cowboys,no,yes,no,,Football
+BA-JP1,Base Auto,Julianna Peña,Women's Bantamweight,no,yes,no,,MMA
+BA-JW1,Base Auto,Jerry West,Los Angeles Lakers,no,yes,no,,Basketball
+BA-K1,Base Auto,Kayky,Manchester City,no,yes,no,,Soccer
+BA-KA1,Base Auto,Keenan Allen,Chicago Bears,no,yes,no,,Football
+BA-KF1,Base Auto,Kyle Filipowski,Utah Jazz,yes,yes,no,,Basketball
+BA-KS1,Base Auto,Kordell Stewart,Pittsburgh Steelers,no,yes,no,,Football
+BA-LB1,Base Auto,Larry Bird,Boston Celtics,no,yes,no,,Basketball
+BA-LD1,Base Auto,Lenny Dykstra,Philadelphia Phillies,no,yes,no,,Baseball
+BA-LF1,Base Auto,Leylah Fernandez,Canada,no,yes,no,,Tennis
+BA-LM1,Base Auto,Logan Misuraca,,no,yes,no,,Racing
+BA-LR1,Base Auto,Libby Riddles,,no,yes,no,,Dog Sledding
+BA-LW1,Base Auto,Lenny Wilkens,Seattle SuperSonics,no,yes,no,,Basketball
+BA-MB1,Base Auto,Mookie Betts,Los Angeles Dodgers,no,yes,no,,Baseball
+BA-MG1,Base Auto,Mark Grace,Chicago Cubs,no,yes,no,,Baseball
+BA-MJ1,Base Auto,Magic Johnson,Los Angeles Lakers,no,yes,no,,Basketball
+BA-MM1,Base Auto,Mark Messier,New York Rangers,no,yes,no,,Hockey
+BA-MP1,Base Auto,Mike Piazza,New York Mets,no,yes,no,,Baseball
+BA-MS1,Base Auto,Mike Singletary,Chicago Bears,no,yes,no,,Football
+BA-MT1,Base Auto,Miesha Tate,Women's Bantamweight,no,yes,no,,MMA
+BA-MW1,Base Auto,Mookie Wilson,New York Mets,no,yes,no,,Baseball
+BA-NA1,Base Auto,Nate Archibald,,no,yes,no,,Basketball
+BA-NR1,Base Auto,Nolan Ryan,Texas Rangers,no,yes,no,,Baseball
+BA-NS1,Base Auto,Nick Saban,Alabama Crimson Tide,no,yes,no,,Football
+BA-OC1,Base Auto,Orlando Cepeda,San Francisco Giants,no,yes,no,,Baseball
+BA-OD1,Base Auto,Olivia Dunne,,no,yes,no,,Gymnastics
+BA-ON1,Base Auto,Ozzie Newsome,Cleveland Browns,no,yes,no,,Football
+BA-P1,Base Auto,Pedri,Barcelona,no,yes,no,,Soccer
+BA-PF1,Base Auto,Peter Forsberg,Colorado Avalanche,no,yes,no,,Hockey
+BA-PM1,Base Auto,Pedro Martinez,Boston Red Sox,no,yes,no,,Baseball
+BA-QJ1,Base Auto,"Quinton ""Rampage"" Jackson",Light Heavyweight,no,yes,no,,MMA
+BA-RB1,Base Auto,Riddick Bowe,Heavyweight,no,yes,no,,Boxing
+BA-RC1,Base Auto,Ronnie Coleman,,no,yes,no,,Bodybuilding
+BA-RF1,Base Auto,Ric Flair,,no,yes,no,,Wrestling
+BA-RG1,Base Auto,Ruud Gullit,AC Milan,no,yes,no,,Soccer
+BA-RH1,Base Auto,Robert Horry,,no,yes,no,,Basketball
+BA-RJ1,Base Auto,Ron Jaworski,Philadelphia Eagles,no,yes,no,,Football
+BA-RL1,Base Auto,Ryan Lochte,,no,yes,no,,Swimming
+BA-RM1,Base Auto,Randy Moss,Minnesota Vikings,no,yes,no,,Football
+BA-RN1,Base Auto,Rafael Nadal,Spain,no,yes,no,,Tennis
+BA-RP1,Base Auto,Robert Pires,Arsenal,no,yes,no,,Soccer
+BA-RS1,Base Auto,Ryne Sandberg,Chicago Cubs,no,yes,no,,Baseball
+BA-RW1,Base Auto,Rod Woodson,Pittsburgh Steelers,no,yes,no,,Football
+BA-RY1,Base Auto,Robin Yount,Milwaukee Brewers,no,yes,no,,Baseball
+BA-SB1,Base Auto,Shane Bieber,Cleveland Guardians,no,yes,no,,Baseball
+BA-SC1,Base Auto,Stephen Curry,Golden State Warriors,no,yes,no,,Basketball
+BA-SF1,Base Auto,Sid Fernandez,New York Mets,no,yes,no,,Baseball
+BA-SH1,Base Auto,Scoot Henderson,Portland Trail Blazers,no,yes,no,,Basketball
+BA-SK1,Base Auto,Shawn Kemp,Seattle SuperSonics,no,yes,no,,Basketball
+BA-SM1,Base Auto,Sidney Moncrief,Milwaukee Bucks,no,yes,no,,Basketball
+BA-SO1,Base Auto,Shaquille O'Neal,Los Angeles Lakers,no,yes,no,,Basketball
+BA-SP1,Base Auto,Sergio Perez,Red Bull Racing,no,yes,no,,Racing
+BA-SR1,Base Auto,Shavkat Rakhmonov,Welterweight,no,yes,no,,MMA
+BA-SS1,Base Auto,Shedeur Sanders,,yes,yes,no,,Football
+BA-SW1,Base Auto,Shaun White,,no,yes,no,,Snowboarding
+BA-T1,Base Auto,Tatanka,,no,yes,no,,Wrestling
+BA-TB1,Base Auto,Terry Bradshaw,Pittsburgh Steelers,no,yes,no,,Football
+BA-TG1,Base Auto,Tom Glavine,Atlanta Braves,no,yes,no,,Baseball
+BA-TH1,Base Auto,Tyler Herro,Miami Heat,no,yes,no,,Basketball
+BA-TK1,Base Auto,Toni Kukoc,Chicago Bulls,no,yes,no,,Basketball
+BA-TP1,Base Auto,Tony Parker,San Antonio Spurs,no,yes,no,,Basketball
+BA-TR1,Base Auto,Trinity Rodman,Washington Spirit,no,yes,no,,Soccer
+BA-TS1,Base Auto,Teemu Selanne,Anaheim Ducks,no,yes,no,,Hockey
+BA-UM1,Base Auto,Urban Meyer,Ohio State Buckeyes,no,yes,no,,Football
+BA-VG1,Base Auto,Vladimir Guerrero,Montreal Expos,no,yes,no,,Baseball
+BA-VO1,Base Auto,Victor Osimhen,Napoli,no,yes,no,,Soccer
+BA-VP1,Base Auto,Vince Papale,Philadelphia Eagles,no,yes,no,,Football
+BA-WM1,Base Auto,Warren Moon,Houston Oilers,no,yes,no,,Football
+BA-WR1,Base Auto,Wayne Rooney,Manchester United,no,yes,no,,Soccer
+BA-WS1,Base Auto,Warren Sapp,Tampa Bay Buccaneers,no,yes,no,,Football
+BA-YT1,Base Auto,Yuki Tsunoda,RB,no,yes,no,,Racing
+BA-AS2,Base Auto,Andriy Shevchenko,AC Milan,no,yes,no,,Soccer
+BA-BB2,Base Auto,Brian Bosworth,Seattle Seahawks,no,yes,no,,Football
+BA-BD2,Base Auto,Bob Dandridge,Washington Bullets,no,yes,no,,Basketball
+BA-BK2,Base Auto,Bernie Kosar,Cleveland Browns,no,yes,no,,Football
+BA-BL2,Base Auto,Bushwacker Luke,,no,yes,no,,Wrestling
+BA-BS2,Base Auto,Brian Snitker,Atlanta Braves,no,yes,no,,Baseball
+BA-DM2,Base Auto,Dan Marino,Miami Dolphins,no,yes,no,,Football
+BA-DR2,Base Auto,Declan Rice,Arsenal,no,yes,no,,Soccer
+BA-DS2,Base Auto,Darren Sproles,,no,yes,no,,Football
+BA-DW2,Base Auto,Dominique Wilkins,Atlanta Hawks,no,yes,no,,Basketball
+BA-EB2,Base Auto,Elvin Bethea,Houston Oilers,no,yes,no,,Football
+BA-ES2,Base Auto,Emmitt Smith,Dallas Cowboys,no,yes,no,,Football
+BA-FB2,Base Auto,Folarin Balogun,Monaco,no,yes,no,,Soccer
+BA-FM2,Base Auto,Floyd Mayweather Jr.,Welterweight,no,yes,no,,Boxing
+BA-GG2,Base Auto,George Gervin,San Antonio Spurs,no,yes,no,,Basketball
+BA-JB2,Base Auto,Jeanie Buss,Los Angeles Lakers,no,yes,no,,Basketball
+BA-JC2,Base Auto,Jared Curtis,,yes,yes,no,,Football
+BA-JD2,Base Auto,Jayden Daniels,Washington Commanders,yes,yes,no,,Football
+BA-JK2,Base Auto,John Kruk,Philadelphia Phillies,no,yes,no,,Baseball
+BA-JS2,Base Auto,John Smoltz,Atlanta Braves,no,yes,no,,Baseball
+BA-JW2,Base Auto,Jason Williams,Sacramento Kings,no,yes,no,,Basketball
+BA-LF2,Base Auto,Luis Figo,Real Madrid,no,yes,no,,Soccer
+BA-LM2,Base Auto,Lionel Messi,Inter Miami CF,no,yes,no,,Soccer
+BA-LR2,Base Auto,Larry Robinson,Montreal Canadiens,no,yes,no,,Hockey
+BA-MM2,Base Auto,Mercury Morris,Miami Dolphins,no,yes,no,,Football
+BA-MP2,Base Auto,Mason Parris,,no,yes,no,,Wrestling
+BA-MS2,Base Auto,Mike Schmidt,Philadelphia Phillies,no,yes,no,,Baseball
+BA-MT2,Base Auto,Mike Tyson,Heavyweight,no,yes,no,,Boxing
+BA-NS2,Base Auto,Nazim Sadykhov,Lightweight,no,yes,no,,MMA
+BA-PM2,Base Auto,Paul Molitor,Milwaukee Brewers,no,yes,no,,Baseball
+BA-RH2,Base Auto,Rickey Henderson,Oakland Athletics,no,yes,no,,Baseball
+BA-RL2,Base Auto,Reggie Langhorne,Cleveland Browns,no,yes,no,,Football
+BA-RM2,Base Auto,Ray Mancini,Lightweight,no,yes,no,,Boxing
+BA-RS2,Base Auto,Roger Staubach,Dallas Cowboys,no,yes,no,,Football
+BA-SH2,Base Auto,Spencer Haywood,Seattle SuperSonics,no,yes,no,,Basketball
+BA-SP2,Base Auto,Sam Perkins,,no,yes,no,,Basketball
+BA-TB2,Base Auto,Toni Breidinger,Rev Racing,no,yes,no,,Racing
+BA-TH2,Base Auto,Trevor Hoffman,San Diego Padres,no,yes,no,,Baseball
+BA-TP2,Base Auto,Travis Pastrana,,no,yes,no,,Racing
+BA-WR2,Base Auto,Willie Roaf,New Orleans Saints,no,yes,no,,Football
+BA-AS3,Base Auto,Amar'e Stoudemire,Phoenix Suns,no,yes,no,,Basketball
+BA-DW3,Base Auto,Dave Winfield,San Diego Padres,no,yes,no,,Baseball
+BA-JC3,Base Auto,Jade Cargill,,no,yes,no,,Wrestling
+BA-JK3,Base Auto,Jerry Kramer,Green Bay Packers,no,yes,no,,Football
+BA-JS3,Base Auto,Jan Stenerud,Kansas City Chiefs,no,yes,no,,Football
+BA-LM3,Base Auto,Lewis Miley,Newcastle United,yes,yes,no,,Soccer
+BA-MP3,Base Auto,Michael Phelps,,no,yes,no,,Swimming
+BA-MT3,Base Auto,Mickey Tettleton,,no,yes,no,,Baseball
+BA-NS3,Base Auto,Neil Smith,Kansas City Chiefs,no,yes,no,,Football
+BA-TH3,Base Auto,Tyreek Hill,Miami Dolphins,no,yes,no,,Football
+BA-TP3,Base Auto,Tony Perez,Cincinnati Reds,no,yes,no,,Baseball
+BA-JC4,Base Auto,Joey Chestnut,,no,yes,no,,Competitive Eating
+BA-ADM,Base Auto,Alessandro Del Piero,Juventus,no,yes,no,,Soccer
+BA-CMG,Base Auto,Conor McGregor,Lightweight,no,yes,no,,MMA
+BA-DJL,Base Auto,DJ Lagway,,yes,yes,no,,Football
+BA-JHL,Base Auto,Jung Hoo Lee,San Francisco Giants,no,yes,no,,Baseball
+BA-KBW,Base Auto,Koko B. Ware,,no,yes,no,,Wrestling
+BA-LMC,Base Auto,Ladd McConkey,Los Angeles Chargers,yes,yes,no,,Football
+BA-MWP,Base Auto,Metta World Peace,Los Angeles Lakers,no,yes,no,,Basketball
+BA-THS,Base Auto,Fran Tarkenton,Minnesota Vikings,no,yes,no,,Football
+BA-TMS,Base Auto,Todd McShay,,no,yes,no,,Football

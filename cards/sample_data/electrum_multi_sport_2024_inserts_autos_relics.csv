@@ -1,0 +1,327 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+C-AI1,Crystallography,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+C-AM1,Crystallography,Alyssa Milano,,no,yes,no,,Multi-Sport
+C-AP1,Crystallography,Al Pacino,,no,yes,no,,Multi-Sport
+C-BL1,Crystallography,Brie Larson,,no,yes,no,,Multi-Sport
+C-BS1,Crystallography,Barry Sanders,Detroit Lions,no,yes,no,,Football
+C-CA1,Crystallography,Carlos Alcaraz,Spain,no,yes,no,,Tennis
+C-CE1,Crystallography,Chris Evans,,no,yes,no,,Multi-Sport
+C-CN1,Crystallography,Chuck Norris,,no,yes,no,,Multi-Sport
+C-DM1,Crystallography,Dan Marino,Miami Dolphins,no,yes,no,,Football
+C-DW1,Crystallography,Dominique Wilkins,Atlanta Hawks,no,yes,no,,Basketball
+C-E1,Crystallography,Endrick,Real Madrid,yes,yes,no,,Soccer
+C-EC1,Crystallography,Elly De La Cruz,Cincinnati Reds,no,yes,no,,Baseball
+C-ES1,Crystallography,Emmitt Smith,Dallas Cowboys,no,yes,no,,Football
+C-GD1,Crystallography,Geena Davis,,no,yes,no,,Multi-Sport
+C-HH1,Crystallography,Hulk Hogan,,no,yes,no,,Wrestling
+C-JA1,Crystallography,Josh Allen,Buffalo Bills,no,yes,no,,Football
+C-JD1,Crystallography,Jayden Daniels,Washington Commanders,yes,yes,no,,Football
+C-JE1,Crystallography,Julius Erving,Philadelphia 76ers,no,yes,no,,Basketball
+C-JL1,Crystallography,JuJu Lewis,,yes,yes,no,,Football
+C-JM1,Crystallography,Joe Montana,San Francisco 49ers,no,yes,no,,Football
+C-LM1,Crystallography,Lionel Messi,Inter Miami CF,no,yes,no,,Soccer
+C-MJ1,Crystallography,Magic Johnson,Los Angeles Lakers,no,yes,no,,Basketball
+C-MR1,Crystallography,Margot Robbie,,no,yes,no,,Multi-Sport
+C-NR1,Crystallography,Nolan Ryan,Texas Rangers,no,yes,no,,Baseball
+C-NS1,Crystallography,Nick Saban,Alabama Crimson Tide,no,yes,no,,Football
+C-PS1,Crystallography,Paul Skenes,Pittsburgh Pirates,yes,yes,no,,Baseball
+C-RF1,Crystallography,Ric Flair,,no,yes,no,,Wrestling
+C-RY1,Crystallography,Robin Yount,Milwaukee Brewers,no,yes,no,,Baseball
+C-SA1,Crystallography,Sean Astin,,no,yes,no,,Multi-Sport
+C-SC1,Crystallography,Stephen Curry,Golden State Warriors,no,yes,no,,Basketball
+C-UT1,Crystallography,Uma Thurman,,no,yes,no,,Multi-Sport
+C-WS1,Crystallography,William Shatner,,no,yes,no,,Multi-Sport
+C-EC2,Crystallography,Emilia Clarke,,no,yes,no,,Multi-Sport
+C-CMG,Crystallography,Conor McGregor,Lightweight,no,yes,no,,MMA
+C-DJL,Crystallography,DJ Lagway,,yes,yes,no,,Football
+C-SLJ,Crystallography,Samuel L. Jackson,,no,yes,no,,Multi-Sport
+HM-AP1,Heavy Metal,Albert Pujols,St. Louis Cardinals,no,yes,no,,Baseball
+HM-BP1,Heavy Metal,Brock Purdy,San Francisco 49ers,no,yes,no,,Football
+HM-CA1,Heavy Metal,Carlos Alcaraz,Spain,no,yes,no,,Tennis
+HM-CH1,Heavy Metal,Chris Hemsworth,,no,yes,no,,Multi-Sport
+HM-DB1,Heavy Metal,Drew Burress,,yes,yes,no,,Baseball
+HM-DR1,Heavy Metal,Dennis Rodman,Chicago Bulls,no,yes,no,,Basketball
+HM-GA1,Heavy Metal,Giannis Antetokounmpo,Milwaukee Bucks,no,yes,no,,Basketball
+HM-GG1,Heavy Metal,Gavin Grahovac,,yes,yes,no,,Baseball
+HM-HH1,Heavy Metal,Hulk Hogan,,no,yes,no,,Wrestling
+HM-LM1,Heavy Metal,Lionel Messi,Inter Miami CF,no,yes,no,,Soccer
+HM-LT1,Heavy Metal,Lawrence Taylor,New York Giants,no,yes,no,,Football
+HM-MS1,Heavy Metal,Mike Schmidt,Philadelphia Phillies,no,yes,no,,Baseball
+HM-MT1,Heavy Metal,Mike Tyson,Heavyweight,no,yes,no,,Boxing
+HM-NR1,Heavy Metal,Nolan Ryan,Texas Rangers,no,yes,no,,Baseball
+HM-PH1,Heavy Metal,Peyton Hillis,Cleveland Browns,no,yes,no,,Football
+HM-QJ1,Heavy Metal,"Quinton ""Rampage"" Jackson",Light Heavyweight,no,yes,no,,MMA
+HM-RB1,Heavy Metal,Riddick Bowe,Heavyweight,no,yes,no,,Boxing
+HM-RC1,Heavy Metal,Randy Couture,Heavyweight,no,yes,no,,MMA
+HM-RF1,Heavy Metal,Ric Flair,,no,yes,no,,Wrestling
+HM-RW1,Heavy Metal,Rod Woodson,Pittsburgh Steelers,no,yes,no,,Football
+HM-SC1,Heavy Metal,Stephen Curry,Golden State Warriors,no,yes,no,,Basketball
+HM-SO1,Heavy Metal,Shaquille O'Neal,Los Angeles Lakers,no,yes,no,,Basketball
+HM-SR1,Heavy Metal,Shavkat Rakhmonov,Welterweight,no,yes,no,,MMA
+HM-SS1,Heavy Metal,Sylvester Stallone,,no,yes,no,,Multi-Sport
+HM-T1,Heavy Metal,Tatanka,,no,yes,no,,Wrestling
+HM-TM1,Heavy Metal,Terrance McKinney,Lightweight,no,yes,no,,MMA
+HM-CMG,Heavy Metal,Conor McGregor,Lightweight,no,yes,no,,MMA
+HM-MBJ,Heavy Metal,Michael B. Jordan,,no,yes,no,,Multi-Sport
+HCT-AS1,Here Comes The Thunder,Aryna Sabalenka,Belarus,no,yes,no,,Tennis
+HCT-CA1,Here Comes The Thunder,Carlos Alcaraz,Spain,no,yes,no,,Tennis
+HCT-CB1,Here Comes The Thunder,Carson Beck,,yes,yes,no,,Football
+HCT-CN1,Here Comes The Thunder,Chuck Norris,,no,yes,no,,Multi-Sport
+HCT-DB1,Here Comes The Thunder,Dick Butkus,Chicago Bears,no,yes,no,,Football
+HCT-DC1,Here Comes The Thunder,Dylan Crews,Washington Nationals,yes,yes,no,,Baseball
+HCT-DM1,Here Comes The Thunder,Dan Marino,Miami Dolphins,no,yes,no,,Football
+HCT-DR1,Here Comes The Thunder,Dennis Rodman,Chicago Bulls,no,yes,no,,Basketball
+HCT-DT1,Here Comes The Thunder,Demetrious Johnson,Flyweight,no,yes,no,,MMA
+HCT-ES1,Here Comes The Thunder,Emmitt Smith,Dallas Cowboys,no,yes,no,,Football
+HCT-FM1,Here Comes The Thunder,Floyd Mayweather Jr.,Welterweight,no,yes,no,,Boxing
+HCT-FT1,Here Comes The Thunder,Frank Thomas,Chicago White Sox,no,yes,no,,Baseball
+HCT-GA1,Here Comes The Thunder,Giannis Antetokounmpo,Milwaukee Bucks,no,yes,no,,Basketball
+HCT-HH1,Here Comes The Thunder,Hulk Hogan,,no,yes,no,,Wrestling
+HCT-JE1,Here Comes The Thunder,Julius Erving,Philadelphia 76ers,no,yes,no,,Basketball
+HCT-LM1,Here Comes The Thunder,Lionel Messi,Inter Miami CF,no,yes,no,,Soccer
+HCT-MJ1,Here Comes The Thunder,Magic Johnson,Los Angeles Lakers,no,yes,no,,Basketball
+HCT-MS1,Here Comes The Thunder,Mike Schmidt,Philadelphia Phillies,no,yes,no,,Baseball
+HCT-MT1,Here Comes The Thunder,Mike Tyson,Heavyweight,no,yes,no,,Boxing
+HCT-QJ1,Here Comes The Thunder,"Quinton ""Rampage"" Jackson",Light Heavyweight,no,yes,no,,MMA
+HCT-RC1,Here Comes The Thunder,Randy Couture,Heavyweight,no,yes,no,,MMA
+HCT-RM1,Here Comes The Thunder,Randy Moss,Minnesota Vikings,no,yes,no,,Football
+HCT-SC1,Here Comes The Thunder,Stephen Curry,Golden State Warriors,no,yes,no,,Basketball
+HCT-SO1,Here Comes The Thunder,Shaquille O'Neal,Los Angeles Lakers,no,yes,no,,Basketball
+HCT-SR1,Here Comes The Thunder,Shavkat Rakhmonov,Welterweight,no,yes,no,,MMA
+HCT-VG1,Here Comes The Thunder,Vladimir Guerrero,Montreal Expos,no,yes,no,,Baseball
+HCT-WS1,Here Comes The Thunder,Warren Sapp,Tampa Bay Buccaneers,no,yes,no,,Football
+HCT-CMG,Here Comes The Thunder,Conor McGregor,Lightweight,no,yes,no,,MMA
+F-AG1,Fame,Andrew Garfield,,no,yes,no,,Multi-Sport
+F-AH1,Fame,Anthony Hopkins,,no,yes,no,,Multi-Sport
+F-AP1,Fame,Al Pacino,,no,yes,no,,Multi-Sport
+F-AS1,Fame,Amanda Seyfried,,no,yes,no,,Multi-Sport
+F-BC1,Fame,Benedict Cumberbatch,,no,yes,no,,Multi-Sport
+F-BD1,Fame,Bo Derek,,no,yes,no,,Multi-Sport
+F-BL1,Fame,Brie Larson,,no,yes,no,,Multi-Sport
+F-CA1,Fame,Christina Applegate,,no,yes,no,,Multi-Sport
+F-CE1,Fame,Chris Evans,,no,yes,no,,Multi-Sport
+F-CH1,Fame,Chris Hemsworth,,no,yes,no,,Multi-Sport
+F-CM1,Fame,Cillian Murphy,,no,yes,no,,Multi-Sport
+F-CP1,Fame,Chris Pratt,,no,yes,no,,Multi-Sport
+F-DB1,Fame,Drew Barrymore,,no,yes,no,,Multi-Sport
+F-DD1,Fame,David Dastmalchian,,no,yes,no,,Multi-Sport
+F-DL1,Fame,Dolph Lundgren,,no,yes,no,,Multi-Sport
+F-DM1,Fame,Dermont Mulroney,,no,yes,no,,Multi-Sport
+F-DR1,Fame,Denise Richards,,no,yes,no,,Multi-Sport
+F-EC1,Fame,Emilia Clarke,,no,yes,no,,Multi-Sport
+F-EH1,Fame,Engerlbert Humperdinck,,no,yes,no,,Multi-Sport
+F-EP1,Fame,Elizabeth Olsen,,no,yes,no,,Multi-Sport
+F-ES1,Fame,Eric Stoltz,,no,yes,no,,Multi-Sport
+F-EW1,Fame,Elijah Wood,,no,yes,no,,Multi-Sport
+F-FJ1,Fame,Famke Janssen,,no,yes,no,,Multi-Sport
+F-GB1,Fame,Gisele Bündchen,,no,yes,no,,Multi-Sport
+F-GD1,Fame,Geena Davis,,no,yes,no,,Multi-Sport
+F-HA1,Fame,Hayley Atwell,,no,yes,no,,Multi-Sport
+F-HF1,Fame,Hailee Steinfeld,,no,yes,no,,Multi-Sport
+F-HW1,Fame,Henry Winkler,,no,yes,no,,Multi-Sport
+F-JK1,Fame,Jamie Kennedy,,no,yes,no,,Multi-Sport
+F-JL1,Fame,Juliette Lewis,,no,yes,no,,Multi-Sport
+F-JM1,Fame,Jenny McCarthy,,no,yes,no,,Multi-Sport
+F-JP1,Fame,Jeremy Piven,,no,yes,no,,Multi-Sport
+F-KR1,Fame,Kelly Reilly,,no,yes,no,,Multi-Sport
+F-KS1,Fame,Katey Sagal,,no,yes,no,,Multi-Sport
+F-LF1,Fame,Laurence Fishburne,,no,yes,no,,Multi-Sport
+F-MD1,Fame,Michael Douglas,,no,yes,no,,Multi-Sport
+F-MR1,Fame,Margot Robbie,,no,yes,no,,Multi-Sport
+F-MW1,Fame,Mark Wahlberg,,no,yes,no,,Multi-Sport
+F-PK1,Fame,Pom Klementieff,,no,yes,no,,Multi-Sport
+F-PS1,Fame,Patrick Stewart,,no,yes,no,,Multi-Sport
+F-RA1,Fame,Rosanna Arquette,,no,yes,no,,Multi-Sport
+F-RB1,Fame,Rachel Bilson,,no,yes,no,,Multi-Sport
+F-RD1,Fame,Rosario Dawson,,no,yes,no,,Multi-Sport
+F-RP1,Fame,Ron Perlman,,no,yes,no,,Multi-Sport
+F-SA1,Fame,Sean Astin,,no,yes,no,,Multi-Sport
+F-SB1,Fame,Selma Blair,,no,yes,no,,Multi-Sport
+F-SS1,Fame,Susan Sarandon,,no,yes,no,,Multi-Sport
+F-SU1,Fame,Skeet Ulrich,,no,yes,no,,Multi-Sport
+F-SY1,Fame,Sean Young,,no,yes,no,,Multi-Sport
+F-TB1,Fame,Tom Berenger,,no,yes,no,,Multi-Sport
+F-TH1,Fame,Teri Hatcher,,no,yes,no,,Multi-Sport
+F-UT1,Fame,Uma Thurman,,no,yes,no,,Multi-Sport
+F-VF1,Fame,Vera Farmiga,,no,yes,no,,Multi-Sport
+F-WS1,Fame,William Shatner,,no,yes,no,,Multi-Sport
+F-ZS1,Fame,Zoe Saldaña,,no,yes,no,,Multi-Sport
+F-AG2,Fame,Annabeth Gish,,no,yes,no,,Multi-Sport
+F-CM2,Fame,Cathy Moriarty,,no,yes,no,,Multi-Sport
+F-GD2,Fame,Griffin Dunne,,no,yes,no,,Multi-Sport
+F-JP2,Fame,Jaime Pressly,,no,yes,no,,Multi-Sport
+F-KS2,Fame,Kristy Swanson,,no,yes,no,,Multi-Sport
+F-MR2,Fame,Molly Ringwald,,no,yes,no,,Multi-Sport
+F-SS2,Fame,Sylvester Stallone,,no,yes,no,,Multi-Sport
+F-TH2,Fame,Tom Hiddleston,,no,yes,no,,Multi-Sport
+F-AG3,Fame,Adrian Grenier,,no,yes,no,,Multi-Sport
+F-MR3,Fame,Margot Robbie,,no,yes,no,,Multi-Sport
+F-BDH,Fame,Bryce Dallas Howard,,no,yes,no,,Multi-Sport
+F-CGJ,Fame,Cuba Gooding Jr.,,no,yes,no,,Multi-Sport
+F-DMD,Fame,Dylan McDermott,,no,yes,no,,Multi-Sport
+F-EMG,Fame,Ewan McGregor,,no,yes,no,,Multi-Sport
+F-HBC,Fame,Helena Bonham Carter,,no,yes,no,,Multi-Sport
+F-MBJ,Fame,Michael B. Jordan,,no,yes,no,,Multi-Sport
+F-SLJ,Fame,Samuel L. Jackson,,no,yes,no,,Multi-Sport
+EA-AI1,Electrum Avenue,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+EA-BK1,Electrum Avenue,Bernard King,New York Knicks,no,yes,no,,Basketball
+EA-BS1,Electrum Avenue,Barry Sanders,Detroit Lions,no,yes,no,,Football
+EA-CA1,Electrum Avenue,Carlos Alcaraz,Spain,no,yes,no,,Tennis
+EA-DM1,Electrum Avenue,Dan Marino,Miami Dolphins,no,yes,no,,Football
+EA-DW1,Electrum Avenue,Dave Winfield,San Diego Padres,no,yes,no,,Baseball
+EA-E1,Electrum Avenue,Endrick,Real Madrid,yes,yes,no,,Soccer
+EA-EH1,Electrum Avenue,Ethan Holliday,,yes,yes,no,,Baseball
+EA-ES1,Electrum Avenue,Emmitt Smith,Dallas Cowboys,no,yes,no,,Football
+EA-GA1,Electrum Avenue,Giannis Antetokounmpo,Milwaukee Bucks,no,yes,no,,Basketball
+EA-HH1,Electrum Avenue,Hulk Hogan,,no,yes,no,,Wrestling
+EA-JA1,Electrum Avenue,Julián Álvarez,Atletico Madrid,no,yes,no,,Soccer
+EA-JB1,Electrum Avenue,Johnny Bench,Cincinnati Reds,no,yes,no,,Baseball
+EA-JD1,Electrum Avenue,Jayden Daniels,Washington Commanders,yes,yes,no,,Football
+EA-JE1,Electrum Avenue,Julius Erving,Philadelphia 76ers,no,yes,no,,Basketball
+EA-JM1,Electrum Avenue,Ja Morant,Memphis Grizzlies,no,yes,no,,Basketball
+EA-LB1,Electrum Avenue,Larry Bird,Boston Celtics,no,yes,no,,Basketball
+EA-LM1,Electrum Avenue,Lionel Messi,Inter Miami CF,no,yes,no,,Soccer
+EA-MJ1,Electrum Avenue,Magic Johnson,Los Angeles Lakers,no,yes,no,,Basketball
+EA-MT1,Electrum Avenue,Mike Tyson,Heavyweight,no,yes,no,,Boxing
+EA-OD1,Electrum Avenue,Olivia Dunne,,no,yes,no,,Gymnastics
+EA-PM1,Electrum Avenue,Peyton Manning,Indianapolis Colts,no,yes,no,,Football
+EA-RF1,Electrum Avenue,Ric Flair,,no,yes,no,,Wrestling
+EA-RH1,Electrum Avenue,Rickey Henderson,Oakland Athletics,no,yes,no,,Baseball
+EA-RM1,Electrum Avenue,Randy Moss,Minnesota Vikings,no,yes,no,,Football
+EA-RN1,Electrum Avenue,Rafael Nadal,Spain,no,yes,no,,Tennis
+EA-SC1,Electrum Avenue,Stephen Curry,Golden State Warriors,no,yes,no,,Basketball
+EA-SO1,Electrum Avenue,Shaquille O'Neal,Los Angeles Lakers,no,yes,no,,Basketball
+EA-SR1,Electrum Avenue,Shavkat Rakhmonov,Welterweight,no,yes,no,,MMA
+I-1,Intermetallic,Uma Thurman; Anthony Michael Hall,,no,yes,no,,Multi-Sport
+I-2,Intermetallic,Josh Allen; Brock Purdy,,no,yes,no,,Football
+I-3,Intermetallic,Carson Beck; Cameron Ward,,yes,yes,no,,Football
+I-4,Intermetallic,Champ Bailey; Steve Atwater,,no,yes,no,,Football
+I-5,Intermetallic,Chris Evans; Chris Hemsworth,,no,yes,no,,Multi-Sport
+I-6,Intermetallic,Conor McGregor; Chuck Norris,,no,yes,no,,Multi-Sport
+I-7,Intermetallic,Dave Winfield; Dave Parker,,no,yes,no,,Baseball
+I-8,Intermetallic,Dillon Gabriel; Jaxson Dart,,yes,yes,no,,Football
+I-9,Intermetallic,Dominique Wilkins; Shawn Kemp,,no,yes,no,,Basketball
+I-10,Intermetallic,Sid Fernandez; Dwight Gooden,,no,yes,no,,Baseball
+I-11,Intermetallic,Rubén Sierra; Ivan Rodriguez,,no,yes,no,,Baseball
+I-12,Intermetallic,Ja Morant; Anfernee Hardaway,,no,yes,no,,Basketball
+I-13,Intermetallic,Dillon Gabriel; Jackson Arnold,,yes,yes,no,,Football
+I-14,Intermetallic,Jason Williams; Tyler Herro,,no,yes,no,,Basketball
+I-15,Intermetallic,Jerry West; Gail Goodrich,,no,yes,no,,Basketball
+I-16,Intermetallic,Jim Kelly; Thurman Thomas,,no,yes,no,,Football
+I-17,Intermetallic,Lionel Messi; Pelé,,no,yes,no,,Soccer
+I-18,Intermetallic,Ronnie Coleman; Lou Ferrigno,,no,yes,no,,Bodybuilding
+I-19,Intermetallic,Magic Johnson; Jamaal Wilkes,,no,yes,no,,Basketball
+I-20,Intermetallic,Nick Saban; Jalen Milroe,,yes,yes,no,,Football
+I-21,Intermetallic,Jalen Milroe; Nico Iamaleava,,yes,yes,no,,Football
+I-22,Intermetallic,Robin Yount; Paul Molitor,,no,yes,no,,Baseball
+I-23,Intermetallic,Stephen Curry; Anthony Edwards,,no,yes,no,,Basketball
+I-24,Intermetallic,Tyreek Hill; Odell Beckham Jr.,,no,yes,no,,Football
+P-1,PENtad,Aryna Sabalenka; Jade Cargill; Naomi Osaka; Brandi Chastain; Jeanette Lee,,no,yes,no,,Multi-Sport
+P-2,PENtad,Hulk Hogan; Ric Flair; Dory Funk Jr.; Greg Valentine; Brutus Beefcake,,no,yes,no,,Wrestling
+P-3,PENtad,Magic Johnson; Larry Bird; Dominique Wilkins; Julius Erving; Isiah Thomas,,no,yes,no,,Basketball
+P-4,PENtad,Conor McGregor; Shavkat Rakhmonov; Randy Couture; Sean O'Malley; Colby Covington,,no,yes,no,,MMA
+P-5,PENtad,Stephen Curry; Lionel Messi; Conor McGregor; Rafael Nadal; Michael Phelps,,no,yes,no,,Multi-Sport
+P-6,PENtad,Frank Thomas; David Ortiz; Fred McGriff; Miguel Cabrera; Mark McGwire,,no,yes,no,,Baseball
+P-7,PENtad,Dan Marino; Joe Montana; Roger Staubach; Terry Bradshaw; Fran Tarkenton,,no,yes,no,,Football
+PT-1,Power Trio,Giannis Antetokounmpo; Carlos Alcaraz; Brock Purdy,,no,yes,no,,Multi-Sport
+PT-2,Power Trio,Magic Johnson; Larry Bird; Dominique Wilkins,,no,yes,no,,Basketball
+PT-3,Power Trio,Jose Canseco; Darryl Strawberry; Cecil Fielder,,no,yes,no,,Baseball
+PT-4,Power Trio,Magic Johnson; Allen Iverson; Isiah Thomas,,no,yes,no,,Basketball
+PT-5,Power Trio,Peyton Manning; Archie Manning; Eli Manning,,no,yes,no,,Football
+PT-6,Power Trio,Dan Marino; Joe Montana; Jim Kelly,,no,yes,no,,Football
+PT-7,Power Trio,Conor McGregor; Chuck Norris; Floyd Mayweather Jr.,,no,yes,no,,Multi-Sport
+PT-8,Power Trio,Lionel Messi; Zlatan Ibrahimovic; Kaka,,no,yes,no,,Soccer
+PT-9,Power Trio,Stephen Curry; Lionel Messi; Josh Allen,,no,yes,no,,Multi-Sport
+PT-10,Power Trio,Sammy Sosa; Gary Sheffield; Kevin Mitchell,,no,yes,no,,Baseball
+PT-11,Power Trio,Stephen Curry; Conor McGregor; Rafael Nadal,,no,yes,no,,Multi-Sport
+PT-12,Power Trio,Shaquille O'Neal; Hakeem Olajuwon; Alonzo Mourning,,no,yes,no,,Basketball
+PT-13,Power Trio,Shavkat Rakhmonov; Sean O'Malley; Colby Covington,,no,yes,no,,MMA
+PT-14,Power Trio,Carson Beck; Shedeur Sanders; Dillon Gabriel,,yes,yes,no,,Football
+PT-15,Power Trio,Emmitt Smith; Barry Sanders; Terrell Davis,,no,yes,no,,Football
+PT-16,Power Trio,Warren Sapp; Bruce Smith; Aaron Donald,,no,yes,no,,Football
+PT-17,Power Trio,Frank Thomas; David Ortiz; Miguel Cabrera,,no,yes,no,,Baseball
+PT-18,Power Trio,Mike Tyson; Riddick Bowe; Ray Mercer,,no,yes,no,,Boxing
+PT-19,Power Trio,Dave Winfield; Devon White; Jack Morris,,no,yes,no,,Baseball
+RWB-1,Red White and Blue,Al Pacino; Jimmy Johnson,,no,yes,no,,Multi-Sport
+RWB-2,Red White and Blue,Rickey Henderson; Bo Jackson,,no,yes,no,,Multi-Sport
+RWB-3,Red White and Blue,Josh Allen; Brock Purdy,,no,yes,no,,Football
+RWB-4,Red White and Blue,Greg Valentine; Brutus Beefcake,,no,yes,no,,Wrestling
+RWB-5,Red White and Blue,Chris Evans; Brie Larson,,no,yes,no,,Multi-Sport
+RWB-6,Red White and Blue,Conor McGregor; Shavkat Rakhmonov,,no,yes,no,,MMA
+RWB-7,Red White and Blue,Dan Marino; Sean Young,,no,yes,no,,Multi-Sport
+RWB-8,Red White and Blue,Erin Blanchfield; Miesha Tate,,no,yes,no,,MMA
+RWB-9,Red White and Blue,Frank Thomas; Fred McGriff,,no,yes,no,,Baseball
+RWB-10,Red White and Blue,Mike Schmidt; George Brett,,no,yes,no,,Baseball
+RWB-11,Red White and Blue,Hulk Hogan; Dory Funk Jr.,,no,yes,no,,Wrestling
+RWB-12,Red White and Blue,Michael Phelps; Ryan Lochte,,no,yes,no,,Swimming
+RWB-13,Red White and Blue,"Quinton ""Rampage"" Jackson; Kurt Angle",,no,yes,no,,Multi-Sport
+RWB-14,Red White and Blue,Robin Yount; Paul Molitor,,no,yes,no,,Baseball
+RWB-15,Red White and Blue,Stephen Curry; Lionel Messi,,no,yes,no,,Multi-Sport
+RWB-16,Red White and Blue,Stephen Curry; Rickey Henderson,,no,yes,no,,Multi-Sport
+RWB-17,Red White and Blue,Stephen Curry; Tim Hardaway,,no,yes,no,,Basketball
+RWB-18,Red White and Blue,Hulk Hogan; Sylvester Stallone,,no,yes,no,,Multi-Sport
+RWB-19,Red White and Blue,Terry Bradshaw; Fran Tarkenton,,no,yes,no,,Football
+RWB-20,Red White and Blue,Toni Breidinger; Hailie Deegan,,no,yes,no,,Racing
+SG-1,Silver and Gold,Allen Iverson; Baron Davis,,no,yes,no,,Basketball
+SG-2,Silver and Gold,Bo Jackson; Marcus Allen,,no,yes,no,,Football
+SG-3,Silver and Gold,Brandi Chastain; Hope Solo,,no,yes,no,,Soccer
+SG-4,Silver and Gold,Chuck Norris,,no,yes,no,Source checklist showed 'Chuck Norris' listed twice for this card number; treated as a single-subject card.,Multi-Sport
+SG-5,Silver and Gold,Conor McGregor; Chuck Norris,,no,yes,no,,Multi-Sport
+SG-6,Silver and Gold,Dan Marino; Joe Montana,,no,yes,no,,Football
+SG-7,Silver and Gold,Dave Winfield; Reggie Jackson,,no,yes,no,,Baseball
+SG-8,Silver and Gold,Ethan Salas; Dylan Crews,,yes,yes,no,,Baseball
+SG-9,Silver and Gold,Endrick; Evan Ferguson,,yes,yes,no,,Soccer
+SG-10,Silver and Gold,Ferguson Jenkins; Greg Maddux,,no,yes,no,,Baseball
+SG-11,Silver and Gold,Fred Biletnikoff; Dave Casper,,no,yes,no,,Football
+SG-12,Silver and Gold,Jaime Pressly; Jason Lee,,no,yes,no,,Multi-Sport
+SG-13,Silver and Gold,Jay Novacek; Jason Witten,,no,yes,no,,Football
+SG-14,Silver and Gold,Stephen Curry; Lionel Messi,,no,yes,no,,Multi-Sport
+SG-15,Silver and Gold,Magic Johnson; Larry Bird,,no,yes,no,,Basketball
+SG-16,Silver and Gold,Roger Staubach; Fran Tarkenton,,no,yes,no,,Football
+SG-17,Silver and Gold,Roger Staubach; Troy Aikman,,no,yes,no,,Football
+SG-18,Silver and Gold,Ron Perlman; Selma Blair,,no,yes,no,,Multi-Sport
+SG-19,Silver and Gold,Neymar Jr.; Ronaldo Nazário,,no,yes,no,,Soccer
+SG-20,Silver and Gold,Carson Beck; Shedeur Sanders,,yes,yes,no,,Football
+SG-21,Silver and Gold,Emmitt Smith; Jay Novacek,,no,yes,no,,Football
+SG-22,Silver and Gold,Stephen Curry; Giannis Antetokounmpo,,no,yes,no,,Basketball
+TB4-1,The Big 4,Emmitt Smith; Jay Novacek; Troy Aikman; Jimmy Johnson,,no,yes,no,,Football
+TB4-2,The Big 4,Dan Marino; Joe Montana; Roger Staubach; Terry Bradshaw,,no,yes,no,,Football
+TB4-3,The Big 4,Mike Schmidt; George Brett; Johnny Bench; Reggie Jackson,,no,yes,no,,Baseball
+TB4-4,The Big 4,Cuba Gooding Jr.; Tim Brown; Isaac Bruce; Chad Johnson,,no,yes,no,,Multi-Sport
+TB4-5,The Big 4,Al Pacino; Anthony Hopkins; Joe Pesci; Gene Hackman,,no,yes,no,,Multi-Sport
+TB4-6,The Big 4,Allen Iverson; Baron Davis; Kenny Anderson; Steve Francis,,no,yes,no,,Basketball
+TB4-7,The Big 4,Stephen Curry; Magic Johnson; Giannis Antetokounmpo; Larry Bird,,no,yes,no,,Basketball
+TB4-8,The Big 4,Dan Marino; Joe Montana; Troy Aikman; Brett Favre,,no,yes,no,,Football
+TB4-9,The Big 4,Stephen Curry; Lionel Messi; Conor McGregor; Rafael Nadal,,no,yes,no,,Multi-Sport
+TB4-10,The Big 4,Lionel Messi; Declan Rice; Vinícius Júnior; Bukayo Saka,,no,yes,no,,Soccer
+TB4-11,The Big 4,David Ortiz; Fred McGriff; Miguel Cabrera; Harold Baines,,no,yes,no,,Baseball
+TB4-12,The Big 4,Nolan Ryan; Ferguson Jenkins; Bert Blyleven; Jim Palmer,,no,yes,no,,Baseball
+TB4-13,The Big 4,Aryna Sabalenka; Leylah Fernandez; Naomi Osaka; Sofia Kenin,,no,yes,no,,Tennis
+TB4-14,The Big 4,Lenny Dykstra; Darryl Strawberry; Ray Knight; Howard Johnson,,no,yes,no,,Baseball
+TB4-15,The Big 4,Robin Yount; Paul Molitor; Rollie Fingers; Ted Simmons,,no,yes,no,,Baseball
+SC-AI1,Strange Colors,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+SC-BF1,Strange Colors,Brett Favre,Green Bay Packers,no,yes,no,,Football
+SC-DM1,Strange Colors,Dale Murphy,Atlanta Braves,no,yes,no,,Baseball
+SC-ES1,Strange Colors,Emmitt Smith,Dallas Cowboys,no,yes,no,,Football
+SC-FT1,Strange Colors,Frank Thomas,Chicago White Sox,no,yes,no,,Baseball
+SC-HO1,Strange Colors,Hakeem Olajuwon,Houston Rockets,no,yes,no,,Basketball
+SC-JC1,Strange Colors,Jose Canseco,Oakland Athletics,no,yes,no,,Baseball
+SC-JS1,Strange Colors,John Smoltz,Atlanta Braves,no,yes,no,,Baseball
+SC-MA1,Strange Colors,Marcus Allen,Los Angeles Raiders,no,yes,no,,Football
+SC-MP1,Strange Colors,Mike Piazza,New York Mets,no,yes,no,,Baseball
+SC-PM1,Strange Colors,Pedro Martinez,Boston Red Sox,no,yes,no,,Baseball
+SC-PR1,Strange Colors,Pete Rose,Cincinnati Reds,no,yes,no,,Baseball
+SC-RM1,Strange Colors,Randy Moss,Minnesota Vikings,no,yes,no,,Football
+SC-SO1,Strange Colors,Shaquille O'Neal,Los Angeles Lakers,no,yes,no,,Basketball
+SC-TB1,Strange Colors,Tim Brown,Oakland Raiders,no,yes,no,,Football
+SC-TH1,Strange Colors,Trevor Hoffman,San Diego Padres,no,yes,no,,Baseball
+SC-VG1,Strange Colors,Vladimir Guerrero,Montreal Expos,no,yes,no,,Baseball
+SC-WB1,Strange Colors,Wade Boggs,Boston Red Sox,no,yes,no,,Baseball
+SC-WF1,Strange Colors,Walt Frazier,New York Knicks,no,yes,no,,Basketball
+SC-WM1,Strange Colors,Warren Moon,Houston Oilers,no,yes,no,,Football
+SC-AI2,Strange Colors,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+SC-BF2,Strange Colors,Brett Favre,Green Bay Packers,no,yes,no,,Football
+SC-DM2,Strange Colors,Donovan McNabb,Philadelphia Eagles,no,yes,no,,Football
+SC-RM2,Strange Colors,Randy Moss,Minnesota Vikings,no,yes,no,,Football
+SC-SO2,Strange Colors,Shaquille O'Neal,Los Angeles Lakers,no,yes,no,,Basketball
+SC-DM3,Strange Colors,Dale Murphy,Atlanta Braves,no,yes,no,,Baseball

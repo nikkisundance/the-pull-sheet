@@ -1,0 +1,883 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Autographs,Michael Jordan,Chicago Bulls,no,yes,no,,Basketball
+2,Autographs,Ty Ty Washington,Houston Rockets,yes,yes,no,,Basketball
+3,Autographs,Riley Greene,Detroit Tigers,yes,yes,no,,Baseball
+4,Autographs,Michael Foster,Philadelphia 76ers,yes,yes,no,,Basketball
+6,Autographs,Oswald Peraza,New York Yankees,yes,yes,no,,Baseball
+7,Autographs,C.J. Stroud,Houston Texans,yes,yes,no,,Football
+8,Autographs,Kijani Wright,,no,yes,no,Prospect,Basketball
+10,Autographs,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+11,Autographs,Micky Ward,Light Welterweight,no,yes,no,,Boxing
+12,Autographs,Caleb Houstan,Orlando Magic,yes,yes,no,,Basketball
+13,Autographs,Master Teague,,yes,yes,no,Prospect,Football
+15,Autographs,Kenny Pickett,Pittsburgh Steelers,yes,yes,no,,Football
+16,Autographs,Bryan Acuna,,yes,yes,no,Prospect,Baseball
+17,Autographs,Maximo Acosta,,yes,yes,no,Prospect,Baseball
+18,Autographs,Vergil Ortiz Jr.,Welterweight,no,yes,no,,Boxing
+19,Autographs,Malik Willis,Tennessee Titans,yes,yes,no,,Football
+20,Autographs,Wayne Gretzky,Edmonton Oilers,no,yes,no,,Hockey
+22,Autographs,Nikola Jovic,Miami Heat,yes,yes,no,,Basketball
+23,Autographs,Caleb Williams,,yes,yes,no,Prospect,Football
+24,Autographs,Steven Bergwijn,AFC Ajax,no,yes,no,,Soccer
+25,Autographs,Ken Griffey Jr.,Seattle Mariners,no,yes,no,,Baseball
+26,Autographs,Alysa Liu,,no,yes,no,,Figure Skating
+27,Autographs,D.J. Uiagalelei,,yes,yes,no,Prospect,Football
+28,Autographs,Sam Mayer,JR Motorsports,no,yes,no,,Racing
+29,Autographs,Jojo Roper,,no,yes,no,,Surfing
+30,Autographs,Maria Sharapova,Russia,no,yes,no,,Tennis
+31,Autographs,Jahan Dotson,Washington Commanders,yes,yes,no,,Football
+32,Autographs,Desmond Ridder,Atlanta Falcons,yes,yes,no,,Football
+33,Autographs,Troy Merritt,United States,no,yes,no,,Golf
+34,Autographs,Marjon Beauchamp,Milwaukee Bucks,yes,yes,no,,Basketball
+35,Autographs,Amen Thompson,Houston Rockets,yes,yes,no,,Basketball
+36,Autographs,Danny Way,,no,yes,no,,Skateboarding
+38,Autographs,John Pak,United States,no,yes,no,,Golf
+39,Autographs,Henry Davis,Pittsburgh Pirates,yes,yes,no,,Baseball
+40,Autographs,Bryce Young,Carolina Panthers,yes,yes,no,,Football
+41,Autographs,Matt Corral,Carolina Panthers,yes,yes,no,,Football
+42,Autographs,Brandon Mayea,New York Yankees,yes,yes,no,,Baseball
+43,Autographs,Antonio Carlos Jr.,Light Heavyweight,no,yes,no,,MMA
+44,Autographs,Anthony Pettis,Lightweight,no,yes,no,,MMA
+45,Autographs,Diogo Jota,Liverpool FC,no,yes,no,,Soccer
+46,Autographs,Chandler Smith,Kyle Busch Motorsports,no,yes,no,,Racing
+47,Autographs,Scoot Henderson,Portland Trail Blazers,yes,yes,no,,Basketball
+48,Autographs,Jeremy Sochan,San Antonio Spurs,yes,yes,no,,Basketball
+49,Autographs,Sam Howell,Seattle Seahawks,yes,yes,no,,Football
+50,Autographs,Tiger Woods,United States,no,yes,no,,Golf
+51,Autographs,Alex Alcala,LA Galaxy,no,yes,no,,Soccer
+52,Autographs,Yiddi Cappe,Miami Marlins,yes,yes,no,,Baseball
+53,Autographs,Aspen Ladd,Featherweight,no,yes,no,,MMA
+54,Autographs,Ray Cooper III,Welterweight,no,yes,no,,MMA
+55,Autographs,Kayla Harrison,Lightweight,no,yes,no,,MMA
+56,Autographs,Kedon Slovis,,yes,yes,no,Prospect,Football
+57,Autographs,Raush Manfio,Lightweight,no,yes,no,,MMA
+58,Autographs,Kenneth Walker III,Seattle Seahawks,yes,yes,no,,Football
+59,Autographs,Kennedy Chandler,Memphis Grizzlies,yes,yes,no,,Basketball
+60,Autographs,Marcelo Mayer,Boston Red Sox,yes,yes,no,,Baseball
+61,Autographs,Treylon Burks,Tennessee Titans,yes,yes,no,,Football
+62,Autographs,Ausar Thompson,Detroit Pistons,yes,yes,no,,Basketball
+63,Autographs,Felnin Celesten,Seattle Mariners,yes,yes,no,,Baseball
+64,Autographs,Ricardo Pepi,FC Groningen,no,yes,no,,Soccer
+65,Autographs,Druw Jones,Arizona Diamondbacks,yes,yes,no,,Baseball
+66,Autographs,Bruno Cappelozza,Heavyweight,no,yes,no,,MMA
+67,Autographs,Robert Shwartzman,Ferrari,no,yes,no,,Racing
+68,Autographs,Bryce McGowens,Charlotte Hornets,yes,yes,no,,Basketball
+69,Autographs,Darius Garland,Cleveland Cavaliers,no,yes,no,,Basketball
+70,Autographs,Shaedon Sharpe,Portland Trail Blazers,yes,yes,no,,Basketball
+71,Autographs,Brady House,Washington Nationals,yes,yes,no,,Baseball
+72,Autographs,Walker Kessler,Utah Jazz,yes,yes,no,,Basketball
+73,Autographs,Breece Hall,New York Jets,yes,yes,no,,Football
+75,Autographs,Jabari Smith,Houston Rockets,yes,yes,no,,Basketball
+76,Autographs,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball
+77,Autographs,Catarina Macario,Chelsea FC,no,yes,no,,Soccer
+78,Autographs,Isaiah Spiller,Los Angeles Chargers,yes,yes,no,,Football
+79,Autographs,Taulia Tagovailoa,,yes,yes,no,Prospect,Football
+80,Autographs,Anzhelika Terliuga,,no,yes,no,,Karate
+82,Autographs,Armando Cruz,,yes,yes,no,Prospect,Baseball
+83,Autographs,Jamaree Bouyea,Miami Heat,yes,yes,no,,Basketball
+84,Autographs,Will Zalatoris,United States,no,yes,no,,Golf
+85,Autographs,Roderick Arias,New York Yankees,yes,yes,no,,Baseball
+86,Autographs,Nolan Hickman,,no,yes,no,Prospect,Basketball
+87,Autographs,Maryna Bekh-Romanchuk,,no,yes,no,,Track and Field
+88,Autographs,Jahmani Swanson,Harlem Globetrotters,no,yes,no,,Basketball
+89,Autographs,Carson Strong,Philadelphia Eagles,yes,yes,no,,Football
+90,Autographs,Joao Felix,Atlético de Madrid,no,yes,no,,Soccer
+91,Autographs,Garrett Wilson,New York Jets,yes,yes,no,,Football
+92,Autographs,Jose Perdomo,Atlanta Braves,yes,yes,no,,Baseball
+93,Autographs,Mykhailo Romanchuk,,no,yes,no,,Swimming
+94,Autographs,Cristian Hernandez,Chicago Cubs,yes,yes,no,,Baseball
+95,Autographs,Olga Kharlan,,no,yes,no,,Fencing
+96,Autographs,Willy T. Ribbs,,no,yes,no,,Racing
+97,Autographs,Danny De Andrade,,yes,yes,no,Prospect,Baseball
+98,Autographs,Kendall Brown,Indiana Pacers,yes,yes,no,,Basketball
+99,Autographs,Jacob Gonzalez,Chicago White Sox,yes,yes,no,,Baseball
+100,Autographs,Jackson Holliday,Baltimore Orioles,yes,yes,no,,Baseball
+102,Metal Shredders Autographs,Jeremy Sochan,San Antonio Spurs,yes,yes,no,,Basketball
+103,Metal Shredders Autographs,Malik Willis,Tennessee Titans,yes,yes,no,,Football
+104,Metal Shredders Autographs,Riley Greene,Detroit Tigers,yes,yes,no,,Baseball
+105,Metal Shredders Autographs,Bryce Young,Carolina Panthers,yes,yes,no,,Football
+106,Metal Shredders Autographs,Breece Hall,New York Jets,yes,yes,no,,Football
+107,Metal Shredders Autographs,Nikola Jovic,Miami Heat,yes,yes,no,,Basketball
+108,Metal Shredders Autographs,D.J. Uiagalelei,,yes,yes,no,Prospect,Football
+109,Metal Shredders Autographs,Garrett Wilson,New York Jets,yes,yes,no,,Football
+111,Metal Shredders Autographs,Sam Howell,Seattle Seahawks,yes,yes,no,,Football
+113,Metal Shredders Autographs,Alex Alcala,LA Galaxy,no,yes,no,,Soccer
+114,Metal Shredders Autographs,Henry Davis,Pittsburgh Pirates,yes,yes,no,,Baseball
+115,Metal Shredders Autographs,Maria Sharapova,Russia,no,yes,no,,Tennis
+116,Metal Shredders Autographs,Desmond Ridder,Atlanta Falcons,yes,yes,no,,Football
+117,Metal Shredders Autographs,Roderick Arias,New York Yankees,yes,yes,no,,Baseball
+118,Metal Shredders Autographs,Michael Foster,Philadelphia 76ers,yes,yes,no,,Basketball
+119,Metal Shredders Autographs,Steven Bergwijn,AFC Ajax,no,yes,no,,Soccer
+120,Metal Shredders Autographs,Ken Griffey Jr.,Seattle Mariners,no,yes,no,,Baseball
+121,Metal Shredders Autographs,Joao Felix,Atlético de Madrid,no,yes,no,,Soccer
+122,Metal Shredders Autographs,Scoot Henderson,Portland Trail Blazers,yes,yes,no,,Basketball
+123,Metal Shredders Autographs,Will Zalatoris,United States,no,yes,no,,Golf
+124,Metal Shredders Autographs,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball
+125,Metal Shredders Autographs,Tiger Woods,United States,no,yes,no,,Golf
+126,Metal Shredders Autographs,Matt Corral,Carolina Panthers,yes,yes,no,,Football
+127,Metal Shredders Autographs,Ricardo Pepi,FC Groningen,no,yes,no,,Soccer
+128,Metal Shredders Autographs,Kenneth Walker III,Seattle Seahawks,yes,yes,no,,Football
+129,Metal Shredders Autographs,Diogo Jota,Liverpool FC,no,yes,no,,Soccer
+130,Metal Shredders Autographs,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+131,Metal Shredders Autographs,Isaiah Spiller,Los Angeles Chargers,yes,yes,no,,Football
+132,Metal Shredders Autographs,Armando Cruz,,yes,yes,no,Prospect,Baseball
+133,Metal Shredders Autographs,Catarina Macario,Chelsea FC,no,yes,no,,Soccer
+134,Metal Shredders Autographs,Marcelo Mayer,Boston Red Sox,yes,yes,no,,Baseball
+135,Metal Shredders Autographs,Kenny Pickett,Pittsburgh Steelers,yes,yes,no,,Football
+136,Metal Shredders Autographs,Cristian Hernandez,Chicago Cubs,yes,yes,no,,Baseball
+137,Metal Shredders Autographs,Adrian Griffin Jr.,Atlanta Hawks,yes,yes,no,,Basketball
+138,Metal Shredders Autographs,Bryce McGowens,Charlotte Hornets,yes,yes,no,,Basketball
+139,Metal Shredders Autographs,Jahan Dotson,Washington Commanders,yes,yes,no,,Football
+140,Metal Shredders Autographs,Bryan Acuna,,yes,yes,no,Prospect,Baseball
+141,Metal Shredders Autographs,Brady House,Washington Nationals,yes,yes,no,,Baseball
+142,Metal Shredders Autographs,Treylon Burks,Tennessee Titans,yes,yes,no,,Football
+143,Metal Shredders Autographs,Walker Kessler,Utah Jazz,yes,yes,no,,Basketball
+144,Metal Shredders Autographs,Jose Perdomo,Atlanta Braves,yes,yes,no,,Baseball
+145,Metal Shredders Autographs,Jabari Smith,Houston Rockets,yes,yes,no,,Basketball
+146,Metal Shredders Autographs,Kendall Brown,Indiana Pacers,yes,yes,no,,Basketball
+147,Metal Shredders Autographs,Shaedon Sharpe,Portland Trail Blazers,yes,yes,no,,Basketball
+148,Metal Shredders Autographs,Caleb Williams,,yes,yes,no,Prospect,Football
+149,Metal Shredders Autographs,Jackson Holliday,Baltimore Orioles,yes,yes,no,,Baseball
+150,Metal Shredders Autographs,Druw Jones,Arizona Diamondbacks,yes,yes,no,,Baseball
+1,Gold Autographs,Michael Jordan,Chicago Bulls,no,yes,no,,Basketball
+2,Gold Autographs,Ty Ty Washington,Houston Rockets,yes,yes,no,,Basketball
+3,Gold Autographs,Riley Greene,Detroit Tigers,yes,yes,no,,Baseball
+4,Gold Autographs,Michael Foster,Philadelphia 76ers,yes,yes,no,,Basketball
+6,Gold Autographs,Oswald Peraza,New York Yankees,yes,yes,no,,Baseball
+7,Gold Autographs,C.J. Stroud,Houston Texans,yes,yes,no,,Football
+8,Gold Autographs,Kijani Wright,,no,yes,no,Prospect,Basketball
+9,Gold Autographs,Adrian Griffin Jr.,Atlanta Hawks,yes,yes,no,,Basketball
+10,Gold Autographs,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+11,Gold Autographs,Micky Ward,Light Welterweight,no,yes,no,,Boxing
+12,Gold Autographs,Caleb Houstan,Orlando Magic,yes,yes,no,,Basketball
+13,Gold Autographs,Master Teague,,yes,yes,no,Prospect,Football
+14,Gold Autographs,Francisco Trincao,Sporting CP,no,yes,no,,Soccer
+15,Gold Autographs,Kenny Pickett,Pittsburgh Steelers,yes,yes,no,,Football
+16,Gold Autographs,Bryan Acuna,,yes,yes,no,Prospect,Baseball
+17,Gold Autographs,Maximo Acosta,,yes,yes,no,Prospect,Baseball
+18,Gold Autographs,Vergil Ortiz Jr.,Welterweight,no,yes,no,,Boxing
+19,Gold Autographs,Malik Willis,Tennessee Titans,yes,yes,no,,Football
+20,Gold Autographs,Wayne Gretzky,Edmonton Oilers,no,yes,no,,Hockey
+22,Gold Autographs,Nikola Jovic,Miami Heat,yes,yes,no,,Basketball
+23,Gold Autographs,Caleb Williams,,yes,yes,no,Prospect,Football
+24,Gold Autographs,Steven Bergwijn,AFC Ajax,no,yes,no,,Soccer
+25,Gold Autographs,Ken Griffey Jr.,Seattle Mariners,no,yes,no,,Baseball
+26,Gold Autographs,Alysa Liu,,no,yes,no,,Figure Skating
+27,Gold Autographs,D.J. Uiagalelei,,yes,yes,no,Prospect,Football
+28,Gold Autographs,Sam Mayer,JR Motorsports,no,yes,no,,Racing
+29,Gold Autographs,Jojo Roper,,no,yes,no,,Surfing
+30,Gold Autographs,Maria Sharapova,Russia,no,yes,no,,Tennis
+31,Gold Autographs,Jahan Dotson,Washington Commanders,yes,yes,no,,Football
+32,Gold Autographs,Desmond Ridder,Atlanta Falcons,yes,yes,no,,Football
+33,Gold Autographs,Troy Merritt,United States,no,yes,no,,Golf
+34,Gold Autographs,Marjon Beauchamp,Milwaukee Bucks,yes,yes,no,,Basketball
+35,Gold Autographs,Amen Thompson,Houston Rockets,yes,yes,no,,Basketball
+36,Gold Autographs,Danny Way,,no,yes,no,,Skateboarding
+38,Gold Autographs,John Pak,United States,no,yes,no,,Golf
+39,Gold Autographs,Henry Davis,Pittsburgh Pirates,yes,yes,no,,Baseball
+40,Gold Autographs,Bryce Young,Carolina Panthers,yes,yes,no,,Football
+41,Gold Autographs,Matt Corral,Carolina Panthers,yes,yes,no,,Football
+42,Gold Autographs,Brandon Mayea,New York Yankees,yes,yes,no,,Baseball
+43,Gold Autographs,Antonio Carlos Jr.,Light Heavyweight,no,yes,no,,MMA
+44,Gold Autographs,Anthony Pettis,Lightweight,no,yes,no,,MMA
+45,Gold Autographs,Diogo Jota,Liverpool FC,no,yes,no,,Soccer
+46,Gold Autographs,Chandler Smith,Kyle Busch Motorsports,no,yes,no,,Racing
+47,Gold Autographs,Scoot Henderson,Portland Trail Blazers,yes,yes,no,,Basketball
+48,Gold Autographs,Jeremy Sochan,San Antonio Spurs,yes,yes,no,,Basketball
+49,Gold Autographs,Sam Howell,Seattle Seahawks,yes,yes,no,,Football
+50,Gold Autographs,Tiger Woods,United States,no,yes,no,,Golf
+51,Gold Autographs,Alex Alcala,LA Galaxy,no,yes,no,,Soccer
+52,Gold Autographs,Yiddi Cappe,Miami Marlins,yes,yes,no,,Baseball
+53,Gold Autographs,Aspen Ladd,Featherweight,no,yes,no,,MMA
+54,Gold Autographs,Ray Cooper III,Welterweight,no,yes,no,,MMA
+55,Gold Autographs,Kayla Harrison,Lightweight,no,yes,no,,MMA
+56,Gold Autographs,Kedon Slovis,,yes,yes,no,Prospect,Football
+57,Gold Autographs,Raush Manfio,Lightweight,no,yes,no,,MMA
+58,Gold Autographs,Kenneth Walker III,Seattle Seahawks,yes,yes,no,,Football
+59,Gold Autographs,Kennedy Chandler,Memphis Grizzlies,yes,yes,no,,Basketball
+60,Gold Autographs,Marcelo Mayer,Boston Red Sox,yes,yes,no,,Baseball
+61,Gold Autographs,Treylon Burks,Tennessee Titans,yes,yes,no,,Football
+62,Gold Autographs,Ausar Thompson,Detroit Pistons,yes,yes,no,,Basketball
+63,Gold Autographs,Felnin Celesten,Seattle Mariners,yes,yes,no,,Baseball
+64,Gold Autographs,Ricardo Pepi,FC Groningen,no,yes,no,,Soccer
+65,Gold Autographs,Druw Jones,Arizona Diamondbacks,yes,yes,no,,Baseball
+66,Gold Autographs,Bruno Cappelozza,Heavyweight,no,yes,no,,MMA
+67,Gold Autographs,Robert Shwartzman,Ferrari,no,yes,no,,Racing
+68,Gold Autographs,Bryce McGowens,Charlotte Hornets,yes,yes,no,,Basketball
+69,Gold Autographs,Darius Garland,Cleveland Cavaliers,no,yes,no,,Basketball
+70,Gold Autographs,Shaedon Sharpe,Portland Trail Blazers,yes,yes,no,,Basketball
+71,Gold Autographs,Brady House,Washington Nationals,yes,yes,no,,Baseball
+72,Gold Autographs,Walker Kessler,Utah Jazz,yes,yes,no,,Basketball
+73,Gold Autographs,Breece Hall,New York Jets,yes,yes,no,,Football
+75,Gold Autographs,Jabari Smith,Houston Rockets,yes,yes,no,,Basketball
+76,Gold Autographs,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball
+77,Gold Autographs,Catarina Macario,Chelsea FC,no,yes,no,,Soccer
+78,Gold Autographs,Isaiah Spiller,Los Angeles Chargers,yes,yes,no,,Football
+79,Gold Autographs,Taulia Tagovailoa,,yes,yes,no,Prospect,Football
+80,Gold Autographs,Anzhelika Terliuga,,no,yes,no,,Karate
+82,Gold Autographs,Armando Cruz,,yes,yes,no,Prospect,Baseball
+83,Gold Autographs,Jamaree Bouyea,Miami Heat,yes,yes,no,,Basketball
+84,Gold Autographs,Will Zalatoris,United States,no,yes,no,,Golf
+85,Gold Autographs,Roderick Arias,New York Yankees,yes,yes,no,,Baseball
+86,Gold Autographs,Nolan Hickman,,no,yes,no,Prospect,Basketball
+87,Gold Autographs,Maryna Bekh-Romanchuk,,no,yes,no,,Track and Field
+88,Gold Autographs,Jahmani Swanson,Harlem Globetrotters,no,yes,no,,Basketball
+89,Gold Autographs,Carson Strong,Philadelphia Eagles,yes,yes,no,,Football
+90,Gold Autographs,Joao Felix,Atlético de Madrid,no,yes,no,,Soccer
+91,Gold Autographs,Garrett Wilson,New York Jets,yes,yes,no,,Football
+92,Gold Autographs,Jose Perdomo,Atlanta Braves,yes,yes,no,,Baseball
+93,Gold Autographs,Mykhailo Romanchuk,,no,yes,no,,Swimming
+94,Gold Autographs,Cristian Hernandez,Chicago Cubs,yes,yes,no,,Baseball
+95,Gold Autographs,Olga Kharlan,,no,yes,no,,Fencing
+96,Gold Autographs,Willy T. Ribbs,,no,yes,no,,Racing
+97,Gold Autographs,Danny De Andrade,,yes,yes,no,Prospect,Baseball
+98,Gold Autographs,Kendall Brown,Indiana Pacers,yes,yes,no,,Basketball
+99,Gold Autographs,Jacob Gonzalez,Chicago White Sox,yes,yes,no,,Baseball
+100,Gold Autographs,Jackson Holliday,Baltimore Orioles,yes,yes,no,,Baseball
+101,Gold Autographs - Metal Shredders,Michael Jordan,Chicago Bulls,no,yes,no,,Basketball
+102,Gold Autographs - Metal Shredders,Jeremy Sochan,San Antonio Spurs,yes,yes,no,,Basketball
+103,Gold Autographs - Metal Shredders,Malik Willis,Tennessee Titans,yes,yes,no,,Football
+104,Gold Autographs - Metal Shredders,Riley Greene,Detroit Tigers,yes,yes,no,,Baseball
+105,Gold Autographs - Metal Shredders,Bryce Young,Carolina Panthers,yes,yes,no,,Football
+106,Gold Autographs - Metal Shredders,Breece Hall,New York Jets,yes,yes,no,,Football
+107,Gold Autographs - Metal Shredders,Nikola Jovic,Miami Heat,yes,yes,no,,Basketball
+108,Gold Autographs - Metal Shredders,D.J. Uiagalelei,,yes,yes,no,Prospect,Football
+109,Gold Autographs - Metal Shredders,Garrett Wilson,New York Jets,yes,yes,no,,Football
+111,Gold Autographs - Metal Shredders,Sam Howell,Seattle Seahawks,yes,yes,no,,Football
+112,Gold Autographs - Metal Shredders,Francisco Trincao,Sporting CP,no,yes,no,,Soccer
+113,Gold Autographs - Metal Shredders,Alex Alcala,LA Galaxy,no,yes,no,,Soccer
+114,Gold Autographs - Metal Shredders,Henry Davis,Pittsburgh Pirates,yes,yes,no,,Baseball
+115,Gold Autographs - Metal Shredders,Maria Sharapova,Russia,no,yes,no,,Tennis
+116,Gold Autographs - Metal Shredders,Desmond Ridder,Atlanta Falcons,yes,yes,no,,Football
+117,Gold Autographs - Metal Shredders,Roderick Arias,New York Yankees,yes,yes,no,,Baseball
+118,Gold Autographs - Metal Shredders,Michael Foster,Philadelphia 76ers,yes,yes,no,,Basketball
+119,Gold Autographs - Metal Shredders,Steven Bergwijn,AFC Ajax,no,yes,no,,Soccer
+120,Gold Autographs - Metal Shredders,Ken Griffey Jr.,Seattle Mariners,no,yes,no,,Baseball
+121,Gold Autographs - Metal Shredders,Joao Felix,Atlético de Madrid,no,yes,no,,Soccer
+122,Gold Autographs - Metal Shredders,Scoot Henderson,Portland Trail Blazers,yes,yes,no,,Basketball
+123,Gold Autographs - Metal Shredders,Will Zalatoris,United States,no,yes,no,,Golf
+124,Gold Autographs - Metal Shredders,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball
+125,Gold Autographs - Metal Shredders,Tiger Woods,United States,no,yes,no,,Golf
+126,Gold Autographs - Metal Shredders,Matt Corral,Carolina Panthers,yes,yes,no,,Football
+127,Gold Autographs - Metal Shredders,Ricardo Pepi,FC Groningen,no,yes,no,,Soccer
+128,Gold Autographs - Metal Shredders,Kenneth Walker III,Seattle Seahawks,yes,yes,no,,Football
+129,Gold Autographs - Metal Shredders,Diogo Jota,Liverpool FC,no,yes,no,,Soccer
+130,Gold Autographs - Metal Shredders,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+131,Gold Autographs - Metal Shredders,Isaiah Spiller,Los Angeles Chargers,yes,yes,no,,Football
+132,Gold Autographs - Metal Shredders,Armando Cruz,,yes,yes,no,Prospect,Baseball
+133,Gold Autographs - Metal Shredders,Catarina Macario,Chelsea FC,no,yes,no,,Soccer
+134,Gold Autographs - Metal Shredders,Marcelo Mayer,Boston Red Sox,yes,yes,no,,Baseball
+135,Gold Autographs - Metal Shredders,Kenny Pickett,Pittsburgh Steelers,yes,yes,no,,Football
+136,Gold Autographs - Metal Shredders,Cristian Hernandez,Chicago Cubs,yes,yes,no,,Baseball
+137,Gold Autographs - Metal Shredders,Adrian Griffin Jr.,Atlanta Hawks,yes,yes,no,,Basketball
+138,Gold Autographs - Metal Shredders,Bryce McGowens,Charlotte Hornets,yes,yes,no,,Basketball
+139,Gold Autographs - Metal Shredders,Jahan Dotson,Washington Commanders,yes,yes,no,,Football
+140,Gold Autographs - Metal Shredders,Bryan Acuna,,yes,yes,no,Prospect,Baseball
+141,Gold Autographs - Metal Shredders,Brady House,Washington Nationals,yes,yes,no,,Baseball
+142,Gold Autographs - Metal Shredders,Treylon Burks,Tennessee Titans,yes,yes,no,,Football
+143,Gold Autographs - Metal Shredders,Walker Kessler,Utah Jazz,yes,yes,no,,Basketball
+144,Gold Autographs - Metal Shredders,Jose Perdomo,Atlanta Braves,yes,yes,no,,Baseball
+145,Gold Autographs - Metal Shredders,Jabari Smith,Houston Rockets,yes,yes,no,,Basketball
+146,Gold Autographs - Metal Shredders,Kendall Brown,Indiana Pacers,yes,yes,no,,Basketball
+147,Gold Autographs - Metal Shredders,Shaedon Sharpe,Portland Trail Blazers,yes,yes,no,,Basketball
+148,Gold Autographs - Metal Shredders,Caleb Williams,,yes,yes,no,Prospect,Football
+149,Gold Autographs - Metal Shredders,Jackson Holliday,Baltimore Orioles,yes,yes,no,,Baseball
+150,Gold Autographs - Metal Shredders,Druw Jones,Arizona Diamondbacks,yes,yes,no,,Baseball
+D-2,2500 Degrees Autographs,Shaedon Sharpe,Portland Trail Blazers,yes,yes,no,,Basketball
+D-3,2500 Degrees Autographs,Amen Thompson,Houston Rockets,yes,yes,no,,Basketball
+D-4,2500 Degrees Autographs,Scoot Henderson,Portland Trail Blazers,yes,yes,no,,Basketball
+D-5,2500 Degrees Autographs,Bryce Young,Carolina Panthers,yes,yes,no,,Football
+D-6,2500 Degrees Autographs,Joao Felix,Atlético de Madrid,no,yes,no,,Soccer
+D-7,2500 Degrees Autographs,Marcelo Mayer,Boston Red Sox,yes,yes,no,,Baseball
+D-8,2500 Degrees Autographs,Ken Griffey Jr.,Seattle Mariners,no,yes,no,,Baseball
+D-9,2500 Degrees Autographs,Diogo Jota,Liverpool FC,no,yes,no,,Soccer
+D-10,2500 Degrees Autographs,Tiger Woods,United States,no,yes,no,,Golf
+D-12,2500 Degrees Autographs,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+D-13,2500 Degrees Autographs,Jackson Holliday,Baltimore Orioles,yes,yes,no,,Baseball
+D-14,2500 Degrees Autographs,Druw Jones,Arizona Diamondbacks,yes,yes,no,,Baseball
+D-15,2500 Degrees Autographs,Jabari Smith,Houston Rockets,yes,yes,no,,Basketball
+D-16,2500 Degrees Autographs,Kenny Pickett,Pittsburgh Steelers,yes,yes,no,,Football
+D-18,2500 Degrees Autographs,Maria Sharapova,Russia,no,yes,no,,Tennis
+D-19,2500 Degrees Autographs,Roderick Arias,New York Yankees,yes,yes,no,,Baseball
+D-20,2500 Degrees Autographs,Caleb Williams,,yes,yes,no,Prospect,Football
+FF1,Fresh Foundation Autographs,Jabari Smith,Houston Rockets,yes,yes,no,,Basketball
+FF2,Fresh Foundation Autographs,Brady House,Washington Nationals,yes,yes,no,,Baseball
+FF3,Fresh Foundation Autographs,Jahan Dotson,Washington Commanders,yes,yes,no,,Football
+FF4,Fresh Foundation Autographs,Desmond Ridder,Atlanta Falcons,yes,yes,no,,Football
+FF5,Fresh Foundation Autographs,D.J. Uiagalelei,,yes,yes,no,Prospect,Football
+FF6,Fresh Foundation Autographs,Francisco Trincao,Sporting CP,no,yes,no,,Soccer
+FF7,Fresh Foundation Autographs,Oswald Peraza,New York Yankees,yes,yes,no,,Baseball
+FF8,Fresh Foundation Autographs,Treylon Burks,Tennessee Titans,yes,yes,no,,Football
+FF9,Fresh Foundation Autographs,Armando Cruz,,yes,yes,no,Prospect,Baseball
+FF10,Fresh Foundation Autographs,C.J. Stroud,Houston Texans,yes,yes,no,,Football
+FF11,Fresh Foundation Autographs,Catarina Macario,Chelsea FC,no,yes,no,,Soccer
+FF12,Fresh Foundation Autographs,Kedon Slovis,,yes,yes,no,Prospect,Football
+FF13,Fresh Foundation Autographs,Alex Alcala,LA Galaxy,no,yes,no,,Soccer
+FF14,Fresh Foundation Autographs,Malik Willis,Tennessee Titans,yes,yes,no,,Football
+FF15,Fresh Foundation Autographs,Marjon Beauchamp,Milwaukee Bucks,yes,yes,no,,Basketball
+FF16,Fresh Foundation Autographs,Steven Bergwijn,AFC Ajax,no,yes,no,,Soccer
+FF17,Fresh Foundation Autographs,Riley Greene,Detroit Tigers,yes,yes,no,,Baseball
+FF18,Fresh Foundation Autographs,Isaiah Spiller,Los Angeles Chargers,yes,yes,no,,Football
+FF19,Fresh Foundation Autographs,Will Zalatoris,United States,no,yes,no,,Golf
+FF20,Fresh Foundation Autographs,Adrian Griffin Jr.,Atlanta Hawks,yes,yes,no,,Basketball
+FF21,Fresh Foundation Autographs,Vergil Ortiz Jr.,Welterweight,no,yes,no,,Boxing
+FF22,Fresh Foundation Autographs,Walker Kessler,Utah Jazz,yes,yes,no,,Basketball
+FF23,Fresh Foundation Autographs,Scoot Henderson,Portland Trail Blazers,yes,yes,no,,Basketball
+FF24,Fresh Foundation Autographs,Kenneth Walker III,Seattle Seahawks,yes,yes,no,,Football
+FF25,Fresh Foundation Autographs,Bryce Young,Carolina Panthers,yes,yes,no,,Football
+FF26,Fresh Foundation Autographs,Henry Davis,Pittsburgh Pirates,yes,yes,no,,Baseball
+FF27,Fresh Foundation Autographs,Garrett Wilson,New York Jets,yes,yes,no,,Football
+FF28,Fresh Foundation Autographs,Jeremy Sochan,San Antonio Spurs,yes,yes,no,,Basketball
+FF29,Fresh Foundation Autographs,Sam Howell,Seattle Seahawks,yes,yes,no,,Football
+FF30,Fresh Foundation Autographs,Marcelo Mayer,Boston Red Sox,yes,yes,no,,Baseball
+FF31,Fresh Foundation Autographs,Michael Foster,Philadelphia 76ers,yes,yes,no,,Basketball
+FF32,Fresh Foundation Autographs,Bryce McGowens,Charlotte Hornets,yes,yes,no,,Basketball
+FF33,Fresh Foundation Autographs,Kendall Brown,Indiana Pacers,yes,yes,no,,Basketball
+FF34,Fresh Foundation Autographs,Caleb Williams,,yes,yes,no,Prospect,Football
+FF35,Fresh Foundation Autographs,Nikola Jovic,Miami Heat,yes,yes,no,,Basketball
+FF36,Fresh Foundation Autographs,Matt Corral,Carolina Panthers,yes,yes,no,,Football
+FF37,Fresh Foundation Autographs,Ricardo Pepi,FC Groningen,no,yes,no,,Soccer
+FF38,Fresh Foundation Autographs,Diogo Jota,Liverpool FC,no,yes,no,,Soccer
+FF39,Fresh Foundation Autographs,Breece Hall,New York Jets,yes,yes,no,,Football
+FF40,Fresh Foundation Autographs,Kenny Pickett,Pittsburgh Steelers,yes,yes,no,,Football
+FF41,Fresh Foundation Autographs,Cristian Hernandez,Chicago Cubs,yes,yes,no,,Baseball
+FF42,Fresh Foundation Autographs,Jose Perdomo,Atlanta Braves,yes,yes,no,,Baseball
+FF43,Fresh Foundation Autographs,Joao Felix,Atlético de Madrid,no,yes,no,,Soccer
+FF44,Fresh Foundation Autographs,John Pak,United States,no,yes,no,,Golf
+FF45,Fresh Foundation Autographs,Roderick Arias,New York Yankees,yes,yes,no,,Baseball
+FF46,Fresh Foundation Autographs,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball
+FF47,Fresh Foundation Autographs,Jackson Holliday,Baltimore Orioles,yes,yes,no,,Baseball
+FF48,Fresh Foundation Autographs,Yiddi Cappe,Miami Marlins,yes,yes,no,,Baseball
+FF49,Fresh Foundation Autographs,Jacob Gonzalez,Chicago White Sox,yes,yes,no,,Baseball
+FF50,Fresh Foundation Autographs,Shaedon Sharpe,Portland Trail Blazers,yes,yes,no,,Basketball
+IN-2,Intimidation Nation Autographs,Ausar Thompson,Detroit Pistons,yes,yes,no,,Basketball
+IN-3,Intimidation Nation Autographs,Kenny Pickett,Pittsburgh Steelers,yes,yes,no,,Football
+IN-4,Intimidation Nation Autographs,Marcelo Mayer,Boston Red Sox,yes,yes,no,,Baseball
+IN-5,Intimidation Nation Autographs,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+IN-6,Intimidation Nation Autographs,Jeremy Sochan,San Antonio Spurs,yes,yes,no,,Basketball
+IN-7,Intimidation Nation Autographs,Shaedon Sharpe,Portland Trail Blazers,yes,yes,no,,Basketball
+IN-8,Intimidation Nation Autographs,Jackson Holliday,Baltimore Orioles,yes,yes,no,,Baseball
+IN-9,Intimidation Nation Autographs,Adrian Griffin Jr.,Atlanta Hawks,yes,yes,no,,Basketball
+IN-10,Intimidation Nation Autographs,Tiger Woods,United States,no,yes,no,,Golf
+IN-11,Intimidation Nation Autographs,Catarina Macario,Chelsea FC,no,yes,no,,Soccer
+IN-12,Intimidation Nation Autographs,Maria Sharapova,Russia,no,yes,no,,Tennis
+IN-13,Intimidation Nation Autographs,Diogo Jota,Liverpool FC,no,yes,no,,Soccer
+IN-14,Intimidation Nation Autographs,Amen Thompson,Houston Rockets,yes,yes,no,,Basketball
+IN-15,Intimidation Nation Autographs,Ken Griffey Jr.,Seattle Mariners,no,yes,no,,Baseball
+IN-16,Intimidation Nation Autographs,Bryce Young,Carolina Panthers,yes,yes,no,,Football
+IN-17,Intimidation Nation Autographs,Jabari Smith,Houston Rockets,yes,yes,no,,Basketball
+IN-18,Intimidation Nation Autographs,Caleb Williams,,yes,yes,no,Prospect,Football
+IN-19,Intimidation Nation Autographs,Scoot Henderson,Portland Trail Blazers,yes,yes,no,,Basketball
+IN-20,Intimidation Nation Autographs,Druw Jones,Arizona Diamondbacks,yes,yes,no,,Baseball
+S-2,Skybox Premium Gold Autographs,Jeremy Sochan,San Antonio Spurs,yes,yes,no,,Basketball
+S-3,Skybox Premium Gold Autographs,Malik Willis,Tennessee Titans,yes,yes,no,,Football
+S-4,Skybox Premium Gold Autographs,Riley Greene,Detroit Tigers,yes,yes,no,,Baseball
+S-5,Skybox Premium Gold Autographs,Bryce Young,Carolina Panthers,yes,yes,no,,Football
+S-6,Skybox Premium Gold Autographs,Breece Hall,New York Jets,yes,yes,no,,Football
+S-7,Skybox Premium Gold Autographs,Nikola Jovic,Miami Heat,yes,yes,no,,Basketball
+S-8,Skybox Premium Gold Autographs,D.J. Uiagalelei,,yes,yes,no,Prospect,Football
+S-9,Skybox Premium Gold Autographs,Garrett Wilson,New York Jets,yes,yes,no,,Football
+S-10,Skybox Premium Gold Autographs,Jackson Holliday,Baltimore Orioles,yes,yes,no,,Baseball
+S-11,Skybox Premium Gold Autographs,Sam Howell,Seattle Seahawks,yes,yes,no,,Football
+S-13,Skybox Premium Gold Autographs,Alex Alcala,LA Galaxy,no,yes,no,,Soccer
+S-14,Skybox Premium Gold Autographs,Henry Davis,Pittsburgh Pirates,yes,yes,no,,Baseball
+S-15,Skybox Premium Gold Autographs,Maria Sharapova,Russia,no,yes,no,,Tennis
+S-16,Skybox Premium Gold Autographs,Desmond Ridder,Atlanta Falcons,yes,yes,no,,Football
+S-17,Skybox Premium Gold Autographs,Roderick Arias,New York Yankees,yes,yes,no,,Baseball
+S-18,Skybox Premium Gold Autographs,Michael Foster,Philadelphia 76ers,yes,yes,no,,Basketball
+S-19,Skybox Premium Gold Autographs,Steven Bergwijn,AFC Ajax,no,yes,no,,Soccer
+S-20,Skybox Premium Gold Autographs,Ken Griffey Jr.,Seattle Mariners,no,yes,no,,Baseball
+S-21,Skybox Premium Gold Autographs,Joao Felix,Atlético de Madrid,no,yes,no,,Soccer
+S-22,Skybox Premium Gold Autographs,C.J. Stroud,Houston Texans,yes,yes,no,,Football
+S-23,Skybox Premium Gold Autographs,Will Zalatoris,United States,no,yes,no,,Golf
+S-24,Skybox Premium Gold Autographs,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball
+S-25,Skybox Premium Gold Autographs,Tiger Woods,United States,no,yes,no,,Golf
+S-26,Skybox Premium Gold Autographs,Matt Corral,Carolina Panthers,yes,yes,no,,Football
+S-27,Skybox Premium Gold Autographs,Ricardo Pepi,FC Groningen,no,yes,no,,Soccer
+S-28,Skybox Premium Gold Autographs,Kenneth Walker III,Seattle Seahawks,yes,yes,no,,Football
+S-29,Skybox Premium Gold Autographs,Diogo Jota,Liverpool FC,no,yes,no,,Soccer
+S-30,Skybox Premium Gold Autographs,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+S-31,Skybox Premium Gold Autographs,Isaiah Spiller,Los Angeles Chargers,yes,yes,no,,Football
+S-32,Skybox Premium Gold Autographs,Armando Cruz,,yes,yes,no,Prospect,Baseball
+S-33,Skybox Premium Gold Autographs,Catarina Macario,Chelsea FC,no,yes,no,,Soccer
+S-34,Skybox Premium Gold Autographs,Marcelo Mayer,Boston Red Sox,yes,yes,no,,Baseball
+S-35,Skybox Premium Gold Autographs,Kenny Pickett,Pittsburgh Steelers,yes,yes,no,,Football
+S-36,Skybox Premium Gold Autographs,Cristian Hernandez,Chicago Cubs,yes,yes,no,,Baseball
+S-38,Skybox Premium Gold Autographs,Bryce McGowens,Charlotte Hornets,yes,yes,no,,Basketball
+S-39,Skybox Premium Gold Autographs,Jahan Dotson,Washington Commanders,yes,yes,no,,Football
+S-40,Skybox Premium Gold Autographs,Wayne Gretzky,Edmonton Oilers,no,yes,no,,Hockey
+S-41,Skybox Premium Gold Autographs,Brady House,Washington Nationals,yes,yes,no,,Baseball
+S-42,Skybox Premium Gold Autographs,Treylon Burks,Tennessee Titans,yes,yes,no,,Football
+S-43,Skybox Premium Gold Autographs,Walker Kessler,Utah Jazz,yes,yes,no,,Basketball
+S-44,Skybox Premium Gold Autographs,Jose Perdomo,Atlanta Braves,yes,yes,no,,Baseball
+S-45,Skybox Premium Gold Autographs,Jabari Smith,Houston Rockets,yes,yes,no,,Basketball
+S-46,Skybox Premium Gold Autographs,Kendall Brown,Indiana Pacers,yes,yes,no,,Basketball
+S-47,Skybox Premium Gold Autographs,Shaedon Sharpe,Portland Trail Blazers,yes,yes,no,,Basketball
+S-48,Skybox Premium Gold Autographs,Caleb Williams,,yes,yes,no,Prospect,Football
+S-49,Skybox Premium Gold Autographs,Bryan Acuna,,yes,yes,no,Prospect,Baseball
+S-50,Skybox Premium Gold Autographs,Scoot Henderson,Portland Trail Blazers,yes,yes,no,,Basketball
+RS-2,Skybox Premium 1998-99 Retro Star Rubies Autographs,Jeremy Sochan,San Antonio Spurs,yes,yes,no,,Basketball
+RS-3,Skybox Premium 1998-99 Retro Star Rubies Autographs,Malik Willis,Tennessee Titans,yes,yes,no,,Football
+RS-4,Skybox Premium 1998-99 Retro Star Rubies Autographs,Riley Greene,Detroit Tigers,yes,yes,no,,Baseball
+RS-5,Skybox Premium 1998-99 Retro Star Rubies Autographs,Bryce Young,Carolina Panthers,yes,yes,no,,Football
+RS-6,Skybox Premium 1998-99 Retro Star Rubies Autographs,Breece Hall,New York Jets,yes,yes,no,,Football
+RS-7,Skybox Premium 1998-99 Retro Star Rubies Autographs,Nikola Jovic,Miami Heat,yes,yes,no,,Basketball
+RS-8,Skybox Premium 1998-99 Retro Star Rubies Autographs,D.J. Uiagalelei,,yes,yes,no,Prospect,Football
+RS-9,Skybox Premium 1998-99 Retro Star Rubies Autographs,Garrett Wilson,New York Jets,yes,yes,no,,Football
+RS-10,Skybox Premium 1998-99 Retro Star Rubies Autographs,Jackson Holliday,Baltimore Orioles,yes,yes,no,,Baseball
+RS-11,Skybox Premium 1998-99 Retro Star Rubies Autographs,Sam Howell,Seattle Seahawks,yes,yes,no,,Football
+RS-13,Skybox Premium 1998-99 Retro Star Rubies Autographs,Alex Alcala,LA Galaxy,no,yes,no,,Soccer
+RS-14,Skybox Premium 1998-99 Retro Star Rubies Autographs,Henry Davis,Pittsburgh Pirates,yes,yes,no,,Baseball
+RS-15,Skybox Premium 1998-99 Retro Star Rubies Autographs,Maria Sharapova,Russia,no,yes,no,,Tennis
+RS-16,Skybox Premium 1998-99 Retro Star Rubies Autographs,Desmond Ridder,Atlanta Falcons,yes,yes,no,,Football
+RS-17,Skybox Premium 1998-99 Retro Star Rubies Autographs,Roderick Arias,New York Yankees,yes,yes,no,,Baseball
+RS-18,Skybox Premium 1998-99 Retro Star Rubies Autographs,Michael Foster,Philadelphia 76ers,yes,yes,no,,Basketball
+RS-19,Skybox Premium 1998-99 Retro Star Rubies Autographs,Steven Bergwijn,AFC Ajax,no,yes,no,,Soccer
+RS-20,Skybox Premium 1998-99 Retro Star Rubies Autographs,Ken Griffey Jr.,Seattle Mariners,no,yes,no,,Baseball
+RS-21,Skybox Premium 1998-99 Retro Star Rubies Autographs,Joao Felix,Atlético de Madrid,no,yes,no,,Soccer
+RS-22,Skybox Premium 1998-99 Retro Star Rubies Autographs,C.J. Stroud,Houston Texans,yes,yes,no,,Football
+RS-23,Skybox Premium 1998-99 Retro Star Rubies Autographs,Will Zalatoris,United States,no,yes,no,,Golf
+RS-24,Skybox Premium 1998-99 Retro Star Rubies Autographs,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball
+RS-25,Skybox Premium 1998-99 Retro Star Rubies Autographs,Tiger Woods,United States,no,yes,no,,Golf
+RS-26,Skybox Premium 1998-99 Retro Star Rubies Autographs,Matt Corral,Carolina Panthers,yes,yes,no,,Football
+RS-27,Skybox Premium 1998-99 Retro Star Rubies Autographs,Ricardo Pepi,FC Groningen,no,yes,no,,Soccer
+RS-28,Skybox Premium 1998-99 Retro Star Rubies Autographs,Kenneth Walker III,Seattle Seahawks,yes,yes,no,,Football
+RS-29,Skybox Premium 1998-99 Retro Star Rubies Autographs,Diogo Jota,Liverpool FC,no,yes,no,,Soccer
+RS-30,Skybox Premium 1998-99 Retro Star Rubies Autographs,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+RS-31,Skybox Premium 1998-99 Retro Star Rubies Autographs,Isaiah Spiller,Los Angeles Chargers,yes,yes,no,,Football
+RS-32,Skybox Premium 1998-99 Retro Star Rubies Autographs,Armando Cruz,,yes,yes,no,Prospect,Baseball
+RS-33,Skybox Premium 1998-99 Retro Star Rubies Autographs,Catarina Macario,Chelsea FC,no,yes,no,,Soccer
+RS-34,Skybox Premium 1998-99 Retro Star Rubies Autographs,Marcelo Mayer,Boston Red Sox,yes,yes,no,,Baseball
+RS-35,Skybox Premium 1998-99 Retro Star Rubies Autographs,Kenny Pickett,Pittsburgh Steelers,yes,yes,no,,Football
+RS-36,Skybox Premium 1998-99 Retro Star Rubies Autographs,Cristian Hernandez,Chicago Cubs,yes,yes,no,,Baseball
+RS-37,Skybox Premium 1998-99 Retro Star Rubies Autographs,Adrian Griffin Jr.,Atlanta Hawks,yes,yes,no,,Basketball
+RS-38,Skybox Premium 1998-99 Retro Star Rubies Autographs,Bryce McGowens,Charlotte Hornets,yes,yes,no,,Basketball
+RS-39,Skybox Premium 1998-99 Retro Star Rubies Autographs,Jahan Dotson,Washington Commanders,yes,yes,no,,Football
+RS-40,Skybox Premium 1998-99 Retro Star Rubies Autographs,Wayne Gretzky,Edmonton Oilers,no,yes,no,,Hockey
+RS-41,Skybox Premium 1998-99 Retro Star Rubies Autographs,Brady House,Washington Nationals,yes,yes,no,,Baseball
+RS-42,Skybox Premium 1998-99 Retro Star Rubies Autographs,Treylon Burks,Tennessee Titans,yes,yes,no,,Football
+RS-43,Skybox Premium 1998-99 Retro Star Rubies Autographs,Walker Kessler,Utah Jazz,yes,yes,no,,Basketball
+RS-44,Skybox Premium 1998-99 Retro Star Rubies Autographs,Jose Perdomo,Atlanta Braves,yes,yes,no,,Baseball
+RS-45,Skybox Premium 1998-99 Retro Star Rubies Autographs,Jabari Smith,Houston Rockets,yes,yes,no,,Basketball
+RS-46,Skybox Premium 1998-99 Retro Star Rubies Autographs,Kendall Brown,Indiana Pacers,yes,yes,no,,Basketball
+RS-47,Skybox Premium 1998-99 Retro Star Rubies Autographs,Shaedon Sharpe,Portland Trail Blazers,yes,yes,no,,Basketball
+RS-48,Skybox Premium 1998-99 Retro Star Rubies Autographs,Caleb Williams,,yes,yes,no,Prospect,Football
+RS-49,Skybox Premium 1998-99 Retro Star Rubies Autographs,Bryan Acuna,,yes,yes,no,Prospect,Baseball
+RS-50,Skybox Premium 1998-99 Retro Star Rubies Autographs,Scoot Henderson,Portland Trail Blazers,yes,yes,no,,Basketball
+RMUC-1,1997-98 Retro Metal Universe Champions,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+RMUC-2,1997-98 Retro Metal Universe Champions,Jeremy Sochan,San Antonio Spurs,yes,no,no,,Basketball
+RMUC-3,1997-98 Retro Metal Universe Champions,Malik Willis,Tennessee Titans,yes,no,no,,Football
+RMUC-4,1997-98 Retro Metal Universe Champions,Riley Greene,Detroit Tigers,yes,no,no,,Baseball
+RMUC-5,1997-98 Retro Metal Universe Champions,Bryce Young,Carolina Panthers,yes,no,no,,Football
+RMUC-6,1997-98 Retro Metal Universe Champions,Breece Hall,New York Jets,yes,no,no,,Football
+RMUC-7,1997-98 Retro Metal Universe Champions,Nikola Jovic,Miami Heat,yes,no,no,,Basketball
+RMUC-8,1997-98 Retro Metal Universe Champions,D.J. Uiagalelei,,yes,no,no,Prospect,Football
+RMUC-9,1997-98 Retro Metal Universe Champions,Garrett Wilson,New York Jets,yes,no,no,,Football
+RMUC-10,1997-98 Retro Metal Universe Champions,Jackson Holliday,Baltimore Orioles,yes,no,no,,Baseball
+RMUC-11,1997-98 Retro Metal Universe Champions,Sam Howell,Seattle Seahawks,yes,no,no,,Football
+RMUC-12,1997-98 Retro Metal Universe Champions,Francisco Trincao,Sporting CP,no,no,no,,Soccer
+RMUC-13,1997-98 Retro Metal Universe Champions,Alex Alcala,LA Galaxy,no,no,no,,Soccer
+RMUC-14,1997-98 Retro Metal Universe Champions,Henry Davis,Pittsburgh Pirates,yes,no,no,,Baseball
+RMUC-15,1997-98 Retro Metal Universe Champions,Maria Sharapova,Russia,no,no,no,,Tennis
+RMUC-16,1997-98 Retro Metal Universe Champions,Desmond Ridder,Atlanta Falcons,yes,no,no,,Football
+RMUC-17,1997-98 Retro Metal Universe Champions,Roderick Arias,New York Yankees,yes,no,no,,Baseball
+RMUC-18,1997-98 Retro Metal Universe Champions,Michael Foster,Philadelphia 76ers,yes,no,no,,Basketball
+RMUC-19,1997-98 Retro Metal Universe Champions,Steven Bergwijn,AFC Ajax,no,no,no,,Soccer
+RMUC-20,1997-98 Retro Metal Universe Champions,Ken Griffey Jr.,Seattle Mariners,no,no,no,,Baseball
+RMUC-21,1997-98 Retro Metal Universe Champions,Joao Felix,Atlético de Madrid,no,no,no,,Soccer
+RMUC-22,1997-98 Retro Metal Universe Champions,C.J. Stroud,Houston Texans,yes,no,no,,Football
+RMUC-23,1997-98 Retro Metal Universe Champions,Will Zalatoris,United States,no,no,no,,Golf
+RMUC-24,1997-98 Retro Metal Universe Champions,Peyton Watson,Denver Nuggets,yes,no,no,,Basketball
+RMUC-25,1997-98 Retro Metal Universe Champions,Tiger Woods,United States,no,no,no,,Golf
+RMUC-26,1997-98 Retro Metal Universe Champions,Matt Corral,Carolina Panthers,yes,no,no,,Football
+RMUC-27,1997-98 Retro Metal Universe Champions,Ricardo Pepi,FC Groningen,no,no,no,,Soccer
+RMUC-28,1997-98 Retro Metal Universe Champions,Kenneth Walker III,Seattle Seahawks,yes,no,no,,Football
+RMUC-29,1997-98 Retro Metal Universe Champions,Diogo Jota,Liverpool FC,no,no,no,,Soccer
+RMUC-30,1997-98 Retro Metal Universe Champions,Allen Iverson,Philadelphia 76ers,no,no,no,,Basketball
+RMUC-31,1997-98 Retro Metal Universe Champions,Isaiah Spiller,Los Angeles Chargers,yes,no,no,,Football
+RMUC-32,1997-98 Retro Metal Universe Champions,Armando Cruz,,yes,no,no,Prospect,Baseball
+RMUC-33,1997-98 Retro Metal Universe Champions,Catarina Macario,Chelsea FC,no,no,no,,Soccer
+RMUC-34,1997-98 Retro Metal Universe Champions,Marcelo Mayer,Boston Red Sox,yes,no,no,,Baseball
+RMUC-35,1997-98 Retro Metal Universe Champions,Kenny Pickett,Pittsburgh Steelers,yes,no,no,,Football
+RMUC-36,1997-98 Retro Metal Universe Champions,Cristian Hernandez,Chicago Cubs,yes,no,no,,Baseball
+RMUC-37,1997-98 Retro Metal Universe Champions,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+RMUC-38,1997-98 Retro Metal Universe Champions,Bryce McGowens,Charlotte Hornets,yes,no,no,,Basketball
+RMUC-39,1997-98 Retro Metal Universe Champions,Jahan Dotson,Washington Commanders,yes,no,no,,Football
+RMUC-40,1997-98 Retro Metal Universe Champions,Wayne Gretzky,Edmonton Oilers,no,no,no,,Hockey
+RMUC-41,1997-98 Retro Metal Universe Champions,Brady House,Washington Nationals,yes,no,no,,Baseball
+RMUC-42,1997-98 Retro Metal Universe Champions,Treylon Burks,Tennessee Titans,yes,no,no,,Football
+RMUC-43,1997-98 Retro Metal Universe Champions,Walker Kessler,Utah Jazz,yes,no,no,,Basketball
+RMUC-44,1997-98 Retro Metal Universe Champions,Jose Perdomo,Atlanta Braves,yes,no,no,,Baseball
+RMUC-45,1997-98 Retro Metal Universe Champions,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+RMUC-46,1997-98 Retro Metal Universe Champions,Kendall Brown,Indiana Pacers,yes,no,no,,Basketball
+RMUC-47,1997-98 Retro Metal Universe Champions,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+RMUC-48,1997-98 Retro Metal Universe Champions,Caleb Williams,,yes,no,no,Prospect,Football
+RMUC-49,1997-98 Retro Metal Universe Champions,Bryan Acuna,,yes,no,no,Prospect,Baseball
+RMUC-50,1997-98 Retro Metal Universe Champions,Jacob Gonzalez,Chicago White Sox,yes,no,no,,Baseball
+RMU-2,1997-98 Retro Metal Universe,Scoot Henderson,Portland Trail Blazers,yes,no,no,Checklist largely unannounced at time of research; only this card number was confirmed by the source (others listed as TBA),Basketball
+RMU-4,1997-98 Retro Metal Universe,C.J. Stroud,Houston Texans,yes,no,no,Checklist largely unannounced at time of research; only this card number was confirmed by the source (others listed as TBA),Football
+RMU-8,1997-98 Retro Metal Universe,Ken Griffey Jr.,Seattle Mariners,no,no,no,Checklist largely unannounced at time of research; only this card number was confirmed by the source (others listed as TBA),Baseball
+D-1,2500 Degrees,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+D-2,2500 Degrees,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+D-3,2500 Degrees,Amen Thompson,Houston Rockets,yes,no,no,,Basketball
+D-4,2500 Degrees,Scoot Henderson,Portland Trail Blazers,yes,no,no,,Basketball
+D-5,2500 Degrees,Bryce Young,Carolina Panthers,yes,no,no,,Football
+D-6,2500 Degrees,Joao Felix,Atlético de Madrid,no,no,no,,Soccer
+D-7,2500 Degrees,Marcelo Mayer,Boston Red Sox,yes,no,no,,Baseball
+D-8,2500 Degrees,Ken Griffey Jr.,Seattle Mariners,no,no,no,,Baseball
+D-9,2500 Degrees,Diogo Jota,Liverpool FC,no,no,no,,Soccer
+D-10,2500 Degrees,Tiger Woods,United States,no,no,no,,Golf
+D-11,2500 Degrees,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+D-12,2500 Degrees,Allen Iverson,Philadelphia 76ers,no,no,no,,Basketball
+D-13,2500 Degrees,Jackson Holliday,Baltimore Orioles,yes,no,no,,Baseball
+D-14,2500 Degrees,Druw Jones,Arizona Diamondbacks,yes,no,no,,Baseball
+D-15,2500 Degrees,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+D-16,2500 Degrees,Kenny Pickett,Pittsburgh Steelers,yes,no,no,,Football
+D-17,2500 Degrees,Collin Morikawa,United States,no,no,no,,Golf
+D-18,2500 Degrees,Maria Sharapova,Russia,no,no,no,,Tennis
+D-19,2500 Degrees,Roderick Arias,New York Yankees,yes,no,no,,Baseball
+D-20,2500 Degrees,Caleb Williams,,yes,no,no,Prospect,Football
+ACA-1,A Cut Above,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+ACA-2,A Cut Above,Jackson Holliday,Baltimore Orioles,yes,no,no,,Baseball
+ACA-3,A Cut Above,Ken Griffey Jr.,Seattle Mariners,no,no,no,,Baseball
+ACA-4,A Cut Above,Marcelo Mayer,Boston Red Sox,yes,no,no,,Baseball
+ACA-5,A Cut Above,Jacob Gonzalez,Chicago White Sox,yes,no,no,,Baseball
+ACA-6,A Cut Above,Druw Jones,Arizona Diamondbacks,yes,no,no,,Baseball
+ACA-7,A Cut Above,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+ACA-8,A Cut Above,Riley Greene,Detroit Tigers,yes,no,no,,Baseball
+ACA-9,A Cut Above,Garrett Wilson,New York Jets,yes,no,no,,Football
+ACA-10,A Cut Above,Tiger Woods,United States,no,no,no,,Golf
+ACA-11,A Cut Above,Dyson Daniels,New Orleans Pelicans,yes,no,no,,Basketball
+ACA-12,A Cut Above,Kenny Pickett,Pittsburgh Steelers,yes,no,no,,Football
+ACA-13,A Cut Above,Malik Willis,Tennessee Titans,yes,no,no,,Football
+ACA-14,A Cut Above,Roderick Arias,New York Yankees,yes,no,no,,Baseball
+ACA-15,A Cut Above,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+ACA-16,A Cut Above,Catarina Macario,Chelsea FC,no,no,no,,Soccer
+ACA-17,A Cut Above,Allen Iverson,Philadelphia 76ers,no,no,no,,Basketball
+ACA-18,A Cut Above,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+ACA-19,A Cut Above,Diogo Jota,Liverpool FC,no,no,no,,Soccer
+ACA-20,A Cut Above,Caleb Williams,,yes,no,no,Prospect,Football
+CG-1,Championship Galaxy,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+CG-2,Championship Galaxy,Garrett Wilson,New York Jets,yes,no,no,,Football
+CG-3,Championship Galaxy,Allen Iverson,Philadelphia 76ers,no,no,no,,Basketball
+CG-4,Championship Galaxy,Jackson Holliday,Baltimore Orioles,yes,no,no,,Baseball
+CG-5,Championship Galaxy,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+CG-6,Championship Galaxy,Joao Felix,Atlético de Madrid,no,no,no,,Soccer
+CG-7,Championship Galaxy,Bryce Young,Carolina Panthers,yes,no,no,,Football
+CG-8,Championship Galaxy,Kenny Pickett,Pittsburgh Steelers,yes,no,no,,Football
+CG-9,Championship Galaxy,Scoot Henderson,Portland Trail Blazers,yes,no,no,,Basketball
+CG-10,Championship Galaxy,Tiger Woods,United States,no,no,no,,Golf
+CG-11,Championship Galaxy,Diogo Jota,Liverpool FC,no,no,no,,Soccer
+CG-12,Championship Galaxy,Maria Sharapova,Russia,no,no,no,,Tennis
+CG-13,Championship Galaxy,Kennedy Chandler,Memphis Grizzlies,yes,no,no,,Basketball
+CG-14,Championship Galaxy,C.J. Stroud,Houston Texans,yes,no,no,,Football
+CG-15,Championship Galaxy,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+CG-16,Championship Galaxy,Roderick Arias,New York Yankees,yes,no,no,,Baseball
+CG-17,Championship Galaxy,Ken Griffey Jr.,Seattle Mariners,no,no,no,,Baseball
+CG-18,Championship Galaxy,Jeremy Sochan,San Antonio Spurs,yes,no,no,,Basketball
+CG-19,Championship Galaxy,Catarina Macario,Chelsea FC,no,no,no,,Soccer
+CG-20,Championship Galaxy,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+CG-21,Championship Galaxy,Oswald Peraza,New York Yankees,yes,no,no,,Baseball
+CG-22,Championship Galaxy,Marcelo Mayer,Boston Red Sox,yes,no,no,,Baseball
+CG-23,Championship Galaxy,Druw Jones,Arizona Diamondbacks,yes,no,no,,Baseball
+CG-24,Championship Galaxy,Riley Greene,Detroit Tigers,yes,no,no,,Baseball
+CG-25,Championship Galaxy,Caleb Williams,,yes,no,no,Prospect,Football
+FF1,Fresh Foundations,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+FF2,Fresh Foundations,Brady House,Washington Nationals,yes,no,no,,Baseball
+FF3,Fresh Foundations,Jahan Dotson,Washington Commanders,yes,no,no,,Football
+FF4,Fresh Foundations,Desmond Ridder,Atlanta Falcons,yes,no,no,,Football
+FF5,Fresh Foundations,D.J. Uiagalelei,,yes,no,no,Prospect,Football
+FF6,Fresh Foundations,Francisco Trincao,Sporting CP,no,no,no,,Soccer
+FF7,Fresh Foundations,Oswald Peraza,New York Yankees,yes,no,no,,Baseball
+FF8,Fresh Foundations,Treylon Burks,Tennessee Titans,yes,no,no,,Football
+FF9,Fresh Foundations,Armando Cruz,,yes,no,no,Prospect,Baseball
+FF10,Fresh Foundations,C.J. Stroud,Houston Texans,yes,no,no,,Football
+FF11,Fresh Foundations,Catarina Macario,Chelsea FC,no,no,no,,Soccer
+FF12,Fresh Foundations,Kedon Slovis,,yes,no,no,Prospect,Football
+FF13,Fresh Foundations,Alex Alcala,LA Galaxy,no,no,no,,Soccer
+FF14,Fresh Foundations,Malik Willis,Tennessee Titans,yes,no,no,,Football
+FF15,Fresh Foundations,Marjon Beauchamp,Milwaukee Bucks,yes,no,no,,Basketball
+FF16,Fresh Foundations,Steven Bergwijn,AFC Ajax,no,no,no,,Soccer
+FF17,Fresh Foundations,Riley Greene,Detroit Tigers,yes,no,no,,Baseball
+FF18,Fresh Foundations,Isaiah Spiller,Los Angeles Chargers,yes,no,no,,Football
+FF19,Fresh Foundations,Will Zalatoris,United States,no,no,no,,Golf
+FF20,Fresh Foundations,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+FF21,Fresh Foundations,Vergil Ortiz Jr.,Welterweight,no,no,no,,Boxing
+FF22,Fresh Foundations,Walker Kessler,Utah Jazz,yes,no,no,,Basketball
+FF23,Fresh Foundations,Scoot Henderson,Portland Trail Blazers,yes,no,no,,Basketball
+FF24,Fresh Foundations,Kenneth Walker III,Seattle Seahawks,yes,no,no,,Football
+FF25,Fresh Foundations,Bryce Young,Carolina Panthers,yes,no,no,,Football
+FF26,Fresh Foundations,Henry Davis,Pittsburgh Pirates,yes,no,no,,Baseball
+FF27,Fresh Foundations,Garrett Wilson,New York Jets,yes,no,no,,Football
+FF28,Fresh Foundations,Jeremy Sochan,San Antonio Spurs,yes,no,no,,Basketball
+FF29,Fresh Foundations,Sam Howell,Seattle Seahawks,yes,no,no,,Football
+FF30,Fresh Foundations,Marcelo Mayer,Boston Red Sox,yes,no,no,,Baseball
+FF31,Fresh Foundations,Michael Foster,Philadelphia 76ers,yes,no,no,,Basketball
+FF32,Fresh Foundations,Bryce McGowens,Charlotte Hornets,yes,no,no,,Basketball
+FF33,Fresh Foundations,Kendall Brown,Indiana Pacers,yes,no,no,,Basketball
+FF34,Fresh Foundations,Caleb Williams,,yes,no,no,Prospect,Football
+FF35,Fresh Foundations,Nikola Jovic,Miami Heat,yes,no,no,,Basketball
+FF36,Fresh Foundations,Matt Corral,Carolina Panthers,yes,no,no,,Football
+FF37,Fresh Foundations,Ricardo Pepi,FC Groningen,no,no,no,,Soccer
+FF38,Fresh Foundations,Diogo Jota,Liverpool FC,no,no,no,,Soccer
+FF39,Fresh Foundations,Breece Hall,New York Jets,yes,no,no,,Football
+FF40,Fresh Foundations,Kenny Pickett,Pittsburgh Steelers,yes,no,no,,Football
+FF41,Fresh Foundations,Cristian Hernandez,Chicago Cubs,yes,no,no,,Baseball
+FF42,Fresh Foundations,Jose Perdomo,Atlanta Braves,yes,no,no,,Baseball
+FF43,Fresh Foundations,Joao Felix,Atlético de Madrid,no,no,no,,Soccer
+FF44,Fresh Foundations,John Pak,United States,no,no,no,,Golf
+FF45,Fresh Foundations,Roderick Arias,New York Yankees,yes,no,no,,Baseball
+FF46,Fresh Foundations,Peyton Watson,Denver Nuggets,yes,no,no,,Basketball
+FF47,Fresh Foundations,Jackson Holliday,Baltimore Orioles,yes,no,no,,Baseball
+FF48,Fresh Foundations,Yiddi Cappe,Miami Marlins,yes,no,no,,Baseball
+FF49,Fresh Foundations,Jacob Gonzalez,Chicago White Sox,yes,no,no,,Baseball
+FF50,Fresh Foundations,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+GT-1,Golden Touch,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+GT-2,Golden Touch,Marcelo Mayer,Boston Red Sox,yes,no,no,,Baseball
+GT-3,Golden Touch,Allen Iverson,Philadelphia 76ers,no,no,no,,Basketball
+GT-4,Golden Touch,Roderick Arias,New York Yankees,yes,no,no,,Baseball
+GT-5,Golden Touch,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+GT-6,Golden Touch,Jacob Gonzalez,Chicago White Sox,yes,no,no,,Baseball
+GT-7,Golden Touch,Bryce Young,Carolina Panthers,yes,no,no,,Football
+GT-8,Golden Touch,Maria Sharapova,Russia,no,no,no,,Tennis
+GT-9,Golden Touch,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+GT-10,Golden Touch,Tiger Woods,United States,no,no,no,,Golf
+GT-11,Golden Touch,Catarina Macario,Chelsea FC,no,no,no,,Soccer
+GT-12,Golden Touch,C.J. Stroud,Houston Texans,yes,no,no,,Football
+GT-13,Golden Touch,Kenny Pickett,Pittsburgh Steelers,yes,no,no,,Football
+GT-14,Golden Touch,Ken Griffey Jr.,Seattle Mariners,no,no,no,,Baseball
+GT-15,Golden Touch,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+GT-16,Golden Touch,Diogo Jota,Liverpool FC,no,no,no,,Soccer
+GT-17,Golden Touch,Dyson Daniels,New Orleans Pelicans,yes,no,no,,Basketball
+GT-18,Golden Touch,Joao Felix,Atlético de Madrid,no,no,no,,Soccer
+GT-19,Golden Touch,Druw Jones,Arizona Diamondbacks,yes,no,no,,Baseball
+GT-20,Golden Touch,Jackson Holliday,Baltimore Orioles,yes,no,no,,Baseball
+IN-1,Intimidation Nation,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+IN-2,Intimidation Nation,Ausar Thompson,Detroit Pistons,yes,no,no,,Basketball
+IN-3,Intimidation Nation,Kenny Pickett,Pittsburgh Steelers,yes,no,no,,Football
+IN-4,Intimidation Nation,Marcelo Mayer,Boston Red Sox,yes,no,no,,Baseball
+IN-5,Intimidation Nation,Allen Iverson,Philadelphia 76ers,no,no,no,,Basketball
+IN-6,Intimidation Nation,Jeremy Sochan,San Antonio Spurs,yes,no,no,,Basketball
+IN-7,Intimidation Nation,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+IN-8,Intimidation Nation,Jackson Holliday,Baltimore Orioles,yes,no,no,,Baseball
+IN-9,Intimidation Nation,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+IN-10,Intimidation Nation,Tiger Woods,United States,no,no,no,,Golf
+IN-11,Intimidation Nation,Catarina Macario,Chelsea FC,no,no,no,,Soccer
+IN-12,Intimidation Nation,Maria Sharapova,Russia,no,no,no,,Tennis
+IN-13,Intimidation Nation,Diogo Jota,Liverpool FC,no,no,no,,Soccer
+IN-14,Intimidation Nation,Amen Thompson,Houston Rockets,yes,no,no,,Basketball
+IN-15,Intimidation Nation,Ken Griffey Jr.,Seattle Mariners,no,no,no,,Baseball
+IN-16,Intimidation Nation,Bryce Young,Carolina Panthers,yes,no,no,,Football
+IN-17,Intimidation Nation,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+IN-18,Intimidation Nation,Caleb Williams,,yes,no,no,Prospect,Football
+IN-19,Intimidation Nation,Scoot Henderson,Portland Trail Blazers,yes,no,no,,Basketball
+IN-20,Intimidation Nation,Druw Jones,Arizona Diamondbacks,yes,no,no,,Baseball
+1 OF 24,Jambalaya,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+2 OF 24,Jambalaya,Garrett Wilson,New York Jets,yes,no,no,,Football
+3 OF 24,Jambalaya,Allen Iverson,Philadelphia 76ers,no,no,no,,Basketball
+4 OF 24,Jambalaya,Mike Tyson,Heavyweight,no,no,no,,Boxing
+5 OF 24,Jambalaya,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+6 OF 24,Jambalaya,Joao Felix,Atlético de Madrid,no,no,no,,Soccer
+7 OF 24,Jambalaya,Bryce Young,Carolina Panthers,yes,no,no,,Football
+8 OF 24,Jambalaya,Jacob Gonzalez,Chicago White Sox,yes,no,no,,Baseball
+9 OF 24,Jambalaya,Ty Ty Washington,Houston Rockets,yes,no,no,,Basketball
+10 OF 24,Jambalaya,Tiger Woods,United States,no,no,no,,Golf
+11 OF 24,Jambalaya,Diogo Jota,Liverpool FC,no,no,no,,Soccer
+12 OF 24,Jambalaya,Maria Sharapova,Russia,no,no,no,,Tennis
+13 OF 24,Jambalaya,Kennedy Chandler,Memphis Grizzlies,yes,no,no,,Basketball
+14 OF 24,Jambalaya,C.J. Stroud,Houston Texans,yes,no,no,,Football
+15 OF 24,Jambalaya,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+16 OF 24,Jambalaya,Roderick Arias,New York Yankees,yes,no,no,,Baseball
+17 OF 24,Jambalaya,Ken Griffey Jr.,Seattle Mariners,no,no,no,,Baseball
+18 OF 24,Jambalaya,Jeremy Sochan,San Antonio Spurs,yes,no,no,,Basketball
+19 OF 24,Jambalaya,Scoot Henderson,Portland Trail Blazers,yes,no,no,,Basketball
+20 OF 24,Jambalaya,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+21 OF 24,Jambalaya,Nick Smith Jr.,Charlotte Hornets,yes,no,no,,Basketball
+22 OF 24,Jambalaya,Marcelo Mayer,Boston Red Sox,yes,no,no,,Baseball
+23 OF 24,Jambalaya,Caleb Williams,,yes,no,no,Prospect,Football
+24 OF 24,Jambalaya,Collin Morikawa,United States,no,no,no,,Golf
+TTM-1,Looking to the Future,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+TTM-2,Looking to the Future,Garrett Wilson,New York Jets,yes,no,no,,Football
+TTM-3,Looking to the Future,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+TTM-4,Looking to the Future,Riley Greene,Detroit Tigers,yes,no,no,,Baseball
+TTM-5,Looking to the Future,Catarina Macario,Chelsea FC,no,no,no,,Soccer
+TTM-6,Looking to the Future,Walker Kessler,Utah Jazz,yes,no,no,,Basketball
+TTM-7,Looking to the Future,Marjon Beauchamp,Milwaukee Bucks,yes,no,no,,Basketball
+TTM-8,Looking to the Future,Roderick Arias,New York Yankees,yes,no,no,,Baseball
+TTM-9,Looking to the Future,Nikola Jovic,Miami Heat,yes,no,no,,Basketball
+TTM-10,Looking to the Future,Marcelo Mayer,Boston Red Sox,yes,no,no,,Baseball
+TTM-11,Looking to the Future,Malik Willis,Tennessee Titans,yes,no,no,,Football
+TTM-12,Looking to the Future,Jeremy Sochan,San Antonio Spurs,yes,no,no,,Basketball
+TTM-13,Looking to the Future,Kendall Brown,Indiana Pacers,yes,no,no,,Basketball
+TTM-14,Looking to the Future,Will Zalatoris,United States,no,no,no,,Golf
+TTM-15,Looking to the Future,Ricardo Pepi,FC Groningen,no,no,no,,Soccer
+TTM-16,Looking to the Future,Dyson Daniels,New Orleans Pelicans,yes,no,no,,Basketball
+TTM-17,Looking to the Future,Michael Foster,Philadelphia 76ers,yes,no,no,,Basketball
+TTM-18,Looking to the Future,D.J. Uiagalelei,,yes,no,no,Prospect,Football
+TTM-19,Looking to the Future,Diogo Jota,Liverpool FC,no,no,no,,Soccer
+TTM-20,Looking to the Future,Bryce Young,Carolina Panthers,yes,no,no,,Football
+TTM-21,Looking to the Future,Jackson Holliday,Baltimore Orioles,yes,no,no,,Baseball
+TTM-22,Looking to the Future,Henry Davis,Pittsburgh Pirates,yes,no,no,,Baseball
+TTM-23,Looking to the Future,Kenny Pickett,Pittsburgh Steelers,yes,no,no,,Football
+TTM-24,Looking to the Future,Druw Jones,Arizona Diamondbacks,yes,no,no,,Baseball
+TTM-25,Looking to the Future,C.J. Stroud,Houston Texans,yes,no,no,,Football
+TTM-26,Looking to the Future,Sam Howell,Seattle Seahawks,yes,no,no,,Football
+TTM-27,Looking to the Future,Bryce McGowens,Charlotte Hornets,yes,no,no,,Basketball
+TTM-28,Looking to the Future,Caleb Williams,,yes,no,no,Prospect,Football
+TTM-29,Looking to the Future,Desmond Ridder,Atlanta Falcons,yes,no,no,,Football
+TTM-30,Looking to the Future,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+PP-1,Platinum Portraits,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+PP-2,Platinum Portraits,Maria Sharapova,Russia,no,no,no,,Tennis
+PP-3,Platinum Portraits,Allen Iverson,Philadelphia 76ers,no,no,no,,Basketball
+PP-4,Platinum Portraits,Marcelo Mayer,Boston Red Sox,yes,no,no,,Baseball
+PP-5,Platinum Portraits,Bryce Young,Carolina Panthers,yes,no,no,,Football
+PP-6,Platinum Portraits,Diogo Jota,Liverpool FC,no,no,no,,Soccer
+PP-7,Platinum Portraits,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+PP-8,Platinum Portraits,Scoot Henderson,Portland Trail Blazers,yes,no,no,,Basketball
+PP-9,Platinum Portraits,Jacob Gonzalez,Chicago White Sox,yes,no,no,,Baseball
+PP-10,Platinum Portraits,Tiger Woods,United States,no,no,no,,Golf
+PP-11,Platinum Portraits,Mike Tyson,Heavyweight,no,no,no,,Boxing
+PP-12,Platinum Portraits,Ken Griffey Jr.,Seattle Mariners,no,no,no,,Baseball
+PP-13,Platinum Portraits,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+PP-14,Platinum Portraits,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+PP-15,Platinum Portraits,C.J. Stroud,Houston Texans,yes,no,no,,Football
+S-1,Skybox Premium,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+S-2,Skybox Premium,Jeremy Sochan,San Antonio Spurs,yes,no,no,,Basketball
+S-3,Skybox Premium,Malik Willis,Tennessee Titans,yes,no,no,,Football
+S-4,Skybox Premium,Riley Greene,Detroit Tigers,yes,no,no,,Baseball
+S-5,Skybox Premium,Bryce Young,Carolina Panthers,yes,no,no,,Football
+S-6,Skybox Premium,Breece Hall,New York Jets,yes,no,no,,Football
+S-7,Skybox Premium,Nikola Jovic,Miami Heat,yes,no,no,,Basketball
+S-8,Skybox Premium,D.J. Uiagalelei,,yes,no,no,Prospect,Football
+S-9,Skybox Premium,Garrett Wilson,New York Jets,yes,no,no,,Football
+S-10,Skybox Premium,Jackson Holliday,Baltimore Orioles,yes,no,no,,Baseball
+S-11,Skybox Premium,Sam Howell,Seattle Seahawks,yes,no,no,,Football
+S-12,Skybox Premium,Francisco Trincao,Sporting CP,no,no,no,,Soccer
+S-13,Skybox Premium,Alex Alcala,LA Galaxy,no,no,no,,Soccer
+S-14,Skybox Premium,Henry Davis,Pittsburgh Pirates,yes,no,no,,Baseball
+S-15,Skybox Premium,Maria Sharapova,Russia,no,no,no,,Tennis
+S-16,Skybox Premium,Desmond Ridder,Atlanta Falcons,yes,no,no,,Football
+S-17,Skybox Premium,Roderick Arias,New York Yankees,yes,no,no,,Baseball
+S-18,Skybox Premium,Michael Foster,Philadelphia 76ers,yes,no,no,,Basketball
+S-19,Skybox Premium,Steven Bergwijn,AFC Ajax,no,no,no,,Soccer
+S-20,Skybox Premium,Ken Griffey Jr.,Seattle Mariners,no,no,no,,Baseball
+S-21,Skybox Premium,Joao Felix,Atlético de Madrid,no,no,no,,Soccer
+S-22,Skybox Premium,C.J. Stroud,Houston Texans,yes,no,no,,Football
+S-23,Skybox Premium,Will Zalatoris,United States,no,no,no,,Golf
+S-24,Skybox Premium,Peyton Watson,Denver Nuggets,yes,no,no,,Basketball
+S-25,Skybox Premium,Tiger Woods,United States,no,no,no,,Golf
+S-26,Skybox Premium,Matt Corral,Carolina Panthers,yes,no,no,,Football
+S-27,Skybox Premium,Ricardo Pepi,FC Groningen,no,no,no,,Soccer
+S-28,Skybox Premium,Kenneth Walker III,Seattle Seahawks,yes,no,no,,Football
+S-29,Skybox Premium,Diogo Jota,Liverpool FC,no,no,no,,Soccer
+S-30,Skybox Premium,Allen Iverson,Philadelphia 76ers,no,no,no,,Basketball
+S-31,Skybox Premium,Isaiah Spiller,Los Angeles Chargers,yes,no,no,,Football
+S-32,Skybox Premium,Armando Cruz,,yes,no,no,Prospect,Baseball
+S-33,Skybox Premium,Catarina Macario,Chelsea FC,no,no,no,,Soccer
+S-34,Skybox Premium,Marcelo Mayer,Boston Red Sox,yes,no,no,,Baseball
+S-35,Skybox Premium,Kenny Pickett,Pittsburgh Steelers,yes,no,no,,Football
+S-36,Skybox Premium,Cristian Hernandez,Chicago Cubs,yes,no,no,,Baseball
+S-37,Skybox Premium,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+S-38,Skybox Premium,Bryce McGowens,Charlotte Hornets,yes,no,no,,Basketball
+S-39,Skybox Premium,Jahan Dotson,Washington Commanders,yes,no,no,,Football
+S-40,Skybox Premium,Wayne Gretzky,Edmonton Oilers,no,no,no,,Hockey
+S-41,Skybox Premium,Brady House,Washington Nationals,yes,no,no,,Baseball
+S-42,Skybox Premium,Treylon Burks,Tennessee Titans,yes,no,no,,Football
+S-43,Skybox Premium,Walker Kessler,Utah Jazz,yes,no,no,,Basketball
+S-44,Skybox Premium,Jose Perdomo,Atlanta Braves,yes,no,no,,Baseball
+S-45,Skybox Premium,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+S-46,Skybox Premium,Kendall Brown,Indiana Pacers,yes,no,no,,Basketball
+S-47,Skybox Premium,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+S-48,Skybox Premium,Caleb Williams,,yes,no,no,Prospect,Football
+S-49,Skybox Premium,Bryan Acuna,,yes,no,no,Prospect,Baseball
+S-50,Skybox Premium,Scoot Henderson,Portland Trail Blazers,yes,no,no,,Basketball
+RS-1,Skybox Premium 1998-99 Retro Star Rubies,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+RS-2,Skybox Premium 1998-99 Retro Star Rubies,Jeremy Sochan,San Antonio Spurs,yes,no,no,,Basketball
+RS-3,Skybox Premium 1998-99 Retro Star Rubies,Malik Willis,Tennessee Titans,yes,no,no,,Football
+RS-4,Skybox Premium 1998-99 Retro Star Rubies,Riley Greene,Detroit Tigers,yes,no,no,,Baseball
+RS-5,Skybox Premium 1998-99 Retro Star Rubies,Bryce Young,Carolina Panthers,yes,no,no,,Football
+RS-6,Skybox Premium 1998-99 Retro Star Rubies,Breece Hall,New York Jets,yes,no,no,,Football
+RS-7,Skybox Premium 1998-99 Retro Star Rubies,Nikola Jovic,Miami Heat,yes,no,no,,Basketball
+RS-8,Skybox Premium 1998-99 Retro Star Rubies,D.J. Uiagalelei,,yes,no,no,Prospect,Football
+RS-9,Skybox Premium 1998-99 Retro Star Rubies,Garrett Wilson,New York Jets,yes,no,no,,Football
+RS-10,Skybox Premium 1998-99 Retro Star Rubies,Jackson Holliday,Baltimore Orioles,yes,no,no,,Baseball
+RS-11,Skybox Premium 1998-99 Retro Star Rubies,Sam Howell,Seattle Seahawks,yes,no,no,,Football
+RS-12,Skybox Premium 1998-99 Retro Star Rubies,Francisco Trincao,Sporting CP,no,no,no,,Soccer
+RS-13,Skybox Premium 1998-99 Retro Star Rubies,Alex Alcala,LA Galaxy,no,no,no,,Soccer
+RS-14,Skybox Premium 1998-99 Retro Star Rubies,Henry Davis,Pittsburgh Pirates,yes,no,no,,Baseball
+RS-15,Skybox Premium 1998-99 Retro Star Rubies,Maria Sharapova,Russia,no,no,no,,Tennis
+RS-16,Skybox Premium 1998-99 Retro Star Rubies,Desmond Ridder,Atlanta Falcons,yes,no,no,,Football
+RS-17,Skybox Premium 1998-99 Retro Star Rubies,Roderick Arias,New York Yankees,yes,no,no,,Baseball
+RS-18,Skybox Premium 1998-99 Retro Star Rubies,Michael Foster,Philadelphia 76ers,yes,no,no,,Basketball
+RS-19,Skybox Premium 1998-99 Retro Star Rubies,Steven Bergwijn,AFC Ajax,no,no,no,,Soccer
+RS-20,Skybox Premium 1998-99 Retro Star Rubies,Ken Griffey Jr.,Seattle Mariners,no,no,no,,Baseball
+RS-21,Skybox Premium 1998-99 Retro Star Rubies,Joao Felix,Atlético de Madrid,no,no,no,,Soccer
+RS-22,Skybox Premium 1998-99 Retro Star Rubies,C.J. Stroud,Houston Texans,yes,no,no,,Football
+RS-23,Skybox Premium 1998-99 Retro Star Rubies,Will Zalatoris,United States,no,no,no,,Golf
+RS-24,Skybox Premium 1998-99 Retro Star Rubies,Peyton Watson,Denver Nuggets,yes,no,no,,Basketball
+RS-25,Skybox Premium 1998-99 Retro Star Rubies,Tiger Woods,United States,no,no,no,,Golf
+RS-26,Skybox Premium 1998-99 Retro Star Rubies,Matt Corral,Carolina Panthers,yes,no,no,,Football
+RS-27,Skybox Premium 1998-99 Retro Star Rubies,Ricardo Pepi,FC Groningen,no,no,no,,Soccer
+RS-28,Skybox Premium 1998-99 Retro Star Rubies,Kenneth Walker III,Seattle Seahawks,yes,no,no,,Football
+RS-29,Skybox Premium 1998-99 Retro Star Rubies,Diogo Jota,Liverpool FC,no,no,no,,Soccer
+RS-30,Skybox Premium 1998-99 Retro Star Rubies,Allen Iverson,Philadelphia 76ers,no,no,no,,Basketball
+RS-31,Skybox Premium 1998-99 Retro Star Rubies,Isaiah Spiller,Los Angeles Chargers,yes,no,no,,Football
+RS-32,Skybox Premium 1998-99 Retro Star Rubies,Armando Cruz,,yes,no,no,Prospect,Baseball
+RS-33,Skybox Premium 1998-99 Retro Star Rubies,Catarina Macario,Chelsea FC,no,no,no,,Soccer
+RS-34,Skybox Premium 1998-99 Retro Star Rubies,Marcelo Mayer,Boston Red Sox,yes,no,no,,Baseball
+RS-35,Skybox Premium 1998-99 Retro Star Rubies,Kenny Pickett,Pittsburgh Steelers,yes,no,no,,Football
+RS-36,Skybox Premium 1998-99 Retro Star Rubies,Cristian Hernandez,Chicago Cubs,yes,no,no,,Baseball
+RS-37,Skybox Premium 1998-99 Retro Star Rubies,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+RS-38,Skybox Premium 1998-99 Retro Star Rubies,Bryce McGowens,Charlotte Hornets,yes,no,no,,Basketball
+RS-39,Skybox Premium 1998-99 Retro Star Rubies,Jahan Dotson,Washington Commanders,yes,no,no,,Football
+RS-40,Skybox Premium 1998-99 Retro Star Rubies,Wayne Gretzky,Edmonton Oilers,no,no,no,,Hockey
+RS-41,Skybox Premium 1998-99 Retro Star Rubies,Brady House,Washington Nationals,yes,no,no,,Baseball
+RS-42,Skybox Premium 1998-99 Retro Star Rubies,Treylon Burks,Tennessee Titans,yes,no,no,,Football
+RS-43,Skybox Premium 1998-99 Retro Star Rubies,Walker Kessler,Utah Jazz,yes,no,no,,Basketball
+RS-44,Skybox Premium 1998-99 Retro Star Rubies,Jose Perdomo,Atlanta Braves,yes,no,no,,Baseball
+RS-45,Skybox Premium 1998-99 Retro Star Rubies,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+RS-46,Skybox Premium 1998-99 Retro Star Rubies,Kendall Brown,Indiana Pacers,yes,no,no,,Basketball
+RS-47,Skybox Premium 1998-99 Retro Star Rubies,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+RS-48,Skybox Premium 1998-99 Retro Star Rubies,Caleb Williams,,yes,no,no,Prospect,Football
+RS-49,Skybox Premium 1998-99 Retro Star Rubies,Bryan Acuna,,yes,no,no,Prospect,Baseball
+RS-50,Skybox Premium 1998-99 Retro Star Rubies,Scoot Henderson,Portland Trail Blazers,yes,no,no,,Basketball
+TC-1,Standout Specimen,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+TC-2,Standout Specimen,C.J. Stroud,Houston Texans,yes,no,no,,Football
+TC-3,Standout Specimen,Bryce Young,Carolina Panthers,yes,no,no,,Football
+TC-4,Standout Specimen,Scoot Henderson,Portland Trail Blazers,yes,no,no,,Basketball
+TC-5,Standout Specimen,Druw Jones,Arizona Diamondbacks,yes,no,no,,Baseball
+TC-6,Standout Specimen,Amen Thompson,Houston Rockets,yes,no,no,,Basketball
+TC-7,Standout Specimen,Caleb Williams,,yes,no,no,Prospect,Football
+TC-8,Standout Specimen,Jackson Holliday,Baltimore Orioles,yes,no,no,,Baseball
+TC-9,Standout Specimen,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+TC-10,Standout Specimen,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+Z-1,Z-Force,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+Z-2,Z-Force,Catarina Macario,Chelsea FC,no,no,no,,Soccer
+Z-3,Z-Force,Ausar Thompson,Detroit Pistons,yes,no,no,,Basketball
+Z-4,Z-Force,Diogo Jota,Liverpool FC,no,no,no,,Soccer
+Z-5,Z-Force,Collin Morikawa,United States,no,no,no,,Golf
+Z-6,Z-Force,Riley Greene,Detroit Tigers,yes,no,no,,Baseball
+Z-7,Z-Force,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
+Z-8,Z-Force,Ricardo Pepi,FC Groningen,no,no,no,,Soccer
+Z-9,Z-Force,Allen Iverson,Philadelphia 76ers,no,no,no,,Basketball
+Z-10,Z-Force,Amen Thompson,Houston Rockets,yes,no,no,,Basketball
+Z-11,Z-Force,Druw Jones,Arizona Diamondbacks,yes,no,no,,Baseball
+Z-12,Z-Force,Nikola Jovic,Miami Heat,yes,no,no,,Basketball
+Z-13,Z-Force,Garrett Wilson,New York Jets,yes,no,no,,Football
+Z-14,Z-Force,Adrian Griffin Jr.,Atlanta Hawks,yes,no,no,,Basketball
+Z-15,Z-Force,Tiger Woods,United States,no,no,no,,Golf
+Z-16,Z-Force,Jeremy Sochan,San Antonio Spurs,yes,no,no,,Basketball
+Z-17,Z-Force,Marcelo Mayer,Boston Red Sox,yes,no,no,,Baseball
+Z-18,Z-Force,Maria Sharapova,Russia,no,no,no,,Tennis
+Z-19,Z-Force,Kennedy Chandler,Memphis Grizzlies,yes,no,no,,Basketball
+Z-20,Z-Force,Bryce Young,Carolina Panthers,yes,no,no,,Football
+Z-21,Z-Force,Jackson Holliday,Baltimore Orioles,yes,no,no,,Baseball
+Z-22,Z-Force,Dyson Daniels,New Orleans Pelicans,yes,no,no,,Basketball
+Z-23,Z-Force,Ty Ty Washington,Houston Rockets,yes,no,no,,Basketball
+Z-24,Z-Force,Scoot Henderson,Portland Trail Blazers,yes,no,no,,Basketball
+Z-25,Z-Force,Shaedon Sharpe,Portland Trail Blazers,yes,no,no,,Basketball
+Z-26,Z-Force,Kenny Pickett,Pittsburgh Steelers,yes,no,no,,Football
+Z-27,Z-Force,Ken Griffey Jr.,Seattle Mariners,no,no,no,,Baseball
+Z-28,Z-Force,Joao Felix,Atlético de Madrid,no,no,no,,Soccer
+Z-29,Z-Force,Jabari Smith,Houston Rockets,yes,no,no,,Basketball
+Z-30,Z-Force,Caleb Williams,,yes,no,no,Prospect,Football

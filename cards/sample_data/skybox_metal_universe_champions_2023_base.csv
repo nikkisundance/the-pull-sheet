@@ -1,0 +1,152 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base Set,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+2,Base Set,Tiger Woods,United States,no,no,no,,Golf
+3,Base Set,Ken Griffey Jr.,Seattle Mariners,no,no,no,,Baseball
+4,Base Set,Caleb Williams,,no,no,no,Prospect,Football
+5,Base Set,Nick Smith Jr.,New Orleans Pelicans,yes,no,no,,Basketball
+6,Base Set,Scoot Henderson,Portland Trail Blazers,yes,no,no,,Basketball
+7,Base Set,Shy Odom,,no,no,no,Prospect,Basketball
+8,Base Set,Justin Crawford,Philadelphia Phillies,no,no,no,Prospect,Baseball
+9,Base Set,Carissa Moore,,no,no,no,,Surfing
+10,Base Set,Iga Swiatek,Poland,yes,no,no,,Tennis
+11,Base Set,Chris Livingston,Milwaukee Bucks,yes,no,no,,Basketball
+12,Base Set,Jared McCain,,no,no,no,Prospect,Basketball
+13,Base Set,Anthony Black,Orlando Magic,yes,no,no,,Basketball
+14,Base Set,Ilia Topuria,Featherweight,yes,no,no,,MMA
+15,Base Set,Cristhian Vaquero,Washington Nationals,no,no,no,Prospect,Baseball
+16,Base Set,Ernie Johnson,,no,no,no,,Multi-Sport
+17,Base Set,Jordan Chiles,,yes,no,no,,Gymnastics
+18,Base Set,Mikey Romero,Boston Red Sox,no,no,no,Prospect,Baseball
+19,Base Set,Leanne Wong,,no,no,no,Prospect,Gymnastics
+20,Base Set,Bryce McGowens,Charlotte Hornets,yes,no,no,,Basketball
+21,Base Set,Michael Block,United States,no,no,no,,Golf
+22,Base Set,Noah Clowney,Brooklyn Nets,yes,no,no,,Basketball
+23,Base Set,Tyrese Proctor,,no,no,no,Prospect,Basketball
+24,Base Set,Izzy Abanikanda,New York Jets,yes,no,no,,Football
+25,Base Set,JJ Taylor,,no,no,no,Prospect,Basketball
+26,Base Set,Sydney McLaughlin-Levrone,,yes,no,no,,Track and Field
+27,Base Set,Lena Oberdorf,VfL Wolfsburg,yes,no,no,,Soccer
+28,Base Set,Tyrese Hunter,,no,no,no,Prospect,Basketball
+29,Base Set,Will Anderson Jr.,Houston Texans,yes,no,no,,Football
+30,Base Set,Daimion Collins,,no,no,no,Prospect,Basketball
+31,Base Set,Malachi Nelson,,no,no,no,Prospect,Football
+32,Base Set,JJ Starling,,no,no,no,Prospect,Basketball
+33,Base Set,Jackson Holliday,Baltimore Orioles,no,no,no,Prospect,Baseball
+34,Base Set,G.G. Jackson,Memphis Grizzlies,yes,no,no,,Basketball
+35,Base Set,Dereck Lively,Dallas Mavericks,yes,no,no,,Basketball
+36,Base Set,Gabriel Moreno,Arizona Diamondbacks,yes,no,no,,Baseball
+37,Base Set,Haley Jones,Atlanta Dream,no,no,no,Prospect,Basketball
+38,Base Set,Matthew Hoppe,Middlesbrough FC,yes,no,no,,Soccer
+39,Base Set,ZZ Clark,,no,no,no,Prospect,Basketball
+40,Base Set,Mikaylah Williams,,no,no,no,Prospect,Basketball
+41,Base Set,Darwin Nunez,Liverpool FC,yes,no,no,,Soccer
+42,Base Set,Jimmy Connors,United States,no,no,no,,Tennis
+43,Base Set,Elijah Green,Washington Nationals,no,no,no,Prospect,Baseball
+44,Base Set,Jaelin Howell,Racing Louisville FC,yes,no,no,,Soccer
+45,Base Set,El-P,,no,no,no,,Multi-Sport
+46,Base Set,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
+47,Base Set,Brice Sensabaugh,Utah Jazz,yes,no,no,,Basketball
+48,Base Set,Rhyne Howard,Atlanta Dream,yes,no,no,,Basketball
+49,Base Set,Bryce Young,Carolina Panthers,yes,no,no,,Football
+50,Base Set,Michael Mayer,Las Vegas Raiders,yes,no,no,,Football
+51,Base Set,Sahith Theegala,United States,yes,no,no,,Golf
+52,Base Set,Brock Wilken,Milwaukee Brewers,no,no,no,Prospect,Baseball
+53,Base Set,Jaden Bradley,,no,no,no,Prospect,Basketball
+54,Base Set,Mike Breen,,no,no,no,,Multi-Sport
+55,Base Set,Sam Bennett,United States,no,no,no,Prospect,Golf
+56,Base Set,Skyy Clark,,no,no,no,Prospect,Basketball
+57,Base Set,Oswald Peraza,New York Yankees,no,no,no,Prospect,Baseball
+58,Base Set,Brooks Lee,Minnesota Twins,no,no,no,Prospect,Baseball
+59,Base Set,Julian Phillips,Chicago Bulls,yes,no,no,,Basketball
+60,Base Set,Gradey Dick,Toronto Raptors,yes,no,no,,Basketball
+61,Base Set,Jordan Walsh,Boston Celtics,yes,no,no,,Basketball
+62,Base Set,C.J. Stroud,Houston Texans,yes,no,no,,Football
+63,Base Set,Dylan Crews,Washington Nationals,no,no,no,Prospect,Baseball
+64,Base Set,Nicholaus Iamaleava,,no,no,no,Prospect,Football
+65,Base Set,Caleb Houstan,Orlando Magic,yes,no,no,,Basketball
+66,Base Set,Ernest Udeh,,no,no,no,Prospect,Basketball
+67,Base Set,Killer Mike,,no,no,no,,Multi-Sport
+68,Base Set,Juju Watkins,,no,no,no,Prospect,Basketball
+69,Base Set,Kayshon Boutte,New England Patriots,yes,no,no,,Football
+70,Base Set,Hailey Van Lith,,no,no,no,Prospect,Basketball
+71,Base Set,Kevin Parada,New York Mets,no,no,no,Prospect,Baseball
+72,Base Set,Amari Avery,United States,no,no,no,Prospect,Golf
+73,Base Set,Jace Jung,Detroit Tigers,no,no,no,Prospect,Baseball
+74,Base Set,Collin Morikawa,United States,no,no,no,,Golf
+75,Base Set,Termarr Johnson,Pittsburgh Pirates,no,no,no,Prospect,Baseball
+76,Base Set,Eric Dailey Jr.,,no,no,no,Prospect,Basketball
+77,Base Set,Sam Mewis,North Carolina Courage,no,no,no,,Soccer
+78,Base Set,Kijani Wright,,no,no,no,Prospect,Basketball
+79,Base Set,Judah Mintz,,no,no,no,Prospect,Basketball
+80,Base Set,Alyssa Nakken,San Francisco Giants,no,no,no,,Baseball
+81,Base Set,Mia Fishel,Tigres UANL,yes,no,no,,Soccer
+82,Base Set,Amanda Anisimova,United States,yes,no,no,,Tennis
+83,Base Set,Anthony Richardson,Indianapolis Colts,yes,no,no,,Football
+84,Base Set,Kysre Gondrezick,Indiana Fever,no,no,no,,Basketball
+85,Base Set,Andrej Stojakovic,,no,no,no,Prospect,Basketball
+86,Base Set,Druw Jones,Arizona Diamondbacks,no,no,no,Prospect,Baseball
+87,Base Set,Spencer Jones,New York Yankees,no,no,no,Prospect,Baseball
+88,Base Set,Joel Dahmen,United States,no,no,no,,Golf
+89,Base Set,D.J. Wagner,,no,no,no,Prospect,Basketball
+90,Base Set,Bo Scarbrough,Birmingham Stallions,no,no,no,USFL,Football
+91,Base Set,Alex McGough,Birmingham Stallions,no,no,no,USFL,Football
+92,Base Set,Johnnie Dixon,New Orleans Breakers,no,no,no,USFL,Football
+93,Base Set,McLeod Bethel-Thompson,New Orleans Breakers,no,no,no,USFL,Football
+94,Base Set,Case Cookus,Philadelphia Stars,no,no,no,USFL,Football
+95,Base Set,Will Zalatoris,United States,no,no,no,,Golf
+96,Base Set,Gary Player,South Africa,no,no,no,,Golf
+97,Base Set,Viktor Hovland,Norway,yes,no,no,,Golf
+98,Base Set,Corey Conners,Canada,no,no,no,,Golf
+99,Base Set,Matthew Fitzpatrick,England,yes,no,no,,Golf
+100,Base Set,Billy Horschel,United States,no,no,no,,Golf
+0011,Base Variations,Michael Jordan,Chicago Bulls,no,no,no,Unannounced University of North Carolina (UNC) photo variation; Super short print (SSP),Basketball
+101,Base All-Millennium,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+102,Base All-Millennium,Tiger Woods,United States,no,no,no,,Golf
+103,Base All-Millennium,Ken Griffey Jr.,Seattle Mariners,no,no,no,,Baseball
+104,Base All-Millennium,Kenny Pickett,Pittsburgh Steelers,no,no,no,,Football
+105,Base All-Millennium,Nolan Hickman,,no,no,no,Prospect,Basketball
+106,Base All-Millennium,Justin Thomas,United States,no,no,no,,Golf
+107,Base All-Millennium,Will Zalatoris,United States,no,no,no,,Golf
+108,Base All-Millennium,Oswald Peraza,New York Yankees,no,no,no,Prospect,Baseball
+109,Base All-Millennium,Alyssa Nakken,San Francisco Giants,no,no,no,,Baseball
+110,Base All-Millennium,Carissa Moore,,no,no,no,,Surfing
+111,Base All-Millennium,Ernie Johnson,,no,no,no,,Multi-Sport
+112,Base All-Millennium,Mike Breen,,no,no,no,,Multi-Sport
+113,Base All-Millennium,Michael Block,United States,no,no,no,,Golf
+114,Base All-Millennium,El-P,,no,no,no,,Multi-Sport
+115,Base All-Millennium,Killer Mike,,no,no,no,,Multi-Sport
+116,Base All-Millennium,Jimmy Connors,United States,no,no,no,,Tennis
+117,Base All-Millennium,Sahith Theegala,United States,yes,no,no,,Golf
+118,Base All-Millennium,Kedon Slovis,,no,no,no,Prospect,Football
+119,Base All-Millennium,Bryce Young,Carolina Panthers,yes,no,no,,Football
+120,Base All-Millennium,C.J. Stroud,Houston Texans,yes,no,no,,Football
+121,Base All-Millennium,Druw Jones,Arizona Diamondbacks,no,no,no,Prospect,Baseball
+122,Base All-Millennium,Jackson Holliday,Baltimore Orioles,no,no,no,Prospect,Baseball
+123,Base All-Millennium,Scoot Henderson,Portland Trail Blazers,yes,no,no,,Basketball
+124,Base All-Millennium,Bryce McGowens,Charlotte Hornets,yes,no,no,,Basketball
+125,Base All-Millennium,Caleb Houstan,Orlando Magic,yes,no,no,,Basketball
+126,Base All-Millennium,Caleb Williams,,no,no,no,Prospect,Football
+127,Base All-Millennium,Sam Bennett,United States,no,no,no,Prospect,Golf
+128,Base All-Millennium,Wayne Gretzky,Edmonton Oilers,no,no,no,,Hockey
+129,Base All-Millennium,Shy Odom,,no,no,no,Prospect,Basketball
+130,Base All-Millennium,Jordan Chiles,,yes,no,no,,Gymnastics
+131,Base All-Millennium,Leanne Wong,,no,no,no,Prospect,Gymnastics
+132,Base All-Millennium,Tyrese Hunter,,no,no,no,Prospect,Basketball
+133,Base All-Millennium,Haley Jones,Atlanta Dream,no,no,no,Prospect,Basketball
+134,Base All-Millennium,Matthew Hoppe,Middlesbrough FC,yes,no,no,,Soccer
+135,Base All-Millennium,ZZ Clark,,no,no,no,Prospect,Basketball
+136,Base All-Millennium,Jaelin Howell,Racing Louisville FC,yes,no,no,,Soccer
+137,Base All-Millennium,Rhyne Howard,Atlanta Dream,yes,no,no,,Basketball
+138,Base All-Millennium,Brooks Lee,Minnesota Twins,no,no,no,Prospect,Baseball
+139,Base All-Millennium,Julian Phillips,Chicago Bulls,yes,no,no,,Basketball
+140,Base All-Millennium,Kayshon Boutte,New England Patriots,yes,no,no,,Football
+141,Base All-Millennium,Amari Avery,United States,no,no,no,Prospect,Golf
+142,Base All-Millennium,Jace Jung,Detroit Tigers,no,no,no,Prospect,Baseball
+143,Base All-Millennium,Kijani Wright,,no,no,no,Prospect,Basketball
+144,Base All-Millennium,Tony Finau,United States,no,no,no,,Golf
+145,Base All-Millennium,Mia Fishel,Tigres UANL,yes,no,no,,Soccer
+146,Base All-Millennium,Spencer Jones,New York Yankees,no,no,no,Prospect,Baseball
+147,Base All-Millennium,Joel Dahmen,United States,no,no,no,,Golf
+148,Base All-Millennium,Kysre Gondrezick,Indiana Fever,no,no,no,,Basketball
+149,Base All-Millennium,Collin Morikawa,United States,no,no,no,,Golf
+150,Base All-Millennium,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
