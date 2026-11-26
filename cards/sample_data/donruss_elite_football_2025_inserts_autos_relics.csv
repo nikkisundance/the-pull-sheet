@@ -1,0 +1,784 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+1,Back to the Future Signatures,Aaron Rodgers,New York Jets,no,yes,no,Numbered to /49; No base
+3,Back to the Future Signatures,Terry Bradshaw,Pittsburgh Steelers,no,yes,no,Numbered to /5; No base
+4,Back to the Future Signatures,Justin Herbert,Los Angeles Chargers,no,yes,no,Numbered to /149
+5,Back to the Future Signatures,Michael Irvin,Dallas Cowboys,no,yes,no,Numbered to /149
+6,Back to the Future Signatures,Deion Sanders,Dallas Cowboys,no,yes,no,Numbered to /49; No base
+7,Back to the Future Signatures,Anthony Richardson,Indianapolis Colts,no,yes,no,Numbered to /149
+8,Back to the Future Signatures,Baker Mayfield,Tampa Bay Buccaneers,no,yes,no,Numbered to /149
+9,Back to the Future Signatures,Cris Carter,Minnesota Vikings,no,yes,no,Numbered to /5; No base
+10,Back to the Future Signatures,Ray Lewis,Baltimore Ravens,no,yes,no,Numbered to /149
+11,Back to the Future Signatures,Tyreek Hill,Miami Dolphins,no,yes,no,Numbered to /149
+12,Back to the Future Signatures,Eddie George,Tennessee Titans,no,yes,no,Numbered to /49
+13,Back to the Future Signatures,Drew Bledsoe,New England Patriots,no,yes,no,Numbered to /5; No base
+14,Back to the Future Signatures,Edgerrin James,Indianapolis Colts,no,yes,no,Numbered to /149
+17,Back to the Future Signatures,Archie Manning,New Orleans Saints,no,yes,no,Numbered to /49; No base
+18,Back to the Future Signatures,Mike Singletary,Chicago Bears,no,yes,no,Numbered to /149
+20,Back to the Future Signatures,Dwight Freeney,Indianapolis Colts,no,yes,no,Numbered to /149
+21,Back to the Future Signatures,Randy White,Dallas Cowboys,no,yes,no,Numbered to /149
+22,Back to the Future Signatures,Clinton Portis,Washington Redskins,no,yes,no,Numbered to /49; No base
+23,Back to the Future Signatures,Joey Porter,Pittsburgh Steelers,no,yes,no,Numbered to /149
+26,Back to the Future Signatures,Kordell Stewart,Pittsburgh Steelers,no,yes,no,Numbered to /5; No base
+27,Back to the Future Signatures,Phil McConkey,New York Giants,no,yes,no,Numbered to /49; No base
+28,Back to the Future Signatures,Yancey Thigpen,Pittsburgh Steelers,no,yes,no,Numbered to /149
+29,Back to the Future Signatures,Richard Todd,New York Jets,no,yes,no,Numbered to /149
+30,Back to the Future Signatures,Terrell Buckley,Green Bay Packers,no,yes,no,Numbered to /149
+1,Etched in Time Signatures,Ben Roethlisberger,Pittsburgh Steelers,no,yes,no,Numbered to /49; No base
+2,Etched in Time Signatures,Jim Harbaugh,Los Angeles Chargers,no,yes,no,Numbered to /149
+3,Etched in Time Signatures,Devin Hester,Chicago Bears,no,yes,no,Numbered to /149
+4,Etched in Time Signatures,Art Monk,Washington Redskins,no,yes,no,Numbered to /49; No base
+5,Etched in Time Signatures,Reggie Wayne,Indianapolis Colts,no,yes,no,Numbered to /25
+6,Etched in Time Signatures,Brian Dawkins,Philadelphia Eagles,no,yes,no,Numbered to /149
+7,Etched in Time Signatures,Fran Tarkenton,Minnesota Vikings,no,yes,no,Numbered to /149
+8,Etched in Time Signatures,Edgerrin James,Indianapolis Colts,no,yes,no,Numbered to /25
+9,Etched in Time Signatures,Tiki Barber,New York Giants,no,yes,no,Numbered to /5; No base
+10,Etched in Time Signatures,Steve Tasker,Buffalo Bills,no,yes,no,Numbered to /149
+1,Field Vision Autographs,Tua Tagovailoa,Miami Dolphins,no,yes,no,Numbered to /10
+2,Field Vision Autographs,Kyren Williams,Los Angeles Rams,no,yes,no,Numbered to /10
+3,Field Vision Autographs,Nico Collins,Houston Texans,no,yes,no,Numbered to /10
+4,Field Vision Autographs,Kyle Hamilton,Baltimore Ravens,no,yes,no,Numbered to /10
+5,Field Vision Autographs,Baker Mayfield,Tampa Bay Buccaneers,no,yes,no,Numbered to /10
+7,Field Vision Autographs,Jaxon Smith-Njigba,Seattle Seahawks,no,yes,no,Numbered to /10
+1,Future Elite NIL Autographs,Ryan Wingo,Texas Longhorns,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+2,Future Elite NIL Autographs,Shedeur Sanders,Colorado,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+3,Future Elite NIL Autographs,Jalen Milroe,Alabama Crimson Tide,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+4,Future Elite NIL Autographs,Bryce Underwood,Michigan Wolverines,no,yes,no,"Numbered to /99; No base; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+5,Future Elite NIL Autographs,Arch Manning,Texas Longhorns,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+7,Future Elite NIL Autographs,Sam Leavitt,Arizona State,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+8,Future Elite NIL Autographs,Ashton Jeanty,Boise State,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+9,Future Elite NIL Autographs,Carnell Tate,Ohio State Buckeyes,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+10,Future Elite NIL Autographs,Tetairoa McMillan,Arizona,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+11,Future Elite NIL Autographs,Dillon Gabriel,Oregon Ducks,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+12,Future Elite NIL Autographs,LaNorris Sellers,South Carolina Gamecocks,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+13,Future Elite NIL Autographs,Caleb Downs,Ohio State Buckeyes,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+14,Future Elite NIL Autographs,Kurtis Rourke,Indiana Hoosiers,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+15,Future Elite NIL Autographs,Quinshon Judkins,Ohio State Buckeyes,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+16,Future Elite NIL Autographs,Matthew Golden,Texas Longhorns,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+17,Future Elite NIL Autographs,Keelon Russell,Alabama Crimson Tide,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+19,Future Elite NIL Autographs,Jeremiah Smith,Ohio State Buckeyes,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+20,Future Elite NIL Autographs,Cam Skattebo,Arizona State,no,yes,no,"Numbered to /149; NCAA Name-Image-Likeness autograph insert; team shown is the player's college program, not an NFL team"
+1,Passing the Torch Signatures Singles,Joe Namath,New York Jets,no,yes,no,Numbered to /99
+3,Passing the Torch Signatures Singles,Russell Wilson,New York Giants,no,yes,no,Numbered to /99
+4,Passing the Torch Signatures Singles,CeeDee Lamb,Dallas Cowboys,no,yes,no,Numbered to /25
+5,Passing the Torch Signatures Singles,Jared Goff,Detroit Lions,no,yes,no,Numbered to /99
+6,Passing the Torch Signatures Singles,Devin Hester,Chicago Bears,no,yes,no,Numbered to /25
+7,Passing the Torch Signatures Singles,Steve Young,San Francisco 49ers,no,yes,no,Numbered to /25
+8,Passing the Torch Signatures Singles,Cris Carter,Minnesota Vikings,no,yes,no,"Numbered to /1; Black parallel only, no base"
+9,Passing the Torch Signatures Singles,Marshall Faulk,Indianapolis Colts,no,yes,no,Numbered to /99
+10,Passing the Torch Signatures Singles,Deion Sanders,Dallas Cowboys,no,yes,no,Numbered to /99
+11,Passing the Torch Signatures Singles,Julius Peppers,Carolina Panthers,no,yes,no,Numbered to /25
+12,Passing the Torch Signatures Singles,Justin Jefferson,Minnesota Vikings,no,yes,no,Numbered to /99
+13,Passing the Torch Signatures Singles,Art Monk,Washington Redskins,no,yes,no,Numbered to /99
+14,Passing the Torch Signatures Singles,Joe Greene,Pittsburgh Steelers,no,yes,no,Numbered to /25
+15,Passing the Torch Signatures Singles,Reggie Wayne,Indianapolis Colts,no,yes,no,Numbered to /99
+17,Passing the Torch Signatures Singles,Howie Long,Oakland Raiders,no,yes,no,Numbered to /99
+18,Passing the Torch Signatures Singles,Torry Holt,St. Louis Rams,no,yes,no,Numbered to /99
+19,Passing the Torch Signatures Singles,Joey Porter,Pittsburgh Steelers,no,yes,no,Numbered to /25
+20,Passing the Torch Signatures Singles,Kellen Winslow,San Diego Chargers,no,yes,no,Numbered to /99
+1,Passing the Torch Signatures Doubles,James Harrison; Joey Porter,Pittsburgh Steelers,no,yes,no,Numbered to /25
+2,Passing the Torch Signatures Doubles,Justin Jefferson; Cris Carter,Minnesota Vikings,no,yes,no,Numbered to /25
+3,Passing the Torch Signatures Doubles,Jeremy Shockey; Stephen Baker,New York Giants,no,yes,no,Numbered to /25
+4,Passing the Torch Signatures Doubles,Amon-Ra St. Brown; Calvin Johnson,Detroit Lions,no,yes,no,Numbered to /25
+5,Passing the Torch Signatures Doubles,CeeDee Lamb; Michael Irvin,Dallas Cowboys,no,yes,no,Numbered to /25
+6,Passing the Torch Signatures Doubles,Edgerrin James; Marshall Faulk,Indianapolis Colts,no,yes,no,Numbered to /25
+7,Passing the Torch Signatures Doubles,Hines Ward; Yancey Thigpen,Pittsburgh Steelers,no,yes,no,Numbered to /25
+8,Passing the Torch Signatures Doubles,Puka Nacua; Torry Holt,Los Angeles Rams,no,yes,no,Numbered to /25
+9,Passing the Torch Signatures Doubles,Jared Goff; Andre Ware,Detroit Lions,no,yes,no,Numbered to /25
+10,Passing the Torch Signatures Doubles,J.J. McCarthy; Fran Tarkenton,Minnesota Vikings,no,yes,no,Numbered to /25
+1,Pen Pals,Shedeur Sanders,Cleveland Browns,no,yes,no,
+2,Pen Pals,Travis Hunter,Jacksonville Jaguars,no,yes,no,
+3,Pen Pals,Quinn Ewers,Miami Dolphins,no,yes,no,
+4,Pen Pals,Tetairoa McMillan,Carolina Panthers,no,yes,no,
+5,Pen Pals,Tyler Shough,New Orleans Saints,no,yes,no,
+6,Pen Pals,Ashton Jeanty,Las Vegas Raiders,no,yes,no,
+7,Pen Pals,Colston Loveland,Chicago Bears,no,yes,no,
+8,Pen Pals,Mykel Williams,San Francisco 49ers,no,yes,no,
+9,Pen Pals,Tyler Warren,Indianapolis Colts,no,yes,no,
+10,Pen Pals,Omarion Hampton,Los Angeles Chargers,no,yes,no,
+11,Pen Pals,Matthew Golden,Green Bay Packers,no,yes,no,
+12,Pen Pals,Abdul Carter,New York Giants,no,yes,no,No base
+13,Pen Pals,Mason Taylor,New York Jets,no,yes,no,
+14,Pen Pals,Terrance Ferguson,Los Angeles Rams,no,yes,no,
+15,Pen Pals,Elijah Arroyo,Seattle Seahawks,no,yes,no,
+16,Pen Pals,Jayden Higgins,Houston Texans,no,yes,no,
+17,Pen Pals,Tre Harris,Los Angeles Chargers,no,yes,no,
+18,Pen Pals,Jack Bech,Las Vegas Raiders,no,yes,no,
+19,Pen Pals,Jalen Milroe,Seattle Seahawks,no,yes,no,
+20,Pen Pals,RJ Harvey,Denver Broncos,no,yes,no,
+21,Pen Pals,Quinshon Judkins,Cleveland Browns,no,yes,no,
+22,Pen Pals,TreVeyon Henderson,New England Patriots,no,yes,no,
+23,Pen Pals,Pat Bryant,Denver Broncos,no,yes,no,
+24,Pen Pals,Jaylin Noel,Houston Texans,no,yes,no,
+25,Pen Pals,Kaleb Johnson,Pittsburgh Steelers,no,yes,no,
+26,Pen Pals,Savion Williams,Green Bay Packers,no,yes,no,
+27,Pen Pals,Dillon Gabriel,Cleveland Browns,no,yes,no,
+28,Pen Pals,Tai Felton,Minnesota Vikings,no,yes,no,
+29,Pen Pals,Kyle Williams,New England Patriots,no,yes,no,
+30,Pen Pals,Isaac TeSlaa,Detroit Lions,no,yes,no,
+31,Pen Pals,Trevor Etienne,Carolina Panthers,no,yes,no,
+33,Pen Pals,Cam Skattebo,New York Giants,no,yes,no,
+34,Pen Pals,Jalen Royals,Kansas City Chiefs,no,yes,no,
+35,Pen Pals,Elic Ayomanor,Tennessee Titans,no,yes,no,
+36,Pen Pals,Jaydon Blue,Dallas Cowboys,no,yes,no,
+37,Pen Pals,Riley Leonard,Indianapolis Colts,no,yes,no,
+38,Pen Pals,Kyle McCord,Philadelphia Eagles,no,yes,no,
+39,Pen Pals,Will Howard,Pittsburgh Steelers,no,yes,no,
+40,Pen Pals,Tez Johnson,Tampa Bay Buccaneers,no,yes,no,
+41,Pen Pals,Jaylin Lane,Washington Commanders,no,yes,no,
+1,Pen Pals Variation,Shedeur Sanders,Cleveland Browns,no,yes,no,
+2,Pen Pals Variation,Travis Hunter,Jacksonville Jaguars,no,yes,no,
+3,Pen Pals Variation,Quinn Ewers,Miami Dolphins,no,yes,no,
+4,Pen Pals Variation,Tetairoa McMillan,Carolina Panthers,no,yes,no,
+5,Pen Pals Variation,Tyler Shough,New Orleans Saints,no,yes,no,
+6,Pen Pals Variation,Ashton Jeanty,Las Vegas Raiders,no,yes,no,
+7,Pen Pals Variation,Colston Loveland,Chicago Bears,no,yes,no,
+8,Pen Pals Variation,Tyler Warren,Indianapolis Colts,no,yes,no,
+9,Pen Pals Variation,Omarion Hampton,Los Angeles Chargers,no,yes,no,
+10,Pen Pals Variation,Matthew Golden,Green Bay Packers,no,yes,no,
+11,Pen Pals Variation,Abdul Carter,New York Giants,no,yes,no,
+12,Pen Pals Variation,Jalen Milroe,Seattle Seahawks,no,yes,no,
+13,Pen Pals Variation,TreVeyon Henderson,New England Patriots,no,yes,no,
+14,Pen Pals Variation,Dillon Gabriel,Cleveland Browns,no,yes,no,
+15,Pen Pals Variation,Cam Skattebo,New York Giants,no,yes,no,
+1,Pen Pals Duals,Matthew Golden; Quinn Ewers,,no,yes,no,"Multi-player card: Matthew Golden (Green Bay Packers), Quinn Ewers (Miami Dolphins)"
+2,Pen Pals Duals,Quinshon Judkins; TreVeyon Henderson,,no,yes,no,"Multi-player card: Quinshon Judkins (Cleveland Browns), TreVeyon Henderson (New England Patriots)"
+3,Pen Pals Duals,Colston Loveland; Tyler Warren,,no,yes,no,"Multi-player card: Colston Loveland (Chicago Bears), Tyler Warren (Indianapolis Colts)"
+4,Pen Pals Duals,Abdul Carter; Cam Skattebo,,no,yes,no,"Multi-player card: Abdul Carter (New York Giants), Cam Skattebo (New York Giants)"
+5,Pen Pals Duals,Kyle Williams; TreVeyon Henderson,,no,yes,no,"Multi-player card: Kyle Williams (New England Patriots), TreVeyon Henderson (New England Patriots)"
+6,Pen Pals Duals,Ashton Jeanty; Jack Bech,,no,yes,no,"Multi-player card: Ashton Jeanty (Las Vegas Raiders), Jack Bech (Las Vegas Raiders)"
+7,Pen Pals Duals,Bhayshul Tuten; Travis Hunter,,no,yes,no,"Multi-player card: Bhayshul Tuten (Jacksonville Jaguars), Travis Hunter (Jacksonville Jaguars)"
+8,Pen Pals Duals,Tetairoa McMillan; Trevor Etienne,,no,yes,no,"Multi-player card: Tetairoa McMillan (Carolina Panthers), Trevor Etienne (Carolina Panthers)"
+9,Pen Pals Duals,Pat Bryant; RJ Harvey,,no,yes,no,"Multi-player card: Pat Bryant (Denver Broncos), RJ Harvey (Denver Broncos)"
+10,Pen Pals Duals,Kaleb Johnson; Will Howard,,no,yes,no,"Multi-player card: Kaleb Johnson (Pittsburgh Steelers), Will Howard (Pittsburgh Steelers)"
+11,Pen Pals Duals,Dillon Gabriel; Tez Johnson,,no,yes,no,"Multi-player card: Dillon Gabriel (Cleveland Browns), Tez Johnson (Tampa Bay Buccaneers)"
+12,Pen Pals Duals,Abdul Carter; Tyler Warren,,no,yes,no,"Multi-player card: Abdul Carter (New York Giants), Tyler Warren (Indianapolis Colts)"
+1,Pen Pals Triples,Dillon Gabriel; Jalen Milroe; Tyler Shough,,no,yes,no,"Multi-player card: Dillon Gabriel (Cleveland Browns), Jalen Milroe (Seattle Seahawks), Tyler Shough (New Orleans Saints)"
+2,Pen Pals Triples,Quinshon Judkins; TreVeyon Henderson; Will Howard,,no,yes,no,"Multi-player card: Quinshon Judkins (Cleveland Browns), TreVeyon Henderson (New England Patriots), Will Howard (Pittsburgh Steelers)"
+3,Pen Pals Triples,Colston Loveland; Mason Taylor; Tyler Warren,,no,yes,no,"Multi-player card: Colston Loveland (Chicago Bears), Mason Taylor (New York Jets), Tyler Warren (Indianapolis Colts)"
+4,Pen Pals Triples,Matthew Golden; Tetairoa McMillan; Travis Hunter,,no,yes,no,"Multi-player card: Matthew Golden (Green Bay Packers), Tetairoa McMillan (Carolina Panthers), Travis Hunter (Jacksonville Jaguars)"
+5,Pen Pals Triples,Jaydon Blue; Matthew Golden; Quinn Ewers,,no,yes,no,"Multi-player card: Jaydon Blue (Dallas Cowboys), Matthew Golden (Green Bay Packers), Quinn Ewers (Miami Dolphins)"
+6,Pen Pals Triples,Dillon Gabriel; Terrance Ferguson; Tez Johnson,,no,yes,no,"Multi-player card: Dillon Gabriel (Cleveland Browns), Terrance Ferguson (Los Angeles Rams), Tez Johnson (Tampa Bay Buccaneers)"
+7,Pen Pals Triples,Kyle McCord; Tyler Shough; Will Howard,,no,yes,no,"Multi-player card: Kyle McCord (Philadelphia Eagles), Tyler Shough (New Orleans Saints), Will Howard (Pittsburgh Steelers)"
+8,Pen Pals Triples,Quinn Ewers; Riley Leonard; Will Howard,,no,yes,no,"Multi-player card: Quinn Ewers (Miami Dolphins), Riley Leonard (Indianapolis Colts), Will Howard (Pittsburgh Steelers)"
+9,Pen Pals Triples,Dillon Gabriel; Quinshon Judkins; Shedeur Sanders,,no,yes,no,"Multi-player card: Dillon Gabriel (Cleveland Browns), Quinshon Judkins (Cleveland Browns), Shedeur Sanders (Cleveland Browns)"
+10,Pen Pals Triples,Ashton Jeanty; Omarion Hampton; Quinshon Judkins,,no,yes,no,"Multi-player card: Ashton Jeanty (Las Vegas Raiders), Omarion Hampton (Los Angeles Chargers), Quinshon Judkins (Cleveland Browns)"
+1,Pen Pals Quads,Dillon Gabriel; Jalen Milroe; Tyler Shough; Will Howard,,no,yes,no,"Multi-player card: Dillon Gabriel (Cleveland Browns), Jalen Milroe (Seattle Seahawks), Tyler Shough (New Orleans Saints), Will Howard (Pittsburgh Steelers)"
+2,Pen Pals Quads,Ashton Jeanty; Omarion Hampton; Quinshon Judkins; TreVeyon Henderson,,no,yes,no,"Multi-player card: Ashton Jeanty (Las Vegas Raiders), Omarion Hampton (Los Angeles Chargers), Quinshon Judkins (Cleveland Browns), TreVeyon Henderson (New England Patriots)"
+3,Pen Pals Quads,Jayden Higgins; Matthew Golden; Tetairoa McMillan; Travis Hunter,,no,yes,no,"Multi-player card: Jayden Higgins (Houston Texans), Matthew Golden (Green Bay Packers), Tetairoa McMillan (Carolina Panthers), Travis Hunter (Jacksonville Jaguars)"
+4,Pen Pals Quads,Bhayshul Tuten; Cam Skattebo; Jaydon Blue; Kaleb Johnson,,no,yes,no,"Multi-player card: Bhayshul Tuten (Jacksonville Jaguars), Cam Skattebo (New York Giants), Jaydon Blue (Dallas Cowboys), Kaleb Johnson (Pittsburgh Steelers)"
+15,Spellbound Autographs,Ja'Marr Chase,Cincinnati Bengals,no,yes,no,Numbered to /5
+16,Spellbound Autographs,Ja'Marr Chase,Cincinnati Bengals,no,yes,no,Numbered to /5
+17,Spellbound Autographs,Ja'Marr Chase,Cincinnati Bengals,no,yes,no,Numbered to /5
+18,Spellbound Autographs,Ja'Marr Chase,Cincinnati Bengals,no,yes,no,Numbered to /5
+19,Spellbound Autographs,Ja'Marr Chase,Cincinnati Bengals,no,yes,no,Numbered to /5
+34,Spellbound Autographs,Justin Herbert,Los Angeles Chargers,no,yes,no,Numbered to /10
+35,Spellbound Autographs,Justin Herbert,Los Angeles Chargers,no,yes,no,Numbered to /10
+36,Spellbound Autographs,Justin Herbert,Los Angeles Chargers,no,yes,no,Numbered to /10
+37,Spellbound Autographs,Justin Herbert,Los Angeles Chargers,no,yes,no,Numbered to /10
+38,Spellbound Autographs,Justin Herbert,Los Angeles Chargers,no,yes,no,Numbered to /10
+39,Spellbound Autographs,Justin Herbert,Los Angeles Chargers,no,yes,no,Numbered to /10
+40,Spellbound Autographs,Justin Herbert,Los Angeles Chargers,no,yes,no,Numbered to /10
+1,Team Lineage Signatures,John Elway; Rick Upchurch; Vance Johnson,Denver Broncos,no,yes,no,Numbered to /15
+2,Team Lineage Signatures,Bob Lilly; Darren Woodson; Randy White,Dallas Cowboys,no,yes,no,Numbered to /15
+3,Team Lineage Signatures,Cris Carter; Justin Jefferson; Randy Moss,Minnesota Vikings,no,yes,no,Numbered to /15
+4,Team Lineage Signatures,Matt Ryan; Bijan Robinson; Jamal Anderson,Atlanta Falcons,no,yes,no,Numbered to /15
+5,Team Lineage Signatures,Adam Vinatieri; Edgerrin James; Jim Harbaugh,Indianapolis Colts,no,yes,no,Numbered to /15
+6,Team Lineage Signatures,Drew Bledsoe; Andre Tippett; Ben Coates,New England Patriots,no,yes,no,Numbered to /15
+7,Team Lineage Signatures,Archie Manning; Derek Carr; Drew Brees,New Orleans Saints,no,yes,no,Numbered to /15
+8,Team Lineage Signatures,Tua Tagovailoa; Jaylen Waddle; Tyreek Hill,Miami Dolphins,no,yes,no,Numbered to /15
+9,Team Lineage Signatures,Joe Greene; James Harrison; Joey Porter,Pittsburgh Steelers,no,yes,no,Numbered to /15
+10,Team Lineage Signatures,Henry Ellard; Isaac Bruce; Torry Holt,Los Angeles Rams,no,yes,no,Numbered to /15
+1,Turn of the Century Autographs,Jalen Milroe,Seattle Seahawks,no,yes,no,Numbered to /499
+2,Turn of the Century Autographs,Travis Hunter,Jacksonville Jaguars,no,yes,no,Numbered to /499
+3,Turn of the Century Autographs,Kyle McCord,Philadelphia Eagles,no,yes,no,Numbered to /499
+4,Turn of the Century Autographs,Dillon Gabriel,Cleveland Browns,no,yes,no,Numbered to /499
+5,Turn of the Century Autographs,Riley Leonard,Indianapolis Colts,no,yes,no,Numbered to /499
+6,Turn of the Century Autographs,Shedeur Sanders,Cleveland Browns,no,yes,no,Numbered to /499
+7,Turn of the Century Autographs,Tyler Shough,New Orleans Saints,no,yes,no,Numbered to /499
+8,Turn of the Century Autographs,Quinn Ewers,Miami Dolphins,no,yes,no,Numbered to /499
+9,Turn of the Century Autographs,Abdul Carter,New York Giants,no,yes,no,Numbered to /199; No base
+11,Turn of the Century Autographs,Andrew Mukuba,Philadelphia Eagles,no,yes,no,Numbered to /299
+12,Turn of the Century Autographs,Ashton Gillotte,Kansas City Chiefs,no,yes,no,Numbered to /199; No base
+13,Turn of the Century Autographs,Ashton Jeanty,Las Vegas Raiders,no,yes,no,Numbered to /499
+16,Turn of the Century Autographs,Beaux Collins,New York Giants,no,yes,no,Numbered to /499
+17,Turn of the Century Autographs,Bhayshul Tuten,Jacksonville Jaguars,no,yes,no,Numbered to /25; No base
+18,Turn of the Century Autographs,Bradyn Swinson,New England Patriots,no,yes,no,Numbered to /499
+19,Turn of the Century Autographs,Charles Grant,Las Vegas Raiders,no,yes,no,Numbered to /499
+20,Turn of the Century Autographs,Cam Skattebo,New York Giants,no,yes,no,Numbered to /499
+21,Turn of the Century Autographs,Carson Schwesinger,Cleveland Browns,no,yes,no,Numbered to /499
+22,Turn of the Century Autographs,Chris Tyree,New Orleans Saints,no,yes,no,Numbered to /199; No base
+23,Turn of the Century Autographs,Colston Loveland,Chicago Bears,no,yes,no,Numbered to /499
+24,Turn of the Century Autographs,Daniel Jackson,Houston Texans,no,yes,no,Numbered to /499
+25,Turn of the Century Autographs,Denzel Burke,Arizona Cardinals,no,yes,no,Numbered to /499
+27,Turn of the Century Autographs,Derrick Harmon,Pittsburgh Steelers,no,yes,no,Numbered to /75; No base
+29,Turn of the Century Autographs,DJ Giddens,Indianapolis Colts,no,yes,no,Numbered to /299
+31,Turn of the Century Autographs,Dorian Strong,Buffalo Bills,no,yes,no,Numbered to /499
+32,Turn of the Century Autographs,Elic Ayomanor,Tennessee Titans,no,yes,no,Numbered to /499
+33,Turn of the Century Autographs,Graham Mertz,Houston Texans,no,yes,no,Numbered to /499
+34,Turn of the Century Autographs,Gunnar Helm,Tennessee Titans,no,yes,no,Numbered to /499
+36,Turn of the Century Autographs,Isaac TeSlaa,Detroit Lions,no,yes,no,Numbered to /499
+37,Turn of the Century Autographs,Isaiah Neyor,San Francisco 49ers,no,yes,no,Numbered to /499
+38,Turn of the Century Autographs,Jack Bech,Las Vegas Raiders,no,yes,no,Numbered to /499
+39,Turn of the Century Autographs,Jack Sawyer,Pittsburgh Steelers,no,yes,no,Numbered to /499
+40,Turn of the Century Autographs,Jackson Hawes,Buffalo Bills,no,yes,no,Numbered to /499
+41,Turn of the Century Autographs,Jacob Parrish,Tampa Bay Buccaneers,no,yes,no,Numbered to /499
+42,Turn of the Century Autographs,Ja'Corey Brooks,Washington Commanders,no,yes,no,Numbered to /499
+44,Turn of the Century Autographs,Jalen Royals,Kansas City Chiefs,no,yes,no,Numbered to /499
+46,Turn of the Century Autographs,Barryn Sorrell,Green Bay Packers,no,yes,no,Numbered to /499
+47,Turn of the Century Autographs,Jay Higgins,Baltimore Ravens,no,yes,no,Numbered to /499
+48,Turn of the Century Autographs,Jaydon Blue,Dallas Cowboys,no,yes,no,Numbered to /499
+49,Turn of the Century Autographs,Jihaad Campbell,Philadelphia Eagles,no,yes,no,Numbered to /499
+50,Turn of the Century Autographs,Jimmy Horn Jr.,Carolina Panthers,no,yes,no,Numbered to /199
+51,Turn of the Century Autographs,Woody Marks,Houston Texans,no,yes,no,Numbered to /499
+52,Turn of the Century Autographs,Jordan Burch,Arizona Cardinals,no,yes,no,Numbered to /25; No base
+53,Turn of the Century Autographs,Jordan James,San Francisco 49ers,no,yes,no,Numbered to /499
+54,Turn of the Century Autographs,Joshua Farmer,New England Patriots,no,yes,no,Numbered to /499
+55,Turn of the Century Autographs,JT Tuimoloau,Indianapolis Colts,no,yes,no,Numbered to /499
+56,Turn of the Century Autographs,Kaden Prather,Buffalo Bills,no,yes,no,Numbered to /25; No base
+57,Turn of the Century Autographs,Kaleb Johnson,Pittsburgh Steelers,no,yes,no,Numbered to /499
+58,Turn of the Century Autographs,KeAndre Lambert-Smith,Los Angeles Chargers,no,yes,no,Numbered to /499
+59,Turn of the Century Autographs,Kenneth Grant,Miami Dolphins,no,yes,no,Numbered to /25; No base
+60,Turn of the Century Autographs,Kevin Winston Jr.,Tennessee Titans,no,yes,no,Numbered to /499
+61,Turn of the Century Autographs,Kurtis Rourke,San Francisco 49ers,no,yes,no,Numbered to /499
+62,Turn of the Century Autographs,Kyle Williams,New England Patriots,no,yes,no,Numbered to /499
+63,Turn of the Century Autographs,Landon Jackson,Buffalo Bills,no,yes,no,Numbered to /499
+64,Turn of the Century Autographs,Malachi Moore,New York Jets,no,yes,no,Numbered to /499
+65,Turn of the Century Autographs,Malaki Starks,Baltimore Ravens,no,yes,no,Numbered to /25; No base
+66,Turn of the Century Autographs,Mason Taylor,New York Jets,no,yes,no,Numbered to /499
+67,Turn of the Century Autographs,Matthew Golden,Green Bay Packers,no,yes,no,Numbered to /499
+68,Turn of the Century Autographs,Maxwell Hairston,Buffalo Bills,no,yes,no,Numbered to /499
+69,Turn of the Century Autographs,Mello Dotson,Las Vegas Raiders,no,yes,no,Numbered to /499
+70,Turn of the Century Autographs,Mike Green,Baltimore Ravens,no,yes,no,Numbered to /499
+71,Turn of the Century Autographs,Mitchell Evans,Carolina Panthers,no,yes,no,Numbered to /199; No base
+72,Turn of the Century Autographs,Mykel Williams,San Francisco 49ers,no,yes,no,Numbered to /499
+73,Turn of the Century Autographs,Nic Scourton,Carolina Panthers,no,yes,no,Numbered to /499
+74,Turn of the Century Autographs,Nick Emmanwori,Seattle Seahawks,no,yes,no,Numbered to /25; No base
+75,Turn of the Century Autographs,Ollie Gordon II,Miami Dolphins,no,yes,no,Numbered to /499
+76,Turn of the Century Autographs,Omarion Hampton,Los Angeles Chargers,no,yes,no,Numbered to /499
+77,Turn of the Century Autographs,Omarr Norman-Lott,Kansas City Chiefs,no,yes,no,Numbered to /25; No base
+78,Turn of the Century Autographs,Princely Umanmielen,Carolina Panthers,no,yes,no,Numbered to /25; No base
+79,Turn of the Century Autographs,Quinshon Judkins,Cleveland Browns,no,yes,no,Numbered to /499
+80,Turn of the Century Autographs,RJ Harvey,Denver Broncos,no,yes,no,Numbered to /499
+81,Turn of the Century Autographs,Roc Taylor,Pittsburgh Steelers,no,yes,no,Numbered to /499
+82,Turn of the Century Autographs,Savion Williams,Green Bay Packers,no,yes,no,Numbered to /499
+84,Turn of the Century Autographs,Shavon Revel Jr.,Dallas Cowboys,no,yes,no,Numbered to /199; No base
+85,Turn of the Century Autographs,Shemar Turner,Chicago Bears,no,yes,no,Numbered to /499
+86,Turn of the Century Autographs,Tahj Brooks,Cincinnati Bengals,no,yes,no,Numbered to /499
+87,Turn of the Century Autographs,Tai Felton,Minnesota Vikings,no,yes,no,Numbered to /499
+88,Turn of the Century Autographs,Tetairoa McMillan,Carolina Panthers,no,yes,no,Numbered to /499
+89,Turn of the Century Autographs,Tez Johnson,Tampa Bay Buccaneers,no,yes,no,Numbered to /499
+90,Turn of the Century Autographs,Tory Horton,Seattle Seahawks,no,yes,no,Numbered to /25; No base
+91,Turn of the Century Autographs,Tre Harris,Los Angeles Chargers,no,yes,no,Numbered to /499
+92,Turn of the Century Autographs,Tyleik Williams,Detroit Lions,no,yes,no,Numbered to /25; No base
+93,Turn of the Century Autographs,Trevor Etienne,Carolina Panthers,no,yes,no,Numbered to /499
+94,Turn of the Century Autographs,Trey Amos,Washington Commanders,no,yes,no,Numbered to /499
+95,Turn of the Century Autographs,Tyler Warren,Indianapolis Colts,no,yes,no,Numbered to /499
+96,Turn of the Century Autographs,Walter Nolen,Arizona Cardinals,no,yes,no,Numbered to /199
+97,Turn of the Century Autographs,Will Howard,Pittsburgh Steelers,no,yes,no,Numbered to /499
+98,Turn of the Century Autographs,Will Johnson,Arizona Cardinals,no,yes,no,Numbered to /499
+99,Turn of the Century Autographs,Xavier Watts,Atlanta Falcons,no,yes,no,Numbered to /499
+100,Turn of the Century Autographs,Xavier Restrepo,Tennessee Titans,no,yes,no,Numbered to /499
+1,2023 Donruss Elite Pen Pals Update Autographs,Kayshon Boutte,New England Patriots,no,yes,no,On-demand/update autograph issued within the 2025 Donruss Elite Football release for a player missed in the 2023 Donruss Elite Pen Pals set
+1,2024 Donruss Elite Pen Pals Update Autographs,Devin Leary,Baltimore Ravens,no,yes,no,On-demand/update autograph issued within the 2025 Donruss Elite Football release for a player missed in the 2024 Donruss Elite Pen Pals set
+2,2024 Donruss Elite Pen Pals Update Autographs,Jacob Cowing,San Francisco 49ers,no,yes,no,On-demand/update autograph issued within the 2025 Donruss Elite Football release for a player missed in the 2024 Donruss Elite Pen Pals set
+3,2024 Donruss Elite Pen Pals Update Autographs,Javon Baker,New England Patriots,no,yes,no,On-demand/update autograph issued within the 2025 Donruss Elite Football release for a player missed in the 2024 Donruss Elite Pen Pals set
+1,Elite Coverage,Cooper DeJean,Philadelphia Eagles,no,no,yes,Numbered to /799
+2,Elite Coverage,Jason Sehorn,New York Giants,no,no,yes,Numbered to /799
+3,Elite Coverage,Patrick Surtain II,Denver Broncos,no,no,yes,Numbered to /799
+4,Elite Coverage,Champ Bailey,Washington Redskins,no,no,yes,Numbered to /799
+5,Elite Coverage,Derek Stingley Jr.,Houston Texans,no,no,yes,Numbered to /799
+6,Elite Coverage,Ty Law,New England Patriots,no,no,yes,Numbered to /799
+7,Elite Coverage,Xavier McKinney,Green Bay Packers,no,no,yes,Numbered to /799
+8,Elite Coverage,Rod Woodson,Oakland Raiders,no,no,yes,Numbered to /799
+9,Elite Coverage,Kerby Joseph,Detroit Lions,no,no,yes,Numbered to /799
+10,Elite Coverage,Aeneas Williams,Arizona Cardinals,no,no,yes,Numbered to /799
+1,Epic Materials,A.J. Brown,Philadelphia Eagles,no,no,yes,Numbered to /299
+2,Epic Materials,Saquon Barkley,Philadelphia Eagles,no,no,yes,Numbered to /299
+3,Epic Materials,J.J. McCarthy,Minnesota Vikings,no,no,yes,Numbered to /299
+4,Epic Materials,Kyler Murray,Arizona Cardinals,no,no,yes,Numbered to /299
+5,Epic Materials,CeeDee Lamb,Dallas Cowboys,no,no,yes,Numbered to /299
+6,Epic Materials,Justin Jefferson,Minnesota Vikings,no,no,yes,Numbered to /299
+7,Epic Materials,James Cook,Buffalo Bills,no,no,yes,Numbered to /299
+8,Epic Materials,Ja'Marr Chase,Cincinnati Bengals,no,no,yes,Numbered to /299
+9,Epic Materials,Jalen Hurts,Philadelphia Eagles,no,no,yes,Numbered to /299
+10,Epic Materials,Anthony Richardson,Indianapolis Colts,no,no,yes,Numbered to /299
+11,Epic Materials,Brandon Aiyuk,San Francisco 49ers,no,no,yes,Numbered to /299
+12,Epic Materials,Marvin Harrison Jr.,Arizona Cardinals,no,no,yes,Numbered to /299
+13,Epic Materials,Jaxon Smith-Njigba,Seattle Seahawks,no,no,yes,Numbered to /299
+14,Epic Materials,Lamar Jackson,Baltimore Ravens,no,no,yes,Numbered to /299
+15,Epic Materials,Brian Thomas Jr.,Jacksonville Jaguars,no,no,yes,Numbered to /299
+16,Epic Materials,Mike Evans,Tampa Bay Buccaneers,no,no,yes,Numbered to /299
+17,Epic Materials,Bijan Robinson,Atlanta Falcons,no,no,yes,Numbered to /299
+18,Epic Materials,Drake London,Atlanta Falcons,no,no,yes,Numbered to /299
+19,Epic Materials,Bo Nix,Denver Broncos,no,no,yes,Numbered to /299
+20,Epic Materials,Justin Herbert,Los Angeles Chargers,no,no,yes,Numbered to /299
+1,Influential Jerseys,Patrick Mahomes II,Kansas City Chiefs,no,no,yes,Numbered to /799
+2,Influential Jerseys,Travis Kelce,Kansas City Chiefs,no,no,yes,Numbered to /799
+3,Influential Jerseys,Jalen Hurts,Philadelphia Eagles,no,no,yes,Numbered to /799
+4,Influential Jerseys,Saquon Barkley,Philadelphia Eagles,no,no,yes,Numbered to /799
+5,Influential Jerseys,Josh Allen,Buffalo Bills,no,no,yes,Numbered to /799
+6,Influential Jerseys,Derrick Henry,Baltimore Ravens,no,no,yes,Numbered to /799
+7,Influential Jerseys,C.J. Stroud,Houston Texans,no,no,yes,Numbered to /799
+8,Influential Jerseys,Justin Jefferson,Minnesota Vikings,no,no,yes,Numbered to /799
+9,Influential Jerseys,Calvin Johnson,Detroit Lions,no,no,yes,Numbered to /799
+10,Influential Jerseys,Joe Burrow,Cincinnati Bengals,no,no,yes,Numbered to /799
+1,Numbers Game Jerseys,Joe Burrow,Cincinnati Bengals,no,no,yes,Numbered to /599
+2,Numbers Game Jerseys,Patrick Mahomes II,Kansas City Chiefs,no,no,yes,Numbered to /599
+3,Numbers Game Jerseys,Joe Mixon,Houston Texans,no,no,yes,Numbered to /599
+4,Numbers Game Jerseys,Bo Nix,Denver Broncos,no,no,yes,Numbered to /599
+5,Numbers Game Jerseys,Stefon Diggs,New England Patriots,no,no,yes,Numbered to /599
+6,Numbers Game Jerseys,Jayden Daniels,Washington Commanders,no,no,yes,Numbered to /599
+7,Numbers Game Jerseys,Dak Prescott,Dallas Cowboys,no,no,yes,Numbered to /599
+8,Numbers Game Jerseys,CeeDee Lamb,Dallas Cowboys,no,no,yes,Numbered to /599
+9,Numbers Game Jerseys,Puka Nacua,Los Angeles Rams,no,no,yes,Numbered to /599
+10,Numbers Game Jerseys,Josh Allen,Buffalo Bills,no,no,yes,Numbered to /599
+11,Numbers Game Jerseys,Keon Coleman,Buffalo Bills,no,no,yes,Numbered to /599
+12,Numbers Game Jerseys,Jalen Hurts,Philadelphia Eagles,no,no,yes,Numbered to /599
+13,Numbers Game Jerseys,Cooper DeJean,Philadelphia Eagles,no,no,yes,Numbered to /599
+14,Numbers Game Jerseys,Lamar Jackson,Baltimore Ravens,no,no,yes,Numbered to /599
+15,Numbers Game Jerseys,Derrick Henry,Baltimore Ravens,no,no,yes,Numbered to /599
+16,Numbers Game Jerseys,Tyreek Hill,Miami Dolphins,no,no,yes,Numbered to /599
+17,Numbers Game Jerseys,Tua Tagovailoa,Miami Dolphins,no,no,yes,Numbered to /599
+18,Numbers Game Jerseys,Trevor Lawrence,Jacksonville Jaguars,no,no,yes,Numbered to /599
+19,Numbers Game Jerseys,Brian Thomas Jr.,Jacksonville Jaguars,no,no,yes,Numbered to /599
+20,Numbers Game Jerseys,Jaxon Smith-Njigba,Seattle Seahawks,no,no,yes,Numbered to /599
+21,Numbers Game Jerseys,Ja'Marr Chase,Cincinnati Bengals,no,no,yes,Numbered to /599
+22,Numbers Game Jerseys,Travis Kelce,Kansas City Chiefs,no,no,yes,Numbered to /599
+23,Numbers Game Jerseys,Xavier Worthy,Kansas City Chiefs,no,no,yes,Numbered to /599
+24,Numbers Game Jerseys,Chris Olave,New Orleans Saints,no,no,yes,Numbered to /599
+25,Numbers Game Jerseys,Christian McCaffrey,San Francisco 49ers,no,no,yes,Numbered to /599
+26,Numbers Game Jerseys,Drake Maye,New England Patriots,no,no,yes,Numbered to /599
+27,Numbers Game Jerseys,Kyren Williams,Los Angeles Rams,no,no,yes,Numbered to /599
+28,Numbers Game Jerseys,Cooper Kupp,Seattle Seahawks,no,no,yes,Numbered to /599
+29,Numbers Game Jerseys,Bijan Robinson,Atlanta Falcons,no,no,yes,Numbered to /599
+30,Numbers Game Jerseys,Michael Penix Jr.,Atlanta Falcons,no,no,yes,Numbered to /599
+1,Throwback Threads Singles,Barry Sanders,Detroit Lions,no,no,yes,Numbered to /499
+2,Throwback Threads Singles,Eddie George,Tennessee Titans,no,no,yes,Numbered to /499
+3,Throwback Threads Singles,Terry Bradshaw,Pittsburgh Steelers,no,no,yes,Numbered to /499
+4,Throwback Threads Singles,Joey Porter,Pittsburgh Steelers,no,no,yes,Numbered to /499
+5,Throwback Threads Singles,Edgerrin James,Indianapolis Colts,no,no,yes,Numbered to /499
+6,Throwback Threads Singles,Archie Manning,New Orleans Saints,no,no,yes,Numbered to /499
+7,Throwback Threads Singles,Brian Dawkins,Philadelphia Eagles,no,no,yes,Numbered to /499
+8,Throwback Threads Singles,Isaac Bruce,St. Louis Rams,no,no,yes,Numbered to /499
+9,Throwback Threads Singles,Adam Vinatieri,New England Patriots,no,no,yes,Numbered to /499
+10,Throwback Threads Singles,Deion Sanders,Dallas Cowboys,no,no,yes,Numbered to /499
+11,Throwback Threads Singles,Joe Thomas,Cleveland Browns,no,no,yes,Numbered to /499
+12,Throwback Threads Singles,Phil Simms,New York Giants,no,no,yes,Numbered to /499
+13,Throwback Threads Singles,Steve Tasker,Buffalo Bills,no,no,yes,Numbered to /499
+14,Throwback Threads Singles,Kellen Winslow,San Diego Chargers,no,no,yes,Numbered to /499
+15,Throwback Threads Singles,John Jefferson,San Diego Chargers,no,no,yes,Numbered to /499
+16,Throwback Threads Singles,Reggie Wayne,Indianapolis Colts,no,no,yes,Numbered to /499
+17,Throwback Threads Singles,Ben Coates,New England Patriots,no,no,yes,Numbered to /499
+18,Throwback Threads Singles,Willie Gault,Chicago Bears,no,no,yes,Numbered to /499
+19,Throwback Threads Singles,Howie Long,Los Angeles Raiders,no,no,yes,Numbered to /499
+20,Throwback Threads Singles,Terrell Owens,Dallas Cowboys,no,no,yes,Numbered to /499
+1,Throwback Threads Doubles,Torry Holt; Isaac Bruce,St. Louis Rams,no,no,yes,Numbered to /99
+2,Throwback Threads Doubles,Kellen Winslow; John Jefferson,San Diego Chargers,no,no,yes,Numbered to /99
+3,Throwback Threads Doubles,Drew Brees,,no,no,yes,Numbered to /99; Multi-player card: San Diego Chargers/New Orleans Saints
+4,Throwback Threads Doubles,Roger Staubach; Terry Bradshaw,,no,no,yes,"Numbered to /99; Multi-player card: Roger Staubach (Dallas Cowboys), Terry Bradshaw (Pittsburgh Steelers)"
+5,Throwback Threads Doubles,Drew Pearson; Michael Irvin,Dallas Cowboys,no,no,yes,Numbered to /99
+6,Throwback Threads Doubles,Ahmad Rashad; Cris Carter,Minnesota Vikings,no,no,yes,Numbered to /99
+7,Throwback Threads Doubles,Jimmy Graham; Jeremy Shockey,New Orleans Saints,no,no,yes,Numbered to /99
+8,Throwback Threads Doubles,Joe Greene; Randy White,,no,no,yes,"Numbered to /99; Multi-player card: Joe Greene (Pittsburgh Steelers), Randy White (Dallas Cowboys)"
+9,Throwback Threads Doubles,Terrell Owens,,no,no,yes,Numbered to /99; Multi-player card: Philadelphia Eagles/Dallas Cowboys
+10,Throwback Threads Doubles,Kordell Stewart; Ben Roethlisberger,Pittsburgh Steelers,no,no,yes,Numbered to /99
+1,2007 Elite,Micah Parsons,Dallas Cowboys,no,no,no,Numbered to /299
+2,2007 Elite,Malik Nabers,New York Giants,no,no,no,Numbered to /299
+3,2007 Elite,Jalen Hurts,Philadelphia Eagles,no,no,no,Numbered to /299
+4,2007 Elite,Jayden Daniels,Washington Commanders,no,no,no,Numbered to /299
+5,2007 Elite,Josh Allen,Buffalo Bills,no,no,no,Numbered to /299
+6,2007 Elite,Tyreek Hill,Miami Dolphins,no,no,no,Numbered to /299
+7,2007 Elite,Drake Maye,New England Patriots,no,no,no,Numbered to /299
+8,2007 Elite,Garrett Wilson,New York Jets,no,no,no,Numbered to /299
+9,2007 Elite,Marvin Harrison Jr.,Arizona Cardinals,no,no,no,Numbered to /299
+10,2007 Elite,Cooper Kupp,Seattle Seahawks,no,no,no,Numbered to /299
+11,2007 Elite,Brock Purdy,San Francisco 49ers,no,no,no,Numbered to /299
+12,2007 Elite,Jaxon Smith-Njigba,Seattle Seahawks,no,no,no,Numbered to /299
+13,2007 Elite,Bo Nix,Denver Broncos,no,no,no,Numbered to /299
+14,2007 Elite,Patrick Mahomes II,Kansas City Chiefs,no,no,no,Numbered to /299
+15,2007 Elite,Brock Bowers,Las Vegas Raiders,no,no,no,Numbered to /299
+16,2007 Elite,Ladd McConkey,Los Angeles Chargers,no,no,no,Numbered to /299
+17,2007 Elite,Caleb Williams,Chicago Bears,no,no,no,Numbered to /299
+18,2007 Elite,Amon-Ra St. Brown,Detroit Lions,no,no,no,Numbered to /299
+19,2007 Elite,Jordan Love,Green Bay Packers,no,no,no,Numbered to /299
+20,2007 Elite,Jordan Addison,Minnesota Vikings,no,no,no,Numbered to /299
+21,2007 Elite,C.J. Stroud,Houston Texans,no,no,no,Numbered to /299
+22,2007 Elite,Jonathan Taylor,Indianapolis Colts,no,no,no,Numbered to /299
+23,2007 Elite,Brian Thomas Jr.,Jacksonville Jaguars,no,no,no,Numbered to /299
+24,2007 Elite,Calvin Ridley,Tennessee Titans,no,no,no,Numbered to /299
+25,2007 Elite,Lamar Jackson,Baltimore Ravens,no,no,no,Numbered to /299
+26,2007 Elite,Joe Burrow,Cincinnati Bengals,no,no,no,Numbered to /299
+27,2007 Elite,Myles Garrett,Cleveland Browns,no,no,no,Numbered to /299
+28,2007 Elite,Najee Harris,Los Angeles Chargers,no,no,no,Numbered to /299
+29,2007 Elite,Michael Penix Jr.,Atlanta Falcons,no,no,no,Numbered to /299
+30,2007 Elite,Bryce Young,Carolina Panthers,no,no,no,Numbered to /299
+31,2007 Elite,Alvin Kamara,New Orleans Saints,no,no,no,Numbered to /299
+32,2007 Elite,Mike Evans,Tampa Bay Buccaneers,no,no,no,Numbered to /299
+33,2007 Elite,Saquon Barkley,Philadelphia Eagles,no,no,no,Numbered to /299
+34,2007 Elite,CeeDee Lamb,Dallas Cowboys,no,no,no,Numbered to /299
+35,2007 Elite,Terry McLaurin,Washington Commanders,no,no,no,Numbered to /299
+36,2007 Elite,James Cook,Buffalo Bills,no,no,no,Numbered to /299
+37,2007 Elite,De'Von Achane,Miami Dolphins,no,no,no,Numbered to /299
+38,2007 Elite,Justin Jefferson,Minnesota Vikings,no,no,no,Numbered to /299
+39,2007 Elite,Jahmyr Gibbs,Detroit Lions,no,no,no,Numbered to /299
+40,2007 Elite,Ja'Marr Chase,Cincinnati Bengals,no,no,no,Numbered to /299
+41,2007 Elite,Derrick Henry,Baltimore Ravens,no,no,no,Numbered to /299
+42,2007 Elite,Will Anderson Jr.,Houston Texans,no,no,no,Numbered to /299
+43,2007 Elite,Trevor Lawrence,Jacksonville Jaguars,no,no,no,Numbered to /299
+44,2007 Elite,Baker Mayfield,Tampa Bay Buccaneers,no,no,no,Numbered to /299
+45,2007 Elite,Bijan Robinson,Atlanta Falcons,no,no,no,Numbered to /299
+46,2007 Elite,Patrick Surtain II,Denver Broncos,no,no,no,Numbered to /299
+47,2007 Elite,Justin Herbert,Los Angeles Chargers,no,no,no,Numbered to /299
+48,2007 Elite,Travis Kelce,Kansas City Chiefs,no,no,no,Numbered to /299
+49,2007 Elite,Matthew Stafford,Los Angeles Rams,no,no,no,Numbered to /299
+50,2007 Elite,Deebo Samuel,Washington Commanders,no,no,no,Numbered to /299
+1,2007 Elite Rookies,Tetairoa McMillan,Carolina Panthers,yes,no,no,Numbered to /299
+2,2007 Elite Rookies,Jack Bech,Las Vegas Raiders,yes,no,no,Numbered to /299
+3,2007 Elite Rookies,Cam Ward,Tennessee Titans,yes,no,no,Numbered to /299
+4,2007 Elite Rookies,Ashton Jeanty,Las Vegas Raiders,yes,no,no,Numbered to /299
+5,2007 Elite Rookies,Colston Loveland,Chicago Bears,yes,no,no,Numbered to /299
+6,2007 Elite Rookies,Malaki Starks,Baltimore Ravens,yes,no,no,Numbered to /299
+7,2007 Elite Rookies,Luther Burden III,Chicago Bears,yes,no,no,Numbered to /299
+8,2007 Elite Rookies,Savion Williams,Green Bay Packers,yes,no,no,Numbered to /299
+9,2007 Elite Rookies,Jalen Milroe,Seattle Seahawks,yes,no,no,Numbered to /299
+10,2007 Elite Rookies,Kaleb Johnson,Pittsburgh Steelers,yes,no,no,Numbered to /299
+11,2007 Elite Rookies,Cam Skattebo,New York Giants,yes,no,no,Numbered to /299
+12,2007 Elite Rookies,Travis Hunter,Jacksonville Jaguars,yes,no,no,Numbered to /299
+13,2007 Elite Rookies,Isaiah Bond,Las Vegas Raiders,yes,no,no,Numbered to /299
+14,2007 Elite Rookies,Tez Johnson,Tampa Bay Buccaneers,yes,no,no,Numbered to /299
+15,2007 Elite Rookies,Shedeur Sanders,Cleveland Browns,yes,no,no,Numbered to /299
+16,2007 Elite Rookies,Tyler Warren,Indianapolis Colts,yes,no,no,Numbered to /299
+17,2007 Elite Rookies,Omarion Hampton,Los Angeles Chargers,yes,no,no,Numbered to /299
+18,2007 Elite Rookies,Abdul Carter,New York Giants,yes,no,no,Numbered to /299
+19,2007 Elite Rookies,Tre Harris,Los Angeles Chargers,yes,no,no,Numbered to /299
+20,2007 Elite Rookies,Jalen Royals,Kansas City Chiefs,yes,no,no,Numbered to /299
+21,2007 Elite Rookies,Dillon Gabriel,Cleveland Browns,yes,no,no,Numbered to /299
+22,2007 Elite Rookies,Harold Fannin Jr.,Cleveland Browns,yes,no,no,Numbered to /299
+23,2007 Elite Rookies,TreVeyon Henderson,New England Patriots,yes,no,no,Numbered to /299
+24,2007 Elite Rookies,Mason Graham,Cleveland Browns,yes,no,no,Numbered to /299
+25,2007 Elite Rookies,Emeka Egbuka,Tampa Bay Buccaneers,yes,no,no,Numbered to /299
+26,2007 Elite Rookies,Matthew Golden,Green Bay Packers,yes,no,no,Numbered to /299
+27,2007 Elite Rookies,Jaxson Dart,New York Giants,yes,no,no,Numbered to /299
+28,2007 Elite Rookies,Ollie Gordon II,Miami Dolphins,yes,no,no,Numbered to /299
+29,2007 Elite Rookies,Dylan Sampson,Cleveland Browns,yes,no,no,Numbered to /299
+30,2007 Elite Rookies,James Pearce Jr.,Atlanta Falcons,yes,no,no,Numbered to /299
+31,2007 Elite Rookies,Elic Ayomanor,Tennessee Titans,yes,no,no,Numbered to /299
+32,2007 Elite Rookies,Isaac TeSlaa,Detroit Lions,yes,no,no,Numbered to /299
+33,2007 Elite Rookies,Will Howard,Pittsburgh Steelers,yes,no,no,Numbered to /299
+34,2007 Elite Rookies,Gunnar Helm,Tennessee Titans,yes,no,no,Numbered to /299
+35,2007 Elite Rookies,Woody Marks,Houston Texans,yes,no,no,Numbered to /299
+36,2007 Elite Rookies,Mykel Williams,San Francisco 49ers,yes,no,no,Numbered to /299
+37,2007 Elite Rookies,Tai Felton,Minnesota Vikings,yes,no,no,Numbered to /299
+38,2007 Elite Rookies,Xavier Restrepo,Tennessee Titans,yes,no,no,Numbered to /299
+39,2007 Elite Rookies,Quinn Ewers,Miami Dolphins,yes,no,no,Numbered to /299
+40,2007 Elite Rookies,Mason Taylor,New York Jets,yes,no,no,Numbered to /299
+41,2007 Elite Rookies,Devin Neal,New Orleans Saints,yes,no,no,Numbered to /299
+42,2007 Elite Rookies,Will Johnson,Arizona Cardinals,yes,no,no,Numbered to /299
+43,2007 Elite Rookies,Jayden Higgins,Houston Texans,yes,no,no,Numbered to /299
+44,2007 Elite Rookies,Kaden Prather,Buffalo Bills,yes,no,no,Numbered to /299
+45,2007 Elite Rookies,Riley Leonard,Indianapolis Colts,yes,no,no,Numbered to /299
+46,2007 Elite Rookies,DJ Giddens,Indianapolis Colts,yes,no,no,Numbered to /299
+47,2007 Elite Rookies,Kyle McCord,Philadelphia Eagles,yes,no,no,Numbered to /299
+48,2007 Elite Rookies,Nic Scourton,Carolina Panthers,yes,no,no,Numbered to /299
+49,2007 Elite Rookies,Luke Lachey,Houston Texans,yes,no,no,Numbered to /299
+50,2007 Elite Rookies,Phil Mafah,Dallas Cowboys,yes,no,no,Numbered to /299
+1,Ath-Elite,Brock Bowers,Las Vegas Raiders,no,no,no,
+2,Ath-Elite,Caleb Williams,Chicago Bears,no,no,no,
+3,Ath-Elite,C.J. Stroud,Houston Texans,no,no,no,
+4,Ath-Elite,Malik Nabers,New York Giants,no,no,no,
+5,Ath-Elite,Brian Thomas Jr.,Jacksonville Jaguars,no,no,no,
+6,Ath-Elite,Bo Nix,Denver Broncos,no,no,no,
+7,Ath-Elite,CeeDee Lamb,Dallas Cowboys,no,no,no,
+8,Ath-Elite,Derrick Henry,Baltimore Ravens,no,no,no,
+9,Ath-Elite,Christian McCaffrey,San Francisco 49ers,no,no,no,
+10,Ath-Elite,Ja'Marr Chase,Cincinnati Bengals,no,no,no,
+11,Ath-Elite,Jayden Daniels,Washington Commanders,no,no,no,
+12,Ath-Elite,Travis Hunter,Jacksonville Jaguars,no,no,no,
+13,Ath-Elite,Shedeur Sanders,Cleveland Browns,no,no,no,
+14,Ath-Elite,Ashton Jeanty,Las Vegas Raiders,no,no,no,
+15,Ath-Elite,Patrick Mahomes II,Kansas City Chiefs,no,no,no,
+16,Ath-Elite,Jahmyr Gibbs,Detroit Lions,no,no,no,
+17,Ath-Elite,Michael Penix Jr.,Atlanta Falcons,no,no,no,
+18,Ath-Elite,Myles Garrett,Cleveland Browns,no,no,no,
+19,Ath-Elite,Justin Jefferson,Minnesota Vikings,no,no,no,
+20,Ath-Elite,Jared Verse,Los Angeles Rams,no,no,no,
+1,Elite Deck,Patrick Mahomes II,Kansas City Chiefs,no,no,no,Numbered to /799
+2,Elite Deck,Joe Burrow,Cincinnati Bengals,no,no,no,Numbered to /799
+3,Elite Deck,Lamar Jackson,Baltimore Ravens,no,no,no,Numbered to /799
+4,Elite Deck,Jayden Daniels,Washington Commanders,no,no,no,Numbered to /799
+5,Elite Deck,Caleb Williams,Chicago Bears,no,no,no,Numbered to /799
+6,Elite Deck,Bo Nix,Denver Broncos,no,no,no,Numbered to /799
+7,Elite Deck,Josh Jacobs,Green Bay Packers,no,no,no,Numbered to /799
+8,Elite Deck,T.J. Watt,Pittsburgh Steelers,no,no,no,Numbered to /799
+9,Elite Deck,Micah Parsons,Dallas Cowboys,no,no,no,Numbered to /799
+10,Elite Deck,Josh Allen,Buffalo Bills,no,no,no,Numbered to /799
+11,Elite Deck,Myles Garrett,Cleveland Browns,no,no,no,Numbered to /799
+12,Elite Deck,Larry Fitzgerald,Arizona Cardinals,no,no,no,Numbered to /799
+13,Elite Deck,Calvin Johnson,Detroit Lions,no,no,no,Numbered to /799
+14,Elite Deck,C.J. Stroud,Houston Texans,no,no,no,Numbered to /799
+15,Elite Deck,Peyton Manning,Indianapolis Colts,no,no,no,Numbered to /799
+16,Elite Deck,Justin Jefferson,Minnesota Vikings,no,no,no,Numbered to /799
+17,Elite Deck,Jalen Hurts,Philadelphia Eagles,no,no,no,Numbered to /799
+18,Elite Deck,Brock Purdy,San Francisco 49ers,no,no,no,Numbered to /799
+19,Elite Deck,Baker Mayfield,Tampa Bay Buccaneers,no,no,no,Numbered to /799
+20,Elite Deck,Tyreek Hill,Miami Dolphins,no,no,no,Numbered to /799
+1,Elitist,Lamar Jackson,Baltimore Ravens,no,no,no,Numbered to /799
+2,Elitist,A.J. Brown,Philadelphia Eagles,no,no,no,Numbered to /799
+3,Elitist,Puka Nacua,Los Angeles Rams,no,no,no,Numbered to /799
+4,Elitist,Brock Bowers,Las Vegas Raiders,no,no,no,Numbered to /799
+5,Elitist,Jahmyr Gibbs,Detroit Lions,no,no,no,Numbered to /799
+6,Elitist,Josh Jacobs,Green Bay Packers,no,no,no,Numbered to /799
+7,Elitist,Travis Kelce,Kansas City Chiefs,no,no,no,Numbered to /799
+8,Elitist,Ja'Marr Chase,Cincinnati Bengals,no,no,no,Numbered to /799
+9,Elitist,Justin Jefferson,Minnesota Vikings,no,no,no,Numbered to /799
+10,Elitist,Patrick Mahomes II,Kansas City Chiefs,no,no,no,Numbered to /799
+1,Extra Edition,Ashton Jeanty,Las Vegas Raiders,no,no,no,Numbered to /799
+2,Extra Edition,Travis Hunter,Jacksonville Jaguars,no,no,no,Numbered to /799
+3,Extra Edition,Cam Ward,Tennessee Titans,no,no,no,Numbered to /799
+4,Extra Edition,Tyler Warren,Indianapolis Colts,no,no,no,Numbered to /799
+5,Extra Edition,Mason Graham,Cleveland Browns,no,no,no,Numbered to /799
+6,Extra Edition,Emeka Egbuka,Tampa Bay Buccaneers,no,no,no,Numbered to /799
+7,Extra Edition,Shedeur Sanders,Cleveland Browns,no,no,no,Numbered to /799
+8,Extra Edition,Quinshon Judkins,Cleveland Browns,no,no,no,Numbered to /799
+9,Extra Edition,Jaxson Dart,New York Giants,no,no,no,Numbered to /799
+10,Extra Edition,Matthew Golden,Green Bay Packers,no,no,no,Numbered to /799
+11,Extra Edition,Colston Loveland,Chicago Bears,no,no,no,Numbered to /799
+12,Extra Edition,Abdul Carter,New York Giants,no,no,no,Numbered to /799
+13,Extra Edition,Tetairoa McMillan,Carolina Panthers,no,no,no,Numbered to /799
+14,Extra Edition,Will Howard,Pittsburgh Steelers,no,no,no,Numbered to /799
+15,Extra Edition,Luther Burden III,Chicago Bears,no,no,no,Numbered to /799
+16,Extra Edition,Jalen Milroe,Seattle Seahawks,no,no,no,Numbered to /799
+17,Extra Edition,TreVeyon Henderson,New England Patriots,no,no,no,Numbered to /799
+18,Extra Edition,Xavier Restrepo,Tennessee Titans,no,no,no,Numbered to /799
+19,Extra Edition,Quinn Ewers,Miami Dolphins,no,no,no,Numbered to /799
+20,Extra Edition,Mykel Williams,San Francisco 49ers,no,no,no,Numbered to /799
+1,Field Vision,Tua Tagovailoa,Miami Dolphins,no,no,no,Numbered to /799
+2,Field Vision,Kyren Williams,Los Angeles Rams,no,no,no,Numbered to /799
+3,Field Vision,Nico Collins,Houston Texans,no,no,no,Numbered to /799
+4,Field Vision,Kyle Hamilton,Baltimore Ravens,no,no,no,Numbered to /799
+5,Field Vision,Baker Mayfield,Tampa Bay Buccaneers,no,no,no,Numbered to /799
+6,Field Vision,Jared Verse,Los Angeles Rams,no,no,no,Numbered to /799
+7,Field Vision,Jaxon Smith-Njigba,Seattle Seahawks,no,no,no,Numbered to /799
+8,Field Vision,Jahmyr Gibbs,Detroit Lions,no,no,no,Numbered to /799
+9,Field Vision,Michael Penix Jr.,Atlanta Falcons,no,no,no,Numbered to /799
+10,Field Vision,Jayden Reed,Green Bay Packers,no,no,no,Numbered to /799
+1,First Class,Jayden Daniels,Washington Commanders,no,no,no,
+2,First Class,C.J. Stroud,Houston Texans,no,no,no,
+3,First Class,Garrett Wilson,New York Jets,no,no,no,
+4,First Class,Ja'Marr Chase,Cincinnati Bengals,no,no,no,
+5,First Class,Justin Herbert,Los Angeles Chargers,no,no,no,
+6,First Class,Dak Prescott,Dallas Cowboys,no,no,no,
+7,First Class,Matt Ryan,Atlanta Falcons,no,no,no,
+8,First Class,Adrian Peterson,Minnesota Vikings,no,no,no,
+9,First Class,Vince Young,Tennessee Titans,no,no,no,
+10,First Class,Ben Roethlisberger,Pittsburgh Steelers,no,no,no,
+11,First Class,Clinton Portis,Denver Broncos,no,no,no,
+12,First Class,Randy Moss,Minnesota Vikings,no,no,no,
+13,First Class,Eddie George,Houston Oilers,no,no,no,
+14,First Class,Marshall Faulk,Indianapolis Colts,no,no,no,
+15,First Class,Emmitt Smith,Dallas Cowboys,no,no,no,
+16,First Class,Eric Dickerson,Los Angeles Rams,no,no,no,
+17,First Class,Tony Dorsett,Dallas Cowboys,no,no,no,
+18,First Class,Calvin Hill,Dallas Cowboys,no,no,no,
+1,Full Throttle,KaVontae Turpin,Dallas Cowboys,no,no,no,Numbered to /799
+2,Full Throttle,Brian Thomas Jr.,Jacksonville Jaguars,no,no,no,Numbered to /799
+3,Full Throttle,Jahmyr Gibbs,Detroit Lions,no,no,no,Numbered to /799
+4,Full Throttle,Saquon Barkley,Philadelphia Eagles,no,no,no,Numbered to /799
+5,Full Throttle,Nico Collins,Houston Texans,no,no,no,Numbered to /799
+6,Full Throttle,James Cook,Buffalo Bills,no,no,no,Numbered to /799
+7,Full Throttle,Jordan Addison,Minnesota Vikings,no,no,no,Numbered to /799
+8,Full Throttle,Derrick Henry,Baltimore Ravens,no,no,no,Numbered to /799
+9,Full Throttle,Jerome Ford,Cleveland Browns,no,no,no,Numbered to /799
+10,Full Throttle,Jonathan Taylor,Indianapolis Colts,no,no,no,Numbered to /799
+11,Full Throttle,Xavier Worthy,Kansas City Chiefs,no,no,no,Numbered to /799
+12,Full Throttle,Marvin Mims,Denver Broncos,no,no,no,Numbered to /799
+13,Full Throttle,De'Von Achane,Miami Dolphins,no,no,no,Numbered to /799
+14,Full Throttle,Jameson Williams,Detroit Lions,no,no,no,Numbered to /799
+15,Full Throttle,Malik Nabers,New York Giants,no,no,no,Numbered to /799
+16,Full Throttle,Kyler Murray,Arizona Cardinals,no,no,no,Numbered to /799
+17,Full Throttle,Chase Brown,Cincinnati Bengals,no,no,no,Numbered to /799
+18,Full Throttle,Jerry Jeudy,Cleveland Browns,no,no,no,Numbered to /799
+19,Full Throttle,Terry McLaurin,Washington Commanders,no,no,no,Numbered to /799
+20,Full Throttle,Justin Herbert,Los Angeles Chargers,no,no,no,Numbered to /799
+21,Full Throttle,Ja'Marr Chase,Cincinnati Bengals,no,no,no,Numbered to /799
+22,Full Throttle,Bijan Robinson,Atlanta Falcons,no,no,no,Numbered to /799
+23,Full Throttle,Jayden Reed,Green Bay Packers,no,no,no,Numbered to /799
+24,Full Throttle,Drake Maye,New England Patriots,no,no,no,Numbered to /799
+25,Full Throttle,Deebo Samuel,San Francisco 49ers,no,no,no,Numbered to /799
+1,GOATBound,Travis Kelce,Kansas City Chiefs,no,no,no,
+2,GOATBound,Travis Kelce,Kansas City Chiefs,no,no,no,
+3,GOATBound,Travis Kelce,Kansas City Chiefs,no,no,no,
+4,GOATBound,Travis Kelce,Kansas City Chiefs,no,no,no,
+5,GOATBound,Travis Kelce,Kansas City Chiefs,no,no,no,
+6,GOATBound,Barry Sanders,Detroit Lions,no,no,no,
+7,GOATBound,Barry Sanders,Detroit Lions,no,no,no,
+8,GOATBound,Barry Sanders,Detroit Lions,no,no,no,
+9,GOATBound,Barry Sanders,Detroit Lions,no,no,no,
+10,GOATBound,Barry Sanders,Detroit Lions,no,no,no,
+11,GOATBound,Barry Sanders,Detroit Lions,no,no,no,
+12,GOATBound,Barry Sanders,Detroit Lions,no,no,no,
+13,GOATBound,Randy Moss,Minnesota Vikings,no,no,no,
+14,GOATBound,Randy Moss,Minnesota Vikings,no,no,no,
+15,GOATBound,Randy Moss,Minnesota Vikings,no,no,no,
+16,GOATBound,Randy Moss,Minnesota Vikings,no,no,no,
+17,GOATBound,Darrelle Revis,New York Jets,no,no,no,
+18,GOATBound,Darrelle Revis,New York Jets,no,no,no,
+19,GOATBound,Darrelle Revis,New York Jets,no,no,no,
+20,GOATBound,Darrelle Revis,New York Jets,no,no,no,
+21,GOATBound,Darrelle Revis,New York Jets,no,no,no,
+1,High Life,Justin Jefferson,Minnesota Vikings,no,no,no,Numbered to /799
+2,High Life,George Pickens,Pittsburgh Steelers,no,no,no,Numbered to /799
+3,High Life,Marvin Harrison Jr.,Arizona Cardinals,no,no,no,Numbered to /799
+4,High Life,Mike Evans,Tampa Bay Buccaneers,no,no,no,Numbered to /799
+5,High Life,Malik Nabers,New York Giants,no,no,no,Numbered to /799
+6,High Life,Tee Higgins,Cincinnati Bengals,no,no,no,Numbered to /799
+7,High Life,Brian Thomas Jr.,Jacksonville Jaguars,no,no,no,Numbered to /799
+8,High Life,Puka Nacua,Los Angeles Rams,no,no,no,Numbered to /799
+9,High Life,Keon Coleman,Buffalo Bills,no,no,no,Numbered to /799
+10,High Life,CeeDee Lamb,Dallas Cowboys,no,no,no,Numbered to /799
+11,High Life,Amon-Ra St. Brown,Detroit Lions,no,no,no,Numbered to /799
+12,High Life,Terry McLaurin,Washington Commanders,no,no,no,Numbered to /799
+13,High Life,Brock Bowers,Las Vegas Raiders,no,no,no,Numbered to /799
+14,High Life,Ja'Marr Chase,Cincinnati Bengals,no,no,no,Numbered to /799
+15,High Life,DJ Moore,Chicago Bears,no,no,no,Numbered to /799
+1,LombardiBound,Terry Bradshaw,Pittsburgh Steelers,no,no,no,
+2,LombardiBound,Terry Bradshaw,Pittsburgh Steelers,no,no,no,
+3,LombardiBound,Terry Bradshaw,Pittsburgh Steelers,no,no,no,
+4,LombardiBound,Terry Bradshaw,Pittsburgh Steelers,no,no,no,
+5,LombardiBound,Terry Bradshaw,Pittsburgh Steelers,no,no,no,
+6,LombardiBound,Terry Bradshaw,Pittsburgh Steelers,no,no,no,
+7,LombardiBound,Terry Bradshaw,Pittsburgh Steelers,no,no,no,
+8,LombardiBound,Terry Bradshaw,Pittsburgh Steelers,no,no,no,
+9,LombardiBound,Eli Manning,New York Giants,no,no,no,
+10,LombardiBound,Eli Manning,New York Giants,no,no,no,
+11,LombardiBound,Eli Manning,New York Giants,no,no,no,
+12,LombardiBound,Eli Manning,New York Giants,no,no,no,
+13,LombardiBound,Eli Manning,New York Giants,no,no,no,
+14,LombardiBound,Eli Manning,New York Giants,no,no,no,
+15,LombardiBound,Eli Manning,New York Giants,no,no,no,
+16,LombardiBound,Ronnie Lott,San Francisco 49ers,no,no,no,
+17,LombardiBound,Ronnie Lott,San Francisco 49ers,no,no,no,
+18,LombardiBound,Ronnie Lott,San Francisco 49ers,no,no,no,
+19,LombardiBound,Ronnie Lott,San Francisco 49ers,no,no,no,
+1,MVPBound,Joe Burrow,Cincinnati Bengals,no,no,no,
+2,MVPBound,Joe Burrow,Cincinnati Bengals,no,no,no,
+3,MVPBound,Joe Burrow,Cincinnati Bengals,no,no,no,
+4,MVPBound,Joe Burrow,Cincinnati Bengals,no,no,no,
+5,MVPBound,Joe Burrow,Cincinnati Bengals,no,no,no,
+6,MVPBound,Joe Burrow,Cincinnati Bengals,no,no,no,
+7,MVPBound,Lamar Jackson,Baltimore Ravens,no,no,no,
+8,MVPBound,Lamar Jackson,Baltimore Ravens,no,no,no,
+9,MVPBound,Lamar Jackson,Baltimore Ravens,no,no,no,
+10,MVPBound,Lamar Jackson,Baltimore Ravens,no,no,no,
+11,MVPBound,Lamar Jackson,Baltimore Ravens,no,no,no,
+12,MVPBound,Lamar Jackson,Baltimore Ravens,no,no,no,
+13,MVPBound,Lamar Jackson,Baltimore Ravens,no,no,no,
+14,MVPBound,Patrick Mahomes II,Kansas City Chiefs,no,no,no,
+15,MVPBound,Patrick Mahomes II,Kansas City Chiefs,no,no,no,
+16,MVPBound,Patrick Mahomes II,Kansas City Chiefs,no,no,no,
+17,MVPBound,Patrick Mahomes II,Kansas City Chiefs,no,no,no,
+18,MVPBound,Patrick Mahomes II,Kansas City Chiefs,no,no,no,
+19,MVPBound,Patrick Mahomes II,Kansas City Chiefs,no,no,no,
+20,MVPBound,Patrick Mahomes II,Kansas City Chiefs,no,no,no,
+21,MVPBound,Patrick Mahomes II,Kansas City Chiefs,no,no,no,
+22,MVPBound,Patrick Mahomes II,Kansas City Chiefs,no,no,no,
+1,Rookie Elitist,Luther Burden III,Chicago Bears,yes,no,no,Numbered to /799
+2,Rookie Elitist,Ashton Jeanty,Las Vegas Raiders,yes,no,no,Numbered to /799
+3,Rookie Elitist,Shedeur Sanders,Cleveland Browns,yes,no,no,Numbered to /799
+4,Rookie Elitist,Tetairoa McMillan,Carolina Panthers,yes,no,no,Numbered to /799
+5,Rookie Elitist,Abdul Carter,New York Giants,yes,no,no,Numbered to /799
+6,Rookie Elitist,Travis Hunter,Jacksonville Jaguars,yes,no,no,Numbered to /799
+7,Rookie Elitist,Mason Graham,Cleveland Browns,yes,no,no,Numbered to /799
+8,Rookie Elitist,Cam Ward,Tennessee Titans,yes,no,no,Numbered to /799
+9,Rookie Elitist,Tyler Warren,Indianapolis Colts,yes,no,no,Numbered to /799
+10,Rookie Elitist,Emeka Egbuka,Tampa Bay Buccaneers,yes,no,no,Numbered to /799
+11,Rookie Elitist,Jaxson Dart,New York Giants,yes,no,no,Numbered to /799
+12,Rookie Elitist,Jalen Milroe,Seattle Seahawks,yes,no,no,Numbered to /799
+13,Rookie Elitist,Omarion Hampton,Los Angeles Chargers,yes,no,no,Numbered to /799
+14,Rookie Elitist,Cam Skattebo,New York Giants,yes,no,no,Numbered to /799
+15,Rookie Elitist,Will Howard,Pittsburgh Steelers,yes,no,no,Numbered to /799
+1,Rookie On Deck,Shedeur Sanders,Cleveland Browns,yes,no,no,Numbered to /799
+2,Rookie On Deck,Omarion Hampton,Los Angeles Chargers,yes,no,no,Numbered to /799
+3,Rookie On Deck,Luther Burden III,Chicago Bears,yes,no,no,Numbered to /799
+4,Rookie On Deck,Emeka Egbuka,Tampa Bay Buccaneers,yes,no,no,Numbered to /799
+5,Rookie On Deck,Tre Harris,Los Angeles Chargers,yes,no,no,Numbered to /799
+6,Rookie On Deck,Travis Hunter,Jacksonville Jaguars,yes,no,no,Numbered to /799
+7,Rookie On Deck,Abdul Carter,New York Giants,yes,no,no,Numbered to /799
+8,Rookie On Deck,Cam Ward,Tennessee Titans,yes,no,no,Numbered to /799
+9,Rookie On Deck,Ashton Jeanty,Las Vegas Raiders,yes,no,no,Numbered to /799
+10,Rookie On Deck,Tyler Warren,Indianapolis Colts,yes,no,no,Numbered to /799
+11,Rookie On Deck,Tetairoa McMillan,Carolina Panthers,yes,no,no,Numbered to /799
+12,Rookie On Deck,Isaiah Bond,Las Vegas Raiders,yes,no,no,Numbered to /799
+13,Rookie On Deck,Mason Graham,Cleveland Browns,yes,no,no,Numbered to /799
+14,Rookie On Deck,Jalen Milroe,Seattle Seahawks,yes,no,no,Numbered to /799
+15,Rookie On Deck,Kaleb Johnson,Pittsburgh Steelers,yes,no,no,Numbered to /799
+16,Rookie On Deck,Cam Skattebo,New York Giants,yes,no,no,Numbered to /799
+17,Rookie On Deck,Colston Loveland,Chicago Bears,yes,no,no,Numbered to /799
+18,Rookie On Deck,Will Johnson,Arizona Cardinals,yes,no,no,Numbered to /799
+19,Rookie On Deck,Xavier Restrepo,Tennessee Titans,yes,no,no,Numbered to /799
+20,Rookie On Deck,Jaxson Dart,New York Giants,yes,no,no,Numbered to /799
+1,Spellbound,Saquon Barkley,Philadelphia Eagles,no,no,no,Numbered to /799
+2,Spellbound,Saquon Barkley,Philadelphia Eagles,no,no,no,Numbered to /799
+3,Spellbound,Saquon Barkley,Philadelphia Eagles,no,no,no,Numbered to /799
+4,Spellbound,Saquon Barkley,Philadelphia Eagles,no,no,no,Numbered to /799
+5,Spellbound,Saquon Barkley,Philadelphia Eagles,no,no,no,Numbered to /799
+6,Spellbound,Saquon Barkley,Philadelphia Eagles,no,no,no,Numbered to /799
+7,Spellbound,Saquon Barkley,Philadelphia Eagles,no,no,no,Numbered to /799
+8,Spellbound,Jayden Daniels,Washington Commanders,no,no,no,Numbered to /799
+9,Spellbound,Jayden Daniels,Washington Commanders,no,no,no,Numbered to /799
+10,Spellbound,Jayden Daniels,Washington Commanders,no,no,no,Numbered to /799
+11,Spellbound,Jayden Daniels,Washington Commanders,no,no,no,Numbered to /799
+12,Spellbound,Jayden Daniels,Washington Commanders,no,no,no,Numbered to /799
+13,Spellbound,Jayden Daniels,Washington Commanders,no,no,no,Numbered to /799
+14,Spellbound,Jayden Daniels,Washington Commanders,no,no,no,Numbered to /799
+15,Spellbound,Ja'Marr Chase,Cincinnati Bengals,no,no,no,Numbered to /799
+16,Spellbound,Ja'Marr Chase,Cincinnati Bengals,no,no,no,Numbered to /799
+17,Spellbound,Ja'Marr Chase,Cincinnati Bengals,no,no,no,Numbered to /799
+18,Spellbound,Ja'Marr Chase,Cincinnati Bengals,no,no,no,Numbered to /799
+19,Spellbound,Ja'Marr Chase,Cincinnati Bengals,no,no,no,Numbered to /799
+20,Spellbound,Brock Bowers,Las Vegas Raiders,no,no,no,Numbered to /799
+21,Spellbound,Brock Bowers,Las Vegas Raiders,no,no,no,Numbered to /799
+22,Spellbound,Brock Bowers,Las Vegas Raiders,no,no,no,Numbered to /799
+23,Spellbound,Brock Bowers,Las Vegas Raiders,no,no,no,Numbered to /799
+24,Spellbound,Brock Bowers,Las Vegas Raiders,no,no,no,Numbered to /799
+25,Spellbound,Brock Bowers,Las Vegas Raiders,no,no,no,Numbered to /799
+26,Spellbound,Bo Nix,Denver Broncos,no,no,no,Numbered to /799
+27,Spellbound,Bo Nix,Denver Broncos,no,no,no,Numbered to /799
+28,Spellbound,Bo Nix,Denver Broncos,no,no,no,Numbered to /799
+29,Spellbound,Derrick Henry,Baltimore Ravens,no,no,no,Numbered to /799
+30,Spellbound,Derrick Henry,Baltimore Ravens,no,no,no,Numbered to /799
+31,Spellbound,Derrick Henry,Baltimore Ravens,no,no,no,Numbered to /799
+32,Spellbound,Derrick Henry,Baltimore Ravens,no,no,no,Numbered to /799
+33,Spellbound,Derrick Henry,Baltimore Ravens,no,no,no,Numbered to /799
+34,Spellbound,Justin Herbert,Los Angeles Chargers,no,no,no,Numbered to /799
+35,Spellbound,Justin Herbert,Los Angeles Chargers,no,no,no,Numbered to /799
+36,Spellbound,Justin Herbert,Los Angeles Chargers,no,no,no,Numbered to /799
+37,Spellbound,Justin Herbert,Los Angeles Chargers,no,no,no,Numbered to /799
+38,Spellbound,Justin Herbert,Los Angeles Chargers,no,no,no,Numbered to /799
+39,Spellbound,Justin Herbert,Los Angeles Chargers,no,no,no,Numbered to /799
+40,Spellbound,Justin Herbert,Los Angeles Chargers,no,no,no,Numbered to /799
+1,The Elite,Joe Burrow,Cincinnati Bengals,no,no,no,Numbered to /799
+2,The Elite,T.J. Watt,Pittsburgh Steelers,no,no,no,Numbered to /799
+3,The Elite,Aaron Jones,Minnesota Vikings,no,no,no,Numbered to /799
+4,The Elite,Xavier McKinney,Green Bay Packers,no,no,no,Numbered to /799
+5,The Elite,Jayden Daniels,Washington Commanders,no,no,no,Numbered to /799
+6,The Elite,CeeDee Lamb,Dallas Cowboys,no,no,no,Numbered to /799
+7,The Elite,Drake Maye,New England Patriots,no,no,no,Numbered to /799
+8,The Elite,Davante Adams,Los Angeles Rams,no,no,no,Numbered to /799
+9,The Elite,Patrick Mahomes II,Kansas City Chiefs,no,no,no,Numbered to /799
+10,The Elite,Brock Bowers,Las Vegas Raiders,no,no,no,Numbered to /799
+11,The Elite,Christian McCaffrey,San Francisco 49ers,no,no,no,Numbered to /799
+12,The Elite,Brian Thomas Jr.,Jacksonville Jaguars,no,no,no,Numbered to /799
+13,The Elite,C.J. Stroud,Houston Texans,no,no,no,Numbered to /799
+14,The Elite,Mike Evans,Tampa Bay Buccaneers,no,no,no,Numbered to /799
+15,The Elite,Bryce Young,Carolina Panthers,no,no,no,Numbered to /799
+1,Title Waves,Patrick Mahomes II,Kansas City Chiefs,no,no,no,Numbered to /799
+2,Title Waves,Terry Bradshaw,Pittsburgh Steelers,no,no,no,Numbered to /799
+3,Title Waves,Darren Woodson,Dallas Cowboys,no,no,no,Numbered to /799
+4,Title Waves,Charles Haley,San Francisco 49ers,no,no,no,Numbered to /799
+5,Title Waves,Vince Wilfork,New England Patriots,no,no,no,Numbered to /799
+6,Title Waves,Matthew Stafford,Los Angeles Rams,no,no,no,Numbered to /799
+7,Title Waves,Darrell Green,Washington Redskins,no,no,no,Numbered to /799
+8,Title Waves,Peyton Manning,Denver Broncos,no,no,no,Numbered to /799
+9,Title Waves,Michael Strahan,New York Giants,no,no,no,Numbered to /799
+10,Title Waves,Hines Ward,Pittsburgh Steelers,no,no,no,Numbered to /799

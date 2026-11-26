@@ -1,0 +1,836 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+3,Ascension Rookie Jersey Auto,Mike Green,Baltimore Ravens,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+4,Ascension Rookie Jersey Auto,Trevor Etienne,Carolina Panthers,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+5,Ascension Rookie Jersey Auto,Shedeur Sanders,Cleveland Browns,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+6,Ascension Rookie Jersey Auto,Mason Graham,Cleveland Browns,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+7,Ascension Rookie Jersey Auto,Harold Fannin Jr.,Cleveland Browns,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+8,Ascension Rookie Jersey Auto,Dylan Sampson,Cleveland Browns,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+9,Ascension Rookie Jersey Auto,Pat Bryant,Denver Broncos,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+10,Ascension Rookie Jersey Auto,Savion Williams,Green Bay Packers,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+11,Ascension Rookie Jersey Auto,Jaylin Noel,Houston Texans,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+12,Ascension Rookie Jersey Auto,Riley Leonard,Indianapolis Colts,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+13,Ascension Rookie Jersey Auto,DJ Giddens,Indianapolis Colts,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+14,Ascension Rookie Jersey Auto,Bhayshul Tuten,Jacksonville Jaguars,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+15,Ascension Rookie Jersey Auto,Travis Hunter,Jacksonville Jaguars,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+16,Ascension Rookie Jersey Auto,Jack Bech,Las Vegas Raiders,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+17,Ascension Rookie Jersey Auto,Tre Harris,Los Angeles Chargers,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+18,Ascension Rookie Jersey Auto,Terrance Ferguson,Los Angeles Rams,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+19,Ascension Rookie Jersey Auto,Quinn Ewers,Miami Dolphins,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+20,Ascension Rookie Jersey Auto,Ollie Gordon II,Miami Dolphins,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+21,Ascension Rookie Jersey Auto,Kyle Williams,New England Patriots,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+22,Ascension Rookie Jersey Auto,Tyler Shough,New Orleans Saints,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+23,Ascension Rookie Jersey Auto,Cam Skattebo,New York Giants,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+24,Ascension Rookie Jersey Auto,Kyle McCord,Philadelphia Eagles,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+25,Ascension Rookie Jersey Auto,Jack Sawyer,Pittsburgh Steelers,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+26,Ascension Rookie Jersey Auto,Will Howard,Pittsburgh Steelers,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+27,Ascension Rookie Jersey Auto,Mykel Williams,San Francisco 49ers,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+28,Ascension Rookie Jersey Auto,Jordan James,San Francisco 49ers,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+29,Ascension Rookie Jersey Auto,Kurtis Rourke,San Francisco 49ers,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+30,Ascension Rookie Jersey Auto,Elijah Arroyo,Seattle Seahawks,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+31,Ascension Rookie Jersey Auto,Jalen Milroe,Seattle Seahawks,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+32,Ascension Rookie Jersey Auto,Tez Johnson,Tampa Bay Buccaneers,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+33,Ascension Rookie Jersey Auto,Gunnar Helm,Tennessee Titans,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+34,Ascension Rookie Jersey Auto,Elic Ayomanor,Tennessee Titans,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+35,Ascension Rookie Jersey Auto,Jaylin Lane,Washington Commanders,yes,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+1,Base Autographs,Patrick Mahomes II,Kansas City Chiefs,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+3,Base Autographs,Jerome Ford,Cleveland Browns,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+5,Base Autographs,Josh Jacobs,Green Bay Packers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+6,Base Autographs,Bucky Irving,Tampa Bay Buccaneers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+7,Base Autographs,Michael Penix Jr.,Atlanta Falcons,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+9,Base Autographs,Tre Tucker,Las Vegas Raiders,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+10,Base Autographs,Derrick Henry,Baltimore Ravens,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+12,Base Autographs,DeVonta Smith,Philadelphia Eagles,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+14,Base Autographs,Devaughn Vele,Denver Broncos,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+15,Base Autographs,Trevor Lawrence,Jacksonville Jaguars,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+16,Base Autographs,Jevon Kearse,Tennessee Titans,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+17,Base Autographs,Braelon Allen,New York Jets,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+18,Base Autographs,Dan Fouts,San Diego Chargers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+20,Base Autographs,Broderick Thomas,Tampa Bay Buccaneers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+21,Base Autographs,Aidan Hutchinson,Detroit Lions,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+23,Base Autographs,Dalton Schultz,Houston Texans,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+24,Base Autographs,Camryn Bynum,Indianapolis Colts,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+25,Base Autographs,Keon Coleman,Buffalo Bills,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+27,Base Autographs,Trey Benson,Arizona Cardinals,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+28,Base Autographs,Russell Wilson,New York Giants,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+29,Base Autographs,Dak Prescott,Dallas Cowboys,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+32,Base Autographs,Zach Ertz,Washington Commanders,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+33,Base Autographs,Brock Purdy,San Francisco 49ers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+35,Base Autographs,Plaxico Burress,Pittsburgh Steelers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+36,Base Autographs,Marquise Brown,Kansas City Chiefs,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+37,Base Autographs,Mike Vrabel,New England Patriots,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+38,Base Autographs,J.J. McCarthy,Minnesota Vikings,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+39,Base Autographs,Jayden Reed,Green Bay Packers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+40,Base Autographs,Ray-Ray McCloud,Atlanta Falcons,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+42,Base Autographs,Sean McDermott,Buffalo Bills,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+43,Base Autographs,Tyreek Hill,Miami Dolphins,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+44,Base Autographs,Sam LaPorta,Detroit Lions,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+45,Base Autographs,Jaylon Johnson,Chicago Bears,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+46,Base Autographs,Arik Armstead,Jacksonville Jaguars,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+47,Base Autographs,Mike Haynes,Los Angeles Raiders,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+48,Base Autographs,Muhsin Muhammad,Carolina Panthers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+49,Base Autographs,Sam Darnold,Seattle Seahawks,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+50,Base Autographs,Ahmad Rashad,Minnesota Vikings,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+51,Base Autographs,Taysom Hill,New Orleans Saints,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+52,Base Autographs,Garrett Wilson,New York Jets,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+53,Base Autographs,Adonai Mitchell,Indianapolis Colts,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+54,Base Autographs,DeAngelo Hall,Atlanta Falcons,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+55,Base Autographs,Chris Chambers,Miami Dolphins,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+57,Base Autographs,Terry McLaurin,Washington Commanders,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+58,Base Autographs,Justin Herbert,Los Angeles Chargers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+61,Base Autographs,Chris Godwin,Tampa Bay Buccaneers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+62,Base Autographs,Jared Goff,Detroit Lions,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+63,Base Autographs,Tyler Nubin,New York Giants,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+64,Base Autographs,Willis McGahee,Buffalo Bills,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+65,Base Autographs,Vinny Testaverde,New York Jets,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+66,Base Autographs,Ladd McConkey,Los Angeles Chargers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+67,Base Autographs,Alex Highsmith,Pittsburgh Steelers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+69,Base Autographs,Jaxon Smith-Njigba,Seattle Seahawks,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+70,Base Autographs,Xavier Legette,Carolina Panthers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+71,Base Autographs,Joe Theismann,Washington Redskins,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+72,Base Autographs,Tykee Smith,Tampa Bay Buccaneers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+73,Base Autographs,Myles Garrett,Cleveland Browns,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+74,Base Autographs,Steve Spurrier,San Francisco 49ers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+76,Base Autographs,Tank Bigsby,Jacksonville Jaguars,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+79,Base Autographs,Talanoa Hufanga,Denver Broncos,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+80,Base Autographs,Trey McBride,Arizona Cardinals,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+81,Base Autographs,Ricky Williams,Baltimore Ravens,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+82,Base Autographs,Braden Fiske,Los Angeles Rams,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+86,Base Autographs,Hakeem Nicks,New York Giants,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+87,Base Autographs,Chris Olave,New Orleans Saints,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+88,Base Autographs,Ted Hendricks,Baltimore Colts,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+89,Base Autographs,Ben Roethlisberger,Pittsburgh Steelers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+90,Base Autographs,Lance Briggs,Chicago Bears,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+96,Base Autographs,Roquan Smith,Baltimore Ravens,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+97,Base Autographs,Hunter Henry,New England Patriots,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+100,Base Autographs,A.J. Green,Cincinnati Bengals,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+102,Base Autographs,Tua Tagovailoa,Miami Dolphins,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+103,Base Autographs,Austin Ekeler,Washington Commanders,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+104,Base Autographs,Tyree Wilson,Las Vegas Raiders,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+105,Base Autographs,Tyrone Tracy Jr.,New York Giants,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+109,Base Autographs,Zach Charbonnet,Seattle Seahawks,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+110,Base Autographs,David Njoku,Cleveland Browns,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+112,Base Autographs,Bijan Robinson,Atlanta Falcons,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+115,Base Autographs,Ricky Pearsall,San Francisco 49ers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+116,Base Autographs,Nick Sirianni,Philadelphia Eagles,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+119,Base Autographs,Puka Nacua,Los Angeles Rams,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+120,Base Autographs,Kyle Shanahan,San Francisco 49ers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+122,Base Autographs,Dalton Kincaid,Buffalo Bills,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+123,Base Autographs,D’Andre Swift,Chicago Bears,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+124,Base Autographs,Jay Novacek,Dallas Cowboys,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+125,Base Autographs,CeeDee Lamb,Dallas Cowboys,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+127,Base Autographs,Michael Pittman Jr.,Indianapolis Colts,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+130,Base Autographs,Joe Horn,Kansas City Chiefs,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+131,Base Autographs,John Lynch,Denver Broncos,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+132,Base Autographs,Tee Higgins,Cincinnati Bengals,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+133,Base Autographs,Evan Williams,Green Bay Packers,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+135,Base Autographs,Justin Jefferson,Minnesota Vikings,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+137,Base Autographs,Torry Holt,St. Louis Rams,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+139,Base Autographs,Jim Zorn,Seattle Seahawks,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+142,Base Autographs,DeSean Jackson,Philadelphia Eagles,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+145,Base Autographs,Jonathan Taylor,Indianapolis Colts,no,yes,no,"On-card autograph parallel of the corresponding Base card; numbered, print run varies by color (see parallels)."
+151,Base Rookie Autographs,Jalen Milroe,Seattle Seahawks,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+152,Base Rookie Autographs,Terrance Ferguson,Los Angeles Rams,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+153,Base Rookie Autographs,Savion Williams,Green Bay Packers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+154,Base Rookie Autographs,Shedeur Sanders,Cleveland Browns,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+155,Base Rookie Autographs,Tetairoa McMillan,Carolina Panthers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+156,Base Rookie Autographs,Jalen Royals,Kansas City Chiefs,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+157,Base Rookie Autographs,Travis Hunter,Jacksonville Jaguars,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+158,Base Rookie Autographs,Ashton Jeanty,Las Vegas Raiders,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+159,Base Rookie Autographs,Quinn Ewers,Miami Dolphins,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+160,Base Rookie Autographs,Tre Harris,Los Angeles Chargers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+161,Base Rookie Autographs,Jaylin Noel,Houston Texans,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+162,Base Rookie Autographs,Mason Graham,Cleveland Browns,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+163,Base Rookie Autographs,Kyle Williams,New England Patriots,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+164,Base Rookie Autographs,Mykel Williams,San Francisco 49ers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+165,Base Rookie Autographs,Will Howard,Pittsburgh Steelers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+166,Base Rookie Autographs,Tez Johnson,Tampa Bay Buccaneers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+167,Base Rookie Autographs,Elic Ayomanor,Tennessee Titans,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+168,Base Rookie Autographs,Cam Skattebo,New York Giants,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+169,Base Rookie Autographs,Tyler Shough,New Orleans Saints,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+170,Base Rookie Autographs,Riley Leonard,Indianapolis Colts,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+171,Base Rookie Autographs,Tai Felton,Minnesota Vikings,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+172,Base Rookie Autographs,Mason Taylor,New York Jets,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+173,Base Rookie Autographs,Kyle McCord,Philadelphia Eagles,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+174,Base Rookie Autographs,Matthew Golden,Green Bay Packers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+175,Base Rookie Autographs,Dillon Gabriel,Cleveland Browns,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+176,Base Rookie Autographs,RJ Harvey,Denver Broncos,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+177,Base Rookie Autographs,Abdul Carter,New York Giants,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+178,Base Rookie Autographs,Elijah Arroyo,Seattle Seahawks,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+179,Base Rookie Autographs,Colston Loveland,Chicago Bears,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+180,Base Rookie Autographs,Jayden Higgins,Houston Texans,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+181,Base Rookie Autographs,T.J. Sanders,Buffalo Bills,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+182,Base Rookie Autographs,Kaleb Johnson,Pittsburgh Steelers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+183,Base Rookie Autographs,Trevor Etienne,Carolina Panthers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+184,Base Rookie Autographs,Pat Bryant,Denver Broncos,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+185,Base Rookie Autographs,Tyler Warren,Indianapolis Colts,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+186,Base Rookie Autographs,Jaylin Lane,Washington Commanders,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+187,Base Rookie Autographs,TreVeyon Henderson,New England Patriots,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+188,Base Rookie Autographs,Jack Bech,Las Vegas Raiders,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+189,Base Rookie Autographs,Isaac TeSlaa,Detroit Lions,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+190,Base Rookie Autographs,Jaydon Blue,Dallas Cowboys,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+191,Base Rookie Autographs,Quinshon Judkins,Cleveland Browns,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+192,Base Rookie Autographs,Omarion Hampton,Los Angeles Chargers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+195,Base Rookie Autographs,Malaki Starks,Baltimore Ravens,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+197,Base Rookie Autographs,Bhayshul Tuten,Jacksonville Jaguars,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+199,Base Rookie Autographs,Kurtis Rourke,San Francisco 49ers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+201,Base Rookie Autographs,Carson Schwesinger,Cleveland Browns,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+206,Base Rookie Autographs,Jordan Watkins,San Francisco 49ers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+207,Base Rookie Autographs,Devin Neal,New Orleans Saints,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+208,Base Rookie Autographs,DJ Giddens,Indianapolis Colts,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+209,Base Rookie Autographs,Donovan Ezeiruaku,Dallas Cowboys,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+210,Base Rookie Autographs,Landon Jackson,Buffalo Bills,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+211,Base Rookie Autographs,Shemar Stewart,Cincinnati Bengals,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+212,Base Rookie Autographs,Azareye’h Thomas,New York Jets,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+213,Base Rookie Autographs,Trey Amos,Washington Commanders,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+214,Base Rookie Autographs,Andres Borregales,New England Patriots,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+215,Base Rookie Autographs,Cam Miller,Las Vegas Raiders,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+217,Base Rookie Autographs,Harold Fannin Jr.,Cleveland Browns,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+218,Base Rookie Autographs,JT Tuimoloau,Indianapolis Colts,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+220,Base Rookie Autographs,Jordan James,San Francisco 49ers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+222,Base Rookie Autographs,Graham Mertz,Houston Texans,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+226,Base Rookie Autographs,Oluwafemi Oladejo,Tennessee Titans,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+228,Base Rookie Autographs,Arian Smith,New York Jets,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+229,Base Rookie Autographs,KeAndre Lambert-Smith,Los Angeles Chargers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+231,Base Rookie Autographs,Nic Scourton,Carolina Panthers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+232,Base Rookie Autographs,Jarquez Hunter,Los Angeles Rams,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+233,Base Rookie Autographs,Jack Sawyer,Pittsburgh Steelers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+234,Base Rookie Autographs,Nick Martin,San Francisco 49ers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+235,Base Rookie Autographs,Jihaad Campbell,Philadelphia Eagles,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+237,Base Rookie Autographs,Maxwell Hairston,Buffalo Bills,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+238,Base Rookie Autographs,Xavier Watts,Atlanta Falcons,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+239,Base Rookie Autographs,Jahdae Barron,Denver Broncos,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+240,Base Rookie Autographs,Chimere Dike,Tennessee Titans,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+241,Base Rookie Autographs,Derrick Harmon,Pittsburgh Steelers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+242,Base Rookie Autographs,Brashard Smith,Kansas City Chiefs,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+244,Base Rookie Autographs,Tahj Brooks,Cincinnati Bengals,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+245,Base Rookie Autographs,Nick Emmanwori,Seattle Seahawks,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+246,Base Rookie Autographs,Gunnar Helm,Tennessee Titans,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+247,Base Rookie Autographs,Benjamin Morrison,Tampa Bay Buccaneers,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+248,Base Rookie Autographs,Tory Horton,Seattle Seahawks,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+250,Base Rookie Autographs,Dylan Sampson,Cleveland Browns,yes,yes,no,"On-card autograph parallel of the corresponding Rookies card; numbered, print run varies by color (see parallels)."
+1,Fuego Signatures,Travis Hunter,Jacksonville Jaguars,yes,yes,no,
+2,Fuego Signatures,Cody Simon,Arizona Cardinals,no,yes,no,
+3,Fuego Signatures,Jordan Burch,Arizona Cardinals,no,yes,no,
+4,Fuego Signatures,Xavier Watts,Atlanta Falcons,yes,yes,no,
+6,Fuego Signatures,Aeneas Peebles,Baltimore Ravens,no,yes,no,
+8,Fuego Signatures,Jackson Hawes,Buffalo Bills,no,yes,no,
+9,Fuego Signatures,Landon Jackson,Buffalo Bills,yes,yes,no,
+10,Fuego Signatures,Mitchell Evans,Carolina Panthers,no,yes,no,
+11,Fuego Signatures,Lathan Ransom,Carolina Panthers,no,yes,no,
+12,Fuego Signatures,Princely Umanmielen,Carolina Panthers,no,yes,no,
+14,Fuego Signatures,Demetrius Knight Jr.,Cincinnati Bengals,no,yes,no,
+15,Fuego Signatures,Shemar Stewart,Cincinnati Bengals,yes,yes,no,
+16,Fuego Signatures,Carson Schwesinger,Cleveland Browns,yes,yes,no,
+18,Fuego Signatures,Phil Mafah,Dallas Cowboys,no,yes,no,
+19,Fuego Signatures,Donovan Ezeiruaku,Dallas Cowboys,yes,yes,no,
+20,Fuego Signatures,Sai’vion Jones,Denver Broncos,no,yes,no,
+21,Fuego Signatures,Tate Ratledge,Detroit Lions,no,yes,no,
+22,Fuego Signatures,Ahmed Hassanein,Detroit Lions,no,yes,no,
+24,Fuego Signatures,Graham Mertz,Houston Texans,yes,yes,no,
+26,Fuego Signatures,Jack Kiser,Jacksonville Jaguars,no,yes,no,
+27,Fuego Signatures,Ashton Gillotte,Kansas City Chiefs,no,yes,no,
+28,Fuego Signatures,Brashard Smith,Kansas City Chiefs,yes,yes,no,
+30,Fuego Signatures,Cam Miller,Las Vegas Raiders,yes,yes,no,
+31,Fuego Signatures,Dont’e Thornton Jr.,Las Vegas Raiders,yes,yes,no,
+33,Fuego Signatures,KeAndre Lambert-Smith,Los Angeles Chargers,yes,yes,no,
+34,Fuego Signatures,Chris Paul Jr.,Los Angeles Rams,no,yes,no,
+35,Fuego Signatures,Jarquez Hunter,Los Angeles Rams,yes,yes,no,
+37,Fuego Signatures,Max Brosmer,Minnesota Vikings,no,yes,no,
+38,Fuego Signatures,Will Campbell,New England Patriots,no,yes,no,
+39,Fuego Signatures,Andres Borregales,New England Patriots,yes,yes,no,
+40,Fuego Signatures,Jonas Sanker,New Orleans Saints,no,yes,no,
+41,Fuego Signatures,Vernon Broughton,New Orleans Saints,no,yes,no,
+42,Fuego Signatures,Kelvin Banks Jr.,New Orleans Saints,no,yes,no,
+43,Fuego Signatures,Beaux Collins,New York Giants,no,yes,no,
+44,Fuego Signatures,Marcus Mbow,New York Giants,no,yes,no,
+48,Fuego Signatures,Jihaad Campbell,Philadelphia Eagles,yes,yes,no,
+50,Fuego Signatures,Cameron Williams,Philadelphia Eagles,no,yes,no,
+52,Fuego Signatures,Nick Martin,San Francisco 49ers,yes,yes,no,
+53,Fuego Signatures,Upton Stout,San Francisco 49ers,no,yes,no,
+54,Fuego Signatures,Kurtis Rourke,San Francisco 49ers,yes,yes,no,
+55,Fuego Signatures,Zy Alexander,Seattle Seahawks,no,yes,no,
+56,Fuego Signatures,Grey Zabel,Seattle Seahawks,no,yes,no,
+57,Fuego Signatures,Nick Emmanwori,Seattle Seahawks,yes,yes,no,
+58,Fuego Signatures,Elijah Roberts,Tampa Bay Buccaneers,no,yes,no,
+59,Fuego Signatures,Jacob Parrish,Tampa Bay Buccaneers,no,yes,no,
+60,Fuego Signatures,Tez Johnson,Tampa Bay Buccaneers,yes,yes,no,
+61,Fuego Signatures,Oluwafemi Oladejo,Tennessee Titans,yes,yes,no,
+62,Fuego Signatures,Chimere Dike,Tennessee Titans,yes,yes,no,
+63,Fuego Signatures,Kevin Winston Jr.,Tennessee Titans,no,yes,no,
+64,Fuego Signatures,Trey Amos,Washington Commanders,yes,yes,no,
+65,Fuego Signatures,LaVar Arrington,Washington Redskins,no,yes,no,
+66,Fuego Signatures,Robert Brazile,Houston Oilers,no,yes,no,
+67,Fuego Signatures,Jamel Dean,Tampa Bay Buccaneers,no,yes,no,
+68,Fuego Signatures,Graham Barton,Tampa Bay Buccaneers,no,yes,no,
+69,Fuego Signatures,Dave Krieg,Seattle Seahawks,no,yes,no,
+70,Fuego Signatures,Renardo Green,San Francisco 49ers,no,yes,no,
+73,Fuego Signatures,Nick Sirianni,Philadelphia Eagles,no,yes,no,
+74,Fuego Signatures,Olumuyiwa Fashanu,New York Jets,no,yes,no,
+75,Fuego Signatures,Malachi Corley,New York Jets,no,yes,no,
+76,Fuego Signatures,Tyler Nubin,New York Giants,no,yes,no,
+77,Fuego Signatures,Cedrick Wilson Jr.,New Orleans Saints,no,yes,no,
+78,Fuego Signatures,Kayshon Boutte,New England Patriots,no,yes,no,
+79,Fuego Signatures,Ahmad Rashad,Minnesota Vikings,no,yes,no,
+82,Fuego Signatures,Rashawn Slater,Los Angeles Chargers,no,yes,no,
+84,Fuego Signatures,Tony Richardson,Kansas City Chiefs,no,yes,no,
+87,Fuego Signatures,Cade Stover,Houston Texans,no,yes,no,
+88,Fuego Signatures,Lynn Dickey,Green Bay Packers,no,yes,no,
+90,Fuego Signatures,Troy Franklin,Denver Broncos,no,yes,no,
+94,Fuego Signatures,Roschon Johnson,Chicago Bears,no,yes,no,
+95,Fuego Signatures,Xavier Legette,Carolina Panthers,no,yes,no,
+96,Fuego Signatures,Sean McDermott,Buffalo Bills,no,yes,no,
+97,Fuego Signatures,Trenton Simpson,Baltimore Ravens,no,yes,no,
+98,Fuego Signatures,DeAngelo Hall,Atlanta Falcons,no,yes,no,
+100,Fuego Signatures,Riley Leonard,Indianapolis Colts,yes,yes,no,
+1,Mythical Materials Autographs,Patrick Mahomes II,Kansas City Chiefs,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+2,Mythical Materials Autographs,CeeDee Lamb,Dallas Cowboys,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+3,Mythical Materials Autographs,Trevor Lawrence,Jacksonville Jaguars,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+4,Mythical Materials Autographs,Michael Penix Jr.,Atlanta Falcons,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+5,Mythical Materials Autographs,Bucky Irving,Tampa Bay Buccaneers,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+6,Mythical Materials Autographs,Cooper Kupp,Seattle Seahawks,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+7,Mythical Materials Autographs,Ricky Pearsall,San Francisco 49ers,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+8,Mythical Materials Autographs,Calvin Austin III,Pittsburgh Steelers,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+9,Mythical Materials Autographs,Zack Baun,Philadelphia Eagles,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+10,Mythical Materials Autographs,Justin Fields,New York Jets,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+11,Mythical Materials Autographs,Braelon Allen,New York Jets,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+12,Mythical Materials Autographs,Dexter Lawrence,New York Giants,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+13,Mythical Materials Autographs,Tyrann Mathieu,New Orleans Saints,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+14,Mythical Materials Autographs,Rhamondre Stevenson,New England Patriots,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+15,Mythical Materials Autographs,Demario Douglas,New England Patriots,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+16,Mythical Materials Autographs,Jordan Addison,Minnesota Vikings,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+17,Mythical Materials Autographs,Andrew Van Ginkel,Minnesota Vikings,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+18,Mythical Materials Autographs,De’Von Achane,Miami Dolphins,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+19,Mythical Materials Autographs,Jared Verse,Los Angeles Rams,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+20,Mythical Materials Autographs,Puka Nacua,Los Angeles Rams,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+21,Mythical Materials Autographs,Ladd McConkey,Los Angeles Chargers,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+22,Mythical Materials Autographs,Tank Bigsby,Jacksonville Jaguars,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+23,Mythical Materials Autographs,Arik Armstead,Jacksonville Jaguars,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+24,Mythical Materials Autographs,Aidan Hutchinson,Detroit Lions,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+25,Mythical Materials Autographs,Cedric Tillman,Cleveland Browns,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+26,Mythical Materials Autographs,Chase Brown,Cincinnati Bengals,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+28,Mythical Materials Autographs,Montez Sweat,Chicago Bears,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+31,Mythical Materials Autographs,Kyle Hamilton,Baltimore Ravens,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+33,Mythical Materials Autographs,Clinton Portis,Denver Broncos,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+34,Mythical Materials Autographs,Sterling Sharpe,Green Bay Packers,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+35,Mythical Materials Autographs,Darrell Green,Washington Redskins,no,yes,yes,Numbered to /49 (base tier); see parallels for additional tiers.
+1,Patrick Mahomes Auto Collection,Patrick Mahomes II,Kansas City Chiefs,no,yes,no,
+2,Patrick Mahomes Auto Collection,Patrick Mahomes II,Kansas City Chiefs,no,yes,no,
+1,Phoenician Penmanship,Shedeur Sanders,Cleveland Browns,yes,yes,no,
+2,Phoenician Penmanship,Denzel Burke,Arizona Cardinals,no,yes,no,
+6,Phoenician Penmanship,LaJohntay Wester,Baltimore Ravens,no,yes,no,
+7,Phoenician Penmanship,Emery Jones Jr.,Baltimore Ravens,no,yes,no,
+8,Phoenician Penmanship,Kaden Prather,Buffalo Bills,no,yes,no,
+9,Phoenician Penmanship,Deone Walker,Buffalo Bills,no,yes,no,
+10,Phoenician Penmanship,T.J. Sanders,Buffalo Bills,yes,yes,no,
+11,Phoenician Penmanship,Kobe Hudson,Carolina Panthers,no,yes,no,
+12,Phoenician Penmanship,Jimmy Horn Jr.,Carolina Panthers,no,yes,no,
+13,Phoenician Penmanship,Nic Scourton,Carolina Panthers,yes,yes,no,
+14,Phoenician Penmanship,Shemar Turner,Chicago Bears,no,yes,no,
+15,Phoenician Penmanship,Tahj Brooks,Cincinnati Bengals,yes,yes,no,
+17,Phoenician Penmanship,Dylan Sampson,Cleveland Browns,yes,yes,no,
+18,Phoenician Penmanship,Shavon Revel Jr.,Dallas Cowboys,no,yes,no,
+19,Phoenician Penmanship,Tyler Booker,Dallas Cowboys,no,yes,no,
+22,Phoenician Penmanship,Barryn Sorrell,Green Bay Packers,no,yes,no,
+23,Phoenician Penmanship,Luke Lachey,Houston Texans,no,yes,no,
+25,Phoenician Penmanship,DJ Giddens,Indianapolis Colts,yes,yes,no,
+27,Phoenician Penmanship,Omarr Norman-Lott,Kansas City Chiefs,no,yes,no,
+28,Phoenician Penmanship,Jake Briningstool,Kansas City Chiefs,no,yes,no,
+30,Phoenician Penmanship,Charles Grant,Las Vegas Raiders,no,yes,no,
+32,Phoenician Penmanship,Raheim Sanders,Los Angeles Chargers,no,yes,no,
+34,Phoenician Penmanship,DJ Uiagalelei,Los Angeles Chargers,no,yes,no,
+36,Phoenician Penmanship,Jonah Savaiinaea,Miami Dolphins,no,yes,no,
+38,Phoenician Penmanship,Quinn Ewers,Miami Dolphins,yes,yes,no,
+39,Phoenician Penmanship,Donovan Jackson,Minnesota Vikings,no,yes,no,
+40,Phoenician Penmanship,Bradyn Swinson,New England Patriots,no,yes,no,
+41,Phoenician Penmanship,Joshua Farmer,New England Patriots,no,yes,no,
+42,Phoenician Penmanship,Quincy Riley,New Orleans Saints,no,yes,no,
+43,Phoenician Penmanship,Danny Stutsman,New Orleans Saints,no,yes,no,
+44,Phoenician Penmanship,Devin Neal,New Orleans Saints,yes,yes,no,
+47,Phoenician Penmanship,Donovan Edwards,New York Jets,no,yes,no,
+48,Phoenician Penmanship,Malachi Moore,New York Jets,no,yes,no,
+49,Phoenician Penmanship,Andrew Mukuba,Philadelphia Eagles,no,yes,no,
+50,Phoenician Penmanship,Antwaun Powell-Ryland,Philadelphia Eagles,no,yes,no,
+52,Phoenician Penmanship,Roc Taylor,Pittsburgh Steelers,no,yes,no,
+53,Phoenician Penmanship,Jack Sawyer,Pittsburgh Steelers,yes,yes,no,
+54,Phoenician Penmanship,Isaiah Neyor,San Francisco 49ers,no,yes,no,
+56,Phoenician Penmanship,Jordan James,San Francisco 49ers,yes,yes,no,
+57,Phoenician Penmanship,Tory Horton,Seattle Seahawks,yes,yes,no,
+58,Phoenician Penmanship,Damien Martinez,Seattle Seahawks,no,yes,no,
+59,Phoenician Penmanship,Will Sheppard,Green Bay Packers,no,yes,no,
+60,Phoenician Penmanship,Benjamin Morrison,Tampa Bay Buccaneers,yes,yes,no,
+61,Phoenician Penmanship,David Walker,Tampa Bay Buccaneers,no,yes,no,
+62,Phoenician Penmanship,Gunnar Helm,Tennessee Titans,yes,yes,no,
+64,Phoenician Penmanship,Xavier Restrepo,Tennessee Titans,no,yes,no,
+65,Phoenician Penmanship,Josh Conerly Jr.,Washington Commanders,no,yes,no,
+66,Phoenician Penmanship,Mark Rypien,Washington Redskins,no,yes,no,
+67,Phoenician Penmanship,Cris Dishman,Houston Oilers,no,yes,no,
+69,Phoenician Penmanship,Peter Skoronski,Tennessee Titans,no,yes,no,
+70,Phoenician Penmanship,Sean Tucker,Tampa Bay Buccaneers,no,yes,no,
+71,Phoenician Penmanship,Logan Hall,Tampa Bay Buccaneers,no,yes,no,
+72,Phoenician Penmanship,Kenny McIntosh,Seattle Seahawks,no,yes,no,
+73,Phoenician Penmanship,Isaac Guerendo,San Francisco 49ers,no,yes,no,
+74,Phoenician Penmanship,Darnell Washington,Pittsburgh Steelers,no,yes,no,
+75,Phoenician Penmanship,Kelee Ringo,Philadelphia Eagles,no,yes,no,
+76,Phoenician Penmanship,Jermaine Johnson II,New York Jets,no,yes,no,
+79,Phoenician Penmanship,Antonio Gibson,New England Patriots,no,yes,no,
+80,Phoenician Penmanship,Jalen Nailor,Minnesota Vikings,no,yes,no,
+82,Phoenician Penmanship,Nate Landman,Los Angeles Rams,no,yes,no,
+83,Phoenician Penmanship,Tarheeb Still,Los Angeles Chargers,no,yes,no,
+87,Phoenician Penmanship,Anthony Gould,Indianapolis Colts,no,yes,no,
+88,Phoenician Penmanship,Juice Scruggs,Houston Texans,no,yes,no,
+89,Phoenician Penmanship,Devonte Wyatt,Green Bay Packers,no,yes,no,
+90,Phoenician Penmanship,Terrion Arnold,Detroit Lions,no,yes,no,
+91,Phoenician Penmanship,Audric Estime,Denver Broncos,no,yes,no,
+95,Phoenician Penmanship,Noah Sewell,Chicago Bears,no,yes,no,
+97,Phoenician Penmanship,Joe DeLamielleure,Buffalo Bills,no,yes,no,
+98,Phoenician Penmanship,Devin Leary,Baltimore Ravens,no,yes,no,
+3,Rookie Phenoms Jersey Auto,Maxwell Hairston,Buffalo Bills,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+4,Rookie Phenoms Jersey Auto,Malaki Starks,Baltimore Ravens,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+5,Rookie Phenoms Jersey Auto,Tetairoa McMillan,Carolina Panthers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+6,Rookie Phenoms Jersey Auto,Colston Loveland,Chicago Bears,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+7,Rookie Phenoms Jersey Auto,Dylan Sampson,Cleveland Browns,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+8,Rookie Phenoms Jersey Auto,Shedeur Sanders,Cleveland Browns,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+9,Rookie Phenoms Jersey Auto,Harold Fannin Jr.,Cleveland Browns,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+10,Rookie Phenoms Jersey Auto,Jaydon Blue,Dallas Cowboys,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+11,Rookie Phenoms Jersey Auto,Jahdae Barron,Denver Broncos,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+12,Rookie Phenoms Jersey Auto,RJ Harvey,Denver Broncos,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+13,Rookie Phenoms Jersey Auto,Isaac TeSlaa,Detroit Lions,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+14,Rookie Phenoms Jersey Auto,Matthew Golden,Green Bay Packers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+15,Rookie Phenoms Jersey Auto,Jayden Higgins,Houston Texans,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+16,Rookie Phenoms Jersey Auto,Tyler Warren,Indianapolis Colts,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+17,Rookie Phenoms Jersey Auto,DJ Giddens,Indianapolis Colts,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+18,Rookie Phenoms Jersey Auto,Travis Hunter,Jacksonville Jaguars,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+19,Rookie Phenoms Jersey Auto,Jalen Royals,Kansas City Chiefs,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+20,Rookie Phenoms Jersey Auto,Ashton Jeanty,Las Vegas Raiders,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+21,Rookie Phenoms Jersey Auto,Jack Bech,Las Vegas Raiders,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+22,Rookie Phenoms Jersey Auto,Omarion Hampton,Los Angeles Chargers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+23,Rookie Phenoms Jersey Auto,Tre Harris,Los Angeles Chargers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+24,Rookie Phenoms Jersey Auto,Terrance Ferguson,Los Angeles Rams,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+25,Rookie Phenoms Jersey Auto,Quinn Ewers,Miami Dolphins,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+26,Rookie Phenoms Jersey Auto,Ollie Gordon II,Miami Dolphins,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+27,Rookie Phenoms Jersey Auto,Tai Felton,Minnesota Vikings,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+28,Rookie Phenoms Jersey Auto,Kyle Williams,New England Patriots,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+29,Rookie Phenoms Jersey Auto,TreVeyon Henderson,New England Patriots,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+30,Rookie Phenoms Jersey Auto,Tyler Shough,New Orleans Saints,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+31,Rookie Phenoms Jersey Auto,Cam Skattebo,New York Giants,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+33,Rookie Phenoms Jersey Auto,Kyle McCord,Philadelphia Eagles,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+34,Rookie Phenoms Jersey Auto,Jihaad Campbell,Philadelphia Eagles,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+35,Rookie Phenoms Jersey Auto,Will Howard,Pittsburgh Steelers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+36,Rookie Phenoms Jersey Auto,Kaleb Johnson,Pittsburgh Steelers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+37,Rookie Phenoms Jersey Auto,Mykel Williams,San Francisco 49ers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+38,Rookie Phenoms Jersey Auto,Kurtis Rourke,San Francisco 49ers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+39,Rookie Phenoms Jersey Auto,Jalen Milroe,Seattle Seahawks,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+40,Rookie Phenoms Jersey Auto,Tez Johnson,Tampa Bay Buccaneers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+41,Rookie Phenoms Jersey Auto,Chimere Dike,Tennessee Titans,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+42,Rookie Phenoms Jersey Auto,Trey Amos,Washington Commanders,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+2,RPS Rookie Patch Auto,Tetairoa McMillan,Carolina Panthers,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+3,RPS Rookie Patch Auto,Trevor Etienne,Carolina Panthers,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+4,RPS Rookie Patch Auto,Colston Loveland,Chicago Bears,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+5,RPS Rookie Patch Auto,Quinshon Judkins,Cleveland Browns,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+6,RPS Rookie Patch Auto,Dillon Gabriel,Cleveland Browns,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+7,RPS Rookie Patch Auto,Mason Graham,Cleveland Browns,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+8,RPS Rookie Patch Auto,Shedeur Sanders,Cleveland Browns,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+9,RPS Rookie Patch Auto,Jaydon Blue,Dallas Cowboys,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+10,RPS Rookie Patch Auto,Pat Bryant,Denver Broncos,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+11,RPS Rookie Patch Auto,RJ Harvey,Denver Broncos,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+12,RPS Rookie Patch Auto,Isaac TeSlaa,Detroit Lions,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+13,RPS Rookie Patch Auto,Matthew Golden,Green Bay Packers,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+14,RPS Rookie Patch Auto,Savion Williams,Green Bay Packers,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+15,RPS Rookie Patch Auto,Jaylin Noel,Houston Texans,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+16,RPS Rookie Patch Auto,Jayden Higgins,Houston Texans,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+17,RPS Rookie Patch Auto,Riley Leonard,Indianapolis Colts,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+18,RPS Rookie Patch Auto,Tyler Warren,Indianapolis Colts,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+19,RPS Rookie Patch Auto,Travis Hunter,Jacksonville Jaguars,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+20,RPS Rookie Patch Auto,Bhayshul Tuten,Jacksonville Jaguars,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+21,RPS Rookie Patch Auto,Jalen Royals,Kansas City Chiefs,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+22,RPS Rookie Patch Auto,Jack Bech,Las Vegas Raiders,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+23,RPS Rookie Patch Auto,Ashton Jeanty,Las Vegas Raiders,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+24,RPS Rookie Patch Auto,Omarion Hampton,Los Angeles Chargers,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+25,RPS Rookie Patch Auto,Tre Harris,Los Angeles Chargers,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+26,RPS Rookie Patch Auto,Terrance Ferguson,Los Angeles Rams,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+27,RPS Rookie Patch Auto,Quinn Ewers,Miami Dolphins,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+28,RPS Rookie Patch Auto,Tai Felton,Minnesota Vikings,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+29,RPS Rookie Patch Auto,Kyle Williams,New England Patriots,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+30,RPS Rookie Patch Auto,TreVeyon Henderson,New England Patriots,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+31,RPS Rookie Patch Auto,Tyler Shough,New Orleans Saints,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+32,RPS Rookie Patch Auto,Cam Skattebo,New York Giants,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+33,RPS Rookie Patch Auto,Mason Taylor,New York Jets,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+34,RPS Rookie Patch Auto,Kyle McCord,Philadelphia Eagles,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+35,RPS Rookie Patch Auto,Kaleb Johnson,Pittsburgh Steelers,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+36,RPS Rookie Patch Auto,Will Howard,Pittsburgh Steelers,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+37,RPS Rookie Patch Auto,Mykel Williams,San Francisco 49ers,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+38,RPS Rookie Patch Auto,Jalen Milroe,Seattle Seahawks,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+39,RPS Rookie Patch Auto,Elijah Arroyo,Seattle Seahawks,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+40,RPS Rookie Patch Auto,Tez Johnson,Tampa Bay Buccaneers,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+41,RPS Rookie Patch Auto,Elic Ayomanor,Tennessee Titans,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+42,RPS Rookie Patch Auto,Jaylin Lane,Washington Commanders,yes,yes,yes,Numbered to /199 (base tier); see parallels for additional tiers.
+1,RPS Dual Rookie Patch Auto,Dillon Gabriel,Cleveland Browns,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+2,RPS Dual Rookie Patch Auto,Will Howard,Pittsburgh Steelers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+3,RPS Dual Rookie Patch Auto,Jalen Milroe,Seattle Seahawks,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+4,RPS Dual Rookie Patch Auto,Travis Hunter,Jacksonville Jaguars,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+5,RPS Dual Rookie Patch Auto,Quinshon Judkins,Cleveland Browns,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+6,RPS Dual Rookie Patch Auto,Ashton Jeanty,Las Vegas Raiders,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+7,RPS Dual Rookie Patch Auto,Jayden Higgins,Houston Texans,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+8,RPS Dual Rookie Patch Auto,Tyler Shough,New Orleans Saints,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+9,RPS Dual Rookie Patch Auto,Matthew Golden,Green Bay Packers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+10,RPS Dual Rookie Patch Auto,Tyler Warren,Indianapolis Colts,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+11,RPS Dual Rookie Patch Auto,Colston Loveland,Chicago Bears,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+12,RPS Dual Rookie Patch Auto,Mason Taylor,New York Jets,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+13,RPS Dual Rookie Patch Auto,Kaleb Johnson,Pittsburgh Steelers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+14,RPS Dual Rookie Patch Auto,TreVeyon Henderson,New England Patriots,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+15,RPS Dual Rookie Patch Auto,Omarion Hampton,Los Angeles Chargers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+16,RPS Dual Rookie Patch Auto,Tetairoa McMillan,Carolina Panthers,yes,yes,yes,Numbered to /249 (base tier); see parallels for additional tiers.
+1,Scorched Signatures,Shedeur Sanders,Cleveland Browns,yes,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+2,Scorched Signatures,J.J. McCarthy,Minnesota Vikings,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+3,Scorched Signatures,Quinn Ewers,Miami Dolphins,yes,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+4,Scorched Signatures,Amon-Ra St. Brown,Detroit Lions,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+5,Scorched Signatures,Riley Leonard,Indianapolis Colts,yes,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+6,Scorched Signatures,Heath Miller,Pittsburgh Steelers,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+7,Scorched Signatures,Graham Mertz,Houston Texans,yes,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+8,Scorched Signatures,Rome Odunze,Chicago Bears,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+9,Scorched Signatures,DJ Giddens,Indianapolis Colts,yes,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+10,Scorched Signatures,Mike Alstott,Tampa Bay Buccaneers,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+11,Scorched Signatures,Kurtis Rourke,San Francisco 49ers,yes,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+12,Scorched Signatures,Plaxico Burress,New York Giants,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+13,Scorched Signatures,Jordan James,San Francisco 49ers,yes,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+14,Scorched Signatures,Randall Cobb,Green Bay Packers,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+15,Scorched Signatures,Cam Miller,Las Vegas Raiders,yes,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+16,Scorched Signatures,Gerald McCoy,Tampa Bay Buccaneers,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+17,Scorched Signatures,Jack Bech,Las Vegas Raiders,yes,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+18,Scorched Signatures,Bryce Huff,San Francisco 49ers,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+19,Scorched Signatures,Nic Scourton,Carolina Panthers,yes,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+20,Scorched Signatures,Jamal Lewis,Baltimore Ravens,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+1,Temple Men Auto,Justin Herbert,Los Angeles Chargers,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+2,Temple Men Auto,Doug Williams,Washington Redskins,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+3,Temple Men Auto,Archie Manning,New Orleans Saints,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+5,Temple Men Auto,Rodney Harrison,San Diego Chargers,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+6,Temple Men Auto,Joey Porter,Pittsburgh Steelers,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+7,Temple Men Auto,Michael Vick,Atlanta Falcons,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+8,Temple Men Auto,Jason Sehorn,New York Giants,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+9,Temple Men Auto,Charles Haley,Dallas Cowboys,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+10,Temple Men Auto,Derek Stingley Jr.,Houston Texans,no,yes,no,Numbered to /49 (base tier); see parallels for additional tiers.
+1,Franchise Future Material,Jalon Walker,Atlanta Falcons,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+2,Franchise Future Material,Malaki Starks,Baltimore Ravens,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+3,Franchise Future Material,Tetairoa McMillan,Carolina Panthers,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+4,Franchise Future Material,Luther Burden III,Chicago Bears,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+5,Franchise Future Material,Colston Loveland,Chicago Bears,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+6,Franchise Future Material,Quinshon Judkins,Cleveland Browns,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+7,Franchise Future Material,Mason Graham,Cleveland Browns,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+8,Franchise Future Material,Jahdae Barron,Denver Broncos,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+9,Franchise Future Material,RJ Harvey,Denver Broncos,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+10,Franchise Future Material,Matthew Golden,Green Bay Packers,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+11,Franchise Future Material,Jayden Higgins,Houston Texans,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+12,Franchise Future Material,JT Tuimoloau,Indianapolis Colts,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+13,Franchise Future Material,Tyler Warren,Indianapolis Colts,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+14,Franchise Future Material,Travis Hunter,Jacksonville Jaguars,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+15,Franchise Future Material,Ashton Jeanty,Las Vegas Raiders,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+16,Franchise Future Material,Jack Bech,Las Vegas Raiders,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+17,Franchise Future Material,Omarion Hampton,Los Angeles Chargers,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+18,Franchise Future Material,Tre Harris,Los Angeles Chargers,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+19,Franchise Future Material,Terrance Ferguson,Los Angeles Rams,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+20,Franchise Future Material,Kenneth Grant,Miami Dolphins,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+21,Franchise Future Material,Kyle Williams,New England Patriots,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+22,Franchise Future Material,TreVeyon Henderson,New England Patriots,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+23,Franchise Future Material,Tyler Shough,New Orleans Saints,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+24,Franchise Future Material,Abdul Carter,New York Giants,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+25,Franchise Future Material,Jaxson Dart,New York Giants,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+26,Franchise Future Material,Cam Skattebo,New York Giants,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+27,Franchise Future Material,Mason Taylor,New York Jets,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+28,Franchise Future Material,Jihaad Campbell,Philadelphia Eagles,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+29,Franchise Future Material,Kaleb Johnson,Pittsburgh Steelers,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+30,Franchise Future Material,Jack Sawyer,Pittsburgh Steelers,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+31,Franchise Future Material,Mykel Williams,San Francisco 49ers,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+32,Franchise Future Material,Jalen Milroe,Seattle Seahawks,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+33,Franchise Future Material,Elijah Arroyo,Seattle Seahawks,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+34,Franchise Future Material,Emeka Egbuka,Tampa Bay Buccaneers,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+35,Franchise Future Material,Cam Ward,Tennessee Titans,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+1,Pandora Patch,Lamar Jackson,Baltimore Ravens,no,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+2,Pandora Patch,Tetairoa McMillan,Carolina Panthers,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+3,Pandora Patch,Luther Burden III,Chicago Bears,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+4,Pandora Patch,Joe Burrow,Cincinnati Bengals,no,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+5,Pandora Patch,CeeDee Lamb,Dallas Cowboys,no,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+6,Pandora Patch,Bo Nix,Denver Broncos,no,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+7,Pandora Patch,Matthew Golden,Green Bay Packers,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+8,Pandora Patch,Tyler Warren,Indianapolis Colts,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+9,Pandora Patch,Travis Hunter,Jacksonville Jaguars,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+10,Pandora Patch,Travis Kelce,Kansas City Chiefs,no,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+11,Pandora Patch,Brock Bowers,Las Vegas Raiders,no,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+12,Pandora Patch,Ashton Jeanty,Las Vegas Raiders,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+13,Pandora Patch,Omarion Hampton,Los Angeles Chargers,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+14,Pandora Patch,Justin Jefferson,Minnesota Vikings,no,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+15,Pandora Patch,Tyler Shough,New Orleans Saints,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+16,Pandora Patch,Jaxson Dart,New York Giants,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+17,Pandora Patch,Jalen Hurts,Philadelphia Eagles,no,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+18,Pandora Patch,Saquon Barkley,Philadelphia Eagles,no,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+19,Pandora Patch,Emeka Egbuka,Tampa Bay Buccaneers,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+20,Pandora Patch,Cam Ward,Tennessee Titans,yes,no,yes,Numbered to /299 (base tier); see parallels for additional tiers.
+1,Regeneration,Bo Jackson; Ashton Jeanty; Marcus Allen,Las Vegas Raiders,no,no,yes,Numbered to /299 (base tier); multi-player franchise-legacy relic card; see parallels for additional tiers.
+2,Regeneration,Vince Young; Cam Ward; Ryan Tannehill,Tennessee Titans,no,no,yes,Numbered to /299 (base tier); multi-player franchise-legacy relic card; see parallels for additional tiers.
+3,Regeneration,Calvin Johnson; Amon-Ra St. Brown; Herman Moore,Detroit Lions,no,no,yes,Numbered to /299 (base tier); multi-player franchise-legacy relic card; see parallels for additional tiers.
+4,Regeneration,Randall Cunningham; Donovan McNabb; Jalen Hurts,Philadelphia Eagles,no,no,yes,Numbered to /299 (base tier); multi-player franchise-legacy relic card; see parallels for additional tiers.
+5,Regeneration,Keyshawn Johnson; Emeka Egbuka; Mike Evans,Tampa Bay Buccaneers,no,no,yes,Numbered to /299 (base tier); multi-player franchise-legacy relic card; see parallels for additional tiers.
+6,Regeneration,Eli Manning; Fran Tarkenton; Jaxson Dart,New York Giants,no,no,yes,Numbered to /299 (base tier); multi-player franchise-legacy relic card; see parallels for additional tiers.
+7,Regeneration,Randy Moss; Jordan Addison; Justin Jefferson,Minnesota Vikings,no,no,yes,Numbered to /299 (base tier); multi-player franchise-legacy relic card; see parallels for additional tiers.
+8,Regeneration,Doug Williams; Jayden Daniels; Joe Theismann,Washington Redskins,no,no,yes,Numbered to /299 (base tier); multi-player franchise-legacy relic card; see parallels for additional tiers.
+9,Regeneration,Joe Montana; Patrick Mahomes II; Trent Green,Kansas City Chiefs,no,no,yes,Numbered to /299 (base tier); multi-player franchise-legacy relic card; see parallels for additional tiers.
+10,Regeneration,Chad Johnson; A.J. Green; Ja’Marr Chase,Cincinnati Bengals,no,no,yes,Numbered to /299 (base tier); multi-player franchise-legacy relic card; see parallels for additional tiers.
+1,Rookie Phenom Jersey,Jaylin Lane,Washington Commanders,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+2,Rookie Phenom Jersey,Cam Ward,Tennessee Titans,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+3,Rookie Phenom Jersey,Emeka Egbuka,Tampa Bay Buccaneers,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+4,Rookie Phenom Jersey,Elijah Arroyo,Seattle Seahawks,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+5,Rookie Phenom Jersey,Jalen Milroe,Seattle Seahawks,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+6,Rookie Phenom Jersey,Mykel Williams,San Francisco 49ers,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+7,Rookie Phenom Jersey,Will Howard,Pittsburgh Steelers,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+8,Rookie Phenom Jersey,Kaleb Johnson,Pittsburgh Steelers,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+9,Rookie Phenom Jersey,Kyle McCord,Philadelphia Eagles,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+10,Rookie Phenom Jersey,Mason Taylor,New York Jets,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+11,Rookie Phenom Jersey,Cam Skattebo,New York Giants,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+12,Rookie Phenom Jersey,Jaxson Dart,New York Giants,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+13,Rookie Phenom Jersey,Abdul Carter,New York Giants,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+14,Rookie Phenom Jersey,Tyler Shough,New Orleans Saints,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+15,Rookie Phenom Jersey,TreVeyon Henderson,New England Patriots,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+16,Rookie Phenom Jersey,Kyle Williams,New England Patriots,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+17,Rookie Phenom Jersey,Terrance Ferguson,Los Angeles Rams,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+18,Rookie Phenom Jersey,Tre Harris,Los Angeles Chargers,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+19,Rookie Phenom Jersey,Omarion Hampton,Los Angeles Chargers,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+20,Rookie Phenom Jersey,Jack Bech,Las Vegas Raiders,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+21,Rookie Phenom Jersey,Ashton Jeanty,Las Vegas Raiders,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+22,Rookie Phenom Jersey,Travis Hunter,Jacksonville Jaguars,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+23,Rookie Phenom Jersey,Tyler Warren,Indianapolis Colts,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+24,Rookie Phenom Jersey,Jaylin Noel,Houston Texans,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+25,Rookie Phenom Jersey,Jayden Higgins,Houston Texans,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+26,Rookie Phenom Jersey,Savion Williams,Green Bay Packers,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+27,Rookie Phenom Jersey,Matthew Golden,Green Bay Packers,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+28,Rookie Phenom Jersey,Pat Bryant,Denver Broncos,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+29,Rookie Phenom Jersey,RJ Harvey,Denver Broncos,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+30,Rookie Phenom Jersey,Quinshon Judkins,Cleveland Browns,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+31,Rookie Phenom Jersey,Dillon Gabriel,Cleveland Browns,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+32,Rookie Phenom Jersey,Shedeur Sanders,Cleveland Browns,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+33,Rookie Phenom Jersey,Luther Burden III,Chicago Bears,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+34,Rookie Phenom Jersey,Colston Loveland,Chicago Bears,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+35,Rookie Phenom Jersey,Tetairoa McMillan,Carolina Panthers,yes,no,yes,Numbered to /699 (base tier); see parallels for additional tiers.
+1,Archetype,Tyler Warren,Indianapolis Colts,yes,no,no,
+2,Archetype,TreVeyon Henderson,New England Patriots,yes,no,no,
+3,Archetype,Tyler Shough,New Orleans Saints,yes,no,no,
+4,Archetype,Tetairoa McMillan,Carolina Panthers,yes,no,no,
+5,Archetype,Travis Hunter,Jacksonville Jaguars,yes,no,no,
+6,Archetype,RJ Harvey,Denver Broncos,yes,no,no,
+7,Archetype,Dillon Gabriel,Cleveland Browns,yes,no,no,
+8,Archetype,Jayden Higgins,Houston Texans,yes,no,no,
+9,Archetype,Colston Loveland,Chicago Bears,yes,no,no,
+10,Archetype,Ashton Jeanty,Las Vegas Raiders,yes,no,no,
+11,Archetype,Cam Ward,Tennessee Titans,yes,no,no,
+12,Archetype,Riley Leonard,Indianapolis Colts,yes,no,no,
+13,Archetype,Will Howard,Pittsburgh Steelers,yes,no,no,
+14,Archetype,Cam Skattebo,New York Giants,yes,no,no,
+15,Archetype,Terrance Ferguson,Los Angeles Rams,yes,no,no,
+16,Archetype,Matthew Golden,Green Bay Packers,yes,no,no,
+17,Archetype,Abdul Carter,New York Giants,yes,no,no,
+18,Archetype,Omarion Hampton,Los Angeles Chargers,yes,no,no,
+19,Archetype,Jalen Milroe,Seattle Seahawks,yes,no,no,
+20,Archetype,Mykel Williams,San Francisco 49ers,yes,no,no,
+21,Archetype,Mason Taylor,New York Jets,yes,no,no,
+22,Archetype,Quinshon Judkins,Cleveland Browns,yes,no,no,
+23,Archetype,Jaxson Dart,New York Giants,yes,no,no,
+24,Archetype,Pat Bryant,Denver Broncos,yes,no,no,
+25,Archetype,Shedeur Sanders,Cleveland Browns,yes,no,no,
+1,Color Blast,Tyler Shough,New Orleans Saints,yes,no,no,
+2,Color Blast,Tyler Warren,Indianapolis Colts,yes,no,no,
+3,Color Blast,Emeka Egbuka,Tampa Bay Buccaneers,yes,no,no,
+4,Color Blast,Omarion Hampton,Los Angeles Chargers,yes,no,no,
+5,Color Blast,Tetairoa McMillan,Carolina Panthers,yes,no,no,
+6,Color Blast,Abdul Carter,New York Giants,yes,no,no,
+7,Color Blast,Travis Hunter,Jacksonville Jaguars,yes,no,no,
+8,Color Blast,Quinshon Judkins,Cleveland Browns,yes,no,no,
+9,Color Blast,Jalen Milroe,Seattle Seahawks,yes,no,no,
+10,Color Blast,TreVeyon Henderson,New England Patriots,yes,no,no,
+11,Color Blast,Cam Ward,Tennessee Titans,yes,no,no,
+12,Color Blast,Colston Loveland,Chicago Bears,yes,no,no,
+13,Color Blast,Ashton Jeanty,Las Vegas Raiders,yes,no,no,
+14,Color Blast,Jaxson Dart,New York Giants,yes,no,no,
+15,Color Blast,Matthew Golden,Green Bay Packers,yes,no,no,
+16,Color Blast,Lamar Jackson,Baltimore Ravens,no,no,no,
+17,Color Blast,Joe Burrow,Cincinnati Bengals,no,no,no,
+18,Color Blast,Saquon Barkley,Philadelphia Eagles,no,no,no,
+19,Color Blast,Justin Jefferson,Minnesota Vikings,no,no,no,
+20,Color Blast,Amon-Ra St. Brown,Detroit Lions,no,no,no,
+21,Color Blast,Calvin Johnson,Detroit Lions,no,no,no,
+22,Color Blast,Larry Fitzgerald,Arizona Cardinals,no,no,no,
+23,Color Blast,Ben Roethlisberger,Pittsburgh Steelers,no,no,no,
+24,Color Blast,Emmitt Smith,Dallas Cowboys,no,no,no,
+25,Color Blast,John Elway,Denver Broncos,no,no,no,
+1,Contours,Kyler Murray,Arizona Cardinals,no,no,no,
+2,Contours,Bijan Robinson,Atlanta Falcons,no,no,no,
+3,Contours,Derrick Henry,Baltimore Ravens,no,no,no,
+4,Contours,Josh Allen,Buffalo Bills,no,no,no,
+5,Contours,Tetairoa McMillan,Carolina Panthers,yes,no,no,
+6,Contours,Rome Odunze,Chicago Bears,no,no,no,
+7,Contours,Joe Burrow,Cincinnati Bengals,no,no,no,
+8,Contours,Myles Garrett,Cleveland Browns,no,no,no,
+9,Contours,CeeDee Lamb,Dallas Cowboys,no,no,no,
+10,Contours,RJ Harvey,Denver Broncos,yes,no,no,
+11,Contours,Amon-Ra St. Brown,Detroit Lions,no,no,no,
+12,Contours,Matthew Golden,Green Bay Packers,yes,no,no,
+13,Contours,Will Anderson Jr.,Houston Texans,no,no,no,
+14,Contours,Tyler Warren,Indianapolis Colts,yes,no,no,
+15,Contours,Travis Hunter,Jacksonville Jaguars,yes,no,no,
+16,Contours,Xavier Worthy,Kansas City Chiefs,no,no,no,
+17,Contours,Ashton Jeanty,Las Vegas Raiders,yes,no,no,
+18,Contours,Omarion Hampton,Los Angeles Chargers,yes,no,no,
+19,Contours,Matthew Stafford,Los Angeles Rams,no,no,no,
+20,Contours,De’Von Achane,Miami Dolphins,no,no,no,
+21,Contours,Justin Jefferson,Minnesota Vikings,no,no,no,
+22,Contours,TreVeyon Henderson,New England Patriots,yes,no,no,
+23,Contours,Tyler Shough,New Orleans Saints,yes,no,no,
+24,Contours,Jaxson Dart,New York Giants,yes,no,no,
+25,Contours,Justin Fields,New York Jets,no,no,no,
+26,Contours,Jalen Hurts,Philadelphia Eagles,no,no,no,
+27,Contours,T.J. Watt,Pittsburgh Steelers,no,no,no,
+28,Contours,Brock Purdy,San Francisco 49ers,no,no,no,
+29,Contours,Sam Darnold,Seattle Seahawks,no,no,no,
+30,Contours,Baker Mayfield,Tampa Bay Buccaneers,no,no,no,
+31,Contours,Cam Ward,Tennessee Titans,yes,no,no,
+32,Contours,Terry McLaurin,Washington Commanders,no,no,no,
+1,Genies,Caleb Williams,Chicago Bears,no,no,no,
+2,Genies,Drake Maye,New England Patriots,no,no,no,
+3,Genies,J.J. McCarthy,Minnesota Vikings,no,no,no,
+4,Genies,Marvin Harrison Jr.,Arizona Cardinals,no,no,no,
+5,Genies,Michael Penix Jr.,Atlanta Falcons,no,no,no,
+6,Genies,Malik Nabers,New York Giants,no,no,no,
+7,Genies,Brian Thomas Jr.,Jacksonville Jaguars,no,no,no,
+8,Genies,Bo Nix,Denver Broncos,no,no,no,
+9,Genies,Jayden Daniels,Washington Commanders,no,no,no,
+10,Genies,Brock Bowers,Las Vegas Raiders,no,no,no,
+11,Genies,Cam Ward,Tennessee Titans,yes,no,no,
+12,Genies,Travis Hunter,Jacksonville Jaguars,yes,no,no,
+13,Genies,Ashton Jeanty,Las Vegas Raiders,yes,no,no,
+14,Genies,Tetairoa McMillan,Carolina Panthers,yes,no,no,
+15,Genies,Emeka Egbuka,Tampa Bay Buccaneers,yes,no,no,
+16,Genies,Omarion Hampton,Los Angeles Chargers,yes,no,no,
+17,Genies,Matthew Golden,Green Bay Packers,yes,no,no,
+18,Genies,Shedeur Sanders,Cleveland Browns,yes,no,no,
+19,Genies,Jaxson Dart,New York Giants,yes,no,no,
+20,Genies,Tyler Shough,New Orleans Saints,yes,no,no,
+21,Genies,Lamar Jackson,Baltimore Ravens,no,no,no,
+22,Genies,Josh Allen,Buffalo Bills,no,no,no,
+23,Genies,Joe Burrow,Cincinnati Bengals,no,no,no,
+24,Genies,Jalen Hurts,Philadelphia Eagles,no,no,no,
+25,Genies,Patrick Mahomes II,Kansas City Chiefs,no,no,no,
+1,Paragon,Jayden Daniels,Washington Commanders,no,no,no,
+2,Paragon,Cam Ward,Tennessee Titans,yes,no,no,
+3,Paragon,Emeka Egbuka,Tampa Bay Buccaneers,yes,no,no,
+4,Paragon,Jaxson Dart,New York Giants,yes,no,no,
+5,Paragon,Malik Nabers,New York Giants,no,no,no,
+6,Paragon,Tyler Shough,New Orleans Saints,yes,no,no,
+7,Paragon,Drake Maye,New England Patriots,no,no,no,
+8,Paragon,J.J. McCarthy,Minnesota Vikings,no,no,no,
+9,Paragon,Omarion Hampton,Los Angeles Chargers,yes,no,no,
+10,Paragon,Ashton Jeanty,Las Vegas Raiders,yes,no,no,
+11,Paragon,Xavier Worthy,Kansas City Chiefs,no,no,no,
+12,Paragon,Travis Hunter,Jacksonville Jaguars,yes,no,no,
+13,Paragon,Matthew Golden,Green Bay Packers,yes,no,no,
+14,Paragon,Bo Nix,Denver Broncos,no,no,no,
+15,Paragon,Luther Burden III,Chicago Bears,yes,no,no,
+16,Paragon,Tetairoa McMillan,Carolina Panthers,yes,no,no,
+17,Paragon,Michael Penix Jr.,Atlanta Falcons,no,no,no,
+18,Paragon,Marvin Harrison Jr.,Arizona Cardinals,no,no,no,
+1,Phoenician,Dillon Gabriel,Cleveland Browns,yes,no,no,
+2,Phoenician,Kaleb Johnson,Pittsburgh Steelers,yes,no,no,
+3,Phoenician,Tetairoa McMillan,Carolina Panthers,yes,no,no,
+4,Phoenician,Abdul Carter,New York Giants,yes,no,no,
+5,Phoenician,Jaxson Dart,New York Giants,yes,no,no,
+6,Phoenician,Ashton Jeanty,Las Vegas Raiders,yes,no,no,
+7,Phoenician,Jayden Higgins,Houston Texans,yes,no,no,
+8,Phoenician,Travis Hunter,Jacksonville Jaguars,yes,no,no,
+9,Phoenician,Jalen Milroe,Seattle Seahawks,yes,no,no,
+10,Phoenician,Quinshon Judkins,Cleveland Browns,yes,no,no,
+11,Phoenician,Emeka Egbuka,Tampa Bay Buccaneers,yes,no,no,
+12,Phoenician,Colston Loveland,Chicago Bears,yes,no,no,
+13,Phoenician,Cam Ward,Tennessee Titans,yes,no,no,
+14,Phoenician,Omarion Hampton,Los Angeles Chargers,yes,no,no,
+15,Phoenician,Jack Bech,Las Vegas Raiders,yes,no,no,
+16,Phoenician,Tyler Warren,Indianapolis Colts,yes,no,no,
+17,Phoenician,Tyler Shough,New Orleans Saints,yes,no,no,
+18,Phoenician,TreVeyon Henderson,New England Patriots,yes,no,no,
+19,Phoenician,Tre Harris,Los Angeles Chargers,yes,no,no,
+20,Phoenician,Mykel Williams,San Francisco 49ers,yes,no,no,
+21,Phoenician,Shedeur Sanders,Cleveland Browns,yes,no,no,
+22,Phoenician,RJ Harvey,Denver Broncos,yes,no,no,
+23,Phoenician,Cam Skattebo,New York Giants,yes,no,no,
+24,Phoenician,Luther Burden III,Chicago Bears,yes,no,no,
+25,Phoenician,Kyle Williams,New England Patriots,yes,no,no,
+1,Resurgent Snow Globe,Michael Penix Jr.,Atlanta Falcons,no,no,no,
+2,Resurgent Snow Globe,Derrick Henry,Baltimore Ravens,no,no,no,
+3,Resurgent Snow Globe,Josh Allen,Buffalo Bills,no,no,no,
+4,Resurgent Snow Globe,Tetairoa McMillan,Carolina Panthers,yes,no,no,
+5,Resurgent Snow Globe,Caleb Williams,Chicago Bears,no,no,no,
+6,Resurgent Snow Globe,Joe Burrow,Cincinnati Bengals,no,no,no,
+7,Resurgent Snow Globe,Shedeur Sanders,Cleveland Browns,yes,no,no,
+8,Resurgent Snow Globe,Dak Prescott,Dallas Cowboys,no,no,no,
+9,Resurgent Snow Globe,Bo Nix,Denver Broncos,no,no,no,
+10,Resurgent Snow Globe,Matthew Golden,Green Bay Packers,yes,no,no,
+11,Resurgent Snow Globe,C.J. Stroud,Houston Texans,no,no,no,
+12,Resurgent Snow Globe,Travis Hunter,Jacksonville Jaguars,yes,no,no,
+13,Resurgent Snow Globe,Patrick Mahomes II,Kansas City Chiefs,no,no,no,
+14,Resurgent Snow Globe,Ashton Jeanty,Las Vegas Raiders,yes,no,no,
+15,Resurgent Snow Globe,Omarion Hampton,Los Angeles Chargers,yes,no,no,
+16,Resurgent Snow Globe,J.J. McCarthy,Minnesota Vikings,no,no,no,
+17,Resurgent Snow Globe,Drake Maye,New England Patriots,no,no,no,
+18,Resurgent Snow Globe,Tyler Shough,New Orleans Saints,yes,no,no,
+19,Resurgent Snow Globe,Jaxson Dart,New York Giants,yes,no,no,
+20,Resurgent Snow Globe,Jalen Hurts,Philadelphia Eagles,no,no,no,
+21,Resurgent Snow Globe,Brock Purdy,San Francisco 49ers,no,no,no,
+22,Resurgent Snow Globe,Sam Darnold,Seattle Seahawks,no,no,no,
+23,Resurgent Snow Globe,Emeka Egbuka,Tampa Bay Buccaneers,yes,no,no,
+24,Resurgent Snow Globe,Cam Ward,Tennessee Titans,yes,no,no,
+25,Resurgent Snow Globe,Jayden Daniels,Washington Commanders,no,no,no,
+1,Thunderbirds,Marvin Harrison Jr.,Arizona Cardinals,no,no,no,
+2,Thunderbirds,Michael Penix Jr.,Atlanta Falcons,no,no,no,
+3,Thunderbirds,Bijan Robinson,Atlanta Falcons,no,no,no,
+4,Thunderbirds,Lamar Jackson,Baltimore Ravens,no,no,no,
+5,Thunderbirds,Derrick Henry,Baltimore Ravens,no,no,no,
+6,Thunderbirds,Bryce Young,Carolina Panthers,no,no,no,
+7,Thunderbirds,Tetairoa McMillan,Carolina Panthers,yes,no,no,
+8,Thunderbirds,Caleb Williams,Chicago Bears,no,no,no,
+9,Thunderbirds,Colston Loveland,Chicago Bears,yes,no,no,
+10,Thunderbirds,Joe Burrow,Cincinnati Bengals,no,no,no,
+11,Thunderbirds,Ja’Marr Chase,Cincinnati Bengals,no,no,no,
+12,Thunderbirds,Quinshon Judkins,Cleveland Browns,yes,no,no,
+13,Thunderbirds,Shedeur Sanders,Cleveland Browns,yes,no,no,
+14,Thunderbirds,Dak Prescott,Dallas Cowboys,no,no,no,
+15,Thunderbirds,Bo Nix,Denver Broncos,no,no,no,
+16,Thunderbirds,Jahmyr Gibbs,Detroit Lions,no,no,no,
+17,Thunderbirds,Matthew Golden,Green Bay Packers,yes,no,no,
+18,Thunderbirds,Jordan Love,Green Bay Packers,no,no,no,
+19,Thunderbirds,C.J. Stroud,Houston Texans,no,no,no,
+20,Thunderbirds,Nico Collins,Houston Texans,no,no,no,
+21,Thunderbirds,Tyler Warren,Indianapolis Colts,yes,no,no,
+22,Thunderbirds,Travis Hunter,Jacksonville Jaguars,yes,no,no,
+23,Thunderbirds,Trevor Lawrence,Jacksonville Jaguars,no,no,no,
+24,Thunderbirds,Patrick Mahomes II,Kansas City Chiefs,no,no,no,
+25,Thunderbirds,Travis Kelce,Kansas City Chiefs,no,no,no,
+26,Thunderbirds,Geno Smith,Las Vegas Raiders,no,no,no,
+27,Thunderbirds,Ashton Jeanty,Las Vegas Raiders,yes,no,no,
+28,Thunderbirds,Omarion Hampton,Los Angeles Chargers,yes,no,no,
+29,Thunderbirds,Justin Herbert,Los Angeles Chargers,no,no,no,
+30,Thunderbirds,Puka Nacua,Los Angeles Rams,no,no,no,
+31,Thunderbirds,Davante Adams,Los Angeles Rams,no,no,no,
+32,Thunderbirds,Tyreek Hill,Miami Dolphins,no,no,no,
+33,Thunderbirds,J.J. McCarthy,Minnesota Vikings,no,no,no,
+34,Thunderbirds,Justin Jefferson,Minnesota Vikings,no,no,no,
+35,Thunderbirds,Drake Maye,New England Patriots,no,no,no,
+36,Thunderbirds,TreVeyon Henderson,New England Patriots,yes,no,no,
+37,Thunderbirds,Tyler Shough,New Orleans Saints,yes,no,no,
+38,Thunderbirds,Jaxson Dart,New York Giants,yes,no,no,
+39,Thunderbirds,Malik Nabers,New York Giants,no,no,no,
+40,Thunderbirds,Justin Fields,New York Jets,no,no,no,
+41,Thunderbirds,Jalen Hurts,Philadelphia Eagles,no,no,no,
+42,Thunderbirds,Saquon Barkley,Philadelphia Eagles,no,no,no,
+43,Thunderbirds,DK Metcalf,Pittsburgh Steelers,no,no,no,
+44,Thunderbirds,Christian McCaffrey,San Francisco 49ers,no,no,no,
+45,Thunderbirds,Sam Darnold,Seattle Seahawks,no,no,no,
+46,Thunderbirds,Jaxon Smith-Njigba,Seattle Seahawks,no,no,no,
+47,Thunderbirds,Emeka Egbuka,Tampa Bay Buccaneers,yes,no,no,
+48,Thunderbirds,Baker Mayfield,Tampa Bay Buccaneers,no,no,no,
+49,Thunderbirds,Cam Ward,Tennessee Titans,yes,no,no,
+50,Thunderbirds,Jayden Daniels,Washington Commanders,no,no,no,
