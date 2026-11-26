@@ -1,0 +1,169 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Bronze,/150,no,no
+Base,Red,/125,no,no
+Base,Purple,/99,no,no
+Base,Orange,/65,no,no
+Base,Blue,/49,no,no
+Base,Teal,/35,no,no
+Base,Green,/25,no,no
+Base,Silver,/15,no,no
+Base,Gold,/10,no,no
+Base,Maroon FOTL,/7,no,no
+Base,Fireworks,/5,no,no
+Base,White FOTL,/5,no,no
+Base,Black,1/1,no,no
+Base Horizontal,Bronze,/150,no,no
+Base Horizontal,Red,/125,no,no
+Base Horizontal,Purple,/99,no,no
+Base Horizontal,Orange,/65,no,no
+Base Horizontal,Blue,/49,no,no
+Base Horizontal,Teal,/35,no,no
+Base Horizontal,Green,/25,no,no
+Base Horizontal,Silver,/15,no,no
+Base Horizontal,Gold,/10,no,no
+Base Horizontal,Maroon FOTL,/7,no,no
+Base Horizontal,Fireworks,/5,no,no
+Base Horizontal,White FOTL,/5,no,no
+Base Horizontal,Black,1/1,no,no
+Base Rookies,Bronze,/150,no,no
+Base Rookies,Red,/125,no,no
+Base Rookies,Purple,/99,no,no
+Base Rookies,Orange,/65,no,no
+Base Rookies,Blue,/49,no,no
+Base Rookies,Teal,/35,no,no
+Base Rookies,Green,/25,no,no
+Base Rookies,Silver,/15,no,no
+Base Rookies,Gold,/10,no,no
+Base Rookies,Maroon FOTL,/7,no,no
+Base Rookies,Fireworks,/5,no,no
+Base Rookies,White FOTL,/5,no,no
+Base Rookies,Black,1/1,no,no
+Base Rookies Horizontal,Bronze,/150,no,no
+Base Rookies Horizontal,Red,/125,no,no
+Base Rookies Horizontal,Purple,/99,no,no
+Base Rookies Horizontal,Orange,/65,no,no
+Base Rookies Horizontal,Blue,/49,no,no
+Base Rookies Horizontal,Teal,/35,no,no
+Base Rookies Horizontal,Green,/25,no,no
+Base Rookies Horizontal,Silver,/15,no,no
+Base Rookies Horizontal,Gold,/10,no,no
+Base Rookies Horizontal,Maroon FOTL,/7,no,no
+Base Rookies Horizontal,Fireworks,/5,no,no
+Base Rookies Horizontal,White FOTL,/5,no,no
+Base Rookies Horizontal,Black,1/1,no,no
+Base Autographs,Bronze,,yes,no
+Base Autographs,Blue,/49,yes,no
+Base Autographs,Green,/25,yes,no
+Base Autographs,Silver,/15,yes,no
+Base Autographs,Maroon FOTL,/14,yes,no
+Base Autographs,Gold,/10,yes,no
+Base Autographs,White FOTL,/7,yes,no
+Base Autographs,Black,1/1,yes,no
+Base Autographs Horizontal,Bronze,,yes,no
+Base Autographs Horizontal,Blue,/49,yes,no
+Base Autographs Horizontal,Green,/25,yes,no
+Base Autographs Horizontal,Silver,/15,yes,no
+Base Autographs Horizontal,Maroon FOTL,/14,yes,no
+Base Autographs Horizontal,Gold,/10,yes,no
+Base Autographs Horizontal,White FOTL,/7,yes,no
+Base Autographs Horizontal,Black,1/1,yes,no
+Base Rookies Autographs,Bronze,,yes,no
+Base Rookies Autographs,Blue,/49,yes,no
+Base Rookies Autographs,Green,/25,yes,no
+Base Rookies Autographs,Silver,/15,yes,no
+Base Rookies Autographs,Maroon FOTL,/14,yes,no
+Base Rookies Autographs,Gold,/10,yes,no
+Base Rookies Autographs,White FOTL,/7,yes,no
+Base Rookies Autographs,Black,1/1,yes,no
+Base Horizontal Rookies Autographs,Bronze,,yes,no
+Base Horizontal Rookies Autographs,Blue,/49,yes,no
+Base Horizontal Rookies Autographs,Green,/25,yes,no
+Base Horizontal Rookies Autographs,Silver,/15,yes,no
+Base Horizontal Rookies Autographs,Maroon FOTL,/14,yes,no
+Base Horizontal Rookies Autographs,Gold,/10,yes,no
+Base Horizontal Rookies Autographs,White FOTL,/7,yes,no
+Base Horizontal Rookies Autographs,Black,1/1,yes,no
+In The Action Autographs,Bronze,,yes,no
+In The Action Autographs,Blue,/49,yes,no
+In The Action Autographs,Green,/25,yes,no
+In The Action Autographs,Silver,/15,yes,no
+In The Action Autographs,Maroon FOTL,/14,yes,no
+In The Action Autographs,Gold,/10,yes,no
+In The Action Autographs,White FOTL,/7,yes,no
+In The Action Autographs,Platinum,/5,yes,no
+In The Action Autographs,Black,1/1,yes,no
+Rookie Introduction Signatures,Bronze,,yes,no
+Rookie Introduction Signatures,Blue,/49,yes,no
+Rookie Introduction Signatures,Green,/25,yes,no
+Rookie Introduction Signatures,Silver,/15,yes,no
+Rookie Introduction Signatures,Maroon FOTL,/14,yes,no
+Rookie Introduction Signatures,Gold,/10,yes,no
+Rookie Introduction Signatures,White FOTL,/7,yes,no
+Rookie Introduction Signatures,Platinum,/5,yes,no
+Rookie Introduction Signatures,Black,1/1,yes,no
+Rookie Teammate Autographs,Bronze,,yes,no
+Rookie Teammate Autographs,Blue,/25,yes,no
+Rookie Teammate Autographs,Green,/20,yes,no
+Rookie Teammate Autographs,Silver,/15,yes,no
+Rookie Teammate Autographs,Maroon FOTL,/14,yes,no
+Rookie Teammate Autographs,Gold,/10,yes,no
+Rookie Teammate Autographs,White FOTL,/7,yes,no
+Rookie Teammate Autographs,Platinum,/5,yes,no
+Rookie Teammate Autographs,Black,1/1,yes,no
+Snapshot Signatures,Bronze,,yes,no
+Snapshot Signatures,Blue,/25,yes,no
+Snapshot Signatures,Green,/20,yes,no
+Snapshot Signatures,Silver,/15,yes,no
+Snapshot Signatures,Maroon FOTL,/14,yes,no
+Snapshot Signatures,Gold,/10,yes,no
+Snapshot Signatures,White FOTL,/7,yes,no
+Snapshot Signatures,Platinum,/5,yes,no
+Snapshot Signatures,Black,1/1,yes,no
+A Different View,Red,/99,no,no
+A Different View,Blue,/49,no,no
+A Different View,Teal,/35,no,no
+A Different View,Green,/25,no,no
+A Different View,Silver,/15,no,no
+A Different View,Gold,/10,no,no
+A Different View,Platinum,/5,no,no
+A Different View,Black,1/1,no,no
+Championship Snapshots,Red,/99,no,no
+Championship Snapshots,Blue,/49,no,no
+Championship Snapshots,Teal,/35,no,no
+Championship Snapshots,Green,/25,no,no
+Championship Snapshots,Silver,/15,no,no
+Championship Snapshots,Gold,/10,no,no
+Championship Snapshots,Platinum,/5,no,no
+Championship Snapshots,Black,1/1,no,no
+Gameday Debut,Red,/99,no,no
+Gameday Debut,Blue,/49,no,no
+Gameday Debut,Teal,/35,no,no
+Gameday Debut,Green,/25,no,no
+Gameday Debut,Silver,/15,no,no
+Gameday Debut,Gold,/10,no,no
+Gameday Debut,Platinum,/5,no,no
+Gameday Debut,Black,1/1,no,no
+Light It Up,Red,/99,no,no
+Light It Up,Blue,/49,no,no
+Light It Up,Teal,/35,no,no
+Light It Up,Green,/25,no,no
+Light It Up,Silver,/15,no,no
+Light It Up,Gold,/10,no,no
+Light It Up,Platinum,/5,no,no
+Light It Up,Black,1/1,no,no
+Rookies in Motion,Red,/99,no,no
+Rookies in Motion,Blue,/49,no,no
+Rookies in Motion,Teal,/35,no,no
+Rookies in Motion,Green,/25,no,no
+Rookies in Motion,Silver,/15,no,no
+Rookies in Motion,Gold,/10,no,no
+Rookies in Motion,Platinum,/5,no,no
+Rookies in Motion,Black,1/1,no,no
+Scrapbook,Red,/99,no,no
+Scrapbook,Blue,/49,no,no
+Scrapbook,Teal,/35,no,no
+Scrapbook,Green,/25,no,no
+Scrapbook,Silver,/15,no,no
+Scrapbook,Gold,/10,no,no
+Scrapbook,Platinum,/5,no,no
+Scrapbook,Black,1/1,no,no
