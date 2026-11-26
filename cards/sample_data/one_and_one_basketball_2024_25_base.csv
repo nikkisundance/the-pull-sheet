@@ -1,0 +1,181 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+1,Base,Victor Wembanyama,San Antonio Spurs,no,no,no,Serial numbered #/75
+2,Base,Devin Booker,Phoenix Suns,no,no,no,Serial numbered #/75
+3,Base,Jalen Green,Houston Rockets,no,no,no,Serial numbered #/75
+4,Base,LeBron James,Los Angeles Lakers,no,no,no,Serial numbered #/75
+5,Base,Lauri Markkanen,Utah Jazz,no,no,no,Serial numbered #/75
+6,Base,Klay Thompson,Dallas Mavericks,no,no,no,Serial numbered #/75
+7,Base,Anthony Edwards,Minnesota Timberwolves,no,no,no,Serial numbered #/75
+8,Base,Jalen Williams,Oklahoma City Thunder,no,no,no,Serial numbered #/75
+9,Base,Jaren Jackson Jr.,Memphis Grizzlies,no,no,no,Serial numbered #/75
+10,Base,Jamal Murray,Denver Nuggets,no,no,no,Serial numbered #/75
+11,Base,Jayson Tatum,Boston Celtics,no,no,no,Serial numbered #/75
+12,Base,Kyrie Irving,Dallas Mavericks,no,no,no,Serial numbered #/75
+13,Base,Paul George,Philadelphia 76ers,no,no,no,Serial numbered #/75
+14,Base,Julius Randle,Minnesota Timberwolves,no,no,no,Serial numbered #/75
+15,Base,Gradey Dick,Toronto Raptors,no,no,no,Serial numbered #/75
+16,Base,Evan Mobley,Cleveland Cavaliers,no,no,no,Serial numbered #/75
+17,Base,De'Aaron Fox,San Antonio Spurs,no,no,no,Serial numbered #/75
+18,Base,Tyrese Maxey,Philadelphia 76ers,no,no,no,Serial numbered #/75
+19,Base,Cade Cunningham,Detroit Pistons,no,no,no,Serial numbered #/75
+20,Base,Austin Reaves,Los Angeles Lakers,no,no,no,Serial numbered #/75
+21,Base,Kyle Kuzma,Milwaukee Bucks,no,no,no,Serial numbered #/75
+22,Base,Russell Westbrook,Denver Nuggets,no,no,no,Serial numbered #/75
+23,Base,Zach LaVine,Sacramento Kings,no,no,no,Serial numbered #/75
+24,Base,Donovan Mitchell,Cleveland Cavaliers,no,no,no,Serial numbered #/75
+25,Base,Kevin Durant,Phoenix Suns,no,no,no,Serial numbered #/75
+26,Base,Darius Garland,Cleveland Cavaliers,no,no,no,Serial numbered #/75
+27,Base,Damian Lillard,Milwaukee Bucks,no,no,no,Serial numbered #/75
+28,Base,Luka Doncic,Los Angeles Lakers,no,no,no,Serial numbered #/75
+29,Base,Trae Young,Atlanta Hawks,no,no,no,Serial numbered #/75
+30,Base,Ja Morant,Memphis Grizzlies,no,no,no,Serial numbered #/75
+31,Base,Jaylen Brown,Boston Celtics,no,no,no,Serial numbered #/75
+32,Base,Domantas Sabonis,Sacramento Kings,no,no,no,Serial numbered #/75
+33,Base,RJ Barrett,Toronto Raptors,no,no,no,Serial numbered #/75
+34,Base,Dereck Lively II,Dallas Mavericks,no,no,no,Serial numbered #/75
+35,Base,Alperen Sengun,Houston Rockets,no,no,no,Serial numbered #/75
+36,Base,Ausar Thompson,Detroit Pistons,no,no,no,Serial numbered #/75
+37,Base,Rudy Gobert,Minnesota Timberwolves,no,no,no,Serial numbered #/75
+38,Base,Shaedon Sharpe,Portland Trail Blazers,no,no,no,Serial numbered #/75
+39,Base,Pascal Siakam,Indiana Pacers,no,no,no,Serial numbered #/75
+40,Base,Bradley Beal,Phoenix Suns,no,no,no,Serial numbered #/75
+41,Base,Giannis Antetokounmpo,Milwaukee Bucks,no,no,no,Serial numbered #/75
+42,Base,Mikal Bridges,New York Knicks,no,no,no,Serial numbered #/75
+43,Base,Derrick White,Boston Celtics,no,no,no,Serial numbered #/75
+44,Base,Amen Thompson,Houston Rockets,no,no,no,Serial numbered #/75
+45,Base,Jaden Ivey,Detroit Pistons,no,no,no,Serial numbered #/75
+46,Base,Kristaps Porzingis,Boston Celtics,no,no,no,Serial numbered #/75
+47,Base,Keyonte George,Utah Jazz,no,no,no,Serial numbered #/75
+48,Base,Lonzo Ball,Chicago Bulls,no,no,no,Serial numbered #/75
+49,Base,Bam Adebayo,Miami Heat,no,no,no,Serial numbered #/75
+50,Base,Chris Paul,San Antonio Spurs,no,no,no,Serial numbered #/75
+51,Base,Paolo Banchero,Orlando Magic,no,no,no,Serial numbered #/75
+52,Base,Nikola Jokic,Denver Nuggets,no,no,no,Serial numbered #/75
+53,Base,Josh Hart,New York Knicks,no,no,no,Serial numbered #/75
+54,Base,Dejounte Murray,New Orleans Pelicans,no,no,no,Serial numbered #/75
+55,Base,Franz Wagner,Orlando Magic,no,no,no,Serial numbered #/75
+56,Base,Miles Bridges,Charlotte Hornets,no,no,no,Serial numbered #/75
+57,Base,James Harden,Los Angeles Clippers,no,no,no,Serial numbered #/75
+58,Base,Andrew Wiggins,Miami Heat,no,no,no,Serial numbered #/75
+59,Base,Andrew Nembhard,Indiana Pacers,no,no,no,Serial numbered #/75
+60,Base,Anthony Davis,Dallas Mavericks,no,no,no,Serial numbered #/75
+61,Base,Jalen Johnson,Atlanta Hawks,no,no,no,Serial numbered #/75
+62,Base,Anfernee Simons,Portland Trail Blazers,no,no,no,Serial numbered #/75
+63,Base,Khris Middleton,Washington Wizards,no,no,no,Serial numbered #/75
+64,Base,Jimmy Butler III,Golden State Warriors,no,no,no,Serial numbered #/75
+65,Base,Jarrett Allen,Cleveland Cavaliers,no,no,no,Serial numbered #/75
+66,Base,Jrue Holiday,Boston Celtics,no,no,no,Serial numbered #/75
+67,Base,Desmond Bane,Memphis Grizzlies,no,no,no,Serial numbered #/75
+68,Base,Joel Embiid,Philadelphia 76ers,no,no,no,Serial numbered #/75
+69,Base,Dyson Daniels,Atlanta Hawks,no,no,no,Serial numbered #/75
+70,Base,Cameron Thomas,Brooklyn Nets,no,no,no,Serial numbered #/75
+71,Base,Coby White,Chicago Bulls,no,no,no,Serial numbered #/75
+72,Base,DeMar DeRozan,Sacramento Kings,no,no,no,Serial numbered #/75
+73,Base,Jordan Poole,Washington Wizards,no,no,no,Serial numbered #/75
+74,Base,Stephen Curry,Golden State Warriors,no,no,no,Serial numbered #/75
+75,Base,Kawhi Leonard,Los Angeles Clippers,no,no,no,Serial numbered #/75
+76,Base,Marcus Smart,Washington Wizards,no,no,no,Serial numbered #/75
+77,Base,Scottie Barnes,Toronto Raptors,no,no,no,Serial numbered #/75
+78,Base,Karl-Anthony Towns,New York Knicks,no,no,no,Serial numbered #/75
+79,Base,Josh Giddey,Chicago Bulls,no,no,no,Serial numbered #/75
+80,Base,Rui Hachimura,Los Angeles Lakers,no,no,no,Serial numbered #/75
+81,Base,Tyler Herro,Miami Heat,no,no,no,Serial numbered #/75
+82,Base,Shai Gilgeous-Alexander,Oklahoma City Thunder,no,no,no,Serial numbered #/75
+83,Base,Tyrese Haliburton,Indiana Pacers,no,no,no,Serial numbered #/75
+84,Base,Jordan Clarkson,Utah Jazz,no,no,no,Serial numbered #/75
+85,Base,CJ McCollum,New Orleans Pelicans,no,no,no,Serial numbered #/75
+86,Base,Draymond Green,Golden State Warriors,no,no,no,Serial numbered #/75
+87,Base,Scoot Henderson,Portland Trail Blazers,no,no,no,Serial numbered #/75
+88,Base,OG Anunoby,New York Knicks,no,no,no,Serial numbered #/75
+89,Base,Brandon Miller,Charlotte Hornets,no,no,no,Serial numbered #/75
+90,Base,Jalen Brunson,New York Knicks,no,no,no,Serial numbered #/75
+91,Base,Jonathan Kuminga,Golden State Warriors,no,no,no,Serial numbered #/75
+92,Base,Chet Holmgren,Oklahoma City Thunder,no,no,no,Serial numbered #/75
+93,Base,Malik Monk,Sacramento Kings,no,no,no,Serial numbered #/75
+94,Base,Jalen Suggs,Orlando Magic,no,no,no,Serial numbered #/75
+95,Base,Myles Turner,Indiana Pacers,no,no,no,Serial numbered #/75
+96,Base,Zion Williamson,New Orleans Pelicans,no,no,no,Serial numbered #/75
+97,Base,LaMelo Ball,Charlotte Hornets,no,no,no,Serial numbered #/75
+98,Base,Fred VanVleet,Houston Rockets,no,no,no,Serial numbered #/75
+99,Base,Nikola Vucevic,Chicago Bulls,no,no,no,Serial numbered #/75
+100,Base,Cameron Johnson,Brooklyn Nets,no,no,no,Serial numbered #/75
+101,Base Rookies,Jaylen Wells,Memphis Grizzlies,yes,no,no,Serial numbered #/75
+102,Base Rookies,Donovan Clingan,Portland Trail Blazers,yes,no,no,Serial numbered #/75
+103,Base Rookies,Alexandre Sarr,Washington Wizards,yes,no,no,Serial numbered #/75
+104,Base Rookies,Bub Carrington,Washington Wizards,yes,no,no,Serial numbered #/75
+105,Base Rookies,Jaylon Tyson,Cleveland Cavaliers,yes,no,no,Serial numbered #/75
+106,Base Rookies,Zaccharie Risacher,Atlanta Hawks,yes,no,no,Serial numbered #/75
+107,Base Rookies,Yves Missi,New Orleans Pelicans,yes,no,no,Serial numbered #/75
+108,Base Rookies,Bronny James Jr.,Los Angeles Lakers,yes,no,no,Serial numbered #/75
+109,Base Rookies,Kel'el Ware,Miami Heat,yes,no,no,Serial numbered #/75
+110,Base Rookies,DaRon Holmes II,Denver Nuggets,yes,no,no,Serial numbered #/75
+111,Base Rookies,Reed Sheppard,Houston Rockets,yes,no,no,Serial numbered #/75
+112,Base Rookies,Dillon Jones,Oklahoma City Thunder,yes,no,no,Serial numbered #/75
+113,Base Rookies,AJ Johnson,Washington Wizards,yes,no,no,Serial numbered #/75
+114,Base Rookies,Terrence Shannon Jr.,Minnesota Timberwolves,yes,no,no,Serial numbered #/75
+115,Base Rookies,Stephon Castle,San Antonio Spurs,yes,no,no,Serial numbered #/75
+116,Base Rookies,Jared McCain,Philadelphia 76ers,yes,no,no,Serial numbered #/75
+117,Base Rookies,Johnny Furphy,Indiana Pacers,yes,no,no,Serial numbered #/75
+118,Base Rookies,Kyshawn George,Washington Wizards,yes,no,no,Serial numbered #/75
+119,Base Rookies,Ron Holland II,Detroit Pistons,yes,no,no,Serial numbered #/75
+120,Base Rookies,Oso Ighodaro,Phoenix Suns,yes,no,no,Serial numbered #/75
+121,Base Rookies,Pacome Dadiet,New York Knicks,yes,no,no,Serial numbered #/75
+122,Base Rookies,Ryan Dunn,Phoenix Suns,yes,no,no,Serial numbered #/75
+123,Base Rookies,Tidjane Salaun,Charlotte Hornets,yes,no,no,Serial numbered #/75
+124,Base Rookies,Bobi Klintman,Detroit Pistons,yes,no,no,Serial numbered #/75
+125,Base Rookies,Adem Bona,Philadelphia 76ers,yes,no,no,Serial numbered #/75
+126,Base Rookies,Rob Dillingham,Minnesota Timberwolves,yes,no,no,Serial numbered #/75
+127,Base Rookies,Isaiah Collier,Utah Jazz,yes,no,no,Serial numbered #/75
+128,Base Rookies,Dalton Knecht,Los Angeles Lakers,yes,no,no,Serial numbered #/75
+129,Base Rookies,Ajay Mitchell,Oklahoma City Thunder,yes,no,no,Serial numbered #/75
+130,Base Rookies,Tyler Smith,Milwaukee Bucks,yes,no,no,Serial numbered #/75
+131,Base Rookies,Zach Edey,Memphis Grizzlies,yes,no,no,Serial numbered #/75
+132,Base Rookies,Baylor Scheierman,Boston Celtics,yes,no,no,Serial numbered #/75
+133,Base Rookies,Tristan da Silva,Orlando Magic,yes,no,no,Serial numbered #/75
+134,Base Rookies,Jonathan Mogbo,Toronto Raptors,yes,no,no,Serial numbered #/75
+135,Base Rookies,Yuki Kawamura,Memphis Grizzlies,yes,no,no,Serial numbered #/75
+136,Base Rookies,Ja'Kobe Walter,Toronto Raptors,yes,no,no,Serial numbered #/75
+137,Base Rookies,Cody Williams,Utah Jazz,yes,no,no,Serial numbered #/75
+138,Base Rookies,Tyler Kolek,New York Knicks,yes,no,no,Serial numbered #/75
+139,Base Rookies,KJ Simpson Jr.,Charlotte Hornets,yes,no,no,Serial numbered #/75
+140,Base Rookies,Matas Buzelis,Chicago Bulls,yes,no,no,Serial numbered #/75
+141,Base Rookies,Jamal Shead,Toronto Raptors,yes,no,no,Serial numbered #/75
+142,Base Rookies,Antonio Reeves,New Orleans Pelicans,yes,no,no,Serial numbered #/75
+143,Base Rookies,Cam Christie,Los Angeles Clippers,yes,no,no,Serial numbered #/75
+144,Base Rookies,Nikola Topic,Oklahoma City Thunder,yes,no,no,Serial numbered #/75
+145,Base Rookies,Pelle Larsson,Miami Heat,yes,no,no,Serial numbered #/75
+146,Base Rookies,Quinten Post,Golden State Warriors,yes,no,no,Serial numbered #/75
+147,Base Rookies,"Yongxi ""Jacky"" Cui",Brooklyn Nets,yes,no,no,Serial numbered #/75
+148,Base Rookies,Cam Spencer,Memphis Grizzlies,yes,no,no,Serial numbered #/75
+149,Base Rookies,Kyle Filipowski,Utah Jazz,yes,no,no,Serial numbered #/75
+150,Base Rookies,Devin Carter,Sacramento Kings,yes,no,no,Serial numbered #/75
+151,Base Legends,Shaquille O'Neal,Los Angeles Lakers,no,no,no,Serial numbered #/75
+152,Base Legends,Allen Iverson,Philadelphia 76ers,no,no,no,Serial numbered #/75
+153,Base Legends,Derrick Rose,Chicago Bulls,no,no,no,Serial numbered #/75
+154,Base Legends,Tim Duncan,San Antonio Spurs,no,no,no,Serial numbered #/75
+155,Base Legends,Yao Ming,Houston Rockets,no,no,no,Serial numbered #/75
+156,Base Legends,Tracy McGrady,Houston Rockets,no,no,no,Serial numbered #/75
+157,Base Legends,Julius Erving,Philadelphia 76ers,no,no,no,Serial numbered #/75
+158,Base Legends,Kareem Abdul-Jabbar,Los Angeles Lakers,no,no,no,Serial numbered #/75
+159,Base Legends,Carmelo Anthony,New York Knicks,no,no,no,Serial numbered #/75
+160,Base Legends,Dwyane Wade,Miami Heat,no,no,no,Serial numbered #/75
+161,Base Legends,Dirk Nowitzki,Dallas Mavericks,no,no,no,Serial numbered #/75
+162,Base Legends,Magic Johnson,Los Angeles Lakers,no,no,no,Serial numbered #/75
+163,Base Legends,Kevin Garnett,Minnesota Timberwolves,no,no,no,Serial numbered #/75
+164,Base Legends,Vince Carter,Toronto Raptors,no,no,no,Serial numbered #/75
+165,Base Legends,Larry Bird,Boston Celtics,no,no,no,Serial numbered #/75
+166,Base Legends,Karl Malone,Utah Jazz,no,no,no,Serial numbered #/75
+167,Base Legends,Patrick Ewing,New York Knicks,no,no,no,Serial numbered #/75
+168,Base Legends,Charles Barkley,Phoenix Suns,no,no,no,Serial numbered #/75
+169,Base Legends,Pete Maravich,Utah Jazz,no,no,no,Serial numbered #/75
+170,Base Legends,Paul Pierce,Boston Celtics,no,no,no,Serial numbered #/75
+171,Base Legends,Chris Bosh,Miami Heat,no,no,no,Serial numbered #/75
+172,Base Legends,Anfernee Hardaway,Orlando Magic,no,no,no,Serial numbered #/75
+173,Base Legends,Gilbert Arenas,Washington Wizards,no,no,no,Serial numbered #/75
+174,Base Legends,Hakeem Olajuwon,Houston Rockets,no,no,no,Serial numbered #/75
+175,Base Legends,Tony Parker,San Antonio Spurs,no,no,no,Serial numbered #/75
+176,Base Legends,Chauncey Billups,Detroit Pistons,no,no,no,Serial numbered #/75
+177,Base Legends,Steve Nash,Phoenix Suns,no,no,no,Serial numbered #/75
+178,Base Legends,Pau Gasol,Los Angeles Lakers,no,no,no,Serial numbered #/75
+179,Base Legends,Manu Ginobili,San Antonio Spurs,no,no,no,Serial numbered #/75
+180,Base Legends,Dennis Rodman,Chicago Bulls,no,no,no,Serial numbered #/75
