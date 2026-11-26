@@ -1,0 +1,355 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+351,Base,Dillon Dingler,Detroit Tigers,no,no,no,
+352,Base,Spencer Torkelson,Detroit Tigers,no,no,no,
+353,Team Card,,St. Louis Cardinals,no,no,no,Team card
+354,Base,Gabriel Arias,Cleveland Guardians,no,no,no,
+355,Base,Nathan Eovaldi,Texas Rangers,no,no,no,
+356,Base,Vladimir Guerrero Jr.,Toronto Blue Jays,no,no,no,
+357,Base,Gavin Lux,Tampa Bay Rays,no,no,no,
+358,Base,Adley Rutschman,Baltimore Orioles,no,no,no,
+359,Base,Adael Amador,Colorado Rockies,no,no,no,
+360,Base,Ben Joyce,Los Angeles Angels,no,no,no,
+361,Base,Davis Schneider,Toronto Blue Jays,no,no,no,
+362,Base,Luis Severino,Athletics,no,no,no,
+363,Base,J.T. Realmuto,Philadelphia Phillies,no,no,no,
+364,Base,Luis García Jr.,Washington Nationals,no,no,no,
+365,Base,Spencer Steer,Cincinnati Reds,no,no,no,
+366,Base,Isaac Paredes,Houston Astros,no,no,no,
+367,Base,Robbie Ray,San Francisco Giants,no,no,no,
+368,Base,Kyle Tucker,Los Angeles Dodgers,no,no,no,
+369,Base,Julio Rodríguez,Seattle Mariners,no,no,no,
+370,Base,Brayan Rocchio,Cleveland Guardians,no,no,no,
+371,Base,Brent Rooker,Athletics,no,no,no,
+372,Base,Sal Stewart,Cincinnati Reds,yes,no,no,Rookie Card
+373,Base,Cam Smith,Houston Astros,no,no,no,
+374,Base,Kevin Alcántara,Chicago Cubs,no,no,no,
+375,Base,Denzel Clarke,Athletics,no,no,no,
+376,Base,Christian Encarnacion-Strand,Cincinnati Reds,no,no,no,
+377,Base,Alec Bohm,Philadelphia Phillies,no,no,no,
+378,Base,Kyren Paris,Los Angeles Angels,no,no,no,
+379,Base,Blake Perkins,Milwaukee Brewers,no,no,no,
+380,Base,Framber Valdez,Detroit Tigers,no,no,no,
+381,Base,Brian Van Belle,Tampa Bay Rays,yes,no,no,Rookie Card
+382,Base,Hunter Greene,Cincinnati Reds,no,no,no,
+383,Base,Wyatt Langford,Texas Rangers,no,no,no,
+384,Base,Taijuan Walker,Philadelphia Phillies,no,no,no,
+385,Base,Nick Raquet,St. Louis Cardinals,yes,no,no,Rookie Card
+386,Base,Luis Curvelo,Texas Rangers,yes,no,no,Rookie Card
+387,Base,Drew Sommers,Detroit Tigers,yes,no,no,Rookie Card
+388,Base,Yandy Díaz,Tampa Bay Rays,no,no,no,
+389,Base,Nick Allen,Houston Astros,no,no,no,
+390,Base,Jack Dreyer,Los Angeles Dodgers,no,no,no,
+391,Base,Justin Wrobleski,Los Angeles Dodgers,no,no,no,
+392,Base,Xavier Edwards,Miami Marlins,no,no,no,
+393,Base,Jazz Chisholm Jr.,New York Yankees,no,no,no,
+394,Base,Eric Wagaman,Minnesota Twins,no,no,no,
+395,Base,Josh Naylor,Seattle Mariners,no,no,no,
+396,Base,Raisel Iglesias,Atlanta Braves,no,no,no,
+397,Base,Jordan Lawlar,Arizona Diamondbacks,no,no,no,
+398,Base,Hunter Barco,Pittsburgh Pirates,yes,no,no,Rookie Card
+399,Base,Javier Sanoja,Miami Marlins,no,no,no,
+400,Base,Pete Alonso,Baltimore Orioles,no,no,no,
+401,Base,Eduarniel Núñez,Athletics,yes,no,no,Rookie Card
+402,Base,Anthony Santander,Toronto Blue Jays,no,no,no,
+403,Base,Bryce Johnson,San Diego Padres,no,no,no,
+404,Base,Parker Meadows,Detroit Tigers,no,no,no,
+405,Base,PJ Poulin,Washington Nationals,yes,no,no,Rookie Card
+406,Base,Bryce Eldridge,San Francisco Giants,yes,no,no,Rookie Card
+407,Base,Hurston Waldrep,Atlanta Braves,no,no,no,
+408,Team Card,,Tampa Bay Rays,no,no,no,Team card
+409,Base,Logan Henderson,Milwaukee Brewers,no,no,no,
+410,Base,Hayden Harris,Atlanta Braves,yes,no,no,Rookie Card
+411,Base,Mike Tauchman,New York Mets,no,no,no,
+412,Base,Robert Stephenson,Los Angeles Angels,no,no,no,
+413,Base,Mike Burrows,Houston Astros,no,no,no,
+414,Base,Andy Pages,Los Angeles Dodgers,no,no,no,
+415,Base,Justin Verlander,Detroit Tigers,no,no,no,
+416,Base,Austin Martin,Minnesota Twins,no,no,no,
+417,Base,Eduardo Rodriguez,Arizona Diamondbacks,no,no,no,
+418,Base,Cade Cavalli,Washington Nationals,no,no,no,
+419,Base,Jared Jones,Pittsburgh Pirates,no,no,no,
+420,Base,Luis Arraez,San Francisco Giants,no,no,no,
+421,Base,Taylor Walls,Tampa Bay Rays,no,no,no,
+422,Base,Shane Bieber,Toronto Blue Jays,no,no,no,
+423,Base,Luis Robert Jr.,New York Mets,no,no,no,
+424,Base,Zack Gelof,Athletics,no,no,no,
+425,Base,Trent Grisham,New York Yankees,no,no,no,
+426,Base,Matt Wallner,Minnesota Twins,no,no,no,
+427,Base,Chris Sale,Atlanta Braves,no,no,no,
+428,Base,Kris Bryant,Colorado Rockies,no,no,no,
+429,Base,Logan Allen,Cleveland Guardians,no,no,no,
+430,Base,Tyler Locklear,Arizona Diamondbacks,no,no,no,
+431,Base,Randy Arozarena,Seattle Mariners,no,no,no,
+432,Base,Ryan Feltner,Colorado Rockies,no,no,no,
+433,Base,Tyler O'Neill,Baltimore Orioles,no,no,no,
+434,Base,Graham Pauley,Miami Marlins,no,no,no,
+435,Base,Denzer Guzman,Los Angeles Angels,yes,no,no,Rookie Card
+436,Base,Mitch Keller,Pittsburgh Pirates,no,no,no,
+437,Base,Nick Castellanos,San Diego Padres,no,no,no,
+438,Base,Jake Cronenworth,San Diego Padres,no,no,no,
+439,Base,Gleyber Torres,Detroit Tigers,no,no,no,
+440,Base,Ranger Suárez,Boston Red Sox,no,no,no,
+441,Base,Lars Nootbaar,St. Louis Cardinals,no,no,no,
+442,Base,Ryan O'Hearn,Pittsburgh Pirates,no,no,no,
+443,Base,Kazuma Okamoto,Toronto Blue Jays,yes,no,no,Rookie Card
+444,Base,Tanner Gordon,Colorado Rockies,no,no,no,
+445,Base,Michael Massey,Kansas City Royals,no,no,no,
+446,Base,Eugenio Suárez,Cincinnati Reds,no,no,no,
+447,Base,Joe Boyle,Tampa Bay Rays,no,no,no,
+448,Base,Jackson Chourio,Milwaukee Brewers,no,no,no,
+449,Base,Sandy Alcantara,Miami Marlins,no,no,no,
+450,Base,Gerrit Cole,New York Yankees,no,no,no,
+451,Base,Jake Burger,Texas Rangers,no,no,no,
+452,Base,Nick Loftin,Kansas City Royals,no,no,no,
+453,Base,Chase Dollander,Colorado Rockies,no,no,no,
+454,Base,Josh Hader,Houston Astros,no,no,no,
+455,Base,George Springer,Toronto Blue Jays,no,no,no,
+456,Base,Justin Dean,Chicago Cubs,yes,no,no,Rookie Card
+457,Base,Nick Yorke,Pittsburgh Pirates,no,no,no,
+458,Base,Chase DeLauter,Cleveland Guardians,yes,no,no,Rookie Card
+459,Base,Ketel Marte,Arizona Diamondbacks,no,no,no,
+460,Base,Adrian Del Castillo,Arizona Diamondbacks,no,no,no,
+461,Base,Noah Cameron,Kansas City Royals,no,no,no,
+462,Base,Andrés Chaparro,Washington Nationals,no,no,no,
+463,Base,Aaron Nola,Philadelphia Phillies,no,no,no,
+464,Base,Triston Casas,Boston Red Sox,no,no,no,
+465,Base,Lourdes Gurriel Jr.,Arizona Diamondbacks,no,no,no,
+466,Base,Trevor McDonald,San Francisco Giants,no,no,no,
+467,Team Card,,Pittsburgh Pirates,no,no,no,Team card
+468,Base,Yordan Alvarez,Houston Astros,no,no,no,
+469,Base,Jonathan Pintaro,New York Mets,yes,no,no,Rookie Card
+470,Base,Brandon Nimmo,Texas Rangers,no,no,no,
+471,Base,J.P. Crawford,Seattle Mariners,no,no,no,
+472,Base,Christian Koss,San Francisco Giants,no,no,no,
+473,Base,Bo Bichette,New York Mets,no,no,no,
+474,Base,Joel Peguero,San Francisco Giants,yes,no,no,Rookie Card
+475,Base,Shane Baz,Baltimore Orioles,no,no,no,
+476,Team Card,,Los Angeles Angels,no,no,no,Team card
+477,Base,Jesús Sánchez,Toronto Blue Jays,no,no,no,
+478,Base,Tyler Wells,Baltimore Orioles,no,no,no,
+479,Base,Aaron Judge,New York Yankees,no,no,no,
+480,Base,Luis Torrens,New York Mets,no,no,no,
+481,Base,Tyrone Taylor,New York Mets,no,no,no,
+482,Base,Alek Thomas,Arizona Diamondbacks,no,no,no,
+483,Base,Logan O'Hoppe,Los Angeles Angels,no,no,no,
+484,Base,Cole Ragans,Kansas City Royals,no,no,no,
+485,Base,Jake Mangum,Pittsburgh Pirates,no,no,no,
+486,Base,Justin Steele,Chicago Cubs,no,no,no,
+487,Base,Jake Irvin,Washington Nationals,no,no,no,
+488,Team Card,,Cincinnati Reds,no,no,no,Team card
+489,Base,James Outman,Minnesota Twins,no,no,no,
+490,Base,Oswaldo Cabrera,New York Yankees,no,no,no,
+491,Team Card,,Minnesota Twins,no,no,no,Team card
+492,Team Card,,Cleveland Guardians,no,no,no,Team card
+493,Base,George Kirby,Seattle Mariners,no,no,no,
+494,Base,Jake Palisch,Chicago White Sox,yes,no,no,Rookie Card
+495,Base,Christian Walker,Houston Astros,no,no,no,
+496,Team Card,,San Francisco Giants,no,no,no,Team card
+497,Base,Kyle Leahy,St. Louis Cardinals,no,no,no,
+498,Base,Ryan Helsley,Baltimore Orioles,no,no,no,
+499,Base,James Wood,Washington Nationals,no,no,no,
+500,Base,Shohei Ohtani,Los Angeles Dodgers,no,no,no,
+501,Base,Connelly Early,Boston Red Sox,yes,no,no,Rookie Card
+502,Base,Miguel Rojas,Los Angeles Dodgers,no,no,no,
+503,Base,Munetaka Murakami,Chicago White Sox,yes,no,no,Rookie Card
+504,Base,Tanner Houck,Boston Red Sox,no,no,no,
+505,Base,Ernie Clement,Toronto Blue Jays,no,no,no,
+506,Base,Edwin Díaz,Los Angeles Dodgers,no,no,no,
+507,Base,Luis Castillo,Seattle Mariners,no,no,no,
+508,Team Card,,Colorado Rockies,no,no,no,Team card
+509,Base,Pablo López,Minnesota Twins,no,no,no,
+510,Base,Philip Abner,Arizona Diamondbacks,yes,no,no,Rookie Card
+511,Base,Jayvien Sandridge,Los Angeles Angels,yes,no,no,Rookie Card
+512,Base,Simeon Woods Richardson,Minnesota Twins,no,no,no,
+513,Base,Tatsuya Imai,Houston Astros,yes,no,no,Rookie Card
+514,Base,Zac Veen,Colorado Rockies,no,no,no,
+515,Base,Blaze Alexander,Baltimore Orioles,no,no,no,
+516,Base,Korey Lee,Chicago White Sox,no,no,no,
+517,Base,Mike Trout,Los Angeles Angels,no,no,no,
+518,Base,Brandon Woodruff,Milwaukee Brewers,no,no,no,
+519,Base,Ramón Laureano,San Diego Padres,no,no,no,
+520,Base,Andrew Alvarez,Washington Nationals,yes,no,no,Rookie Card
+521,Base,Henry Davis,Pittsburgh Pirates,no,no,no,
+522,Team Card,,Miami Marlins,no,no,no,Team card
+523,Base,Heston Kjerstad,Baltimore Orioles,no,no,no,
+524,Base,Emmet Sheehan,Los Angeles Dodgers,no,no,no,
+525,Team Card,,Seattle Mariners,no,no,no,Team card
+526,Base,Masyn Winn,St. Louis Cardinals,no,no,no,
+527,Base,Maikel Garcia,Kansas City Royals,no,no,no,
+528,Base,Jared Triolo,Pittsburgh Pirates,no,no,no,
+529,Base,Griffin Conine,Miami Marlins,no,no,no,
+530,Base,Carter Jensen,Kansas City Royals,yes,no,no,Rookie Card
+531,Base,Alejandro Carrillo,New York Mets,yes,no,no,Rookie Card
+532,Base,Jackson Jobe,Detroit Tigers,no,no,no,
+533,Base,Jasson Domínguez,New York Yankees,no,no,no,
+534,Base,Brandon Sproat,Milwaukee Brewers,yes,no,no,Rookie Card
+535,Base,Javier Assad,Chicago Cubs,no,no,no,
+536,Base,Trevor Story,Boston Red Sox,no,no,no,
+537,Base,Jameson Taillon,Chicago Cubs,no,no,no,
+538,Base,Tommy Nance,Toronto Blue Jays,no,no,no,
+539,Base,Lucas Erceg,Kansas City Royals,no,no,no,
+540,Base,Ryan Walker,San Francisco Giants,no,no,no,
+541,Base,Jung Hoo Lee,San Francisco Giants,no,no,no,
+542,Base,Joey Ortiz,Milwaukee Brewers,no,no,no,
+543,Base,Jonny DeLuca,Tampa Bay Rays,no,no,no,
+544,Base,Kutter Crawford,Boston Red Sox,no,no,no,
+545,Base,Austin Hedges,Cleveland Guardians,no,no,no,
+546,Base,Nick Fortes,Tampa Bay Rays,no,no,no,
+547,Base,Dylan Cease,Toronto Blue Jays,no,no,no,
+548,Base,Steven Kwan,Cleveland Guardians,no,no,no,
+549,Base,Daylen Lile,Washington Nationals,no,no,no,
+550,Base,Dansby Swanson,Chicago Cubs,no,no,no,
+551,Base,Taylor Ward,Baltimore Orioles,no,no,no,
+552,Base,Merrill Kelly,Arizona Diamondbacks,no,no,no,
+553,Base,Elly De La Cruz,Cincinnati Reds,no,no,no,
+554,Base,Ezequiel Duran,Texas Rangers,no,no,no,
+555,Base,Cade Povich,Baltimore Orioles,no,no,no,
+556,Base,Lance McCullers Jr.,Houston Astros,no,no,no,
+557,Base,Kyle Higashioka,Texas Rangers,no,no,no,
+558,Base,Michael King,San Diego Padres,no,no,no,
+559,Base,JP Sears,San Diego Padres,no,no,no,
+560,Base,Jarren Duran,Boston Red Sox,no,no,no,
+561,Base,Matt Chapman,San Francisco Giants,no,no,no,
+562,Base,Bryson Stott,Philadelphia Phillies,no,no,no,
+563,Base,Ji Hwan Bae,New York Mets,no,no,no,
+564,Base,Tyler Soderstrom,Athletics,no,no,no,
+565,Base,Jordan Walker,St. Louis Cardinals,no,no,no,
+566,Base,Jack Little,Detroit Tigers,yes,no,no,Rookie Card
+567,Base,Thomas Saggese,St. Louis Cardinals,no,no,no,
+568,Base,Ozzie Albies,Atlanta Braves,no,no,no,
+569,Base,Max Scherzer,Toronto Blue Jays,no,no,no,
+570,Base,Rolddy Muñoz,Atlanta Braves,yes,no,no,Rookie Card
+571,Base,Kiké Hernández,Los Angeles Dodgers,no,no,no,
+572,Base,Alan Rangel,Philadelphia Phillies,yes,no,no,Rookie Card
+573,Base,Alec Burleson,St. Louis Cardinals,no,no,no,
+574,Base,Andrés Muñoz,Seattle Mariners,no,no,no,
+575,Base,Jake Meyers,Houston Astros,no,no,no,
+576,Base,Jarren Duran,Boston Red Sox,no,no,no,
+577,Base,Grayson Rodriguez,Los Angeles Angels,no,no,no,
+578,Base,Heriberto Hernández,Miami Marlins,yes,no,no,Rookie Card
+579,Base,Brandon Lowe,Pittsburgh Pirates,no,no,no,
+580,Base,Marcell Ozuna,Pittsburgh Pirates,no,no,no,
+581,Base,Chase Meidroth,Chicago White Sox,no,no,no,
+582,Base,Robert Hassell III,Washington Nationals,no,no,no,
+583,Base,Josh Simpson,Miami Marlins,yes,no,no,Rookie Card
+584,Base,Moisés Ballesteros,Chicago Cubs,no,no,no,
+585,Base,Ian Happ,Chicago Cubs,no,no,no,
+586,Base,Marcus Semien,New York Mets,no,no,no,
+587,Base,Nolan Gorman,St. Louis Cardinals,no,no,no,
+588,Base,Andrés Giménez,Toronto Blue Jays,no,no,no,
+589,Base,Braxton Ashcraft,Pittsburgh Pirates,no,no,no,
+590,Base,Austin Wynns,Athletics,no,no,no,
+591,Base,Jahmai Jones,Detroit Tigers,no,no,no,
+592,Base,Joc Pederson,Texas Rangers,no,no,no,
+593,Base,Sal Frelick,Milwaukee Brewers,no,no,no,
+594,Base,Luis Gil,New York Yankees,no,no,no,
+595,Base,McCade Brown,Colorado Rockies,yes,no,no,Rookie Card
+596,Base,Liam Hicks,Miami Marlins,no,no,no,
+597,Base,Paul Goldschmidt,New York Yankees,no,no,no,
+598,Base,Jack Winkler,Houston Astros,yes,no,no,Rookie Card
+599,Base,Cristian Javier,Houston Astros,no,no,no,
+600,Base,Juan Soto,New York Mets,no,no,no,
+601,Base,Zach Cole,Houston Astros,yes,no,no,Rookie Card
+602,Base,Shane McClanahan,Tampa Bay Rays,no,no,no,
+603,Base,George Valera,Cleveland Guardians,yes,no,no,Rookie Card
+604,Base,Jake Bauers,Milwaukee Brewers,no,no,no,
+605,Base,Xander Bogaerts,San Diego Padres,no,no,no,
+606,Base,Zebby Matthews,Minnesota Twins,no,no,no,
+607,Base,Cody Bellinger,New York Yankees,no,no,no,
+608,Base,Cody Laweryson,Minnesota Twins,yes,no,no,Rookie Card
+609,Base,Mitch Farris,Los Angeles Angels,yes,no,no,Rookie Card
+610,Base,Brooks Lee,Minnesota Twins,no,no,no,
+611,Base,Paul Gervase,Los Angeles Dodgers,yes,no,no,Rookie Card
+612,Base,José Fermín,St. Louis Cardinals,no,no,no,
+613,Base,Jordan Westburg,Baltimore Orioles,no,no,no,
+614,Base,Manny Machado,San Diego Padres,no,no,no,
+615,Base,Taylor Rashi,Arizona Diamondbacks,yes,no,no,Rookie Card
+616,Base,Hoby Milner,Chicago Cubs,no,no,no,
+617,Base,Caden Dana,Los Angeles Angels,no,no,no,
+618,Base,Tanner Bibee,Cleveland Guardians,no,no,no,
+619,Base,Brooks Baldwin,Chicago White Sox,no,no,no,
+620,Base,Trey Yesavage,Toronto Blue Jays,yes,no,no,Rookie Card
+621,Base,Matthew Liberatore,St. Louis Cardinals,no,no,no,
+622,Base,Cade Smith,Cleveland Guardians,no,no,no,
+623,Base,Rafael Flores,Pittsburgh Pirates,yes,no,no,Rookie Card
+624,Base,Harrison Bader,San Francisco Giants,no,no,no,
+625,Base,Yoán Moncada,Los Angeles Angels,no,no,no,
+626,Base,Max Muncy,Athletics,no,no,no,
+627,Base,Gustavo Campero,Los Angeles Angels,no,no,no,
+628,Team Card,,New York Yankees,no,no,no,Team card
+629,Base,Tyler Glasnow,Los Angeles Dodgers,no,no,no,
+630,Base,Corbin Burnes,Arizona Diamondbacks,no,no,no,
+631,Base,Will Smith,Los Angeles Dodgers,no,no,no,
+632,Base,Cade Horton,Chicago Cubs,no,no,no,
+633,Base,Salvador Perez,Kansas City Royals,no,no,no,
+634,Base,Ryan Weathers,New York Yankees,no,no,no,
+635,Base,Edgar Quero,Chicago White Sox,no,no,no,
+636,Base,Joe Musgrove,San Diego Padres,no,no,no,
+637,Base,Johan Rojas,Philadelphia Phillies,no,no,no,
+638,Base,Seth Lugo,Kansas City Royals,no,no,no,
+639,Base,Reese Olson,Detroit Tigers,no,no,no,
+640,Team Card,,Atlanta Braves,no,no,no,Team card
+641,Base,Slade Cecconi,Cleveland Guardians,no,no,no,
+642,Base,Yoshinobu Yamamoto,Los Angeles Dodgers,no,no,no,
+643,Base,Nick Lodolo,Cincinnati Reds,no,no,no,
+644,Base,Christian Montes De Oca,Arizona Diamondbacks,yes,no,no,Rookie Card
+645,Base,Nasim Nuñez,Washington Nationals,no,no,no,
+646,Base,Mark Vientos,New York Mets,no,no,no,
+647,Base,Kyle Bradish,Baltimore Orioles,no,no,no,
+648,Base,Jonathan Cannon,Chicago White Sox,no,no,no,
+649,Base,Leo Rivas,Seattle Mariners,no,no,no,
+650,Base,Kyle Schwarber,Philadelphia Phillies,no,no,no,
+651,Base,Abner Uribe,Milwaukee Brewers,no,no,no,
+652,Base,Ryan Mountcastle,Baltimore Orioles,no,no,no,
+653,Base,Andruw Monasterio,Boston Red Sox,no,no,no,
+654,Team Card,,Baltimore Orioles,no,no,no,Team card
+655,Base,Jack Suwinski,Pittsburgh Pirates,no,no,no,
+656,Base,Aroldis Chapman,Boston Red Sox,no,no,no,
+657,Base,Freddy Peralta,New York Mets,no,no,no,
+658,Base,Jack Flaherty,Detroit Tigers,no,no,no,
+659,Base,Harry Ford,Washington Nationals,yes,no,no,Rookie Card
+660,Base,Edouard Julien,Colorado Rockies,no,no,no,
+661,Team Card,,Chicago White Sox,no,no,no,Team card
+662,Base,Jeff McNeil,Athletics,no,no,no,
+663,Base,Hyeseong Kim,Los Angeles Dodgers,no,no,no,
+664,Base,Jayden Murray,Houston Astros,yes,no,no,Rookie Card
+665,Base,Jose Corniell,Texas Rangers,yes,no,no,Rookie Card
+666,Base,Nolan Hoffman,Philadelphia Phillies,yes,no,no,Rookie Card
+667,Base,Kodai Senga,New York Mets,no,no,no,
+668,Base,Petey Halpin,Cleveland Guardians,yes,no,no,Rookie Card
+669,Base,Randy Vásquez,San Diego Padres,no,no,no,
+670,Base,Kyle Harrison,Milwaukee Brewers,no,no,no,
+671,Base,JJ Bleday,Cincinnati Reds,no,no,no,
+672,Base,Yainer Diaz,Houston Astros,no,no,no,
+673,Base,Reynaldo López,Atlanta Braves,no,no,no,
+674,Base,Andre Granillo,Washington Nationals,yes,no,no,Rookie Card
+675,Base,Steven Kwan,Cleveland Guardians,no,no,no,
+676,Base,Jorge Polanco,New York Mets,no,no,no,
+677,Base,Wilyer Abreu,Boston Red Sox,no,no,no,
+678,Base,Darell Hernaiz,Athletics,no,no,no,
+679,Base,Cam Sanders,Pittsburgh Pirates,yes,no,no,Rookie Card
+680,Base,Carlos Correa,Houston Astros,no,no,no,
+681,Base,Nathan Lukes,Toronto Blue Jays,no,no,no,
+682,Base,Wenceel Pérez,Detroit Tigers,no,no,no,
+683,Base,Dugan Darnell,Detroit Tigers,yes,no,no,Rookie Card
+684,Base,Quinn Priester,Milwaukee Brewers,no,no,no,
+685,Base,Seiya Suzuki,Chicago Cubs,no,no,no,
+686,Base,Carson Kelly,Chicago Cubs,no,no,no,
+687,Base,Noelvi Marte,Cincinnati Reds,no,no,no,
+688,Base,Blas Castaño,Seattle Mariners,yes,no,no,Rookie Card
+689,Base,Kyle Isbel,Kansas City Royals,no,no,no,
+690,Base,Cedric Mullins,Tampa Bay Rays,no,no,no,
+691,Base,Joey Cantillo,Cleveland Guardians,no,no,no,
+692,Base,Drake Baldwin,Atlanta Braves,no,no,no,
+693,Base,Luis Matos,San Francisco Giants,no,no,no,
+694,Base,Tyler Anderson,Los Angeles Angels,no,no,no,
+695,Base,Connor Norby,Miami Marlins,no,no,no,
+696,Base,Andrew Hoffmann,Arizona Diamondbacks,yes,no,no,Rookie Card
+697,Base,Bryan Reynolds,Pittsburgh Pirates,no,no,no,
+697.2,Base,Kevin McGonigle,Detroit Tigers,yes,no,no,Short Print Rookie Variation
+698,Base,Andre Pallante,St. Louis Cardinals,no,no,no,
+698.2,Base,JJ Wetherholt,St. Louis Cardinals,yes,no,no,Short Print Rookie Variation
+699,Base,Jared Young,New York Mets,no,no,no,
+699.2,Base,Carson Benge,New York Mets,yes,no,no,Short Print Rookie Variation
+700,Base,Freddie Freeman,Los Angeles Dodgers,no,no,no,
+700.2,Base,Justin Crawford,Philadelphia Phillies,yes,no,no,Short Print Rookie Variation

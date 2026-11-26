@@ -1,0 +1,76 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Silver Portrait,,no,no
+Base,Foil Filagree,,no,no
+Base,Blue Foil Filagree,150,no,no
+Base,Green Foil Filagree,99,no,no
+Base,Gold Foil Filagree,50,no,no
+Base,Orange Foil Filagree,25,no,no
+Base,Black Foil Filagree,10,no,no
+Base,Red Foil Filagree,5,no,no
+Base,Purple Foil Filagree,1,no,no
+Base,Glossy,1,no,no
+Base,Chrome Refractor,,no,no
+Base,Chrome X-Fractor,,no,no
+Base,Chrome Blue Refractor,150,no,no
+Base,Chrome Green Refractor,99,no,no
+Base,Chrome Purple Refractor,75,no,no
+Base,Chrome Gold Refractor,50,no,no
+Base,Chrome Orange Refractor,25,no,no
+Base,Chrome Red Refractor,5,no,no
+Base,Chrome SuperFractor,1,no,no
+Base,Chrome,,no,no
+Base,Mini Metal,,no,no
+Base,Mini Stained Glass,,no,no
+Base,Mini A&G Back,,no,no
+Base,Mini Black Border,,no,no
+Base,Mini Gold Border,,no,no
+Base,Mini No Number,,no,no
+Base,Mini Brooklyn Back,25,no,no
+Base,Mini Printing Plates Framed,1,no,no
+Base,Mini Wood,1,no,no
+Base,Mini Glossy,1,no,no
+Base,Mini,,no,no
+Base,Mini Chrome Gold Refractor,50,no,no
+Base,Mini Chrome Orange Refractor,25,no,no
+Base,Mini Chrome Red Refractor,5,no,no
+Base,Mini Chrome SuperFractor,1,no,no
+Base,Mini Chrome,,no,no
+Base,Daguerreotype,,no,no
+Base,Tin Type,,no,no
+Base,Mini Exclusive Metal,,no,no
+Base,Mini Exclusive Stained Glass,,no,no
+Base,Mini Exclusive Wood,1,no,no
+Base,Mini Exclusive,,no,no
+Autograph Relic Cards,Gold Foil Filagree,50,yes,yes
+Autograph Relic Cards,Orange Foil Filagree,25,yes,yes
+Autograph Relic Cards,Black Foil Filagree,10,yes,yes
+Autograph Relic Cards,Red Foil Filagree,5,yes,yes
+Autograph Relic Cards,Purple Foil Filagree,1,yes,yes
+Carte de Visite Autographs,Red Ink,1,yes,no
+Dual Autograph Relic Cards,Red Foil Filagree,5,yes,yes
+Dual Autograph Relic Cards,Purple Foil Filagree,1,yes,yes
+Mini Baseball Autographs I,Green Frame,99,yes,no
+Mini Baseball Autographs I,Blue Frame,50,yes,no
+Mini Baseball Autographs I,Black Frame,25,yes,no
+Mini Baseball Autographs I,Red Ink,10,yes,no
+Mini Baseball Autographs I,Purple Frame,1,yes,no
+Mini Non Baseball Autographs,Green Frame,99,yes,no
+Mini Non Baseball Autographs,Blue Frame,50,yes,no
+Mini Non Baseball Autographs,Black Frame,25,yes,no
+Mini Non Baseball Autographs,Red Ink,10,yes,no
+Mini Non Baseball Autographs,Purple Frame,1,yes,no
+Allen and Ginter Relics Full Size A,A&G Back,50,no,yes
+Allen and Ginter Relics Full Size A,No Number,25,no,yes
+Allen and Ginter Relics Full Size A,Brooklyn Back,10,no,yes
+Allen and Ginter Relics Full Size A,Topps Back,5,no,yes
+Allen and Ginter Relics Full Size A,A&G Man Back,1,no,yes
+Allen and Ginter Relics Full Size B,Gold Foil Filagree,50,no,yes
+Allen and Ginter Relics Full Size B,Orange Foil Filagree,25,no,yes
+Allen and Ginter Relics Full Size B,Black Foil Filagree,10,no,yes
+Allen and Ginter Relics Full Size B,Red Foil Filagree,5,no,yes
+Allen and Ginter Relics Full Size B,Purple Foil Filagree,1,no,yes
+Full Size Autograph Cards,Red Ink,10,yes,no
+Quintuple Autographs,Red Ink,10,yes,no
+Dynasty Autographed Patch Cards,Silver,5,yes,yes
+Dynasty Autographed Patch Cards,Gold,1,yes,yes
+Dual Autographs,Red Ink,10,yes,no
