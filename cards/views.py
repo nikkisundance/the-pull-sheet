@@ -37,10 +37,10 @@ class SetListView(ListView):
         )
         sport = self.request.GET.get('sport')
         manufacturer = self.request.GET.get('manufacturer')
-        year = self.request.GET.get('year')
-        if sport:
+        year = self.request.GET.get('year', '').replace('\x00', '') or None
+        if sport and sport.isdigit():
             qs = qs.filter(sport_id=sport)
-        if manufacturer:
+        if manufacturer and manufacturer.isdigit():
             qs = qs.filter(manufacturer_id=manufacturer)
         if year:
             qs = qs.filter(year__icontains=year)
@@ -143,7 +143,7 @@ class CardSearchView(ListView):
     paginate_by = 50
 
     def get_queryset(self):
-        self.query = self.request.GET.get('q', '').strip()
+        self.query = self.request.GET.get('q', '').replace('\x00', '').strip()
         if not self.query:
             return Card.objects.none()
         query_unaccented = strip_accents(self.query)
