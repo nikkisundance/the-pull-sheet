@@ -1,0 +1,97 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Amethyst,99,no,no
+Base,Sapphire,75,no,no
+Base,Gold,50,no,no
+Base,Amber,35,no,no
+Base,Ruby,25,no,no
+Base,Black Diamond,10,no,no
+Base,Emerald,1,no,no
+Archival Autographs,Amethyst,99,yes,no
+Archival Autographs,Sapphire,75,yes,no
+Archival Autographs,Gold,50,yes,no
+Archival Autographs,Ruby,25,yes,no
+Archival Autographs,Black Diamond,10,yes,no
+Archival Autographs,Emerald,1,yes,no
+Archival Dual Autographs,Emerald,1,yes,no
+Framed Autographs,Sapphire,75,yes,no
+Framed Autographs,Gold,50,yes,no
+Framed Autographs,Ruby,25,yes,no
+Framed Autographs,Black Diamond,10,yes,no
+Framed Autographs,Emerald,1,yes,no
+Hat Trick Triple Autographs,Black Diamond,10,yes,no
+Hat Trick Triple Autographs,Emerald,1,yes,no
+Legendary Ink Framed Autographs,Black Diamond,10,yes,no
+Legendary Ink Framed Autographs,Emerald,1,yes,no
+Marks of Excellence,Gold,50,yes,no
+Marks of Excellence,Orange,25,yes,no
+Marks of Excellence,Purple,10,yes,no
+Marks of Excellence,Red,5,yes,no
+Marks of Excellence,Black,1,yes,no
+Museum Gold Autographs,Emerald,1,yes,no
+Museum Marbleized Autographs,Ruby,25,yes,no
+Museum Marbleized Autographs,Black Diamond,10,yes,no
+Museum Marbleized Autographs,Emerald,1,yes,no
+Museum Rookie Autographs,Amethyst,99,yes,no
+Museum Rookie Autographs,Sapphire,75,yes,no
+Museum Rookie Autographs,Gold,50,yes,no
+Museum Rookie Autographs,Ruby,25,yes,no
+Museum Rookie Autographs,Black Diamond,10,yes,no
+Museum Rookie Autographs,Hat Trick,3,yes,no
+Museum Rookie Autographs,Emerald,1,yes,no
+Museum Rookie Connection Dual Autographs,Ruby,25,yes,no
+Museum Rookie Connection Dual Autographs,Black Diamond,10,yes,no
+Museum Rookie Connection Dual Autographs,Emerald,1,yes,no
+Supreme Script Legendary Autographed Book,Emerald,1,yes,no
+Autographed UEFA Respect/Foundation Patch Book,Emerald,1,yes,yes
+Hat Trick Autograph Relics,Ruby,25,yes,yes
+Hat Trick Autograph Relics,Black Diamond,10,yes,yes
+Hat Trick Autograph Relics,Emerald,1,yes,yes
+Home/Away Dual Relic Autographs,Ruby,25,yes,yes
+Home/Away Dual Relic Autographs,Black Diamond,10,yes,yes
+Home/Away Dual Relic Autographs,Emerald,1,yes,yes
+Legacy Laces Autograph Relics,Emerald,1,yes,yes
+Momentous Material Jumbo Autographs,Gold,50,yes,yes
+Momentous Material Jumbo Autographs,Ruby,25,yes,yes
+Momentous Material Jumbo Autographs,Black Diamond,10,yes,yes
+Momentous Material Jumbo Autographs,Emerald,1,yes,yes
+Museum Autograph Relics,Rose Quartz,299,yes,yes
+Museum Autograph Relics,Aquamarine,199,yes,yes
+Museum Autograph Relics,Citrine,150,yes,yes
+Museum Autograph Relics,Amethyst,99,yes,yes
+Museum Autograph Relics,Sapphire,75,yes,yes
+Museum Autograph Relics,Gold,50,yes,yes
+Museum Autograph Relics,Ruby,25,yes,yes
+Museum Autograph Relics,Black Diamond,10,yes,yes
+Museum Autograph Relics,Emerald,1,yes,yes
+Museum Framed Autograph Patch,Emerald,1,yes,yes
+Museum Rookie Connection Dual Autograph Relics,Black Diamond,10,yes,yes
+Museum Rookie Connection Dual Autograph Relics,Emerald,1,yes,yes
+Single-Player Signature Swatches Dual Relic Autographs,Gold,50,yes,yes
+Single-Player Signature Swatches Dual Relic Autographs,Ruby,25,yes,yes
+Single-Player Signature Swatches Dual Relic Autographs,Emerald,1,yes,yes
+Supreme Script Legendary Autographed Relic Book,Emerald,1,yes,yes
+Home/Away Dual Relics,Gold,50,no,yes
+Home/Away Dual Relics,Ruby,25,no,yes
+Home/Away Dual Relics,Black Diamond,10,no,yes
+Home/Away Dual Relics,Emerald,1,no,yes
+Kit Construction Triple Relics Book,Emerald,1,no,yes
+Meaningful Material Relics,Rose Quartz,299,no,yes
+Meaningful Material Relics,Aquamarine,199,no,yes
+Meaningful Material Relics,Citrine,150,no,yes
+Meaningful Material Relics,Amethyst,99,no,yes
+Meaningful Material Relics,Sapphire,75,no,yes
+Meaningful Material Relics,Gold,50,no,yes
+Meaningful Material Relics,Ruby,25,no,yes
+Meaningful Material Relics,Black Diamond,10,no,yes
+Meaningful Material Relics,Emerald,1,no,yes
+Momentous Material Jumbo Relics,Sapphire,75,no,yes
+Momentous Material Jumbo Relics,Gold,50,no,yes
+Momentous Material Jumbo Relics,Ruby,25,no,yes
+Momentous Material Jumbo Relics,Black Diamond,10,no,yes
+Momentous Material Jumbo Relics,Emerald,1,no,yes
+Momentous Material Prime Patch Relic,Emerald,1,no,yes
+Museum Rookie Relics,Emerald,1,no,yes
+Single Player Triple Relics,Ruby,25,no,yes
+Single Player Triple Relics,Emerald,1,no,yes
+Supreme Materials Relic Book,Emerald,1,no,yes
+UEFA Respect/Foundation Patch,Emerald,1,no,yes
