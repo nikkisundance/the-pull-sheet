@@ -1,0 +1,111 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+1,Lights Out,Alexander Albon,Williams,no,no,no,
+2,Lights Out,Arvid Lindblad,Racing Bulls,yes,no,no,
+3,Lights Out,Carlos Sainz,Williams,no,no,no,
+4,Lights Out,Charles Leclerc,Ferrari,no,no,no,
+5,Lights Out,Esteban Ocon,Haas,no,no,no,
+6,Lights Out,Fernando Alonso,Aston Martin,no,no,no,
+7,Lights Out,Franco Colapinto,Alpine,no,no,no,
+8,Lights Out,Gabriel Bortoleto,Audi,no,no,no,
+9,Lights Out,George Russell,Mercedes,no,no,no,
+10,Lights Out,Isack Hadjar,Red Bull Racing,no,no,no,
+11,Lights Out,Kimi Antonelli,Mercedes,no,no,no,
+12,Lights Out,Lance Stroll,Aston Martin,no,no,no,
+13,Lights Out,Lando Norris,McLaren,no,no,no,
+14,Lights Out,Lewis Hamilton,Ferrari,no,no,no,
+15,Lights Out,Liam Lawson,Racing Bulls,no,no,no,
+16,Lights Out,Max Verstappen,Red Bull Racing,no,no,no,
+17,Lights Out,Nico Hulkenberg,Audi,no,no,no,
+18,Lights Out,Oliver Bearman,Haas,no,no,no,
+19,Lights Out,Oscar Piastri,McLaren,no,no,no,
+20,Lights Out,Pierre Gasly,Alpine,no,no,no,
+21,Lights Out,Sergio Perez,Cadillac,no,no,no,
+22,Lights Out,Valtteri Bottas,Cadillac,no,no,no,
+1,Halo,Alexander Albon,Williams,no,no,no,
+2,Halo,Arvid Lindblad,Racing Bulls,yes,no,no,
+3,Halo,Carlos Sainz,Williams,no,no,no,
+4,Halo,Charles Leclerc,Ferrari,no,no,no,
+5,Halo,Esteban Ocon,Haas,no,no,no,
+6,Halo,Fernando Alonso,Aston Martin,no,no,no,
+7,Halo,Franco Colapinto,Alpine,no,no,no,
+8,Halo,Gabriel Bortoleto,Audi,no,no,no,
+9,Halo,George Russell,Mercedes,no,no,no,
+10,Halo,Isack Hadjar,Red Bull Racing,no,no,no,
+11,Halo,Kimi Antonelli,Mercedes,no,no,no,
+12,Halo,Lance Stroll,Aston Martin,no,no,no,
+13,Halo,Lando Norris,McLaren,no,no,no,
+14,Halo,Lewis Hamilton,Ferrari,no,no,no,
+15,Halo,Liam Lawson,Racing Bulls,no,no,no,
+16,Halo,Max Verstappen,Red Bull Racing,no,no,no,
+17,Halo,Nico Hulkenberg,Audi,no,no,no,
+18,Halo,Oliver Bearman,Haas,no,no,no,
+19,Halo,Oscar Piastri,McLaren,no,no,no,
+20,Halo,Pierre Gasly,Alpine,no,no,no,
+21,Halo,Sergio Perez,Cadillac,no,no,no,
+22,Halo,Valtteri Bottas,Cadillac,no,no,no,
+1,Nero,Alexander Albon,Williams,no,no,no,
+2,Nero,Arvid Lindblad,Racing Bulls,yes,no,no,
+3,Nero,Carlos Sainz,Williams,no,no,no,
+4,Nero,Charles Leclerc,Ferrari,no,no,no,
+5,Nero,Esteban Ocon,Haas,no,no,no,
+6,Nero,Fernando Alonso,Aston Martin,no,no,no,
+7,Nero,Franco Colapinto,Alpine,no,no,no,
+8,Nero,Gabriel Bortoleto,Audi,no,no,no,
+9,Nero,George Russell,Mercedes,no,no,no,
+10,Nero,Isack Hadjar,Red Bull Racing,no,no,no,
+11,Nero,Kimi Antonelli,Mercedes,no,no,no,
+12,Nero,Lance Stroll,Aston Martin,no,no,no,
+13,Nero,Lando Norris,McLaren,no,no,no,
+14,Nero,Lewis Hamilton,Ferrari,no,no,no,
+15,Nero,Liam Lawson,Racing Bulls,no,no,no,
+16,Nero,Max Verstappen,Red Bull Racing,no,no,no,
+17,Nero,Nico Hulkenberg,Audi,no,no,no,
+18,Nero,Oliver Bearman,Haas,no,no,no,
+19,Nero,Oscar Piastri,McLaren,no,no,no,
+20,Nero,Pierre Gasly,Alpine,no,no,no,
+21,Nero,Sergio Perez,Cadillac,no,no,no,
+22,Nero,Valtteri Bottas,Cadillac,no,no,no,
+1,Ignite,Arvid Lindblad,Racing Bulls,yes,no,no,
+2,Ignite,Franco Colapinto,Alpine,no,no,no,
+3,Ignite,Gabriel Bortoleto,Audi,no,no,no,
+4,Ignite,Isack Hadjar,Red Bull Racing,no,no,no,
+5,Ignite,Kimi Antonelli,Mercedes,no,no,no,
+6,Ignite,Liam Lawson,Racing Bulls,no,no,no,
+7,Ignite,Nico Hulkenberg,Audi,no,no,no,
+8,Ignite,Oliver Bearman,Haas,no,no,no,
+9,Ignite,Sergio Perez,Cadillac,no,no,no,
+10,Ignite,Valtteri Bottas,Cadillac,no,no,no,
+1,Lumina,Arvid Lindblad,Racing Bulls,yes,no,no,
+2,Lumina,Charles Leclerc,Ferrari,no,no,no,
+3,Lumina,George Russell,Mercedes,no,no,no,
+4,Lumina,Kimi Antonelli,Mercedes,no,no,no,
+5,Lumina,Lewis Hamilton,Ferrari,no,no,no,
+6,Lumina,Oliver Bearman,Haas,no,no,no,
+1,Next Gen,Alexander Dunne,Rodin Motorsport,no,no,no,F2 driver
+2,Next Gen,Emerson Fittipaldi,AIX Racing,no,no,no,F2 driver
+3,Next Gen,Fernando Barrichello,AIX Racing,no,no,no,F3 driver
+4,Next Gen,Freddie Slater,Trident,no,no,no,F3 driver
+5,Next Gen,Gabriele Minì,MP Motorsport,no,no,no,F2 driver
+6,Next Gen,Nikola Tsolov,Campos Racing,no,no,no,F2 driver
+7,Next Gen,Rafael Câmara,Invicta Racing,no,no,no,F2 driver
+8,Next Gen,Sebastián Montoya,PREMA,no,no,no,F2 driver
+9,Next Gen,Ugo Ugochukwu,Campos Racing,no,no,no,F3 driver
+1,Powertrain,Adrian Newey; Fernando Alonso; Lance Stroll,Aston Martin,no,no,no,Team principal and driver trio
+2,Powertrain,Alan Permane; Liam Lawson; Arvid Lindblad,Racing Bulls,yes,no,no,Team principal and driver trio
+3,Powertrain,Andrea Stella; Lando Norris; Oscar Piastri,McLaren,no,no,no,Team principal and driver trio
+4,Powertrain,Ayao Komatsu; Esteban Ocon; Oliver Bearman,Haas,no,no,no,Team principal and driver trio
+5,Powertrain,Frédéric Vasseur; Charles Leclerc; Lewis Hamilton,Ferrari,no,no,no,Team principal and driver trio
+6,Powertrain,Graeme Lowdon; Sergio Perez; Valtteri Bottas,Cadillac,no,no,no,Team principal and driver trio
+7,Powertrain,James Vowles; Alexander Albon; Carlos Sainz,Williams,no,no,no,Team principal and driver trio
+8,Powertrain,Laurent Mekies; Max Verstappen; Isack Hadjar,Red Bull Racing,no,no,no,Team principal and driver trio
+9,Powertrain,Mattia Binotto; Nico Hulkenberg; Gabriel Bortoleto,Audi,no,no,no,Team principal and driver trio
+10,Powertrain,Steve Nielsen; Pierre Gasly; Franco Colapinto,Alpine,no,no,no,Team principal and driver trio
+11,Powertrain,Toto Wolff; George Russell; Kimi Antonelli,Mercedes,no,no,no,Team principal and driver trio
+1,Radiance,Arvid Lindblad,Racing Bulls,yes,no,no,
+2,Radiance,Charles Leclerc,Ferrari,no,no,no,
+3,Radiance,Gabriel Bortoleto,Audi,no,no,no,
+4,Radiance,George Russell,Mercedes,no,no,no,
+5,Radiance,Kimi Antonelli,Mercedes,no,no,no,
+6,Radiance,Lewis Hamilton,Ferrari,no,no,no,
+7,Radiance,Liam Lawson,Racing Bulls,no,no,no,
+8,Radiance,Max Verstappen,Red Bull Racing,no,no,no,

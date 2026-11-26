@@ -1,0 +1,64 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+1,Bright Future,Franco Colapinto,Alpine,no,no,no,
+2,Bright Future,Gabriel Bortoleto,Sauber,yes,no,no,
+3,Bright Future,Isack Hadjar,Racing Bulls,yes,no,no,
+4,Bright Future,Kimi Antonelli,Mercedes,yes,no,no,
+5,Bright Future,Liam Lawson,Racing Bulls,no,no,no,
+6,Bright Future,Oliver Bearman,Haas,no,no,no,
+1,Nero,Carlos Sainz,Williams,no,no,no,
+2,Nero,Fernando Alonso,Aston Martin,no,no,no,
+3,Nero,George Russell,Mercedes,no,no,no,
+4,Nero,Lando Norris,McLaren,no,no,no,
+5,Nero,Lewis Hamilton,Ferrari,no,no,no,
+6,Nero,Liam Lawson,Racing Bulls,no,no,no,
+7,Nero,Max Verstappen,Red Bull Racing,no,no,no,
+8,Nero,Nico Hulkenberg,Sauber,no,no,no,
+9,Nero,Oliver Bearman,Haas,no,no,no,
+10,Nero,Pierre Gasly,Alpine,no,no,no,
+1,Next Gen F2,Alexander Dunne,Rodin Motorsport,yes,no,no,
+2,Next Gen F2,Gabriele Minì,PREMA,no,no,no,
+3,Next Gen F2,Josep María Martí,Campos Racing,no,no,no,
+4,Next Gen F2,Leonardo Fornaroli,Invicta Racing,yes,no,no,
+5,Next Gen F2,Richard Verschoor,MP Motorsport,no,no,no,
+6,Next Gen F2,Victor Martins,ART Grand Prix,no,no,no,
+1,Records,Charles Leclerc,Ferrari,no,no,no,All-time top scorer for Scuderia Ferrari
+2,Records,Fernando Alonso,Aston Martin,no,no,no,First driver to race 400 Grand Prixs
+3,Records,Kimi Antonelli,Mercedes,yes,no,no,Youngest driver to set a fastest lap
+4,Records,Max Verstappen,Red Bull Racing,no,no,no,First driver to win from 10 different grid positions
+5,Records,Max Verstappen,Red Bull Racing,no,no,no,Most consecutive points scored in F1
+1,Team,Fernando Alonso; Lance Stroll; Andy Cowell,Aston Martin,no,no,no,Aston Martin Aramco team trio card
+2,Team,Pierre Gasly; Franco Colapinto; Flavio Briatore,Alpine,no,no,no,BWT Alpine team trio card
+3,Team,Lando Norris; Oscar Piastri; Andrea Stella,McLaren,no,no,no,McLaren team trio card
+4,Team,George Russell; Kimi Antonelli; Toto Wolff,Mercedes,no,no,no,Mercedes AMG Petronas team trio card
+5,Team,Esteban Ocon; Oliver Bearman; Ayao Komatsu,Haas,no,no,no,Moneygram Haas F1 team trio card
+6,Team,Max Verstappen; Yuki Tsunoda; Laurent Mekies,Red Bull Racing,no,no,no,Oracle Red Bull Racing team trio card
+7,Team,Lewis Hamilton; Charles Leclerc; Frederic Vasseur,Ferrari,no,no,no,Scuderia Ferrari team trio card
+8,Team,Nico Hulkenberg; Gabriel Bortoleto; Jonathan Wheatley,Sauber,no,no,no,Stake F1 Team Kick Sauber team trio card
+9,Team,Liam Lawson; Isack Hadjar; Alan Permane,Racing Bulls,no,no,no,Visa Cash App Racing Bulls team trio card
+10,Team,Carlos Sainz; Alex Albon; James Vowles,Williams,no,no,no,Williams Racing team trio card
+1,Bright Future Auto,Isack Hadjar,Racing Bulls,yes,yes,no,
+2,Bright Future Auto,Kimi Antonelli,Mercedes,yes,yes,no,
+3,Bright Future Auto,Oliver Bearman,Haas,no,yes,no,
+1,Drivers Auto,Esteban Ocon,Haas,no,yes,no,
+2,Drivers Auto,Franco Colapinto,Alpine,no,yes,no,
+3,Drivers Auto,George Russell,Mercedes,no,yes,no,
+4,Drivers Auto,Isack Hadjar,Racing Bulls,yes,yes,no,
+5,Drivers Auto,Kimi Antonelli,Mercedes,yes,yes,no,
+6,Drivers Auto,Lance Stroll,Aston Martin,no,yes,no,
+7,Drivers Auto,Lando Norris,McLaren,no,yes,no,
+8,Drivers Auto,Lewis Hamilton,Ferrari,no,yes,no,
+9,Drivers Auto,Oliver Bearman,Haas,no,yes,no,
+10,Drivers Auto,Oscar Piastri,McLaren,no,yes,no,
+11,Drivers Auto,Pierre Gasly,Alpine,no,yes,no,
+12,Drivers Auto,Yuki Tsunoda,Red Bull Racing,no,yes,no,
+1,Nero Auto,George Russell,Mercedes,no,yes,no,
+2,Nero Auto,Lando Norris,McLaren,no,yes,no,
+3,Nero Auto,Lewis Hamilton,Ferrari,no,yes,no,
+4,Nero Auto,Oliver Bearman,Haas,no,yes,no,
+5,Nero Auto,Pierre Gasly,Alpine,no,yes,no,
+1,Next Gen F2 Auto,Alexander Dunne,Rodin Motorsport,yes,yes,no,
+2,Next Gen F2 Auto,Gabriele Minì,PREMA,no,yes,no,
+3,Next Gen F2 Auto,Josep María Martí,Campos Racing,no,yes,no,
+4,Next Gen F2 Auto,Leonardo Fornaroli,Invicta Racing,yes,yes,no,
+5,Next Gen F2 Auto,Richard Verschoor,MP Motorsport,no,yes,no,
+6,Next Gen F2 Auto,Victor Martins,ART Grand Prix,no,yes,no,
