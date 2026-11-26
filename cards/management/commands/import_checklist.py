@@ -23,7 +23,8 @@ class Command(BaseCommand):
         'Bulk-import a set checklist from a CSV file. Expected columns: '
         'card_number, subset (optional, default "Base"), players (optional, ";"-separated), '
         'team (optional), is_rookie (optional), is_autograph (optional), is_relic (optional), '
-        'notes (optional). '
+        'notes (optional), sport (optional — overrides --sport for this card\'s players/team, '
+        'for multi-sport sets like Goodwin Champions). '
         'Use --parallels for a second CSV that applies a shared parallel list to every card '
         'in a subset, with columns: subset (blank = every subset in the set), name, '
         'print_run (optional), is_autograph (optional), is_relic (optional).'
@@ -79,10 +80,15 @@ class Command(BaseCommand):
                     continue
                 subset = (row.get('subset') or '').strip() or 'Base'
 
+                row_sport_name = (row.get('sport') or '').strip()
+                card_sport = sport
+                if row_sport_name:
+                    card_sport, _ = Sport.objects.get_or_create(name=row_sport_name)
+
                 team = None
                 team_name = (row.get('team') or '').strip()
                 if team_name:
-                    team, _ = Team.objects.get_or_create(name=team_name, sport=sport)
+                    team, _ = Team.objects.get_or_create(name=team_name, sport=card_sport)
 
                 card, was_created = Card.objects.update_or_create(
                     set=set_obj, card_number=card_number, subset=subset,
@@ -100,7 +106,7 @@ class Command(BaseCommand):
                 player_names = split_names(row.get('players', ''))
                 if player_names:
                     players = [
-                        Player.objects.get_or_create(name=name, sport=sport)[0]
+                        Player.objects.get_or_create(name=name, sport=card_sport)[0]
                         for name in player_names
                     ]
                     card.players.set(players)

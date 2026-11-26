@@ -1,0 +1,1029 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+A-AD,Autographs,Adrien Dumont de Chassart,,yes,yes,no,,Golf
+A-AG,Autographs,Anthony Gutierrez,,no,yes,no,Prospect,Baseball
+A-AJ,Autographs,Ali Jennings III,,no,yes,no,Prospect,Football
+A-AM,Autographs,Alex Mooney,,no,yes,no,Prospect,Baseball
+A-AO,Autographs,Arda Ocal,,no,yes,no,,Multi-Sport
+A-AT,Autographs,Alyssa Thompson,Angel City FC,yes,yes,no,,Soccer
+A-AW,Autographs,Anna Leigh Waters,,yes,yes,no,,Pickleball
+A-BF,Autographs,Bobby Finke,,yes,yes,no,,Swimming
+A-BG,Autographs,Brandon Garrison,,no,yes,no,Prospect,Basketball
+A-BJ,Autographs,John Bol,,no,yes,no,Prospect,Basketball
+A-BL,Autographs,Miguel Bleis,,no,yes,no,Prospect,Baseball
+A-BR,Autographs,Maya Brady,,no,yes,no,Prospect,Softball
+A-BT,Autographs,Brayden Taylor,,no,yes,no,Prospect,Baseball
+A-CG,Autographs,Carter Graham,,no,yes,no,Prospect,Baseball
+A-CP,Autographs,Chris Parnell,,no,yes,no,,Multi-Sport
+A-CU,Autographs,Derek Curiel,,no,yes,no,Prospect,Baseball
+A-DC,Autographs,Deyna Castellanos,,yes,yes,no,,Soccer
+A-DF,Autographs,De' Aaron Fox,Sacramento Kings,no,yes,no,,Basketball
+A-DM,Autographs,Daniela Moroz,,yes,yes,no,,Kiteboarding
+A-DP,Autographs,Dink Pate,,no,yes,no,Prospect,Basketball
+A-EH,Autographs,Ethan Holliday,,no,yes,no,Prospect,Baseball
+A-EP,Autographs,Ethan Petry,,no,yes,no,Prospect,Baseball
+A-FM,Autographs,Francis Marshall,,no,yes,no,,MMA
+A-GN,Autographs,Greg Norman,Australia,no,yes,no,,Golf
+A-GS,Autographs,Gordon Sargent,,no,yes,no,Prospect,Golf
+A-GT,Autographs,Gisele Thompson,Angel City FC,yes,yes,no,,Soccer
+A-IH,Autographs,Isiah Harwell,,no,yes,no,Prospect,Basketball
+A-IJ,Autographs,Ian Jackson,,no,yes,no,Prospect,Basketball
+A-JB,Autographs,Jordan Burroughs,,no,yes,no,,Wrestling
+A-JD,Autographs,Jurrion Dickey,,no,yes,no,Prospect,Football
+A-JE,Autographs,Justin Edwards,,yes,yes,no,,Basketball
+A-JR,Autographs,Jaden Rashada,,no,yes,no,Prospect,Football
+A-JS,Autographs,Jackson Shelstad,,no,yes,no,Prospect,Basketball
+A-KM,Autographs,Konnor McClain,,no,yes,no,Prospect,Gymnastics
+A-LD,Autographs,Logan Diggs,,no,yes,no,Prospect,Football
+A-LV,Autographs,Leodalis De Vries,,no,yes,no,Prospect,Baseball
+A-LW,Autographs,Lydia Warren,,yes,yes,no,,MMA
+A-MB,Autographs,Manuel Beltre,,no,yes,no,Prospect,Baseball
+A-MC,Autographs,Mookie Cook,,no,yes,no,Prospect,Basketball
+A-MF,Autographs,Mateo Fernandez de Oliveira,,yes,yes,no,,Golf
+A-MG,Autographs,Kevin McGonigle,,no,yes,no,Prospect,Baseball
+A-MI,Autographs,Kyllian Michee,,no,yes,no,Prospect,Basketball
+A-MP,Autographs,MacKenzie Porter,,no,yes,no,,Multi-Sport
+A-MR,Autographs,Melina Rebimbas,,no,yes,no,Prospect,Soccer
+A-MW,Autographs,Miles Chamley-Watson,,yes,yes,no,,Fencing
+A-NK,Autographs,Nick Kurtz,,no,yes,no,Prospect,Baseball
+A-PC,Autographs,Casey Phair,,yes,yes,no,,Soccer
+A-RZ,Autographs,Rose Zhang,United States,yes,yes,no,,Golf
+A-SH,Autographs,Sam Hurley,,yes,yes,no,,Track and Field
+A-SP,Autographs,Sean Patrick Small,,no,yes,no,,Multi-Sport
+A-SR,Autographs,Sebastian Rivera,,yes,yes,no,,Wrestling
+A-TF,Autographs,Troy Franklin,,yes,yes,no,,Football
+A-TR,Autographs,Trinity Rodman,Washington Spirit,yes,yes,no,,Soccer
+A-TT,Autographs,Tommy Troy,,no,yes,no,Prospect,Baseball
+A-TW,Autographs,Tommy White,,no,yes,no,Prospect,Baseball
+A-UG,Autographs,U-God,,no,yes,no,,Multi-Sport
+A-VH,Autographs,Vance Honeycutt,,no,yes,no,Prospect,Baseball
+HA-AT,Horizontal Autographs,Alyssa Thompson,Angel City FC,yes,yes,no,,Soccer
+HA-BT,Horizontal Autographs,Brayden Taylor,,no,yes,no,Prospect,Baseball
+HA-CM,Horizontal Autographs,Caroline Marks,,yes,yes,no,,Surfing
+HA-DF,Horizontal Autographs,De' Aaron Fox,Sacramento Kings,no,yes,no,,Basketball
+HA-DG,Horizontal Autographs,Dillon Gabriel,,no,yes,no,Prospect,Football
+HA-EK,Horizontal Autographs,Erriyon Knighton,,yes,yes,no,,Track and Field
+HA-EP,Horizontal Autographs,Ethan Petry,,no,yes,no,Prospect,Baseball
+HA-ES,Horizontal Autographs,Evan Stewart,,no,yes,no,Prospect,Football
+HA-GN,Horizontal Autographs,Greg Norman,Australia,no,yes,no,,Golf
+HA-GS,Horizontal Autographs,Gordon Sargent,,no,yes,no,Prospect,Golf
+HA-GT,Horizontal Autographs,Gisele Thompson,Angel City FC,yes,yes,no,,Soccer
+HA-IH,Horizontal Autographs,Isiah Harwell,,no,yes,no,Prospect,Basketball
+HA-IJ,Horizontal Autographs,Ian Jackson,,no,yes,no,Prospect,Basketball
+HA-JB,Horizontal Autographs,Jordan Burroughs,,no,yes,no,,Wrestling
+HA-JR,Horizontal Autographs,Jaden Rashada,,no,yes,no,Prospect,Football
+HA-LD,Horizontal Autographs,Leodalis De Vries,,no,yes,no,Prospect,Baseball
+HA-MB,Horizontal Autographs,Maya Brady,,no,yes,no,Prospect,Softball
+HA-NK,Horizontal Autographs,Nick Kurtz,,no,yes,no,Prospect,Baseball
+HA-RZ,Horizontal Autographs,Rose Zhang,United States,yes,yes,no,,Golf
+HA-TT,Horizontal Autographs,Tommy Troy,,no,yes,no,Prospect,Baseball
+GDA-TT,Dual Autographs,Alyssa Thompson; Gisele Thompson,,yes,yes,no,,Soccer
+M-AH,Memorabilia,Aden Holloway,,no,no,yes,Prospect,Basketball
+M-AT,Memorabilia,Alyssa Thompson,Angel City FC,yes,no,yes,,Soccer
+M-AW,Memorabilia,Anna Leigh Waters,,yes,no,yes,,Pickleball
+M-BF,Memorabilia,Bobby Finke,,yes,no,yes,,Swimming
+M-BN,Memorabilia,Bo Nickal,Middleweight,yes,no,yes,,MMA
+M-BY,Memorabilia,Bryce Young,Carolina Panthers,no,no,yes,,Football
+M-CM,Memorabilia,Caroline Marks,,yes,no,yes,,Surfing
+M-CP,Memorabilia,Casey Phair,,yes,no,yes,,Soccer
+M-CS,Memorabilia,C.J. Stroud,Houston Texans,no,no,yes,,Football
+M-DF,Memorabilia,De' Aaron Fox,Sacramento Kings,no,no,yes,,Basketball
+M-DG,Memorabilia,Darius Garland,Cleveland Cavaliers,no,no,yes,,Basketball
+M-DP,Memorabilia,Dink Pate,,no,no,yes,Prospect,Basketball
+M-DW,Memorabilia,D.J. Wagner,,no,no,yes,Prospect,Basketball
+M-EK,Memorabilia,Erriyon Knighton,,yes,no,yes,,Track and Field
+M-GS,Memorabilia,Gordon Sargent,,no,no,yes,Prospect,Golf
+M-GT,Memorabilia,Gisele Thompson,Angel City FC,yes,no,yes,,Soccer
+M-IH,Memorabilia,Isiah Harwell,,no,no,yes,Prospect,Basketball
+M-IJ,Memorabilia,Ian Jackson,,no,no,yes,Prospect,Basketball
+M-JE,Memorabilia,Justin Edwards,,yes,no,yes,,Basketball
+M-JR,Memorabilia,Jaden Rashada,,no,no,yes,Prospect,Football
+M-KM,Memorabilia,Konnor McClain,,no,no,yes,Prospect,Gymnastics
+M-LD,Memorabilia,Leodalis De Vries,,no,no,yes,Prospect,Baseball
+M-MB,Memorabilia,Maya Brady,,no,no,yes,Prospect,Softball
+M-MH,Memorabilia,Max Homa,United States,no,no,yes,,Golf
+M-MJ,Memorabilia,Michael Jordan,Chicago Bulls,no,no,yes,,Basketball
+M-MN,Memorabilia,Malik Nabers,New York Giants,yes,no,yes,,Football
+M-MW,Memorabilia,Miles Chamley-Watson,,yes,no,yes,,Fencing
+M-NI,Memorabilia,Nicholaus Iamaleava,,no,no,yes,Prospect,Football
+N-NK,Memorabilia,Nick Kurtz,,no,no,yes,Prospect,Baseball
+M-RZ,Memorabilia,Rose Zhang,United States,yes,no,yes,,Golf
+M-SH,Memorabilia,Sam Hurley,,yes,no,yes,,Track and Field
+M-TF,Memorabilia,Troy Franklin,,yes,no,yes,,Football
+M-TR,Memorabilia,Trinity Rodman,Washington Spirit,yes,no,yes,,Soccer
+M-TT,Memorabilia,Tommy Troy,,no,no,yes,Prospect,Baseball
+M-TW,Memorabilia,Tiger Woods,United States,no,no,yes,,Golf
+M-WH,Memorabilia,Tommy White,,no,no,yes,Prospect,Baseball
+P1,Platinum,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+P2,Platinum,Tiger Woods,United States,no,no,no,,Golf
+P3,Platinum,De' Aaron Fox,Sacramento Kings,no,no,no,,Basketball
+P4,Platinum,C.J. Stroud,Houston Texans,no,no,no,,Football
+P5,Platinum,Bryce Young,Carolina Panthers,no,no,no,,Football
+P6,Platinum,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
+P7,Platinum,Trinity Rodman,Washington Spirit,yes,no,no,,Soccer
+P8,Platinum,D.J. Wagner,,no,no,no,Prospect,Basketball
+P9,Platinum,Justin Edwards,,yes,no,no,,Basketball
+P10,Platinum,Max Homa,United States,no,no,no,,Golf
+P11,Platinum,Erriyon Knighton,,yes,no,no,,Track and Field
+P12,Platinum,Alyssa Thompson,Angel City FC,yes,no,no,,Soccer
+P13,Platinum,Gisele Thompson,Angel City FC,yes,no,no,,Soccer
+P14,Platinum,Rose Zhang,United States,yes,no,no,,Golf
+P15,Platinum,Miles Chamley-Watson,,yes,no,no,,Fencing
+P16,Platinum,Mateo Fernandez de Oliveira,,yes,no,no,,Golf
+P17,Platinum,Tommy White,,no,no,no,Prospect,Baseball
+P18,Platinum,Audric Estime,,yes,no,no,,Football
+P19,Platinum,Malachi Nelson,,no,no,no,Prospect,Football
+P20,Platinum,Nicholaus Iamaleava,,no,no,no,Prospect,Football
+P21,Platinum,Jaden Rashada,,no,no,no,Prospect,Football
+P22,Platinum,Aden Holloway,,no,no,no,Prospect,Basketball
+P23,Platinum,Ian Jackson,,no,no,no,Prospect,Basketball
+P24,Platinum,Leodalis De Vries,,no,no,no,Prospect,Baseball
+P25,Platinum,Troy Franklin,,yes,no,no,,Football
+P26,Platinum,Gordon Sargent,,no,no,no,Prospect,Golf
+P27,Platinum,Maya Brady,,no,no,no,Prospect,Softball
+P28,Platinum,Evan Stewart,,no,no,no,Prospect,Football
+P29,Platinum,Ethan Holliday,,no,no,no,Prospect,Baseball
+P30,Platinum,Andrew Putnam,United States,no,no,no,,Golf
+P31,Platinum,Malik Nabers,New York Giants,yes,no,no,,Football
+P32,Platinum,Carter Graham,,no,no,no,Prospect,Baseball
+P33,Platinum,Isiah Harwell,,no,no,no,Prospect,Basketball
+P34,Platinum,Anna Leigh Waters,,yes,no,no,,Pickleball
+P35,Platinum,Bobby Finke,,yes,no,no,,Swimming
+P36,Platinum,Jordan Burroughs,,no,no,no,,Wrestling
+P37,Platinum,Casey Phair,,yes,no,no,,Soccer
+P38,Platinum,Tommy Troy,,no,no,no,Prospect,Baseball
+P39,Platinum,Nick Kurtz,,no,no,no,Prospect,Baseball
+P40,Platinum,Caroline Marks,,yes,no,no,,Surfing
+P41,Platinum,Dillon Gabriel,,no,no,no,Prospect,Football
+P42,Platinum,Dorian Singer,,no,no,no,Prospect,Football
+P43,Platinum,Ethan Petry,,no,no,no,Prospect,Baseball
+P44,Platinum,Matt Shaw,,no,no,no,Prospect,Baseball
+P45,Platinum,Konnor McClain,,no,no,no,Prospect,Gymnastics
+P46,Platinum,Korbin Albert,,yes,no,no,,Soccer
+P47,Platinum,Bo Nickal,Middleweight,yes,no,no,,MMA
+P48,Platinum,Brayden Taylor,,no,no,no,Prospect,Baseball
+P49,Platinum,U-God,,no,no,no,,Multi-Sport
+P50,Platinum,Brandon Garrison,,no,no,no,Prospect,Basketball
+P51,Platinum,Adrien Dumont de Chassart,,yes,no,no,,Golf
+P52,Platinum,Miguel Bleis,,no,no,no,Prospect,Baseball
+P53,Platinum,Deyna Castellanos,,yes,no,no,,Soccer
+P54,Platinum,Derek Curiel,,no,no,no,Prospect,Baseball
+P55,Platinum,Mookie Cook,,no,no,no,Prospect,Basketball
+P56,Platinum,Vance Honeycutt,,no,no,no,Prospect,Baseball
+P57,Platinum,Jackson Shelstad,,no,no,no,Prospect,Basketball
+P58,Platinum,Daniela Moroz,,yes,no,no,,Kiteboarding
+P59,Platinum,Sam Hurley,,yes,no,no,,Track and Field
+P60,Platinum,Alex Mooney,,no,no,no,Prospect,Baseball
+P61,Platinum,MacKenzie Porter,,no,no,no,,Multi-Sport
+P62,Platinum,Logan Diggs,,no,no,no,Prospect,Football
+P63,Platinum,Trevor Etienne,,no,no,no,Prospect,Football
+P64,Platinum,Camilo Diaz,,no,no,no,Prospect,Baseball
+P65,Platinum,Jamari Thrash,,yes,no,no,,Football
+P66,Platinum,Kevin McGonigle,,no,no,no,Prospect,Baseball
+P67,Platinum,Anthony Gutierrez,,no,no,no,Prospect,Baseball
+P68,Platinum,Ali Jennings III,,no,no,no,Prospect,Football
+P69,Platinum,Jurrion Dickey,,no,no,no,Prospect,Football
+P70,Platinum,Keiner Delgado,,no,no,no,Prospect,Baseball
+P71,Platinum,Manuel Beltre,,no,no,no,Prospect,Baseball
+P72,Platinum,Lydia Warren,,yes,no,no,,MMA
+P73,Platinum,Michael Obafemi,,yes,no,no,,Soccer
+P74,Platinum,Sebastian Rivera,,yes,no,no,,Wrestling
+P75,Platinum,Fidel Barajas,,no,no,no,Prospect,Soccer
+P76,Platinum,Melina Rebimbas,,no,no,no,Prospect,Soccer
+P77,Platinum,Jarin Stevenson,,no,no,no,Prospect,Basketball
+P78,Platinum,Quincy Isaiah,,no,no,no,,Multi-Sport
+P79,Platinum,Sean Patrick Small,,no,no,no,,Multi-Sport
+P80,Platinum,John Bol,,no,no,no,Prospect,Basketball
+P81,Platinum,Damien Martinez,,no,no,no,Prospect,Football
+P82,Platinum,Kyllian Michee,,no,no,no,Prospect,Basketball
+P83,Platinum,Jackson Olson,,no,no,no,,Multi-Sport
+P84,Platinum,Arda Ocal,,no,no,no,,Multi-Sport
+P85,Platinum,Chris Parnell,,no,no,no,,Multi-Sport
+P86,Platinum,Francis Marshall,,no,no,no,,MMA
+P87,Platinum,Austin Greaser,,yes,no,no,,Golf
+P88,Platinum,Frank Gore Jr.,,yes,no,no,,Football
+P89,Platinum,Norma Palafox,,no,no,no,,Soccer
+P90,Platinum,Chloe Ricketts,,yes,no,no,,Soccer
+P91,Platinum - Horizontal,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+P92,Platinum - Horizontal,Tiger Woods,United States,no,no,no,,Golf
+P93,Platinum - Horizontal,De' Aaron Fox,Sacramento Kings,no,no,no,,Basketball
+P94,Platinum - Horizontal,C.J. Stroud,Houston Texans,no,no,no,,Football
+P95,Platinum - Horizontal,Bryce Young,Carolina Panthers,no,no,no,,Football
+P96,Platinum - Horizontal,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
+P97,Platinum - Horizontal,Trinity Rodman,Washington Spirit,yes,no,no,,Soccer
+P98,Platinum - Horizontal,D.J. Wagner,,no,no,no,Prospect,Basketball
+P99,Platinum - Horizontal,Justin Edwards,,yes,no,no,,Basketball
+P100,Platinum - Horizontal,Max Homa,United States,no,no,no,,Golf
+CR-1,1924 United States Currency Relics,Lincoln Wheat Penny,,no,no,yes,,Multi-Sport
+CR-2,1924 United States Currency Relics,Buffalo Nickel,,no,no,yes,,Multi-Sport
+CR-3,1924 United States Currency Relics,Mercury Dime,,no,no,yes,,Multi-Sport
+CR-4,1924 United States Currency Relics,Standing Liberty Quarter,,no,no,yes,,Multi-Sport
+CR-5,1924 United States Currency Relics,Peace Dollar,,no,no,yes,,Multi-Sport
+AGN-1,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Vitus Bering Explores the North Pacific,,no,no,yes,,Multi-Sport
+AGN-2,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Naturalist George Wilhelm Steller Visits Alaska,,no,no,yes,,Multi-Sport
+AGN-3,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Captain James Cook Searches for the North Passageway,,no,no,yes,,Multi-Sport
+AGN-4,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Russian and Tlingit People Come Into Conflict at Old Sitka,,no,no,yes,,Multi-Sport
+AGN-5,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Russians Force Tlingit People to Flee Old Sitka,,no,no,yes,,Multi-Sport
+AGN-6,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Russian Exploration of Mainland Alaska,,no,no,yes,,Multi-Sport
+AGN-7,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Extraction of Alaska's Natural Resources: Coal Oil Gold Fish Furs,,no,no,yes,,Multi-Sport
+AGN-8,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,U.S. Purchases Alaska From Russia,,no,no,yes,,Multi-Sport
+AGN-9,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,First Alaskan Newspaper: The Sitka Times,,no,no,yes,,Multi-Sport
+AGN-10,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Tlingit Leader Kowee and Joe Junuea Strike Gold,,no,no,yes,,Multi-Sport
+AGN-11,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Juneau Alaska is Founded,,no,no,yes,,Multi-Sport
+AGN-12,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Establishment of Afognak Reserve,,no,no,yes,,Multi-Sport
+AGN-13,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Alaskan Gold Rush,,no,no,yes,,Multi-Sport
+AGN-14,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Establishment of Alexander Archipelago Forest Reserve,,no,no,yes,,Multi-Sport
+AGN-15,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Alaska Sends its First Congressional Delegate,,no,no,yes,,Multi-Sport
+AGN-16,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Establishment of Sitka National Historical Park,,no,no,yes,,Multi-Sport
+AGN-17,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Alaska Gains Territorial Status,,no,no,yes,,Multi-Sport
+AGN-18,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,The Great Eruption of Mount Katmai,,no,no,yes,,Multi-Sport
+AGN-19,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Establishment of Denali National Park,,no,no,yes,,Multi-Sport
+AGN-20,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Establishment of Katmai National Park,,no,no,yes,,Multi-Sport
+AGN-21,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Establishment of Glacier Bay National Park,,no,no,yes,,Multi-Sport
+AGN-22,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,WWII: Japan Invades the Aleutian Islands,,no,no,yes,,Multi-Sport
+AGN-23,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Alaskans Elect Delegates to Constitutional Convention,,no,no,yes,,Multi-Sport
+AGN-24,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Alaska's Statehood Measure Passes,,no,no,yes,,Multi-Sport
+AGN-25,Alaska Joins the Union: 65th Anniversary Gold Nugget Relics,Alaska Joins the Union,,no,no,yes,,Multi-Sport
+AW-1,All-World,Deyna Castellanos,,yes,no,no,,Soccer
+AW-2,All-World,Leodalis De Vries,,no,no,no,Prospect,Baseball
+AW-3,All-World,Casey Phair,,yes,no,no,,Soccer
+AW-4,All-World,Viktor Hovland,Norway,no,no,no,,Golf
+AW-5,All-World,Adrien Dumont de Chassart,,yes,no,no,,Golf
+AW-6,All-World,Wayne Gretzky,Edmonton Oilers,no,no,no,,Hockey
+AW-7,All-World,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
+AW-8,All-World,Miles Chamley-Watson,,yes,no,no,,Fencing
+AW-9,All-World,Manuel Beltre,,no,no,no,Prospect,Baseball
+AW-10,All-World,Michael Obafemi,,yes,no,no,,Soccer
+AW-11,All-World,Camilo Diaz,,no,no,no,Prospect,Baseball
+AW-12,All-World,Norma Palafox,,no,no,no,,Soccer
+AW-13,All-World,Mateo Fernandez de Oliveira,,yes,no,no,,Golf
+AW-14,All-World,Kyllian Michee,,no,no,no,Prospect,Basketball
+AW-15,All-World,Erriyon Knighton,,yes,no,no,,Track and Field
+BYQR-1,Birth Year Quad Coinage,De' Aaron Fox,Sacramento Kings,no,no,yes,,Basketball
+BYQR-2,Birth Year Quad Coinage,Trinity Rodman,Washington Spirit,yes,no,yes,,Soccer
+BYQR-3,Birth Year Quad Coinage,D.J. Wagner,,no,no,yes,Prospect,Basketball
+BYQR-4,Birth Year Quad Coinage,Justin Edwards,,yes,no,yes,,Basketball
+BYQR-5,Birth Year Quad Coinage,Jackson Olson,,no,no,yes,,Multi-Sport
+BYQR-6,Birth Year Quad Coinage,Erriyon Knighton,,yes,no,yes,,Track and Field
+BYQR-7,Birth Year Quad Coinage,Alyssa Thompson,Angel City FC,yes,no,yes,,Soccer
+BYQR-8,Birth Year Quad Coinage,Gisele Thompson,Angel City FC,yes,no,yes,,Soccer
+BYQR-9,Birth Year Quad Coinage,Michael Obafemi,,yes,no,yes,,Soccer
+BYQR-10,Birth Year Quad Coinage,Adrien Dumont de Chassart,,yes,no,yes,,Golf
+BYQR-11,Birth Year Quad Coinage,Francis Marshall,,no,no,yes,,MMA
+BYQR-12,Birth Year Quad Coinage,Tommy White,,no,no,yes,Prospect,Baseball
+BYQR-13,Birth Year Quad Coinage,Sydney McLaughlin-Levrone,,no,no,yes,,Track and Field
+BYQR-14,Birth Year Quad Coinage,Manuel Beltre,,no,no,yes,Prospect,Baseball
+BYQR-15,Birth Year Quad Coinage,Aden Holloway,,no,no,yes,Prospect,Basketball
+BYQR-16,Birth Year Quad Coinage,Ian Jackson,,no,no,yes,Prospect,Basketball
+BYQR-17,Birth Year Quad Coinage,Michael Jordan,Chicago Bulls,no,no,yes,,Basketball
+BYQR-18,Birth Year Quad Coinage,Troy Franklin,,yes,no,yes,,Football
+BYQR-19,Birth Year Quad Coinage,Gordon Sargent,,no,no,yes,Prospect,Golf
+BYQR-20,Birth Year Quad Coinage,Maya Brady,,no,no,yes,Prospect,Softball
+BYQR-21,Birth Year Quad Coinage,Sam Hurley,,yes,no,yes,,Track and Field
+BYQR-22,Birth Year Quad Coinage,Ethan Holliday,,no,no,yes,Prospect,Baseball
+BYQR-23,Birth Year Quad Coinage,Malik Nabers,New York Giants,yes,no,yes,,Football
+BYQR-24,Birth Year Quad Coinage,Caroline Marks,,yes,no,yes,,Surfing
+BYQR-25,Birth Year Quad Coinage,Isiah Harwell,,no,no,yes,Prospect,Basketball
+BYQR-26,Birth Year Quad Coinage,Anna Leigh Waters,,yes,no,yes,,Pickleball
+BYQR-27,Birth Year Quad Coinage,Bobby Finke,,yes,no,yes,,Swimming
+BYQR-28,Birth Year Quad Coinage,Bo Nickal,Middleweight,yes,no,yes,,MMA
+BYQR-29,Birth Year Quad Coinage,Jordan Burroughs,,no,no,yes,,Wrestling
+BYQR-30,Birth Year Quad Coinage,Casey Phair,,yes,no,yes,,Soccer
+BYQR-31,Birth Year Quad Coinage,Konnor McClain,,no,no,yes,Prospect,Gymnastics
+BYQR-32,Birth Year Quad Coinage,Korbin Albert,,yes,no,yes,,Soccer
+BYQR-33,Birth Year Quad Coinage,Sebastian Rivera,,yes,no,yes,,Wrestling
+BYQR-34,Birth Year Quad Coinage,U-God,,no,no,yes,,Multi-Sport
+BYQR-35,Birth Year Quad Coinage,Derek Curiel,,no,no,yes,Prospect,Baseball
+BYQR-36,Birth Year Quad Coinage,Vance Honeycutt,,no,no,yes,Prospect,Baseball
+BYQR-37,Birth Year Quad Coinage,Daniela Moroz,,yes,no,yes,,Kiteboarding
+BYQR-38,Birth Year Quad Coinage,Dillon Gabriel,,no,no,yes,Prospect,Football
+BYQR-39,Birth Year Quad Coinage,Tommy Troy,,no,no,yes,Prospect,Baseball
+BYQR-40,Birth Year Quad Coinage,Nick Kurtz,,no,no,yes,Prospect,Baseball
+BYQR-41,Birth Year Quad Coinage,Logan Diggs,,no,no,yes,Prospect,Football
+BYQR-42,Birth Year Quad Coinage,Dorian Singer,,no,no,yes,Prospect,Football
+BYQR-43,Birth Year Quad Coinage,Ethan Petry,,no,no,yes,Prospect,Baseball
+BYQR-44,Birth Year Quad Coinage,Matt Shaw,,no,no,yes,Prospect,Baseball
+BYQR-45,Birth Year Quad Coinage,Kyllian Michee,,no,no,yes,Prospect,Basketball
+BYQR-46,Birth Year Quad Coinage,Brayden Taylor,,no,no,yes,Prospect,Baseball
+BYQR-47,Birth Year Quad Coinage,Miles Chamley-Watson,,yes,no,yes,,Fencing
+BYQR-48,Birth Year Quad Coinage,Deyna Castellanos,,yes,no,yes,,Soccer
+BYQR-49,Birth Year Quad Coinage,Sean Patrick Small,,no,no,yes,,Multi-Sport
+BYQR-50,Birth Year Quad Coinage,Casey O'Neill,Women's Flyweight,no,no,yes,,MMA
+GMAA-AB,Goodwin Masterpieces Art of the Ages,Albert Bierstadt - Sundown at Yosemite,,no,no,no,,Multi-Sport
+GMAA-BI,Goodwin Masterpieces Art of the Ages,Albert Bierstadt - Yellowstone Falls,,no,no,no,,Multi-Sport
+GMAA-BO,Goodwin Masterpieces Art of the Ages,William-Adolphe Bouguereau - The Young Shepherdess,,no,no,no,,Multi-Sport
+GMAA-CA,Goodwin Masterpieces Art of the Ages,Camille Pissarro - A Village Through the Trees,,no,no,no,,Multi-Sport
+GMAA-CB,Goodwin Masterpieces Art of the Ages,Gustave Caillebotte - Partie de Bateau,,no,no,no,,Multi-Sport
+GMAA-CG,Goodwin Masterpieces Art of the Ages,"Gustave Caillebotte - Yerres, Colonnade of the Casin",,no,no,no,,Multi-Sport
+GMAA-CI,Goodwin Masterpieces Art of the Ages,"Ippolito Caffi - Egypt, caravan in the desert",,no,no,no,,Multi-Sport
+GMAA-CJ,Goodwin Masterpieces Art of the Ages,John Cozens - Cetara on the Gulf of Salerno,,no,no,no,,Multi-Sport
+GMAA-CL,Goodwin Masterpieces Art of the Ages,"Camille Pissarro - A Creek in Saint Thomas, Antilles",,no,no,no,,Multi-Sport
+GMAA-CM,Goodwin Masterpieces Art of the Ages,Claude Monet - Poppy Field (Giverny),,no,no,no,,Multi-Sport
+GMAA-CO,Goodwin Masterpieces Art of the Ages,John Cozens - Saint Peter's from the Tiber,,no,no,no,,Multi-Sport
+GMAA-CP,Goodwin Masterpieces Art of the Ages,"Camille Pissarro - Street in the Snow, Louveciennes- horiz",,no,no,no,,Multi-Sport
+GMAA-CS,Goodwin Masterpieces Art of the Ages,Camille Pissarro - Woman Carrying a Pitcher on Her Head,,no,no,no,,Multi-Sport
+GMAA-CZ,Goodwin Masterpieces Art of the Ages,John Cozens - The Valley of the Eisak Near Brixen in the Tyrol,,no,no,no,,Multi-Sport
+GMAA-DE,Goodwin Masterpieces Art of the Ages,Edgar Degas - Landscape with Smokestacks,,no,no,no,,Multi-Sport
+GMAA-DG,Goodwin Masterpieces Art of the Ages,Edgar Degas - Beach at Low Tide,,no,no,no,,Multi-Sport
+GMAA-ED,Goodwin Masterpieces Art of the Ages,Edgar Degas - Ballet Dancers in the Wings,,no,no,no,,Multi-Sport
+GMAA-EM,Goodwin Masterpieces Art of the Ages,"Edouard Manet - Sea View, Calm Weather",,no,no,no,,Multi-Sport
+GMAA-ER,Goodwin Masterpieces Art of the Ages,Edvard Munch - Two Women on the Shore,,no,no,no,,Multi-Sport
+GMAA-EV,Goodwin Masterpieces Art of the Ages,Edvard Munch - Young Woman on the Beach,,no,no,no,,Multi-Sport
+GMAA-FC,Goodwin Masterpieces Art of the Ages,Frederic Edwin Church - View of Cotopaxi,,no,no,no,,Multi-Sport
+GMAA-GA,Goodwin Masterpieces Art of the Ages,Paul Gauguin - Nativity,,no,no,no,,Multi-Sport
+GMAA-GC,Goodwin Masterpieces Art of the Ages,Gustave Caillebotte - Skiffs on the Yerres,,no,no,no,,Multi-Sport
+GMAA-GG,Goodwin Masterpieces Art of the Ages,Paul Gauguin - Van Gogh Painting Sunflowers,,no,no,no,,Multi-Sport
+GMAA-GI,Goodwin Masterpieces Art of the Ages,Paul Gauguin - Tahitian Hut,,no,no,no,,Multi-Sport
+GMAA-GN,Goodwin Masterpieces Art of the Ages,Paul Gauguin - Self Portrait with Halo and Snake,,no,no,no,,Multi-Sport
+GMAA-GP,Goodwin Masterpieces Art of the Ages,Paul Gauguin - What's New?,,no,no,no,,Multi-Sport
+GMAA-GS,Goodwin Masterpieces Art of the Ages,George Seurat - The Mower,,no,no,no,,Multi-Sport
+GMAA-GU,Goodwin Masterpieces Art of the Ages,Paul Gauguin - Woman with a Flower,,no,no,no,,Multi-Sport
+GMAA-GV,Goodwin Masterpieces Art of the Ages,"Gustave Caillebotte - Rue De Paris, Jour De Pluie (tude)",,no,no,no,,Multi-Sport
+GMAA-HT,Goodwin Masterpieces Art of the Ages,"Henri de Toulouse-Lautrec - Elsa, Called The Viennese",,no,no,no,,Multi-Sport
+GMAA-HW,Goodwin Masterpieces Art of the Ages,"Winslow Homer - North Woods Club, Adirondacks",,no,no,no,,Multi-Sport
+GMAA-IC,Goodwin Masterpieces Art of the Ages,"Ippolito Caffi - Nice, View of the beach from the Quai Du Midi",,no,no,no,,Multi-Sport
+GMAA-IJ,Goodwin Masterpieces Art of the Ages,Ito Jakuchu - Tiger,,no,no,no,,Multi-Sport
+GMAA-JB,Goodwin Masterpieces Art of the Ages,Jean-Baptiste-Camille Corot - Ville d'Avray,,no,no,no,,Multi-Sport
+GMAA-JC,Goodwin Masterpieces Art of the Ages,John Cozens - Pine Trees in the Mountains,,no,no,no,,Multi-Sport
+GMAA-JV,Goodwin Masterpieces Art of the Ages,Jacob van Ruisdael - Landscape with the Ruins of the Castle of Egmond,,no,no,no,,Multi-Sport
+GMAA-MC,Goodwin Masterpieces Art of the Ages,Claude Monet - Cliff Walk at Pourville,,no,no,no,,Multi-Sport
+GMAA-ME,Goodwin Masterpieces Art of the Ages,Edouard Manet - The Cats Rendezvous -vert,,no,no,no,,Multi-Sport
+GMAA-MH,Goodwin Masterpieces Art of the Ages,Edvard Munch - The Sun,,no,no,no,,Multi-Sport
+GMAA-MN,Goodwin Masterpieces Art of the Ages,Edouard Manet - Civil War,,no,no,no,,Multi-Sport
+GMAA-MO,Goodwin Masterpieces Art of the Ages,Claude Monet - Bordighera,,no,no,no,,Multi-Sport
+GMAA-MT,Goodwin Masterpieces Art of the Ages,"Thomas Moran - Opus 24: Rome, from the Campagna, Sunset",,no,no,no,,Multi-Sport
+GMAA-OD,Goodwin Masterpieces Art of the Ages,Odilon Redon - Andromeda,,no,no,no,,Multi-Sport
+GMAA-OR,Goodwin Masterpieces Art of the Ages,Odilon Redon - The Chariot of Apollo,,no,no,no,,Multi-Sport
+GMAA-PA,Goodwin Masterpieces Art of the Ages,Paul Cezanne - The Basket of Apples,,no,no,no,,Multi-Sport
+GMAA-PC,Goodwin Masterpieces Art of the Ages,Camille Pissarro - Snow at Louveciennes,,no,no,no,,Multi-Sport
+GMAA-PG,Goodwin Masterpieces Art of the Ages,Paul Gauguin - Crouching Tahitian Woman,,no,no,no,,Multi-Sport
+GMAA-PI,Goodwin Masterpieces Art of the Ages,Camille Pissarro - Farmyard,,no,no,no,,Multi-Sport
+GMAA-PL,Goodwin Masterpieces Art of the Ages,Paul Gauguin - Cows on the Seashore,,no,no,no,,Multi-Sport
+GMAA-PO,Goodwin Masterpieces Art of the Ages,"Camille Pissarro - Rabbit Warren at Pontoise, Snow",,no,no,no,,Multi-Sport
+GMAA-PR,Goodwin Masterpieces Art of the Ages,Camille Pissarro - Bridge at Montfoucault,,no,no,no,,Multi-Sport
+GMAA-RE,Goodwin Masterpieces Art of the Ages,Odilon Redon - Flower Clouds,,no,no,no,,Multi-Sport
+GMAA-TH,Goodwin Masterpieces Art of the Ages,Theo van Doesburg - Abstract Portrait- vert,,no,no,no,,Multi-Sport
+GMAA-TR,Goodwin Masterpieces Art of the Ages,"Theodore Rousseau - View of Saleve, near Geneva",,no,no,no,,Multi-Sport
+GMAA-TV,Goodwin Masterpieces Art of the Ages,Theo van Doesburg - Composition I (Still life),,no,no,no,,Multi-Sport
+GMAA-VA,Goodwin Masterpieces Art of the Ages,Theo van Doesburg - Heroic Movement- vert,,no,no,no,,Multi-Sport
+GMAA-VE,Goodwin Masterpieces Art of the Ages,Jose Maria Velasco - Piramide del Sol,,no,no,no,,Multi-Sport
+GMAA-VJ,Goodwin Masterpieces Art of the Ages,Jose Maria Velasco - Cardon,,no,no,no,,Multi-Sport
+GMAA-WA,Goodwin Masterpieces Art of the Ages,Wassily Kandinsky - Color Study - Squares with Concentric Circles,,no,no,no,,Multi-Sport
+GMAA-WB,Goodwin Masterpieces Art of the Ages,William-Adolphe Bouguereau - Head Of A Young Girl,,no,no,no,,Multi-Sport
+GMAA-WH,Goodwin Masterpieces Art of the Ages,"Winslow Homer - Breaking Storm, Coast of Maine",,no,no,no,,Multi-Sport
+GMAA-WI,Goodwin Masterpieces Art of the Ages,William-Adolphe Bouguereau - The Summer,,no,no,no,,Multi-Sport
+GMM-1,Goodwin Masterpieces USS Midway,USS Midway Okinawa - 1951,,no,no,no,,Multi-Sport
+GMM-2,Goodwin Masterpieces USS Midway,USS Midway Tateyama;  Japan - 1973,,no,no,no,,Multi-Sport
+GMM-3,Goodwin Masterpieces USS Midway,USS Midway Yokosuka;  Japan - 1973,,no,no,no,,Multi-Sport
+GMM-4,Goodwin Masterpieces USS Midway,USS Midway Alameda;  Calif. - 1973,,no,no,no,,Multi-Sport
+GMM-5,Goodwin Masterpieces USS Midway,USS Midway Pacific Ocean - 1981 (I),,no,no,no,,Multi-Sport
+GMM-6,Goodwin Masterpieces USS Midway,USS Midway Pacific Ocean - 1981 (II),,no,no,no,,Multi-Sport
+GMM-7,Goodwin Masterpieces USS Midway,USS Midway Yokosuka;  Japan - 1987,,no,no,no,,Multi-Sport
+GMM-8,Goodwin Masterpieces USS Midway,USS Midway North Head;  NZ - 1987,,no,no,no,,Multi-Sport
+GMM-9,Goodwin Masterpieces USS Midway,USS Midway San Diego;  Calif. - 2004 (I),,no,no,no,,Multi-Sport
+GMM-10,Goodwin Masterpieces USS Midway,USS Midway San Diego;  Calif. - 2004 (II),,no,no,no,,Multi-Sport
+GL-AH,Goudey 3-D Lenticular - Tier 1,Aden Holloway,,no,no,no,Prospect,Basketball
+GL-AW,Goudey 3-D Lenticular - Tier 1,Anna Leigh Waters,,yes,no,no,,Pickleball
+GL-BF,Goudey 3-D Lenticular - Tier 1,Bobby Finke,,yes,no,no,,Swimming
+GL-BN,Goudey 3-D Lenticular - Tier 1,Bo Nickal,Middleweight,yes,no,no,,MMA
+GL-BU,Goudey 3-D Lenticular - Tier 1,Jordan Burroughs,,no,no,no,,Wrestling
+GL-CM,Goudey 3-D Lenticular - Tier 1,Caroline Marks,,yes,no,no,,Surfing
+GL-CP,Goudey 3-D Lenticular - Tier 1,Casey Phair,,yes,no,no,,Soccer
+GL-EH,Goudey 3-D Lenticular - Tier 1,Ethan Holliday,,no,no,no,Prospect,Baseball
+GL-ES,Goudey 3-D Lenticular - Tier 1,Evan Stewart,,no,no,no,Prospect,Football
+GL-GS,Goudey 3-D Lenticular - Tier 1,Gordon Sargent,,no,no,no,Prospect,Golf
+GL-IH,Goudey 3-D Lenticular - Tier 1,Isiah Harwell,,no,no,no,Prospect,Basketball
+GL-IJ,Goudey 3-D Lenticular - Tier 1,Ian Jackson,,no,no,no,Prospect,Basketball
+GL-JR,Goudey 3-D Lenticular - Tier 1,Jaden Rashada,,no,no,no,Prospect,Football
+GL-KA,Goudey 3-D Lenticular - Tier 1,Korbin Albert,,yes,no,no,,Soccer
+GL-MB,Goudey 3-D Lenticular - Tier 1,Maya Brady,,no,no,no,Prospect,Softball
+GL-MN,Goudey 3-D Lenticular - Tier 1,Malachi Nelson,,no,no,no,Prospect,Football
+GL-MW,Goudey 3-D Lenticular - Tier 1,Miles Chamley-Watson,,yes,no,no,,Fencing
+GL-NA,Goudey 3-D Lenticular - Tier 1,Malik Nabers,New York Giants,yes,no,no,,Football
+GL-TF,Goudey 3-D Lenticular - Tier 1,Troy Franklin,,yes,no,no,,Football
+GL-TT,Goudey 3-D Lenticular - Tier 1,Tommy Troy,,no,no,no,Prospect,Baseball
+GL-AD,Goudey 3-D Lenticular - Tier 2,Adrien Dumont de Chassart,,yes,no,no,,Golf
+GL-AT,Goudey 3-D Lenticular - Tier 2,Alyssa Thompson,Angel City FC,yes,no,no,,Soccer
+GL-DW,Goudey 3-D Lenticular - Tier 2,D.J. Wagner,,no,no,no,Prospect,Basketball
+GL-EK,Goudey 3-D Lenticular - Tier 2,Erriyon Knighton,,yes,no,no,,Track and Field
+GL-GT,Goudey 3-D Lenticular - Tier 2,Gisele Thompson,Angel City FC,yes,no,no,,Soccer
+GL-JE,Goudey 3-D Lenticular - Tier 2,Justin Edwards,,yes,no,no,,Basketball
+GL-LD,Goudey 3-D Lenticular - Tier 2,Leodalis De Vries,,no,no,no,Prospect,Baseball
+GL-MH,Goudey 3-D Lenticular - Tier 2,Max Homa,United States,no,no,no,,Golf
+GL-RZ,Goudey 3-D Lenticular - Tier 2,Rose Zhang,United States,yes,no,no,,Golf
+GL-WH,Goudey 3-D Lenticular - Tier 2,Tommy White,,no,no,no,Prospect,Baseball
+GL-DF,Goudey 3-D Lenticular - Tier 3,De' Aaron Fox,Sacramento Kings,no,no,no,,Basketball
+GL-DG,Goudey 3-D Lenticular - Tier 3,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
+GL-MJ,Goudey 3-D Lenticular - Tier 3,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+GL-TR,Goudey 3-D Lenticular - Tier 3,Trinity Rodman,Washington Spirit,yes,no,no,,Soccer
+GL-TW,Goudey 3-D Lenticular - Tier 3,Tiger Woods,United States,no,no,no,,Golf
+GA-AG,Goudey Autographs,Anthony Gutierrez,,no,yes,no,Prospect,Baseball
+GA-AJ,Goudey Autographs,Ali Jennings III,,no,yes,no,Prospect,Football
+GA-AT,Goudey Autographs,Alyssa Thompson,Angel City FC,yes,yes,no,,Soccer
+GA-AW,Goudey Autographs,Anna Leigh Waters,,yes,yes,no,,Pickleball
+GA-BE,Goudey Autographs,Manuel Beltre,,no,yes,no,Prospect,Baseball
+GA-BF,Goudey Autographs,Bobby Finke,,yes,yes,no,,Swimming
+GA-BG,Goudey Autographs,Brandon Garrison,,no,yes,no,Prospect,Basketball
+GA-BR,Goudey Autographs,Maya Brady,,no,yes,no,Prospect,Softball
+GA-BT,Goudey Autographs,Brayden Taylor,,no,yes,no,Prospect,Baseball
+GA-CG,Goudey Autographs,Carter Graham,,no,yes,no,Prospect,Baseball
+GA-CP,Goudey Autographs,Chris Parnell,,no,yes,no,,Multi-Sport
+GA-CU,Goudey Autographs,Derek Curiel,,no,yes,no,Prospect,Baseball
+GA-DC,Goudey Autographs,Deyna Castellanos,,yes,yes,no,,Soccer
+GA-DF,Goudey Autographs,De' Aaron Fox,Sacramento Kings,no,yes,no,,Basketball
+GA-DM,Goudey Autographs,Daniela Moroz,,yes,yes,no,,Kiteboarding
+GA-DP,Goudey Autographs,Dink Pate,,no,yes,no,Prospect,Basketball
+GA-DS,Goudey Autographs,Dorian Singer,,no,yes,no,Prospect,Football
+GA-EH,Goudey Autographs,Ethan Holliday,,no,yes,no,Prospect,Baseball
+GA-GN,Goudey Autographs,Greg Norman,Australia,no,yes,no,,Golf
+GA-GS,Goudey Autographs,Gordon Sargent,,no,yes,no,Prospect,Golf
+GA-GT,Goudey Autographs,Gisele Thompson,Angel City FC,yes,yes,no,,Soccer
+GA-IH,Goudey Autographs,Isiah Harwell,,no,yes,no,Prospect,Basketball
+GA-IJ,Goudey Autographs,Ian Jackson,,no,yes,no,Prospect,Basketball
+GA-JB,Goudey Autographs,Jordan Burroughs,,no,yes,no,,Wrestling
+GA-JD,Goudey Autographs,Jurrion Dickey,,no,yes,no,Prospect,Football
+GA-JE,Goudey Autographs,Justin Edwards,,yes,yes,no,,Basketball
+GA-JR,Goudey Autographs,Jaden Rashada,,no,yes,no,Prospect,Football
+GA-JS,Goudey Autographs,Jackson Shelstad,,no,yes,no,Prospect,Basketball
+GA-KM,Goudey Autographs,Konnor McClain,,no,yes,no,Prospect,Gymnastics
+GA-LD,Goudey Autographs,Logan Diggs,,no,yes,no,Prospect,Football
+GA-LV,Goudey Autographs,Leodalis De Vries,,no,yes,no,Prospect,Baseball
+GA-MB,Goudey Autographs,Miguel Bleis,,no,yes,no,Prospect,Baseball
+GA-MC,Goudey Autographs,Mookie Cook,,no,yes,no,Prospect,Basketball
+GA-MR,Goudey Autographs,Melina Rebimbas,,no,yes,no,Prospect,Soccer
+GA-MW,Goudey Autographs,Miles Chamley-Watson,,yes,yes,no,,Fencing
+GA-NK,Goudey Autographs,Nick Kurtz,,no,yes,no,Prospect,Baseball
+GA-SH,Goudey Autographs,Sam Hurley,,yes,yes,no,,Track and Field
+GA-SR,Goudey Autographs,Sebastian Rivera,,yes,yes,no,,Wrestling
+GA-TF,Goudey Autographs,Troy Franklin,,yes,yes,no,,Football
+GA-TW,Goudey Autographs,Tommy White,,no,yes,no,Prospect,Baseball
+GA-WO,Goudey Autographs,Tiger Woods,United States,no,yes,no,,Golf
+SRA-BY,Goudey Sport Royalty Autographs,Bryce Young,Carolina Panthers,no,yes,no,,Football
+SRA-DF,Goudey Sport Royalty Autographs,De' Aaron Fox,Sacramento Kings,no,yes,no,,Basketball
+SRM2-BN,Goudey Sport Royalty Dual-Swatch Memorabilia,Bo Nickal,Middleweight,yes,no,yes,,MMA
+SRM2-EK,Goudey Sport Royalty Dual-Swatch Memorabilia,Erriyon Knighton,,yes,no,yes,,Track and Field
+SRM2-MJ,Goudey Sport Royalty Dual-Swatch Memorabilia,Michael Jordan,Chicago Bulls,no,no,yes,,Basketball
+SRM2-TR,Goudey Sport Royalty Dual-Swatch Memorabilia,Trinity Rodman,Washington Spirit,yes,no,yes,,Soccer
+SRM2-TW,Goudey Sport Royalty Dual-Swatch Memorabilia,Tiger Woods,United States,no,no,yes,,Golf
+LCP-6,Literary Classic Patches,Huckleberry Finn,,no,no,yes,,Multi-Sport
+LCP-7,Literary Classic Patches,Duke and King,,no,no,yes,,Multi-Sport
+LCP-8,Literary Classic Patches,Widow Douglas,,no,no,yes,,Multi-Sport
+LCP-9,Literary Classic Patches,Jim,,no,no,yes,,Multi-Sport
+LCP-10,Literary Classic Patches,Tom Sawyer,,no,no,yes,,Multi-Sport
+LCP-11,Literary Classic Patches,Ichabod Crane,,no,no,yes,,Multi-Sport
+LCP-12,Literary Classic Patches,Becky Thatcher,,no,no,yes,,Multi-Sport
+LCP-13,Literary Classic Patches,Joe Harper,,no,no,yes,,Multi-Sport
+LCP-14,Literary Classic Patches,Dr. Watson,,no,no,yes,,Multi-Sport
+LCP-15,Literary Classic Patches,Sir Henry Baskerville,,no,no,yes,,Multi-Sport
+LCP-16,Literary Classic Patches,Jack Stapleton,,no,no,yes,,Multi-Sport
+LCP-17,Literary Classic Patches,Edmond Dantes,,no,no,yes,,Multi-Sport
+LCP-18,Literary Classic Patches,Mercedes,,no,no,yes,,Multi-Sport
+LCP-19,Literary Classic Patches,Fernand Mondego,,no,no,yes,,Multi-Sport
+LCP-20,Literary Classic Patches,The Time Traveller,,no,no,yes,,Multi-Sport
+LCP-21,Literary Classic Patches,Morlocks,,no,no,yes,,Multi-Sport
+LCP-22,Literary Classic Patches,White Fang,,no,no,yes,,Multi-Sport
+LCP-23,Literary Classic Patches,Captain Ahab,,no,no,yes,,Multi-Sport
+LCP-24,Literary Classic Patches,Moby Dick,,no,no,yes,,Multi-Sport
+LCP-25,Literary Classic Patches,Ishmael,,no,no,yes,,Multi-Sport
+LCP-26,Literary Classic Patches,Lemuel Gulliver,,no,no,yes,,Multi-Sport
+LCP-27,Literary Classic Patches,Houyhnhnm,,no,no,yes,,Multi-Sport
+LCP-28,Literary Classic Patches,Athos,,no,no,yes,,Multi-Sport
+LCP-29,Literary Classic Patches,Porthos,,no,no,yes,,Multi-Sport
+LCP-30,Literary Classic Patches,Aramis,,no,no,yes,,Multi-Sport
+LCP-31,Literary Classic Patches,Doctor Moreau,,no,no,yes,,Multi-Sport
+LCP-32,Literary Classic Patches,Beast Folk,,no,no,yes,,Multi-Sport
+LCP-33,Literary Classic Patches,Edward Prendick,,no,no,yes,,Multi-Sport
+LCP-34,Literary Classic Patches,Phileas Fogg,,no,no,yes,,Multi-Sport
+LCP-35,Literary Classic Patches,Inspector Fix,,no,no,yes,,Multi-Sport
+LCP-36,Literary Classic Patches,Jean Passepartout,,no,no,yes,,Multi-Sport
+LCP-37,Literary Classic Patches,Professor Challenger,,no,no,yes,,Multi-Sport
+LCP-38,Literary Classic Patches,Lord John Roxton,,no,no,yes,,Multi-Sport
+LCP-39,Literary Classic Patches,Iguanodon,,no,no,yes,,Multi-Sport
+LCP-40,Literary Classic Patches,Tom Buchanan,,no,no,yes,,Multi-Sport
+LCP-41,Literary Classic Patches,Jay Gatsby,,no,no,yes,,Multi-Sport
+LCP-42,Literary Classic Patches,Daisy Buchanan,,no,no,yes,,Multi-Sport
+LCP-43,Literary Classic Patches,Nick Carraway,,no,no,yes,,Multi-Sport
+LCP-44,Literary Classic Patches,Inspector Lestrade,,no,no,yes,,Multi-Sport
+LCP-45,Literary Classic Patches,Hester Prynne,,no,no,yes,,Multi-Sport
+LCP-46,Literary Classic Patches,Arthur Dimmesdale,,no,no,yes,,Multi-Sport
+LCP-47,Literary Classic Patches,Mr. Fitzwilliam Darcy,,no,no,yes,,Multi-Sport
+LCP-48,Literary Classic Patches,Elizabeth Bennet,,no,no,yes,,Multi-Sport
+LCP-49,Literary Classic Patches,Mr. Charles Bingley,,no,no,yes,,Multi-Sport
+LCP-50,Literary Classic Patches,Miss Jane Bennet,,no,no,yes,,Multi-Sport
+LCP-51,Literary Classic Patches,Miss Harriet Smith,,no,no,yes,,Multi-Sport
+LCP-52,Literary Classic Patches,Miss Emma Woodhouse,,no,no,yes,,Multi-Sport
+LCP-53,Literary Classic Patches,Mr. George Knightley,,no,no,yes,,Multi-Sport
+LCP-54,Literary Classic Patches,Mr. Frank Churchill,,no,no,yes,,Multi-Sport
+LCP-55,Literary Classic Patches,Miss Elinor Dashwood,,no,no,yes,,Multi-Sport
+LCP-56,Literary Classic Patches,Miss Marianne Dashwood,,no,no,yes,,Multi-Sport
+LCP-57,Literary Classic Patches,Anne Elliot,,no,no,yes,,Multi-Sport
+LCP-58,Literary Classic Patches,Mr. William Elliot,,no,no,yes,,Multi-Sport
+LCP-59,Literary Classic Patches,Captain Frederick Wentworth,,no,no,yes,,Multi-Sport
+LCP-60,Literary Classic Patches,Jean Valjean,,no,no,yes,,Multi-Sport
+LCP-61,Literary Classic Patches,Inspector Javert,,no,no,yes,,Multi-Sport
+LCP-62,Literary Classic Patches,Heathcliff,,no,no,yes,,Multi-Sport
+LCP-63,Literary Classic Patches,Catherine,,no,no,yes,,Multi-Sport
+LCP-64,Literary Classic Patches,Jo March,,no,no,yes,,Multi-Sport
+LCP-65,Literary Classic Patches,Meg March,,no,no,yes,,Multi-Sport
+LCP-66,Literary Classic Patches,Dorothy Gale,,no,no,yes,,Multi-Sport
+LCP-67,Literary Classic Patches,The Tin Man,,no,no,yes,,Multi-Sport
+LCP-68,Literary Classic Patches,Scarecrow,,no,no,yes,,Multi-Sport
+LCP-69,Literary Classic Patches,Cowardly Lion,,no,no,yes,,Multi-Sport
+LCP-70,Literary Classic Patches,Wicked Witch Of The West,,no,no,yes,,Multi-Sport
+LCP-71,Literary Classic Patches,Winnie,,no,no,yes,,Multi-Sport
+LCP-72,Literary Classic Patches,Christopher Robin,,no,no,yes,,Multi-Sport
+LCP-73,Literary Classic Patches,Baloo,,no,no,yes,,Multi-Sport
+LCP-74,Literary Classic Patches,Shere Khan,,no,no,yes,,Multi-Sport
+LCP-75,Literary Classic Patches,Mowgli,,no,no,yes,,Multi-Sport
+LCP-76,Literary Classic Patches,Tarzan,,no,no,yes,,Multi-Sport
+LCP-77,Literary Classic Patches,Jane Porter,,no,no,yes,,Multi-Sport
+LCP-78,Literary Classic Patches,Professor Archimedes Porter,,no,no,yes,,Multi-Sport
+LCP-79,Literary Classic Patches,Quasimodo,,no,no,yes,,Multi-Sport
+LCP-80,Literary Classic Patches,Esmeralda,,no,no,yes,,Multi-Sport
+LCP-81,Literary Classic Patches,Peter Pan,,no,no,yes,,Multi-Sport
+LCP-82,Literary Classic Patches,Captain Hook,,no,no,yes,,Multi-Sport
+LCP-83,Literary Classic Patches,Jim Dillingham Young,,no,no,yes,,Multi-Sport
+LCP-84,Literary Classic Patches,Della Dillingham Young,,no,no,yes,,Multi-Sport
+LCP-85,Literary Classic Patches,Plesiosaurus,,no,no,yes,,Multi-Sport
+LCP-86,Literary Classic Patches,Professor Otto Lidenbrock,,no,no,yes,,Multi-Sport
+LCP-87,Literary Classic Patches,Professor Aronnax,,no,no,yes,,Multi-Sport
+LCP-88,Literary Classic Patches,Captain Nemo,,no,no,yes,,Multi-Sport
+LCP-89,Literary Classic Patches,Ebenezer Scrooge,,no,no,yes,,Multi-Sport
+LCP-90,Literary Classic Patches,Tiny Tim,,no,no,yes,,Multi-Sport
+LCP-91,Literary Classic Patches,Bob Cratchit,,no,no,yes,,Multi-Sport
+LCP-92,Literary Classic Patches,Oliver Twist,,no,no,yes,,Multi-Sport
+LCP-93,Literary Classic Patches,Alice,,no,no,yes,,Multi-Sport
+LCP-94,Literary Classic Patches,The Queen of Hearts,,no,no,yes,,Multi-Sport
+LCP-95,Literary Classic Patches,Cheshire Cat,,no,no,yes,,Multi-Sport
+LCP-96,Literary Classic Patches,White Rabbit,,no,no,yes,,Multi-Sport
+LCP-97,Literary Classic Patches,Dr. Henry Jeckyll,,no,no,yes,,Multi-Sport
+LCP-98,Literary Classic Patches,Mr. Edward Hyde,,no,no,yes,,Multi-Sport
+LCP-99,Literary Classic Patches,Victor Frankenstein,,no,no,yes,,Multi-Sport
+LCP-100,Literary Classic Patches,Frankensteins Monster,,no,no,yes,,Multi-Sport
+MCM-1,Museum Collection USS Midway Legendary Ship Relics,Keel Land,,no,no,no,,Multi-Sport
+MCM-2,Museum Collection USS Midway Legendary Ship Relics,USS Midway is Commissioned,,no,no,no,,Multi-Sport
+MCM-3,Museum Collection USS Midway Legendary Ship Relics,Operation Frostbite,,no,no,no,,Multi-Sport
+MCM-4,Museum Collection USS Midway Legendary Ship Relics,Operation Sandy,,no,no,no,,Multi-Sport
+MCM-5,Museum Collection USS Midway Legendary Ship Relics,USS Midway Pilots Shoot Down the First MiG of the Vietnam War,,no,no,no,,Multi-Sport
+MCM-6,Museum Collection USS Midway Legendary Ship Relics,USS Midway Receives Vietnam Service Medal,,no,no,no,,Multi-Sport
+MCM-7,Museum Collection USS Midway Legendary Ship Relics,USS Midway Becomes the First American Carrier Home Ported Abroad (Japan),,no,no,no,,Multi-Sport
+MCM-8,Museum Collection USS Midway Legendary Ship Relics,Operation Frequent Wind,,no,no,no,,Multi-Sport
+MCM-9,Museum Collection USS Midway Legendary Ship Relics,Operation Desert Storm: USS Midway Launched over 3000 Missions with no Losses,,no,no,no,,Multi-Sport
+MCM-10,Museum Collection USS Midway Legendary Ship Relics,Operation Fiery Vigil,,no,no,no,,Multi-Sport
+MCM-11,Museum Collection USS Midway Legendary Ship Relics,USS Midway Becomes the Longest Serving Carrier of the 20th Century,,no,no,no,,Multi-Sport
+MCM-12,Museum Collection USS Midway Legendary Ship Relics,Midway - Independence Turnover at Pearl Harbor,,no,no,no,,Multi-Sport
+MCM-13,Museum Collection USS Midway Legendary Ship Relics,USS Midway is Donated to San Diego Aircraft Carrier Museum,,no,no,no,,Multi-Sport
+MCM-14,Museum Collection USS Midway Legendary Ship Relics,USS Midway is Decommissioned in San Diego,,no,no,no,,Multi-Sport
+MCB-1,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of the Atlantic,,no,no,yes,,Multi-Sport
+MCB-2,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of Dunkirk,,no,no,yes,,Multi-Sport
+MCB-3,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of Britain,,no,no,yes,,Multi-Sport
+MCB-4,Museum Collection WWII Allied Forces Uniform Button Relics,Siege of Leningrad,,no,no,yes,,Multi-Sport
+MCB-5,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of Pearl Harbor,,no,no,yes,,Multi-Sport
+MCB-6,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of Midway,,no,no,yes,,Multi-Sport
+MCB-7,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of Guadalcanal,,no,no,yes,,Multi-Sport
+MCB-8,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of Stalingrad,,no,no,yes,,Multi-Sport
+MCB-9,Museum Collection WWII Allied Forces Uniform Button Relics,Operation Torch,,no,no,yes,,Multi-Sport
+MCB-10,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of Kursk,,no,no,yes,,Multi-Sport
+MCB-11,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of Monte Cassino,,no,no,yes,,Multi-Sport
+MCB-12,Museum Collection WWII Allied Forces Uniform Button Relics,Battle Of The Philippines,,no,no,yes,,Multi-Sport
+MCB-13,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of Normandy,,no,no,yes,,Multi-Sport
+MCB-14,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of Leyte Gulf,,no,no,yes,,Multi-Sport
+MCB-15,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of the Bulge,,no,no,yes,,Multi-Sport
+MCB-16,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of Iwo Jima,,no,no,yes,,Multi-Sport
+MCB-17,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of Berlin,,no,no,yes,,Multi-Sport
+MCB-18,Museum Collection WWII Allied Forces Uniform Button Relics,Victory In Europe,,no,no,yes,,Multi-Sport
+MCB-19,Museum Collection WWII Allied Forces Uniform Button Relics,Battle of Okinawa,,no,no,yes,,Multi-Sport
+MCB-20,Museum Collection WWII Allied Forces Uniform Button Relics,Victory Over Japan,,no,no,yes,,Multi-Sport
+SCL-AH,Splash of Color 3-D Lenticular - Tier 1,Aden Holloway,,no,no,no,Prospect,Basketball
+SCL-AW,Splash of Color 3-D Lenticular - Tier 1,Anna Leigh Waters,,yes,no,no,,Pickleball
+SCL-BF,Splash of Color 3-D Lenticular - Tier 1,Bobby Finke,,yes,no,no,,Swimming
+SCL-BN,Splash of Color 3-D Lenticular - Tier 1,Bo Nickal,Middleweight,yes,no,no,,MMA
+SCL-BU,Splash of Color 3-D Lenticular - Tier 1,Jordan Burroughs,,no,no,no,,Wrestling
+SCL-CM,Splash of Color 3-D Lenticular - Tier 1,Caroline Marks,,yes,no,no,,Surfing
+SCL-CP,Splash of Color 3-D Lenticular - Tier 1,Casey Phair,,yes,no,no,,Soccer
+SCL-EH,Splash of Color 3-D Lenticular - Tier 1,Ethan Holliday,,no,no,no,Prospect,Baseball
+SCL-ES,Splash of Color 3-D Lenticular - Tier 1,Evan Stewart,,no,no,no,Prospect,Football
+SCL-GS,Splash of Color 3-D Lenticular - Tier 1,Gordon Sargent,,no,no,no,Prospect,Golf
+SCL-IH,Splash of Color 3-D Lenticular - Tier 1,Isiah Harwell,,no,no,no,Prospect,Basketball
+SCL-IJ,Splash of Color 3-D Lenticular - Tier 1,Ian Jackson,,no,no,no,Prospect,Basketball
+SCL-JR,Splash of Color 3-D Lenticular - Tier 1,Jaden Rashada,,no,no,no,Prospect,Football
+SCL-KA,Splash of Color 3-D Lenticular - Tier 1,Korbin Albert,,yes,no,no,,Soccer
+SCL-MB,Splash of Color 3-D Lenticular - Tier 1,Maya Brady,,no,no,no,Prospect,Softball
+SCL-MN,Splash of Color 3-D Lenticular - Tier 1,Malachi Nelson,,no,no,no,Prospect,Football
+SCL-MW,Splash of Color 3-D Lenticular - Tier 1,Miles Chamley-Watson,,yes,no,no,,Fencing
+SCL-NA,Splash of Color 3-D Lenticular - Tier 1,Malik Nabers,New York Giants,yes,no,no,,Football
+SCL-TF,Splash of Color 3-D Lenticular - Tier 1,Troy Franklin,,yes,no,no,,Football
+SCL-TT,Splash of Color 3-D Lenticular - Tier 1,Tommy Troy,,no,no,no,Prospect,Baseball
+SCL-AD,Splash of Color 3-D Lenticular - Tier 2,Adrien Dumont de Chassart,,yes,no,no,,Golf
+SCL-AT,Splash of Color 3-D Lenticular - Tier 2,Alyssa Thompson,Angel City FC,yes,no,no,,Soccer
+SCL-DW,Splash of Color 3-D Lenticular - Tier 2,D.J. Wagner,,no,no,no,Prospect,Basketball
+SCL-EK,Splash of Color 3-D Lenticular - Tier 2,Erriyon Knighton,,yes,no,no,,Track and Field
+SCL-GT,Splash of Color 3-D Lenticular - Tier 2,Gisele Thompson,Angel City FC,yes,no,no,,Soccer
+SCL-JE,Splash of Color 3-D Lenticular - Tier 2,Justin Edwards,,yes,no,no,,Basketball
+SCL-LD,Splash of Color 3-D Lenticular - Tier 2,Leodalis De Vries,,no,no,no,Prospect,Baseball
+SCL-MH,Splash of Color 3-D Lenticular - Tier 2,Max Homa,United States,no,no,no,,Golf
+SCL-RZ,Splash of Color 3-D Lenticular - Tier 2,Rose Zhang,United States,yes,no,no,,Golf
+SCL-WH,Splash of Color 3-D Lenticular - Tier 2,Tommy White,,no,no,no,Prospect,Baseball
+SCL-DF,Splash of Color 3-D Lenticular - Tier 3,De' Aaron Fox,Sacramento Kings,no,no,no,,Basketball
+SCL-DG,Splash of Color 3-D Lenticular - Tier 3,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
+SCL-MJ,Splash of Color 3-D Lenticular - Tier 3,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+SCL-TR,Splash of Color 3-D Lenticular - Tier 3,Trinity Rodman,Washington Spirit,yes,no,no,,Soccer
+SCL-TW,Splash of Color 3-D Lenticular - Tier 3,Tiger Woods,United States,no,no,no,,Golf
+SA-AT,Splash of Color Autographs,Alyssa Thompson,Angel City FC,yes,yes,no,,Soccer
+SA-AW,Splash of Color Autographs,Anna Leigh Waters,,yes,yes,no,,Pickleball
+SA-BF,Splash of Color Autographs,Bobby Finke,,yes,yes,no,,Swimming
+SA-CP,Splash of Color Autographs,Casey Phair,,yes,yes,no,,Soccer
+SA-DC,Splash of Color Autographs,Derek Curiel,,no,yes,no,Prospect,Baseball
+SA-DF,Splash of Color Autographs,De' Aaron Fox,Sacramento Kings,no,yes,no,,Basketball
+SA-DM,Splash of Color Autographs,Daniela Moroz,,yes,yes,no,,Kiteboarding
+SA-EH,Splash of Color Autographs,Ethan Holliday,,no,yes,no,Prospect,Baseball
+SA-EK,Splash of Color Autographs,Erriyon Knighton,,yes,yes,no,,Track and Field
+SA-EV,Splash of Color Autographs,Evan Stewart,,no,yes,no,Prospect,Football
+SA-FM,Splash of Color Autographs,Francis Marshall,,no,yes,no,,MMA
+SA-GA,Splash of Color Autographs,Dillon Gabriel,,no,yes,no,Prospect,Football
+SA-GN,Splash of Color Autographs,Greg Norman,Australia,no,yes,no,,Golf
+SA-GS,Splash of Color Autographs,Gordon Sargent,,no,yes,no,Prospect,Golf
+SA-GT,Splash of Color Autographs,Gisele Thompson,Angel City FC,yes,yes,no,,Soccer
+SA-IH,Splash of Color Autographs,Isiah Harwell,,no,yes,no,Prospect,Basketball
+SA-IJ,Splash of Color Autographs,Ian Jackson,,no,yes,no,Prospect,Basketball
+SA-JB,Splash of Color Autographs,Jordan Burroughs,,no,yes,no,,Wrestling
+SA-JR,Splash of Color Autographs,Jaden Rashada,,no,yes,no,Prospect,Football
+SA-KM,Splash of Color Autographs,Konnor McClain,,no,yes,no,Prospect,Gymnastics
+SA-LD,Splash of Color Autographs,Leodalis De Vries,,no,yes,no,Prospect,Baseball
+SA-MB,Splash of Color Autographs,Maya Brady,,no,yes,no,Prospect,Softball
+SA-MC,Splash of Color Autographs,Miles Chamley-Watson,,yes,yes,no,,Fencing
+SA-MP,Splash of Color Autographs,MacKenzie Porter,,no,yes,no,,Multi-Sport
+SA-NK,Splash of Color Autographs,Nick Kurtz,,no,yes,no,Prospect,Baseball
+SA-SH,Splash of Color Autographs,Sam Hurley,,yes,yes,no,,Track and Field
+SA-SR,Splash of Color Autographs,Sebastian Rivera,,yes,yes,no,,Wrestling
+SA-TF,Splash of Color Autographs,Troy Franklin,,yes,yes,no,,Football
+SA-VH,Splash of Color Autographs,Vance Honeycutt,,no,yes,no,Prospect,Baseball
+SA-WH,Splash of Color Autographs,Tommy White,,no,yes,no,Prospect,Baseball
+LBA-DF,Splash of Color Autographs - Bounty Award,De' Aaron Fox,Sacramento Kings,no,yes,no,,Basketball
+SA-MH,Splash of Color Memorabilia,Max Homa,United States,no,no,yes,,Golf
+SM-AH,Splash of Color Memorabilia,Aden Holloway,,no,no,yes,Prospect,Basketball
+SM-AT,Splash of Color Memorabilia,Alyssa Thompson,Angel City FC,yes,no,yes,,Soccer
+SM-AW,Splash of Color Memorabilia,Anna Leigh Waters,,yes,no,yes,,Pickleball
+SM-BF,Splash of Color Memorabilia,Bobby Finke,,yes,no,yes,,Swimming
+SM-BN,Splash of Color Memorabilia,Bo Nickal,Middleweight,yes,no,yes,,MMA
+SM-BY,Splash of Color Memorabilia,Bryce Young,Carolina Panthers,no,no,yes,,Football
+SM-CM,Splash of Color Memorabilia,Caroline Marks,,yes,no,yes,,Surfing
+SM-CS,Splash of Color Memorabilia,C.J. Stroud,Houston Texans,no,no,yes,,Football
+SM-DF,Splash of Color Memorabilia,De' Aaron Fox,Sacramento Kings,no,no,yes,,Basketball
+SM-DG,Splash of Color Memorabilia,Darius Garland,Cleveland Cavaliers,no,no,yes,,Basketball
+SM-DW,Splash of Color Memorabilia,D.J. Wagner,,no,no,yes,Prospect,Basketball
+SM-EK,Splash of Color Memorabilia,Erriyon Knighton,,yes,no,yes,,Track and Field
+SM-GS,Splash of Color Memorabilia,Gordon Sargent,,no,no,yes,Prospect,Golf
+SM-GT,Splash of Color Memorabilia,Gisele Thompson,Angel City FC,yes,no,yes,,Soccer
+SM-IH,Splash of Color Memorabilia,Isiah Harwell,,no,no,yes,Prospect,Basketball
+SM-JE,Splash of Color Memorabilia,Justin Edwards,,yes,no,yes,,Basketball
+SM-KM,Splash of Color Memorabilia,Konnor McClain,,no,no,yes,Prospect,Gymnastics
+SM-LD,Splash of Color Memorabilia,Leodalis De Vries,,no,no,yes,Prospect,Baseball
+SM-MB,Splash of Color Memorabilia,Maya Brady,,no,no,yes,Prospect,Softball
+SM-MJ,Splash of Color Memorabilia,Michael Jordan,Chicago Bulls,no,no,yes,,Basketball
+SM-MW,Splash of Color Memorabilia,Miles Chamley-Watson,,yes,no,yes,,Fencing
+SM-RZ,Splash of Color Memorabilia,Rose Zhang,United States,yes,no,yes,,Golf
+SM-SH,Splash of Color Memorabilia,Sam Hurley,,yes,no,yes,,Track and Field
+SM-TF,Splash of Color Memorabilia,Troy Franklin,,yes,no,yes,,Football
+SM-TR,Splash of Color Memorabilia,Trinity Rodman,Washington Spirit,yes,no,yes,,Soccer
+SM-TW,Splash of Color Memorabilia,Tiger Woods,United States,no,no,yes,,Golf
+SM-WH,Splash of Color Memorabilia,Tommy White,,no,no,yes,Prospect,Baseball
+TT-1,Tiger's Tale Volume 2,Tiger Woods,United States,no,no,no,,Golf
+TT-2,Tiger's Tale Volume 2,Tiger Woods,United States,no,no,no,,Golf
+TT-3,Tiger's Tale Volume 2,Tiger Woods,United States,no,no,no,,Golf
+TT-4,Tiger's Tale Volume 2,Tiger Woods,United States,no,no,no,,Golf
+TT-5,Tiger's Tale Volume 2,Tiger Woods,United States,no,no,no,,Golf
+TT-6,Tiger's Tale Volume 2,Tiger Woods,United States,no,no,no,,Golf
+TT-7,Tiger's Tale Volume 2,Tiger Woods,United States,no,no,no,,Golf
+TT-8,Tiger's Tale Volume 2,Tiger Woods,United States,no,no,no,,Golf
+TT-9,Tiger's Tale Volume 2,Tiger Woods,United States,no,no,no,,Golf
+TT-10,Tiger's Tale Volume 2,Tiger Woods,United States,no,no,no,,Golf
+BD-DF,Black Diamond,De' Aaron Fox,Sacramento Kings,no,no,no,,Basketball
+BD-DG,Black Diamond,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
+BD-DW,Black Diamond,D.J. Wagner,,no,no,no,Prospect,Basketball
+BD-MJ,Black Diamond,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+BD-TW,Black Diamond,Tiger Woods,United States,no,no,no,,Golf
+BAND-DF,Black Diamond Band of Color,De' Aaron Fox,Sacramento Kings,no,no,yes,,Basketball
+BAND-DW,Black Diamond Band of Color,D.J. Wagner,,no,no,yes,Prospect,Basketball
+BAND-IS,Black Diamond Band of Color,Iga Swiatek,Poland,no,no,yes,,Tennis
+BAND-MJ,Black Diamond Band of Color,Michael Jordan,Chicago Bulls,no,no,yes,,Basketball
+BAND-NI,Black Diamond Band of Color,Nicholaus Iamaleava,,no,no,yes,Prospect,Football
+BAND-SM,Black Diamond Band of Color,Sydney McLaughlin-Levrone,,no,no,yes,,Track and Field
+BAND-TW,Black Diamond Band of Color,Tiger Woods,United States,no,no,yes,,Golf
+BAND-AT,Black Diamond Band of Color Rookies,Alyssa Thompson,Angel City FC,yes,no,yes,,Soccer
+BAND-AW,Black Diamond Band of Color Rookies,Anna Leigh Waters,,yes,no,yes,,Pickleball
+BAND-BN,Black Diamond Band of Color Rookies,Bo Nickal,Middleweight,yes,no,yes,,MMA
+BAND-CM,Black Diamond Band of Color Rookies,Caroline Marks,,yes,no,yes,,Surfing
+BAND-EH,Black Diamond Band of Color Rookies,Ethan Holliday,,no,no,yes,Prospect,Baseball
+BAND-EK,Black Diamond Band of Color Rookies,Erriyon Knighton,,yes,no,yes,,Track and Field
+BAND-GT,Black Diamond Band of Color Rookies,Gisele Thompson,Angel City FC,yes,no,yes,,Soccer
+BAND-JE,Black Diamond Band of Color Rookies,Justin Edwards,,yes,no,yes,,Basketball
+BAND-LV,Black Diamond Band of Color Rookies,Leodalis De Vries,,no,no,yes,Prospect,Baseball
+BAND-MN,Black Diamond Band of Color Rookies,Malik Nabers,New York Giants,yes,no,yes,,Football
+BAND-RZ,Black Diamond Band of Color Rookies,Rose Zhang,United States,yes,no,yes,,Golf
+BAND-TR,Black Diamond Band of Color Rookies,Trinity Rodman,Washington Spirit,yes,no,yes,,Soccer
+BAND-WH,Black Diamond Band of Color Rookies,Tommy White,,no,no,yes,Prospect,Baseball
+BDG-CS,Black Diamond Gemography,C.J. Stroud,Houston Texans,no,yes,yes,,Football
+BDG-DF,Black Diamond Gemography,De' Aaron Fox,Sacramento Kings,no,yes,yes,,Basketball
+BDG-TR,Black Diamond Gemography,Trinity Rodman,Washington Spirit,yes,yes,yes,,Soccer
+BDRG-AH,Black Diamond Rookie Gems,Aden Holloway,,no,no,no,Prospect,Basketball
+BDRG-AT,Black Diamond Rookie Gems,Alyssa Thompson,Angel City FC,yes,no,no,,Soccer
+BDRG-AW,Black Diamond Rookie Gems,Anna Leigh Waters,,yes,no,no,,Pickleball
+BDRG-BN,Black Diamond Rookie Gems,Bo Nickal,Middleweight,yes,no,no,,MMA
+BDRG-CM,Black Diamond Rookie Gems,Caroline Marks,,yes,no,no,,Surfing
+BDRG-EH,Black Diamond Rookie Gems,Ethan Holliday,,no,no,no,Prospect,Baseball
+BDRG-EK,Black Diamond Rookie Gems,Erriyon Knighton,,yes,no,no,,Track and Field
+BDRG-GA,Black Diamond Rookie Gems,Dillon Gabriel,,no,no,no,Prospect,Football
+BDRG-GS,Black Diamond Rookie Gems,Gordon Sargent,,no,no,no,Prospect,Golf
+BDRG-GT,Black Diamond Rookie Gems,Gisele Thompson,Angel City FC,yes,no,no,,Soccer
+BDRG-IH,Black Diamond Rookie Gems,Isiah Harwell,,no,no,no,Prospect,Basketball
+BDRG-IJ,Black Diamond Rookie Gems,Ian Jackson,,no,no,no,Prospect,Basketball
+BDRG-JE,Black Diamond Rookie Gems,Justin Edwards,,yes,no,no,,Basketball
+BDRG-JR,Black Diamond Rookie Gems,Jaden Rashada,,no,no,no,Prospect,Football
+BDRG-KM,Black Diamond Rookie Gems,Konnor McClain,,no,no,no,Prospect,Gymnastics
+BDRG-LD,Black Diamond Rookie Gems,Leodalis De Vries,,no,no,no,Prospect,Baseball
+BDRG-MB,Black Diamond Rookie Gems,Maya Brady,,no,no,no,Prospect,Softball
+BDRG-MN,Black Diamond Rookie Gems,Malik Nabers,New York Giants,yes,no,no,,Football
+BDRG-NK,Black Diamond Rookie Gems,Nick Kurtz,,no,no,no,Prospect,Baseball
+BDRG-RZ,Black Diamond Rookie Gems,Rose Zhang,United States,yes,no,no,,Golf
+BDRG-SH,Black Diamond Rookie Gems,Sam Hurley,,yes,no,no,,Track and Field
+BDRG-TF,Black Diamond Rookie Gems,Troy Franklin,,yes,no,no,,Football
+BDRG-TR,Black Diamond Rookie Gems,Trinity Rodman,Washington Spirit,yes,no,no,,Soccer
+BDRG-TW,Black Diamond Rookie Gems,Tommy White,,no,no,no,Prospect,Baseball
+BDRG-VH,Black Diamond Rookie Gems,Vance Honeycutt,,no,no,no,Prospect,Baseball
+BDR-CS,Black Diamond Stone Relics - Single Diamond,C.J. Stroud,Houston Texans,no,no,yes,,Football
+BDR-DF,Black Diamond Stone Relics - Double Diamond,De' Aaron Fox,Sacramento Kings,no,no,yes,,Basketball
+BDR-TW,Black Diamond Stone Relics - Quad Diamond,Tiger Woods,United States,no,no,yes,,Golf
+BDR-MJ,Black Diamond Stone Relics - Quad Diamond,Michael Jordan,Chicago Bulls,no,no,yes,,Basketball
+BDR-WG,Black Diamond Stone Relics - Quad Diamond,Wayne Gretzky,Edmonton Oilers,no,no,yes,,Hockey
+BDRR-IH,Black Diamond Rookie Stone Relics - Single Diamond,Isiah Harwell,,no,no,yes,Prospect,Basketball
+BDRR-IJ,Black Diamond Rookie Stone Relics - Single Diamond,Ian Jackson,,no,no,yes,Prospect,Basketball
+BDRR-JR,Black Diamond Rookie Stone Relics - Single Diamond,Jaden Rashada,,no,no,yes,Prospect,Football
+BDRR-LD,Black Diamond Rookie Stone Relics - Single Diamond,Leodalis De Vries,,no,no,yes,Prospect,Baseball
+BDRR-MB,Black Diamond Rookie Stone Relics - Single Diamond,Maya Brady,,no,no,yes,Prospect,Softball
+BDRR-MN,Black Diamond Rookie Stone Relics - Single Diamond,Malik Nabers,New York Giants,yes,no,yes,,Football
+BDRR-SH,Black Diamond Rookie Stone Relics - Single Diamond,Sam Hurley,,yes,no,yes,,Track and Field
+BDRR-CM,Black Diamond Rookie Stone Relics - Single Diamond,Caroline Marks,,yes,no,yes,,Surfing
+BDRR-AH,Black Diamond Rookie Stone Relics - Double Diamond,Aden Holloway,,no,no,yes,Prospect,Basketball
+BDRR-BN,Black Diamond Rookie Stone Relics - Double Diamond,Bo Nickal,Middleweight,yes,no,yes,,MMA
+BDRR-EH,Black Diamond Rookie Stone Relics - Double Diamond,Ethan Holliday,,no,no,yes,Prospect,Baseball
+BDRR-GS,Black Diamond Rookie Stone Relics - Double Diamond,Gordon Sargent,,no,no,yes,Prospect,Golf
+BDRR-TF,Black Diamond Rookie Stone Relics - Double Diamond,Troy Franklin,,yes,no,yes,,Football
+BDRR-TW,Black Diamond Rookie Stone Relics - Double Diamond,Tommy White,,no,no,yes,Prospect,Baseball
+BDRR-JB,Black Diamond Rookie Stone Relics - Double Diamond,Jordan Burroughs,,no,no,yes,,Wrestling
+BDRR-AT,Black Diamond Rookie Stone Relics - Triple Diamond,Alyssa Thompson,Angel City FC,yes,no,yes,,Soccer
+BDRR-GT,Black Diamond Rookie Stone Relics - Triple Diamond,Gisele Thompson,Angel City FC,yes,no,yes,,Soccer
+BDRR-RZ,Black Diamond Rookie Stone Relics - Triple Diamond,Rose Zhang,United States,yes,no,yes,,Golf
+BDRR-NE,Black Diamond Rookie Stone Relics - Triple Diamond,Malachi Nelson,,no,no,yes,Prospect,Football
+BDRR-AE,Black Diamond Rookie Stone Relics - Triple Diamond,Audric Estime,,yes,no,yes,,Football
+BDRR-AW,Black Diamond Rookie Stone Relics - Quad Diamond,Anna Leigh Waters,,yes,no,yes,,Pickleball
+BDRR-EK,Black Diamond Rookie Stone Relics - Quad Diamond,Erriyon Knighton,,yes,no,yes,,Track and Field
+BDRR-JE,Black Diamond Rookie Stone Relics - Quad Diamond,Justin Edwards,,yes,no,yes,,Basketball
+BDRR-TR,Black Diamond Rookie Stone Relics - Quad Diamond,Trinity Rodman,Washington Spirit,yes,no,yes,,Soccer
+BDRR-NK,Black Diamond Rookie Stone Relics - Quad Diamond,Nick Kurtz,,no,no,yes,Prospect,Baseball
+V-AT,Exquisite Collection,Alyssa Thompson,Angel City FC,yes,no,no,,Soccer
+V-DF,Exquisite Collection,De' Aaron Fox,Sacramento Kings,no,no,no,,Basketball
+V-DG,Exquisite Collection,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
+V-GT,Exquisite Collection,Gisele Thompson,Angel City FC,yes,no,no,,Soccer
+V-IS,Exquisite Collection,Iga Swiatek,Poland,no,no,no,,Tennis
+V-JE,Exquisite Collection,Justin Edwards,,yes,no,no,,Basketball
+V-MJ,Exquisite Collection,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+V-SM,Exquisite Collection,Sydney McLaughlin-Levrone,,no,no,no,,Track and Field
+V-TR,Exquisite Collection,Trinity Rodman,Washington Spirit,yes,no,no,,Soccer
+V-TW,Exquisite Collection,Tiger Woods,United States,no,no,no,,Golf
+R-AH,Exquisite Collection Rookies,Aden Holloway,,no,no,no,Prospect,Basketball
+R-AT,Exquisite Collection Rookies,Alyssa Thompson,Angel City FC,yes,no,no,,Soccer
+R-AW,Exquisite Collection Rookies,Anna Leigh Waters,,yes,no,no,,Pickleball
+R-BT,Exquisite Collection Rookies,Brayden Taylor,,no,no,no,Prospect,Baseball
+R-CM,Exquisite Collection Rookies,Caroline Marks,,yes,no,no,,Surfing
+R-DG,Exquisite Collection Rookies,Dillon Gabriel,,no,no,no,Prospect,Football
+R-EK,Exquisite Collection Rookies,Erriyon Knighton,,yes,no,no,,Track and Field
+R-GS,Exquisite Collection Rookies,Gordon Sargent,,no,no,no,Prospect,Golf
+R-GT,Exquisite Collection Rookies,Gisele Thompson,Angel City FC,yes,no,no,,Soccer
+R-IH,Exquisite Collection Rookies,Isiah Harwell,,no,no,no,Prospect,Basketball
+R-IJ,Exquisite Collection Rookies,Ian Jackson,,no,no,no,Prospect,Basketball
+R-JE,Exquisite Collection Rookies,Justin Edwards,,yes,no,no,,Basketball
+R-JR,Exquisite Collection Rookies,Jaden Rashada,,no,no,no,Prospect,Football
+R-JT,Exquisite Collection Rookies,Jamari Thrash,,yes,no,no,,Football
+R-KM,Exquisite Collection Rookies,Kevin McGonigle,,no,no,no,Prospect,Baseball
+R-LD,Exquisite Collection Rookies,Leodalis De Vries,,no,no,no,Prospect,Baseball
+R-MC,Exquisite Collection Rookies,Mookie Cook,,no,no,no,Prospect,Basketball
+R-MN,Exquisite Collection Rookies,Malik Nabers,New York Giants,yes,no,no,,Football
+R-MS,Exquisite Collection Rookies,Matt Shaw,,no,no,no,Prospect,Baseball
+R-MW,Exquisite Collection Rookies,Miles Chamley-Watson,,yes,no,no,,Fencing
+R-NE,Exquisite Collection Rookies,Malachi Nelson,,no,no,no,Prospect,Football
+R-TF,Exquisite Collection Rookies,Troy Franklin,,yes,no,no,,Football
+R-TR,Exquisite Collection Rookies,Trinity Rodman,Washington Spirit,yes,no,no,,Soccer
+R-TW,Exquisite Collection Rookies,Tommy White,,no,no,no,Prospect,Baseball
+RA-AL,Exquisite Collection Rookie Auto,Alex Mooney,,no,yes,no,Prospect,Baseball
+RA-AT,Exquisite Collection Rookie Auto,Alyssa Thompson,Angel City FC,yes,yes,no,,Soccer
+RA-AW,Exquisite Collection Rookie Auto,Anna Leigh Waters,,yes,yes,no,,Pickleball
+RA-BF,Exquisite Collection Rookie Auto,Bobby Finke,,yes,yes,no,,Swimming
+RA-CM,Exquisite Collection Rookie Auto,Caroline Marks,,yes,yes,no,,Surfing
+RA-CO,Exquisite Collection Rookie Auto,Mookie Cook,,no,yes,no,Prospect,Basketball
+RA-DG,Exquisite Collection Rookie Auto,Dillon Gabriel,,no,yes,no,Prospect,Football
+RA-GS,Exquisite Collection Rookie Auto,Gordon Sargent,,no,yes,no,Prospect,Golf
+RA-GT,Exquisite Collection Rookie Auto,Gisele Thompson,Angel City FC,yes,yes,no,,Soccer
+RA-IJ,Exquisite Collection Rookie Auto,Ian Jackson,,no,yes,no,Prospect,Basketball
+RA-JD,Exquisite Collection Rookie Auto,Jurrion Dickey,,no,yes,no,Prospect,Football
+RA-JR,Exquisite Collection Rookie Auto,Jaden Rashada,,no,yes,no,Prospect,Football
+RA-KM,Exquisite Collection Rookie Auto,Konnor McClain,,no,yes,no,Prospect,Gymnastics
+RA-KM2,Exquisite Collection Rookie Auto,Kevin McGonigle,,no,yes,no,Prospect,Baseball
+RA-LD,Exquisite Collection Rookie Auto,Leodalis De Vries,,no,yes,no,Prospect,Baseball
+RA-MB,Exquisite Collection Rookie Auto,Maya Brady,,no,yes,no,Prospect,Softball
+RA-MN,Exquisite Collection Rookie Auto,Malachi Nelson,,no,yes,no,Prospect,Football
+RA-MS,Exquisite Collection Rookie Auto,Matt Shaw,,no,yes,no,Prospect,Baseball
+RA-SH,Exquisite Collection Rookie Auto,Sam Hurley,,yes,yes,no,,Track and Field
+RA-TF,Exquisite Collection Rookie Auto,Troy Franklin,,yes,yes,no,,Football
+RA-TR,Exquisite Collection Rookie Auto,Trinity Rodman,Washington Spirit,yes,yes,no,,Soccer
+RA-TT,Exquisite Collection Rookie Auto,Tommy Troy,,no,yes,no,Prospect,Baseball
+RA-TW,Exquisite Collection Rookie Auto,Tommy White,,no,yes,no,Prospect,Baseball
+RAP-AT,Exquisite Collection Rookie Auto Materials,Alyssa Thompson,Angel City FC,yes,yes,yes,,Soccer
+RAP-EK,Exquisite Collection Rookie Auto Materials,Erriyon Knighton,,yes,yes,yes,,Track and Field
+RAP-GT,Exquisite Collection Rookie Auto Materials,Gisele Thompson,Angel City FC,yes,yes,yes,,Soccer
+RAP-LD,Exquisite Collection Rookie Auto Materials,Leodalis De Vries,,no,yes,yes,Prospect,Baseball
+03E-EK,Exquisite Collection 2003-04 Rookie Auto Materials,Erriyon Knighton,,yes,yes,yes,,Track and Field
+03E-RZ,Exquisite Collection 2003-04 Rookie Auto Materials,Rose Zhang,United States,yes,yes,yes,,Golf
+09-AT,Exquisite Collection 2009-10 Rookie Auto,Alyssa Thompson,Angel City FC,yes,yes,no,,Soccer
+09-CO,Exquisite Collection 2009-10 Rookie Auto,Mookie Cook,,no,yes,no,Prospect,Basketball
+09-DS,Exquisite Collection 2009-10 Rookie Auto,Dorian Singer,,no,yes,no,Prospect,Football
+09-GT,Exquisite Collection 2009-10 Rookie Auto,Gisele Thompson,Angel City FC,yes,yes,no,,Soccer
+09-IJ,Exquisite Collection 2009-10 Rookie Auto,Ian Jackson,,no,yes,no,Prospect,Basketball
+09-JD,Exquisite Collection 2009-10 Rookie Auto,Jurrion Dickey,,no,yes,no,Prospect,Football
+09-KM,Exquisite Collection 2009-10 Rookie Auto,Kevin McGonigle,,no,yes,no,Prospect,Baseball
+09-MO,Exquisite Collection 2009-10 Rookie Auto,Alex Mooney,,no,yes,no,Prospect,Baseball
+09-TF,Exquisite Collection 2009-10 Rookie Auto,Troy Franklin,,yes,yes,no,,Football
+09T-BG,Exquisite Collection 2009-10 Rookie Auto,Brandon Garrison,,no,yes,no,Prospect,Basketball
+09T-DG,Exquisite Collection 2009-10 Rookie Auto,Dillon Gabriel,,no,yes,no,Prospect,Football
+09T-DI,Exquisite Collection 2009-10 Rookie Auto,Logan Diggs,,no,yes,no,Prospect,Football
+09T-EH,Exquisite Collection 2009-10 Rookie Auto,Ethan Holliday,,no,yes,no,Prospect,Baseball
+09T-MK,Exquisite Collection 2009-10 Rookie Auto,Konnor McClain,,no,yes,no,Prospect,Gymnastics
+ESK-DF,Exquisite Collection Signature Kicks Horizontal,De' Aaron Fox,Sacramento Kings,no,yes,yes,,Basketball
+ESK-MJ,Exquisite Collection Signature Kicks Horizontal,Michael Jordan,Chicago Bulls,no,yes,yes,,Basketball
+ESK-DF,Exquisite Collection Signature Kicks Vertical,De' Aaron Fox,Sacramento Kings,no,yes,yes,,Basketball
+ESK-MJ,Exquisite Collection Signature Kicks Vertical,Michael Jordan,Chicago Bulls,no,yes,yes,,Basketball
+LBJ-1986,Fleer Retro LeBron James Tribute,LeBron James 1986-87,,no,no,no,,Basketball
+00-AT,SP Authentic 2000 Future Watch Auto,Alyssa Thompson,Angel City FC,yes,yes,no,,Soccer
+00-EH,SP Authentic 2000 Future Watch Auto,Ethan Holliday,,no,yes,no,Prospect,Baseball
+00-EK,SP Authentic 2000 Future Watch Auto,Erriyon Knighton,,yes,yes,no,,Track and Field
+00-EV,SP Authentic 2000 Future Watch Auto,Evan Stewart,,no,yes,no,Prospect,Football
+00-GA,SP Authentic 2000 Future Watch Auto,Dillon Gabriel,,no,yes,no,Prospect,Football
+00-GT,SP Authentic 2000 Future Watch Auto,Gisele Thompson,Angel City FC,yes,yes,no,,Soccer
+00-JR,SP Authentic 2000 Future Watch Auto,Jaden Rashada,,no,yes,no,Prospect,Football
+00-TW,SP Authentic 2000 Future Watch Auto,Tommy White,,no,yes,no,Prospect,Baseball
+00-AJ,SP Authentic 2000 Future Watch Auto,Ali Jennings III,,no,yes,no,Prospect,Football
+00-DS,SP Authentic 2000 Future Watch Auto,Dorian Singer,,no,yes,no,Prospect,Football
+00-JD,SP Authentic 2000 Future Watch Auto,Jurrion Dickey,,no,yes,no,Prospect,Football
+00-LD,SP Authentic 2000 Future Watch Auto,Logan Diggs,,no,yes,no,Prospect,Football
+00-NE,SP Authentic 2000 Future Watch Auto,Malachi Nelson,,no,yes,no,Prospect,Football
+00-TF,SP Authentic 2000 Future Watch Auto,Troy Franklin,,yes,yes,no,,Football
+01-AG,SP Authentic 2001 Future Watch Auto,Anthony Gutierrez,,no,yes,no,Prospect,Baseball
+01-BL,SP Authentic 2001 Future Watch Auto,Miguel Bleis,,no,yes,no,Prospect,Baseball
+01-EP,SP Authentic 2001 Future Watch Auto,Ethan Petry,,no,yes,no,Prospect,Baseball
+01-KM,SP Authentic 2001 Future Watch Auto,Kevin McGonigle,,no,yes,no,Prospect,Baseball
+01-LD,SP Authentic 2001 Future Watch Auto,Leodalis De Vries,,no,yes,no,Prospect,Baseball
+01-MB,SP Authentic 2001 Future Watch Auto,Manuel Beltre,,no,yes,no,Prospect,Baseball
+01-NK,SP Authentic 2001 Future Watch Auto,Nick Kurtz,,no,yes,no,Prospect,Baseball
+01-TT,SP Authentic 2001 Future Watch Auto,Tommy Troy,,no,yes,no,Prospect,Baseball
+03-AJ,SP Authentic 2003-04 Rookie Authentics Auto,Ali Jennings III,,no,yes,no,Prospect,Football
+03-AW,SP Authentic 2003-04 Rookie Authentics Auto,Anna Leigh Waters,,yes,yes,no,,Pickleball
+03-BG,SP Authentic 2003-04 Rookie Authentics Auto,Brandon Garrison,,no,yes,no,Prospect,Basketball
+03-BJ,SP Authentic 2003-04 Rookie Authentics Auto,Jordan Burroughs,,no,yes,no,,Wrestling
+03-BR,SP Authentic 2003-04 Rookie Authentics Auto,Maya Brady,,no,yes,no,Prospect,Softball
+03-CM,SP Authentic 2003-04 Rookie Authentics Auto,Caroline Marks,,yes,yes,no,,Surfing
+03-DC,SP Authentic 2003-04 Rookie Authentics Auto,Derek Curiel,,no,yes,no,Prospect,Baseball
+03-DI,SP Authentic 2003-04 Rookie Authentics Auto,Logan Diggs,,no,yes,no,Prospect,Football
+03-DP,SP Authentic 2003-04 Rookie Authentics Auto,Dink Pate,,no,yes,no,Prospect,Basketball
+03-EK,SP Authentic 2003-04 Rookie Authentics Auto,Erriyon Knighton,,yes,yes,no,,Track and Field
+03-EV,SP Authentic 2003-04 Rookie Authentics Auto,Evan Stewart,,no,yes,no,Prospect,Football
+03-FT,SP Authentic 2003-04 Rookie Authentics Auto,Troy Franklin,,yes,yes,no,,Football
+03-IH,SP Authentic 2003-04 Rookie Authentics Auto,Isiah Harwell,,no,yes,no,Prospect,Basketball
+03-IJ,SP Authentic 2003-04 Rookie Authentics Auto,Ian Jackson,,no,yes,no,Prospect,Basketball
+03-JB,SP Authentic 2003-04 Rookie Authentics Auto,John Bol,,no,yes,no,Prospect,Basketball
+03-JD,SP Authentic 2003-04 Rookie Authentics Auto,Jurrion Dickey,,no,yes,no,Prospect,Football
+03-JE,SP Authentic 2003-04 Rookie Authentics Auto,Justin Edwards,,yes,yes,no,,Basketball
+03-KM,SP Authentic 2003-04 Rookie Authentics Auto,Kyllian Michee,,no,yes,no,Prospect,Basketball
+03-MC,SP Authentic 2003-04 Rookie Authentics Auto,Mookie Cook,,no,yes,no,Prospect,Basketball
+03-MD,SP Authentic 2003-04 Rookie Authentics Auto,Daniela Moroz,,yes,yes,no,,Kiteboarding
+03-MK,SP Authentic 2003-04 Rookie Authentics Auto,Konnor McClain,,no,yes,no,Prospect,Gymnastics
+03-MS,SP Authentic 2003-04 Rookie Authentics Auto,Matt Shaw,,no,yes,no,Prospect,Baseball
+03-MW,SP Authentic 2003-04 Rookie Authentics Auto,Miles Chamley-Watson,,yes,yes,no,,Fencing
+03-RZ,SP Authentic 2003-04 Rookie Authentics Auto,Rose Zhang,United States,yes,yes,no,,Golf
+03-SH,SP Authentic 2003-04 Rookie Authentics Auto,Jackson Shelstad,,no,yes,no,Prospect,Basketball
+03-SH2,SP Authentic 2003-04 Rookie Authentics Auto,Sam Hurley,,yes,yes,no,,Track and Field
+03-TR,SP Authentic 2003-04 Rookie Authentics Auto,Trinity Rodman,Washington Spirit,yes,yes,no,,Soccer
+03-VH,SP Authentic 2003-04 Rookie Authentics Auto,Vance Honeycutt,,no,yes,no,Prospect,Baseball
+YG-1,Upper Deck Young Guns,Dillon Gabriel,,no,no,no,Prospect,Football
+YG-2,Upper Deck Young Guns,Aden Holloway,,no,no,no,Prospect,Basketball
+YG-3,Upper Deck Young Guns,Vance Honeycutt,,no,no,no,Prospect,Baseball
+YG-4,Upper Deck Young Guns,Adrien Dumont de Chassart,,yes,no,no,,Golf
+YG-5,Upper Deck Young Guns,Troy Franklin,,yes,no,no,,Football
+YG-6,Upper Deck Young Guns,Alyssa Thompson,Angel City FC,yes,no,no,,Soccer
+YG-7,Upper Deck Young Guns,Trinity Rodman,Washington Spirit,yes,no,no,,Soccer
+YG-8,Upper Deck Young Guns,Anna Leigh Waters,,yes,no,no,,Pickleball
+YG-9,Upper Deck Young Guns,Tommy White,,no,no,no,Prospect,Baseball
+YG-10,Upper Deck Young Guns,Bo Nickal,Middleweight,yes,no,no,,MMA
+YG-11,Upper Deck Young Guns,Tommy Troy,,no,no,no,Prospect,Baseball
+YG-12,Upper Deck Young Guns,Bobby Finke,,yes,no,no,,Swimming
+YG-13,Upper Deck Young Guns,Fidel Barajas,,no,no,no,Prospect,Soccer
+YG-14,Upper Deck Young Guns,Brandon Garrison,,no,no,no,Prospect,Basketball
+YG-15,Upper Deck Young Guns,Sebastian Rivera,,yes,no,no,,Wrestling
+YG-16,Upper Deck Young Guns,Brayden Taylor,,no,no,no,Prospect,Baseball
+YG-17,Upper Deck Young Guns,Sam Hurley,,yes,no,no,,Track and Field
+YG-18,Upper Deck Young Guns,Casey Phair,,yes,no,no,,Soccer
+YG-19,Upper Deck Young Guns,Rose Zhang,United States,yes,no,no,,Golf
+YG-20,Upper Deck Young Guns,Daniela Moroz,,yes,no,no,,Kiteboarding
+YG-21,Upper Deck Young Guns,Nick Kurtz,,no,no,no,Prospect,Baseball
+YG-22,Upper Deck Young Guns,Derek Curiel,,no,no,no,Prospect,Baseball
+YG-23,Upper Deck Young Guns,Mookie Cook,,no,no,no,Prospect,Basketball
+YG-24,Upper Deck Young Guns,Deyna Castellanos,,yes,no,no,,Soccer
+YG-25,Upper Deck Young Guns,Miguel Bleis,,no,no,no,Prospect,Baseball
+YG-26,Upper Deck Young Guns,Frank Gore Jr.,,yes,no,no,,Football
+YG-27,Upper Deck Young Guns,Maya Brady,,no,no,no,Prospect,Softball
+YG-28,Upper Deck Young Guns,Lydia Warren,,yes,no,no,,MMA
+YG-29,Upper Deck Young Guns,Matt Shaw,,no,no,no,Prospect,Baseball
+YG-30,Upper Deck Young Guns,Dorian Singer,,no,no,no,Prospect,Football
+YG-31,Upper Deck Young Guns,Malik Nabers,New York Giants,yes,no,no,,Football
+YG-32,Upper Deck Young Guns,Erriyon Knighton,,yes,no,no,,Track and Field
+YG-33,Upper Deck Young Guns,Malachi Nelson,,no,no,no,Prospect,Football
+YG-34,Upper Deck Young Guns,Ethan Holliday,,no,no,no,Prospect,Baseball
+YG-35,Upper Deck Young Guns,Leodalis De Vries,,no,no,no,Prospect,Baseball
+YG-36,Upper Deck Young Guns,Ethan Petry,,no,no,no,Prospect,Baseball
+YG-37,Upper Deck Young Guns,Kyllian Michee,,no,no,no,Prospect,Basketball
+YG-38,Upper Deck Young Guns,Michael Obafemi,,yes,no,no,,Soccer
+YG-39,Upper Deck Young Guns,Korbin Albert,,yes,no,no,,Soccer
+YG-40,Upper Deck Young Guns,Gisele Thompson,Angel City FC,yes,no,no,,Soccer
+YG-41,Upper Deck Young Guns,Konnor McClain,,no,no,no,Prospect,Gymnastics
+YG-42,Upper Deck Young Guns,Gordon Sargent,,no,no,no,Prospect,Golf
+YG-43,Upper Deck Young Guns,Jurrion Dickey,,no,no,no,Prospect,Football
+YG-44,Upper Deck Young Guns,Ian Jackson,,no,no,no,Prospect,Basketball
+YG-45,Upper Deck Young Guns,Justin Edwards,,yes,no,no,,Basketball
+YG-46,Upper Deck Young Guns,Isiah Harwell,,no,no,no,Prospect,Basketball
+YG-47,Upper Deck Young Guns,Evan Stewart,,no,no,no,Prospect,Football
+YG-48,Upper Deck Young Guns,Jackson Shelstad,,no,no,no,Prospect,Basketball
+YG-49,Upper Deck Young Guns,Caroline Marks,,yes,no,no,,Surfing
+YG-50,Upper Deck Young Guns,Jaden Rashada,,no,no,no,Prospect,Football
+04T-AL,2020 Update - Exquisite Collection 2004-05 Enshrinements Auto Tribute,Alexis Lafreniere,New York Rangers,yes,yes,no,,Hockey
+GA-BS,2021 Update - Goudey Autographs,Ben Simmons,Brooklyn Nets,no,yes,no,,Basketball
+A-BY,2023 Update - Autographs,Bryce Young,Carolina Panthers,yes,yes,no,,Football
+A-DN,2023 Update - Autographs,Darwin Nunez,Liverpool FC,no,yes,no,,Soccer
+A-E,2023 Update - Autographs,El-P,,no,yes,no,,Multi-Sport
+A-HJ,2023 Update - Autographs,Haley Jones,,yes,yes,no,,Basketball
+A-IA,2023 Update - Autographs,Izzy Abanikanda,New York Jets,yes,yes,no,,Football
+A-KI,2023 Update - Autographs,Killer Mike,,no,yes,no,,Multi-Sport
+A-LO,2023 Update - Autographs,Lena Oberdorf,,no,yes,no,,Soccer
+A-MO,2023 Update - Autographs,Anson Mount,,no,yes,no,,Multi-Sport
+A-NI,2023 Update - Autographs,Nicholaus Iamaleava,,no,yes,no,Prospect,Football
+A-TD,2023 Update - Autographs,Tom DeLonge,,no,yes,no,,Multi-Sport
+HA-AR,2023 Update - Horizontal Autographs,Anthony Richardson,Indianapolis Colts,yes,yes,no,,Football
+HA-DL,2023 Update - Horizontal Autographs,Dereck Lively,Dallas Mavericks,yes,yes,no,,Basketball
+HA-DN,2023 Update - Horizontal Autographs,Darwin Nunez,Liverpool FC,no,yes,no,,Soccer
+GA-AR,2023 Update - Goudey Autographs,Anthony Richardson,Indianapolis Colts,yes,yes,no,,Football
+GA-DN,2023 Update - Goudey Autographs,Darwin Nunez,Liverpool FC,no,yes,no,,Soccer
+GA-E,2023 Update - Goudey Autographs,El-P,,no,yes,no,,Multi-Sport
+GA-IT,2023 Update - Goudey Autographs,Ilia Topuria,Featherweight,yes,yes,no,,MMA
+GA-JW,2023 Update - Goudey Autographs,Juju Watkins,,no,yes,no,Prospect,Basketball
+GA-KM,2023 Update - Goudey Autographs,Killer Mike,,no,yes,no,,Multi-Sport
+GA-LO,2023 Update - Goudey Autographs,Lena Oberdorf,,no,yes,no,,Soccer
+GA-NI,2023 Update - Goudey Autographs,Nicholaus Iamaleava,,no,yes,no,Prospect,Football
+GA-TD,2023 Update - Goudey Autographs,Tom DeLonge,,no,yes,no,,Multi-Sport
+SA-AR,2023 Update - Splash of Color Autographs,Anthony Richardson,Indianapolis Colts,yes,yes,no,,Football
+SA-BY,2023 Update - Splash of Color Autographs,Bryce Young,Carolina Panthers,yes,yes,no,,Football
+RA-DN,2023 Update - Exquisite Collection Rookie Auto,Darwin Nunez,Liverpool FC,no,yes,no,,Soccer
+92RS-KS,1992-93 Fleer Rookie Sensations Auto,Kedon Slovis,,yes,yes,no,,Football
+96SA-BS,1996-97 Skybox Autographics,Ben Simmons,Brooklyn Nets,no,yes,no,,Basketball
+96SA-DL,1996-97 Skybox Autographics,Dereck Lively,Dallas Mavericks,yes,yes,no,,Basketball
+96SA-NS,1996-97 Skybox Autographics,Nick Smith Jr.,Sacramento Kings,yes,yes,no,,Basketball
+96ZF-BS,1996-97 Skybox Z-Force Auto,Ben Simmons,Brooklyn Nets,no,yes,no,,Basketball
+96ZF-KS,1996-97 Skybox Z-Force Auto,Kedon Slovis,,yes,yes,no,,Football
+96ZF-NS,1996-97 Skybox Z-Force Auto,Nick Smith Jr.,Sacramento Kings,yes,yes,no,,Basketball
+96ZF-PW,1996-97 Skybox Z-Force Auto,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball
+97SA-BS,1997-98 Skybox Autographics,Ben Simmons,Brooklyn Nets,no,yes,no,,Basketball
+97SA-NS,1997-98 Skybox Autographics,Nick Smith Jr.,Sacramento Kings,yes,yes,no,,Basketball
+98SA-BS,1998-99 Skybox Autographics,Ben Simmons,Brooklyn Nets,no,yes,no,,Basketball
+98SA-DL,1998-99 Skybox Autographics,Dereck Lively,Dallas Mavericks,yes,yes,no,,Basketball
+98SA-KS,1998-99 Skybox Autographics,Kedon Slovis,,yes,yes,no,,Football
+98SA-NS,1998-99 Skybox Autographics,Nick Smith Jr.,Sacramento Kings,yes,yes,no,,Basketball
+98SA-PW,1998-99 Skybox Autographics,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball
+99SA-BS,1999-00 Skybox Autographics,Ben Simmons,Brooklyn Nets,no,yes,no,,Basketball
+99SA-DL,1999-00 Skybox Autographics,Dereck Lively,Dallas Mavericks,yes,yes,no,,Basketball
+99SA-KS,1999-00 Skybox Autographics,Kedon Slovis,,yes,yes,no,,Football
+99SA-NS,1999-00 Skybox Autographics,Nick Smith Jr.,Sacramento Kings,yes,yes,no,,Basketball
+99SA-PW,1999-00 Skybox Autographics,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball
+99SP-BS,1999-00 SP Signature Edition,Ben Simmons,Brooklyn Nets,no,yes,no,,Basketball
+99SP-KS,1999-00 SP Signature Edition,Kedon Slovis,,yes,yes,no,,Football
+99SP-NS,1999-00 SP Signature Edition,Nick Smith Jr.,Sacramento Kings,yes,yes,no,,Basketball
+00SA-BS,2000-01 Skybox Autographics,Ben Simmons,Brooklyn Nets,no,yes,no,,Basketball
+00SA-DL,2000-01 Skybox Autographics,Dereck Lively,Dallas Mavericks,yes,yes,no,,Basketball
+00SA-KS,2000-01 Skybox Autographics,Kedon Slovis,,yes,yes,no,,Football
+00SA-NS,2000-01 Skybox Autographics,Nick Smith Jr.,Sacramento Kings,yes,yes,no,,Basketball
+00SA-PW,2000-01 Skybox Autographics,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball
+02SP-BS,2002-03 SP Signature Edition,Ben Simmons,Brooklyn Nets,no,yes,no,,Basketball
+02SP-DL,2002-03 SP Signature Edition,Dereck Lively,Dallas Mavericks,yes,yes,no,,Basketball
+02SP-KS,2002-03 SP Signature Edition,Kedon Slovis,,yes,yes,no,,Football
+02SP-NS,2002-03 SP Signature Edition,Nick Smith Jr.,Sacramento Kings,yes,yes,no,,Basketball
+02SP-PW,2002-03 SP Signature Edition,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball
+13RS-BS,2012-13 Fleer Retro 1990 Rookie Sensations Auto,Ben Simmons,Brooklyn Nets,no,yes,no,,Basketball
+13RS-DL,2012-13 Fleer Retro 1990 Rookie Sensations Auto,Dereck Lively,Dallas Mavericks,yes,yes,no,,Basketball
+13RS-NS,2012-13 Fleer Retro 1990 Rookie Sensations Auto,Nick Smith Jr.,Sacramento Kings,yes,yes,no,,Basketball
+13RS-PW,2012-13 Fleer Retro 1990 Rookie Sensations Auto,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball
+09T-PW,2022 Update - Exquisite Collection 2009-10 Rookie Auto,Peyton Watson,Denver Nuggets,yes,yes,no,,Basketball

@@ -1,0 +1,101 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Tiger Woods,United States,no,no,no,,Golf
+2,Base,Jimmy O. Yang,,no,no,no,,Multi-Sport
+3,Base,Greg LeMond,,no,no,no,,Cycling
+4,Base,Chris Evert,United States,no,no,no,,Tennis
+5,Base,De' Aaron Fox,San Antonio Spurs,no,no,no,,Basketball
+6,Base,Maggie Steffens,,yes,no,no,,Water Polo
+7,Base,Brie Larson,,no,no,no,,Multi-Sport
+8,Base,Andre Agassi,United States,no,no,no,,Tennis
+9,Base,Rintaro Sasaki,,no,no,no,,Baseball
+10,Base,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
+11,Base,Steffi Graf,Germany,no,no,no,,Tennis
+12,Base,Zhilei Zhang,Heavyweight,no,no,no,,Boxing
+13,Base,Luther Burden III,Chicago Bears,no,no,no,,Football
+14,Base,Asa Newell,Atlanta Hawks,no,no,no,,Basketball
+15,Base,Joao Neves,Paris Saint-Germain,yes,no,no,,Soccer
+16,Base,Shaun White,,no,no,no,,Snowboarding
+17,Base,Alejandro Valverde,,no,no,no,,Cycling
+18,Base,Shameik Moore,,no,no,no,,Multi-Sport
+19,Base,Lamine Yamal,FC Barcelona,yes,no,no,,Soccer
+20,Base,Stan Musial,St. Louis Cardinals,no,no,no,,Baseball
+21,Base,Bianca Bustamante,Elite Motorsport,yes,no,no,,Racing
+22,Base,Cameron Brink,Los Angeles Sparks,yes,no,no,,Basketball
+23,Base,Stacy Peralta,,no,no,no,,Skateboarding
+24,Base,Flavor Flav,,no,no,no,,Multi-Sport
+25,Base,Reggie Bush,,no,no,no,,Football
+26,Base,Kerri Walsh Jennings,,no,no,no,,Volleyball
+27,Base,Aitana Bonmati,FC Barcelona,yes,no,no,,Soccer
+28,Base,Hinano Kusaki,,no,no,no,,Skateboarding
+29,Base,Eva Gaetino,Paris Saint-Germain,yes,no,no,,Soccer
+30,Base,Christo Lamprecht,South Africa,no,no,no,,Golf
+31,Base,Tatsuro Taira,Flyweight,yes,no,no,,MMA
+32,Base,Isaiah Bond,,no,no,no,,Football
+33,Base,Warren Zaire-Emery,Paris Saint-Germain,yes,no,no,,Soccer
+34,Base,David Ortiz,Boston Red Sox,no,no,no,,Baseball
+35,Base,Madison Booker,,no,no,no,,Basketball
+36,Base,Kika Nazareth,FC Barcelona,yes,no,no,,Soccer
+37,Base,Gretchen Walsh,,yes,no,no,,Swimming
+38,Base,Alex Walsh,,yes,no,no,,Swimming
+39,Base,Joscelyn Roberson,,no,no,no,,Gymnastics
+40,Base,Richard Blais,,no,no,no,,Multi-Sport
+41,Base,Jack Alexy,,yes,no,no,,Swimming
+42,Base,Yovanny Rodriguez,,no,no,no,,Baseball
+43,Base,Kevin Concepcion,,no,no,no,,Football
+44,Base,Quincy Wilson,,no,no,no,,Track and Field
+45,Base,Paul Walter Hauser,,no,no,no,,Multi-Sport
+46,Base,McKenna Whitham,NJ/NY Gotham FC,yes,no,no,,Soccer
+47,Base,Robelis Despaigne,Heavyweight,yes,no,no,,MMA
+48,Base,Gordon Sargent,United States,no,no,no,,Golf
+49,Base,Rose Zhang,United States,no,no,no,,Golf
+50,Base,Hayley Ashburn,,yes,no,no,,Slacklining
+51,Base,Madisen Skinner,,yes,no,no,,Volleyball
+52,Base,Danny Glover,,no,no,no,,Multi-Sport
+53,Base,Mike Malott,Welterweight,yes,no,no,,MMA
+54,Base,Emily Cole,,no,no,no,,Track and Field
+55,Base,Zoe Atkin,,yes,no,no,,Skiing
+56,Base,Jakob Nedoh,,yes,no,no,,MMA
+57,Base,Lexi Missimo,Dallas Trinity FC,yes,no,no,,Soccer
+58,Base,Ron Capps,Ron Capps Motorsports,no,no,no,,Racing
+59,Base,Austin Keen,,yes,no,no,,Skimboarding
+60,Base,Kamilla Cardoso,Chicago Sky,yes,no,no,,Basketball
+61,Base,Jordyn Bahl,,no,no,no,,Softball
+62,Base,Nate Frazier,,no,no,no,,Football
+63,Base,Hannah Hidalgo,,no,no,no,,Basketball
+64,Base,Antario Brown,,no,no,no,,Football
+65,Base,Margo Hayes,,yes,no,no,,Rock Climbing
+66,Base,Hailey Hernandez,,yes,no,no,,Diving
+67,Base,Alex Ferreira,,yes,no,no,,Skiing
+68,Base,Sam Coffey,Portland Thorns FC,yes,no,no,,Soccer
+69,Base,Alisha Lehmann,Juventus,yes,no,no,,Soccer
+70,Base,Cedric Doumbe,Welterweight,yes,no,no,,MMA
+71,Base,Dakota Ditcheva,Women's Flyweight,yes,no,no,,MMA
+72,Base,Misty May-Treanor,,no,no,no,,Volleyball
+73,Base,Rori Harmon,,no,no,no,,Basketball
+74,Base,Amber Balcaen,Nitro Motorsports,yes,no,no,,Racing
+75,Base,Pierce LePage,,yes,no,no,,Decathlon
+76,Base,Riley Tejcek,,yes,no,no,,Bobsleigh
+77,Base,Grace Stephens,,no,no,no,,Track and Field
+78,Base,Khaman Maluach,Phoenix Suns,no,no,no,,Basketball
+79,Base,Asjia O'Neal,,yes,no,no,,Volleyball
+80,Base,Karan Soni,,no,no,no,,Multi-Sport
+81,Base,Joao Neves,Paris Saint-Germain,yes,no,no,,Soccer
+82,Base,Alex Ferreira,,yes,no,no,,Skiing
+83,Base,Hinano Kusaki,,no,no,no,,Skateboarding
+84,Base,Joscelyn Roberson,,no,no,no,,Gymnastics
+85,Base,Pierce LePage,,yes,no,no,,Decathlon
+86,Base Horizontal,Dakota Ditcheva,Women's Flyweight,yes,no,no,,MMA
+87,Base Horizontal,Hannah Hidalgo,,no,no,no,,Basketball
+88,Base Horizontal,Nate Frazier,,no,no,no,,Football
+89,Base Horizontal,Kevin Concepcion,,no,no,no,,Football
+90,Base Horizontal,Kika Nazareth,FC Barcelona,yes,no,no,,Soccer
+91,Base Horizontal,Warren Zaire-Emery,Paris Saint-Germain,yes,no,no,,Soccer
+92,Base Horizontal,Isaiah Bond,,no,no,no,,Football
+93,Base Horizontal,Tatsuro Taira,Flyweight,yes,no,no,,MMA
+94,Base Horizontal,Christo Lamprecht,South Africa,no,no,no,,Golf
+95,Base Horizontal,Aitana Bonmati,FC Barcelona,yes,no,no,,Soccer
+96,Base Horizontal,Cameron Brink,Los Angeles Sparks,yes,no,no,,Basketball
+97,Base Horizontal,Bianca Bustamante,Elite Motorsport,yes,no,no,,Racing
+98,Base Horizontal,Lamine Yamal,FC Barcelona,yes,no,no,,Soccer
+99,Base Horizontal,Luther Burden III,Chicago Bears,no,no,no,,Football
+100,Base Horizontal,Rintaro Sasaki,,no,no,no,,Baseball

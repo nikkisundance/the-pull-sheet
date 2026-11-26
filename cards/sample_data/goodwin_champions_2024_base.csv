@@ -1,0 +1,151 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base Set,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+2,Base Set,Tiger Woods,United States,no,no,no,,Golf
+3,Base Set,De' Aaron Fox,Sacramento Kings,no,no,no,,Basketball
+4,Base Set,C.J. Stroud,Houston Texans,no,no,no,,Football
+5,Base Set,Bryce Young,Carolina Panthers,no,no,no,,Football
+6,Base Set,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
+7,Base Set,Trinity Rodman,Washington Spirit,yes,no,no,,Soccer
+8,Base Set,D.J. Wagner,,no,no,no,Prospect,Basketball
+9,Base Set,Justin Edwards,,yes,no,no,,Basketball
+10,Base Set,Max Homa,United States,no,no,no,,Golf
+11,Base Set,Erriyon Knighton,,yes,no,no,,Track and Field
+12,Base Set,Alyssa Thompson,Angel City FC,yes,no,no,,Soccer
+13,Base Set,Gisele Thompson,Angel City FC,yes,no,no,,Soccer
+14,Base Set,Rose Zhang,United States,yes,no,no,,Golf
+15,Base Set,Miles Chamley-Watson,,yes,no,no,,Fencing
+16,Base Set,Mateo Fernandez de Oliveira,,yes,no,no,,Golf
+17,Base Set,Tommy White,,no,no,no,Prospect,Baseball
+18,Base Set,Audric Estime,,yes,no,no,,Football
+19,Base Set,Malachi Nelson,,no,no,no,Prospect,Football
+20,Base Set,Nicholaus Iamaleava,,no,no,no,Prospect,Football
+21,Base Set,Jaden Rashada,,no,no,no,Prospect,Football
+22,Base Set,Aden Holloway,,no,no,no,Prospect,Basketball
+23,Base Set,Ian Jackson,,no,no,no,Prospect,Basketball
+24,Base Set,Leodalis De Vries,,no,no,no,Prospect,Baseball
+25,Base Set,Troy Franklin,,yes,no,no,,Football
+26,Base Set,Gordon Sargent,,no,no,no,Prospect,Golf
+27,Base Set,Maya Brady,,no,no,no,Prospect,Softball
+28,Base Set,Evan Stewart,,no,no,no,Prospect,Football
+29,Base Set,Ethan Holliday,,no,no,no,Prospect,Baseball
+30,Base Set,Andrew Putnam,United States,no,no,no,,Golf
+31,Base Set,Malik Nabers,New York Giants,yes,no,no,,Football
+32,Base Set,Carter Graham,,no,no,no,Prospect,Baseball
+33,Base Set,Isiah Harwell,,no,no,no,Prospect,Basketball
+34,Base Set,Anna Leigh Waters,,yes,no,no,,Pickleball
+35,Base Set,Bobby Finke,,yes,no,no,,Swimming
+36,Base Set,Jordan Burroughs,,no,no,no,,Wrestling
+37,Base Set,Casey Phair,,yes,no,no,,Soccer
+38,Base Set,Tommy Troy,,no,no,no,Prospect,Baseball
+39,Base Set,Nick Kurtz,,no,no,no,Prospect,Baseball
+40,Base Set,Caroline Marks,,yes,no,no,,Surfing
+41,Base Set,Dillon Gabriel,,no,no,no,Prospect,Football
+42,Base Set,Dorian Singer,,no,no,no,Prospect,Football
+43,Base Set,Ethan Petry,,no,no,no,Prospect,Baseball
+44,Base Set,Matt Shaw,,no,no,no,Prospect,Baseball
+45,Base Set,Konnor McClain,,no,no,no,Prospect,Gymnastics
+46,Base Set,Korbin Albert,,yes,no,no,,Soccer
+47,Base Set,Bo Nickal,Middleweight,yes,no,no,,MMA
+48,Base Set,Brayden Taylor,,no,no,no,Prospect,Baseball
+49,Base Set,U-God,,no,no,no,,Multi-Sport
+50,Base Set,Brandon Garrison,,no,no,no,Prospect,Basketball
+51,Base Set,Adrien Dumont de Chassart,,yes,no,no,,Golf
+52,Base Set,Miguel Bleis,,no,no,no,Prospect,Baseball
+53,Base Set,Deyna Castellanos,,yes,no,no,,Soccer
+54,Base Set,Derek Curiel,,no,no,no,Prospect,Baseball
+55,Base Set,Mookie Cook,,no,no,no,Prospect,Basketball
+56,Base Set,Vance Honeycutt,,no,no,no,Prospect,Baseball
+57,Base Set,Jackson Shelstad,,no,no,no,Prospect,Basketball
+58,Base Set,Daniela Moroz,,yes,no,no,,Kiteboarding
+59,Base Set,Sam Hurley,,yes,no,no,,Track and Field
+60,Base Set,Alex Mooney,,no,no,no,Prospect,Baseball
+61,Base Set,MacKenzie Porter,,no,no,no,,Multi-Sport
+62,Base Set,Logan Diggs,,no,no,no,Prospect,Football
+63,Base Set,Trevor Etienne,,no,no,no,Prospect,Football
+64,Base Set,Camilo Diaz,,no,no,no,Prospect,Baseball
+65,Base Set,Jamari Thrash,,yes,no,no,,Football
+66,Base Set,Kevin McGonigle,,no,no,no,Prospect,Baseball
+67,Base Set,Anthony Gutierrez,,no,no,no,Prospect,Baseball
+68,Base Set,Ali Jennings III,,no,no,no,Prospect,Football
+69,Base Set,Jurrion Dickey,,no,no,no,Prospect,Football
+70,Base Set,Keiner Delgado,,no,no,no,Prospect,Baseball
+71,Base Set,Manuel Beltre,,no,no,no,Prospect,Baseball
+72,Base Set,Lydia Warren,,yes,no,no,,MMA
+73,Base Set,Michael Obafemi,,yes,no,no,,Soccer
+74,Base Set,Sebastian Rivera,,yes,no,no,,Wrestling
+75,Base Set,Fidel Barajas,,no,no,no,Prospect,Soccer
+76,Base Set,Melina Rebimbas,,no,no,no,Prospect,Soccer
+77,Base Set,Jarin Stevenson,,no,no,no,Prospect,Basketball
+78,Base Set,Quincy Isaiah,,no,no,no,,Multi-Sport
+79,Base Set,Sean Patrick Small,,no,no,no,,Multi-Sport
+80,Base Set,John Bol,,no,no,no,Prospect,Basketball
+81,Base Set,Damien Martinez,,no,no,no,Prospect,Football
+82,Base Set,Kyllian Michee,,no,no,no,Prospect,Basketball
+83,Base Set,Jackson Olson,,no,no,no,,Multi-Sport
+84,Base Set,Arda Ocal,,no,no,no,,Multi-Sport
+85,Base Set,Chris Parnell,,no,no,no,,Multi-Sport
+86,Base Set,Francis Marshall,,no,no,no,,MMA
+87,Base Set,Austin Greaser,,yes,no,no,,Golf
+88,Base Set,Frank Gore Jr.,,yes,no,no,,Football
+89,Base Set,Norma Palafox,,no,no,no,,Soccer
+90,Base Set,Chloe Ricketts,,yes,no,no,,Soccer
+91,Base Set - Horizontal,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+92,Base Set - Horizontal,Tiger Woods,United States,no,no,no,,Golf
+93,Base Set - Horizontal,De' Aaron Fox,Sacramento Kings,no,no,no,,Basketball
+94,Base Set - Horizontal,C.J. Stroud,Houston Texans,no,no,no,,Football
+95,Base Set - Horizontal,Bryce Young,Carolina Panthers,no,no,no,,Football
+96,Base Set - Horizontal,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
+97,Base Set - Horizontal,Trinity Rodman,Washington Spirit,yes,no,no,,Soccer
+98,Base Set - Horizontal,D.J. Wagner,,no,no,no,Prospect,Basketball
+99,Base Set - Horizontal,Justin Edwards,,yes,no,no,,Basketball
+100,Base Set - Horizontal,Max Homa,United States,no,no,no,,Golf
+101,Splash of Color,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+102,Splash of Color,De' Aaron Fox,Sacramento Kings,no,no,no,,Basketball
+103,Splash of Color,Bryce Young,Carolina Panthers,no,no,no,,Football
+104,Splash of Color,Darius Garland,Cleveland Cavaliers,no,no,no,,Basketball
+105,Splash of Color,D.J. Wagner,,no,no,no,Prospect,Basketball
+106,Splash of Color,Vance Honeycutt,,no,no,no,Prospect,Baseball
+107,Splash of Color,Erriyon Knighton,,yes,no,no,,Track and Field
+108,Splash of Color,Gisele Thompson,Angel City FC,yes,no,no,,Soccer
+109,Splash of Color,Miles Chamley-Watson,,yes,no,no,,Fencing
+110,Splash of Color,Adrien Dumont de Chassart,,yes,no,no,,Golf
+111,Splash of Color,Daniela Moroz,,yes,no,no,,Kiteboarding
+112,Splash of Color,Nicholaus Iamaleava,,no,no,no,Prospect,Football
+113,Splash of Color,Jaden Rashada,,no,no,no,Prospect,Football
+114,Splash of Color,Ian Jackson,,no,no,no,Prospect,Basketball
+115,Splash of Color,Troy Franklin,,yes,no,no,,Football
+116,Splash of Color,Gordon Sargent,,no,no,no,Prospect,Golf
+117,Splash of Color,Evan Stewart,,no,no,no,Prospect,Football
+118,Splash of Color,Max Homa,United States,no,no,no,,Golf
+119,Splash of Color,Malik Nabers,New York Giants,yes,no,no,,Football
+120,Splash of Color,Isiah Harwell,,no,no,no,Prospect,Basketball
+121,Splash of Color,Bobby Finke,,yes,no,no,,Swimming
+122,Splash of Color,Jordan Burroughs,,no,no,no,,Wrestling
+123,Splash of Color,Tommy Troy,,no,no,no,Prospect,Baseball
+124,Splash of Color,Caroline Marks,,yes,no,no,,Surfing
+125,Splash of Color,Dillon Gabriel,,no,no,no,Prospect,Football
+126,Splash of Color,Ethan Petry,,no,no,no,Prospect,Baseball
+127,Splash of Color,Konnor McClain,,no,no,no,Prospect,Gymnastics
+128,Splash of Color,Korbin Albert,,yes,no,no,,Soccer
+129,Splash of Color,Brayden Taylor,,no,no,no,Prospect,Baseball
+130,Splash of Color,Sebastian Rivera,,yes,no,no,,Wrestling
+131,Splash of Color,Tiger Woods,United States,no,no,no,,Golf
+132,Splash of Color,C.J. Stroud,Houston Texans,no,no,no,,Football
+133,Splash of Color,Trinity Rodman,Washington Spirit,yes,no,no,,Soccer
+134,Splash of Color,Justin Edwards,,yes,no,no,,Basketball
+135,Splash of Color,Alyssa Thompson,Angel City FC,yes,no,no,,Soccer
+136,Splash of Color,Rose Zhang,United States,yes,no,no,,Golf
+137,Splash of Color,Tommy White,,no,no,no,Prospect,Baseball
+138,Splash of Color,Malachi Nelson,,no,no,no,Prospect,Football
+139,Splash of Color,Aden Holloway,,no,no,no,Prospect,Basketball
+140,Splash of Color,Leodalis De Vries,,no,no,no,Prospect,Baseball
+141,Splash of Color,Maya Brady,,no,no,no,Prospect,Softball
+142,Splash of Color,Ethan Holliday,,no,no,no,Prospect,Baseball
+143,Splash of Color,Audric Estime,,yes,no,no,,Football
+144,Splash of Color,Anna Leigh Waters,,yes,no,no,,Pickleball
+145,Splash of Color,Casey Phair,,yes,no,no,,Soccer
+146,Splash of Color,Nick Kurtz,,no,no,no,Prospect,Baseball
+147,Splash of Color,Dorian Singer,,no,no,no,Prospect,Football
+148,Splash of Color,Bo Nickal,Middleweight,yes,no,no,,MMA
+149,Splash of Color,U-God,,no,no,no,,Multi-Sport
+150,Splash of Color,Derek Curiel,,no,no,no,Prospect,Baseball

@@ -36,7 +36,11 @@ class SetListView(ListView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        context['sports'] = Sport.objects.annotate(set_count=Count('sets')).order_by('name')
+        context['sports'] = (
+            Sport.objects.annotate(set_count=Count('sets'))
+            .filter(set_count__gt=0)
+            .order_by('name')
+        )
         context['manufacturers'] = Manufacturer.objects.all()
         context['selected_sport'] = self.request.GET.get('sport', '')
         context['selected_manufacturer'] = self.request.GET.get('manufacturer', '')
