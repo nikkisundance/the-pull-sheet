@@ -1,0 +1,124 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+1,Base,Carlos Ortiz,Torque GC,no,no,no,
+2,Base,Patrick Reed,4Aces GC,no,no,no,
+3,Base,Marc Leishman,Ripper GC,no,no,no,
+4,Base,Phil Mickelson,HyFlyers GC,no,no,no,
+5,Base,Anirban Lahiri,Crushers GC,no,no,no,
+6,Base,Dean Burmester,Stinger GC,no,no,no,
+7,Base,Ian Poulter,Majesticks GC,no,no,no,
+8,Base,Caleb Surratt,Legion XIII,yes,no,no,
+9,Base,Martin Kaymer,Cleeks GC,no,no,no,
+10,Base,Kevin Na,Iron Heads GC,no,no,no,
+11,Base,Matthew Wolff,RangeGoats GC,no,no,no,
+12,Base,Talor Gooch,Smash GC,no,no,no,
+13,Base,Abraham Ancer,Fireballs GC,no,no,no,
+14,Base,Hudson Swafford,Wild Card,no,no,no,Non-aligned LIV Golf player (no team franchise)
+15,Base,Kalle Samooja,Cleeks GC,no,no,no,
+16,Base,Dustin Johnson,4Aces GC,no,no,no,
+17,Base,Graeme McDowell,Smash GC,no,no,no,
+18,Base,Brendan Steele,HyFlyers GC,no,no,no,
+19,Base,Thomas Pieters,RangeGoats GC,no,no,no,
+20,Base,Scott Vincent,Iron Heads GC,no,no,no,
+21,Base,Eugenio Chacarra,Fireballs GC,no,no,no,
+22,Base,Jon Rahm,Legion XIII,no,no,no,
+23,Base,Charles Howell III,Crushers GC,no,no,no,
+24,Base,Lucas Herbert,Ripper GC,no,no,no,
+25,Base,Lee Westwood,Majesticks GC,no,no,no,
+26,Base,Branden Grace,Stinger GC,no,no,no,
+27,Base,Sebastian Munoz,Torque GC,no,no,no,
+28,Base,Anthony Kim,Wild Card,no,no,no,Non-aligned LIV Golf player (no team franchise)
+29,Base,Brooks Koepka,Smash GC,no,no,no,
+30,Base,Peter Uihlein,RangeGoats GC,no,no,no,
+31,Base,Jinichiro Kozuma,Iron Heads GC,no,no,no,
+32,Base,Harold Varner III,4Aces GC,no,no,no,
+33,Base,Mito Pereira,Torque GC,no,no,no,
+34,Base,Tyrrell Hatton,Legion XIII,no,no,no,
+35,Base,Bryson DeChambeau,Crushers GC,no,no,no,
+36,Base,David Puig,Fireballs GC,no,no,no,
+37,Base,Andy Ogletree,HyFlyers GC,no,no,no,
+38,Base,Charl Schwartzel,Stinger GC,no,no,no,
+39,Base,Cameron Smith,Ripper GC,no,no,no,
+40,Base,Henrik Stenson,Majesticks GC,no,no,no,
+41,Base,Adrian Meronk,Cleeks GC,no,no,no,
+42,Base,Jon Rahm,Legion XIII,no,no,no,
+43,Base,Sam Horsfield,Majesticks GC,no,no,no,
+44,Base,Paul Casey,Crushers GC,no,no,no,
+45,Base,Danny Lee,Iron Heads GC,no,no,no,
+46,Base,Bubba Watson,RangeGoats GC,no,no,no,
+47,Base,Louis Oosthuizen,Stinger GC,no,no,no,
+48,Base,Pat Perez,4Aces GC,no,no,no,
+49,Base,Cameron Tringale,HyFlyers GC,no,no,no,
+50,Base,Matt Jones,Ripper GC,no,no,no,
+51,Base,Jason Kokrak,Smash GC,no,no,no,
+52,Base,Kieran Vincent,Legion XIII,no,no,no,
+53,Base,Richard Bland,Cleeks GC,no,no,no,
+54,Base,Sergio Garcia,Fireballs GC,no,no,no,
+55,Base,Joaquin Niemann,Torque GC,no,no,no,
+56,Team Cards,Patrick Reed; Harold Varner III; Pat Perez; Dustin Johnson,4Aces GC,no,no,no,
+57,Team Cards,Martin Kaymer; Adrian Meronk; Richard Bland; Kalle Samooja,Cleeks GC,no,no,no,
+58,Team Cards,Charles Howell III; Anirban Lahiri; Paul Casey; Bryson DeChambeau,Crushers GC,no,no,no,
+59,Team Cards,David Puig; Sergio Garcia; Eugenio Chacarra; Abraham Ancer,Fireballs GC,no,no,no,
+60,Team Cards,Phil Mickelson; Brendan Steele; Cameron Tringale; Andy Ogletree,HyFlyers GC,no,no,no,
+61,Team Cards,Jinichiro Kozuma; Kevin Na; Danny Lee; Scott Vincent,Iron Heads GC,no,no,no,
+62,Team Cards,Kieran Vincent; Caleb Surratt; Tyrrell Hatton; Jon Rahm,Legion XIII,no,no,no,
+63,Team Cards,Lee Westwood; Henrik Stenson; Sam Horsfield; Ian Poulter,Majesticks GC,no,no,no,
+64,Team Cards,Thomas Pieters; Matthew Wolff; Peter Uihlein; Bubba Watson,RangeGoats GC,no,no,no,
+65,Team Cards,Lucas Herbert; Marc Leishman; Cameron Smith; Matt Jones,Ripper GC,no,no,no,
+66,Team Cards,Jason Kokrak; Brooks Koepka; Talor Gooch; Graeme McDowell,Smash GC,no,no,no,
+67,Team Cards,Dean Burmester; Branden Grace; Louis Oosthuizen; Charl Schwartzel,Stinger GC,no,no,no,
+68,Team Cards,Sebastian Munoz; Joaquin Niemann; Mito Pereira; Carlos Ortiz,Torque GC,no,no,no,
+69,Captains,Bubba Watson,RangeGoats GC,no,no,no,Team captain card
+70,Captains,Dustin Johnson,4Aces GC,no,no,no,Team captain card
+71,Captains,Joaquin Niemann,Torque GC,no,no,no,Team captain card
+72,Captains,Brooks Koepka,Smash GC,no,no,no,Team captain card
+73,Captains,Ian Poulter,Majesticks GC,no,no,no,Team captain card
+74,Captains,Kevin Na,Iron Heads GC,no,no,no,Team captain card
+75,Captains,Jon Rahm,Legion XIII,no,no,no,Team captain card
+76,Captains,Martin Kaymer,Cleeks GC,no,no,no,Team captain card
+77,Captains,Louis Oosthuizen,Stinger GC,no,no,no,Team captain card
+78,Captains,Henrik Stenson,Majesticks GC,no,no,no,Team captain card
+79,Captains,Cameron Smith,Ripper GC,no,no,no,Team captain card
+80,Captains,Bryson DeChambeau,Crushers GC,no,no,no,Team captain card
+81,Captains,Phil Mickelson,HyFlyers GC,no,no,no,Team captain card
+82,Captains,Sergio Garcia,Fireballs GC,no,no,no,Team captain card
+83,Captains,Lee Westwood,Majesticks GC,no,no,no,Team captain card
+84,2024 Statistical Leaders,,Crushers GC,no,no,no,Team statistical leader card; no individual player pictured
+85,2024 Statistical Leaders,Henrik Stenson,Majesticks GC,no,no,no,Statistical leader card
+86,2024 Statistical Leaders,,Fireballs GC,no,no,no,Team statistical leader card; no individual player pictured
+87,2024 Statistical Leaders,Joaquin Niemann,Torque GC,no,no,no,Statistical leader card
+88,2024 Statistical Leaders,,RangeGoats GC,no,no,no,Team statistical leader card; no individual player pictured
+89,2024 Statistical Leaders,Joaquin Niemann,Torque GC,no,no,no,Statistical leader card
+90,2024 Statistical Leaders,,Stinger GC,no,no,no,Team statistical leader card; no individual player pictured
+91,2024 Statistical Leaders,Sergio Garcia,Fireballs GC,no,no,no,Statistical leader card
+92,2024 Statistical Leaders,,Ripper GC,no,no,no,Team statistical leader card; no individual player pictured
+93,2024 Statistical Leaders,Cameron Smith,Ripper GC,no,no,no,Statistical leader card
+94,2024 Statistical Leaders,,Torque GC,no,no,no,Team statistical leader card; no individual player pictured
+95,2024 Statistical Leaders,Jon Rahm,Legion XIII,no,no,no,Statistical leader card
+96,2024 Statistical Leaders,,RangeGoats GC,no,no,no,Team statistical leader card; no individual player pictured
+97,2024 Statistical Leaders,Bryson DeChambeau,Crushers GC,no,no,no,Statistical leader card
+98,2024 Statistical Leaders,,Crushers GC,no,no,no,Team statistical leader card; no individual player pictured
+99,2024 Statistical Leaders,Jon Rahm,Legion XIII,no,no,no,Statistical leader card
+100,LIV Logo Card,,,no,no,no,League logo card; no player or team
+2,Base Variation Silver,Patrick Reed,4Aces GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+3,Base Variation Silver,Marc Leishman,Ripper GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+4,Base Variation Silver,Phil Mickelson,HyFlyers GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+7,Base Variation Silver,Ian Poulter,Majesticks GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+9,Base Variation Silver,Martin Kaymer,Cleeks GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+10,Base Variation Silver,Kevin Na,Iron Heads GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+12,Base Variation Silver,Talor Gooch,Smash GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+13,Base Variation Silver,Abraham Ancer,Fireballs GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+16,Base Variation Silver,Dustin Johnson,4Aces GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+17,Base Variation Silver,Graeme McDowell,Smash GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+22,Base Variation Silver,Jon Rahm,Legion XIII,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+25,Base Variation Silver,Lee Westwood,Majesticks GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+28,Base Variation Silver,Anthony Kim,Wild Card,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+29,Base Variation Silver,Brooks Koepka,Smash GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+34,Base Variation Silver,Tyrrell Hatton,Legion XIII,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+35,Base Variation Silver,Bryson DeChambeau,Crushers GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+39,Base Variation Silver,Cameron Smith,Ripper GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+40,Base Variation Silver,Henrik Stenson,Majesticks GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+46,Base Variation Silver,Bubba Watson,RangeGoats GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+47,Base Variation Silver,Louis Oosthuizen,Stinger GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+53,Base Variation Silver,Richard Bland,Cleeks GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+54,Base Variation Silver,Sergio Garcia,Fireballs GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
+55,Base Variation Silver,Joaquin Niemann,Torque GC,no,no,no,Short-print photo variation; issued only in the Silver Prizm parallel
