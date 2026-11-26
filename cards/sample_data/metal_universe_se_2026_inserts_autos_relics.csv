@@ -1,0 +1,426 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+AN-1,Antineutron,Arden Cho,,no,no,no,,Multi-Sport
+AN-2,Antineutron,Azzi Fudd,Dallas Wings,yes,no,no,,Basketball
+AN-3,Antineutron,LJ Henriquez,,yes,no,no,,Snowboarding
+AN-4,Antineutron,Dakota Ditcheva,Women's Flyweight,no,no,no,,MMA
+AN-5,Antineutron,Georgia Amoore,Washington Mystics,yes,no,no,,Basketball
+AN-6,Antineutron,Quincy Wilson,,no,no,no,Prospect,Track and Field
+AN-7,Antineutron,May Hong,,no,no,no,,Multi-Sport
+AN-8,Antineutron,Margo Hayes,,no,no,no,,Rock Climbing
+AN-9,Antineutron,Bella Hines,TCU Horned Frogs,no,no,no,Prospect,Basketball
+AN-10,Antineutron,Bianca Bustamante,Palou Motorsport,no,no,no,,Racing
+AN-11,Antineutron,Yaxel Lendeborg,Golden State Warriors,yes,no,no,,Basketball
+AN-12,Antineutron,Rintaro Sasaki,Miami Marlins,no,no,no,Prospect,Baseball
+AN-13,Antineutron,Madison Booker,Texas Longhorns,no,no,no,Prospect,Basketball
+AN-14,Antineutron,Sam Coffey,Manchester City,no,no,no,,Soccer
+AN-15,Antineutron,Sarah Strong,UConn Huskies,no,no,no,Prospect,Basketball
+AN-16,Antineutron,Taz Skylar,,no,no,no,,Multi-Sport
+AN-17,Antineutron,Cameron Brink,Los Angeles Sparks,no,no,no,,Basketball
+AN-18,Antineutron,Jackson Cantwell,Miami Hurricanes,no,no,no,Prospect,Football
+AN-19,Antineutron,McKenna Whitham,Gotham FC,no,no,no,,Soccer
+AN-20,Antineutron,Milana Vayntrub,,no,no,no,,Multi-Sport
+AN-21,Antineutron,Harper Murray,,no,no,no,Prospect,Volleyball
+AN-22,Antineutron,Darian Mensah,Miami Hurricanes,no,no,no,Prospect,Football
+AN-23,Antineutron,Ben Whittaker,Light Heavyweight,no,no,no,Prospect,Boxing
+AN-24,Antineutron,Ji-young Yoo,,no,no,no,,Multi-Sport
+AN-25,Antineutron,Lamine Yamal,FC Barcelona,no,no,no,,Soccer
+EX-1,E-X,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+EX-2,E-X,Tiger Woods,United States,no,no,no,,Golf
+EX-3,E-X,William Shatner,,no,no,no,,Multi-Sport
+EX-4,E-X,Michael Phelps,,no,no,no,,Swimming
+EX-5,E-X,Bill Nye,,no,no,no,,Multi-Sport
+EX-6,E-X,Greg LeMond,,no,no,no,,Cycling
+EX-7,E-X,David Blaine,,no,no,no,,Multi-Sport
+EX-8,E-X,Alex Morgan,San Diego Wave FC,no,no,no,,Soccer
+EX-9,E-X,Steffi Graf,Germany,no,no,no,,Tennis
+EX-10,E-X,Andre Agassi,United States,no,no,no,,Tennis
+EX-11,E-X,Alicia Silverstone,,no,no,no,,Multi-Sport
+EX-12,E-X,Pete Sampras,United States,no,no,no,,Tennis
+EX-13,E-X,Deontay Wilder,Heavyweight,no,no,no,,Boxing
+EX-14,E-X,Andy Roddick,United States,no,no,no,,Tennis
+EX-15,E-X,Chris Evert,United States,no,no,no,,Tennis
+EX-16,E-X,George Lopez,,no,no,no,,Multi-Sport
+EX-17,E-X,Chris Parnell,,no,no,no,,Multi-Sport
+EX-18,E-X,Richard Blais,,no,no,no,,Multi-Sport
+EX-19,E-X,Badlands Chugs,,no,no,no,,Competitive Eating
+EX-20,E-X,Stan Sakai,,no,no,no,,Multi-Sport
+EX-21,E-X,Nolan Bushnell,,no,no,no,,Multi-Sport
+EX-22,E-X,Milana Vayntrub,,no,no,no,,Multi-Sport
+EX-23,E-X,Freddie Prinze Jr.,,no,no,no,,Multi-Sport
+EX-24,E-X,Zhilei Zhang,Heavyweight,no,no,no,,Boxing
+EX-25,E-X,Nicole Eggert,,no,no,no,,Multi-Sport
+EX-26,E-X,Sam Coffey,Manchester City,no,no,no,,Soccer
+EX-27,E-X,Jackson Cantwell,Miami Hurricanes,no,no,no,Prospect,Football
+EX-28,E-X,Rintaro Sasaki,Miami Marlins,no,no,no,Prospect,Baseball
+EX-29,E-X,Quincy Wilson,,no,no,no,Prospect,Track and Field
+EX-30,E-X,Bella Hines,TCU Horned Frogs,no,no,no,Prospect,Basketball
+EX-31,E-X,Darian Mensah,Miami Hurricanes,no,no,no,Prospect,Football
+EX-32,E-X,Kennedy Smith,USC Trojans,no,no,no,Prospect,Basketball
+EX-33,E-X,Georgia Amoore,Washington Mystics,yes,no,no,,Basketball
+EX-34,E-X,LJ Henriquez,,yes,no,no,,Snowboarding
+EX-35,E-X,Cameron Brink,Los Angeles Sparks,no,no,no,,Basketball
+EX-36,E-X,Madison Booker,Texas Longhorns,no,no,no,Prospect,Basketball
+EX-37,E-X,Taz Skylar,,no,no,no,,Multi-Sport
+EX-38,E-X,Ben Whittaker,Light Heavyweight,no,no,no,Prospect,Boxing
+EX-39,E-X,McKenna Whitham,Gotham FC,no,no,no,,Soccer
+EX-40,E-X,Harper Murray,,no,no,no,Prospect,Volleyball
+EX-41,E-X,Ji-young Yoo,,no,no,no,,Multi-Sport
+EX-42,E-X,May Hong,,no,no,no,,Multi-Sport
+EX-43,E-X,Arden Cho,,no,no,no,,Multi-Sport
+EX-44,E-X,Yaxel Lendeborg,Golden State Warriors,yes,no,no,,Basketball
+EX-45,E-X,Bianca Bustamante,Palou Motorsport,no,no,no,,Racing
+EX-46,E-X,Sarah Strong,UConn Huskies,no,no,no,Prospect,Basketball
+EX-47,E-X,Azzi Fudd,Dallas Wings,yes,no,no,,Basketball
+EX-48,E-X,Dakota Ditcheva,Women's Flyweight,no,no,no,,MMA
+EX-49,E-X,Nelly Korda,United States,yes,no,no,,Golf
+EX-50,E-X,Lamine Yamal,FC Barcelona,no,no,no,,Soccer
+GP-AA,Galactic Penmanship,Asu Almabayev,Flyweight,no,yes,no,Prospect,MMA
+GP-AY,Galactic Penmanship,Ayden Ames,,no,yes,no,Prospect,Volleyball
+GP-BC,Galactic Penmanship,Badlands Chugs,,no,yes,no,,Competitive Eating
+GP-BH,Galactic Penmanship,Bella Hines,TCU Horned Frogs,no,yes,no,Prospect,Basketball
+GP-CA,Galactic Penmanship,Chris Anderson,,no,yes,no,,Cheese Rolling
+GP-DB,Galactic Penmanship,Danny Barlow,Middleweight,no,yes,no,,MMA
+GP-DD,Galactic Penmanship,Dakota Ditcheva,Women's Flyweight,no,yes,no,,MMA
+GP-DM,Galactic Penmanship,Darian Mensah,Miami Hurricanes,no,yes,no,Prospect,Football
+GP-DN,Galactic Penmanship,Dustin Nickerson,,no,yes,no,,Multi-Sport
+GP-EC,Galactic Penmanship,Emily Calandrelli,,no,yes,no,,Multi-Sport
+GP-GA,Galactic Penmanship,Georgia Amoore,Washington Mystics,yes,yes,no,,Basketball
+GP-JC,Galactic Penmanship,Jackson Cantwell,Miami Hurricanes,no,yes,no,Prospect,Football
+GP-JE,Galactic Penmanship,Jessica Campbell,New Jersey Devils,no,yes,no,,Hockey
+GP-JT,Galactic Penmanship,Jackie Taylor,,no,yes,no,Prospect,Volleyball
+GP-JZ,Galactic Penmanship,Jeff Zausch,,no,yes,no,,Multi-Sport
+GP-KS,Galactic Penmanship,Kennedy Smith,USC Trojans,no,yes,no,Prospect,Basketball
+GP-KV,Galactic Penmanship,Kevin Von Erich,,no,yes,no,,Wrestling
+GP-LH,Galactic Penmanship,LJ Henriquez,,yes,yes,no,,Snowboarding
+GP-MB,Galactic Penmanship,Madison Booker,Texas Longhorns,no,yes,no,Prospect,Basketball
+GP-MR,Galactic Penmanship,Mauricio Ruffy,Lightweight,no,yes,no,,MMA
+GP-MS,Galactic Penmanship,Matt Stonie,,no,yes,no,,Competitive Eating
+GP-NB,Galactic Penmanship,Nolan Bushnell,,no,yes,no,,Multi-Sport
+GP-NE,Galactic Penmanship,Nicole Eggert,,no,yes,no,,Multi-Sport
+GP-PB,Galactic Penmanship,Patrick Bertoletti,,no,yes,no,,Competitive Eating
+GP-RH,Galactic Penmanship,Richard Hatch,,no,yes,no,,Multi-Sport
+GP-SS,Galactic Penmanship,Stan Sakai,,no,yes,no,,Multi-Sport
+GP-TS,Galactic Penmanship,Tom Schaar,,no,yes,no,,Skateboarding
+GP-ZM,Galactic Penmanship,Zoe Matthews,Orlando Pride,yes,yes,no,,Soccer
+GP-KWMM,Galactic Penmanship Duals,Kerri Walsh Jennings; Misty May-Treanor,,no,yes,no,,Volleyball
+GP-MSBC,Galactic Penmanship Duals,Matt Stonie; Badlands Chugs,,no,yes,no,,Competitive Eating
+GP-PSAA,Galactic Penmanship Duals,Pete Sampras; Andre Agassi,United States,no,yes,no,,Tennis
+GP-TRLY,Galactic Penmanship Duals,Trinity Rodman; Lamine Yamal,,no,yes,no,,Soccer
+GP-ZZDW,Galactic Penmanship Duals,Deontay Wilder; Zhilei Zhang,Heavyweight,no,yes,no,,Boxing
+GU-1,Gold Universe,Michael Phelps,,no,no,no,,Swimming
+GU-2,Gold Universe,Chris Parnell,,no,no,no,,Multi-Sport
+GU-3,Gold Universe,Alex Morgan,San Diego Wave FC,no,no,no,,Soccer
+GU-4,Gold Universe,Freddie Prinze Jr.,,no,no,no,,Multi-Sport
+GU-5,Gold Universe,Flavor Flav,,no,no,no,,Multi-Sport
+GU-6,Gold Universe,William Shatner,,no,no,no,,Multi-Sport
+GU-7,Gold Universe,Bill Nye,,no,no,no,,Multi-Sport
+GU-8,Gold Universe,May Hong,,no,no,no,,Multi-Sport
+GU-9,Gold Universe,Milana Vayntrub,,no,no,no,,Multi-Sport
+GU-10,Gold Universe,McKenna Whitham,Gotham FC,no,no,no,,Soccer
+GU-11,Gold Universe,Alicia Silverstone,,no,no,no,,Multi-Sport
+GU-12,Gold Universe,Sarah Strong,UConn Huskies,no,no,no,Prospect,Basketball
+GU-13,Gold Universe,Richard Blais,,no,no,no,,Multi-Sport
+GU-14,Gold Universe,Deontay Wilder,Heavyweight,no,no,no,,Boxing
+GU-15,Gold Universe,Anya Taylor-Joy,,no,no,no,,Multi-Sport
+GU-16,Gold Universe,Taz Skylar,,no,no,no,,Multi-Sport
+GU-17,Gold Universe,Harper Murray,,no,no,no,Prospect,Volleyball
+GU-18,Gold Universe,Ji-young Yoo,,no,no,no,,Multi-Sport
+GU-19,Gold Universe,Bianca Bustamante,Palou Motorsport,no,no,no,,Racing
+GU-20,Gold Universe,Lamine Yamal,FC Barcelona,no,no,no,,Soccer
+GU-21,Gold Universe,George Lopez,,no,no,no,,Multi-Sport
+GU-22,Gold Universe,Dakota Ditcheva,Women's Flyweight,no,no,no,,MMA
+GU-23,Gold Universe,Greg LeMond,,no,no,no,,Cycling
+GU-24,Gold Universe,Azzi Fudd,Dallas Wings,yes,no,no,,Basketball
+GU-25,Gold Universe,Arden Cho,,no,no,no,,Multi-Sport
+AA of 20,Jambalaya,Andre Agassi,United States,no,no,no,,Tennis
+AC of 20,Jambalaya,Arden Cho,,no,no,no,,Multi-Sport
+AF of 20,Jambalaya,Azzi Fudd,Dallas Wings,yes,no,no,,Basketball
+AM of 20,Jambalaya,Alex Morgan,San Diego Wave FC,no,no,no,,Soccer
+AS of 20,Jambalaya,Alicia Silverstone,,no,no,no,,Multi-Sport
+BB of 20,Jambalaya,Bianca Bustamante,Palou Motorsport,no,no,no,,Racing
+BN of 20,Jambalaya,Bill Nye,,no,no,no,,Multi-Sport
+CB of 20,Jambalaya,Cameron Brink,Los Angeles Sparks,no,no,no,,Basketball
+DD of 20,Jambalaya,Dakota Ditcheva,Women's Flyweight,no,no,no,,MMA
+DW of 20,Jambalaya,Deontay Wilder,Heavyweight,no,no,no,,Boxing
+FF of 20,Jambalaya,Flavor Flav,,no,no,no,,Multi-Sport
+HM of 20,Jambalaya,Harper Murray,,no,no,no,Prospect,Volleyball
+LY of 20,Jambalaya,Lamine Yamal,FC Barcelona,no,no,no,,Soccer
+MP of 20,Jambalaya,Michael Phelps,,no,no,no,,Swimming
+MW of 20,Jambalaya,McKenna Whitham,Gotham FC,no,no,no,,Soccer
+PS of 20,Jambalaya,Pete Sampras,United States,no,no,no,,Tennis
+SG of 20,Jambalaya,Steffi Graf,Germany,no,no,no,,Tennis
+SS of 20,Jambalaya,Sarah Strong,UConn Huskies,no,no,no,Prospect,Basketball
+WS of 20,Jambalaya,William Shatner,,no,no,no,,Multi-Sport
+YL of 20,Jambalaya,Yaxel Lendeborg,Golden State Warriors,yes,no,no,,Basketball
+1 of 25,Magnetic Field,Michael Phelps,,no,no,no,,Swimming
+2 of 25,Magnetic Field,Lamine Yamal,FC Barcelona,no,no,no,,Soccer
+3 of 25,Magnetic Field,Cameron Brink,Los Angeles Sparks,no,no,no,,Basketball
+4 of 25,Magnetic Field,Azzi Fudd,Dallas Wings,yes,no,no,,Basketball
+5 of 25,Magnetic Field,Andre Agassi,United States,no,no,no,,Tennis
+6 of 25,Magnetic Field,Steffi Graf,Germany,no,no,no,,Tennis
+7 of 25,Magnetic Field,Sam Coffey,Manchester City,no,no,no,,Soccer
+8 of 25,Magnetic Field,Andy Roddick,United States,no,no,no,,Tennis
+9 of 25,Magnetic Field,Alex Morgan,San Diego Wave FC,no,no,no,,Soccer
+10 of 25,Magnetic Field,Deontay Wilder,Heavyweight,no,no,no,,Boxing
+11 of 25,Magnetic Field,Chris Evert,United States,no,no,no,,Tennis
+12 of 25,Magnetic Field,Bianca Bustamante,Palou Motorsport,no,no,no,,Racing
+13 of 25,Magnetic Field,Margo Hayes,,no,no,no,,Rock Climbing
+14 of 25,Magnetic Field,Dakota Ditcheva,Women's Flyweight,no,no,no,,MMA
+15 of 25,Magnetic Field,Reggie Bush,New Orleans Saints,no,no,no,,Football
+16 of 25,Magnetic Field,Madisen Skinner,,no,no,no,,Volleyball
+17 of 25,Magnetic Field,Yaxel Lendeborg,Golden State Warriors,yes,no,no,,Basketball
+18 of 25,Magnetic Field,Darian Mensah,Miami Hurricanes,no,no,no,Prospect,Football
+19 of 25,Magnetic Field,Zhilei Zhang,Heavyweight,no,no,no,,Boxing
+20 of 25,Magnetic Field,McKenna Whitham,Gotham FC,no,no,no,,Soccer
+21 of 25,Magnetic Field,Quincy Wilson,,no,no,no,Prospect,Track and Field
+22 of 25,Magnetic Field,Ben Whittaker,Light Heavyweight,no,no,no,Prospect,Boxing
+23 of 25,Magnetic Field,Harper Murray,,no,no,no,Prospect,Volleyball
+24 of 25,Magnetic Field,Sarah Strong,UConn Huskies,no,no,no,Prospect,Basketball
+25 of 25,Magnetic Field,Pete Sampras,United States,no,no,no,,Tennis
+M-1,Mesmerize,McKenna Whitham,Gotham FC,no,no,no,,Soccer
+M-2,Mesmerize,Lamine Yamal,FC Barcelona,no,no,no,,Soccer
+M-3,Mesmerize,Greg LeMond,,no,no,no,,Cycling
+M-4,Mesmerize,Richard Blais,,no,no,no,,Multi-Sport
+M-5,Mesmerize,Chris Parnell,,no,no,no,,Multi-Sport
+M-6,Mesmerize,Azzi Fudd,Dallas Wings,yes,no,no,,Basketball
+M-7,Mesmerize,George Lopez,,no,no,no,,Multi-Sport
+M-8,Mesmerize,May Hong,,no,no,no,,Multi-Sport
+M-9,Mesmerize,Bill Nye,,no,no,no,,Multi-Sport
+M-10,Mesmerize,Taz Skylar,,no,no,no,,Multi-Sport
+M-11,Mesmerize,Harper Murray,,no,no,no,Prospect,Volleyball
+M-12,Mesmerize,Deontay Wilder,Heavyweight,no,no,no,,Boxing
+M-13,Mesmerize,Bianca Bustamante,Palou Motorsport,no,no,no,,Racing
+M-14,Mesmerize,Dakota Ditcheva,Women's Flyweight,no,no,no,,MMA
+M-15,Mesmerize,Milana Vayntrub,,no,no,no,,Multi-Sport
+M-16,Mesmerize,Yaxel Lendeborg,Golden State Warriors,yes,no,no,,Basketball
+M-17,Mesmerize,Cameron Brink,Los Angeles Sparks,no,no,no,,Basketball
+M-18,Mesmerize,Freddie Prinze Jr.,,no,no,no,,Multi-Sport
+M-19,Mesmerize,Sarah Strong,UConn Huskies,no,no,no,Prospect,Basketball
+M-20,Mesmerize,Alicia Silverstone,,no,no,no,,Multi-Sport
+M-21,Mesmerize,Michael Phelps,,no,no,no,,Swimming
+M-22,Mesmerize,Flavor Flav,,no,no,no,,Multi-Sport
+M-23,Mesmerize,Arden Cho,,no,no,no,,Multi-Sport
+M-24,Mesmerize,Ji-young Yoo,,no,no,no,,Multi-Sport
+M-25,Mesmerize,MacKenzie Porter,,no,no,no,,Multi-Sport
+N-1,Neophytes,Taz Skylar,,no,no,no,,Multi-Sport
+N-2,Neophytes,Anya Taylor-Joy,,no,no,no,,Multi-Sport
+N-3,Neophytes,Harper Murray,,no,no,no,Prospect,Volleyball
+N-4,Neophytes,Madison Booker,Texas Longhorns,no,no,no,Prospect,Basketball
+N-5,Neophytes,Alicia Silverstone,,no,no,no,,Multi-Sport
+N-6,Neophytes,Darian Mensah,Miami Hurricanes,no,no,no,Prospect,Football
+N-7,Neophytes,LJ Henriquez,,yes,no,no,,Snowboarding
+N-8,Neophytes,Emily Calandrelli,,no,no,no,,Multi-Sport
+N-9,Neophytes,Georgia Amoore,Washington Mystics,yes,no,no,,Basketball
+N-10,Neophytes,May Hong,,no,no,no,,Multi-Sport
+N-11,Neophytes,Yaxel Lendeborg,Golden State Warriors,yes,no,no,,Basketball
+N-12,Neophytes,Cameron Brink,Los Angeles Sparks,no,no,no,,Basketball
+N-13,Neophytes,Bella Hines,TCU Horned Frogs,no,no,no,Prospect,Basketball
+N-14,Neophytes,Dakota Ditcheva,Women's Flyweight,no,no,no,,MMA
+N-15,Neophytes,Ji-young Yoo,,no,no,no,,Multi-Sport
+N-16,Neophytes,Bianca Bustamante,Palou Motorsport,no,no,no,,Racing
+N-17,Neophytes,Ben Whittaker,Light Heavyweight,no,no,no,Prospect,Boxing
+N-18,Neophytes,Jackson Cantwell,Miami Hurricanes,no,no,no,Prospect,Football
+N-19,Neophytes,Kennedy Smith,USC Trojans,no,no,no,Prospect,Basketball
+N-20,Neophytes,Arden Cho,,no,no,no,,Multi-Sport
+N-21,Neophytes,Azzi Fudd,Dallas Wings,yes,no,no,,Basketball
+N-22,Neophytes,Lamine Yamal,FC Barcelona,no,no,no,,Soccer
+N-23,Neophytes,Sarah Strong,UConn Huskies,no,no,no,Prospect,Basketball
+N-24,Neophytes,Milana Vayntrub,,no,no,no,,Multi-Sport
+N-25,Neophytes,Freddie Prinze Jr.,,no,no,no,,Multi-Sport
+N-AT,Neophytes Auto,Anya Taylor-Joy,,no,yes,no,,Multi-Sport
+PP-1,Platinum Portraits,Tiger Woods,United States,no,no,no,,Golf
+PP-2,Platinum Portraits,William Shatner,,no,no,no,,Multi-Sport
+PP-3,Platinum Portraits,Lamine Yamal,FC Barcelona,no,no,no,,Soccer
+PP-4,Platinum Portraits,Deontay Wilder,Heavyweight,no,no,no,,Boxing
+PP-5,Platinum Portraits,Taz Skylar,,no,no,no,,Multi-Sport
+PP-6,Platinum Portraits,Harper Murray,,no,no,no,Prospect,Volleyball
+PP-7,Platinum Portraits,Sarah Strong,UConn Huskies,no,no,no,Prospect,Basketball
+PP-8,Platinum Portraits,Bianca Bustamante,Palou Motorsport,no,no,no,,Racing
+PP-9,Platinum Portraits,Alex Morgan,San Diego Wave FC,no,no,no,,Soccer
+PP-10,Platinum Portraits,Bill Nye,,no,no,no,,Multi-Sport
+PP-11,Platinum Portraits,Alicia Silverstone,,no,no,no,,Multi-Sport
+PP-12,Platinum Portraits,Dakota Ditcheva,Women's Flyweight,no,no,no,,MMA
+PP-13,Platinum Portraits,Azzi Fudd,Dallas Wings,yes,no,no,,Basketball
+PP-14,Platinum Portraits,Flavor Flav,,no,no,no,,Multi-Sport
+PP-15,Platinum Portraits,Michael Phelps,,no,no,no,,Swimming
+PP-16,Platinum Portraits,Arden Cho,,no,no,no,,Multi-Sport
+PP-17,Platinum Portraits,Cameron Brink,Los Angeles Sparks,no,no,no,,Basketball
+PP-18,Platinum Portraits,Andre Agassi,United States,no,no,no,,Tennis
+PP-19,Platinum Portraits,McKenna Whitham,Gotham FC,no,no,no,,Soccer
+PP-20,Platinum Portraits,George Lopez,,no,no,no,,Multi-Sport
+PP-21,Platinum Portraits,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+Q-1,Quasars,Tiger Woods,United States,no,no,no,,Golf
+Q-2,Quasars,Sam Coffey,Manchester City,no,no,no,,Soccer
+Q-3,Quasars,Reggie Bush,New Orleans Saints,no,no,no,,Football
+Q-4,Quasars,Deontay Wilder,Heavyweight,no,no,no,,Boxing
+Q-5,Quasars,Michael Phelps,,no,no,no,,Swimming
+Q-6,Quasars,Darius Garland,Los Angeles Clippers,no,no,no,,Basketball
+Q-7,Quasars,Alex Morgan,San Diego Wave FC,no,no,no,,Soccer
+Q-8,Quasars,Kerri Walsh Jennings,,no,no,no,,Volleyball
+Q-9,Quasars,Cameron Brink,Los Angeles Sparks,no,no,no,,Basketball
+Q-10,Quasars,Lamine Yamal,FC Barcelona,no,no,no,,Soccer
+Q-11,Quasars,Azzi Fudd,Dallas Wings,yes,no,no,,Basketball
+Q-12,Quasars,Pete Sampras,United States,no,no,no,,Tennis
+Q-13,Quasars,Yaxel Lendeborg,Golden State Warriors,yes,no,no,,Basketball
+Q-14,Quasars,McKenna Whitham,Gotham FC,no,no,no,,Soccer
+Q-15,Quasars,De' Aaron Fox,San Antonio Spurs,no,no,no,,Basketball
+Q-16,Quasars,Dakota Ditcheva,Women's Flyweight,no,no,no,,MMA
+Q-17,Quasars,Sarah Strong,UConn Huskies,no,no,no,Prospect,Basketball
+Q-18,Quasars,Steffi Graf,Germany,no,no,no,,Tennis
+Q-19,Quasars,Chris Evert,United States,no,no,no,,Tennis
+Q-20,Quasars,Andre Agassi,United States,no,no,no,,Tennis
+Q-21,Quasars,Madison Booker,Texas Longhorns,no,no,no,Prospect,Basketball
+Q-22,Quasars,Andy Roddick,United States,no,no,no,,Tennis
+Q-23,Quasars,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+Q-24,Quasars,Harper Murray,,no,no,no,Prospect,Volleyball
+Q-25,Quasars,Bianca Bustamante,Palou Motorsport,no,no,no,,Racing
+QS-1,Quick Strike,Matt Stonie,,no,no,no,,Competitive Eating
+QS-2,Quick Strike,Sarah Strong,UConn Huskies,no,no,no,Prospect,Basketball
+QS-3,Quick Strike,Azzi Fudd,Dallas Wings,yes,no,no,,Basketball
+QS-4,Quick Strike,Asu Almabayev,Flyweight,no,no,no,Prospect,MMA
+QS-5,Quick Strike,De' Aaron Fox,San Antonio Spurs,no,no,no,,Basketball
+QS-6,Quick Strike,Badlands Chugs,,no,no,no,,Competitive Eating
+QS-7,Quick Strike,Georgia Amoore,Washington Mystics,yes,no,no,,Basketball
+QS-8,Quick Strike,McKenna Whitham,Gotham FC,no,no,no,,Soccer
+QS-9,Quick Strike,Yaxel Lendeborg,Golden State Warriors,yes,no,no,,Basketball
+QS-10,Quick Strike,Chris Anderson,,no,no,no,,Cheese Rolling
+QS-11,Quick Strike,Darius Garland,Los Angeles Clippers,no,no,no,,Basketball
+QS-12,Quick Strike,Darian Mensah,Miami Hurricanes,no,no,no,Prospect,Football
+QS-13,Quick Strike,Cameron Brink,Los Angeles Sparks,no,no,no,,Basketball
+QS-14,Quick Strike,Kennedy Smith,USC Trojans,no,no,no,Prospect,Basketball
+QS-15,Quick Strike,Quincy Wilson,,no,no,no,Prospect,Track and Field
+QS-16,Quick Strike,Bella Hines,TCU Horned Frogs,no,no,no,Prospect,Basketball
+QS-17,Quick Strike,Ben Whittaker,Light Heavyweight,no,no,no,Prospect,Boxing
+QS-18,Quick Strike,Mauricio Ruffy,Lightweight,no,no,no,,MMA
+QS-19,Quick Strike,Madisen Skinner,,no,no,no,,Volleyball
+QS-20,Quick Strike,Harper Murray,,no,no,no,Prospect,Volleyball
+QS-21,Quick Strike,Reggie Bush,New Orleans Saints,no,no,no,,Football
+QS-22,Quick Strike,Sam Coffey,Manchester City,no,no,no,,Soccer
+QS-23,Quick Strike,Patrick Bertoletti,,no,no,no,,Competitive Eating
+QS-24,Quick Strike,Zoe Atkin,,no,no,no,,Skiing
+QS-25,Quick Strike,Deontay Wilder,Heavyweight,no,no,no,,Boxing
+S-1,Skybox Premium,Michael Jordan,Chicago Bulls,no,no,no,,Basketball
+S-2,Skybox Premium,Bianca Bustamante,Palou Motorsport,no,no,no,,Racing
+S-3,Skybox Premium,Cameron Brink,Los Angeles Sparks,no,no,no,,Basketball
+S-4,Skybox Premium,Azzi Fudd,Dallas Wings,yes,no,no,,Basketball
+S-5,Skybox Premium,Bill Nye,,no,no,no,,Multi-Sport
+S-6,Skybox Premium,Alex Morgan,San Diego Wave FC,no,no,no,,Soccer
+S-7,Skybox Premium,David Blaine,,no,no,no,,Multi-Sport
+S-8,Skybox Premium,Dakota Ditcheva,Women's Flyweight,no,no,no,,MMA
+S-9,Skybox Premium,Greg LeMond,,no,no,no,,Cycling
+S-10,Skybox Premium,William Shatner,,no,no,no,,Multi-Sport
+S-11,Skybox Premium,Pete Sampras,United States,no,no,no,,Tennis
+S-12,Skybox Premium,Deontay Wilder,Heavyweight,no,no,no,,Boxing
+S-13,Skybox Premium,Harper Murray,,no,no,no,Prospect,Volleyball
+S-14,Skybox Premium,Freddie Prinze Jr.,,no,no,no,,Multi-Sport
+S-15,Skybox Premium,Lamine Yamal,FC Barcelona,no,no,no,,Soccer
+S-16,Skybox Premium,Sarah Strong,UConn Huskies,no,no,no,Prospect,Basketball
+S-17,Skybox Premium,Alicia Silverstone,,no,no,no,,Multi-Sport
+S-18,Skybox Premium,Ben Whittaker,Light Heavyweight,no,no,no,Prospect,Boxing
+S-19,Skybox Premium,George Lopez,,no,no,no,,Multi-Sport
+S-20,Skybox Premium,Michael Phelps,,no,no,no,,Swimming
+S-21,Skybox Premium,Milana Vayntrub,,no,no,no,,Multi-Sport
+S-22,Skybox Premium,Taz Skylar,,no,no,no,,Multi-Sport
+S-23,Skybox Premium,Andy Roddick,United States,no,no,no,,Tennis
+S-24,Skybox Premium,Tiger Woods,United States,no,no,no,,Golf
+S-25,Skybox Premium,Anya Taylor-Joy,,no,no,no,,Multi-Sport
+SG-1,Spiral Galaxy,Darian Mensah,Miami Hurricanes,no,no,no,Prospect,Football
+SG-2,Spiral Galaxy,William Shatner,,no,no,no,,Multi-Sport
+SG-3,Spiral Galaxy,Sam Coffey,Manchester City,no,no,no,,Soccer
+SG-4,Spiral Galaxy,Cameron Brink,Los Angeles Sparks,no,no,no,,Basketball
+SG-5,Spiral Galaxy,Arden Cho,,no,no,no,,Multi-Sport
+SG-6,Spiral Galaxy,Andy Roddick,United States,no,no,no,,Tennis
+SG-7,Spiral Galaxy,Richard Blais,,no,no,no,,Multi-Sport
+SG-8,Spiral Galaxy,Dakota Ditcheva,Women's Flyweight,no,no,no,,MMA
+SG-9,Spiral Galaxy,Alicia Silverstone,,no,no,no,,Multi-Sport
+SG-10,Spiral Galaxy,Freddie Prinze Jr.,,no,no,no,,Multi-Sport
+SG-11,Spiral Galaxy,Alex Morgan,San Diego Wave FC,no,no,no,,Soccer
+SG-12,Spiral Galaxy,Steffi Graf,Germany,no,no,no,,Tennis
+SG-13,Spiral Galaxy,Greg LeMond,,no,no,no,,Cycling
+SG-14,Spiral Galaxy,Sarah Strong,UConn Huskies,no,no,no,Prospect,Basketball
+SG-15,Spiral Galaxy,Danny Glover,,no,no,no,,Multi-Sport
+SG-16,Spiral Galaxy,Bill Nye,,no,no,no,,Multi-Sport
+SG-17,Spiral Galaxy,Bianca Bustamante,Palou Motorsport,no,no,no,,Racing
+SG-18,Spiral Galaxy,Pete Sampras,United States,no,no,no,,Tennis
+SG-19,Spiral Galaxy,George Lopez,,no,no,no,,Multi-Sport
+SG-20,Spiral Galaxy,Ji-young Yoo,,no,no,no,,Multi-Sport
+SG-21,Spiral Galaxy,Azzi Fudd,Dallas Wings,yes,no,no,,Basketball
+SG-22,Spiral Galaxy,Flavor Flav,,no,no,no,,Multi-Sport
+SG-23,Spiral Galaxy,Michael Phelps,,no,no,no,,Swimming
+SG-24,Spiral Galaxy,Chris Parnell,,no,no,no,,Multi-Sport
+SG-25,Spiral Galaxy,Deontay Wilder,Heavyweight,no,no,no,,Boxing
+SG-26,Spiral Galaxy,May Hong,,no,no,no,,Multi-Sport
+SG-27,Spiral Galaxy,Harper Murray,,no,no,no,Prospect,Volleyball
+SG-28,Spiral Galaxy,Andre Agassi,United States,no,no,no,,Tennis
+SG-29,Spiral Galaxy,McKenna Whitham,Gotham FC,no,no,no,,Soccer
+SG-30,Spiral Galaxy,Lamine Yamal,FC Barcelona,no,no,no,,Soccer
+1 of 20,Star Scan,Danny Glover,,no,no,no,,Multi-Sport
+2 of 20,Star Scan,Bill Nye,,no,no,no,,Multi-Sport
+3 of 20,Star Scan,MacKenzie Porter,,no,no,no,,Multi-Sport
+4 of 20,Star Scan,Freddie Prinze Jr.,,no,no,no,,Multi-Sport
+5 of 20,Star Scan,Flavor Flav,,no,no,no,,Multi-Sport
+6 of 20,Star Scan,May Hong,,no,no,no,,Multi-Sport
+7 of 20,Star Scan,Taz Skylar,,no,no,no,,Multi-Sport
+8 of 20,Star Scan,George Lopez,,no,no,no,,Multi-Sport
+9 of 20,Star Scan,Nolan Bushnell,,no,no,no,,Multi-Sport
+10 of 20,Star Scan,Alicia Silverstone,,no,no,no,,Multi-Sport
+11 of 20,Star Scan,Richard Blais,,no,no,no,,Multi-Sport
+12 of 20,Star Scan,Emily Calandrelli,,no,no,no,,Multi-Sport
+13 of 20,Star Scan,Ji-young Yoo,,no,no,no,,Multi-Sport
+14 of 20,Star Scan,Badlands Chugs,,no,no,no,,Competitive Eating
+15 of 20,Star Scan,William Shatner,,no,no,no,,Multi-Sport
+16 of 20,Star Scan,Milana Vayntrub,,no,no,no,,Multi-Sport
+17 of 20,Star Scan,Nicole Eggert,,no,no,no,,Multi-Sport
+18 of 20,Star Scan,Dustin Nickerson,,no,no,no,,Multi-Sport
+19 of 20,Star Scan,Chris Parnell,,no,no,no,,Multi-Sport
+20 of 20,Star Scan,Arden Cho,,no,no,no,,Multi-Sport
+UL-1,Universal Language,McKenna Whitham,Gotham FC,no,no,no,,Soccer
+UL-2,Universal Language,Flavor Flav,,no,no,no,,Multi-Sport
+UL-3,Universal Language,Michael Phelps,,no,no,no,,Swimming
+UL-4,Universal Language,Yaxel Lendeborg,Golden State Warriors,yes,no,no,,Basketball
+UL-5,Universal Language,Lamine Yamal,FC Barcelona,no,no,no,,Soccer
+UL-6,Universal Language,LJ Henriquez,,yes,no,no,,Snowboarding
+UL-7,Universal Language,William Shatner,,no,no,no,,Multi-Sport
+UL-8,Universal Language,Ji-young Yoo,,no,no,no,,Multi-Sport
+UL-9,Universal Language,Milana Vayntrub,,no,no,no,,Multi-Sport
+UL-10,Universal Language,George Lopez,,no,no,no,,Multi-Sport
+UL-11,Universal Language,Quincy Wilson,,no,no,no,Prospect,Track and Field
+UL-12,Universal Language,May Hong,,no,no,no,,Multi-Sport
+UL-13,Universal Language,Pete Sampras,United States,no,no,no,,Tennis
+UL-14,Universal Language,Bianca Bustamante,Palou Motorsport,no,no,no,,Racing
+UL-15,Universal Language,Arden Cho,,no,no,no,,Multi-Sport
+UL-16,Universal Language,Richard Blais,,no,no,no,,Multi-Sport
+UL-17,Universal Language,Zhilei Zhang,Heavyweight,no,no,no,,Boxing
+UL-18,Universal Language,Alex Morgan,San Diego Wave FC,no,no,no,,Soccer
+UL-19,Universal Language,Freddie Prinze Jr.,,no,no,no,,Multi-Sport
+UL-20,Universal Language,Bill Nye,,no,no,no,,Multi-Sport
+UL-21,Universal Language,Taz Skylar,,no,no,no,,Multi-Sport
+UL-22,Universal Language,Chris Parnell,,no,no,no,,Multi-Sport
+UL-23,Universal Language,Dakota Ditcheva,Women's Flyweight,no,no,no,,MMA
+UL-24,Universal Language,Alicia Silverstone,,no,no,no,,Multi-Sport
+UL-25,Universal Language,Greg LeMond,,no,no,no,,Cycling
+Z-1,Z-Force,Ben Whittaker,Light Heavyweight,no,no,no,Prospect,Boxing
+Z-2,Z-Force,George Lopez,,no,no,no,,Multi-Sport
+Z-3,Z-Force,Bianca Bustamante,Palou Motorsport,no,no,no,,Racing
+Z-4,Z-Force,Yaxel Lendeborg,Golden State Warriors,yes,no,no,,Basketball
+Z-5,Z-Force,Andre Agassi,United States,no,no,no,,Tennis
+Z-6,Z-Force,LJ Henriquez,,yes,no,no,,Snowboarding
+Z-7,Z-Force,Milana Vayntrub,,no,no,no,,Multi-Sport
+Z-8,Z-Force,Chris Evert,United States,no,no,no,,Tennis
+Z-9,Z-Force,Alex Morgan,San Diego Wave FC,no,no,no,,Soccer
+Z-10,Z-Force,Taz Skylar,,no,no,no,,Multi-Sport
+Z-11,Z-Force,Michael Phelps,,no,no,no,,Swimming
+Z-12,Z-Force,Pete Sampras,United States,no,no,no,,Tennis
+Z-13,Z-Force,Freddie Prinze Jr.,,no,no,no,,Multi-Sport
+Z-14,Z-Force,Darian Mensah,Miami Hurricanes,no,no,no,Prospect,Football
+Z-15,Z-Force,William Shatner,,no,no,no,,Multi-Sport
+Z-16,Z-Force,Deontay Wilder,Heavyweight,no,no,no,,Boxing
+Z-17,Z-Force,Alicia Silverstone,,no,no,no,,Multi-Sport
+Z-18,Z-Force,Azzi Fudd,Dallas Wings,yes,no,no,,Basketball
+Z-19,Z-Force,Lamine Yamal,FC Barcelona,no,no,no,,Soccer
+Z-20,Z-Force,Bill Nye,,no,no,no,,Multi-Sport
+Z-21,Z-Force,Harper Murray,,no,no,no,Prospect,Volleyball
+Z-22,Z-Force,Dakota Ditcheva,Women's Flyweight,no,no,no,,MMA
+Z-23,Z-Force,Sarah Strong,UConn Huskies,no,no,no,Prospect,Basketball
+Z-24,Z-Force,Flavor Flav,,no,no,no,,Multi-Sport
+Z-25,Z-Force,Arden Cho,,no,no,no,,Multi-Sport

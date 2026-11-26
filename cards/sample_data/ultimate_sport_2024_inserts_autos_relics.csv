@@ -1,0 +1,415 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+AM-AL1,Auto Memorabilia,Alisha Lehmann,Juventus,no,yes,yes,,Soccer
+AM-AI1,Auto Memorabilia,Allen Iverson,Philadelphia 76ers,no,yes,yes,,Basketball
+AM-BD1,Auto Memorabilia,Baron Davis,Golden State Warriors,no,yes,yes,,Basketball
+AM-BK1,Auto Memorabilia,Bernard King,New York Knicks,no,yes,yes,,Basketball
+AM-DW1,Auto Memorabilia,Dave Winfield,San Diego Padres,no,yes,yes,,Baseball
+AM-EG1,Auto Memorabilia,Eddie George,Tennessee Titans,no,yes,yes,,Football
+AM-ES1,Auto Memorabilia,Emmitt Smith,Dallas Cowboys,no,yes,yes,,Football
+AM-FM1,Auto Memorabilia,Fred McGriff,Atlanta Braves,no,yes,yes,,Baseball
+AM-JM1,Auto Memorabilia,Ja Morant,Memphis Grizzlies,no,yes,yes,,Basketball
+AM-JA1,Auto Memorabilia,Julián Álvarez,Atletico Madrid,no,yes,yes,,Soccer
+AM-LB1,Auto Memorabilia,Larry Bird,Boston Celtics,no,yes,yes,,Basketball
+AM-LM1,Auto Memorabilia,Lionel Messi,Inter Miami CF,no,yes,yes,,Soccer
+AM-PR1,Auto Memorabilia,Pete Rose,Cincinnati Reds,no,yes,yes,,Baseball
+AM-PM1,Auto Memorabilia,Peyton Manning,Indianapolis Colts,no,yes,yes,,Football
+AM-RN1,Auto Memorabilia,Rafael Nadal,Spain,no,yes,yes,,Tennis
+AM-RG,Auto Memorabilia,Rob Gronkowski,New England Patriots,no,yes,yes,,Football
+AM-RY1,Auto Memorabilia,Robin Yount,Milwaukee Brewers,no,yes,yes,,Baseball
+AM-SC1,Auto Memorabilia,Stephen Curry,Golden State Warriors,no,yes,yes,,Basketball
+AM-SN1,Auto Memorabilia,Steve Nash,Phoenix Suns,no,yes,yes,,Basketball
+AM-TA1,Auto Memorabilia,Troy Aikman,Dallas Cowboys,no,yes,yes,,Football
+AM-VJ1,Auto Memorabilia,Vinícius Júnior,Real Madrid,no,yes,yes,,Soccer
+AM-VG1,Auto Memorabilia,Vladimir Guerrero,Montreal Expos,no,yes,yes,,Baseball
+C8-1,Crazy 8s,Kareem Abdul-Jabbar; Wilt Chamberlain; Patrick Ewing; Hakeem Olajuwon; David Robinson; Bill Walton; Ralph Sampson; Moses Malone,,no,yes,no,,Basketball
+C8-2,Crazy 8s,Johnny Bench; Thurman Munson; Carlton Fisk; Gary Carter; Ivan Rodriguez; Yogi Berra; Ted Simmons; Joe Mauer,,no,yes,no,,Baseball
+C8-3,Crazy 8s,Larry Bird; Julius Erving; Kareem Abdul-Jabbar; Pete Maravich; Giannis Antetokounmpo; Kevin Durant; Nikola Jokic; Stephen Curry,,no,yes,no,,Basketball
+C8-4,Crazy 8s,Tom Brady; Dan Marino; Joe Montana; Peyton Manning; Roger Staubach; John Elway; Steve Young; Jim Kelly,,no,yes,no,,Football
+C8-5,Crazy 8s,Kobe Bryant; LeBron James; Kevin Durant; Stephen Curry; Dwyane Wade; Giannis Antetokounmpo; Tracy McGrady; Kevin Garnett,,no,yes,no,,Basketball
+C8-6,Crazy 8s,Stephen Curry; Giannis Antetokounmpo; Nikola Jokic; Joel Embiid; Ja Morant; Donovan Mitchell; Paul George; Jayson Tatum,,no,yes,no,,Basketball
+C8-7,Crazy 8s,Dizzy Dean; Bob Gibson; Don Drysdale; Robin Roberts; Juan Marichal; Nolan Ryan; Tom Seaver; Satchel Paige,,no,yes,no,,Baseball
+C8-8,Crazy 8s,Grant Hill; Scottie Pippen; Paul Pierce; Vince Carter; Tracy McGrady; Reggie Miller; Jerry Stackhouse; Clyde Drexler,,no,yes,no,,Basketball
+C8-9,Crazy 8s,"Mickey Mantle; Roberto Clemente; Joe DiMaggio; Hank Aaron; Ty Cobb; Ernie Banks; ""Shoeless"" Joe Jackson; Ted Williams",,no,yes,no,,Baseball
+C8-10,Crazy 8s,Lionel Messi; Pelé; Diego Maradona; Cristiano Ronaldo; Ronaldo Nazário; Zinedine Zidane; Zlatan Ibrahimović; Kaka,,no,yes,no,,Soccer
+C8-11,Crazy 8s,Lionel Messi; Mike Trout; Patrick Mahomes; Rafael Nadal; Stephen Curry; Cristiano Ronaldo; Bryce Harper; Giannis Antetokounmpo,,no,yes,no,,Multi-Sport
+C8-12,Crazy 8s,Steve Nash; John Stockton; Tony Parker; Baron Davis; Kenny Anderson; Stephon Marbury; Mike Bibby; Chris Paul,,no,yes,no,,Basketball
+C8-13,Crazy 8s,Walter Payton; Emmitt Smith; O.J. Simpson; Gale Sayers; Tony Dorsett; Jerome Bettis; Thurman Thomas; Bo Jackson,,no,yes,no,,Football
+C8-14,Crazy 8s,Cal Ripken Jr.; Derek Jeter; Alex Rodriguez; Fred McGriff; Mark McGwire; Ken Griffey Jr.; Barry Bonds; Tony Gwynn,,no,yes,no,,Baseball
+C8-15,Crazy 8s,Karl-Anthony Towns; Devin Booker; Paul George; Deandre Ayton; Luka Doncic; Jayson Tatum; Kawhi Leonard; Nikola Jokic,,no,yes,no,,Basketball
+DI-1,Dual Inscriptions,Frank Thomas; David Ortiz,,no,yes,no,,Baseball
+DI-2,Dual Inscriptions,Hulk Hogan; Ric Flair,,no,yes,no,,Wrestling
+DI-3,Dual Inscriptions,Jeanie Buss; Magic Johnson,Los Angeles Lakers,no,yes,no,,Basketball
+DI-4,Dual Inscriptions,Jerry West; Magic Johnson,Los Angeles Lakers,no,yes,no,,Basketball
+DI-5,Dual Inscriptions,Johnny Bench; Carlton Fisk,,no,yes,no,,Baseball
+DI-6,Dual Inscriptions,Jose Canseco; Mark McGwire,,no,yes,no,,Baseball
+DI-7,Dual Inscriptions,Julius Erving; Dominique Wilkins,,no,yes,no,,Basketball
+DI-8,Dual Inscriptions,Magic Johnson; James Worthy,Los Angeles Lakers,no,yes,no,,Basketball
+DI-9,Dual Inscriptions,Magic Johnson; Michael Cooper,Los Angeles Lakers,no,yes,no,,Basketball
+DI-10,Dual Inscriptions,Nolan Ryan; Randy Johnson,,no,yes,no,,Baseball
+DI-11,Dual Inscriptions,Paul Molitor; Robin Yount,Milwaukee Brewers,no,yes,no,,Baseball
+DI-12,Dual Inscriptions,Pete Rose; Paul Molitor,,no,yes,no,,Baseball
+DI-13,Dual Inscriptions,Pete Rose; Reggie Jackson,,no,yes,no,,Baseball
+DI-14,Dual Inscriptions,Shavkat Rakhmonov; Merab Dvalishvili,,no,yes,no,,MMA
+FF-1,Fabled Four,Hank Aaron; Mickey Mantle; Willie Mays; Ted Williams,,no,yes,no,,Baseball
+FF-2,Fabled Four,Kobe Bryant; LeBron James; Larry Bird; Kareem Abdul-Jabbar,,no,yes,no,,Basketball
+FF-3,Fabled Four,Wilt Chamberlain; Shaquille O'Neal; Moses Malone; Patrick Ewing,,no,yes,no,,Basketball
+FF-4,Fabled Four,Roberto Clemente; Mickey Mantle; Willie Mays; Ted Williams,,no,yes,no,,Baseball
+FF-5,Fabled Four,Tim Duncan; Charles Barkley; Kevin Garnett; Karl Malone,,no,yes,no,,Basketball
+FF-6,Fabled Four,Roger Federer; Rafael Nadal; John McEnroe; Bjorn Borg,,no,yes,no,,Tennis
+FF-7,Fabled Four,Ken Griffey Jr.; Dan Marino; Shaquille O'Neal; Diego Maradona,,no,yes,no,,Multi-Sport
+FF-8,Fabled Four,Ken Griffey Jr.; Lionel Messi; Kobe Bryant; Tom Brady,,no,yes,no,,Multi-Sport
+FF-9,Fabled Four,"Mickey Mantle; Ty Cobb; ""Shoeless"" Joe Jackson; Joe DiMaggio",,no,yes,no,,Baseball
+FF-10,Fabled Four,Pelé; Lionel Messi; Cristiano Ronaldo; Diego Maradona,,no,yes,no,,Soccer
+FF-11,Fabled Four,Joe Montana; Steve Young; Jerry Rice; Deion Sanders,,no,yes,no,,Football
+FS-1,Four Sportsman,Stephen Curry; Robert Lewandowski; Rob Gronkowski; Rafael Nadal,,no,yes,no,,Multi-Sport
+FS-2,Four Sportsman,Oscar De La Hoya; Ichiro; Peyton Manning; Allen Iverson,,no,yes,no,,Multi-Sport
+FS-3,Four Sportsman,Max Holloway; MJF; Vinícius Júnior; Giannis Antetokounmpo,,no,yes,no,,Multi-Sport
+FS-4,Four Sportsman,Lionel Messi; Conor McGregor; Josh Allen; Carlos Alcaraz,,no,yes,no,,Multi-Sport
+FS-5,Four Sportsman,Joe Montana; Mario Lemieux; Magic Johnson; Hulk Hogan,,no,yes,no,,Multi-Sport
+FS-6,Four Sportsman,Albert Pujols; Emmitt Smith; Shaquille O'Neal; Floyd Mayweather Jr.,,no,yes,no,,Multi-Sport
+FS-7,Four Sportsman,Jerry West; Roger Staubach; Johnny Bench; Richard Petty,,no,yes,no,,Multi-Sport
+SSS-1,Star Spangled Six,Kobe Bryant; LeBron James; Julius Erving; Larry Bird; Stephen Curry; Giannis Antetokounmpo,,no,yes,no,,Basketball
+SSS-2,Star Spangled Six,Vince Carter; Grant Hill; Jerry Stackhouse; Tracy McGrady; Ray Allen; Kevin Garnett,,no,yes,no,,Basketball
+SSS-3,Star Spangled Six,Wilt Chamberlain; Kareem Abdul-Jabbar; Shaquille O'Neal; Patrick Ewing; Moses Malone; Hakeem Olajuwon,,no,yes,no,,Basketball
+SSS-4,Star Spangled Six,Will Clark; Fred McGriff; Keith Hernandez; Wally Joyner; Don Mattingly; Rafael Palmeiro,,no,yes,no,,Baseball
+SSS-5,Star Spangled Six,Dizzy Dean; Don Drysdale; Bob Gibson; Bob Lemon; Satchel Paige; Robin Roberts,,no,yes,no,,Baseball
+SSS-6,Star Spangled Six,Andrew Luck; Carson Palmer; John Elway; Troy Aikman; Peyton Manning; Drew Bledsoe,,no,yes,no,,Football
+SSS-7,Star Spangled Six,Moses Malone; Julius Erving; Charles Barkley; Allen Iverson; Jerry Stackhouse; Joel Embiid,Philadelphia 76ers,no,yes,no,,Basketball
+SSS-8,Star Spangled Six,Mickey Mantle; Joe DiMaggio; Ted Williams; Hank Aaron; Willie Mays; Stan Musial,,no,yes,no,,Baseball
+SSS-9,Star Spangled Six,Endrick; Kylian Mbappe; Vinícius Júnior; Jude Bellingham; Kevin De Bruyne; Alejandro Garnacho,,no,yes,no,,Soccer
+SSS-10,Star Spangled Six,Lionel Messi; Robert Lewandowski; Karim Benzema; Cristiano Ronaldo; Neymar Jr.; Wayne Rooney,,no,yes,no,,Soccer
+SSS-11,Star Spangled Six,Pelé; Lionel Messi; Diego Maradona; Cristiano Ronaldo; Ronaldo Nazário; David Beckham,,no,yes,no,,Soccer
+SSS-12,Star Spangled Six,Joe Montana; Tom Brady; Dan Marino; Roger Staubach; Peyton Manning; John Elway,,no,yes,no,,Football
+SSS-13,Star Spangled Six,Tom Seaver; Don Sutton; Phil Niekro; Gaylord Perry; Steve Carlton; Nolan Ryan,,no,yes,no,,Baseball
+SSS-14,Star Spangled Six,Emmitt Smith; O.J. Simpson; Jerome Bettis; Thurman Thomas; Walter Payton; Gale Sayers,,no,yes,no,,Football
+SF-1,Storybook Franchise,George Bell; Jesse Barfield; Rickey Henderson; Paul Molitor; Cito Gaston; Dave Winfield; Duane Ward; Devon White,,no,yes,no,,Baseball
+SF-2,Storybook Franchise,Steve Garvey; Reggie Smith; Ron Cey; Dusty Baker; Bill Russell; Steve Sax; Charlie Hough; Steve Yeager,,no,yes,no,,Baseball
+SF-3,Storybook Franchise,Dwight Gooden; Darryl Strawberry; Howard Johnson; Lenny Dykstra; Mookie Wilson; Jesse Orosco; Davey Johnson; Wally Backman,,no,yes,no,,Baseball
+SF-4,Storybook Franchise,Bernie Kosar; Bob Golic; Ozzie Newsome; Reggie Langhorne; Earnest Byner; Reggie Rucker; Peyton Hillis; Joe DeLamielleure,,no,yes,no,,Football
+SF-5,Storybook Franchise,Roger Staubach; Troy Aikman; Emmitt Smith; Jimmy Johnson; Jay Novacek; Bob Lilly; Jason Witten; Everson Walls,Dallas Cowboys,no,yes,no,,Football
+SF-6,Storybook Franchise,Jerry West; Magic Johnson; Shaquille O'Neal; Adrian Dantley; Gail Goodrich; Jamaal Wilkes; Bob McAdoo; Michael Cooper,,no,yes,no,,Basketball
+T8-1,Team 8s,Hank Aaron; Fred McGriff; Greg Maddux; Ronald Acuña Jr.; Chipper Jones; Andruw Jones; Tom Glavine; John Smoltz,Atlanta Braves,no,yes,no,,Baseball
+T8-2,Team 8s,Kareem Abdul-Jabbar; Wilt Chamberlain; Kobe Bryant; Magic Johnson; Shaquille O'Neal; James Worthy; Pau Gasol; Pat Riley,,no,yes,no,,Basketball
+T8-3,Team 8s,Troy Aikman; Roger Staubach; Emmitt Smith; Deion Sanders; Bob Lilly; Tony Dorsett; Tony Romo; Drew Pearson,Dallas Cowboys,no,yes,no,,Football
+T8-4,Team 8s,Larry Bird; Kevin McHale; Robert Parish; Kevin Garnett; Jayson Tatum; Paul Pierce; Ray Allen; Rajon Rondo,,no,yes,no,,Basketball
+T8-5,Team 8s,Tim Duncan; David Robinson; Kawhi Leonard; Tony Parker; Manu Ginobili; Sean Elliott; Robert Horry; Avery Johnson,,no,yes,no,,Basketball
+T8-6,Team 8s,Julius Erving; Allen Iverson; Charles Barkley; Joel Embiid; Moses Malone; Jerry Stackhouse; Andre Iguodala; Jimmy Butler,,no,yes,no,,Basketball
+T8-7,Team 8s,Willie Mays; Willie McCovey; Orlando Cepeda; Juan Marichal; Barry Bonds; Will Clark; Matt Williams; Buster Posey,San Francisco Giants,no,yes,no,,Baseball
+T8-8,Team 8s,Stan Musial; Ozzie Smith; Bob Gibson; Dizzy Dean; Willie McGee; Mark McGwire; Whitey Herzog; Tony La Russa,,no,yes,no,,Baseball
+T8-9,Team 8s,Mike Schmidt; Pete Rose; Steve Carlton; Bob Boone; Roy Halladay; Robin Roberts; Scott Rolen; Curt Schilling,,no,yes,no,,Baseball
+T8-10,Team 8s,Tom Seaver; Rusty Staub; Gil Hodges; Dwight Gooden; Darryl Strawberry; Keith Hernandez; Gary Carter; Howard Johnson,,no,yes,no,,Baseball
+T8-11,Team 8s,Ted Williams; Carl Yastrzemski; Wade Boggs; Johnny Pesky; Roger Clemens; David Ortiz; Carlton Fisk; Pedro Martinez,Boston Red Sox,no,yes,no,,Baseball
+I-1,The Immortals,Cal Ripken Jr.,Baltimore Orioles,no,yes,no,,Baseball
+I-2,The Immortals,Cristiano Ronaldo,Al Nassr,no,yes,no,,Soccer
+I-3,The Immortals,Diego Maradona,Napoli,no,yes,no,,Soccer
+I-4,The Immortals,Frankie Frisch,St. Louis Cardinals,no,yes,no,,Baseball
+I-5,The Immortals,Gil Hodges,Brooklyn Dodgers,no,yes,no,,Baseball
+I-6,The Immortals,Hank Aaron,Atlanta Braves,no,yes,no,,Baseball
+I-7,The Immortals,Joe Montana,San Francisco 49ers,no,yes,no,,Football
+I-8,The Immortals,Kareem Abdul-Jabbar,Los Angeles Lakers,no,yes,no,,Basketball
+I-9,The Immortals,Ken Griffey Jr.,Seattle Mariners,no,yes,no,,Baseball
+I-10,The Immortals,Kobe Bryant,Los Angeles Lakers,no,yes,no,,Basketball
+I-11,The Immortals,Larry Bird,Boston Celtics,no,yes,no,,Basketball
+I-12,The Immortals,LeBron James,Los Angeles Lakers,no,yes,no,,Basketball
+I-13,The Immortals,Lionel Messi,Inter Miami CF,no,yes,no,,Soccer
+I-14,The Immortals,Muhammad Ali,Heavyweight,no,yes,no,,Boxing
+I-15,The Immortals,Pelé,Santos,no,yes,no,,Soccer
+I-16,The Immortals,Pete Rose,Cincinnati Reds,no,yes,no,,Baseball
+I-17,The Immortals,Pie Traynor,Pittsburgh Pirates,no,yes,no,,Baseball
+I-18,The Immortals,Rafael Nadal,Spain,no,yes,no,,Tennis
+I-19,The Immortals,Roberto Clemente,Pittsburgh Pirates,no,yes,no,,Baseball
+I-20,The Immortals,Sadaharu Oh,Yomiuri Giants,no,yes,no,,Baseball
+I-21,The Immortals,Satchel Paige,Kansas City Monarchs,no,yes,no,,Baseball
+I-22,The Immortals,"""Shoeless"" Joe Jackson",Chicago White Sox,no,yes,no,,Baseball
+I-23,The Immortals,Tom Brady,New England Patriots,no,yes,no,,Football
+I-24,The Immortals,Ty Cobb,Detroit Tigers,no,yes,no,,Baseball
+I-25,The Immortals,Walter Payton,Chicago Bears,no,yes,no,,Football
+I-26,The Immortals,Willie Mays,San Francisco Giants,no,yes,no,,Baseball
+I-27,The Immortals,Wilt Chamberlain,Philadelphia 76ers,no,yes,no,,Basketball
+TUC-1,The Ultimate Card,Bill Belichick,New England Patriots,no,yes,no,,Football
+TUC-2,The Ultimate Card,Bruce Lee,,no,yes,no,,Multi-Sport
+TUC-3,The Ultimate Card,Cristiano Ronaldo,Al Nassr,no,yes,no,,Soccer
+TUC-4,The Ultimate Card,Deion Sanders,Dallas Cowboys,no,yes,no,,Football
+TUC-5,The Ultimate Card,Derrick Rose,Chicago Bulls,no,yes,no,,Basketball
+TUC-6,The Ultimate Card,Endrick,Real Madrid,no,yes,no,,Soccer
+TUC-7,The Ultimate Card,Erling Haaland,Manchester City,no,yes,no,,Soccer
+TUC-8,The Ultimate Card,Ja Morant,Memphis Grizzlies,no,yes,no,,Basketball
+TUC-9,The Ultimate Card,Jayson Tatum,Boston Celtics,no,yes,no,,Basketball
+TUC-10,The Ultimate Card,John Daly,United States,no,yes,no,,Golf
+TUC-11,The Ultimate Card,Jose Canseco,Oakland Athletics,no,yes,no,,Baseball
+TUC-12,The Ultimate Card,Ken Griffey Jr.,Seattle Mariners,no,yes,no,,Baseball
+TUC-13,The Ultimate Card,Kylian Mbappe,Real Madrid,no,yes,no,,Soccer
+TUC-14,The Ultimate Card,LeBron James,Los Angeles Lakers,no,yes,no,,Basketball
+TUC-15,The Ultimate Card,Lionel Messi,Inter Miami CF,no,yes,no,,Soccer
+TUC-16,The Ultimate Card,Mike Trout,Los Angeles Angels,no,yes,no,,Baseball
+TUC-17,The Ultimate Card,Neymar Jr.,Santos,no,yes,no,,Soccer
+TUC-18,The Ultimate Card,Pelé,Santos,no,yes,no,,Soccer
+TUC-19,The Ultimate Card,Pete Rose,Cincinnati Reds,no,yes,no,,Baseball
+TUC-20,The Ultimate Card,Rafael Nadal,Spain,no,yes,no,,Tennis
+TUC-21,The Ultimate Card,Robert Lewandowski,Barcelona,no,yes,no,,Soccer
+TUC-22,The Ultimate Card,Tony Gwynn,San Diego Padres,no,yes,no,,Baseball
+TUC-23,The Ultimate Card,Vince Carter,Toronto Raptors,no,yes,no,,Basketball
+TUC-24,The Ultimate Card,Vinícius Júnior,Real Madrid,no,yes,no,,Soccer
+TUC-25,The Ultimate Card,Will Clark,San Francisco Giants,no,yes,no,,Baseball
+TI-1,Triple Inscriptions,Julius Erving; Magic Johnson; Dominique Wilkins,,no,yes,no,,Basketball
+TI-2,Triple Inscriptions,Hulk Hogan; Ric Flair; Goldberg,,no,yes,no,,Wrestling
+TI-3,Triple Inscriptions,Magic Johnson; Michael Cooper; James Worthy,Los Angeles Lakers,no,yes,no,,Basketball
+TI-4,Triple Inscriptions,Joe Namath; Jerry West; Pete Rose,,no,yes,no,,Multi-Sport
+TI-5,Triple Inscriptions,Pete Rose; George Brett; Wade Boggs,,no,yes,no,,Baseball
+TI-6,Triple Inscriptions,Jerry West; Magic Johnson; James Worthy,Los Angeles Lakers,no,yes,no,,Basketball
+UC-1,Ultimate Champions,Steve Garvey; Dusty Baker; Ron Cey,Los Angeles Dodgers,no,yes,no,,Baseball
+UC-2,Ultimate Champions,Goose Gossage; Reggie Jackson; Lou Piniella,New York Yankees,no,yes,no,,Baseball
+UC-3,Ultimate Champions,Rickey Henderson; Jose Canseco; Tony La Russa,Oakland Athletics,no,yes,no,,Baseball
+UC-4,Ultimate Champions,Rickey Henderson; Paul Molitor; Devon White,,no,yes,no,,Baseball
+UC-5,Ultimate Champions,Magic Johnson; Michael Cooper; Bob McAdoo,,no,yes,no,,Basketball
+UC-6,Ultimate Champions,Fred McGriff; Steve Avery; Tom Glavine,Atlanta Braves,no,yes,no,,Baseball
+UC-7,Ultimate Champions,Pete Rose; Johnny Bench; Tony Perez,Cincinnati Reds,no,yes,no,,Baseball
+UC-8,Ultimate Champions,Pete Rose; Mike Schmidt; Bob Boone,,no,yes,no,,Baseball
+UC-9,Ultimate Champions,Emmitt Smith; Troy Aikman; Jimmy Johnson,Dallas Cowboys,no,yes,no,,Football
+UC-10,Ultimate Champions,Darryl Strawberry; Dwight Gooden; Lenny Dykstra,,no,yes,no,,Baseball
+UC-11,Ultimate Champions,Dave Winfield; Devon White; Jimmy Key,,no,yes,no,,Baseball
+UPS-CW1,Ultimate Prospect Signatures,Caleb Williams,Chicago Bears,yes,yes,no,,Football
+UPS-CB1,Ultimate Prospect Signatures,Carson Beck,,yes,yes,no,,Football
+UPS-DJL,Ultimate Prospect Signatures,DJ Lagway,,yes,yes,no,,Football
+UPS-DC1,Ultimate Prospect Signatures,Dylan Crews,Washington Nationals,yes,yes,no,,Baseball
+UPS-EH1,Ultimate Prospect Signatures,Ethan Holliday,,yes,yes,no,,Baseball
+UPS-JD1,Ultimate Prospect Signatures,Jayden Daniels,Washington Commanders,yes,yes,no,,Football
+UPS-JL1,Ultimate Prospect Signatures,Ju Ju Lewis,,yes,yes,no,,Baseball
+UPS-PS1,Ultimate Prospect Signatures,Paul Skenes,Pittsburgh Pirates,yes,yes,no,,Baseball
+UPS-SS1,Ultimate Prospect Signatures,Shedeur Sanders,,yes,yes,no,,Football
+USR-AP1,Ultimate Signature Relics,Albert Pujols,St. Louis Cardinals,no,yes,yes,,Baseball
+USR-AL1,Ultimate Signature Relics,Alisha Lehmann,Juventus,no,yes,yes,,Soccer
+USR-AI1,Ultimate Signature Relics,Allen Iverson,Philadelphia 76ers,no,yes,yes,,Basketball
+USR-ADM,Ultimate Signature Relics,Ángel Di María,Benfica,no,yes,yes,,Soccer
+USR-AB1,Ultimate Signature Relics,Antonio Brown,Pittsburgh Steelers,no,yes,yes,,Football
+USR-BL1,Ultimate Signature Relics,Bill Lee,Boston Red Sox,no,yes,yes,,Baseball
+USR-BF1,Ultimate Signature Relics,Brett Favre,Green Bay Packers,no,yes,yes,,Football
+USR-DM1,Ultimate Signature Relics,Dan Marino,Miami Dolphins,no,yes,yes,,Football
+USR-DS1,Ultimate Signature Relics,Darryl Strawberry,New York Mets,no,yes,yes,,Baseball
+USR-DV1,Ultimate Signature Relics,David Villa,Valencia CF,no,yes,yes,,Soccer
+USR-DW1,Ultimate Signature Relics,Dominique Wilkins,Atlanta Hawks,no,yes,yes,,Basketball
+USR-DB1,Ultimate Signature Relics,Dusty Baker,Los Angeles Dodgers,no,yes,yes,,Baseball
+USR-EG1,Ultimate Signature Relics,Eddie George,Tennessee Titans,no,yes,yes,,Football
+USR-EC2,Ultimate Signature Relics,Eduardo Camavinga,Real Madrid,no,yes,yes,,Soccer
+USR-EC1,Ultimate Signature Relics,Elly De La Cruz,Cincinnati Reds,no,yes,yes,,Baseball
+USR-ES1,Ultimate Signature Relics,Emmitt Smith,Dallas Cowboys,no,yes,yes,,Football
+USR-E1,Ultimate Signature Relics,Endrick,Real Madrid,no,yes,yes,,Soccer
+USR-FT1,Ultimate Signature Relics,Fran Tarkenton,Minnesota Vikings,no,yes,yes,,Football
+USR-FM1,Ultimate Signature Relics,Fred McGriff,Atlanta Braves,no,yes,yes,,Baseball
+USR-G1,Ultimate Signature Relics,Gavi,Barcelona,no,yes,yes,,Soccer
+USR-I1,Ultimate Signature Relics,Ichiro,Seattle Mariners,no,yes,yes,,Baseball
+USR-JM2,Ultimate Signature Relics,Ja Morant,Memphis Grizzlies,no,yes,yes,,Basketball
+USR-JG1,Ultimate Signature Relics,Jack Grealish,Manchester City,no,yes,yes,,Soccer
+USR-JM1,Ultimate Signature Relics,Jamie Moyer,Seattle Mariners,no,yes,yes,,Baseball
+USR-JK1,Ultimate Signature Relics,Jim Kelly,Buffalo Bills,no,yes,yes,,Football
+USR-JM3,Ultimate Signature Relics,Joe Montana,San Francisco 49ers,no,yes,yes,,Football
+USR-JB1,Ultimate Signature Relics,Johnny Bench,Cincinnati Reds,no,yes,yes,,Baseball
+USR-JA1,Ultimate Signature Relics,Julián Álvarez,Atletico Madrid,no,yes,yes,,Soccer
+USR-JE1,Ultimate Signature Relics,Julius Erving,Philadelphia 76ers,no,yes,yes,,Basketball
+USR-LB1,Ultimate Signature Relics,Larry Bird,Boston Celtics,no,yes,yes,,Basketball
+USR-LM1,Ultimate Signature Relics,Lionel Messi,Inter Miami CF,no,yes,yes,,Soccer
+USR-MM1,Ultimate Signature Relics,Mason Mount,Manchester United,no,yes,yes,,Soccer
+USR-P1,Ultimate Signature Relics,Pedri,Barcelona,no,yes,yes,,Soccer
+USR-PR1,Ultimate Signature Relics,Pete Rose,Cincinnati Reds,no,yes,yes,,Baseball
+USR-RG1,Ultimate Signature Relics,Rob Gronkowski,New England Patriots,no,yes,yes,,Football
+USR-RL1,Ultimate Signature Relics,Robert Lewandowski,Barcelona,no,yes,yes,,Soccer
+USR-RY1,Ultimate Signature Relics,Robin Yount,Milwaukee Brewers,no,yes,yes,,Baseball
+USR-SO1,Ultimate Signature Relics,Shaquille O'Neal,Los Angeles Lakers,no,yes,yes,,Basketball
+USR-SC1,Ultimate Signature Relics,Stephen Curry,Golden State Warriors,no,yes,yes,,Basketball
+USR-SY1,Ultimate Signature Relics,Steve Young,San Francisco 49ers,no,yes,yes,,Football
+USR-TT1,Ultimate Signature Relics,Thurman Thomas,Buffalo Bills,no,yes,yes,,Football
+USR-TH2,Ultimate Signature Relics,Tim Hardaway,Miami Heat,no,yes,yes,,Basketball
+USR-TH1,Ultimate Signature Relics,Todd Helton,Colorado Rockies,no,yes,yes,,Baseball
+USR-TAA,Ultimate Signature Relics,Trent Alexander-Arnold,Real Madrid,no,yes,yes,,Soccer
+USR-VO1,Ultimate Signature Relics,Victor Osimhen,Galatasaray A.Ş.,no,yes,yes,,Soccer
+USR-VJ1,Ultimate Signature Relics,Vinícius Júnior,Real Madrid,no,yes,yes,,Soccer
+USR-VG1,Ultimate Signature Relics,Vladimir Guerrero,Montreal Expos,no,yes,yes,,Baseball
+USR-WR1,Ultimate Signature Relics,Wayne Rooney,Manchester United,no,yes,yes,,Soccer
+USR-ZI1,Ultimate Signature Relics,Zlatan Ibrahimović,AC Milan,no,yes,yes,,Soccer
+US-AR1,Ultimate Signatures,Andy Reid,Kansas City Chiefs,no,yes,no,,Football
+US-BK1,Ultimate Signatures,Bernard King,New York Knicks,no,yes,no,,Basketball
+US-BF1,Ultimate Signatures,Brett Favre,Green Bay Packers,no,yes,no,,Football
+US-BP1,Ultimate Signatures,Brock Purdy,San Francisco 49ers,no,yes,no,,Football
+US-CA1,Ultimate Signatures,Carlos Alcaraz,Spain,no,yes,no,,Tennis
+US-CMG,Ultimate Signatures,Conor McGregor,Lightweight,no,yes,no,,MMA
+US-DM1,Ultimate Signatures,Dan Marino,Miami Dolphins,no,yes,no,,Football
+US-DW1,Ultimate Signatures,Dave Winfield,San Diego Padres,no,yes,no,,Baseball
+US-DR1,Ultimate Signatures,Dennis Rodman,Chicago Bulls,no,yes,no,,Basketball
+US-DW2,Ultimate Signatures,Dominique Wilkins,Atlanta Hawks,no,yes,no,,Basketball
+US-EG1,Ultimate Signatures,Eddie George,Tennessee Titans,no,yes,no,,Football
+US-ES1,Ultimate Signatures,Emmitt Smith,Dallas Cowboys,no,yes,no,,Football
+US-E1,Ultimate Signatures,Endrick,Real Madrid,no,yes,no,,Soccer
+US-FT1,Ultimate Signatures,Fran Tarkenton,Minnesota Vikings,no,yes,no,,Football
+US-I1,Ultimate Signatures,Ichiro,Seattle Mariners,no,yes,no,,Baseball
+US-JM1,Ultimate Signatures,Ja Morant,Memphis Grizzlies,no,yes,no,,Basketball
+US-JL1,Ultimate Signatures,Jeanette Lee,,no,yes,no,,Billiards
+US-JT1,Ultimate Signatures,Joe Theismann,Washington Commanders,no,yes,no,,Football
+US-JA1,Ultimate Signatures,Josh Allen,Buffalo Bills,no,yes,no,,Football
+US-LM1,Ultimate Signatures,Lionel Messi,Inter Miami CF,no,yes,no,,Soccer
+US-MJ1,Ultimate Signatures,Magic Johnson,Los Angeles Lakers,no,yes,no,,Basketball
+US-MG1,Ultimate Signatures,Miguel Cabrera,Detroit Tigers,no,yes,no,,Baseball
+US-MS1,Ultimate Signatures,Mike Schmidt,Philadelphia Phillies,no,yes,no,,Baseball
+US-NS1,Ultimate Signatures,Nick Saban,Alabama Crimson Tide,no,yes,no,,Football
+US-OD1,Ultimate Signatures,Olivia Dunne,,no,yes,no,,Gymnastics
+US-PS1,Ultimate Signatures,Paul Skenes,Pittsburgh Pirates,yes,yes,no,,Baseball
+US-PR1,Ultimate Signatures,Pete Rose,Cincinnati Reds,no,yes,no,,Baseball
+US-RF1,Ultimate Signatures,Ric Flair,,no,yes,no,,Wrestling
+US-RH1,Ultimate Signatures,Rickey Henderson,Oakland Athletics,no,yes,no,,Baseball
+US-RS1,Ultimate Signatures,Ryne Sandberg,Chicago Cubs,no,yes,no,,Baseball
+US-SO1,Ultimate Signatures,Shaquille O'Neal,Los Angeles Lakers,no,yes,no,,Basketball
+US-TK1,Ultimate Signatures,Toni Kukoc,Chicago Bulls,no,yes,no,,Basketball
+US-TA1,Ultimate Signatures,Troy Aikman,Dallas Cowboys,no,yes,no,,Football
+US-ZI1,Ultimate Signatures,Zlatan Ibrahimović,AC Milan,no,yes,no,,Soccer
+US2-1,Ultimate Signatures 2,Adrián Beltré; Mike Schmidt,,no,yes,no,,Baseball
+US2-2,Ultimate Signatures 2,Conor McGregor; Max Holloway,,no,yes,no,,MMA
+US2-3,Ultimate Signatures 2,Fred McGriff; Dale Murphy,Atlanta Braves,no,yes,no,,Baseball
+US2-4,Ultimate Signatures 2,Fred McGriff; Rafael Palmeiro,,no,yes,no,,Baseball
+US2-5,Ultimate Signatures 2,Goldberg; Hulk Hogan,,no,yes,no,,Wrestling
+US2-6,Ultimate Signatures 2,Ichiro; Albert Pujols,,no,yes,no,,Baseball
+US2-7,Ultimate Signatures 2,Jim Lonborg; Denny McLain,,no,yes,no,,Baseball
+US2-8,Ultimate Signatures 2,Lionel Messi; Zlatan Ibrahimović,,no,yes,no,,Soccer
+US2-9,Ultimate Signatures 2,Magic Johnson; Sidney Moncrief,,no,yes,no,,Basketball
+US2-10,Ultimate Signatures 2,Max Holloway; Demetrious Johnson,,no,yes,no,,MMA
+US2-11,Ultimate Signatures 2,Mike Schmidt; Ron Cey,,no,yes,no,,Baseball
+US2-12,Ultimate Signatures 2,Mike Singletary; Dan Hampton,Chicago Bears,no,yes,no,,Football
+US2-13,Ultimate Signatures 2,Mike Tyson; Lennox Lewis,Heavyweight,no,yes,no,,Boxing
+US2-14,Ultimate Signatures 2,Oscar De La Hoya; Floyd Mayweather Jr.,Welterweight,no,yes,no,,Boxing
+US2-15,Ultimate Signatures 2,Peyton Manning; Archie Manning,,no,yes,no,,Football
+US2-16,Ultimate Signatures 2,Ric Flair; Goldberg,,no,yes,no,,Wrestling
+US2-17,Ultimate Signatures 2,Rickey Henderson; Tim Raines,,no,yes,no,,Baseball
+US2-18,Ultimate Signatures 2,Rob Gronkowski; Jay Novacek,,no,yes,no,,Football
+US2-19,Ultimate Signatures 2,Sammy Sosa; Vladimir Guerrero,,no,yes,no,,Baseball
+US2-20,Ultimate Signatures 2,Stephen Curry; Allen Iverson,,no,yes,no,,Basketball
+US2-21,Ultimate Signatures 2,Tim Hardaway; Anfernee Hardaway,,no,yes,no,,Basketball
+US2-22,Ultimate Signatures 2,Todd Helton; Peyton Manning,,no,yes,no,,Multi-Sport
+US3-1,Ultimate Signatures 3,Fred Biletnikoff; Tim Brown; Davante Adams,,no,yes,no,,Football
+US3-2,Ultimate Signatures 3,Larry Bird; Jerry West; Bill Bradley,,no,yes,no,,Basketball
+US3-3,Ultimate Signatures 3,Bob Boone; Aaron Boone; Bret Boone,,no,yes,no,,Baseball
+US3-4,Ultimate Signatures 3,Rob Gronkowski; Jason Witten; Ozzie Newsome,,no,yes,no,,Football
+US3-5,Ultimate Signatures 3,Hulk Hogan; Goldberg; Ric Flair,,no,yes,no,,Wrestling
+US3-6,Ultimate Signatures 3,Archie Manning; Peyton Manning; Eli Manning,,no,yes,no,,Football
+US3-7,Ultimate Signatures 3,Lionel Messi; Zlatan Ibrahimović; Ronaldo Nazário,,no,yes,no,,Soccer
+US3-8,Ultimate Signatures 3,Joe Montana; Steve Young; Brock Purdy,San Francisco 49ers,no,yes,no,,Football
+US3-9,Ultimate Signatures 3,Steve Nash; John Stockton; Magic Johnson,,no,yes,no,,Basketball
+US3-10,Ultimate Signatures 3,Everson Walls; Rod Woodson; Aeneas Williams,,no,yes,no,,Football
+US4-1,Ultimate Signatures 4,Andre Dawson; Tim Raines; Vladimir Guerrero; Larry Walker,,no,yes,no,,Baseball
+US4-2,Ultimate Signatures 4,Steve Garvey; Dusty Baker; Reggie Smith; Ron Cey,Los Angeles Dodgers,no,yes,no,,Baseball
+US4-3,Ultimate Signatures 4,Steve Nash; Allen Iverson; Stephen Curry; Magic Johnson,,no,yes,no,,Basketball
+US4-4,Ultimate Signatures 4,Shavkat Rakhmonov; Max Holloway; Sean O'Malley; Conor McGregor,,no,yes,no,,MMA
+US4-5,Ultimate Signatures 4,Andy Reid; Jimmy Johnson; Dick Vermeil; Tom Coughlin,,no,yes,no,,Football
+US4-6,Ultimate Signatures 4,Emmitt Smith; Troy Aikman; Michael Irvin; Jay Novacek,Dallas Cowboys,no,yes,no,,Football
+US4-7,Ultimate Signatures 4,Mike Tyson; Lennox Lewis; Riddick Bowe; Ray Mercer,Heavyweight,no,yes,no,,Boxing
+US4-8,Ultimate Signatures 4,Jerry West; Magic Johnson; Shaquille O'Neal; Jamaal Wilkes,Los Angeles Lakers,no,yes,no,,Basketball
+US6-1,Ultimate Signatures 6,Stephen Curry; Steve Nash; Larry Bird; Julius Erving; Magic Johnson; Shaquille O'Neal,,no,yes,no,,Basketball
+US6-2,Ultimate Signatures 6,Steve Garvey; Ron Cey; Reggie Smith; Bill Russell; Dusty Baker; Charlie Hough,,no,yes,no,,Baseball
+US6-3,Ultimate Signatures 6,Dwight Gooden; Lenny Dykstra; Darryl Strawberry; Davey Johnson; Howard Johnson; Wally Backman,,no,yes,no,,Baseball
+US6-4,Ultimate Signatures 6,Ichiro; Todd Helton; Albert Pujols; Adrián Beltré; Miguel Cabrera; Vladimir Guerrero,,no,yes,no,,Baseball
+US6-5,Ultimate Signatures 6,Lionel Messi; Vinícius Júnior; Zlatan Ibrahimović; Gabriel Batistuta; Robert Lewandowski; Wayne Rooney,,no,yes,no,,Soccer
+US8-1,Ultimate Signatures 8,Stephen Curry; Magic Johnson; Larry Bird; Shaquille O'Neal; Steve Nash; Julius Erving; Jerry West; Isiah Thomas,,no,yes,no,,Basketball
+US8-2,Ultimate Signatures 8,Lionel Messi; Cristiano Ronaldo; Ronaldo Nazário; Robert Lewandowski; Vinícius Júnior; Endrick; Alejandro Garnacho; Pedri,,no,yes,no,,Soccer
+US8-3,Ultimate Signatures 8,Joe Montana; Peyton Manning; Dan Marino; Brett Favre; Troy Aikman; Terry Bradshaw; Roger Staubach; Fran Tarkenton,,no,yes,no,,Football
+US8-4,Ultimate Signatures 8,Ichiro; Albert Pujols; Todd Helton; Mike Piazza; Adrián Beltré; Vladimir Guerrero; Miguel Cabrera; Fred McGriff,,no,yes,no,,Baseball
+US8-5,Ultimate Signatures 8,Mike Tyson; Oscar De La Hoya; Lennox Lewis; Riddick Bowe; Conor McGregor; Max Holloway,,no,yes,no,,Multi-Sport
+USX-1,Ultimate Signatures X3,Larry Bird; Jerry West; Steve Nash,,no,yes,no,,Basketball
+USX-2,Ultimate Signatures X3,Terry Bradshaw; Archie Manning; Fran Tarkenton,,no,yes,no,,Football
+USX-3,Ultimate Signatures X3,Magic Johnson; Jerry West; Jeanie Buss,Los Angeles Lakers,no,yes,no,,Basketball
+USX-4,Ultimate Signatures X3,Lionel Messi; Vinícius Júnior; Endrick,,no,yes,no,,Soccer
+USX-5,Ultimate Signatures X3,Joe Montana; Dan Marino; Jim Kelly,,no,yes,no,,Football
+USX-6,Ultimate Signatures X3,Steve Nash; Allen Iverson; Stephen Curry,,no,yes,no,,Basketball
+USX-7,Ultimate Signatures X3,Dennis Rodman; Isiah Thomas; Joe Dumars,,no,yes,no,,Basketball
+USM-AP1,Ultimate Sports Magazine,Albert Pujols,St. Louis Cardinals,no,yes,no,,Baseball
+USM-AI1,Ultimate Sports Magazine,Allen Iverson,Philadelphia 76ers,no,yes,no,,Basketball
+USM-BF1,Ultimate Sports Magazine,Brett Favre,Green Bay Packers,no,yes,no,,Football
+USM-CA1,Ultimate Sports Magazine,Carlos Alcaraz,Spain,no,yes,no,,Tennis
+USM-CMG,Ultimate Sports Magazine,Conor McGregor,Lightweight,no,yes,no,,MMA
+USM-DM1,Ultimate Sports Magazine,Dale Murphy,Atlanta Braves,no,yes,no,,Baseball
+USM-DR1,Ultimate Sports Magazine,Dennis Rodman,Chicago Bulls,no,yes,no,,Basketball
+USM-JD1,Ultimate Sports Magazine,Jayden Daniels,Washington Commanders,yes,yes,no,,Football
+USM-JB1,Ultimate Sports Magazine,Johnny Bench,Cincinnati Reds,no,yes,no,,Baseball
+USM-JA1,Ultimate Sports Magazine,Josh Allen,Buffalo Bills,no,yes,no,,Football
+USM-LM1,Ultimate Sports Magazine,Lionel Messi,Inter Miami CF,no,yes,no,,Soccer
+USM-NS1,Ultimate Sports Magazine,Nick Saban,Alabama Crimson Tide,no,yes,no,,Football
+USM-PR1,Ultimate Sports Magazine,Pete Rose,Cincinnati Reds,no,yes,no,,Baseball
+USM-RN1,Ultimate Sports Magazine,Rafael Nadal,Spain,no,yes,no,,Tennis
+USM-RH1,Ultimate Sports Magazine,Rickey Henderson,Oakland Athletics,no,yes,no,,Baseball
+USM-RG1,Ultimate Sports Magazine,Rob Gronkowski,New England Patriots,no,yes,no,,Football
+USM-SO1,Ultimate Sports Magazine,Shaquille O'Neal,Los Angeles Lakers,no,yes,no,,Basketball
+USM-SC1,Ultimate Sports Magazine,Stephen Curry,Golden State Warriors,no,yes,no,,Basketball
+USM-SY1,Ultimate Sports Magazine,Steve Young,San Francisco 49ers,no,yes,no,,Football
+UTG-CN1,Ultimate Tough Guys,Chuck Norris,,no,yes,no,,Multi-Sport
+UTG-CMG,Ultimate Tough Guys,Conor McGregor,Lightweight,no,yes,no,,MMA
+UTG-DT1,Ultimate Tough Guys,Demetrious Johnson,Flyweight,no,yes,no,,MMA
+UTG-HH1,Ultimate Tough Guys,Hulk Hogan,,no,yes,no,,Wrestling
+UTG-JCD,Ultimate Tough Guys,Jean-Claude Van Damme,,no,yes,no,,Multi-Sport
+UTG-KH1,Ultimate Tough Guys,Kevin Holland,Middleweight,no,yes,no,,MMA
+UTG-MH1,Ultimate Tough Guys,Max Holloway,Featherweight,no,yes,no,,MMA
+UTG-MD1,Ultimate Tough Guys,Merab Dvalishvili,Bantamweight,no,yes,no,,MMA
+UTG-MW1,Ultimate Tough Guys,Micky Ward,Light Welterweight,no,yes,no,,Boxing
+UTG-MT1,Ultimate Tough Guys,Mike Tyson,Heavyweight,no,yes,no,,Boxing
+UTG-QJ1,Ultimate Tough Guys,"Quinton ""Rampage"" Jackson",Light Heavyweight,no,yes,no,,MMA
+UTG-RM1,Ultimate Tough Guys,Ray Mancini,Lightweight,no,yes,no,,Boxing
+UTG-RB1,Ultimate Tough Guys,Riddick Bowe,Heavyweight,no,yes,no,,Boxing
+UTG-SK1,Ultimate Tough Guys,Saidyokub Kakhramonov,,no,yes,no,,MMA
+UTG-SOM,Ultimate Tough Guys,Sean O'Malley,Bantamweight,no,yes,no,,MMA
+UTG-SR1,Ultimate Tough Guys,Shavkat Rakhmonov,Welterweight,no,yes,no,,MMA
+UTG-TH1,Ultimate Tough Guys,Tommy Hearns,Welterweight,no,yes,no,,Boxing
+UT-1,Ultimate Trios,Johnny Bench; Gary Carter; Thurman Munson,,no,yes,no,,Baseball
+UT-2,Ultimate Trios,Johnny Bench; Pete Rose; Joe Morgan,Cincinnati Reds,no,yes,no,,Baseball
+UT-3,Ultimate Trios,Tom Brady; Patrick Mahomes; Joe Montana,,no,yes,no,,Football
+UT-4,Ultimate Trios,Tom Brady; Mike Trout; Stephen Curry,,no,yes,no,,Multi-Sport
+UT-5,Ultimate Trios,Kobe Bryant; LeBron James; Stephen Curry,,no,yes,no,,Basketball
+UT-6,Ultimate Trios,Wilt Chamberlain; Kareem Abdul-Jabbar; Moses Malone,,no,yes,no,,Basketball
+UT-7,Ultimate Trios,Will Clark; Fred McGriff; Rafael Palmeiro,,no,yes,no,,Baseball
+UT-8,Ultimate Trios,Roberto Clemente; Ralph Kiner; Pie Traynor,Pittsburgh Pirates,no,yes,no,,Baseball
+UT-9,Ultimate Trios,"Ty Cobb; ""Shoeless"" Joe Jackson; Babe Ruth",,no,yes,no,,Baseball
+UT-10,Ultimate Trios,Dizzy Dean; Don Drysdale; Bob Gibson,,no,yes,no,,Baseball
+UT-11,Ultimate Trios,Ken Griffey Jr.; Mickey Mantle; Willie Mays,,no,yes,no,,Baseball
+UT-12,Ultimate Trios,Aaron Judge; Hank Aaron; Barry Bonds,,no,yes,no,,Baseball
+UT-13,Ultimate Trios,Vinícius Júnior; Endrick; Alejandro Garnacho,,no,yes,no,,Soccer
+UT-14,Ultimate Trios,Harmon Killebrew; Tony Oliva; Kirby Puckett,Minnesota Twins,no,yes,no,,Baseball
+UT-15,Ultimate Trios,Andrew Luck; Peyton Manning; John Elway,,no,yes,no,,Football
+UT-16,Ultimate Trios,Kylian Mbappe; Endrick; Erling Haaland,,no,yes,no,,Soccer
+UT-17,Ultimate Trios,Lionel Messi; Pelé; Cristiano Ronaldo,,no,yes,no,,Soccer
+UT-18,Ultimate Trios,Lionel Messi; Aaron Judge; Jayson Tatum,,no,yes,no,,Multi-Sport
+UT-19,Ultimate Trios,Pete Rose; Johnny Bench; George Foster,Cincinnati Reds,no,yes,no,,Baseball
+UT-20,Ultimate Trios,Babe Ruth; Sadaharu Oh; Hank Aaron,,no,yes,no,,Baseball
+UT-21,Ultimate Trios,Tom Seaver; Nolan Ryan; Gaylord Perry,,no,yes,no,,Baseball
+UT-22,Ultimate Trios,Emmitt Smith; O.J. Simpson; Walter Payton,,no,yes,no,,Football
+UXW-1,Ultimate X: A Window to the Past,Mike Schmidt; Adrián Beltré,,no,yes,no,,Baseball
+UXW-2,Ultimate X: A Window to the Past,Joe Montana; Brock Purdy,San Francisco 49ers,no,yes,no,,Football
+UXW-3,Ultimate X: A Window to the Past,Jerry West; Larry Bird,,no,yes,no,,Basketball
+UXW-4,Ultimate X: A Window to the Past,Pelé; Lionel Messi,,no,yes,no,,Soccer
+UXW-5,Ultimate X: A Window to the Past,Jerry West; Magic Johnson,Los Angeles Lakers,no,yes,no,,Basketball
+UXW-6,Ultimate X: A Window to the Past,Archie Manning; Peyton Manning,,no,yes,no,,Football
+UXW-7,Ultimate X: A Window to the Past,Steve Nash; Stephen Curry,,no,yes,no,,Basketball
+UXW-8,Ultimate X: A Window to the Past,Roger Staubach; Troy Aikman,Dallas Cowboys,no,yes,no,,Football
+UXS-AS1,Ultimate X Signatures,Aryna Sabalenka,Belarus,no,yes,no,,Tennis
+UXS-BP1,Ultimate X Signatures,Brock Purdy,San Francisco 49ers,no,yes,no,,Football
+UXS-CA1,Ultimate X Signatures,Carlos Alcaraz,Spain,no,yes,no,,Tennis
+UXS-CB1,Ultimate X Signatures,Carson Beck,,yes,yes,no,,Football
+UXS-CN1,Ultimate X Signatures,Chuck Norris,,no,yes,no,,Multi-Sport
+UXS-CMG,Ultimate X Signatures,Conor McGregor,Lightweight,no,yes,no,,MMA
+UXS-DR1,Ultimate X Signatures,Dennis Rodman,Chicago Bulls,no,yes,no,,Basketball
+UXS-EG1,Ultimate X Signatures,Eddie George,Tennessee Titans,no,yes,no,,Football
+UXS-EM1,Ultimate X Signatures,Eli Manning,New York Giants,no,yes,no,,Football
+UXS-G1,Ultimate X Signatures,Goldberg,,no,yes,no,,Wrestling
+UXS-I1,Ultimate X Signatures,Ichiro,Seattle Mariners,no,yes,no,,Baseball
+UXS-JM2,Ultimate X Signatures,Ja Morant,Memphis Grizzlies,no,yes,no,,Basketball
+UXS-JC1,Ultimate X Signatures,Jade Cargill,,no,yes,no,,Wrestling
+UXS-JD1,Ultimate X Signatures,Jayden Daniels,Washington Commanders,yes,yes,no,,Football
+UXS-JL2,Ultimate X Signatures,Jeanette Lee,,no,yes,no,,Billiards
+UXS-JM1,Ultimate X Signatures,Joe Montana,San Francisco 49ers,no,yes,no,,Football
+UXS-JL1,Ultimate X Signatures,Ju Ju Lewis,,yes,yes,no,,Baseball
+UXS-LM1,Ultimate X Signatures,Lionel Messi,Inter Miami CF,no,yes,no,,Soccer
+UXS-MR1,Ultimate X Signatures,Margot Robbie,,no,yes,no,,Multi-Sport
+UXS-MP1,Ultimate X Signatures,Michael Phelps,,no,yes,no,,Swimming
+UXS-MT1,Ultimate X Signatures,Mike Tyson,Heavyweight,no,yes,no,,Boxing
+UXS-OH1,Ultimate X Signatures,Oscar De La Hoya,Welterweight,no,yes,no,,Boxing
+UXS-PM1,Ultimate X Signatures,Peyton Manning,Indianapolis Colts,no,yes,no,,Football
+UXS-SS1,Ultimate X Signatures,Shedeur Sanders,,yes,yes,no,,Football
+UXS-SC1,Ultimate X Signatures,Stephen Curry,Golden State Warriors,no,yes,no,,Basketball
+UXS-SY1,Ultimate X Signatures,Steve Young,San Francisco 49ers,no,yes,no,,Football
+UXS-TB1,Ultimate X Signatures,Terry Bradshaw,Pittsburgh Steelers,no,yes,no,,Football
+UXS-WB1,Ultimate X Signatures,Wade Boggs,Boston Red Sox,no,yes,no,,Baseball
+UXS-ZE1,Ultimate X Signatures,Zach Edey,Memphis Grizzlies,yes,yes,no,,Basketball
+AM-DS1,Auto Memorabilia,Deion Sanders,Dallas Cowboys,no,yes,yes,Confirmed via checklistcenter.com; absent from degreegrading.com checklist (cross-source gap).,Football
