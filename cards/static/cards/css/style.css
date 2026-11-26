@@ -372,6 +372,16 @@ form.filters button:hover { background: var(--tps-red-hover); }
     text-align: center;
 }
 
+.error-page {
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.error-page .back-link {
+    display: inline-block;
+    margin-top: 1rem;
+}
+
 /* Set overview */
 .set-overview { margin-bottom: 2rem; }
 
@@ -466,7 +476,8 @@ h3.subset-heading .subset-count {
     color: var(--text-muted);
 }
 
-.parallel-key {
+.parallel-key,
+.subset-toc {
     background: var(--surface);
     border: 1px solid var(--border);
     border-left: 3px solid var(--teal);
@@ -476,7 +487,13 @@ h3.subset-heading .subset-count {
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
 }
 
-.parallel-key-label {
+.subset-toc {
+    border-left-color: var(--accent);
+    margin-bottom: 1.4rem;
+}
+
+.parallel-key-label,
+.subset-toc-label {
     cursor: pointer;
     font-size: 0.72rem;
     font-weight: 700;
@@ -486,9 +503,11 @@ h3.subset-heading .subset-count {
     list-style: none;
 }
 
-.parallel-key-label::-webkit-details-marker { display: none; }
+.parallel-key-label::-webkit-details-marker,
+.subset-toc-label::-webkit-details-marker { display: none; }
 
-.parallel-key-label::before {
+.parallel-key-label::before,
+.subset-toc-label::before {
     content: '▸';
     display: inline-block;
     width: 0.9em;
@@ -496,11 +515,13 @@ h3.subset-heading .subset-count {
     transition: transform 0.15s ease;
 }
 
-.parallel-key[open] > .parallel-key-label::before {
+.parallel-key[open] > .parallel-key-label::before,
+.subset-toc[open] > .subset-toc-label::before {
     transform: rotate(90deg);
 }
 
-.parallel-count {
+.parallel-count,
+.subset-toc-count {
     font-weight: 400;
     text-transform: none;
     letter-spacing: normal;
@@ -511,6 +532,35 @@ h3.subset-heading .subset-count {
     flex-wrap: wrap;
     gap: 0.4rem 0.5rem;
     margin-top: 0.6rem;
+}
+
+.subset-toc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 0.25rem 1rem;
+    margin-top: 0.6rem;
+    max-height: 340px;
+    overflow-y: auto;
+}
+
+.subset-toc-grid a {
+    font-size: 0.85rem;
+    color: var(--text);
+    text-decoration: none;
+    padding: 0.2rem 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.subset-toc-grid a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+.subset-toc-grid .subset-count {
+    color: var(--text-muted);
+    font-size: 0.78rem;
 }
 
 /* Color dots, used to mark parallels/variations */

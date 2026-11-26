@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}Page not found - The Pull Sheet{% endblock %}
+
+{% block content %}
+<div class="error-page">
+    <h2 class="page-title">Page not found</h2>
+    <p class="subtitle">That set or card doesn't exist, or the link may be out of date.</p>
+    <a class="back-link" href="{% url 'cards:set_list' %}">&larr; Back to all sets</a>
+</div>
+{% endblock %}

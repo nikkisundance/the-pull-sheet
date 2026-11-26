@@ -115,6 +115,7 @@ class SetDetailView(DetailView):
             for category in CATEGORY_ORDER
             if any(subset_category[name] == category for name in sorted_subset_names)
         ]
+        context['subset_count'] = len(sorted_subset_names)
         return context
 
 
