@@ -9,8 +9,17 @@ def sequence_number(value):
     Uses the last digit run rather than the first so a brand-prefix number
     shared by every card in a subset (the "90" in "90CB-*") doesn't dominate
     the real, distinguishing sequence number that follows it.
+
+    A trailing ".N" disambiguator (added when two real cards share one
+    checklist number, e.g. "697.2") is ignored for sorting purposes so the
+    disambiguated card lands next to the original "697" instead of sorting
+    as if it were card 2 — unless stripping it leaves no digits at all, in
+    which case the whole string (e.g. "FAR.21", its own number) is used.
     """
-    matches = re.findall(r'\d+', value)
+    without_suffix = re.sub(r'\.\d+$', '', value)
+    matches = re.findall(r'\d+', without_suffix)
+    if not matches:
+        matches = re.findall(r'\d+', value)
     return int(matches[-1]) if matches else 999999
 
 
