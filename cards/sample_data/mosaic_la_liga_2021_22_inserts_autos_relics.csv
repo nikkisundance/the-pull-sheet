@@ -1,0 +1,333 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+1,Give and Go,Oihan Sancet,Athletic Club,no,no,no,
+2,Give and Go,Alex Berenguer,Athletic Club,no,no,no,
+3,Give and Go,Luis Suarez,Atlético de Madrid,no,no,no,
+4,Give and Go,Marcos Llorente,Atlético de Madrid,no,no,no,
+5,Give and Go,Renan Lodi,Atlético de Madrid,no,no,no,
+6,Give and Go,Chimy Avila,CA Osasuna,no,no,no,
+7,Give and Go,Ruben Garcia,CA Osasuna,no,no,no,
+8,Give and Go,Tomas Alarcon,Cadiz CF,no,no,no,
+9,Give and Go,Luis Rioja,Deportivo Alaves,no,no,no,
+10,Give and Go,Ruben Duarte,Deportivo Alaves,no,no,no,
+11,Give and Go,Raul Guti,Elche CF,no,no,no,
+12,Give and Go,Martin Braithwaite,FC Barcelona,no,no,no,
+13,Give and Go,Sergio Busquets,FC Barcelona,no,no,no,
+14,Give and Go,Carles Alena,Getafe CF,no,no,no,
+15,Give and Go,Sandro Ramirez,Getafe CF,no,no,no,
+16,Give and Go,Santiago Arias,Granada CF,no,no,no,
+17,Give and Go,Ruben Vezo,Levante UD,no,no,no,
+18,Give and Go,Fran Garcia,Rayo Vallecano,no,no,no,
+19,Give and Go,Oscar Trejo,Rayo Vallecano,no,no,no,
+20,Give and Go,Fran Beltran,RC Celta,no,no,no,
+21,Give and Go,Santi Mina,RC Celta,no,no,no,
+22,Give and Go,Sergi Darder,RCD Espanyol,no,no,no,
+23,Give and Go,Takefusa Kubo,RCD Mallorca,no,no,no,
+24,Give and Go,Cristian Tello,Real Betis,no,no,no,
+25,Give and Go,Karim Benzema,Real Madrid,no,no,no,
+26,Give and Go,Ander Barrenetxea,Real Sociedad,no,no,no,
+27,Give and Go,Lucas Ocampos,Sevilla FC,no,no,no,
+28,Give and Go,Papu Gomez,Sevilla FC,no,no,no,
+29,Give and Go,Maxi Gomez,Valencia CF,no,no,no,
+30,Give and Go,Pau Torres,Villarreal CF,no,no,no,
+1,International Men of Mastery,Inigo Martinez,Athletic Club,no,no,no,
+2,International Men of Mastery,Dani Garcia,Athletic Club,no,no,no,
+3,International Men of Mastery,Unai Simon,Athletic Club,no,no,no,
+4,International Men of Mastery,Geoffrey Kondogbia,Atlético de Madrid,no,no,no,
+5,International Men of Mastery,Antoine Griezmann,Atlético de Madrid,no,no,no,
+6,International Men of Mastery,Rodrigo de Paul,Atlético de Madrid,no,no,no,
+7,International Men of Mastery,Yannick Carrasco,Atlético de Madrid,no,no,no,
+8,International Men of Mastery,Oier,CA Osasuna,no,no,no,
+9,International Men of Mastery,Roberto Torres,CA Osasuna,no,no,no,
+10,International Men of Mastery,Ruben Garcia,CA Osasuna,no,no,no,
+11,International Men of Mastery,Fernando Pacheco,Deportivo Alaves,no,no,no,
+12,International Men of Mastery,Joselu,Deportivo Alaves,no,no,no,
+13,International Men of Mastery,Omar Mascarell,Elche CF,no,no,no,
+14,International Men of Mastery,Raul Guti,Elche CF,no,no,no,
+15,International Men of Mastery,Frenkie de Jong,FC Barcelona,no,no,no,
+16,International Men of Mastery,Gerard Pique,FC Barcelona,no,no,no,
+17,International Men of Mastery,Carles Alena,Getafe CF,no,no,no,
+18,International Men of Mastery,Mauro Arambarri,Getafe CF,no,no,no,
+19,International Men of Mastery,Luis Suarez,Granada CF,no,no,no,
+20,International Men of Mastery,Fran Garcia,Rayo Vallecano,no,no,no,
+21,International Men of Mastery,Santi Comesana,Rayo Vallecano,no,no,no,
+22,International Men of Mastery,Denis Suarez,RC Celta,no,no,no,
+23,International Men of Mastery,Sergi Darder,RCD Espanyol,no,no,no,
+24,International Men of Mastery,Rodrigo Battaglia,RCD Mallorca,no,no,no,
+25,International Men of Mastery,Kang-in Lee,RCD Mallorca,no,no,no,
+26,International Men of Mastery,Guido Rodriguez,Real Betis,no,no,no,
+27,International Men of Mastery,Federico Valverde,Real Madrid,no,no,no,
+28,International Men of Mastery,Karim Benzema,Real Madrid,no,no,no,
+29,International Men of Mastery,Dani Carvajal,Real Madrid,no,no,no,
+30,International Men of Mastery,Vinicius Jr.,Real Madrid,no,no,no,
+31,International Men of Mastery,Mikel Oyarzabal,Real Sociedad,no,no,no,
+32,International Men of Mastery,Portu,Real Sociedad,no,no,no,
+33,International Men of Mastery,Robin Le Normand,Real Sociedad,no,no,no,
+34,International Men of Mastery,Youssef En-Nesyri,Sevilla FC,no,no,no,
+35,International Men of Mastery,Suso,Sevilla FC,no,no,no,
+36,International Men of Mastery,Hugo Guillamon,Valencia CF,no,no,no,
+37,International Men of Mastery,Bryan Gil,Valencia CF,no,no,no,
+38,International Men of Mastery,Boulaye Dia,Villarreal CF,no,no,no,
+39,International Men of Mastery,Gerard Moreno,Villarreal CF,no,no,no,
+40,International Men of Mastery,Pervis Estupinan,Villarreal CF,no,no,no,
+1,Montage,Asier Villalibre,Athletic Club,no,no,no,
+2,Montage,Renan Lodi,Atlético de Madrid,no,no,no,
+3,Montage,Stefan Savic,Atlético de Madrid,no,no,no,
+4,Montage,Nacho Vidal,CA Osasuna,no,no,no,
+5,Montage,Iza Carcelen,Cadiz CF,no,no,no,
+6,Montage,Salvi Sanchez,Cadiz CF,no,no,no,
+7,Montage,Facundo Pellistri,Deportivo Alaves,no,no,no,
+8,Montage,Ruben Duarte,Deportivo Alaves,no,no,no,
+9,Montage,Ivan Marcone,Elche CF,no,no,no,
+10,Montage,Johan Mojica,Elche CF,no,no,no,
+11,Montage,Memphis Depay,FC Barcelona,no,no,no,
+12,Montage,Jordi Alba,FC Barcelona,no,no,no,
+13,Montage,Sergi Roberto,FC Barcelona,no,no,no,
+14,Montage,David Soria,Getafe CF,no,no,no,
+15,Montage,Sandro Ramirez,Getafe CF,no,no,no,
+16,Montage,Antonio Puertas,Granada CF,no,no,no,
+17,Montage,Carlos Neva,Granada CF,no,no,no,
+18,Montage,Carlos Clerc,Levante UD,no,no,no,
+19,Montage,Jose Luis Morales,Levante UD,no,no,no,
+20,Montage,Alvaro Garcia,Rayo Vallecano,no,no,no,
+21,Montage,Randy Nteka,Rayo Vallecano,no,no,no,
+22,Montage,Javi Galan,RC Celta,no,no,no,
+23,Montage,Matias Dituro,RC Celta,no,no,no,
+24,Montage,Adrian Embarba,RCD Espanyol,no,no,no,
+25,Montage,Raul de Tomas,RCD Espanyol,no,no,no,
+26,Montage,Rodrygo,Real Madrid,no,no,no,
+27,Montage,Aritz Elustondo,Real Sociedad,no,no,no,
+28,Montage,Jules Kounde,Sevilla FC,no,no,no,
+29,Montage,Marcos Acuna,Sevilla FC,no,no,no,
+30,Montage,Raul Albiol,Villarreal CF,no,no,no,
+1,Overdrive,Alex Berenguer,Athletic Club,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+2,Overdrive,Inaki Williams,Athletic Club,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+3,Overdrive,Oihan Sancet,Athletic Club,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+4,Overdrive,Angel Correa,Atlético de Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+5,Overdrive,Koke,Atlético de Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+6,Overdrive,Luis Suarez,Atlético de Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+7,Overdrive,Alvaro Negredo,Cadiz CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+8,Overdrive,Choco Lozano,Cadiz CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+9,Overdrive,Fidel,Elche CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+10,Overdrive,Marc-Andre ter Stegen,FC Barcelona,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+11,Overdrive,Gary Lineker,FC Barcelona,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+12,Overdrive,Jordi Alba,FC Barcelona,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+13,Overdrive,Neymar Jr,FC Barcelona,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+14,Overdrive,Eric Garcia,FC Barcelona,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+15,Overdrive,Thierry Henry,FC Barcelona,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+16,Overdrive,Jakub Jankto,Getafe CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+17,Overdrive,Mathias Olivera,Getafe CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+18,Overdrive,Domingos Duarte,Granada CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+19,Overdrive,Santiago Arias,Granada CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+20,Overdrive,Raul Guti,Elche CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+21,Overdrive,Gonzalo Melero,Levante UD,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+22,Overdrive,Jorge de Frutos,Levante UD,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+23,Overdrive,Jose Campana,Levante UD,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+24,Overdrive,Radamel Falcao Garcia,Rayo Vallecano,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+25,Overdrive,Brais Mendez,RC Celta,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+26,Overdrive,Santi Mina,RC Celta,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+27,Overdrive,Adrian Embarba,RCD Espanyol,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+28,Overdrive,Javi Puado,RCD Espanyol,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+29,Overdrive,Nico Melamed,RCD Espanyol,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+30,Overdrive,Alex Remiro,Real Sociedad,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+31,Overdrive,Kang-in Lee,RCD Mallorca,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+32,Overdrive,Matthew Hoppe,RCD Mallorca,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+33,Overdrive,Gavi,FC Barcelona,yes,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+34,Overdrive,Juan Miranda,Real Betis,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+35,Overdrive,Hector Bellerin,Real Betis,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+36,Overdrive,Casemiro,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+37,Overdrive,Cristiano Ronaldo,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+38,Overdrive,Thibaut Courtois,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+39,Overdrive,Eduardo Camavinga,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+40,Overdrive,Raul,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+41,Overdrive,Rodrygo,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+42,Overdrive,Ruud van Nistelrooy,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+43,Overdrive,David Alaba,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+44,Overdrive,Toni Kroos,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+45,Overdrive,Mikel Oyarzabal,Real Sociedad,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+46,Overdrive,Diego Carlos,Sevilla FC,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+47,Overdrive,Goncalo Guedes,Valencia CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+48,Overdrive,Gabriel Paulista,Valencia CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+49,Overdrive,Maxi Gomez,Valencia CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+50,Overdrive,Paco Alcacer,Villarreal CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+1,Pitch Masters,Unai Vencedor,Athletic Club,no,no,no,
+2,Pitch Masters,Mario Hermoso,Atlético de Madrid,no,no,no,
+3,Pitch Masters,Ante Budimir,CA Osasuna,no,no,no,
+4,Pitch Masters,Jeremias Ledesma,Cadiz CF,no,no,no,
+5,Pitch Masters,Victor Laguardia,Deportivo Alaves,no,no,no,
+6,Pitch Masters,Lucas Boye,Elche CF,no,no,no,
+7,Pitch Masters,Tete Morente,Elche CF,no,no,no,
+8,Pitch Masters,Pedri,FC Barcelona,no,no,no,
+9,Pitch Masters,Jordi Alba,FC Barcelona,no,no,no,
+10,Pitch Masters,Nico Gonzalez,FC Barcelona,no,no,no,
+11,Pitch Masters,Jakub Jankto,Getafe CF,no,no,no,
+12,Pitch Masters,Carlos Bacca,Granada CF,no,no,no,
+13,Pitch Masters,Domingos Duarte,Granada CF,no,no,no,
+14,Pitch Masters,Roger Marti,Levante UD,no,no,no,
+15,Pitch Masters,Unai Lopez,Rayo Vallecano,no,no,no,
+16,Pitch Masters,Nolito,RC Celta,no,no,no,
+17,Pitch Masters,Sergi Gomez,RCD Espanyol,no,no,no,
+18,Pitch Masters,Takefusa Kubo,RCD Mallorca,no,no,no,
+19,Pitch Masters,Fer Nino,RCD Mallorca,no,no,no,
+20,Pitch Masters,Sergio Canales,Real Betis,no,no,no,
+21,Pitch Masters,Victor Ruiz,Real Betis,no,no,no,
+22,Pitch Masters,Eduardo Camavinga,Real Madrid,no,no,no,
+23,Pitch Masters,Gareth Bale,Real Madrid,no,no,no,
+24,Pitch Masters,David Silva,Real Sociedad,no,no,no,
+25,Pitch Masters,Erik Lamela,Sevilla FC,no,no,no,
+26,Pitch Masters,Diego Carlos,Sevilla FC,no,no,no,
+27,Pitch Masters,Maxi Gomez,Valencia CF,no,no,no,
+28,Pitch Masters,Carlos Soler,Valencia CF,no,no,no,
+29,Pitch Masters,Manu Trigueros,Villarreal CF,no,no,no,
+30,Pitch Masters,Yeremy Pino,Villarreal CF,no,no,no,
+1,Stained Glass,Iker Muniain,Athletic Club,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+2,Stained Glass,Unai Simon,Athletic Club,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+3,Stained Glass,Jan Oblak,Atlético de Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+4,Stained Glass,Joao Felix,Atlético de Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+5,Stained Glass,Marcos Llorente,Atlético de Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+6,Stained Glass,Antoine Griezmann,Atlético de Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+7,Stained Glass,Rodrigo de Paul,Atlético de Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+8,Stained Glass,Thomas Partey,Atlético de Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+9,Stained Glass,Chimy Avila,CA Osasuna,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+10,Stained Glass,Alex Fernandez,Cadiz CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+11,Stained Glass,Joselu,Deportivo Alaves,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+12,Stained Glass,Ansu Fati,FC Barcelona,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+13,Stained Glass,Sergio Busquets,FC Barcelona,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+14,Stained Glass,Frenkie de Jong,FC Barcelona,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+15,Stained Glass,Memphis Depay,FC Barcelona,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+16,Stained Glass,Pedri,FC Barcelona,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+17,Stained Glass,Sergino Dest,FC Barcelona,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+18,Stained Glass,Lucas Boye,Elche CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+19,Stained Glass,Mauro Arambarri,Getafe CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+20,Stained Glass,Darwin Machis,Granada CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+21,Stained Glass,Luis Suarez,Granada CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+22,Stained Glass,Roger Marti,Levante UD,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+23,Stained Glass,Iago Aspas,RC Celta,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+24,Stained Glass,Renato Tapia,RC Celta,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+25,Stained Glass,Raul de Tomas,RCD Espanyol,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+26,Stained Glass,Nabil Fekir,Real Betis,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+27,Stained Glass,Sergio Canales,Real Betis,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+28,Stained Glass,David Beckham,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+29,Stained Glass,Eden Hazard,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+30,Stained Glass,Federico Valverde,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+31,Stained Glass,Karim Benzema,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+32,Stained Glass,Luis Figo,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+33,Stained Glass,Luka Modric,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+34,Stained Glass,Takefusa Kubo,RCD Mallorca,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+35,Stained Glass,Vinicius Jr.,Real Madrid,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+36,Stained Glass,Alexander Isak,Real Sociedad,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+37,Stained Glass,Ander Barrenetxea,Real Sociedad,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+38,Stained Glass,Carlos Vela,Real Sociedad,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+39,Stained Glass,Mikel Merino,Real Sociedad,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+40,Stained Glass,David Silva,Real Sociedad,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+41,Stained Glass,Ivan Rakitic,Sevilla FC,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+42,Stained Glass,Jules Kounde,Sevilla FC,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+43,Stained Glass,Youssef En-Nesyri,Sevilla FC,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+44,Stained Glass,Carlos Soler,Valencia CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+45,Stained Glass,Hugo Duro,Valencia CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+46,Stained Glass,Jose Luis Gaya,Valencia CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+47,Stained Glass,Yunus Musah,Valencia CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+48,Stained Glass,Gerard Moreno,Villarreal CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+49,Stained Glass,Pau Torres,Villarreal CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+50,Stained Glass,Samuel Chukwueze,Villarreal CF,no,no,no,Hobby-exclusive case-hit short print insert; no documented parallels
+1,Will to Win,Inaki Williams,Athletic Club,no,no,no,
+2,Will to Win,Nico Williams,Athletic Club,yes,no,no,
+3,Will to Win,Unai Simon,Athletic Club,no,no,no,
+4,Will to Win,Rodrigo de Paul,Atlético de Madrid,no,no,no,
+5,Will to Win,Roberto Torres,CA Osasuna,no,no,no,
+6,Will to Win,Choco Lozano,Cadiz CF,no,no,no,
+7,Will to Win,Matt Miazga,Deportivo Alaves,no,no,no,
+8,Will to Win,Pere Milla,Elche CF,no,no,no,
+9,Will to Win,Frenkie de Jong,FC Barcelona,no,no,no,
+10,Will to Win,Gerard Pique,FC Barcelona,no,no,no,
+11,Will to Win,Pedri,FC Barcelona,no,no,no,
+12,Will to Win,David Soria,Getafe CF,no,no,no,
+13,Will to Win,Vitolo,Getafe CF,no,no,no,
+14,Will to Win,Darwin Machis,Granada CF,no,no,no,
+15,Will to Win,Antonio Puertas,Granada CF,no,no,no,
+16,Will to Win,Gonzalo Melero,Levante UD,no,no,no,
+17,Will to Win,Enis Bardhi,Levante UD,no,no,no,
+18,Will to Win,Sergi Guardiola,Rayo Vallecano,no,no,no,
+19,Will to Win,Iago Aspas,RC Celta,no,no,no,
+20,Will to Win,Nolito,RC Celta,no,no,no,
+21,Will to Win,Renato Tapia,RC Celta,no,no,no,
+22,Will to Win,Javi Puado,RCD Espanyol,no,no,no,
+23,Will to Win,Raul de Tomas,RCD Espanyol,no,no,no,
+24,Will to Win,Sergi Gomez,RCD Espanyol,no,no,no,
+25,Will to Win,Amath Ndiaye,RCD Mallorca,no,no,no,
+26,Will to Win,Kang-in Lee,RCD Mallorca,no,no,no,
+27,Will to Win,Willian Jose,Real Betis,no,no,no,
+28,Will to Win,William Carvalho,Real Betis,no,no,no,
+29,Will to Win,Eder Militao,Real Madrid,no,no,no,
+30,Will to Win,Marco Asensio,Real Madrid,no,no,no,
+31,Will to Win,David Silva,Real Sociedad,no,no,no,
+32,Will to Win,Mikel Oyarzabal,Real Sociedad,no,no,no,
+33,Will to Win,Joan Jordan,Sevilla FC,no,no,no,
+34,Will to Win,Youssef En-Nesyri,Sevilla FC,no,no,no,
+35,Will to Win,Carlos Soler,Valencia CF,no,no,no,
+36,Will to Win,Goncalo Guedes,Valencia CF,no,no,no,
+37,Will to Win,Denis Cheryshev,Valencia CF,no,no,no,
+38,Will to Win,Yunus Musah,Valencia CF,no,no,no,
+39,Will to Win,Alfonso Pedraza,Villarreal CF,no,no,no,
+40,Will to Win,Gerard Moreno,Villarreal CF,no,no,no,
+AM-LV,Autographs Mosaic,Luciano Vietto,Villarreal CF,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-MA,Autographs Mosaic,Marco Asensio,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-MO,Autographs Mosaic,Mathias Olivera,Getafe CF,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-MH,Autographs Mosaic,Matthew Hoppe,RCD Mallorca,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-JJ,Autographs Mosaic,Jakub Jankto,Getafe CF,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-NG,Autographs Mosaic,Nico Gaitan,Atlético de Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-RRI,Autographs Mosaic,Rodri,Atlético de Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-TPA,Autographs Mosaic,Thomas Partey,Atlético de Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-D,Autographs Mosaic,Deco,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-DM,Autographs Mosaic,Diego Maradona,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-EG,Autographs Mosaic,Eric Garcia,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-GL,Autographs Mosaic,Gary Lineker,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-FGO,Autographs Mosaic,Luis Figo,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-JF,Autographs Mosaic,Juan Foyth,Villarreal CF,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-PRI,Autographs Mosaic,Pedri,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-PT,Autographs Mosaic,Pau Torres,Villarreal CF,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-SD,Autographs Mosaic,Sergino Dest,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-TH,Autographs Mosaic,Thierry Henry,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-R,Autographs Mosaic,Rodrygo,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-ARM,Autographs Mosaic,Adrian Ramos,Granada CF,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-NAR,Autographs Mosaic,Nestor Araujo,RC Celta,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-PLZ,Autographs Mosaic,Pau Lopez,RCD Espanyol,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-AGU,Autographs Mosaic,Andres Guardado,Real Betis,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-CR7,Autographs Mosaic,Cristiano Ronaldo,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-EH,Autographs Mosaic,Eden Hazard,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-RV,Autographs Mosaic,Raphael Varane,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-RVN,Autographs Mosaic,Ruud van Nistelrooy,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-TC,Autographs Mosaic,Thibaut Courtois,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-DRE,Autographs Mosaic,Diego Reyes,Real Sociedad,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-FTR,Autographs Mosaic,Ferran Torres,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+AM-JCA,Autographs Mosaic,Joao Cancelo,Valencia CF,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+1,Scripts Mosaic,Aymeric Laporte,Athletic Club,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+2,Scripts Mosaic,Iker Muniain,Athletic Club,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+5,Scripts Mosaic,Rodrigo de Paul,Atlético de Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+6,Scripts Mosaic,Ansu Fati,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+7,Scripts Mosaic,Carles Puyol,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+8,Scripts Mosaic,Dani Alves,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+9,Scripts Mosaic,Javier Mascherano,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+12,Scripts Mosaic,Malcom,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+13,Scripts Mosaic,Marc-Andre ter Stegen,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+15,Scripts Mosaic,Enis Bardhi,Levante UD,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+16,Scripts Mosaic,Neymar Jr,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+17,Scripts Mosaic,Yerry Mina,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+19,Scripts Mosaic,Sergi Roberto,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+20,Scripts Mosaic,Renato Tapia,RC Celta,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+22,Scripts Mosaic,Giovani Lo Celso,Real Betis,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+23,Scripts Mosaic,Angel Di Maria,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+25,Scripts Mosaic,David Beckham,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+26,Scripts Mosaic,Federico Valverde,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+29,Scripts Mosaic,Mikel Oyarzabal,Real Sociedad,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+31,Scripts Mosaic,Raul,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+32,Scripts Mosaic,Vinicius Jr.,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+33,Scripts Mosaic,Toni Kroos,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+34,Scripts Mosaic,Xabi Alonso,Real Madrid,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+35,Scripts Mosaic,Carlos Vela,Real Sociedad,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+36,Scripts Mosaic,Diego Carlos,Sevilla FC,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+37,Scripts Mosaic,Ever Banega,Sevilla FC,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+41,Scripts Mosaic,Luuk de Jong,FC Barcelona,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+43,Scripts Mosaic,Yeremy Pino,Villarreal CF,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+44,Scripts Mosaic,Goncalo Guedes,Valencia CF,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+47,Scripts Mosaic,Mathieu Flamini,Getafe CF,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends
+48,Scripts Mosaic,Yunus Musah,Valencia CF,no,yes,no,Certified on-card autograph; features current LaLiga players and retired legends

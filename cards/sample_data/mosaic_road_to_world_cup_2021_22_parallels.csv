@@ -1,0 +1,62 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Mosaic,,no,no
+Base,Red Mosaic,,no,no
+Base,Silver,,no,no
+Base,Blue Pulsar,,no,no
+Base,Gold Pulsar,,no,no
+Base,Red Pulsar,,no,no
+Base,Genesis,,no,no
+Base,Reactive Blue,,no,no
+Base,Reactive Gold,,no,no
+Base,Reactive Purple,,no,no
+Base,Reactive Red,,no,no
+Base,Choice Peacock,,no,no
+Base,Choice Red Green,,no,no
+Base,Blue Mosaic,99,no,no
+Base,Purple Mosaic,49,no,no
+Base,Orange Fluorescent,25,no,no
+Base,Pink Mosaic,25,no,no
+Base,Choice Red Gold,88,no,no
+Base,Gold Fluorescent,10,no,no
+Base,Gold Mosaic,10,no,no
+Base,Pink Fluorescent,10,no,no
+Base,Choice Black Gold,8,no,no
+Base,Black,1,no,no
+Base,Choice Nebula,1,no,no
+Auto Mosaic,Orange Fluorescent,50,yes,no
+Auto Mosaic,Purple,50,yes,no
+Auto Mosaic,Choice Fusion Red,,yes,no
+Auto Mosaic,Gold,10,yes,no
+Auto Mosaic,Pink Fluorescent,10,yes,no
+Auto Mosaic,Gold Fluorescent,10,yes,no
+Auto Mosaic,Choice Black Gold,8,yes,no
+Auto Mosaic,Black,1,yes,no
+Scripts Mosaic,Orange Fluorescent,50,yes,no
+Scripts Mosaic,Purple,50,yes,no
+Scripts Mosaic,Choice Fusion Red,,yes,no
+Scripts Mosaic,Gold,10,yes,no
+Scripts Mosaic,Pink Fluorescent,10,yes,no
+Scripts Mosaic,Gold Fluorescent,10,yes,no
+Scripts Mosaic,Choice Black Gold,8,yes,no
+Scripts Mosaic,Black,1,yes,no
+Breakaway,Purple,50,no,no
+Breakaway,Orange Fluorescent,25,no,no
+Breakaway,Gold Fluorescent,10,no,no
+Breakaway,Pink Fluorescent,10,no,no
+Give and Go,Purple,50,no,no
+Give and Go,Orange Fluorescent,25,no,no
+Give and Go,Gold Fluorescent,10,no,no
+Give and Go,Pink Fluorescent,10,no,no
+Will to Win,Purple,50,no,no
+Will to Win,Orange Fluorescent,25,no,no
+Will to Win,Gold Fluorescent,10,no,no
+Will to Win,Pink Fluorescent,10,no,no
+Montage,White,25,no,no
+Montage,Gold,10,no,no
+Montage,Black,1,no,no
+Pitch Masters,White,25,no,no
+Pitch Masters,Gold,10,no,no
+Pitch Masters,Black,1,no,no
+International Men of Mastery,White,25,no,no
+International Men of Mastery,Gold,10,no,no
+International Men of Mastery,Black,1,no,no
