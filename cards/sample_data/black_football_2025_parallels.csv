@@ -1,0 +1,109 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Royal,99,no,no
+Base,Sapphire,50,no,no
+Base,Citrine,30,no,no
+Base,Emerald,15,no,no
+Base,Ruby,12,no,no
+Base,Gold,10,no,no
+Base,Platinum,1,no,no
+Base Rookies,Royal,99,no,no
+Base Rookies,Sapphire,50,no,no
+Base Rookies,Citrine,30,no,no
+Base Rookies,Emerald,15,no,no
+Base Rookies,Ruby,11,no,no
+Base Rookies,Gold,10,no,no
+Base Rookies,Platinum,1,no,no
+Base Autographs,Sapphire,50,yes,no
+Base Autographs,Emerald,10,yes,no
+Base Autographs,Gold,5,yes,no
+Base Autographs,Platinum,1,yes,no
+Base Rookies Autographs,Base,199,yes,no
+Base Rookies Autographs,Royal,99,yes,no
+Base Rookies Autographs,Sapphire,50,yes,no
+Base Rookies Autographs,Citrine,25,yes,no
+Base Rookies Autographs,Emerald,15,yes,no
+Base Rookies Autographs,Gold,10,yes,no
+Base Rookies Autographs,Platinum,1,yes,no
+Blacked Out Jersey Autos,Base,50,yes,yes
+Blacked Out Jersey Autos,Prime,25,yes,yes
+Blacked Out Jersey Autos,Ruby,20,yes,yes
+Blacked Out Jersey Autos,Laundry Tag,5,yes,yes
+Blacked Out Jersey Autos,Brand Logo,2,yes,yes
+Blacked Out Jersey Autos,Shield,1,yes,yes
+Hall Mates Dual Autographs,Base,,yes,no
+Hall Mates Dual Autographs,Royal,25,yes,no
+Hall Mates Dual Autographs,Citrine,15,yes,no
+Hall Mates Dual Autographs,Emerald,10,yes,no
+Hall Mates Dual Autographs,Gold,5,yes,no
+Hall Mates Dual Autographs,Platinum,1,yes,no
+Instant Impact Ink,Base,,yes,no
+Instant Impact Ink,Royal,,yes,no
+Instant Impact Ink,Emerald,,yes,no
+Instant Impact Ink,Gold,10,yes,no
+Instant Impact Ink,Platinum,1,yes,no
+Metallic Marks,Royal,,yes,no
+Metallic Marks,Emerald,25,yes,no
+Metallic Marks,Gold,10,yes,no
+Metallic Marks,Platinum,1,yes,no
+Night Lights Signatures,Royal,25,yes,no
+Night Lights Signatures,Emerald,15,yes,no
+Night Lights Signatures,Gold,10,yes,no
+Night Lights Signatures,Platinum,1,yes,no
+Rookie Patch Autographs,Royal,199,yes,yes
+Rookie Patch Autographs,Citrine,99,yes,yes
+Rookie Patch Autographs,Emerald,25,yes,yes
+Rookie Patch Autographs,Ruby,20,yes,yes
+Rookie Patch Autographs,Gold,10,yes,yes
+Rookie Patch Autographs,Platinum,1,yes,yes
+Rookie Signature Materials,Base,,yes,yes
+Rookie Signature Materials,Royal,99,yes,yes
+Rookie Signature Materials,Citrine,50,yes,yes
+Rookie Signature Materials,Emerald,25,yes,yes
+Rookie Signature Materials,Ruby,20,yes,yes
+Rookie Signature Materials,Gold,10,yes,yes
+Rookie Signature Materials,Platinum,1,yes,yes
+Sizeable Signatures Rookie Jersey,Base,99,yes,yes
+Sizeable Signatures Rookie Jersey,Royal,50,yes,yes
+Sizeable Signatures Rookie Jersey,Citrine,50,yes,yes
+Sizeable Signatures Rookie Jersey,Ruby,20,yes,yes
+Sizeable Signatures Rookie Jersey,Emerald,5,yes,yes
+Sizeable Signatures Rookie Jersey,Gold,2,yes,yes
+Sizeable Signatures Rookie Jersey,Platinum,1,yes,yes
+Spotlight Signatures,Emerald,15,yes,no
+Spotlight Signatures,Gold,10,yes,no
+Spotlight Signatures,Platinum,1,yes,no
+Components Triple Relics,Base,199,no,yes
+Components Triple Relics,Royal,149,no,yes
+Components Triple Relics,Citrine,50,no,yes
+Components Triple Relics,Emerald,25,no,yes
+Components Triple Relics,Ruby,25,no,yes
+Components Triple Relics,Gold,10,no,yes
+Components Triple Relics,Platinum,1,no,yes
+Dusk 2 Dawn Dual Relics,Base,199,no,yes
+Dusk 2 Dawn Dual Relics,Royal,149,no,yes
+Dusk 2 Dawn Dual Relics,Citrine,50,no,yes
+Dusk 2 Dawn Dual Relics,Emerald,25,no,yes
+Dusk 2 Dawn Dual Relics,Ruby,25,no,yes
+Dusk 2 Dawn Dual Relics,Gold,10,no,yes
+Dusk 2 Dawn Dual Relics,Platinum,1,no,yes
+Futuristic Relics,Base,199,no,yes
+Futuristic Relics,Royal,149,no,yes
+Futuristic Relics,Citrine,50,no,yes
+Futuristic Relics,Emerald,25,no,yes
+Futuristic Relics,Ruby,25,no,yes
+Futuristic Relics,Gold,10,no,yes
+Futuristic Relics,Platinum,1,no,yes
+Sizeable Rookie Memorabilia,Base,199,no,yes
+Sizeable Rookie Memorabilia,Royal,149,no,yes
+Sizeable Rookie Memorabilia,Citrine,50,no,yes
+Sizeable Rookie Memorabilia,Emerald,25,no,yes
+Sizeable Rookie Memorabilia,Ruby,25,no,yes
+Sizeable Rookie Memorabilia,Gold,10,no,yes
+Sizeable Rookie Memorabilia,Platinum,1,no,yes
+Starlight Materials,Base,199,no,yes
+Starlight Materials,Royal,149,no,yes
+Starlight Materials,Citrine,50,no,yes
+Starlight Materials,Emerald,25,no,yes
+Starlight Materials,Ruby,25,no,yes
+Starlight Materials,Gold,10,no,yes
+Starlight Materials,Platinum,1,no,yes
