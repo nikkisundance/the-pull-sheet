@@ -1,0 +1,375 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+BAV-AG,Base Autographs,Aljamain Sterling,Featherweight,no,yes,no,
+BAV-AH,Base Autographs,Anthony Hernandez,Middleweight,no,yes,no,
+BAV-AL,Base Autographs,Amanda Lemos,Women's Strawweight,no,yes,no,
+BAV-AN,Base Autographs,Amanda Nunes,Women's Bantamweight,no,yes,no,
+BAV-AP,Base Autographs,Alex Perez,Flyweight,no,yes,no,
+BAV-AR,Base Autographs,Aleksandar Rakic,Heavyweight,no,yes,no,
+BAV-AS,Base Autographs,Anderson Silva,Middleweight,no,yes,no,
+BAV-AV,Base Autographs,Alexander Volkov,Heavyweight,no,yes,no,
+BAV-AY,Base Autographs,Adrian Yanez,Bantamweight,no,yes,no,
+BAV-BD,Base Autographs,Beneil Dariush,Lightweight,no,yes,no,
+BAV-BM,Base Autographs,Belal Muhammad,Welterweight,no,yes,no,
+BAV-BO,Base Autographs,Brian Ortega,Lightweight,no,yes,no,
+BAV-CC,Base Autographs,Colby Covington,Welterweight,no,yes,no,
+BAV-CL,Base Autographs,Chuck Liddell,Light Heavyweight,no,yes,no,
+BAV-CM,Base Autographs,Conor McGregor,Welterweight,no,yes,no,
+BAV-CP,Base Autographs,Carlos Prates,Welterweight,no,yes,no,
+BAV-CU,Base Autographs,Carlos Ulberg,Light Heavyweight,no,yes,no,
+BAV-DC,Base Autographs,Daniel Cormier,Heavyweight,no,yes,no,
+BAV-DE,Base Autographs,Donald Cerrone,Lightweight,no,yes,no,
+BAV-DH,Base Autographs,Daniel Hooker,Lightweight,no,yes,no,
+BAV-DL,Base Autographs,Diego Lopes,Featherweight,no,yes,no,
+BAV-FM,Base Autographs,Frank Mir,Heavyweight,no,yes,no,
+BAV-GS,Base Autographs,Georges St-Pierre,Welterweight,no,yes,no,
+BAV-JA,Base Autographs,Jessica Andrade,Women's Strawweight,no,yes,no,
+BAV-JE,Base Autographs,Josh Emmett,Featherweight,no,yes,no,
+BAV-JI,Base Autographs,Jiri Prochazka,Light Heavyweight,no,yes,no,
+BAV-JJ,Base Autographs,Jasmine Jasudavicius,Women's Flyweight,no,yes,no,
+BAV-JP,Base Autographs,Joe Pyfer,Middleweight,no,yes,no,
+BAV-JS,Base Autographs,Jean Silva,Featherweight,no,yes,no,
+BAV-KH,Base Autographs,Kevin Holland,Welterweight,no,yes,no,
+BAV-KN,Base Autographs,Khabib Nurmagomedov,Lightweight,no,yes,no,
+BAV-KV,Base Autographs,Ketlen Vieira,Women's Bantamweight,no,yes,no,
+BAV-LE,Base Autographs,Leon Edwards,Welterweight,no,yes,no,
+BAV-LM,Base Autographs,Lerone Murphy,Featherweight,no,yes,no,
+BAV-MB,Base Autographs,Maycee Barber,Women's Flyweight,no,yes,no,
+BAV-MC,Base Autographs,Macy Chiasson,Women's Bantamweight,no,yes,no,
+BAV-MD,Base Autographs,Mackenzie Dern,Women's Strawweight,no,yes,no,
+BAV-MG,Base Autographs,Mateusz Gamrot,Lightweight,no,yes,no,
+BAV-MH,Base Autographs,Max Holloway,Welterweight,no,yes,no,
+BAV-MK,Base Autographs,Manel Kape,Flyweight,no,yes,no,
+BAV-MM,Base Autographs,Michael Morales,Welterweight,no,yes,no,
+BAV-MO,Base Autographs,Myktybek Orolbai,Welterweight,no,yes,no,
+BAV-MP,Base Autographs,Michael Page,Middleweight,no,yes,no,
+BAV-RD,Base Autographs,Reinier de Ridder,Light Heavyweight,no,yes,no,
+BAV-RN,Base Autographs,Rose Namajunas,Women's Flyweight,no,yes,no,
+BAV-RR,Base Autographs,Raul Rosas,Bantamweight,no,yes,no,
+BAV-SE,Base Autographs,Stephen Erceg,Flyweight,no,yes,no,
+BAV-SO,Base Autographs,Sean O'Malley,Bantamweight,no,yes,no,
+BAV-SS,Base Autographs,Sean Strickland,Middleweight,no,yes,no,
+BAV-TA,Base Autographs,Tom Aspinall,Heavyweight,no,yes,no,
+BAV-TR,Base Autographs,Tabatha Ricci,Women's Strawweight,no,yes,no,
+BAV-UN,Base Autographs,Umar Nurmagomedov,Bantamweight,no,yes,no,
+BAV-VJ,Base Autographs,Virna Jandiroba,Women's Strawweight,no,yes,no,
+BAV-VS,Base Autographs,Valentina Shevchenko,Women's Flyweight,no,yes,no,
+BAV-YR,Base Autographs,Yair Rodríguez,Featherweight,no,yes,no,
+BAV-YS,Base Autographs,Yadong Song,Bantamweight,no,yes,no,
+BAV-YX,Base Autographs,Yan Xiaonan,Women's Strawweight,no,yes,no,
+HZS-AA,Horizon Signatures,Arnold Allen,Featherweight,no,yes,no,
+HZS-AG,Horizon Signatures,Alexa Grasso,Women's Flyweight,no,yes,no,
+HZS-AP,Horizon Signatures,Alex Pereira,Heavyweight,no,yes,no,
+HZS-BM,Horizon Signatures,Brandon Moreno,Flyweight,no,yes,no,
+HZS-BN,Horizon Signatures,Bo Nickal,Middleweight,no,yes,no,
+HZS-BR,Horizon Signatures,Brandon Royval,Flyweight,no,yes,no,
+HZS-CB,Horizon Signatures,Caio Borralho,Middleweight,no,yes,no,
+HZS-CG,Horizon Signatures,Ciryl Gane,Heavyweight,no,yes,no,
+HZS-CS,Horizon Signatures,Cory Sandhagen,Bantamweight,no,yes,no,
+HZS-DZ,Horizon Signatures,Daniel Zellhuber,Lightweight,no,yes,no,
+HZS-IG,Horizon Signatures,Ian Machado Garry,Welterweight,no,yes,no,
+HZS-IM,Horizon Signatures,Islam Makhachev,Welterweight,no,yes,no,
+HZS-JP,Horizon Signatures,Julianna Peña,Women's Bantamweight,no,yes,no,
+HZS-JV,Horizon Signatures,Joshua Van,Flyweight,no,yes,no,
+HZS-KA,Horizon Signatures,Kai Asakura,Bantamweight,no,yes,no,
+HZS-KH,Horizon Signatures,Kayla Harrison,Women's Bantamweight,no,yes,no,
+HZS-KK,Horizon Signatures,Kai Kara-France,Flyweight,no,yes,no,
+HZS-MC,Horizon Signatures,Michael Chandler,Lightweight,no,yes,no,
+HZS-PT,Horizon Signatures,Payton Talbott,Bantamweight,no,yes,no,
+HZS-PY,Horizon Signatures,Petr Yan,Bantamweight,no,yes,no,
+HZS-RE,Horizon Signatures,Rashad Evans,Light Heavyweight,no,yes,no,
+HZS-RM,Horizon Signatures,Renato Moicano,Lightweight,no,yes,no,
+HZS-RP,Horizon Signatures,Raquel Pennington,Women's Bantamweight,no,yes,no,
+HZS-ST,Horizon Signatures,Stephen Thompson,Welterweight,no,yes,no,
+HZS-TT,Horizon Signatures,Tatsuro Taira,Flyweight,no,yes,no,
+HZS-ZW,Horizon Signatures,Zhang Weili,Women's Flyweight,no,yes,no,
+FGA-AG,Fight Glove Relic Autographs,Alexa Grasso,Women's Flyweight,no,yes,yes,
+FGA-AP,Fight Glove Relic Autographs,Alexandre Pantoja,Flyweight,no,yes,yes,
+FGA-AV,Fight Glove Relic Autographs,Alexander Volkanovski,Featherweight,no,yes,yes,
+FGA-CO,Fight Glove Relic Autographs,Charles Oliveira,Lightweight,no,yes,yes,
+FGA-DD,Fight Glove Relic Autographs,Dricus Du Plessis,Middleweight,no,yes,yes,
+FGA-DP,Fight Glove Relic Autographs,Dustin Poirier,Lightweight,no,yes,yes,
+FGA-IA,Fight Glove Relic Autographs,Israel Adesanya,Middleweight,no,yes,yes,
+FGA-IM,Fight Glove Relic Autographs,Islam Makhachev,Welterweight,no,yes,yes,
+FGA-JD,Fight Glove Relic Autographs,Jack Della Maddalena,Welterweight,no,yes,yes,
+FGA-JG,Fight Glove Relic Autographs,Justin Gaethje,Lightweight,no,yes,yes,
+FGA-JJ,Fight Glove Relic Autographs,Jon Jones,Heavyweight,no,yes,yes,
+FGA-KC,Fight Glove Relic Autographs,Khamzat Chimaev,Middleweight,no,yes,yes,
+FGA-KH,Fight Glove Relic Autographs,Kayla Harrison,Women's Bantamweight,no,yes,yes,
+FGA-MA,Fight Glove Relic Autographs,Magomed Ankalaev,Light Heavyweight,no,yes,yes,
+FGA-MD,Fight Glove Relic Autographs,Merab Dvalishvili,Bantamweight,no,yes,yes,
+FGA-MH,Fight Glove Relic Autographs,Max Holloway,Welterweight,no,yes,yes,
+FGA-PE,Fight Glove Relic Autographs,Alex Pereira,Heavyweight,no,yes,yes,
+FGA-PP,Fight Glove Relic Autographs,Paddy Pimblett,Lightweight,no,yes,yes,
+FGA-SO,Fight Glove Relic Autographs,Sean O'Malley,Bantamweight,no,yes,yes,
+FGA-SR,Fight Glove Relic Autographs,Shavkat Rakhmonov,Welterweight,no,yes,yes,
+FGA-TA,Fight Glove Relic Autographs,Tom Aspinall,Heavyweight,no,yes,yes,
+FGA-TS,Fight Glove Relic Autographs,Tatiana Suarez,Women's Strawweight,no,yes,yes,
+FGA-VS,Fight Glove Relic Autographs,Valentina Shevchenko,Women's Flyweight,no,yes,yes,
+FGA-ZW,Fight Glove Relic Autographs,Zhang Weili,Women's Flyweight,no,yes,yes,
+VRA-AP,Relic Autographs,Alexandre Pantoja,Flyweight,no,yes,yes,
+VRA-AT,Relic Autographs,Arman Tsarukyan,Lightweight,no,yes,yes,
+VRA-AV,Relic Autographs,Alexander Volkanovski,Featherweight,no,yes,yes,
+VRA-CH,Relic Autographs,Chase Hooper,Lightweight,no,yes,yes,
+VRA-CO,Relic Autographs,Charles Oliveira,Lightweight,no,yes,yes,
+VRA-DD,Relic Autographs,Dricus Du Plessis,Middleweight,no,yes,yes,
+VRA-DP,Relic Autographs,Dustin Poirier,Lightweight,no,yes,yes,
+VRA-EB,Relic Autographs,Erin Blanchfield,Women's Flyweight,no,yes,yes,
+VRA-IA,Relic Autographs,Israel Adesanya,Middleweight,no,yes,yes,
+VRA-JD,Relic Autographs,Jack Della Maddalena,Welterweight,no,yes,yes,
+VRA-JG,Relic Autographs,Justin Gaethje,Lightweight,no,yes,yes,
+VRA-JJ,Relic Autographs,Jon Jones,Heavyweight,no,yes,yes,
+VRA-KC,Relic Autographs,Khamzat Chimaev,Middleweight,no,yes,yes,
+VRA-MD,Relic Autographs,Merab Dvalishvili,Bantamweight,no,yes,yes,
+VRA-MF,Relic Autographs,Manon Fiorot,Women's Flyweight,no,yes,yes,
+VRA-NC,Relic Autographs,Natalia Cristina da Silva,Women's Flyweight,no,yes,yes,
+VRA-ND,Relic Autographs,Norma Dumont,Women's Bantamweight,no,yes,yes,
+VRA-NI,Relic Autographs,Nassourdine Imavov,Middleweight,no,yes,yes,
+VRA-PP,Relic Autographs,Paddy Pimblett,Lightweight,no,yes,yes,
+VRA-SB,Relic Autographs,Sean Brady,Welterweight,no,yes,yes,
+VRA-TC,Relic Autographs,Tracy Cortez,Women's Flyweight,no,yes,yes,
+RRA-AA,Rookie Relic Autographs,Alexia Thainara,Women's Strawweight,yes,yes,yes,
+RRA-AG,Rookie Relic Autographs,Gautier Ateba,Middleweight,yes,yes,yes,
+RRA-AL,Rookie Relic Autographs,Andre Lima,Flyweight,yes,yes,yes,
+RRA-AP,Rookie Relic Autographs,Aaron Pico,Featherweight,yes,yes,yes,
+RRA-AS,Rookie Relic Autographs,Andreas Gustafsson,Welterweight,yes,yes,yes,
+RRA-AV,Rookie Relic Autographs,Austin Vanderford,Welterweight,yes,yes,yes,
+RRA-BB,Rookie Relic Autographs,Bruna Brasil,Women's Strawweight,yes,yes,yes,
+RRA-CC,Rookie Relic Autographs,Clayton Carpenter,Flyweight,yes,yes,yes,
+RRA-CH,Rookie Relic Autographs,Chang Ho Lee,Bantamweight,yes,yes,yes,
+RRA-CL,Rookie Relic Autographs,Carlos Leal,Welterweight,no,yes,yes,
+RRA-CP,Rookie Relic Autographs,Chris Padilla,Lightweight,yes,yes,yes,
+RRA-DB,Rookie Relic Autographs,Dione Barbosa,Women's Flyweight,yes,yes,yes,
+RRA-DO,Rookie Relic Autographs,David Onama,Featherweight,no,yes,yes,
+RRA-DS,Rookie Relic Autographs,Daniel Santos,Featherweight,yes,yes,yes,
+RRA-ES,Rookie Relic Autographs,Elijah Smith,Bantamweight,yes,yes,yes,
+RRA-FL,Rookie Relic Autographs,Felipe Lima,Featherweight,yes,yes,yes,
+RRA-GS,Rookie Relic Autographs,Gabriel Santos,Featherweight,yes,yes,yes,
+RRA-HA,Rookie Relic Autographs,Hyder Amil,Featherweight,yes,yes,yes,
+RRA-JA,Rookie Relic Autographs,Jaqueline Amorim,Women's Strawweight,yes,yes,yes,
+RRA-JC,Rookie Relic Autographs,Jacqueline Cavalcanti,Women's Bantamweight,yes,yes,yes,
+RRA-JJ,Rookie Relic Autographs,JJ Aldrich,Women's Flyweight,no,yes,yes,
+RRA-JL,Rookie Relic Autographs,JeongYeong Lee,Featherweight,yes,yes,yes,
+RRA-JY,Rookie Relic Autographs,Joo Sang Yoo,Featherweight,yes,yes,yes,
+RRA-KF,Rookie Relic Autographs,Kaue Fernandes,Lightweight,yes,yes,yes,
+RRA-KS,Rookie Relic Autographs,Kody Steele,Lightweight,yes,yes,yes,
+RRA-LK,Rookie Relic Autographs,Lone'er Kavanagh,Flyweight,yes,yes,yes,
+RRA-MA,Rookie Relic Autographs,Mansur Abdul-Malik,Middleweight,yes,yes,yes,
+RRA-MI,Rookie Relic Autographs,Michael Aswell,Featherweight,yes,yes,yes,
+RRA-MM,Rookie Relic Autographs,MarQuel Mederos,Lightweight,yes,yes,yes,
+RRA-MN,Rookie Relic Autographs,Michael Parkin,Heavyweight,yes,yes,yes,
+RRA-MP,Rookie Relic Autographs,Mario Pinto,Heavyweight,yes,yes,yes,
+RRA-MS,Rookie Relic Autographs,Shi Ming,Women's Strawweight,no,yes,yes,
+RRA-MT,Rookie Relic Autographs,Marco Silva,,yes,yes,yes,
+RRA-MW,Rookie Relic Autographs,Malcolm Wellmaker,Bantamweight,yes,yes,yes,
+RRA-NR,Rookie Relic Autographs,Nursulton Ruziboev,Middleweight,no,yes,yes,
+RRA-PP,Rookie Relic Autographs,Patricio Freire,Featherweight,no,yes,yes,
+RRA-QS,Rookie Relic Autographs,Quillan Salkilld,Lightweight,yes,yes,yes,
+RRA-RE,Rookie Relic Autographs,Rafael Estevam,Bantamweight,yes,yes,yes,
+RRA-RT,Rookie Relic Autographs,Rei Tsuruya,Flyweight,yes,yes,yes,
+RRA-RU,Rookie Relic Autographs,Zhu Rong,Lightweight,yes,yes,yes,
+RRA-SK,Rookie Relic Autographs,Seok Hyeon Ko,Welterweight,yes,yes,yes,
+RRA-TF,Rookie Relic Autographs,Torrez Finney,Middleweight,yes,yes,yes,
+RRA-TN,Rookie Relic Autographs,Tom Nolan,Lightweight,yes,yes,yes,
+RRA-TT,Rookie Relic Autographs,Tallison Teixeira,Heavyweight,yes,yes,yes,
+RRA-WC,Rookie Relic Autographs,Wang Cong,Women's Flyweight,no,yes,yes,
+RRA-YZ,Rookie Relic Autographs,Youssef Zalal,Featherweight,no,yes,yes,
+CC-1,Celestial Combos,Sean O'Malley; Merab Dvalishvili,,no,no,no,
+CC-2,Celestial Combos,Valentina Shevchenko; Zhang Weili,,no,no,no,
+CC-3,Celestial Combos,Jack Della Maddalena; Islam Makhachev,,no,no,no,
+CC-4,Celestial Combos,Charles Oliveira; Ilia Topuria,,no,no,no,
+CC-5,Celestial Combos,Alexandre Pantoja; Joshua Van,,no,no,no,
+CC-6,Celestial Combos,Amanda Nunes; Kayla Harrison,,no,no,no,
+CC-7,Celestial Combos,Magomed Ankalaev; Alex Pereira,,no,no,no,
+CC-8,Celestial Combos,Dricus Du Plessis; Khamzat Chimaev,,no,no,no,
+CC-9,Celestial Combos,Tom Aspinall; Ciryl Gane,,no,no,no,
+CC-10,Celestial Combos,Dustin Poirier; Conor McGregor,,no,no,no,
+CM-1,Cemented,Tom Aspinall,Heavyweight,no,no,no,Case hit
+CM-2,Cemented,Charles Oliveira,Lightweight,no,no,no,Case hit
+CM-3,Cemented,Israel Adesanya,Middleweight,no,no,no,Case hit
+CM-4,Cemented,Kayla Harrison,Women's Bantamweight,no,no,no,Case hit
+CM-5,Cemented,Sean O'Malley,Bantamweight,no,no,no,Case hit
+CM-6,Cemented,Alexa Grasso,Women's Flyweight,no,no,no,Case hit
+CM-7,Cemented,Anderson Silva,Middleweight,no,no,no,Case hit
+CM-8,Cemented,Dricus Du Plessis,Middleweight,no,no,no,Case hit
+CM-9,Cemented,Leon Edwards,Welterweight,no,no,no,Case hit
+CM-10,Cemented,Alexandre Pantoja,Flyweight,no,no,no,Case hit
+CM-11,Cemented,Chuck Liddell,Light Heavyweight,no,no,no,Case hit
+CM-12,Cemented,Jiri Prochazka,Light Heavyweight,no,no,no,Case hit
+CM-13,Cemented,Jon Jones,Heavyweight,no,no,no,Case hit
+CM-14,Cemented,Conor McGregor,Welterweight,no,no,no,Case hit
+CM-15,Cemented,Rose Namajunas,Women's Flyweight,no,no,no,Case hit
+CM-16,Cemented,Sean Strickland,Middleweight,no,no,no,Case hit
+CM-17,Cemented,Khabib Nurmagomedov,Lightweight,no,no,no,Case hit
+CM-18,Cemented,Yair Rodríguez,Featherweight,no,no,no,Case hit
+CM-19,Cemented,Amanda Nunes,Women's Bantamweight,no,no,no,Case hit
+CM-20,Cemented,Alex Pereira,Heavyweight,no,no,no,Case hit
+CM-21,Cemented,Dustin Poirier,Lightweight,no,no,no,Case hit
+CM-22,Cemented,Max Holloway,Welterweight,no,no,no,Case hit
+CM-23,Cemented,Mackenzie Dern,Women's Strawweight,no,no,no,Case hit
+CM-24,Cemented,Islam Makhachev,Welterweight,no,no,no,Case hit
+CM-25,Cemented,Merab Dvalishvili,Bantamweight,no,no,no,Case hit
+IN-1,Insomnia,Ilia Topuria,Lightweight,no,no,no,
+IN-2,Insomnia,Sean O'Malley,Bantamweight,no,no,no,
+IN-3,Insomnia,Alexander Volkanovski,Featherweight,no,no,no,
+IN-4,Insomnia,Islam Makhachev,Welterweight,no,no,no,
+IN-5,Insomnia,Natalia Cristina da Silva,Women's Flyweight,no,no,no,
+IN-6,Insomnia,Tom Aspinall,Heavyweight,no,no,no,
+IN-7,Insomnia,Dricus Du Plessis,Middleweight,no,no,no,
+IN-8,Insomnia,Bo Nickal,Middleweight,no,no,no,
+IN-9,Insomnia,Jon Jones,Heavyweight,no,no,no,
+IN-10,Insomnia,Belal Muhammad,Welterweight,no,no,no,
+IN-11,Insomnia,Israel Adesanya,Middleweight,no,no,no,
+IN-12,Insomnia,Joe Pyfer,Middleweight,no,no,no,
+IN-13,Insomnia,Caio Borralho,Middleweight,no,no,no,
+IN-14,Insomnia,Conor McGregor,Welterweight,no,no,no,
+IN-15,Insomnia,Reinier De Ridder,Light Heavyweight,no,no,no,
+IN-16,Insomnia,Khamzat Chimaev,Middleweight,no,no,no,
+IN-17,Insomnia,Alex Pereira,Heavyweight,no,no,no,
+IN-18,Insomnia,Rose Namajunas,Women's Flyweight,no,no,no,
+IN-19,Insomnia,Paddy Pimblett,Lightweight,no,no,no,
+IN-20,Insomnia,Justin Gaethje,Lightweight,no,no,no,
+IN-21,Insomnia,Jack Della Maddalena,Welterweight,no,no,no,
+IN-22,Insomnia,Vinicius Oliveira,Featherweight,no,no,no,
+IN-23,Insomnia,Alexandre Pantoja,Flyweight,no,no,no,
+IN-24,Insomnia,Zhang Weili,Women's Flyweight,no,no,no,
+IN-25,Insomnia,Diego Lopes,Featherweight,no,no,no,
+LO-1,Last One Standing,Jon Jones,Heavyweight,no,no,no,Case hit
+LO-2,Last One Standing,Valentina Shevchenko,Women's Flyweight,no,no,no,Case hit
+LO-3,Last One Standing,Merab Dvalishvili,Bantamweight,no,no,no,Case hit
+LO-4,Last One Standing,Max Holloway,Welterweight,no,no,no,Case hit
+LO-5,Last One Standing,Jack Della Maddalena,Welterweight,no,no,no,Case hit
+LO-6,Last One Standing,Khabib Nurmagomedov,Lightweight,no,no,no,Case hit
+LO-7,Last One Standing,Dricus Du Plessis,Middleweight,no,no,no,Case hit
+LO-8,Last One Standing,Carlos Prates,Welterweight,no,no,no,Case hit
+LO-9,Last One Standing,Magomed Ankalaev,Light Heavyweight,no,no,no,Case hit
+LO-10,Last One Standing,Joshua Van,Flyweight,no,no,no,Case hit
+LO-11,Last One Standing,Arman Tsarukyan,Lightweight,no,no,no,Case hit
+LO-12,Last One Standing,Sean O'Malley,Bantamweight,no,no,no,Case hit
+LO-13,Last One Standing,Mauricio Santos,,no,no,no,Case hit
+LO-14,Last One Standing,Lerone Murphy,Featherweight,no,no,no,Case hit
+LO-15,Last One Standing,Kayla Harrison,Women's Bantamweight,no,no,no,Case hit
+LO-16,Last One Standing,Umar Nurmagomedov,Bantamweight,no,no,no,Case hit
+LO-17,Last One Standing,Movsar Evloev,Featherweight,no,no,no,Case hit
+LO-18,Last One Standing,Shavkat Rakhmonov,Welterweight,no,no,no,Case hit
+LO-19,Last One Standing,Diego Lopes,Featherweight,no,no,no,Case hit
+LO-20,Last One Standing,Ilia Topuria,Lightweight,no,no,no,Case hit
+LO-21,Last One Standing,Sean Strickland,Middleweight,no,no,no,Case hit
+LO-22,Last One Standing,Anderson Silva,Middleweight,no,no,no,Case hit
+LO-23,Last One Standing,Bo Nickal,Middleweight,no,no,no,Case hit
+LO-24,Last One Standing,Charles Oliveira,Lightweight,no,no,no,Case hit
+LO-25,Last One Standing,Daniel Hooker,Lightweight,no,no,no,Case hit
+LO-26,Last One Standing,Brendan Allen,Middleweight,no,no,no,Case hit
+LO-27,Last One Standing,Jean Silva,Featherweight,no,no,no,Case hit
+LO-28,Last One Standing,Alex Pereira,Heavyweight,no,no,no,Case hit
+LO-29,Last One Standing,Justin Gaethje,Lightweight,no,no,no,Case hit
+LO-30,Last One Standing,Israel Adesanya,Middleweight,no,no,no,Case hit
+LA-1,Lunar Apex,Khabib Nurmagomedov,Lightweight,no,no,no,
+LA-2,Lunar Apex,Charles Oliveira,Lightweight,no,no,no,
+LA-3,Lunar Apex,Jean Silva,Featherweight,no,no,no,
+LA-4,Lunar Apex,Reinier De Ridder,Light Heavyweight,no,no,no,
+LA-5,Lunar Apex,Merab Dvalishvili,Bantamweight,no,no,no,
+LA-6,Lunar Apex,Georges St-Pierre,Welterweight,no,no,no,
+LA-7,Lunar Apex,Benoit Saint Denis,Lightweight,no,no,no,
+LA-8,Lunar Apex,Sean Strickland,Middleweight,no,no,no,
+LA-9,Lunar Apex,Raul Rosas,Bantamweight,no,no,no,
+LA-10,Lunar Apex,Sharabutdin Magomedov,Middleweight,no,no,no,
+LA-11,Lunar Apex,Kayla Harrison,Women's Bantamweight,no,no,no,
+LA-12,Lunar Apex,Magomed Ankalaev,Light Heavyweight,no,no,no,
+LA-13,Lunar Apex,Robert Whittaker,Light Heavyweight,no,no,no,
+LA-14,Lunar Apex,Joshua Van,Flyweight,no,no,no,
+LA-15,Lunar Apex,Kamaru Usman,Middleweight,no,no,no,
+LA-16,Lunar Apex,Tallison Teixeira,Heavyweight,no,no,no,
+LA-17,Lunar Apex,Maycee Barber,Women's Flyweight,no,no,no,
+LA-18,Lunar Apex,Lerone Murphy,Featherweight,no,no,no,
+LA-19,Lunar Apex,Patricio Freire,Featherweight,no,no,no,
+LA-20,Lunar Apex,Max Holloway,Welterweight,no,no,no,
+NA-1,Neon Apex,Ilia Topuria,Lightweight,no,no,no,Case hit
+NA-2,Neon Apex,Conor McGregor,Welterweight,no,no,no,Case hit
+NA-3,Neon Apex,Zhang Weili,Women's Flyweight,no,no,no,Case hit
+NA-4,Neon Apex,Paddy Pimblett,Lightweight,no,no,no,Case hit
+NA-5,Neon Apex,Natalia Cristina da Silva,Women's Flyweight,no,no,no,Case hit
+NA-6,Neon Apex,Mauricio Santos,,no,no,no,Case hit
+NA-7,Neon Apex,Khalil Rountree Jr.,Light Heavyweight,no,no,no,Case hit
+NA-8,Neon Apex,Alexander Volkanovski,Featherweight,no,no,no,Case hit
+NA-9,Neon Apex,Ciryl Gane,Heavyweight,no,no,no,Case hit
+NA-10,Neon Apex,Khamzat Chimaev,Middleweight,no,no,no,Case hit
+NA-11,Neon Apex,Payton Talbott,Bantamweight,no,no,no,Case hit
+NA-12,Neon Apex,Mackenzie Dern,Women's Strawweight,no,no,no,Case hit
+NA-13,Neon Apex,Manon Fiorot,Women's Flyweight,no,no,no,Case hit
+NA-14,Neon Apex,Caio Borralho,Middleweight,no,no,no,Case hit
+NA-15,Neon Apex,Tom Aspinall,Heavyweight,no,no,no,Case hit
+NA-16,Neon Apex,Diego Lopes,Featherweight,no,no,no,Case hit
+NA-17,Neon Apex,Magomed Ankalaev,Light Heavyweight,no,no,no,Case hit
+NA-18,Neon Apex,Islam Makhachev,Welterweight,no,no,no,Case hit
+NA-19,Neon Apex,Derrick Lewis,Heavyweight,no,no,no,Case hit
+NA-20,Neon Apex,Alexander Volkov,Heavyweight,no,no,no,Case hit
+NA-21,Neon Apex,Assu Almabayev,Flyweight,no,no,no,Case hit
+NA-22,Neon Apex,Joshua Van,Flyweight,no,no,no,Case hit
+NA-23,Neon Apex,Brandon Royval,Flyweight,no,no,no,Case hit
+NA-24,Neon Apex,Dricus Du Plessis,Middleweight,no,no,no,Case hit
+NA-25,Neon Apex,Sean O'Malley,Bantamweight,no,no,no,Case hit
+PC-1,Night Watch,Max Holloway,Welterweight,no,no,no,
+PC-2,Night Watch,Islam Makhachev,Welterweight,no,no,no,
+PC-3,Night Watch,Julianna Peña,Women's Bantamweight,no,no,no,
+PC-4,Night Watch,Yair Rodríguez,Featherweight,no,no,no,
+PC-5,Night Watch,Conor McGregor,Welterweight,no,no,no,
+PC-6,Night Watch,Charles Oliveira,Lightweight,no,no,no,
+PC-7,Night Watch,Valentina Shevchenko,Women's Flyweight,no,no,no,
+PC-8,Night Watch,Jiri Prochazka,Light Heavyweight,no,no,no,
+PC-9,Night Watch,Magomed Ankalaev,Light Heavyweight,no,no,no,
+PC-10,Night Watch,Kayla Harrison,Women's Bantamweight,no,no,no,
+PC-11,Night Watch,Youssef Zalal,Featherweight,no,no,no,
+PC-12,Night Watch,Ian Machado Garry,Welterweight,no,no,no,
+PC-13,Night Watch,Sean Strickland,Middleweight,no,no,no,
+PC-14,Night Watch,Michael Parkin,Heavyweight,no,no,no,
+PC-15,Night Watch,Movsar Evloev,Featherweight,no,no,no,
+PC-16,Night Watch,Khabib Nurmagomedov,Lightweight,no,no,no,
+PC-17,Night Watch,Wang Cong,Women's Flyweight,no,no,no,
+PC-18,Night Watch,Michael Page,Middleweight,no,no,no,
+PC-19,Night Watch,Diego Lopes,Featherweight,no,no,no,
+PC-20,Night Watch,Jacqueline Cavalcanti,Women's Bantamweight,no,no,no,
+PC-21,Night Watch,Yadong Song,Bantamweight,no,no,no,
+PC-22,Night Watch,Ilia Topuria,Lightweight,no,no,no,
+PC-23,Night Watch,Robert Whittaker,Light Heavyweight,no,no,no,
+PC-24,Night Watch,Nassourdine Imavov,Middleweight,no,no,no,
+PC-25,Night Watch,Alex Pereira,Heavyweight,no,no,no,
+TL-1,Twilight,Khamzat Chimaev,Middleweight,no,no,no,Case hit
+TL-2,Twilight,Jean Silva,Featherweight,no,no,no,Case hit
+TL-3,Twilight,Valentina Shevchenko,Women's Flyweight,no,no,no,Case hit
+TL-4,Twilight,Joshua Van,Flyweight,no,no,no,Case hit
+TL-5,Twilight,Erin Blanchfield,Women's Flyweight,no,no,no,Case hit
+TL-6,Twilight,Reinier De Ridder,Light Heavyweight,no,no,no,Case hit
+TL-7,Twilight,Natalia Cristina da Silva,Women's Flyweight,no,no,no,Case hit
+TL-8,Twilight,Khabib Nurmagomedov,Lightweight,no,no,no,Case hit
+TL-9,Twilight,Nassourdine Imavov,Middleweight,no,no,no,Case hit
+TL-10,Twilight,Jack Della Maddalena,Welterweight,no,no,no,Case hit
+TL-11,Twilight,Justin Gaethje,Lightweight,no,no,no,Case hit
+TL-12,Twilight,Ilia Topuria,Lightweight,no,no,no,Case hit
+TL-13,Twilight,Arman Tsarukyan,Lightweight,no,no,no,Case hit
+TL-14,Twilight,Georges St-Pierre,Welterweight,no,no,no,Case hit
+TL-15,Twilight,Alexander Volkanovski,Featherweight,no,no,no,Case hit
+TL-16,Twilight,Alex Pereira,Heavyweight,no,no,no,Case hit
+TL-17,Twilight,Dustin Poirier,Lightweight,no,no,no,Case hit
+TL-18,Twilight,Tracy Cortez,Women's Flyweight,no,no,no,Case hit
+TL-19,Twilight,Paddy Pimblett,Lightweight,no,no,no,Case hit
+TL-20,Twilight,Alexandre Pantoja,Flyweight,no,no,no,Case hit
+ZH-1,Zero Hour,Tom Aspinall,Heavyweight,no,no,no,
+ZH-2,Zero Hour,Colby Covington,Welterweight,no,no,no,
+ZH-3,Zero Hour,Sean O'Malley,Bantamweight,no,no,no,
+ZH-4,Zero Hour,Jon Jones,Heavyweight,no,no,no,
+ZH-5,Zero Hour,Valentina Shevchenko,Women's Flyweight,no,no,no,
+ZH-6,Zero Hour,Natalia Cristina da Silva,Women's Flyweight,no,no,no,
+ZH-7,Zero Hour,Khamzat Chimaev,Middleweight,no,no,no,
+ZH-8,Zero Hour,Israel Adesanya,Middleweight,no,no,no,
+ZH-9,Zero Hour,Oumar Sy,Light Heavyweight,no,no,no,
+ZH-10,Zero Hour,Merab Dvalishvili,Bantamweight,no,no,no,
+ZH-11,Zero Hour,Alexander Volkanovski,Featherweight,no,no,no,
+ZH-12,Zero Hour,Paddy Pimblett,Lightweight,no,no,no,
+ZH-13,Zero Hour,Zhang Weili,Women's Flyweight,no,no,no,
+ZH-14,Zero Hour,Patricio Freire,Featherweight,no,no,no,
+ZH-15,Zero Hour,Jamahal Hill,Light Heavyweight,no,no,no,
+ZH-16,Zero Hour,Umar Nurmagomedov,Bantamweight,no,no,no,
+ZH-17,Zero Hour,Alexandre Pantoja,Flyweight,no,no,no,
+ZH-18,Zero Hour,Jack Della Maddalena,Welterweight,no,no,no,
+ZH-19,Zero Hour,Manel Kape,Flyweight,no,no,no,
+ZH-20,Zero Hour,Ramazan Temirov,Flyweight,no,no,no,

@@ -1,0 +1,638 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+AKA-AP,AKA Ink,Alex Pereira,Heavyweight,no,yes,no,"Numbered /25; ""Poatan"""
+AKA-AS,AKA Ink,Anderson Silva,Middleweight,no,yes,no,"Numbered /25; ""The Spider"""
+AKA-AT,AKA Ink,Arman Tsarukyan,Lightweight,no,yes,no,"Numbered /25; ""Ahalkalakets"""
+AKA-BM,AKA Ink,Belal Muhammad,Welterweight,no,yes,no,"Numbered /25; ""Remember the Name"""
+AKA-BR,AKA Ink,Brandon Royval,Flyweight,no,yes,no,"Numbered /25; ""Raw Dawg"""
+AKA-CB,AKA Ink,Curtis Blaydes,Heavyweight,no,yes,no,"Numbered /25; ""Razor"""
+AKA-CP,AKA Ink,Carlos Prates,Welterweight,no,yes,no,"Numbered /25; ""The Nightmare"""
+AKA-EB,AKA Ink,Erin Blanchfield,Women's Flyweight,no,yes,no,"Numbered /25; ""Cold Blooded"""
+AKA-JS,AKA Ink,Jean Silva,Featherweight,no,yes,no,"Numbered /25; ""Lord"""
+AKA-JV,AKA Ink,Joshua Van,Flyweight,no,yes,no,"Numbered /25; ""The Fearless"""
+AKA-KH,AKA Ink,Kevin Holland,Welterweight,no,yes,no,"Numbered /25; ""Trailblazer"""
+AKA-MD,AKA Ink,Merab Dvalishvili,Bantamweight,no,yes,no,"Numbered /25; ""The Machine"""
+AKA-MF,AKA Ink,Manon Fiorot,Women's Flyweight,no,yes,no,"Numbered /25; ""The Beast"""
+AKA-RR,AKA Ink,Raul Rosas,Bantamweight,no,yes,no,"Numbered /25; ""El Nino Problema"""
+AKA-TW,AKA Ink,Tyron Woodley,Welterweight,no,yes,no,"Numbered /25; ""The Chosen One"""
+AKA-VS,AKA Ink,Valentina Shevchenko,Women's Flyweight,no,yes,no,"Numbered /25; ""Bullet"""
+AKA-WS,AKA Ink,Wanderlei Silva,Light Heavyweight,no,yes,no,"Numbered /25; ""The Axe Murderer"""
+AKA-ZW,AKA Ink,Zhang Weili,Women's Flyweight,no,yes,no,"Numbered /25; ""Magnum"""
+CGS-CH,Collagegraphs,Chase Hooper,Lightweight,no,yes,no,Numbered /99
+CGS-CU,Collagegraphs,Carlos Ulberg,Light Heavyweight,no,yes,no,Numbered /99
+CGS-DD,Collagegraphs,Dricus Du Plessis,Middleweight,no,yes,no,Numbered /99
+CGS-DL,Collagegraphs,Diego Lopes,Featherweight,no,yes,no,Numbered /99
+CGS-EB,Collagegraphs,Erin Blanchfield,Women's Flyweight,no,yes,no,Numbered /99
+CGS-GS,Collagegraphs,Georges St-Pierre,Welterweight,no,yes,no,Numbered /99
+CGS-IM,Collagegraphs,Islam Makhachev,Welterweight,no,yes,no,Numbered /99
+CGS-JA,Collagegraphs,José Aldo,Featherweight,no,yes,no,Numbered /99
+CGS-JD,Collagegraphs,Jack Della Maddalena,Welterweight,no,yes,no,Numbered /99
+CGS-JJ,Collagegraphs,Joanna Jędrzejczyk,Women's Strawweight,no,yes,no,Numbered /99
+CGS-JM,Collagegraphs,Jean Matsumoto,Bantamweight,no,yes,no,Numbered /99
+CGS-JS,Collagegraphs,Jean Silva,Featherweight,no,yes,no,Numbered /99
+CGS-KH,Collagegraphs,Kevin Holland,Welterweight,no,yes,no,Numbered /99
+CGS-KN,Collagegraphs,Khabib Nurmagomedov,Lightweight,no,yes,no,Numbered /99
+CGS-KR,Collagegraphs,Khalil Rountree Jr.,Light Heavyweight,no,yes,no,Numbered /99
+CGS-MB,Collagegraphs,Michael Bisping,Middleweight,no,yes,no,Numbered /99
+CGS-MD,Collagegraphs,Mackenzie Dern,Women's Strawweight,no,yes,no,Numbered /99
+CGS-MH,Collagegraphs,Max Holloway,Welterweight,no,yes,no,Numbered /99
+CGS-MM,Collagegraphs,Michael Morales,Welterweight,no,yes,no,Numbered /99
+CGS-MS,Collagegraphs,Mauricio Santos,,no,yes,no,Numbered /99
+CGS-ND,Collagegraphs,Norma Dumont,Women's Bantamweight,no,yes,no,Numbered /99
+CGS-PT,Collagegraphs,Payton Talbott,Bantamweight,no,yes,no,Numbered /99
+CGS-SB,Collagegraphs,Sean Brady,Welterweight,no,yes,no,Numbered /99
+CGS-SM,Collagegraphs,Stipe Miocic,Heavyweight,no,yes,no,Numbered /99
+CGS-TA,Collagegraphs,Tom Aspinall,Heavyweight,no,yes,no,Numbered /99
+CGS-TR,Collagegraphs,Tabatha Ricci,Women's Strawweight,no,yes,no,Numbered /99
+CGS-VS,Collagegraphs,Valentina Shevchenko,Women's Flyweight,no,yes,no,Numbered /99
+DDS-ANS,Distinctive Signs,Amanda Nunes,Bantamweight,no,yes,no,Numbered /25
+DDS-AVI,Distinctive Signs,Alexander Volkanovski,Featherweight,no,yes,no,Numbered /25
+DDS-CMG,Distinctive Signs,Conor McGregor,Welterweight,no,yes,no,Numbered /25
+DDS-KHN,Distinctive Signs,Kayla Harrison,Women's Bantamweight,no,yes,no,Numbered /25
+DDS-KNV,Distinctive Signs,Khabib Nurmagomedov,Lightweight,no,yes,no,Numbered /25
+DDS-MHY,Distinctive Signs,Max Holloway,Welterweight,no,yes,no,Numbered /25
+DSS-GS,Distinctive Signs,Georges St-Pierre,Welterweight,no,yes,no,Numbered /25
+DSS-IM,Distinctive Signs,Islam Makhachev,Welterweight,no,yes,no,Numbered /25
+DSS-JJS,Distinctive Signs,Jon Jones,Heavyweight,no,yes,no,Numbered /25
+DD-DJ,Dynamic Duels,Virna Jandiroba; Mackenzie Dern,,no,yes,no,Numbered /25
+DD-HG,Dynamic Duels,Justin Gaethje; Max Holloway,,no,yes,no,Numbered /25
+DD-HN,Dynamic Duels,Kayla Harrison; Amanda Nunes,,no,yes,no,Numbered /25
+DD-PA,Dynamic Duels,Magomed Ankalaev; Alex Pereira,,no,yes,no,Numbered /25
+DD-PG,Dynamic Duels,Ian Machado Garry; Michael Page,,no,yes,no,Numbered /25
+DD-PV,Dynamic Duels,Joshua Van; Alexandre Pantoja,,no,yes,no,Numbered /25
+DD-SP,Dynamic Duels,Georges St-Pierre; BJ Penn,,no,yes,no,Numbered /25
+DD-SS,Dynamic Duels,Chael Sonnen; Anderson Silva,,no,yes,no,Numbered /25
+DD-TV,Dynamic Duels,Alexander Volkanovski; Ilia Topuria,,no,yes,no,Numbered /25
+FTR-AP,From the Rafters Autograph Booklet,Alex Pereira,Heavyweight,no,yes,no,Numbered /10
+FTR-AT,From the Rafters Autograph Booklet,Arman Tsarukyan,Lightweight,no,yes,no,Numbered /10
+FTR-CM,From the Rafters Autograph Booklet,Conor McGregor,Welterweight,no,yes,no,Numbered /10
+FTR-CO,From the Rafters Autograph Booklet,Charles Oliveira,Lightweight,no,yes,no,Numbered /10
+FTR-CP,From the Rafters Autograph Booklet,Carlos Prates,Welterweight,no,yes,no,Numbered /10
+FTR-DP,From the Rafters Autograph Booklet,Dustin Poirier,Lightweight,no,yes,no,Numbered /10
+FTR-DV,From the Rafters Autograph Booklet,Merab Dvalishvili,Bantamweight,no,yes,no,Numbered /10
+FTR-IM,From the Rafters Autograph Booklet,Islam Makhachev,Welterweight,no,yes,no,Numbered /10
+FTR-IT,From the Rafters Autograph Booklet,Ilia Topuria,Lightweight,no,yes,no,Numbered /10
+FTR-JJ,From the Rafters Autograph Booklet,Jon Jones,Heavyweight,no,yes,no,Numbered /10
+FTR-KC,From the Rafters Autograph Booklet,Khamzat Chimaev,Middleweight,no,yes,no,Numbered /10
+FTR-KH,From the Rafters Autograph Booklet,Kayla Harrison,Women's Bantamweight,no,yes,no,Numbered /10
+FTR-KN,From the Rafters Autograph Booklet,Khabib Nurmagomedov,Lightweight,no,yes,no,Numbered /10
+FTR-MD,From the Rafters Autograph Booklet,Mackenzie Dern,Women's Strawweight,no,yes,no,Numbered /10
+FTR-MG,From the Rafters Autograph Booklet,Ian Machado Garry,Welterweight,no,yes,no,Numbered /10
+FTR-MH,From the Rafters Autograph Booklet,Max Holloway,Welterweight,no,yes,no,Numbered /10
+FTR-PP,From the Rafters Autograph Booklet,Paddy Pimblett,Lightweight,no,yes,no,Numbered /10
+FTR-PT,From the Rafters Autograph Booklet,Alexandre Pantoja,Flyweight,no,yes,no,Numbered /10
+FTR-VS,From the Rafters Autograph Booklet,Valentina Shevchenko,Women's Flyweight,no,yes,no,Numbered /10
+INS-AN,Inception Signatures,Amanda Nunes,Bantamweight,no,yes,no,Numbered /99
+INS-AP,Inception Signatures,Alex Pereira,Heavyweight,no,yes,no,Numbered /99
+INS-BR,Inception Signatures,Bas Rutten,Heavyweight,no,yes,no,Numbered /99
+INS-CB,Inception Signatures,Caio Borralho,Middleweight,no,yes,no,Numbered /99
+INS-CC,Inception Signatures,Donald Cerrone,Lightweight,no,yes,no,Numbered /99
+INS-CJ,Inception Signatures,Chan Sung Jung,Featherweight,no,yes,no,Numbered /99
+INS-CL,Inception Signatures,Chuck Liddell,Light Heavyweight,no,yes,no,Numbered /99
+INS-CM,Inception Signatures,Conor McGregor,Welterweight,no,yes,no,Numbered /99
+INS-CO,Inception Signatures,Charles Oliveira,Lightweight,no,yes,no,Numbered /99
+INS-CS,Inception Signatures,Chael Sonnen,Middleweight,no,yes,no,Numbered /99
+INS-DC,Inception Signatures,Daniel Cormier,Heavyweight,no,yes,no,Numbered /99
+INS-DD,Inception Signatures,Dricus Du Plessis,Middleweight,no,yes,no,Numbered /99
+INS-DP,Inception Signatures,Dustin Poirier,Lightweight,no,yes,no,Numbered /99
+INS-EB,Inception Signatures,Erin Blanchfield,Women's Flyweight,no,yes,no,Numbered /99
+INS-FG,Inception Signatures,Forrest Griffin,Light Heavyweight,no,yes,no,Numbered /99
+INS-KC,Inception Signatures,Khamzat Chimaev,Middleweight,no,yes,no,Numbered /99
+INS-KF,Inception Signatures,Kai Kara-France,Flyweight,no,yes,no,Numbered /99
+INS-ND,Inception Signatures,Norma Dumont,Women's Bantamweight,no,yes,no,Numbered /99
+INS-NI,Inception Signatures,Nassourdine Imavov,Middleweight,no,yes,no,Numbered /99
+INS-PP,Inception Signatures,Paddy Pimblett,Lightweight,no,yes,no,Numbered /99
+INS-RE,Inception Signatures,Rashad Evans,Light Heavyweight,no,yes,no,Numbered /99
+INS-RF,Inception Signatures,Rich Franklin,Middleweight,no,yes,no,Numbered /99
+INS-SS,Inception Signatures,Sean Strickland,Middleweight,no,yes,no,Numbered /99
+INS-UN,Inception Signatures,Umar Nurmagomedov,Bantamweight,no,yes,no,Numbered /99
+INS-VS,Inception Signatures,Valentina Shevchenko,Women's Flyweight,no,yes,no,Numbered /99
+KOA-AGN,Knockout Autographs,Andreas Gustafsson,,yes,yes,no,Numbered /299
+KOA-AGR,Knockout Autographs,Ateba Gautier,Middleweight,yes,yes,no,Numbered /299
+KOA-AHS,Knockout Autographs,Alvin Hines,Heavyweight,yes,yes,no,Numbered /299
+KOA-ALA,Knockout Autographs,Andre Lima,Flyweight,yes,yes,no,Numbered /299
+KOA-AOM,Knockout Autographs,Alistair Overeem,Heavyweight,no,yes,no,Numbered /299
+KOA-APO,Knockout Autographs,Aaron Pico,Featherweight,yes,yes,no,Numbered /299
+KOA-ARN,Knockout Autographs,Antonio Rodrigo Nogueira,Heavyweight,no,yes,no,Numbered /299
+KOA-ATA,Knockout Autographs,Alexia Thainara,Women's Strawweight,yes,yes,no,Numbered /299
+KOA-AVD,Knockout Autographs,Austin Vanderford,Welterweight,yes,yes,no,Numbered /299
+KOA-BBL,Knockout Autographs,Bruna Brasil,,yes,yes,no,Numbered /299
+KOA-BJP,Knockout Autographs,BJ Penn,Lightweight,no,yes,no,Numbered /299
+KOA-CCR,Knockout Autographs,Clayton Carpenter,Flyweight,yes,yes,no,Numbered /299
+KOA-CHL,Knockout Autographs,Chang Ho Lee,Bantamweight,yes,yes,no,Numbered /299
+KOA-CPA,Knockout Autographs,Chris Padilla,Lightweight,yes,yes,no,Numbered /299
+KOA-DBA,Knockout Autographs,Dione Barbosa,Women's Flyweight,yes,yes,no,Numbered /299
+KOA-DSS,Knockout Autographs,Daniel Santos,Featherweight,yes,yes,no,Numbered /299
+KOA-ESH,Knockout Autographs,Elijah Smith,Bantamweight,yes,yes,no,Numbered /299
+KOA-FER,Knockout Autographs,Frankie Edgar,Featherweight,no,yes,no,Numbered /299
+KOA-FLA,Knockout Autographs,Felipe Lima,Featherweight,yes,yes,no,Numbered /299
+KOA-FMR,Knockout Autographs,Frank Mir,Heavyweight,no,yes,no,Numbered /299
+KOA-GSS,Knockout Autographs,Gabriel Santos,Featherweight,yes,yes,no,Numbered /299
+KOA-GTA,Knockout Autographs,Glover Teixeira,Light Heavyweight,no,yes,no,Numbered /299
+KOA-HAL,Knockout Autographs,Hyder Amil,Featherweight,yes,yes,no,Numbered /299
+KOA-IAA,Knockout Autographs,Israel Adesanya,Middleweight,no,yes,no,Numbered /299
+KOA-IAN,Knockout Autographs,Ibo Aslan,Light Heavyweight,yes,yes,no,Numbered /299
+KOA-IMG,Knockout Autographs,Ian Machado Garry,Welterweight,no,yes,no,Numbered /299
+KOA-JAM,Knockout Autographs,Jaqueline Amorim,Women's Strawweight,yes,yes,no,Numbered /299
+KOA-JCI,Knockout Autographs,Jacqueline Cavalcanti,Women's Bantamweight,yes,yes,no,Numbered /299
+KOA-JJA,Knockout Autographs,JJ Aldrich,Women's Flyweight,no,yes,no,Numbered /299
+KOA-JJK,Knockout Autographs,Joanna Jędrzejczyk,Women's Strawweight,no,yes,no,Numbered /299
+KOA-JSY,Knockout Autographs,Joo Sang Yoo,Featherweight,yes,yes,no,Numbered /299
+KOA-KFS,Knockout Autographs,Kaue Fernandes,Lightweight,yes,yes,no,Numbered /299
+KOA-KSE,Knockout Autographs,Kody Steele,Lightweight,yes,yes,no,Numbered /299
+KOA-KSK,Knockout Autographs,Ken Shamrock,Heavyweight,no,yes,no,Numbered /299
+KOA-LKH,Knockout Autographs,Lone'er Kavanagh,Flyweight,yes,yes,no,Numbered /299
+KOA-LMA,Knockout Autographs,Lyoto Machida,Light Heavyweight,no,yes,no,Numbered /299
+KOA-MAL,Knockout Autographs,Michael Aswell,Featherweight,yes,yes,no,Numbered /299
+KOA-MBA,Knockout Autographs,Marcus Almeida,Heavyweight,yes,yes,no,Numbered /299
+KOA-MBR,Knockout Autographs,Maycee Barber,Women's Flyweight,no,yes,no,Numbered /299
+KOA-MFT,Knockout Autographs,Manon Fiorot,Women's Flyweight,no,yes,no,Numbered /299
+KOA-MMS,Knockout Autographs,MarQuel Mederos,Lightweight,yes,yes,no,Numbered /299
+KOA-MPN,Knockout Autographs,Michael Parkin,Heavyweight,yes,yes,no,Numbered /299
+KOA-MPO,Knockout Autographs,Mario Pinto,Heavyweight,yes,yes,no,Numbered /299
+KOA-MTO,Knockout Autographs,Marco Tulio,Middleweight,no,yes,no,Numbered /299
+KOA-MWR,Knockout Autographs,Malcolm Wellmaker,Bantamweight,yes,yes,no,Numbered /299
+KOA-NRV,Knockout Autographs,Nursulton Ruziboev,Middleweight,yes,yes,no,Numbered /299
+KOA-OET,Knockout Autographs,Oban Elliott,Welterweight,yes,yes,no,Numbered /299
+KOA-PPL,Knockout Autographs,Patricio Freire,Featherweight,yes,yes,no,Numbered /299
+KOA-QSD,Knockout Autographs,Quillan Salkilld,Lightweight,yes,yes,no,Numbered /299
+KOA-REM,Knockout Autographs,Rafael Estevam,Bantamweight,yes,yes,no,Numbered /299
+KOA-RWR,Knockout Autographs,Robert Whittaker,Light Heavyweight,no,yes,no,Numbered /299
+KOA-SKO,Knockout Autographs,Seok Hyeon Ko,Welterweight,yes,yes,no,Numbered /299
+KOA-SRA,Knockout Autographs,Shogun Rua,Light Heavyweight,no,yes,no,Numbered /299
+KOA-TAR,Knockout Autographs,Talita Alencar,Women's Strawweight,yes,yes,no,Numbered /299
+KOA-TFY,Knockout Autographs,Torrez Finney,Middleweight,yes,yes,no,Numbered /299
+KOA-TNN,Knockout Autographs,Tom Nolan,Lightweight,yes,yes,no,Numbered /299
+KOA-WSA,Knockout Autographs,Wanderlei Silva,Light Heavyweight,no,yes,no,Numbered /299
+OWS-AA,Octagon Warriors Autographs,Arnold Allen,Featherweight,no,yes,no,Numbered /299
+OWS-AL,Octagon Warriors Autographs,Aljamain Sterling,Featherweight,no,yes,no,Numbered /299
+OWS-AS,Octagon Warriors Autographs,Anderson Silva,Middleweight,no,yes,no,Numbered /299
+OWS-AV,Octagon Warriors Autographs,Alexander Volkanovski,Featherweight,no,yes,no,Numbered /299
+OWS-BR,Octagon Warriors Autographs,Brandon Royval,Flyweight,no,yes,no,Numbered /299
+OWS-CG,Octagon Warriors Autographs,Ciryl Gane,Heavyweight,no,yes,no,Numbered /299
+OWS-CL,Octagon Warriors Autographs,Carlos Leal,Welterweight,yes,yes,no,Numbered /299
+OWS-DO,Octagon Warriors Autographs,David Onama,Featherweight,yes,yes,no,Numbered /299
+OWS-DP,Octagon Warriors Autographs,Dustin Poirier,Lightweight,no,yes,no,Numbered /299
+OWS-FM,Octagon Warriors Autographs,Francis Marshall,Featherweight,yes,yes,no,Numbered /299
+OWS-JG,Octagon Warriors Autographs,Justin Gaethje,Lightweight,no,yes,no,Numbered /299
+OWS-JM,Octagon Warriors Autographs,Jackson McVey,Middleweight,yes,yes,no,Numbered /299
+OWS-JP,Octagon Warriors Autographs,Joe Pyfer,Middleweight,no,yes,no,Numbered /299
+OWS-MA,Octagon Warriors Autographs,Mansur Abdul-Malik,Middleweight,yes,yes,no,Numbered /299
+OWS-MC,Octagon Warriors Autographs,Michael Chandler,Lightweight,no,yes,no,Numbered /299
+OWS-MI,Octagon Warriors Autographs,Mark Choinski,Lightweight,yes,yes,no,Numbered /299
+OWS-MK,Octagon Warriors Autographs,Manel Kape,Flyweight,no,yes,no,Numbered /299
+OWS-MS,Octagon Warriors Autographs,Shi Ming,Women's Strawweight,yes,yes,no,Numbered /299
+OWS-NC,Octagon Warriors Autographs,Nora Cornolle,Women's Bantamweight,yes,yes,no,Numbered /299
+OWS-PY,Octagon Warriors Autographs,Petr Yan,Bantamweight,no,yes,no,Numbered /299
+OWS-RA,Octagon Warriors Autographs,Rei Tsuruya,Flyweight,yes,yes,no,Numbered /299
+OWS-RR,Octagon Warriors Autographs,Reinier De Ridder,Light Heavyweight,no,yes,no,Numbered /299
+OWS-RU,Octagon Warriors Autographs,Zhu Rong,Lightweight,yes,yes,no,Numbered /299
+OWS-SM,Octagon Warriors Autographs,Sharabutdin Magomedov,Middleweight,no,yes,no,Numbered /299
+OWS-TT,Octagon Warriors Autographs,Tallison Teixeira,Heavyweight,yes,yes,no,Numbered /299
+OWS-WC,Octagon Warriors Autographs,Wang Cong,Women's Flyweight,yes,yes,no,Numbered /299
+OWS-YX,Octagon Warriors Autographs,Yan Xiaonan,Women's Strawweight,no,yes,no,Numbered /299
+OWS-YZ,Octagon Warriors Autographs,Youssef Zalal,Featherweight,yes,yes,no,Numbered /299
+QAB-AU,Quad Autograph Booklet,Jack Della Maddalena; Alexander Volkanovski; Robert Whittaker; Quillan Salkilld,,yes,yes,no,Numbered /10
+QAB-BW,Quad Autograph Booklet,Aljamain Sterling; Merab Dvalishvili; Petr Yan; Sean O'Malley,,no,yes,no,Numbered /10
+QAB-FN,Quad Autograph Booklet,Caio Borralho; Mauricio Santos; Jean Silva; Carlos Prates,,no,yes,no,Numbered /10
+QAB-MW,Quad Autograph Booklet,Israel Adesanya; Sean Strickland; Dricus Du Plessis; Khamzat Chimaev,,no,yes,no,Numbered /10
+QAB-UK,Quad Autograph Booklet,Paddy Pimblett; Tom Aspinall; Michael Page; Arnold Allen,,no,yes,no,Numbered /10
+QAB-WB,Quad Autograph Booklet,Raquel Pennington; Amanda Nunes; Kayla Harrison; Julianna Peña,,no,yes,no,Numbered /10
+SS-BC,Staredown Signatures,Erin Blanchfield; Tracy Cortez,,no,yes,no,Numbered /10
+SS-DO,Staredown Signatures,Sean O'Malley; Merab Dvalishvili,,no,yes,no,Numbered /10
+SS-DS,Staredown Signatures,Sean Strickland; Dricus Du Plessis,,no,yes,no,Numbered /10
+SS-HP,Staredown Signatures,Dustin Poirier; Max Holloway,,no,yes,no,Numbered /10
+SS-JC,Staredown Signatures,Jon Jones; Daniel Cormier,,no,yes,no,Numbered /10
+SS-MN,Staredown Signatures,Conor McGregor; Khabib Nurmagomedov,,no,yes,no,Numbered /10
+SS-PR,Staredown Signatures,Jiri Prochazka; Khalil Rountree Jr.,,no,yes,no,Numbered /10
+SS-SW,Staredown Signatures,Valentina Shevchenko; Zhang Weili,,no,yes,no,Numbered /10
+SS-VL,Staredown Signatures,Diego Lopes; Alexander Volkanovski,,no,yes,no,Numbered /10
+SS-VR,Staredown Signatures,Brandon Royval; Joshua Van,,no,yes,no,Numbered /10
+TT-HKU,Triumphant Trios,Daniel Hooker; Carlos Ulberg; Kai Kara-France,,no,yes,no,Numbered /10
+TT-HSD,Triumphant Trios,Mackenzie Dern; Kayla Harrison; Valentina Shevchenko,,no,yes,no,Numbered /10
+TT-JMC,Triumphant Trios,Daniel Cormier; Stipe Miocic; Jon Jones,,no,yes,no,Numbered /10
+TT-TMO,Triumphant Trios,Charles Oliveira; Ilia Topuria; Islam Makhachev,,no,yes,no,Numbered /10
+AFM-AL,Autograph Fight Mat Relics,Amanda Lemos,Women's Strawweight,no,yes,yes,Numbered /299
+AFM-AY,Autograph Fight Mat Relics,Adrian Yanez,Bantamweight,no,yes,yes,Numbered /299
+AFM-BN,Autograph Fight Mat Relics,Bo Nickal,Middleweight,no,yes,yes,Numbered /299
+AFM-CR,Autograph Fight Mat Relics,Christian Rodriguez,Featherweight,no,yes,yes,Numbered /299
+AFM-DF,Autograph Fight Mat Relics,Deiveson Figueiredo,Bantamweight,no,yes,yes,Numbered /299
+AFM-GB,Autograph Fight Mat Relics,Gilbert Burns,Welterweight,no,yes,yes,Numbered /299
+AFM-JB,Autograph Fight Mat Relics,Joaquin Buckley,Welterweight,no,yes,yes,Numbered /299
+AFM-JD,Autograph Fight Mat Relics,Jack Della Maddalena,Welterweight,no,yes,yes,Numbered /299
+AFM-JP,Autograph Fight Mat Relics,Julianna Peña,Women's Bantamweight,no,yes,yes,Numbered /299
+AFM-KA,Autograph Fight Mat Relics,Kai Asakura,Bantamweight,no,yes,yes,Numbered /299
+AFM-MB,Autograph Fight Mat Relics,Mayra Bueno,Women's Bantamweight,no,yes,yes,Numbered /299
+AFM-MD,Autograph Fight Mat Relics,Mackenzie Dern,Women's Strawweight,no,yes,yes,Numbered /299
+AFM-ME,Autograph Fight Mat Relics,Movsar Evloev,Featherweight,no,yes,yes,Numbered /299
+AFM-MM,Autograph Fight Mat Relics,Molly McCann,Women's Flyweight,no,yes,yes,Numbered /299
+AFM-MP,Autograph Fight Mat Relics,Michel Pereira,Welterweight,no,yes,yes,Numbered /299
+AFM-MT,Autograph Fight Mat Relics,Marcin Tybura,Heavyweight,no,yes,yes,Numbered /299
+AFM-RB,Autograph Fight Mat Relics,Randy Brown,Welterweight,no,yes,yes,Numbered /299
+AFM-UN,Autograph Fight Mat Relics,Umar Nurmagomedov,Bantamweight,no,yes,yes,Numbered /299
+KAR-AL,Knockout Autographs Relics,Alex Perez,Flyweight,no,yes,yes,Numbered /299
+KAR-AP,Knockout Autographs Relics,Alexandre Pantoja,Flyweight,no,yes,yes,Numbered /299
+KAR-AR,Knockout Autographs Relics,Aleksandar Rakic,Heavyweight,no,yes,yes,Numbered /299
+KAR-AZ,Knockout Autographs Relics,Aiemann Zahabi,Bantamweight,no,yes,yes,Numbered /299
+KAR-BA,Knockout Autographs Relics,Brendan Allen,Middleweight,no,yes,yes,Numbered /299
+KAR-BM,Knockout Autographs Relics,Brandon Moreno,Flyweight,no,yes,yes,Numbered /299
+KAR-BO,Knockout Autographs Relics,Brian Ortega,Featherweight,no,yes,yes,Numbered /299
+KAR-CB,Knockout Autographs Relics,Curtis Blaydes,Heavyweight,no,yes,yes,Numbered /299
+KAR-CC,Knockout Autographs Relics,Colby Covington,Welterweight,no,yes,yes,Numbered /299
+KAR-DH,Knockout Autographs Relics,Daniel Hooker,Lightweight,no,yes,yes,Numbered /299
+KAR-DZ,Knockout Autographs Relics,Daniel Zellhuber,Lightweight,no,yes,yes,Numbered /299
+KAR-GN,Knockout Autographs Relics,Geoff Neal,Welterweight,no,yes,yes,Numbered /299
+KAR-HH,Knockout Autographs Relics,Holly Holm,Bantamweight,no,yes,yes,Numbered /299
+KAR-IA,Knockout Autographs Relics,Irene Aldana,Women's Bantamweight,no,yes,yes,Numbered /299
+KAR-JH,Knockout Autographs Relics,Jamahal Hill,Light Heavyweight,no,yes,yes,Numbered /299
+KAR-KK,Knockout Autographs Relics,Kai Kara-France,Flyweight,no,yes,yes,Numbered /299
+KAR-LE,Knockout Autographs Relics,Leon Edwards,Welterweight,no,yes,yes,Numbered /299
+KAR-MD,Knockout Autographs Relics,Merab Dvalishvili,Bantamweight,no,yes,yes,Numbered /299
+KAR-MP,Knockout Autographs Relics,Michael Page,Welterweight,no,yes,yes,Numbered /299
+KAR-MV,Knockout Autographs Relics,Marvin Vettori,Middleweight,no,yes,yes,Numbered /299
+KAR-NS,Knockout Autographs Relics,Natalia Cristina da Silva,Women's Flyweight,no,yes,yes,Numbered /299
+KAR-RP,Knockout Autographs Relics,Raquel Pennington,Women's Bantamweight,no,yes,yes,Numbered /299
+KAR-RR,Knockout Autographs Relics,Raul Rosas,Bantamweight,no,yes,yes,Numbered /299
+KAR-SO,Knockout Autographs Relics,Sean O'Malley,Bantamweight,no,yes,yes,Numbered /299
+KAR-SS,Knockout Autographs Relics,Serghei Spivac,Heavyweight,no,yes,yes,Numbered /299
+KAR-TC,Knockout Autographs Relics,Tracy Cortez,Women's Flyweight,no,yes,yes,Numbered /299
+KAR-TG,Knockout Autographs Relics,Themba Gorimbo,Welterweight,no,yes,yes,Numbered /299
+KAR-TM,Knockout Autographs Relics,Thiago Moises,Lightweight,no,yes,yes,Numbered /299
+KAR-TS,Knockout Autographs Relics,Tatiana Suarez,Women's Strawweight,no,yes,yes,Numbered /299
+KAR-YS,Knockout Autographs Relics,Yadong Song,Bantamweight,no,yes,yes,Numbered /299
+TOA-AG,Tier 1 Dual Relic Autographs,Alexa Grasso,Women's Flyweight,no,yes,yes,Numbered /299
+TOA-AM,Tier 1 Dual Relic Autographs,Alonzo Menifield,Light Heavyweight,no,yes,yes,Numbered /299
+TOA-AV,Tier 1 Dual Relic Autographs,Alexander Volkov,Heavyweight,no,yes,yes,Numbered /299
+TOA-BM,Tier 1 Dual Relic Autographs,Belal Muhammad,Welterweight,no,yes,yes,Numbered /299
+TOA-CP,Tier 1 Dual Relic Autographs,Carlos Prates,Welterweight,no,yes,yes,Numbered /299
+TOA-FP,Tier 1 Dual Relic Autographs,Fernando Padilla,Featherweight,no,yes,yes,Numbered /299
+TOA-GR,Tier 1 Dual Relic Autographs,Gregory Rodrigues,Middleweight,no,yes,yes,Numbered /299
+TOA-HC,Tier 1 Dual Relic Autographs,Henry Cejudo,Bantamweight,no,yes,yes,Numbered /299
+TOA-JE,Tier 1 Dual Relic Autographs,Josh Emmett,Featherweight,no,yes,yes,Numbered /299
+TOA-JJ,Tier 1 Dual Relic Autographs,Jasmine Jasudavicius,Women's Flyweight,no,yes,yes,Numbered /299
+TOA-JM,Tier 1 Dual Relic Autographs,Jailton Malhadinho,,no,yes,yes,Numbered /299
+TOA-JP,Tier 1 Dual Relic Autographs,Jiri Prochazka,Light Heavyweight,no,yes,yes,Numbered /299
+TOA-JT,Tier 1 Dual Relic Autographs,Jalin Turner,Lightweight,no,yes,yes,Numbered /299
+TOA-KR,Tier 1 Dual Relic Autographs,Khalil Rountree Jr.,Light Heavyweight,no,yes,yes,Numbered /299
+TOA-MG,Tier 1 Dual Relic Autographs,Mateusz Gamrot,Lightweight,no,yes,yes,Numbered /299
+TOA-RD,Tier 1 Dual Relic Autographs,Roman Dolidze,Light Heavyweight,no,yes,yes,Numbered /299
+TOA-RN,Tier 1 Dual Relic Autographs,Rose Namajunas,Women's Flyweight,no,yes,yes,Numbered /299
+TOA-SE,Tier 1 Dual Relic Autographs,Stephen Erceg,Flyweight,no,yes,yes,Numbered /299
+TOA-TT,Tier 1 Dual Relic Autographs,Tatsuro Taira,Flyweight,no,yes,yes,Numbered /299
+TOA-VJ,Tier 1 Dual Relic Autographs,Virna Jandiroba,Women's Strawweight,no,yes,yes,Numbered /299
+TOA-VS,Tier 1 Dual Relic Autographs,Valentina Shevchenko,Women's Flyweight,no,yes,yes,Numbered /299
+TTA-CB,Triple Threads Autograph Relics,Caio Borralho,Middleweight,no,yes,yes,Numbered /99
+TTA-CO,Triple Threads Autograph Relics,Charles Oliveira,Lightweight,no,yes,yes,Numbered /99
+TTA-DL,Triple Threads Autograph Relics,Diego Lopes,Featherweight,no,yes,yes,Numbered /99
+TTA-JJ,Triple Threads Autograph Relics,Jon Jones,Heavyweight,no,yes,yes,Numbered /99
+TTA-JS,Triple Threads Autograph Relics,Jean Silva,Featherweight,no,yes,yes,Numbered /99
+TTA-JV,Triple Threads Autograph Relics,Joshua Van,Flyweight,no,yes,yes,Numbered /99
+TTA-KH,Triple Threads Autograph Relics,Kayla Harrison,Women's Bantamweight,no,yes,yes,Numbered /99
+TTA-MM,Triple Threads Autograph Relics,Michael Morales,Welterweight,no,yes,yes,Numbered /99
+TTA-NI,Triple Threads Autograph Relics,Nassourdine Imavov,Middleweight,no,yes,yes,Numbered /99
+TTA-PP,Triple Threads Autograph Relics,Paddy Pimblett,Lightweight,no,yes,yes,Numbered /99
+TTA-PT,Triple Threads Autograph Relics,Payton Talbott,Bantamweight,no,yes,yes,Numbered /99
+TTA-SS,Triple Threads Autograph Relics,Sean Strickland,Middleweight,no,yes,yes,Numbered /99
+TTA-ZW,Triple Threads Autograph Relics,Zhang Weili,Women's Flyweight,no,yes,yes,Numbered /99
+OTC-AA,1-2 Combo Relics,Amir Albazi,Flyweight,no,no,yes,Numbered /199
+OTC-AM,1-2 Combo Relics,Alonzo Menifield,Light Heavyweight,no,no,yes,Numbered /199
+OTC-AS,1-2 Combo Relics,Assu Almabayev,Flyweight,no,no,yes,Numbered /199
+OTC-AT,1-2 Combo Relics,Arman Tsarukyan,Lightweight,no,no,yes,Numbered /199
+OTC-BB,1-2 Combo Relics,Bryan Battle,,no,no,yes,Numbered /199
+OTC-CP,1-2 Combo Relics,Carlos Prates,Welterweight,no,no,yes,Numbered /199
+OTC-CR,1-2 Combo Relics,Christian Rodriguez,Featherweight,no,no,yes,Numbered /199
+OTC-DF,1-2 Combo Relics,Deiveson Figueiredo,Bantamweight,no,no,yes,Numbered /199
+OTC-DL,1-2 Combo Relics,Diego Lopes,Featherweight,no,no,yes,Numbered /199
+OTC-FP,1-2 Combo Relics,Fernando Padilla,Featherweight,no,no,yes,Numbered /199
+OTC-IT,1-2 Combo Relics,Ilia Topuria,Lightweight,no,no,yes,Numbered /199
+OTC-JB,1-2 Combo Relics,Jan Błachowicz,Light Heavyweight,no,no,yes,Numbered /199
+OTC-JE,1-2 Combo Relics,Josh Emmett,Featherweight,no,no,yes,Numbered /199
+OTC-JS,1-2 Combo Relics,Jean Silva,Featherweight,no,no,yes,Numbered /199
+OTC-JV,1-2 Combo Relics,Joshua Van,Flyweight,no,no,yes,Numbered /199
+OTC-MB,1-2 Combo Relics,Maycee Barber,Women's Flyweight,no,no,yes,Numbered /199
+OTC-MG,1-2 Combo Relics,Mateusz Gamrot,Lightweight,no,no,yes,Numbered /199
+OTC-MM,1-2 Combo Relics,Michael Morales,Welterweight,no,no,yes,Numbered /199
+OTC-MP,1-2 Combo Relics,Michel Pereira,Welterweight,no,no,yes,Numbered /199
+OTC-MT,1-2 Combo Relics,Marcin Tybura,Heavyweight,no,no,yes,Numbered /199
+OTC-ND,1-2 Combo Relics,Norma Dumont,Women's Bantamweight,no,no,yes,Numbered /199
+OTC-NI,1-2 Combo Relics,Nassourdine Imavov,Middleweight,no,no,yes,Numbered /199
+OTC-RP,1-2 Combo Relics,Raquel Pennington,Women's Bantamweight,no,no,yes,Numbered /199
+OTC-SS,1-2 Combo Relics,Sean Strickland,Middleweight,no,no,yes,Numbered /199
+OTC-UN,1-2 Combo Relics,Umar Nurmagomedov,Bantamweight,no,no,yes,Numbered /199
+KOR-AG,Knockout Relics,Alexa Grasso,Women's Flyweight,no,no,yes,Numbered /199
+KOR-AR,Knockout Relics,Aleksandar Rakic,Heavyweight,no,no,yes,Numbered /199
+KOR-AT,Knockout Relics,Ateba Gautier,Middleweight,yes,no,yes,Numbered /199
+KOR-AV,Knockout Relics,Alexander Volkov,Heavyweight,no,no,yes,Numbered /199
+KOR-AZ,Knockout Relics,Aiemann Zahabi,Bantamweight,no,no,yes,Numbered /199
+KOR-BA,Knockout Relics,Brendan Allen,Middleweight,no,no,yes,Numbered /199
+KOR-BM,Knockout Relics,Brandon Moreno,Flyweight,no,no,yes,Numbered /199
+KOR-BN,Knockout Relics,Bo Nickal,Middleweight,no,no,yes,Numbered /199
+KOR-BO,Knockout Relics,Caio Borralho,Middleweight,no,no,yes,Numbered /199
+KOR-CB,Knockout Relics,Curtis Blaydes,Heavyweight,no,no,yes,Numbered /199
+KOR-CC,Knockout Relics,Colby Covington,Welterweight,no,no,yes,Numbered /199
+KOR-CG,Knockout Relics,Ciryl Gane,Heavyweight,no,no,yes,Numbered /199
+KOR-CH,Knockout Relics,Michael Chandler,Lightweight,no,no,yes,Numbered /199
+KOR-CN,Knockout Relics,Mark Choinski,Lightweight,yes,no,yes,Numbered /199
+KOR-DR,Knockout Relics,Reinier De Ridder,Light Heavyweight,no,no,yes,Numbered /199
+KOR-EB,Knockout Relics,Erin Blanchfield,Women's Flyweight,no,no,yes,Numbered /199
+KOR-FK,Knockout Relics,Fatima Kline,Women's Strawweight,yes,no,yes,Numbered /199
+KOR-GN,Knockout Relics,Geoff Neal,Welterweight,no,no,yes,Numbered /199
+KOR-GR,Knockout Relics,Gregory Rodrigues,Middleweight,no,no,yes,Numbered /199
+KOR-IG,Knockout Relics,Ian Machado Garry,Welterweight,no,no,yes,Numbered /199
+KOR-JB,Knockout Relics,Joaquin Buckley,Welterweight,no,no,yes,Numbered /199
+KOR-JJ,Knockout Relics,Jasmine Jasudavicius,Women's Flyweight,no,no,yes,Numbered /199
+KOR-JM,Knockout Relics,Jackson McVey,Middleweight,yes,no,yes,Numbered /199
+KOR-JP,Knockout Relics,Jiri Prochazka,Light Heavyweight,no,no,yes,Numbered /199
+KOR-JT,Knockout Relics,Jalin Turner,Lightweight,no,no,yes,Numbered /199
+KOR-KA,Knockout Relics,Kai Asakura,Bantamweight,no,no,yes,Numbered /199
+KOR-KF,Knockout Relics,Kaue Fernandes,Lightweight,yes,no,yes,Numbered /199
+KOR-KH,Knockout Relics,Kayla Harrison,Women's Bantamweight,no,no,yes,Numbered /199
+KOR-KK,Knockout Relics,Kai Kara-France,Flyweight,no,no,yes,Numbered /199
+KOR-KR,Knockout Relics,Khalil Rountree Jr.,Light Heavyweight,no,no,yes,Numbered /199
+KOR-LK,Knockout Relics,Lone'er Kavanagh,Flyweight,yes,no,yes,Numbered /199
+KOR-MA,Knockout Relics,Magomed Ankalaev,Light Heavyweight,no,no,yes,Numbered /199
+KOR-MC,Knockout Relics,Macy Chiasson,Women's Bantamweight,no,no,yes,Numbered /199
+KOR-ME,Knockout Relics,Movsar Evloev,Featherweight,no,no,yes,Numbered /199
+KOR-MF,Knockout Relics,Manon Fiorot,Women's Flyweight,no,no,yes,Numbered /199
+KOR-MM,Knockout Relics,Molly McCann,Women's Flyweight,no,no,yes,Numbered /199
+KOR-MP,Knockout Relics,Michael Page,Welterweight,no,no,yes,Numbered /199
+KOR-OS,Knockout Relics,Oumar Sy,Light Heavyweight,yes,no,yes,Numbered /199
+KOR-OZ,Knockout Relics,Volkan Oezdemir,Light Heavyweight,no,no,yes,Numbered /199
+KOR-PM,Knockout Relics,Patrick Mix,Bantamweight,yes,no,yes,Numbered /199
+KOR-PN,Knockout Relics,Julianna Peña,Women's Bantamweight,no,no,yes,Numbered /199
+KOR-PT,Knockout Relics,Payton Talbott,Bantamweight,no,no,yes,Numbered /199
+KOR-QS,Knockout Relics,Quillan Salkilld,Lightweight,yes,no,yes,Numbered /199
+KOR-SP,Knockout Relics,Sergei Pavlovich,Heavyweight,no,no,yes,Numbered /199
+KOR-SR,Knockout Relics,Shavkat Rakhmonov,Welterweight,no,no,yes,Numbered /199
+KOR-SS,Knockout Relics,Serghei Spivac,Heavyweight,no,no,yes,Numbered /199
+KOR-TC,Knockout Relics,Tracy Cortez,Women's Flyweight,no,no,yes,Numbered /199
+KOR-TS,Knockout Relics,Tatiana Suarez,Women's Strawweight,no,no,yes,Numbered /199
+KOR-VO,Knockout Relics,Vinicius Oliveira,Featherweight,no,no,yes,Numbered /199
+KOR-YS,Knockout Relics,Yadong Song,Bantamweight,no,no,yes,Numbered /199
+KOR-YX,Knockout Relics,Yan Xiaonan,Women's Strawweight,no,no,yes,Numbered /199
+TTR-AE,Triple Threads Relics,Alexandre Pantoja,Flyweight,no,no,yes,Numbered /199
+TTR-AP,Triple Threads Relics,Alex Pereira,Heavyweight,no,no,yes,Numbered /199
+TTR-AV,Triple Threads Relics,Alexander Volkanovski,Featherweight,no,no,yes,Numbered /199
+TTR-DH,Triple Threads Relics,Daniel Hooker,Lightweight,no,no,yes,Numbered /199
+TTR-DP,Triple Threads Relics,Dricus Du Plessis,Middleweight,no,no,yes,Numbered /199
+TTR-IM,Triple Threads Relics,Islam Makhachev,Welterweight,no,no,yes,Numbered /199
+TTR-JC,Triple Threads Relics,Jacqueline Cavalcanti,Women's Bantamweight,yes,no,yes,Numbered /199
+TTR-JM,Triple Threads Relics,Jack Della Maddalena,Welterweight,no,no,yes,Numbered /199
+TTR-KC,Triple Threads Relics,Khamzat Chimaev,Middleweight,no,no,yes,Numbered /199
+TTR-MB,Triple Threads Relics,Merab Dvalishvili,Bantamweight,no,no,yes,Numbered /199
+TTR-MD,Triple Threads Relics,Mackenzie Dern,Women's Strawweight,no,no,yes,Numbered /199
+TTR-MH,Triple Threads Relics,Max Holloway,Welterweight,no,no,yes,Numbered /199
+TTR-MS,Triple Threads Relics,Mauricio Santos,,no,no,yes,Numbered /199
+TTR-NS,Triple Threads Relics,Natalia Cristina da Silva,Women's Flyweight,no,no,yes,Numbered /199
+TTR-PF,Triple Threads Relics,Patricio Freire,Featherweight,yes,no,yes,Numbered /199
+TTR-TA,Triple Threads Relics,Tom Aspinall,Heavyweight,no,no,yes,Numbered /199
+TTR-VS,Triple Threads Relics,Valentina Shevchenko,Women's Flyweight,no,no,yes,Numbered /199
+UFCR-AG,UFC Relics,Alexa Grasso,Women's Flyweight,no,no,yes,Numbered /10
+UFCR-AP,UFC Relics,Alexandre Pantoja,Flyweight,no,no,yes,Numbered /10
+UFCR-AT,UFC Relics,Arman Tsarukyan,Lightweight,no,no,yes,Numbered /10
+UFCR-AV,UFC Relics,Alexander Volkanovski,Featherweight,no,no,yes,Numbered /10
+UFCR-AX,UFC Relics,Alex Pereira,Heavyweight,no,no,yes,Numbered /10
+UFCR-BM,UFC Relics,Belal Muhammad,Welterweight,no,no,yes,Numbered /10
+UFCR-CB,UFC Relics,Caio Borralho,Middleweight,no,no,yes,Numbered /10
+UFCR-CG,UFC Relics,Ciryl Gane,Heavyweight,no,no,yes,Numbered /10
+UFCR-CO,UFC Relics,Charles Oliveira,Lightweight,no,no,yes,Numbered /10
+UFCR-CP,UFC Relics,Carlos Prates,Welterweight,no,no,yes,Numbered /10
+UFCR-DH,UFC Relics,Daniel Hooker,Lightweight,no,no,yes,Numbered /10
+UFCR-DL,UFC Relics,Diego Lopes,Featherweight,no,no,yes,Numbered /10
+UFCR-DM,UFC Relics,Jack Della Maddalena,Welterweight,no,no,yes,Numbered /10
+UFCR-DP,UFC Relics,Dricus Du Plessis,Middleweight,no,no,yes,Numbered /10
+UFCR-EB,UFC Relics,Erin Blanchfield,Women's Flyweight,no,no,yes,Numbered /10
+UFCR-GB,UFC Relics,Gabriel Bonfim,Welterweight,no,no,yes,Numbered /10
+UFCR-IA,UFC Relics,Israel Adesanya,Middleweight,no,no,yes,Numbered /10
+UFCR-IM,UFC Relics,Islam Makhachev,Welterweight,no,no,yes,Numbered /10
+UFCR-IT,UFC Relics,Ilia Topuria,Lightweight,no,no,yes,Numbered /10
+UFCR-JA,UFC Relics,Jessica Andrade,Women's Strawweight,no,no,yes,Numbered /10
+UFCR-JG,UFC Relics,Justin Gaethje,Lightweight,no,no,yes,Numbered /10
+UFCR-JL,UFC Relics,Julianna Peña,Women's Bantamweight,no,no,yes,Numbered /10
+UFCR-JP,UFC Relics,Jiri Prochazka,Light Heavyweight,no,no,yes,Numbered /10
+UFCR-JS,UFC Relics,Jean Silva,Featherweight,no,no,yes,Numbered /10
+UFCR-JV,UFC Relics,Joshua Van,Flyweight,no,no,yes,Numbered /10
+UFCR-KC,UFC Relics,Khamzat Chimaev,Middleweight,no,no,yes,Numbered /10
+UFCR-KH,UFC Relics,Kayla Harrison,Women's Bantamweight,no,no,yes,Numbered /10
+UFCR-MA,UFC Relics,Magomed Ankalaev,Light Heavyweight,no,no,yes,Numbered /10
+UFCR-MB,UFC Relics,Maycee Barber,Women's Flyweight,no,no,yes,Numbered /10
+UFCR-MD,UFC Relics,Merab Dvalishvili,Bantamweight,no,no,yes,Numbered /10
+UFCR-ME,UFC Relics,Movsar Evloev,Featherweight,no,no,yes,Numbered /10
+UFCR-MF,UFC Relics,Manon Fiorot,Women's Flyweight,no,no,yes,Numbered /10
+UFCR-MH,UFC Relics,Max Holloway,Welterweight,no,no,yes,Numbered /10
+UFCR-MK,UFC Relics,Mackenzie Dern,Women's Strawweight,no,no,yes,Numbered /10
+UFCR-MM,UFC Relics,Michael Morales,Welterweight,no,no,yes,Numbered /10
+UFCR-MS,UFC Relics,Mauricio Santos,,no,no,yes,Numbered /10
+UFCR-ND,UFC Relics,Norma Dumont,Women's Bantamweight,no,no,yes,Numbered /10
+UFCR-NS,UFC Relics,Natalia Cristina da Silva,Women's Flyweight,no,no,yes,Numbered /10
+UFCR-PP,UFC Relics,Paddy Pimblett,Lightweight,no,no,yes,Numbered /10
+UFCR-RN,UFC Relics,Rose Namajunas,Women's Flyweight,no,no,yes,Numbered /10
+UFCR-RP,UFC Relics,Raquel Pennington,Women's Bantamweight,no,no,yes,Numbered /10
+UFCR-SR,UFC Relics,Shavkat Rakhmonov,Welterweight,no,no,yes,Numbered /10
+UFCR-SS,UFC Relics,Sean Strickland,Middleweight,no,no,yes,Numbered /10
+UFCR-TA,UFC Relics,Tom Aspinall,Heavyweight,no,no,yes,Numbered /10
+UFCR-TS,UFC Relics,Tatiana Suarez,Women's Strawweight,no,no,yes,Numbered /10
+UFCR-UN,UFC Relics,Umar Nurmagomedov,Bantamweight,no,no,yes,Numbered /10
+UFCR-VJ,UFC Relics,Virna Jandiroba,Women's Strawweight,no,no,yes,Numbered /10
+UFCR-VS,UFC Relics,Valentina Shevchenko,Women's Flyweight,no,no,yes,Numbered /10
+UFCR-YX,UFC Relics,Yan Xiaonan,Women's Strawweight,no,no,yes,Numbered /10
+UFCR-ZW,UFC Relics,Zhang Weili,Women's Flyweight,no,no,yes,Numbered /10
+DNA-1,Fight DNA,Conor McGregor,Welterweight,no,no,no,
+DNA-2,Fight DNA,Valentina Shevchenko,Women's Flyweight,no,no,no,
+DNA-3,Fight DNA,Khamzat Chimaev,Middleweight,no,no,no,
+DNA-4,Fight DNA,Ilia Topuria,Lightweight,no,no,no,
+DNA-5,Fight DNA,Charles Oliveira,Lightweight,no,no,no,
+DNA-6,Fight DNA,Zhang Weili,Women's Flyweight,no,no,no,
+DNA-7,Fight DNA,Khabib Nurmagomedov,Lightweight,no,no,no,
+DNA-8,Fight DNA,Amanda Nunes,Bantamweight,no,no,no,
+DNA-9,Fight DNA,Max Holloway,Welterweight,no,no,no,
+DNA-10,Fight DNA,Jon Jones,Heavyweight,no,no,no,
+DNA-11,Fight DNA,Kayla Harrison,Women's Bantamweight,no,no,no,
+DNA-12,Fight DNA,Alexander Volkanovski,Featherweight,no,no,no,
+DNA-13,Fight DNA,Alex Pereira,Heavyweight,no,no,no,
+DNA-14,Fight DNA,Merab Dvalishvili,Bantamweight,no,no,no,
+DNA-15,Fight DNA,Islam Makhachev,Welterweight,no,no,no,
+FF-1,Final Face Off,Charles Oliveira; Ilia Topuria,,no,no,no,
+FF-2,Final Face Off,Diego Lopes; Alexander Volkanovski,,no,no,no,
+FF-3,Final Face Off,Dricus Du Plessis; Khamzat Chimaev,,no,no,no,
+FF-4,Final Face Off,Sean O'Malley; Merab Dvalishvili,,no,no,no,
+FF-5,Final Face Off,Joshua Van; Alexandre Pantoja,,no,no,no,
+FF-6,Final Face Off,Islam Makhachev; Jack Della Maddalena,,no,no,no,
+FF-7,Final Face Off,Khabib Nurmagomedov; Conor McGregor,,no,no,no,
+FF-8,Final Face Off,Amanda Nunes; Kayla Harrison,,no,no,no,
+FF-9,Final Face Off,Alex Pereira; Magomed Ankalaev,,no,no,no,
+FF-10,Final Face Off,Zhang Weili; Valentina Shevchenko,,no,no,no,
+IA-1,Instant Arrival,Mauricio Santos,,no,no,no,
+IA-2,Instant Arrival,Max Holloway,Welterweight,no,no,no,
+IA-3,Instant Arrival,Michael Morales,Welterweight,no,no,no,
+IA-4,Instant Arrival,Alex Pereira,Heavyweight,no,no,no,
+IA-5,Instant Arrival,Justin Gaethje,Lightweight,no,no,no,
+IA-6,Instant Arrival,Tom Aspinall,Heavyweight,no,no,no,
+IA-7,Instant Arrival,Diego Lopes,Featherweight,no,no,no,
+IA-8,Instant Arrival,Jon Jones,Heavyweight,no,no,no,
+IA-9,Instant Arrival,Ilia Topuria,Lightweight,no,no,no,
+IA-10,Instant Arrival,Joshua Van,Flyweight,no,no,no,
+IA-11,Instant Arrival,Paddy Pimblett,Lightweight,no,no,no,
+IA-12,Instant Arrival,Khamzat Chimaev,Middleweight,no,no,no,
+IA-13,Instant Arrival,Valentina Shevchenko,Women's Flyweight,no,no,no,
+IA-14,Instant Arrival,Israel Adesanya,Middleweight,no,no,no,
+IA-15,Instant Arrival,Carlos Prates,Welterweight,no,no,no,
+IA-16,Instant Arrival,Sean Strickland,Middleweight,no,no,no,
+IA-17,Instant Arrival,Raul Rosas,Bantamweight,no,no,no,
+IA-18,Instant Arrival,Conor McGregor,Welterweight,no,no,no,
+IA-19,Instant Arrival,Kayla Harrison,Women's Bantamweight,no,no,no,
+IA-20,Instant Arrival,Jean Silva,Featherweight,no,no,no,
+KA-1,Knockout Artists,Derrick Lewis,Heavyweight,no,no,no,
+KA-2,Knockout Artists,Jessica Andrade,Women's Strawweight,no,no,no,
+KA-3,Knockout Artists,Mauricio Santos,,no,no,no,
+KA-4,Knockout Artists,Joaquin Buckley,Welterweight,no,no,no,
+KA-5,Knockout Artists,Maycee Barber,Women's Flyweight,no,no,no,
+KA-6,Knockout Artists,Ilia Topuria,Lightweight,no,no,no,
+KA-7,Knockout Artists,Amanda Nunes,Bantamweight,no,no,no,
+KA-8,Knockout Artists,Sean O'Malley,Bantamweight,no,no,no,
+KA-9,Knockout Artists,Quillan Salkilld,Lightweight,yes,no,no,
+KA-10,Knockout Artists,Robert Whittaker,Light Heavyweight,no,no,no,
+KA-11,Knockout Artists,Tom Aspinall,Heavyweight,no,no,no,
+KA-12,Knockout Artists,Jiri Prochazka,Light Heavyweight,no,no,no,
+KA-13,Knockout Artists,Israel Adesanya,Middleweight,no,no,no,
+KA-14,Knockout Artists,Jean Silva,Featherweight,no,no,no,
+KA-15,Knockout Artists,Ateba Gautier,Middleweight,yes,no,no,
+KA-16,Knockout Artists,Dustin Poirier,Lightweight,no,no,no,
+KA-17,Knockout Artists,Carlos Prates,Welterweight,no,no,no,
+KA-18,Knockout Artists,Lerone Murphy,Featherweight,no,no,no,
+KA-19,Knockout Artists,Justin Gaethje,Lightweight,no,no,no,
+KA-20,Knockout Artists,Anderson Silva,Middleweight,no,no,no,
+KA-21,Knockout Artists,Valentina Shevchenko,Women's Flyweight,no,no,no,
+KA-22,Knockout Artists,Mario Pinto,Heavyweight,yes,no,no,
+KA-23,Knockout Artists,Nassourdine Imavov,Middleweight,no,no,no,
+KA-24,Knockout Artists,Malcolm Wellmaker,Bantamweight,yes,no,no,
+KA-25,Knockout Artists,Max Holloway,Welterweight,no,no,no,
+MC-1,Museum Collection,Ilia Topuria,Lightweight,no,no,no,
+MC-2,Museum Collection,Zhang Weili,Women's Flyweight,no,no,no,
+MC-3,Museum Collection,Alexander Volkov,Heavyweight,no,no,no,
+MC-4,Museum Collection,Yair Rodríguez,Featherweight,no,no,no,
+MC-5,Museum Collection,Valentina Shevchenko,Women's Flyweight,no,no,no,
+MC-6,Museum Collection,Nassourdine Imavov,Middleweight,no,no,no,
+MC-7,Museum Collection,Ciryl Gane,Heavyweight,no,no,no,
+MC-8,Museum Collection,Paddy Pimblett,Lightweight,no,no,no,
+MC-9,Museum Collection,Caio Borralho,Middleweight,no,no,no,
+MC-10,Museum Collection,Islam Makhachev,Welterweight,no,no,no,
+MC-11,Museum Collection,Yadong Song,Bantamweight,no,no,no,
+MC-12,Museum Collection,Sharabutdin Magomedov,Middleweight,no,no,no,
+MC-13,Museum Collection,Jean Silva,Featherweight,no,no,no,
+MC-14,Museum Collection,Amanda Lemos,Women's Strawweight,no,no,no,
+MC-15,Museum Collection,Belal Muhammad,Welterweight,no,no,no,
+MC-16,Museum Collection,Maycee Barber,Women's Flyweight,no,no,no,
+MC-17,Museum Collection,Vinicius Oliveira,Featherweight,no,no,no,
+MC-18,Museum Collection,Paulo Costa,Light Heavyweight,no,no,no,
+MC-19,Museum Collection,Mackenzie Dern,Women's Strawweight,no,no,no,
+MC-20,Museum Collection,Lone'er Kavanagh,Flyweight,yes,no,no,
+MC-21,Museum Collection,Robert Whittaker,Light Heavyweight,no,no,no,
+MC-22,Museum Collection,Carlos Ulberg,Light Heavyweight,no,no,no,
+MC-23,Museum Collection,Joe Pyfer,Middleweight,no,no,no,
+MC-24,Museum Collection,Kamaru Usman,Middleweight,no,no,no,
+MC-25,Museum Collection,Kayla Harrison,Women's Bantamweight,no,no,no,
+MC-26,Museum Collection,Jan Błachowicz,Light Heavyweight,no,no,no,
+MC-27,Museum Collection,Israel Adesanya,Middleweight,no,no,no,
+MC-28,Museum Collection,Leon Edwards,Welterweight,no,no,no,
+MC-29,Museum Collection,Daniel Hooker,Lightweight,no,no,no,
+MC-30,Museum Collection,Brendan Allen,Middleweight,no,no,no,
+MC-31,Museum Collection,Julianna Peña,Women's Bantamweight,no,no,no,
+MC-32,Museum Collection,Zhu Rong,Lightweight,yes,no,no,
+MC-33,Museum Collection,Aleksandar Rakic,Heavyweight,no,no,no,
+MC-34,Museum Collection,Alexander Volkanovski,Featherweight,no,no,no,
+MC-35,Museum Collection,Reinier De Ridder,Light Heavyweight,no,no,no,
+MC-36,Museum Collection,Justin Gaethje,Lightweight,no,no,no,
+MC-37,Museum Collection,Alonzo Menifield,Light Heavyweight,no,no,no,
+MC-38,Museum Collection,Michael Page,Welterweight,no,no,no,
+MC-39,Museum Collection,Amir Albazi,Flyweight,no,no,no,
+MC-40,Museum Collection,Max Holloway,Welterweight,no,no,no,
+MC-41,Museum Collection,Khalil Rountree Jr.,Light Heavyweight,no,no,no,
+MC-42,Museum Collection,Josh Emmett,Featherweight,no,no,no,
+MC-43,Museum Collection,Serghei Spivac,Heavyweight,no,no,no,
+MC-44,Museum Collection,Michael Morales,Welterweight,no,no,no,
+MC-45,Museum Collection,Aiemann Zahabi,Bantamweight,no,no,no,
+MC-46,Museum Collection,Geoff Neal,Welterweight,no,no,no,
+MC-47,Museum Collection,Marvin Vettori,Middleweight,no,no,no,
+MC-48,Museum Collection,Cory Sandhagen,Bantamweight,no,no,no,
+MC-49,Museum Collection,Alexandre Pantoja,Flyweight,no,no,no,
+MC-50,Museum Collection,Colby Covington,Welterweight,no,no,no,
+MC-51,Museum Collection,Mauricio Santos,,no,no,no,
+MC-52,Museum Collection,Manon Fiorot,Women's Flyweight,no,no,no,
+MC-53,Museum Collection,Michael Parkin,Heavyweight,yes,no,no,
+MC-54,Museum Collection,Norma Dumont,Women's Bantamweight,no,no,no,
+MC-55,Museum Collection,Tom Aspinall,Heavyweight,no,no,no,
+MC-56,Museum Collection,Tatiana Suarez,Women's Strawweight,no,no,no,
+MC-57,Museum Collection,Payton Talbott,Bantamweight,no,no,no,
+MC-58,Museum Collection,Wang Cong,Women's Flyweight,yes,no,no,
+MC-59,Museum Collection,Diego Lopes,Featherweight,no,no,no,
+MC-60,Museum Collection,Sean Strickland,Middleweight,no,no,no,
+MC-61,Museum Collection,Virna Jandiroba,Women's Strawweight,no,no,no,
+MC-62,Museum Collection,Umar Nurmagomedov,Bantamweight,no,no,no,
+MC-63,Museum Collection,Ian Machado Garry,Welterweight,no,no,no,
+MC-64,Museum Collection,Raquel Pennington,Women's Bantamweight,no,no,no,
+MC-65,Museum Collection,Raul Rosas,Bantamweight,no,no,no,
+MC-66,Museum Collection,Rose Namajunas,Women's Flyweight,no,no,no,
+MC-67,Museum Collection,Yan Xiaonan,Women's Strawweight,no,no,no,
+MC-68,Museum Collection,Movsar Evloev,Featherweight,no,no,no,
+MC-69,Museum Collection,Gabriel Bonfim,Welterweight,no,no,no,
+MC-70,Museum Collection,Jacqueline Cavalcanti,Women's Bantamweight,yes,no,no,
+MC-71,Museum Collection,Shavkat Rakhmonov,Welterweight,no,no,no,
+MC-72,Museum Collection,Petr Yan,Bantamweight,no,no,no,
+MC-73,Museum Collection,Bo Nickal,Middleweight,no,no,no,
+MC-74,Museum Collection,Erin Blanchfield,Women's Flyweight,no,no,no,
+MC-75,Museum Collection,Merab Dvalishvili,Bantamweight,no,no,no,
+MC-76,Museum Collection,Nora Cornolle,Women's Bantamweight,yes,no,no,
+MC-77,Museum Collection,Arman Tsarukyan,Lightweight,no,no,no,
+MC-78,Museum Collection,Brandon Moreno,Flyweight,no,no,no,
+MC-79,Museum Collection,Jack Della Maddalena,Welterweight,no,no,no,
+MC-80,Museum Collection,Alexa Grasso,Women's Flyweight,no,no,no,
+MC-81,Museum Collection,Carlos Prates,Welterweight,no,no,no,
+MC-82,Museum Collection,Magomed Ankalaev,Light Heavyweight,no,no,no,
+MC-83,Museum Collection,Natalia Cristina da Silva,Women's Flyweight,no,no,no,
+MC-84,Museum Collection,Brandon Royval,Flyweight,no,no,no,
+MC-85,Museum Collection,Fatima Kline,Women's Strawweight,yes,no,no,
+MC-86,Museum Collection,Alex Pereira,Heavyweight,no,no,no,
+MC-87,Museum Collection,Tracy Cortez,Women's Flyweight,no,no,no,
+MC-88,Museum Collection,Waldo Cortes,Heavyweight,no,no,no,
+MC-89,Museum Collection,Patricio Freire,Featherweight,yes,no,no,
+MC-90,Museum Collection,Jamahal Hill,Light Heavyweight,no,no,no,
+MC-91,Museum Collection,Tallison Teixeira,Heavyweight,yes,no,no,
+MC-92,Museum Collection,Jiri Prochazka,Light Heavyweight,no,no,no,
+MC-93,Museum Collection,Charles Oliveira,Lightweight,no,no,no,
+MC-94,Museum Collection,Joshua Van,Flyweight,no,no,no,
+MC-95,Museum Collection,Mingyang Zhang,Light Heavyweight,yes,no,no,
+MC-96,Museum Collection,Jose Mariscal,Featherweight,no,no,no,
+MC-97,Museum Collection,Joaquin Buckley,Welterweight,no,no,no,
+MC-98,Museum Collection,Dricus Du Plessis,Middleweight,no,no,no,
+MC-99,Museum Collection,Sean Brady,Welterweight,no,no,no,
+MC-100,Museum Collection,Khamzat Chimaev,Middleweight,no,no,no,
+OS-1,Octagon Successors,Ilia Topuria; Khabib Nurmagomedov,,no,no,no,
+OS-2,Octagon Successors,Anderson Silva; Khamzat Chimaev,,no,no,no,
+OS-3,Octagon Successors,Chuck Liddell; Alex Pereira,,no,no,no,
+OS-4,Octagon Successors,Jon Jones; Tom Aspinall,,no,no,no,
+OS-5,Octagon Successors,Brandon Moreno; Joshua Van,,no,no,no,
+OS-6,Octagon Successors,Georges St-Pierre; Islam Makhachev,,no,no,no,
+OS-7,Octagon Successors,Merab Dvalishvili; Malcolm Wellmaker,,yes,no,no,
+OS-8,Octagon Successors,Alexandre Pantoja; Tatsuro Taira,,no,no,no,
+OS-9,Octagon Successors,Max Holloway; Alexander Volkanovski,,no,no,no,
+OS-10,Octagon Successors,Zhu Rong; Charles Oliveira,,yes,no,no,
+OS-11,Octagon Successors,Aljamain Sterling; Jean Silva,,no,no,no,
+OS-12,Octagon Successors,Paddy Pimblett; Conor McGregor,,no,no,no,
+OS-13,Octagon Successors,Rose Namajunas; Wang Cong,,yes,no,no,
+OS-14,Octagon Successors,Justin Gaethje; Quillan Salkilld,,yes,no,no,
+OS-15,Octagon Successors,Jack Della Maddalena; Michael Morales,,no,no,no,
+OS-16,Octagon Successors,Daniel Hooker; Tom Nolan,,yes,no,no,
+OS-17,Octagon Successors,José Aldo; Patricio Freire,,yes,no,no,
+OS-18,Octagon Successors,Ateba Gautier; Sean Strickland,,yes,no,no,
+OS-19,Octagon Successors,Raquel Pennington; Nora Cornolle,,yes,no,no,
+OS-20,Octagon Successors,Alexander Volkov; Michael Parkin,,yes,no,no,
+OS-21,Octagon Successors,Jasmine Jasudavicius; Erin Blanchfield,,no,no,no,
+OS-22,Octagon Successors,Joanna Jędrzejczyk; Mackenzie Dern,,no,no,no,
+OS-23,Octagon Successors,Kayla Harrison; Jacqueline Cavalcanti,,yes,no,no,
+OS-24,Octagon Successors,BJ Penn; Mauricio Santos,,no,no,no,
+OS-25,Octagon Successors,Donald Cerrone; Colby Covington,,no,no,no,
+OS-26,Octagon Successors,Sean O'Malley; Raul Rosas,,no,no,no,
+OS-27,Octagon Successors,Zhang Weili; Fatima Kline,,yes,no,no,
+OS-28,Octagon Successors,Mingyang Zhang; Jiri Prochazka,,yes,no,no,
+OS-29,Octagon Successors,Brandon Royval; Lone'er Kavanagh,,yes,no,no,
+OS-30,Octagon Successors,Valentina Shevchenko; Natalia Cristina da Silva,,no,no,no,

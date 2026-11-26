@@ -1,0 +1,78 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Zodiac,,no,no
+Base,Morning,125,no,no
+Base,Twilight,99,no,no
+Base,Dusk,75,no,no
+Base,Moon Beam,,no,no
+Base,Moonrise,25,no,no
+Base,Midnight,12,no,no
+Base,Daybreak,5,no,no
+Base,Black Light,1,no,no
+Base Autographs,Twilight,99,yes,no
+Base Autographs,Dusk,75,yes,no
+Base Autographs,Moon Beam,,yes,no
+Base Autographs,Moonrise,25,yes,no
+Base Autographs,Midnight,12,yes,no
+Base Autographs,Daybreak,5,yes,no
+Base Autographs,Black Light,1,yes,no
+Horizon Signatures,Twilight,99,yes,no
+Horizon Signatures,Dusk,75,yes,no
+Horizon Signatures,Moon Beam,,yes,no
+Horizon Signatures,Moonrise,25,yes,no
+Horizon Signatures,Midnight,12,yes,no
+Horizon Signatures,Daybreak,5,yes,no
+Horizon Signatures,Black Light,1,yes,no
+Relic Autographs,Twilight,99,yes,yes
+Relic Autographs,Dusk,75,yes,yes
+Relic Autographs,Moon Beam,,yes,yes
+Relic Autographs,Moonrise,25,yes,yes
+Relic Autographs,Midnight,12,yes,yes
+Relic Autographs,Daybreak,5,yes,yes
+Relic Autographs,Black Light,1,yes,yes
+Rookie Relic Autographs,Twilight,99,yes,yes
+Rookie Relic Autographs,Dusk,75,yes,yes
+Rookie Relic Autographs,Moon Beam,,yes,yes
+Rookie Relic Autographs,Moonrise,25,yes,yes
+Rookie Relic Autographs,Midnight,12,yes,yes
+Rookie Relic Autographs,Daybreak,5,yes,yes
+Rookie Relic Autographs,Black Light,1,yes,yes
+Fight Glove Relic Autographs,Daybreak,8,yes,yes
+Fight Glove Relic Autographs,Black Light,1,yes,yes
+Celestial Combos,Moon Beam,,no,no
+Celestial Combos,Dusk,75,no,no
+Celestial Combos,Moonrise,25,no,no
+Celestial Combos,Midnight,12,no,no
+Celestial Combos,Daybreak,5,no,no
+Celestial Combos,Black Light,1,no,no
+Insomnia,Moon Beam,,no,no
+Insomnia,Dusk,75,no,no
+Insomnia,Moonrise,25,no,no
+Insomnia,Midnight,12,no,no
+Insomnia,Daybreak,5,no,no
+Insomnia,Black Light,1,no,no
+Lunar Apex,Moon Beam,,no,no
+Lunar Apex,Dusk,75,no,no
+Lunar Apex,Moonrise,25,no,no
+Lunar Apex,Midnight,12,no,no
+Lunar Apex,Daybreak,5,no,no
+Lunar Apex,Black Light,1,no,no
+Night Watch,Moon Beam,,no,no
+Night Watch,Dusk,75,no,no
+Night Watch,Moonrise,25,no,no
+Night Watch,Midnight,12,no,no
+Night Watch,Daybreak,5,no,no
+Night Watch,Black Light,1,no,no
+Zero Hour,Moon Beam,,no,no
+Zero Hour,Dusk,75,no,no
+Zero Hour,Moonrise,25,no,no
+Zero Hour,Midnight,12,no,no
+Zero Hour,Daybreak,5,no,no
+Zero Hour,Black Light,1,no,no
+Cemented,Daybreak,5,no,no
+Cemented,Black Light,1,no,no
+Last One Standing,Daybreak,5,no,no
+Last One Standing,Black Light,1,no,no
+Neon Apex,Daybreak,5,no,no
+Neon Apex,Black Light,1,no,no
+Twilight,Daybreak,5,no,no
+Twilight,Black Light,1,no,no

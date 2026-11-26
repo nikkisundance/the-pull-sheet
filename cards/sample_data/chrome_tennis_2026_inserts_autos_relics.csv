@@ -1,0 +1,460 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+AO-AAA,Base Autographs I,Amanda Anisimova,United States,no,yes,no,
+AO-AAI,Base Autographs I,Andre Agassi,United States,no,yes,no,
+AO-AKA,Base Autographs I,Anna Kalinskaya,Russia,no,yes,no,
+AO-AMN,Base Autographs I,Alex Michelsen,United States,no,yes,no,
+AO-ARK,Base Autographs I,Andy Roddick,United States,no,yes,no,
+AO-ARV,Base Autographs I,Andrey Rublev,Russia,no,yes,no,
+AO-ASA,Base Autographs I,Aryna Sabalenka,Belarus,no,yes,no,
+AO-ATC,Base Autographs I,Ajla Tomljanović,Australia,no,yes,no,
+AO-ATO,Base Autographs I,Alejandro Tabilo,Chile,no,yes,no,
+AO-BAU,Base Autographs I,Bianca Andreescu,Canada,no,yes,no,
+AO-BBR,Base Autographs I,Boris Becker,Germany,no,yes,no,
+AO-BEB,Base Autographs I,Belinda Bencic,Switzerland,no,yes,no,
+AO-BHM,Base Autographs I,Beatriz Haddad Maia,Brazil,no,yes,no,
+AO-BJK,Base Autographs I,Billie Jean King,United States,no,yes,no,
+AO-BKA,Base Autographs I,Barbora Krejčíková,Czech Republic,no,yes,no,
+AO-BNA,Base Autographs I,Brandon Nakashima,United States,no,yes,no,
+AO-BSN,Base Autographs I,Ben Shelton,United States,no,yes,no,
+AO-CAZ,Base Autographs I,Carlos Alcaraz,Spain,no,yes,no,
+AO-CCA,Base Autographs I,Carlos Costa,,no,yes,no,
+AO-CET,Base Autographs I,Chris Evert,United States,no,yes,no,
+AO-CGF,Base Autographs I,Coco Gauff,United States,no,yes,no,
+AO-CMA,Base Autographs I,Carlos Moya,Spain,no,yes,no,
+AO-CRD,Base Autographs I,Casper Ruud,Norway,no,yes,no,
+AO-CWI,Base Autographs I,Caroline Wozniacki,Denmark,no,yes,no,
+AO-DCS,Base Autographs I,Danielle Collins,United States,no,yes,no,
+AO-DHA,Base Autographs I,Daniela Hantuchova,Slovakia,no,yes,no,
+AO-DKA,Base Autographs I,Daria Kasatkina,Australia,no,yes,no,
+AO-DMV,Base Autographs I,Daniil Medvedev,Russia,no,yes,no,
+AO-DSR,Base Autographs I,Diana Shnaider,Russia,no,yes,no,
+AO-DSV,Base Autographs I,Denis Shapovalov,Canada,no,yes,no,
+AO-EAA,Base Autographs I,Ekaterina Alexandrova,Russia,no,yes,no,
+AO-ECO,Base Autographs I,Elisabetta Cocciaretto,Italy,no,yes,no,
+AO-ENO,Base Autographs I,Emma Navarro,United States,no,yes,no,
+AO-ERA,Base Autographs I,Elena Rybakina,Kazakhstan,no,yes,no,
+AO-ERU,Base Autographs I,Emma Raducanu,United Kingdom,no,yes,no,
+AO-ESA,Base Autographs I,Elina Svitolina,Ukraine,no,yes,no,
+AO-FCI,Base Autographs I,Flavio Cobolli,Italy,no,yes,no,
+AO-FCO,Base Autographs I,Francisco Cerundolo,Argentina,no,yes,no,
+AO-FTE,Base Autographs I,Frances Tiafoe,United States,no,yes,no,
+AO-GMP,Base Autographs I,Giovanni Mpetshi Perricard,France,no,yes,no,
+AO-HHZ,Base Autographs I,Hubert Hurkacz,Poland,no,yes,no,
+AO-HRE,Base Autographs I,Holger Rune,Denmark,no,yes,no,
+AO-ILL,Base Autographs I,Ivan Lendl,Czechoslovakia,no,yes,no,
+AO-ISK,Base Autographs I,Iga Swiatek,Poland,no,yes,no,
+AO-JCR,Base Autographs I,Jim Courier,United States,no,yes,no,
+AO-JDR,Base Autographs I,Jack Draper,United Kingdom,no,yes,no,
+AO-JFA,Base Autographs I,João Fonseca,Brazil,yes,yes,no,
+AO-JLS,Base Autographs I,Jan-Lennard Struff,Germany,no,yes,no,
+AO-JME,Base Autographs I,John McEnroe,United States,no,yes,no,
+AO-JOO,Base Autographs I,Jelena Ostapenko,Latvia,no,yes,no,
+AO-JPA,Base Autographs I,Jessica Pegula,United States,no,yes,no,
+AO-JPI,Base Autographs I,Jasmine Paolini,Italy,no,yes,no,
+AO-KCS,Base Autographs I,Kim Clijsters,Belgium,no,yes,no,
+AO-KKV,Base Autographs I,Karen Khachanov,Russia,no,yes,no,
+AO-KMA,Base Autographs I,Karolina Muchova,Czech Republic,no,yes,no,
+AO-KPA,Base Autographs I,Karolina Pliskova,Czech Republic,no,yes,no,
+AO-KSA,Base Autographs I,Katerina Siniakova,Czech Republic,no,yes,no,
+AO-LDT,Base Autographs I,Lindsay Davenport,United States,no,yes,no,
+AO-LMI,Base Autographs I,Lorenzo Musetti,Italy,no,yes,no,
+AO-LSA,Base Autographs I,Liudmila Samsonova,Russia,no,yes,no,
+AO-LSN,Base Autographs I,Lulu Sun,New Zealand,yes,yes,no,
+AO-MAA,Base Autographs I,Mirra Andreeva,Russia,no,yes,no,
+AO-MCG,Base Autographs I,Michael Chang,United States,no,yes,no,
+AO-MHS,Base Autographs I,Martina Hingis,Switzerland,no,yes,no,
+AO-MKK,Base Autographs I,Marta Kostyuk,Ukraine,no,yes,no,
+AO-MKR,Base Autographs I,McCartney Kessler,United States,yes,yes,no,
+AO-MKS,Base Autographs I,Madison Keys,United States,no,yes,no,
+AO-MLE,Base Autographs I,Magda Linette,Poland,no,yes,no,
+AO-MNA,Base Autographs I,Martina Navratilova,United States,no,yes,no,
+AO-MSA,Base Autographs I,Maria Sharapova,Russia,no,yes,no,
+AO-MVA,Base Autographs I,Marketa Vondrousova,Czech Republic,no,yes,no,
+AO-NDC,Base Autographs I,Novak Djokovic,Serbia,no,yes,no,
+AO-NKS,Base Autographs I,Nick Kyrgios,Australia,no,yes,no,
+AO-NOA,Base Autographs I,Naomi Osaka,Japan,no,yes,no,
+AO-PBA,Base Autographs I,Paula Badosa,Spain,no,yes,no,
+AO-PKA,Base Autographs I,Petra Kvitova,Czech Republic,no,yes,no,
+AO-PSS,Base Autographs I,Pete Sampras,United States,no,yes,no,
+AO-QZG,Base Autographs I,Qinwen Zheng,China,no,yes,no,
+AO-RNL,Base Autographs I,Rafael Nadal,Spain,no,yes,no,
+AO-SBA,Base Autographs I,Sergi Bruguera,Spain,no,yes,no,
+AO-SGF,Base Autographs I,Steffi Graf,Germany,no,yes,no,
+AO-SKN,Base Autographs I,Sofia Kenin,United States,no,yes,no,
+AO-SSS,Base Autographs I,Sloane Stephens,United States,no,yes,no,
+AO-STS,Base Autographs I,Stefanos Tsitsipas,Greece,no,yes,no,
+AO-TAN,Base Autographs I,Tracy Austin,United States,no,yes,no,
+AO-TFZ,Base Autographs I,Taylor Fritz,United States,no,yes,no,
+AO-TPL,Base Autographs I,Tommy Paul,United States,no,yes,no,
+AO-UHT,Base Autographs I,Ugo Humbert,France,no,yes,no,
+AO-VAA,Base Autographs I,Victoria Azarenka,Belarus,no,yes,no,
+AO-VKA,Base Autographs I,Veronika Kudermetova,Russia,no,yes,no,
+AO-XWG,Base Autographs I,Xinyu Wang,China,no,yes,no,
+AT-ABK,Base Autographs II,Alexander Bublik,Kazakhstan,no,yes,no,
+AT-ACX,Base Autographs II,Arthur Cazaux,France,no,yes,no,
+AT-AEA,Base Autographs II,Alexandra Eala,Philippines,no,yes,no,
+AT-AKR,Base Autographs II,Ashlyn Krueger,United States,no,yes,no,
+AT-APA,Base Autographs II,Anastasia Pavlyuchenkova,,no,yes,no,
+AT-APN,Base Autographs II,Alexei Popyrin,Australia,no,yes,no,
+AT-APS,Base Autographs II,Alycia Parks,United States,no,yes,no,
+AT-ARC,Base Autographs II,Antonia Ruzic,,yes,yes,no,
+AT-ARH,Base Autographs II,Arthur Rinderknech,France,no,yes,no,
+AT-ASA,Base Autographs II,Yuliia Starodubtseva,Ukraine,yes,yes,no,
+AT-ASH,Base Autographs II,Abdullah Shelbayh,Jordan,no,yes,no,
+AT-ATI,Base Autographs II,Anca Todoni,,yes,yes,no,
+AT-BCC,Base Autographs II,Borna Coric,Croatia,no,yes,no,
+AT-BFO,Base Autographs II,Bjorn Fratangelo,,no,yes,no,
+AT-BPE,Base Autographs II,Benoit Paire,France,no,yes,no,
+AT-CBL,Base Autographs II,Clara Burel,France,no,yes,no,
+AT-CES,Base Autographs II,Chris Eubanks,,no,yes,no,
+AT-CGA,Base Autographs II,Caroline Garcia,France,no,yes,no,
+AT-CLN,Base Autographs II,Clervie Ngounoue,,no,yes,no,
+AT-CNE,Base Autographs II,Carel Ngounoue,,no,yes,no,
+AT-COO,Base Autographs II,Camila Osorio,Colombia,no,yes,no,
+AT-CSH,Base Autographs II,Colton Smith,,yes,yes,no,
+AT-CTN,Base Autographs II,Clara Tauson,Denmark,no,yes,no,
+AT-CUC,Base Autographs II,Camilo Ugo Carabelli,,yes,yes,no,
+AT-CWG,Base Autographs II,Coleman Wong,,no,yes,no,
+AT-CWK,Base Autographs II,Cooper Woestendick,,no,yes,no,
+AT-DPC,Base Autographs II,Dino Prizmic,,yes,yes,no,
+AT-DPY,Base Autographs II,Diane Parry,France,no,yes,no,
+AT-DRN,Base Autographs II,Daniel Rincon,,no,yes,no,
+AT-DSA,Base Autographs II,Darja Semenistaja,,yes,yes,no,
+AT-EAA,Base Autographs II,Erika Andreeva,,no,yes,no,
+AT-EAN,Base Autographs II,Elina Avanesyan,,no,yes,no,
+AT-EAO,Base Autographs II,Emiliana Arango,Colombia,no,yes,no,
+AT-EJS,Base Autographs II,Emerson Jones,,yes,yes,no,
+AT-ELS,Base Autographs II,Eva Lys,,no,yes,no,
+AT-EMR,Base Autographs II,Elmer Moller,,yes,yes,no,
+AT-EQN,Base Autographs II,Ethan Quinn,United States,no,yes,no,
+AT-FCA,Base Autographs II,Francisco Comesana,,yes,yes,no,
+AT-FMN,Base Autographs II,Fabian Marozsan,,no,yes,no,
+AT-FPO,Base Autographs II,Francesco Passaro,,yes,yes,no,
+AT-GBD,Base Autographs II,Genie Bouchard,Canada,no,yes,no,
+AT-GZI,Base Autographs II,Giulio Zeppieri,,no,yes,no,
+AT-HBE,Base Autographs II,Hailey Baptiste,United States,no,yes,no,
+AT-HGN,Base Autographs II,Hugo Gaston,France,no,yes,no,
+AT-HKM,Base Autographs II,Hannah Klugman,,yes,yes,no,
+AT-IIV,Base Autographs II,Ivan Ivanov,,yes,yes,no,
+AT-IJC,Base Autographs II,Iva Jovic,United States,no,yes,no,
+AT-JBM,Base Autographs II,Jessica Bouzas Maneiro,,yes,yes,no,
+AT-JFY,Base Autographs II,Jake Fearnley,,no,yes,no,
+AT-JLH,Base Autographs II,Jagger Leach,,no,yes,no,
+AT-JMK,Base Autographs II,Jakub Mensik,Czech Republic,no,yes,no,
+AT-KBN,Base Autographs II,Kaylan Bigun,,no,yes,no,
+AT-LCO,Base Autographs II,Louisa Chirico,,no,yes,no,
+AT-LDI,Base Autographs II,Luciano Darderi,Italy,no,yes,no,
+AT-LFZ,Base Autographs II,Leylah Fernandez,Canada,no,yes,no,
+AT-LNA,Base Autographs II,Linda Noskova,Czech Republic,no,yes,no,
+AT-LTN,Base Autographs II,Learner Tien,United States,no,yes,no,
+AT-MAI,Base Autographs II,Matteo Arnaldi,,no,yes,no,
+AT-MBI,Base Autographs II,Mattia Bellucci,,yes,yes,no,
+AT-MFH,Base Autographs II,Magdalena Frech,Poland,no,yes,no,
+AT-MGE,Base Autographs II,Matteo Gigante,,no,yes,no,
+AT-MGN,Base Autographs II,Marcos Giron,United States,no,yes,no,
+AT-MJT,Base Autographs II,Maya Joint,Australia,no,yes,no,
+AT-MKC,Base Autographs II,Miomir Kecmanovic,Serbia,no,yes,no,
+AT-MMD,Base Autographs II,Mackenzie McDonald,United States,no,yes,no,
+AT-MNE,Base Autographs II,Mariano Navone,Argentina,no,yes,no,
+AT-MPA,Base Autographs II,Mia Pohankova,,yes,yes,no,
+AT-MPL,Base Autographs II,Max Purcell,Australia,no,yes,no,
+AT-MSC,Base Autographs II,Marina Stakusic,,no,yes,no,
+AT-MST,Base Autographs II,Mika Stojsavljevic,,yes,yes,no,
+AT-NBY,Base Autographs II,Nishesh Basavareddy,,yes,yes,no,
+AT-NMA,Base Autographs II,Nicolas Mejia,,no,yes,no,
+AT-OGI,Base Autographs II,Olivia Gadecki,Australia,no,yes,no,
+AT-OVN,Base Autographs II,Otto Virtanen,,no,yes,no,
+AT-PKA,Base Autographs II,Polina Kudermetova,Uzbekistan,yes,yes,no,
+AT-PMO,Base Autographs II,Petra Marcinko,Croatia,yes,yes,no,
+AT-PSS,Base Autographs II,Peyton Stearns,United States,no,yes,no,
+AT-RCN,Base Autographs II,Raphael Collignon,Belgium,no,yes,no,
+AT-RJA,Base Autographs II,Renata Jamrichova,,yes,yes,no,
+AT-SBZ,Base Autographs II,Sebastian Baez,Argentina,no,yes,no,
+AT-SKA,Base Autographs II,Sebastian Korda,United States,no,yes,no,
+AT-SKI,Base Autographs II,Maria Sakkari,Greece,no,yes,no,
+AT-SKL,Base Autographs II,Sonay Kartal,United Kingdom,yes,yes,no,
+AT-SLS,Base Autographs II,Suzan Lamens,Netherlands,yes,yes,no,
+AT-SSA,Base Autographs II,Solana Sierra,,yes,yes,no,
+AT-TAE,Base Autographs II,Terence Atmane,,no,yes,no,
+AT-TBR,Base Autographs II,Tristan Boyer,,no,yes,no,
+AT-TGN,Base Autographs II,Talia Gibson,Australia,yes,yes,no,
+AT-TGR,Base Autographs II,Tallon Griekspoor,Netherlands,no,yes,no,
+AT-TPN,Base Autographs II,Taylah Preston,,no,yes,no,
+AT-TSE,Base Autographs II,Tristan Schoolkate,,yes,yes,no,
+AT-VGN,Base Autographs II,Valerie Glozman,,yes,yes,no,
+AT-VGS,Base Autographs II,Vilius Gaubas,,yes,yes,no,
+AT-VNR,Base Autographs II,Valentin Royer,France,yes,yes,no,
+AT-VVT,Base Autographs II,Valentin Vacherot,Monaco,no,yes,no,
+AT-WOE,Base Autographs II,Whitney Osuigwe,,no,yes,no,
+AT-YPA,Base Autographs II,Yulia Putintseva,Kazakhstan,no,yes,no,
+AT-ZSZ,Base Autographs II,Zeynep Sonmez,Turkey,yes,yes,no,
+AA-AR,Aces Autographs,Andrey Rublev,Russia,no,yes,no,Serial numbered /25
+AA-CR,Aces Autographs,Casper Ruud,Norway,no,yes,no,Serial numbered /25
+AA-DC,Aces Autographs,Danielle Collins,United States,no,yes,no,Serial numbered /25
+AA-DK,Aces Autographs,Daria Kasatkina,Australia,no,yes,no,Serial numbered /25
+AA-DS,Aces Autographs,Diana Shnaider,Russia,no,yes,no,Serial numbered /25
+AA-DV,Aces Autographs,Denis Shapovalov,Canada,no,yes,no,Serial numbered /25
+AA-ES,Aces Autographs,Elina Svitolina,Ukraine,no,yes,no,Serial numbered /25
+AA-FT,Aces Autographs,Frances Tiafoe,United States,no,yes,no,Serial numbered /25
+AA-JA,Aces Autographs,Jasmine Paolini,Italy,no,yes,no,Serial numbered /25
+AA-JD,Aces Autographs,Jack Draper,United Kingdom,no,yes,no,Serial numbered /25
+AA-JP,Aces Autographs,Jessica Pegula,United States,no,yes,no,Serial numbered /25
+AA-LS,Aces Autographs,Lulu Sun,New Zealand,yes,yes,no,Serial numbered /25
+AA-MC,Aces Autographs,McCartney Kessler,United States,yes,yes,no,Serial numbered /25
+AA-MK,Aces Autographs,Marta Kostyuk,Ukraine,no,yes,no,Serial numbered /25
+AA-NK,Aces Autographs,Nick Kyrgios,Australia,no,yes,no,Serial numbered /25
+AA-TP,Aces Autographs,Tommy Paul,United States,no,yes,no,Serial numbered /25
+AA-UH,Aces Autographs,Ugo Humbert,France,no,yes,no,Serial numbered /25
+CC-CA,Clay Court Masters Autographs,Carlos Alcaraz,Spain,no,yes,no,Serial numbered /25
+CC-ND,Clay Court Masters Autographs,Novak Djokovic,Serbia,no,yes,no,Serial numbered /25
+CC-RN,Clay Court Masters Autographs,Rafael Nadal,Spain,no,yes,no,Serial numbered /25
+CSS-AD,Courtscripts Signatures,Alex de Minaur,Australia,no,yes,no,Serial numbered /25
+CSS-AK,Courtscripts Signatures,Anna Kalinskaya,Russia,no,yes,no,Serial numbered /25
+CSS-BH,Courtscripts Signatures,Beatriz Haddad Maia,Brazil,no,yes,no,Serial numbered /25
+CSS-BK,Courtscripts Signatures,Barbora Krejčíková,Czech Republic,no,yes,no,Serial numbered /25
+CSS-BS,Courtscripts Signatures,Ben Shelton,United States,no,yes,no,Serial numbered /25
+CSS-CG,Courtscripts Signatures,Coco Gauff,United States,no,yes,no,Serial numbered /25
+CSS-EN,Courtscripts Signatures,Emma Navarro,United States,no,yes,no,Serial numbered /25
+CSS-ER,Courtscripts Signatures,Emma Raducanu,United Kingdom,no,yes,no,Serial numbered /25
+CSS-ERY,Courtscripts Signatures,Elena Rybakina,Kazakhstan,no,yes,no,Serial numbered /25
+CSS-HR,Courtscripts Signatures,Holger Rune,Denmark,no,yes,no,Serial numbered /25
+CSS-KK,Courtscripts Signatures,Karen Khachanov,Russia,no,yes,no,Serial numbered /25
+CSS-KM,Courtscripts Signatures,Karolina Muchova,Czech Republic,no,yes,no,Serial numbered /25
+CSS-LM,Courtscripts Signatures,Lorenzo Musetti,Italy,no,yes,no,Serial numbered /25
+CSS-MA,Courtscripts Signatures,Mirra Andreeva,Russia,no,yes,no,Serial numbered /25
+CSS-MK,Courtscripts Signatures,Madison Keys,United States,no,yes,no,Serial numbered /25
+CSS-PB,Courtscripts Signatures,Paula Badosa,Spain,no,yes,no,Serial numbered /25
+CSS-QZ,Courtscripts Signatures,Qinwen Zheng,China,no,yes,no,Serial numbered /25
+CSS-SK,Courtscripts Signatures,Sofia Kenin,United States,no,yes,no,Serial numbered /25
+CSS-ST,Courtscripts Signatures,Stefanos Tsitsipas,Greece,no,yes,no,Serial numbered /25
+CSS-TF,Courtscripts Signatures,Taylor Fritz,United States,no,yes,no,Serial numbered /25
+DA-AM,Dual Autographs,Conchita Martinez; Mirra Andreeva,,no,yes,no,Serial numbered /25
+DA-FM,Dual Autographs,Beatriz Haddad Maia; João Fonseca,Brazil,yes,yes,no,Serial numbered /25
+DA-FT,Dual Autographs,Taylor Fritz; Frances Tiafoe,United States,no,yes,no,Serial numbered /25
+DA-NN,Dual Autographs,Clervie Ngounoue; Carel Ngounoue,,no,yes,no,Serial numbered /25
+DA-PK,Dual Autographs,Madison Keys; Jessica Pegula,United States,no,yes,no,Serial numbered /25
+DA-PM,Dual Autographs,Lorenzo Musetti; Jasmine Paolini,Italy,no,yes,no,Serial numbered /25
+DA-PN,Dual Autographs,Emma Navarro; Tommy Paul,United States,no,yes,no,Serial numbered /25
+DA-SB,Dual Autographs,Paula Badosa; Aryna Sabalenka,,no,yes,no,Serial numbered /25
+DA-SS,Dual Autographs,Iga Swiatek; Elina Svitolina,,no,yes,no,Serial numbered /25
+NO-AA,World Number 1 Autographs,Andre Agassi,United States,no,yes,no,Serial numbered /25
+NO-AM,World Number 1 Autographs,Andy Murray,United Kingdom,no,yes,no,Serial numbered /25
+NO-AS,World Number 1 Autographs,Aryna Sabalenka,Belarus,no,yes,no,Serial numbered /25
+NO-BB,World Number 1 Autographs,Bjorn Borg,Sweden,no,yes,no,Serial numbered /25
+NO-CA,World Number 1 Autographs,Carlos Alcaraz,Spain,no,yes,no,Serial numbered /25
+NO-CE,World Number 1 Autographs,Chris Evert,United States,no,yes,no,Serial numbered /25
+NO-CM,World Number 1 Autographs,Carlos Moya,Spain,no,yes,no,Serial numbered /25
+NO-CW,World Number 1 Autographs,Caroline Wozniacki,Denmark,no,yes,no,Serial numbered /25
+NO-DM,World Number 1 Autographs,Daniil Medvedev,Russia,no,yes,no,Serial numbered /25
+NO-IL,World Number 1 Autographs,Ivan Lendl,Czechoslovakia,no,yes,no,Serial numbered /25
+NO-IS,World Number 1 Autographs,Iga Swiatek,Poland,no,yes,no,Serial numbered /25
+NO-JM,World Number 1 Autographs,John McEnroe,United States,no,yes,no,Serial numbered /25
+NO-MH,World Number 1 Autographs,Martina Hingis,Switzerland,no,yes,no,Serial numbered /25
+NO-MN,World Number 1 Autographs,Martina Navratilova,United States,no,yes,no,Serial numbered /25
+NO-MS,World Number 1 Autographs,Maria Sharapova,Russia,no,yes,no,Serial numbered /25
+NO-ND,World Number 1 Autographs,Novak Djokovic,Serbia,no,yes,no,Serial numbered /25
+NO-NO,World Number 1 Autographs,Naomi Osaka,Japan,no,yes,no,Serial numbered /25
+NO-PS,World Number 1 Autographs,Pete Sampras,United States,no,yes,no,Serial numbered /25
+NO-RN,World Number 1 Autographs,Rafael Nadal,Spain,no,yes,no,Serial numbered /25
+NO-SE,World Number 1 Autographs,Stefan Edberg,Sweden,no,yes,no,Serial numbered /25
+NO-SG,World Number 1 Autographs,Steffi Graf,Germany,no,yes,no,Serial numbered /25
+NO-TA,World Number 1 Autographs,Tracy Austin,United States,no,yes,no,Serial numbered /25
+NO-VA,World Number 1 Autographs,Victoria Azarenka,Belarus,no,yes,no,Serial numbered /25
+YS-AA,YouthQuake Signatures,Amanda Anisimova,United States,no,yes,no,Serial numbered /25
+YS-AE,YouthQuake Signatures,Alexandra Eala,Philippines,no,yes,no,Serial numbered /25
+YS-AK,YouthQuake Signatures,Ashlyn Krueger,United States,no,yes,no,Serial numbered /25
+YS-AM,YouthQuake Signatures,Alex Michelsen,United States,no,yes,no,Serial numbered /25
+YS-BN,YouthQuake Signatures,Brandon Nakashima,United States,no,yes,no,Serial numbered /25
+YS-CT,YouthQuake Signatures,Clara Tauson,Denmark,no,yes,no,Serial numbered /25
+YS-EL,YouthQuake Signatures,Eva Lys,,no,yes,no,Serial numbered /25
+YS-FC,YouthQuake Signatures,Flavio Cobolli,Italy,no,yes,no,Serial numbered /25
+YS-GP,YouthQuake Signatures,Giovanni Mpetshi Perricard,France,no,yes,no,Serial numbered /25
+YS-JA,YouthQuake Signatures,Jake Fearnley,,no,yes,no,Serial numbered /25
+YS-JF,YouthQuake Signatures,João Fonseca,Brazil,yes,yes,no,Serial numbered /25
+YS-JM,YouthQuake Signatures,Jakub Mensik,Czech Republic,no,yes,no,Serial numbered /25
+YS-LF,YouthQuake Signatures,Leylah Fernandez,Canada,no,yes,no,Serial numbered /25
+YS-LN,YouthQuake Signatures,Linda Noskova,Czech Republic,no,yes,no,Serial numbered /25
+YS-LT,YouthQuake Signatures,Learner Tien,United States,no,yes,no,Serial numbered /25
+YS-MJ,YouthQuake Signatures,Maya Joint,Australia,no,yes,no,Serial numbered /25
+YS-PS,YouthQuake Signatures,Peyton Stearns,United States,no,yes,no,Serial numbered /25
+YS-XW,YouthQuake Signatures,Xinyu Wang,China,no,yes,no,Serial numbered /25
+AC-1,Aces,Novak Djokovic,Serbia,no,no,no,Case hit
+AC-2,Aces,Qinwen Zheng,China,no,no,no,Case hit
+AC-3,Aces,Aryna Sabalenka,Belarus,no,no,no,Case hit
+AC-4,Aces,Rafael Nadal,Spain,no,no,no,Case hit
+AC-5,Aces,Elina Svitolina,Ukraine,no,no,no,Case hit
+AC-6,Aces,Leylah Fernandez,Canada,no,no,no,Case hit
+AC-7,Aces,Iga Swiatek,Poland,no,no,no,Case hit
+AC-8,Aces,Jakub Mensik,Czech Republic,no,no,no,Case hit
+AC-9,Aces,Victoria Mboko,Canada,no,no,no,Case hit
+AC-10,Aces,Karolina Muchova,Czech Republic,no,no,no,Case hit
+AC-11,Aces,Tommy Paul,United States,no,no,no,Case hit
+AC-12,Aces,Frances Tiafoe,United States,no,no,no,Case hit
+AC-13,Aces,Mirra Andreeva,Russia,no,no,no,Case hit
+AC-14,Aces,Amanda Anisimova,United States,no,no,no,Case hit
+AC-15,Aces,Coco Gauff,United States,no,no,no,Case hit
+AC-16,Aces,Liudmila Samsonova,Russia,no,no,no,Case hit
+AC-17,Aces,Alexander Zverev,Germany,no,no,no,Case hit
+AC-18,Aces,Jack Draper,United Kingdom,no,no,no,Case hit
+AC-19,Aces,McCartney Kessler,United States,yes,no,no,Case hit
+AC-20,Aces,Alexandra Eala,Philippines,no,no,no,Case hit
+AC-21,Aces,Taylor Fritz,United States,no,no,no,Case hit
+AC-22,Aces,Jasmine Paolini,Italy,no,no,no,Case hit
+AC-23,Aces,Carlos Alcaraz,Spain,no,no,no,Case hit
+AC-24,Aces,Holger Rune,Denmark,no,no,no,Case hit
+AC-25,Aces,Jessica Pegula,United States,no,no,no,Case hit
+CTD-AD,Captured,Alex de Minaur,Australia,no,no,no,
+CTD-AE,Captured,Alexandra Eala,Philippines,no,no,no,
+CTD-AP,Captured,Alycia Parks,United States,no,no,no,
+CTD-AS,Captured,Aryna Sabalenka,Belarus,no,no,no,
+CTD-BS,Captured,Ben Shelton,United States,no,no,no,
+CTD-CA,Captured,Carlos Alcaraz,Spain,no,no,no,
+CTD-CG,Captured,Coco Gauff,United States,no,no,no,
+CTD-CT,Captured,Clara Tauson,Denmark,no,no,no,
+CTD-DM,Captured,Daniil Medvedev,Russia,no,no,no,
+CTD-EN,Captured,Emma Navarro,United States,no,no,no,
+CTD-ER,Captured,Elena Rybakina,Kazakhstan,no,no,no,
+CTD-FC,Captured,Francisco Cerundolo,Argentina,no,no,no,
+CTD-FT,Captured,Frances Tiafoe,United States,no,no,no,
+CTD-IS,Captured,Iga Swiatek,Poland,no,no,no,
+CTD-JD,Captured,Jack Draper,United Kingdom,no,no,no,
+CTD-JE,Captured,Jasmine Paolini,Italy,no,no,no,
+CTD-JP,Captured,Jessica Pegula,United States,no,no,no,
+CTD-LM,Captured,Lorenzo Musetti,Italy,no,no,no,
+CTD-MK,Captured,Madison Keys,United States,no,no,no,
+CTD-ND,Captured,Novak Djokovic,Serbia,no,no,no,
+CTD-PB,Captured,Paula Badosa,Spain,no,no,no,
+CTD-ST,Captured,Stefanos Tsitsipas,Greece,no,no,no,
+CTD-TF,Captured,Taylor Fritz,United States,no,no,no,
+CTD-TP,Captured,Tommy Paul,United States,no,no,no,
+CTD-VM,Captured,Victoria Mboko,Canada,no,no,no,
+DTY-ALC,Destiny,Carlos Alcaraz,Spain,no,no,no,
+DTY-AND,Destiny,Mirra Andreeva,Russia,no,no,no,
+DTY-COB,Destiny,Flavio Cobolli,Italy,no,no,no,
+DTY-DAR,Destiny,Luciano Darderi,Italy,no,no,no,
+DTY-DRA,Destiny,Jack Draper,United Kingdom,no,no,no,
+DTY-EAL,Destiny,Alexandra Eala,Philippines,no,no,no,
+DTY-FER,Destiny,Leylah Fernandez,Canada,no,no,no,
+DTY-FIL,Destiny,Arthur Fils,France,no,no,no,
+DTY-FON,Destiny,João Fonseca,Brazil,yes,no,no,
+DTY-GAU,Destiny,Coco Gauff,United States,no,no,no,
+DTY-JOI,Destiny,Maya Joint,Australia,no,no,no,
+DTY-JOV,Destiny,Iva Jovic,United States,no,no,no,
+DTY-KOS,Destiny,Marta Kostyuk,Ukraine,no,no,no,
+DTY-KRU,Destiny,Ashlyn Krueger,United States,no,no,no,
+DTY-LYS,Destiny,Eva Lys,,no,no,no,
+DTY-MBO,Destiny,Victoria Mboko,Canada,no,no,no,
+DTY-MEN,Destiny,Jakub Mensik,Czech Republic,no,no,no,
+DTY-MIC,Destiny,Alex Michelsen,United States,no,no,no,
+DTY-MUS,Destiny,Lorenzo Musetti,Italy,no,no,no,
+DTY-NAK,Destiny,Brandon Nakashima,United States,no,no,no,
+DTY-NAV,Destiny,Emma Navarro,United States,no,no,no,
+DTY-NOS,Destiny,Linda Noskova,Czech Republic,no,no,no,
+DTY-QUI,Destiny,Ethan Quinn,United States,no,no,no,
+DTY-RAD,Destiny,Emma Raducanu,United Kingdom,no,no,no,
+DTY-RUN,Destiny,Holger Rune,Denmark,no,no,no,
+DTY-SHE,Destiny,Ben Shelton,United States,no,no,no,
+DTY-SHN,Destiny,Diana Shnaider,Russia,no,no,no,
+DTY-TAU,Destiny,Clara Tauson,Denmark,no,no,no,
+DTY-TIE,Destiny,Learner Tien,United States,no,no,no,
+DTY-ZHE,Destiny,Qinwen Zheng,China,no,no,no,
+GSM-AA,Game Set Match,Amanda Anisimova,United States,no,no,no,Case hit
+GSM-AR,Game Set Match,Andrey Rublev,Russia,no,no,no,Case hit
+GSM-AS,Game Set Match,Aryna Sabalenka,Belarus,no,no,no,Case hit
+GSM-AZ,Game Set Match,Alexander Zverev,Germany,no,no,no,Case hit
+GSM-BS,Game Set Match,Ben Shelton,United States,no,no,no,Case hit
+GSM-CA,Game Set Match,Carlos Alcaraz,Spain,no,no,no,Case hit
+GSM-CG,Game Set Match,Coco Gauff,United States,no,no,no,Case hit
+GSM-DM,Game Set Match,Daniil Medvedev,Russia,no,no,no,Case hit
+GSM-DS,Game Set Match,Diana Shnaider,Russia,no,no,no,Case hit
+GSM-EA,Game Set Match,Ekaterina Alexandrova,Russia,no,no,no,Case hit
+GSM-EN,Game Set Match,Emma Navarro,United States,no,no,no,Case hit
+GSM-ER,Game Set Match,Elena Rybakina,Kazakhstan,no,no,no,Case hit
+GSM-ERA,Game Set Match,Emma Raducanu,United Kingdom,no,no,no,Case hit
+GSM-FT,Game Set Match,Frances Tiafoe,United States,no,no,no,Case hit
+GSM-IS,Game Set Match,Iga Swiatek,Poland,no,no,no,Case hit
+GSM-JD,Game Set Match,Jack Draper,United Kingdom,no,no,no,Case hit
+GSM-JF,Game Set Match,João Fonseca,Brazil,yes,no,no,Case hit
+GSM-JP,Game Set Match,Jessica Pegula,United States,no,no,no,Case hit
+GSM-MA,Game Set Match,Mirra Andreeva,Russia,no,no,no,Case hit
+GSM-MK,Game Set Match,Madison Keys,United States,no,no,no,Case hit
+GSM-ND,Game Set Match,Novak Djokovic,Serbia,no,no,no,Case hit
+GSM-PB,Game Set Match,Paula Badosa,Spain,no,no,no,Case hit
+GSM-RN,Game Set Match,Rafael Nadal,Spain,no,no,no,Case hit
+GSM-TF,Game Set Match,Taylor Fritz,United States,no,no,no,Case hit
+GSM-TP,Game Set Match,Tommy Paul,United States,no,no,no,Case hit
+HL-AS,Helix,Aryna Sabalenka,Belarus,no,no,no,Case hit
+HL-CA,Helix,Carlos Alcaraz,Spain,no,no,no,Case hit
+HL-CG,Helix,Coco Gauff,United States,no,no,no,Case hit
+HL-ND,Helix,Novak Djokovic,Serbia,no,no,no,Case hit
+HL-RN,Helix,Rafael Nadal,Spain,no,no,no,Case hit
+SO-AD,Solus,Alex de Minaur,Australia,no,no,no,Case hit
+SO-AK,Solus,Ashlyn Krueger,United States,no,no,no,Case hit
+SO-AS,Solus,Aryna Sabalenka,Belarus,no,no,no,Case hit
+SO-BH,Solus,Beatriz Haddad Maia,Brazil,no,no,no,Case hit
+SO-BS,Solus,Ben Shelton,United States,no,no,no,Case hit
+SO-CA,Solus,Carlos Alcaraz,Spain,no,no,no,Case hit
+SO-CG,Solus,Coco Gauff,United States,no,no,no,Case hit
+SO-CR,Solus,Casper Ruud,Norway,no,no,no,Case hit
+SO-DK,Solus,Daria Kasatkina,Australia,no,no,no,Case hit
+SO-DM,Solus,Daniil Medvedev,Russia,no,no,no,Case hit
+SO-DS,Solus,Diana Shnaider,Russia,no,no,no,Case hit
+SO-EL,Solus,Eva Lys,,no,no,no,Case hit
+SO-ER,Solus,Elena Rybakina,Kazakhstan,no,no,no,Case hit
+SO-IS,Solus,Iga Swiatek,Poland,no,no,no,Case hit
+SO-JF,Solus,João Fonseca,Brazil,yes,no,no,Case hit
+SO-LM,Solus,Lorenzo Musetti,Italy,no,no,no,Case hit
+SO-LS,Solus,Lulu Sun,New Zealand,yes,no,no,Case hit
+SO-LT,Solus,Learner Tien,United States,no,no,no,Case hit
+SO-MK,Solus,Marta Kostyuk,Ukraine,no,no,no,Case hit
+SO-MKE,Solus,Madison Keys,United States,no,no,no,Case hit
+SO-MS,Solus,Maria Sharapova,Russia,no,no,no,Case hit
+SO-ND,Solus,Novak Djokovic,Serbia,no,no,no,Case hit
+SO-PB,Solus,Paula Badosa,Spain,no,no,no,Case hit
+SO-QZ,Solus,Qinwen Zheng,China,no,no,no,Case hit
+SO-RN,Solus,Rafael Nadal,Spain,no,no,no,Case hit
+WNO-AA,World Number 1,Andre Agassi,United States,no,no,no,
+WNO-AM,World Number 1,Andy Murray,United Kingdom,no,no,no,
+WNO-AS,World Number 1,Aryna Sabalenka,Belarus,no,no,no,
+WNO-BB,World Number 1,Bjorn Borg,Sweden,no,no,no,
+WNO-CA,World Number 1,Carlos Alcaraz,Spain,no,no,no,
+WNO-CE,World Number 1,Chris Evert,United States,no,no,no,
+WNO-CM,World Number 1,Carlos Moya,Spain,no,no,no,
+WNO-CW,World Number 1,Caroline Wozniacki,Denmark,no,no,no,
+WNO-DM,World Number 1,Daniil Medvedev,Russia,no,no,no,
+WNO-GM,World Number 1,Garbiñe Muguruza,Spain,no,no,no,
+WNO-IL,World Number 1,Ivan Lendl,Czechoslovakia,no,no,no,
+WNO-IS,World Number 1,Iga Swiatek,Poland,no,no,no,
+WNO-JM,World Number 1,John McEnroe,United States,no,no,no,
+WNO-MH,World Number 1,Martina Hingis,Switzerland,no,no,no,
+WNO-MN,World Number 1,Martina Navratilova,United States,no,no,no,
+WNO-MS,World Number 1,Maria Sharapova,Russia,no,no,no,
+WNO-ND,World Number 1,Novak Djokovic,Serbia,no,no,no,
+WNO-NO,World Number 1,Naomi Osaka,Japan,no,no,no,
+WNO-PS,World Number 1,Pete Sampras,United States,no,no,no,
+WNO-RN,World Number 1,Rafael Nadal,Spain,no,no,no,
+WNO-SE,World Number 1,Stefan Edberg,Sweden,no,no,no,
+WNO-SG,World Number 1,Steffi Graf,Germany,no,no,no,
+WNO-TA,World Number 1,Tracy Austin,United States,no,no,no,
+WNO-VA,World Number 1,Victoria Azarenka,Belarus,no,no,no,
+WNO-VW,World Number 1,Venus Williams,United States,no,no,no,
+YQ-AA,YouthQuake,Amanda Anisimova,United States,no,no,no,
+YQ-AE,YouthQuake,Alexandra Eala,Philippines,no,no,no,
+YQ-AF,YouthQuake,Arthur Fils,France,no,no,no,
+YQ-AK,YouthQuake,Ashlyn Krueger,United States,no,no,no,
+YQ-AM,YouthQuake,Alex Michelsen,United States,no,no,no,
+YQ-BN,YouthQuake,Brandon Nakashima,United States,no,no,no,
+YQ-CT,YouthQuake,Clara Tauson,Denmark,no,no,no,
+YQ-EL,YouthQuake,Eva Lys,,no,no,no,
+YQ-FC,YouthQuake,Flavio Cobolli,Italy,no,no,no,
+YQ-GP,YouthQuake,Giovanni Mpetshi Perricard,France,no,no,no,
+YQ-JA,YouthQuake,Jake Fearnley,,no,no,no,
+YQ-JF,YouthQuake,João Fonseca,Brazil,yes,no,no,
+YQ-JM,YouthQuake,Jakub Mensik,Czech Republic,no,no,no,
+YQ-LF,YouthQuake,Leylah Fernandez,Canada,no,no,no,
+YQ-LN,YouthQuake,Linda Noskova,Czech Republic,no,no,no,
+YQ-LT,YouthQuake,Learner Tien,United States,no,no,no,
+YQ-MJ,YouthQuake,Maya Joint,Australia,no,no,no,
+YQ-PS,YouthQuake,Peyton Stearns,United States,no,no,no,
+YQ-VM,YouthQuake,Victoria Mboko,Canada,no,no,no,
+YQ-XW,YouthQuake,Xinyu Wang,China,no,no,no,
