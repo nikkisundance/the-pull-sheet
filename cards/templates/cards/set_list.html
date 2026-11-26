@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load cards_extras %}
 
 {% block title %}Sets - The Pull Sheet{% endblock %}
 
@@ -34,7 +35,9 @@
             {% if set.cover_images %}
                 <img src="{{ set.cover_images.0.image_url }}" alt="" loading="lazy">
             {% else %}
-                <span class="set-tile-fallback">{{ set.sport.name|slice:":1" }}</span>
+                <span class="set-tile-fallback">
+                    <span class="set-tile-fallback-icon">{{ set.sport.name|sport_icon }}</span>
+                </span>
             {% endif %}
             <span class="sport-tag">{{ set.sport }}</span>
         </div>
