@@ -1,0 +1,101 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+1,Base,Lionel Messi,FC Barcelona,no,no,no,
+2,Base,Jérémy Doku,Stade Rennais,yes,no,no,Rookie season confirmed via Wikipedia.
+3,Base,Stefan Savic,Atlético de Madrid,no,no,no,
+4,Base,Francisco Trincão,FC Barcelona,yes,no,no,Rookie season confirmed via Wikipedia.
+5,Base,Malik Tillman,FC Bayern München,yes,no,no,Rookie season confirmed via Wikipedia.
+6,Base,Curtis Jones,Liverpool FC,yes,no,no,Rookie season confirmed via Wikipedia.
+7,Base,Emil Forsberg,RB Leipzig,no,no,no,
+8,Base,Sergiño Dest,FC Barcelona,no,no,no,
+9,Base,Devyne Rensch,AFC Ajax,yes,no,no,Rookie season confirmed via Wikipedia.
+10,Base,Hee-chan Hwang,RB Leipzig,no,no,no,
+11,Base,Odilon Kossounou,Club Brugge,yes,no,no,Rookie season confirmed via Wikipedia.
+12,Base,Dennis Borkowski,RB Leipzig,yes,no,no,Rookie season confirmed via Wikipedia.
+13,Base,Ciro Immobile,SS Lazio,no,no,no,
+14,Base,Alessandro Del Piero,Juventus,no,no,no,
+15,Base,Ansu Fati,FC Barcelona,no,no,no,
+16,Base,Neymar Jr,Paris Saint-Germain,no,no,no,
+17,Base,Mason Greenwood,Manchester United,no,no,no,
+18,Base,Kevin De Bruyne,Manchester City,no,no,no,
+19,Base,João Félix,Atlético de Madrid,no,no,no,
+20,Base,Kai Havertz,Chelsea FC,no,no,no,
+21,Base,Manolo Portanova,Juventus,yes,no,no,Rookie season confirmed via Wikipedia.
+22,Base,Chris Richards,FC Bayern München,no,no,no,
+23,Base,Amadou Haidara,RB Leipzig,no,no,no,"Checklist RC tag not applied; Wikipedia confirms established pro career well before 2020-21, so is_rookie set to no."
+24,Base,Luis Alberto,SS Lazio,no,no,no,
+25,Base,Timo Werner,Chelsea FC,no,no,no,
+26,Base,Dominik Szoboszlai,FC Salzburg,no,no,no,
+27,Base,Brandon Soppy,Stade Rennais,yes,no,no,Rookie season confirmed via Wikipedia.
+28,Base,Teden Mengi,Manchester United,yes,no,no,Rookie season confirmed via Wikipedia.
+29,Base,Antoine Griezmann,FC Barcelona,no,no,no,
+30,Base,Duje Caleta-Car,Olympique de Marseille,no,no,no,"Checklist RC tag not applied; Wikipedia confirms established pro career well before 2020-21, so is_rookie set to no."
+31,Base,Achraf Hakimi,FC Internazionale Milano,no,no,no,
+32,Base,Romário Baró,FC Porto,yes,no,no,Rookie season confirmed via Wikipedia.
+33,Base,Roberto Firmino,Liverpool FC,no,no,no,
+34,Base,Phil Foden,Manchester City,no,no,no,
+35,Base,Caoimhin Kelleher,Liverpool FC,yes,no,no,Rookie season confirmed via Wikipedia.
+36,Base,Malang Sarr,FC Porto,no,no,no,"Checklist RC tag not applied; Wikipedia confirms established pro career well before 2020-21, so is_rookie set to no."
+37,Base,Charles De Ketelaere,Club Brugge,yes,no,no,Rookie season confirmed via Wikipedia.
+38,Base,Edouard Mendy,Chelsea FC,no,no,no,"Checklist RC tag not applied; Wikipedia confirms established pro career well before 2020-21, so is_rookie set to no."
+39,Base,Florian Neuhaus,Borussia Mönchengladbach,no,no,no,
+40,Base,Hiroki Sakai,Olympique de Marseille,no,no,no,
+41,Base,Malcom,FC Zenit Saint Petersburg,no,no,no,
+42,Base,Alphonso Davies,FC Bayern München,no,no,no,
+43,Base,André Onana,AFC Ajax,no,no,no,
+44,Base,Eduardo Camavinga,Stade Rennais,yes,no,no,Rookie season confirmed via Wikipedia.
+45,Base,Mason Mount,Chelsea FC,no,no,no,
+46,Base,Virgil van Dijk,Liverpool FC,no,no,no,
+47,Base,Paulo Dybala,Juventus,no,no,no,
+48,Base,Dayot Upamecano,RB Leipzig,no,no,no,
+49,Base,Erling Haaland,Borussia Dortmund,no,no,no,
+50,Base,Robert Lewandowski,FC Bayern München,no,no,no,
+51,Base,Mitchel Bakker,Paris Saint-Germain,yes,no,no,Rookie season confirmed via Wikipedia.
+52,Base,Gianluca Vialli,Juventus,no,no,no,
+53,Base,Giovanni Reyna,Borussia Dortmund,no,no,no,
+54,Base,Marcos Llorente,Atlético de Madrid,no,no,no,
+55,Base,Youssoufa Moukoko,Borussia Dortmund,yes,no,no,Rookie season confirmed via Wikipedia.
+56,Base,Marley Aké,Olympique de Marseille,yes,no,no,Rookie season confirmed via Wikipedia.
+57,Base,Kenneth Taylor,AFC Ajax,yes,no,no,Rookie season confirmed via Wikipedia.
+58,Base,Konrad de la Fuente,FC Barcelona,yes,no,no,Rookie season confirmed via Wikipedia.
+59,Base,Marcos Antonio,FC Shakhtar Donetsk,yes,no,no,Rookie season confirmed via Wikipedia.
+60,Base,Lassina Traoré,AFC Ajax,yes,no,no,Rookie season confirmed via Wikipedia.
+61,Base,Pedri,FC Barcelona,yes,no,no,Rookie season confirmed via Wikipedia.
+62,Base,Leroy Sané,FC Bayern München,no,no,no,
+63,Base,Tete,FC Shakhtar Donetsk,no,no,no,
+64,Base,Brandon Williams,Manchester United,yes,no,no,Rookie season confirmed via Wikipedia.
+65,Base,Luis Henrique,Olympique de Marseille,yes,no,no,Rookie season confirmed via Wikipedia.
+66,Base,Billy Gilmour,Chelsea FC,yes,no,no,Rookie season confirmed via Wikipedia.
+67,Base,Federico Valverde,Real Madrid C.F.,no,no,no,
+68,Base,Jude Bellingham,Borussia Dortmund,yes,no,no,Rookie season confirmed via Wikipedia.
+69,Base,Alassane Plea,Borussia Mönchengladbach,no,no,no,
+70,Base,Lucas Perrin,Olympique de Marseille,yes,no,no,Rookie season confirmed via Wikipedia.
+71,Base,Jurrien Timber,AFC Ajax,yes,no,no,Rookie season confirmed via Wikipedia.
+72,Base,Serge Gnabry,FC Bayern München,no,no,no,
+73,Base,Tyler Adams,RB Leipzig,no,no,no,
+74,Base,Dodo,FC Shakhtar Donetsk,no,no,no,"Checklist RC tag not applied; Wikipedia confirms established pro career well before 2020-21, so is_rookie set to no."
+75,Base,Luka Modric,Real Madrid C.F.,no,no,no,
+76,Base,Raheem Sterling,Manchester City,no,no,no,
+77,Base,Sergio Camello,Atlético de Madrid,yes,no,no,Rookie season confirmed via Wikipedia.
+78,Base,Jadon Sancho,Borussia Dortmund,no,no,no,
+79,Base,Weston McKennie,Juventus,no,no,no,
+80,Base,Danilo Pereira,Paris Saint-Germain,no,no,no,
+81,Base,Jamal Musiala,FC Bayern München,yes,no,no,Rookie season confirmed via Wikipedia.
+82,Base,Donny Van de Beek,Manchester United,no,no,no,
+83,Base,Alejandro Marqués,Juventus,yes,no,no,Rookie season confirmed via Wikipedia.
+84,Base,Hakim Ziyech,Chelsea FC,no,no,no,
+85,Base,Noa Lang,Club Brugge,yes,no,no,Rookie season confirmed via Wikipedia.
+86,Base,Marco Carnesecchi,Atalanta BC,yes,no,no,Rookie season confirmed via Wikipedia.
+87,Base,Antony,AFC Ajax,no,no,no,"Checklist RC tag not applied; Wikipedia confirms established pro career well before 2020-21, so is_rookie set to no."
+88,Base,Júlio César,FC Internazionale Milano,no,no,no,
+89,Base,Vinícius Júnior,Real Madrid C.F.,no,no,no,
+90,Base,Jean-Claude Ntenda,Juventus,yes,no,no,Rookie season confirmed via Wikipedia.
+91,Base,Yasser Larouci,Liverpool FC,yes,no,no,Rookie season confirmed via Wikipedia.
+92,Base,Sergio Ramos,Real Madrid C.F.,no,no,no,
+93,Base,Reinier Jesus,Borussia Dortmund,yes,no,no,Rookie season confirmed via Wikipedia.
+94,Base,Neco Williams,Liverpool FC,yes,no,no,Rookie season confirmed via Wikipedia.
+95,Base,Kylian Mbappé,Paris Saint-Germain,no,no,no,
+96,Base,Eric Garcia,Manchester City,yes,no,no,Rookie season confirmed via Wikipedia.
+97,Base,Tino Anjorin,Chelsea FC,yes,no,no,Rookie season confirmed via Wikipedia.
+98,Base,Ryan Gravenberch,AFC Ajax,yes,no,no,Rookie season confirmed via Wikipedia.
+99,Base,Karim Adeyemi,FC Salzburg,yes,no,no,Rookie season confirmed via Wikipedia.
+100,Base,Cristiano Ronaldo,Juventus,no,no,no,
