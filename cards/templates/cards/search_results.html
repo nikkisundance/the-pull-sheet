@@ -11,6 +11,7 @@
 {% endif %}
 
 {% if query and cards %}
+<div class="table-scroll">
 <table class="checklist">
     <thead>
         <tr><th>Set</th><th>Subset</th><th>#</th><th>Player(s)</th><th>Team</th></tr>
@@ -32,6 +33,7 @@
         {% endfor %}
     </tbody>
 </table>
+</div>
 {% elif query %}
 <p class="empty-state">No cards matched "{{ query }}".</p>
 {% endif %}

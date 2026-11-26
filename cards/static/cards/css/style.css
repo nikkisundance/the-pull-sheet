@@ -434,8 +434,14 @@ form.filters button:hover { background: var(--tps-red-hover); }
 }
 
 /* Checklist tables */
+.table-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
 table.checklist {
     width: 100%;
+    min-width: max-content;
     border-collapse: collapse;
     background: var(--surface);
     border: 1px solid var(--border);

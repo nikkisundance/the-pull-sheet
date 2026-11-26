@@ -1,7 +1,19 @@
-from django.db.models import Count, Prefetch, Q
+import unicodedata
+
+from django.db.models import Count, Func, Prefetch, Q
 from django.views.generic import DetailView, ListView
 
 from .models import Card, Manufacturer, Set, SetImage, Sport
+
+
+class Unaccent(Func):
+    """Postgres unaccent() — lets search match regardless of whether either
+    side has diacritics, e.g. "Jose Ramirez" finding "José Ramírez"."""
+    function = 'unaccent'
+
+
+def strip_accents(value):
+    return ''.join(c for c in unicodedata.normalize('NFD', value) if unicodedata.category(c) != 'Mn')
 
 
 class SetListView(ListView):
@@ -129,16 +141,23 @@ class CardSearchView(ListView):
         self.query = self.request.GET.get('q', '').strip()
         if not self.query:
             return Card.objects.none()
+        query_unaccented = strip_accents(self.query)
         return (
             Card.objects
             .select_related('set', 'set__sport', 'set__manufacturer', 'team')
             .prefetch_related('players')
+            .annotate(
+                player_unaccented=Unaccent('players__name'),
+                team_unaccented=Unaccent('team__name'),
+                set_unaccented=Unaccent('set__name'),
+                subset_unaccented=Unaccent('subset'),
+            )
             .filter(
-                Q(players__name__icontains=self.query)
+                Q(player_unaccented__icontains=query_unaccented)
                 | Q(card_number__icontains=self.query)
-                | Q(subset__icontains=self.query)
-                | Q(team__name__icontains=self.query)
-                | Q(set__name__icontains=self.query)
+                | Q(subset_unaccented__icontains=query_unaccented)
+                | Q(team_unaccented__icontains=query_unaccented)
+                | Q(set_unaccented__icontains=query_unaccented)
             )
             .distinct()
             .order_by('set', 'subset', 'sort_key', 'card_number')
