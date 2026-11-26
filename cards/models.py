@@ -62,6 +62,7 @@ class Player(models.Model):
 
     class Meta:
         ordering = ['name']
+        unique_together = ('name', 'sport')
 
     def __str__(self):
         return self.name
@@ -98,6 +99,7 @@ class Card(models.Model):
 
     class Meta:
         ordering = ['set', 'subset', 'sort_key', 'card_number']
+        unique_together = ('set', 'subset', 'card_number')
 
     def save(self, *args, **kwargs):
         self.sort_key = sequence_number(self.card_number)
@@ -129,6 +131,7 @@ class Variation(models.Model):
 
     class Meta:
         ordering = ['card', '-print_run', 'name']
+        unique_together = ('card', 'name')
 
     def __str__(self):
         suffix = f'/{self.print_run}' if self.print_run else ''

@@ -43,7 +43,7 @@ class SetListView(ListView):
         if manufacturer:
             qs = qs.filter(manufacturer_id=manufacturer)
         if year:
-            qs = qs.filter(year=year)
+            qs = qs.filter(year__icontains=year)
         return qs
 
     def get_context_data(self, **kwargs):
@@ -75,10 +75,14 @@ CATEGORY_ORDER = ['Base', 'Inserts', 'Autographs']
 BASE_PREFIXES = ('Base', 'Rookie')
 
 
-def category_for(subset, card):
+def category_for(subset, cards):
     if subset.startswith(BASE_PREFIXES) and 'Autograph' not in subset:
         return 'Base'
-    return 'Autographs' if card.is_autograph else 'Inserts'
+    # A subset can genuinely mix signed and unsigned cards under one name
+    # (e.g. a relic insert where only some players also signed) — file the
+    # whole subset as Autographs if any of its cards are, rather than going
+    # by whichever card happens to be encountered first.
+    return 'Autographs' if any(c.is_autograph for c in cards) else 'Inserts'
 
 
 class SetDetailView(DetailView):
@@ -99,13 +103,14 @@ class SetDetailView(DetailView):
             .order_by('subset', 'sort_key', 'card_number')
         )
         subsets = {}
-        subset_category = {}
         for card in cards:
             entry = subsets.setdefault(card.subset, {'cards': [], 'key': None})
             entry['cards'].append(card)
             if entry['key'] is None:
                 entry['key'] = list(card.variations.all())
-            subset_category.setdefault(card.subset, category_for(card.subset, card))
+        subset_category = {
+            name: category_for(name, data['cards']) for name, data in subsets.items()
+        }
 
         def subset_rank(name):
             if name in ('Base', 'Base Cards'):
