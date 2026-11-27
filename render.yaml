@@ -1,0 +1,49 @@
+databases:
+  - name: pull-sheet-db
+    databaseName: pull_sheet
+    user: pull_sheet
+    plan: free
+
+services:
+  - type: web
+    name: pull-sheet
+    runtime: python
+    plan: free
+    buildCommand: "./build.sh"
+    startCommand: "gunicorn config.wsgi:application"
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEBUG
+        value: "False"
+      # Render assigns the *.onrender.com hostname once this service is
+      # first created — set these two after that (or once a custom domain
+      # is attached), then redeploy. Comma-separate multiple values.
+      - key: ALLOWED_HOSTS
+        sync: false
+      - key: CSRF_TRUSTED_ORIGINS
+        sync: false
+      - key: DB_NAME
+        fromDatabase:
+          name: pull-sheet-db
+          property: database
+      - key: DB_USER
+        fromDatabase:
+          name: pull-sheet-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: pull-sheet-db
+          property: password
+      - key: DB_HOST
+        fromDatabase:
+          name: pull-sheet-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: pull-sheet-db
+          property: port
+      # Optional: paste a Sentry DSN here (dashboard) once you've created a
+      # Sentry project. Leave unset and error monitoring stays a no-op.
+      - key: SENTRY_DSN
+        sync: false
