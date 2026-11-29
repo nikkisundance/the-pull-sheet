@@ -17,7 +17,12 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import include, path
 
+def sentry_debug(request):
+    1 / 0
+
+
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('sentry-debug/', sentry_debug),
     path('', include('cards.urls')),
 ]
