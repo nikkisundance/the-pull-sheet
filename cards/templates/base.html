@@ -27,6 +27,15 @@
     <div class="page">
         {% block content %}{% endblock %}
     </div>
+    <footer class="site-footer">
+        <div class="page footer-row">
+            <span>&copy; {% now "Y" %} The Pull Sheet</span>
+            <nav class="footer-links">
+                <a href="{% url 'cards:about' %}">About</a>
+                <a href="{% url 'cards:privacy' %}">Privacy Policy</a>
+            </nav>
+        </div>
+    </footer>
     <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">&uarr;</button>
     <script src="{% static 'cards/js/main.js' %}"></script>
 </body>
