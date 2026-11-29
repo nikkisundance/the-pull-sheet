@@ -55,7 +55,6 @@ if SENTRY_DSN:
     sentry_sdk.init(
         dsn=SENTRY_DSN,
         integrations=[DjangoIntegration()],
-        send_default_pii=False,
         traces_sample_rate=0.1,
     )
 
