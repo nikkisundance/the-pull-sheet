@@ -1,9 +1,18 @@
+from django.http import HttpResponse
 from django.urls import path
 from django.views.generic import TemplateView
 
 from . import views
 
 app_name = 'cards'
+
+
+def ads_txt(request):
+    return HttpResponse(
+        'google.com, pub-4609847600405491, DIRECT, f08c47fec0942fa0\n',
+        content_type='text/plain',
+    )
+
 
 urlpatterns = [
     path('', views.SetListView.as_view(), name='set_list'),
@@ -12,4 +21,5 @@ urlpatterns = [
     path('cards/<int:pk>/', views.CardDetailView.as_view(), name='card_detail'),
     path('about/', TemplateView.as_view(template_name='cards/about.html'), name='about'),
     path('privacy/', TemplateView.as_view(template_name='cards/privacy.html'), name='privacy'),
+    path('ads.txt', ads_txt, name='ads_txt'),
 ]
