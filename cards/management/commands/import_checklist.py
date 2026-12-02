@@ -1,10 +1,10 @@
 import csv
 
-from django.core.cache import cache
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
 from cards.models import Card, Manufacturer, Player, Set, Sport, Team, Variation
+from cards.views import warm_set_categories_cache
 
 
 class DryRunRollback(Exception):
@@ -68,10 +68,11 @@ class Command(BaseCommand):
             self.stdout.write(self.style.WARNING('Dry run — no changes were saved.'))
             return
 
-        # Imported sets' detail pages are cached (see cards/urls.py); a real
-        # import invalidates the cache so the new/updated checklist shows up
-        # on the next request instead of waiting out the cache timeout.
-        cache.clear()
+        # A set's checklist page caches its (expensive to compute) category
+        # grouping (see cards/views.py); recompute and re-cache it now for
+        # just this set so the import's own visitor isn't the one stuck
+        # waiting on a cold cache.
+        warm_set_categories_cache(set_obj)
 
     def _import_cards(self, csv_path, set_obj, sport):
         created = 0

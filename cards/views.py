@@ -1,5 +1,6 @@
 import unicodedata
 
+from django.core.cache import cache
 from django.db.models import Count, Func, Prefetch, Q
 from django.views.generic import DetailView, ListView
 
@@ -85,6 +86,73 @@ def category_for(subset, cards):
     return 'Autographs' if any(c.is_autograph for c in cards) else 'Inserts'
 
 
+# 24h matches the old full-page cache_page timeout. Entries are also
+# refreshed directly (not just invalidated) by import_checklist right after
+# a real import, and by the warm_set_cache management command at deploy
+# time (see build.sh) — so a visitor should rarely be the one paying for a
+# cold cache.
+SET_CATEGORIES_CACHE_TIMEOUT = 60 * 60 * 24
+
+
+def set_categories_cache_key(set_id):
+    return f'set_categories:{set_id}'
+
+
+def build_set_categories(set_obj):
+    """The expensive part of a set's checklist page: group every card into
+    its subset, every subset into Base/Inserts/Autographs, and sort — which
+    means walking every card/variation/player row in the set. Slow for the
+    biggest checklists (1000+ cards), so callers should cache the result
+    (see set_categories_cache_key / warm_set_categories_cache) rather than
+    call this directly on every request.
+    """
+    cards = (
+        set_obj.cards
+        .select_related('team')
+        .prefetch_related('players', 'variations')
+        .order_by('subset', 'sort_key', 'card_number')
+    )
+    subsets = {}
+    for card in cards:
+        entry = subsets.setdefault(card.subset, {'cards': [], 'key': None})
+        entry['cards'].append(card)
+        if entry['key'] is None:
+            entry['key'] = list(card.variations.all())
+    subset_category = {
+        name: category_for(name, data['cards']) for name, data in subsets.items()
+    }
+
+    def subset_rank(name):
+        if name in ('Base', 'Base Cards'):
+            return 0
+        if name.startswith(BASE_PREFIXES):
+            return 1
+        return 2
+
+    sorted_subset_names = sorted(subsets, key=lambda name: (subset_rank(name), name))
+    categories = [
+        {
+            'name': category,
+            'subsets': [
+                (name, subsets[name])
+                for name in sorted_subset_names
+                if subset_category[name] == category
+            ],
+        }
+        for category in CATEGORY_ORDER
+        if any(subset_category[name] == category for name in sorted_subset_names)
+    ]
+    return {'categories': categories, 'subset_count': len(sorted_subset_names)}
+
+
+def warm_set_categories_cache(set_obj):
+    """Recompute a set's categories now and cache them, rather than leaving
+    it for whoever visits the page next to pay the cost."""
+    data = build_set_categories(set_obj)
+    cache.set(set_categories_cache_key(set_obj.pk), data, SET_CATEGORIES_CACHE_TIMEOUT)
+    return data
+
+
 class SetDetailView(DetailView):
     model = Set
     template_name = 'cards/set_detail.html'
@@ -96,43 +164,10 @@ class SetDetailView(DetailView):
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         context['set_images'] = self.object.images.all()
-        cards = (
-            self.object.cards
-            .select_related('team')
-            .prefetch_related('players', 'variations')
-            .order_by('subset', 'sort_key', 'card_number')
-        )
-        subsets = {}
-        for card in cards:
-            entry = subsets.setdefault(card.subset, {'cards': [], 'key': None})
-            entry['cards'].append(card)
-            if entry['key'] is None:
-                entry['key'] = list(card.variations.all())
-        subset_category = {
-            name: category_for(name, data['cards']) for name, data in subsets.items()
-        }
-
-        def subset_rank(name):
-            if name in ('Base', 'Base Cards'):
-                return 0
-            if name.startswith(BASE_PREFIXES):
-                return 1
-            return 2
-
-        sorted_subset_names = sorted(subsets, key=lambda name: (subset_rank(name), name))
-        context['categories'] = [
-            {
-                'name': category,
-                'subsets': [
-                    (name, subsets[name])
-                    for name in sorted_subset_names
-                    if subset_category[name] == category
-                ],
-            }
-            for category in CATEGORY_ORDER
-            if any(subset_category[name] == category for name in sorted_subset_names)
-        ]
-        context['subset_count'] = len(sorted_subset_names)
+        cached = cache.get(set_categories_cache_key(self.object.pk))
+        if cached is None:
+            cached = warm_set_categories_cache(self.object)
+        context.update(cached)
         return context
 
 

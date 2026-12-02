@@ -122,13 +122,18 @@ DATABASES = {
     }
 }
 
-# Caches the expensive per-set checklist grouping (see SetDetailView and the
-# cache_page wrapper in cards/urls.py) — in-process is fine since the web
-# service runs a single gunicorn worker. Cleared by import_checklist after a
-# real (non-dry-run) import so edited checklists show up immediately.
+# Caches the expensive per-set checklist grouping (see build_set_categories
+# in cards/views.py). Backed by the database rather than in-process memory
+# so a deploy (which restarts the app) doesn't throw away every set's cache
+# — build.sh re-warms it before the new code goes live anyway, but this
+# means a mid-day restart or a cache entry outliving a deploy doesn't cost
+# anyone a slow page load either. Kept up to date per-set by
+# import_checklist (after a real import) and the warm_set_cache management
+# command (run at deploy time, see build.sh).
 CACHES = {
     'default': {
-        'BACKEND': 'django.core.cache.backends.locmem.LocMemCache',
+        'BACKEND': 'django.core.cache.backends.db.DatabaseCache',
+        'LOCATION': 'django_cache',
     }
 }
 
