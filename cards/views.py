@@ -98,6 +98,26 @@ def set_categories_cache_key(set_id):
     return f'set_categories:{set_id}'
 
 
+def _serialize_card(card):
+    # Plain dict, not the Card instance — Django templates resolve
+    # `card.foo` against a dict key before an attribute, so the template
+    # doesn't change, but pickling/unpickling this for the cache is far
+    # cheaper than a real model instance (no _state, no related managers).
+    return {
+        'pk': card.pk,
+        'card_number': card.card_number,
+        'is_rookie': card.is_rookie,
+        'is_autograph': card.is_autograph,
+        'is_relic': card.is_relic,
+        'team': str(card.team) if card.team_id else None,
+        'players': [p.name for p in card.players.all()],
+    }
+
+
+def _serialize_variation(variation):
+    return {'name': variation.name, 'print_run': variation.print_run}
+
+
 def build_set_categories(set_obj):
     """The expensive part of a set's checklist page: group every card into
     its subset, every subset into Base/Inserts/Autographs, and sort — which
@@ -134,7 +154,13 @@ def build_set_categories(set_obj):
         {
             'name': category,
             'subsets': [
-                (name, subsets[name])
+                (
+                    name,
+                    {
+                        'cards': [_serialize_card(c) for c in subsets[name]['cards']],
+                        'key': [_serialize_variation(v) for v in subsets[name]['key']],
+                    },
+                )
                 for name in sorted_subset_names
                 if subset_category[name] == category
             ],
