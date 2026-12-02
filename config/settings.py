@@ -114,6 +114,21 @@ DATABASES = {
         'HOST': config('DB_HOST', default='localhost'),
         'PORT': config('DB_PORT', default='5432'),
         'OPTIONS': {'sslmode': config('DB_SSLMODE', default='prefer')},
+        # Reuse connections across requests instead of paying a fresh
+        # TCP+TLS+auth handshake to the (remote, SSL-required) Postgres host
+        # on every single request.
+        'CONN_MAX_AGE': 600,
+        'CONN_HEALTH_CHECKS': True,
+    }
+}
+
+# Caches the expensive per-set checklist grouping (see SetDetailView and the
+# cache_page wrapper in cards/urls.py) — in-process is fine since the web
+# service runs a single gunicorn worker. Cleared by import_checklist after a
+# real (non-dry-run) import so edited checklists show up immediately.
+CACHES = {
+    'default': {
+        'BACKEND': 'django.core.cache.backends.locmem.LocMemCache',
     }
 }
 

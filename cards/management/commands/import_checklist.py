@@ -1,5 +1,6 @@
 import csv
 
+from django.core.cache import cache
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
@@ -65,6 +66,12 @@ class Command(BaseCommand):
                     raise DryRunRollback
         except DryRunRollback:
             self.stdout.write(self.style.WARNING('Dry run — no changes were saved.'))
+            return
+
+        # Imported sets' detail pages are cached (see cards/urls.py); a real
+        # import invalidates the cache so the new/updated checklist shows up
+        # on the next request instead of waiting out the cache timeout.
+        cache.clear()
 
     def _import_cards(self, csv_path, set_obj, sport):
         created = 0
