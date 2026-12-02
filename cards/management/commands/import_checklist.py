@@ -4,7 +4,7 @@ from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
 from cards.models import Card, Manufacturer, Player, Set, Sport, Team, Variation
-from cards.views import warm_set_categories_cache
+from cards.views import warm_set_detail_cache
 
 
 class DryRunRollback(Exception):
@@ -68,11 +68,11 @@ class Command(BaseCommand):
             self.stdout.write(self.style.WARNING('Dry run — no changes were saved.'))
             return
 
-        # A set's checklist page caches its (expensive to compute) category
-        # grouping (see cards/views.py); recompute and re-cache it now for
-        # just this set so the import's own visitor isn't the one stuck
-        # waiting on a cold cache.
-        warm_set_categories_cache(set_obj)
+        # A set's checklist page caches its fully-rendered HTML (see
+        # cards/views.py); re-render and re-cache it now for just this set
+        # so the next real visitor isn't the one stuck waiting on a cold
+        # cache.
+        warm_set_detail_cache(set_obj)
 
     def _import_cards(self, csv_path, set_obj, sport):
         created = 0

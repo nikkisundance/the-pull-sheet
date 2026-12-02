@@ -134,6 +134,10 @@ CACHES = {
     'default': {
         'BACKEND': 'django.core.cache.backends.db.DatabaseCache',
         'LOCATION': 'django_cache',
+        # Default MAX_ENTRIES (300) would start culling almost immediately —
+        # every set gets 2 entries (categories + rendered HTML), and there
+        # are already 167+ sets. Comfortably above where the site's going.
+        'OPTIONS': {'MAX_ENTRIES': 5000},
     }
 }
 

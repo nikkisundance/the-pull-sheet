@@ -2,6 +2,8 @@ import unicodedata
 
 from django.core.cache import cache
 from django.db.models import Count, Func, Prefetch, Q
+from django.http import HttpResponse
+from django.test import RequestFactory
 from django.views.generic import DetailView, ListView
 
 from .models import Card, Manufacturer, Set, SetImage, Sport
@@ -179,10 +181,45 @@ def warm_set_categories_cache(set_obj):
     return data
 
 
+# Same timeout as the categories cache — the two expire together, so an
+# HTML cache miss falls back to a (fast) categories cache hit rather than a
+# full recompute.
+SET_DETAIL_HTML_CACHE_TIMEOUT = SET_CATEGORIES_CACHE_TIMEOUT
+
+# Nothing in the set detail page depends on the visiting user (no auth, no
+# CSRF — the one form on it is a plain GET), so the whole rendered page can
+# be cached and reused for every visitor.
+_request_factory = RequestFactory()
+
+
+def set_detail_html_cache_key(set_id):
+    return f'set_detail_html:{set_id}'
+
+
+def warm_set_detail_cache(set_obj):
+    """Render a set's checklist page now, which (via SetDetailView.get,
+    below) caches both the final HTML and — on the way there — the
+    computed categories, rather than leaving a visitor to pay for either.
+    Used by import_checklist after a real import and by the warm_set_cache
+    management command at deploy time (see build.sh)."""
+    request = _request_factory.get(f'/sets/{set_obj.pk}/')
+    SetDetailView.as_view()(request, pk=set_obj.pk)
+
+
 class SetDetailView(DetailView):
     model = Set
     template_name = 'cards/set_detail.html'
     context_object_name = 'set'
+
+    def get(self, request, *args, **kwargs):
+        cache_key = set_detail_html_cache_key(kwargs['pk'])
+        cached_html = cache.get(cache_key)
+        if cached_html is not None:
+            return HttpResponse(cached_html)
+        response = super().get(request, *args, **kwargs)
+        response.render()
+        cache.set(cache_key, response.content, SET_DETAIL_HTML_CACHE_TIMEOUT)
+        return response
 
     def get_queryset(self):
         return super().get_queryset().select_related('sport', 'manufacturer')
