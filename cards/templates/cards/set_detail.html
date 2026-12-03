@@ -25,6 +25,10 @@
 </div>
 {% endif %}
 
+{% if teams %}
+<a class="jump-to-team" href="#browse-by-team">Browse by team &darr;</a>
+{% endif %}
+
 {% if subset_count > 1 %}
 <details class="subset-toc"{% if subset_count <= 6 %} open{% endif %}>
     <summary class="subset-toc-label">Jump to subset <span class="subset-toc-count">({{ subset_count }})</span></summary>
@@ -36,10 +40,6 @@
         {% endfor %}
     </div>
 </details>
-{% endif %}
-
-{% if teams %}
-<a class="jump-to-team" href="#browse-by-team">Browse by team &darr;</a>
 {% endif %}
 
 {% for category in categories %}
