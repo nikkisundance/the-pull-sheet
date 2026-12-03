@@ -4,6 +4,7 @@ from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
 from cards.models import Manufacturer, Set, SetImage, Sport
+from cards.views import warm_set_detail_cache
 
 
 class DryRunRollback(Exception):
@@ -52,6 +53,12 @@ class Command(BaseCommand):
                     raise DryRunRollback
         except DryRunRollback:
             self.stdout.write(self.style.WARNING('Dry run — no changes were saved.'))
+            return
+
+        # The set detail page caches its fully-rendered HTML (see
+        # cards/views.py); re-render and re-cache it now so a visitor isn't
+        # stuck seeing the pre-overview version for up to 24h.
+        warm_set_detail_cache(set_obj)
 
     def _import_images(self, csv_path, set_obj):
         with open(csv_path, newline='', encoding='utf-8') as f:

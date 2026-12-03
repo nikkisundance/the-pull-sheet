@@ -111,7 +111,9 @@ class Card(models.Model):
 
 class SetImage(models.Model):
     set = models.ForeignKey(Set, on_delete=models.CASCADE, related_name='images')
-    image_url = models.URLField()
+    # Some retailers' CDNs serve images at long, hash-based paths well past
+    # URLField's default 200-char cap (e.g. Midwest Cards' S3 bucket).
+    image_url = models.URLField(max_length=500)
     caption = models.CharField(max_length=150, blank=True)
     order = models.PositiveIntegerField(default=0)
 

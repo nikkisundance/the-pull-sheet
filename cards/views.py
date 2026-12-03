@@ -201,7 +201,15 @@ def warm_set_detail_cache(set_obj):
     below) caches both the final HTML and — on the way there — the
     computed categories, rather than leaving a visitor to pay for either.
     Used by import_checklist after a real import and by the warm_set_cache
-    management command at deploy time (see build.sh)."""
+    management command at deploy time (see build.sh).
+
+    Clears both cache entries first: SetDetailView.get serves straight from
+    the HTML cache on a hit, so without this a set that was already warm
+    (e.g. re-importing into an existing set, or adding overview images)
+    would just re-serve its old cached page forever instead of refreshing.
+    """
+    cache.delete(set_detail_html_cache_key(set_obj.pk))
+    cache.delete(set_categories_cache_key(set_obj.pk))
     request = _request_factory.get(f'/sets/{set_obj.pk}/')
     SetDetailView.as_view()(request, pk=set_obj.pk)
 
