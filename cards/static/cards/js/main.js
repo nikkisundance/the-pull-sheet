@@ -17,58 +17,47 @@
 })();
 
 (function () {
-    var overlay = null;
+    var SCALE = 2;
+    var EDGE_MARGIN = 8;
+    var preview = null;
 
-    function close() {
-        if (!overlay) return;
-        overlay.remove();
-        overlay = null;
-        document.body.style.overflow = '';
-        document.removeEventListener('keydown', onKeydown);
+    function show(img) {
+        var rect = img.getBoundingClientRect();
+        var width = rect.width * SCALE;
+        var height = rect.height * SCALE;
+        var left = rect.left + rect.width / 2 - width / 2;
+        var top = rect.top + rect.height / 2 - height / 2;
+        left = Math.max(EDGE_MARGIN, Math.min(window.innerWidth - width - EDGE_MARGIN, left));
+        top = Math.max(EDGE_MARGIN, Math.min(window.innerHeight - height - EDGE_MARGIN, top));
+
+        preview = document.createElement('img');
+        preview.className = 'set-hero-preview';
+        preview.src = img.src;
+        preview.alt = img.alt;
+        preview.style.left = left + 'px';
+        preview.style.top = top + 'px';
+        preview.style.width = width + 'px';
+        preview.style.height = height + 'px';
+        document.body.appendChild(preview);
+        // Force a layout pass so the opacity transition actually animates.
+        preview.getBoundingClientRect();
+        preview.classList.add('visible');
     }
 
-    function onKeydown(event) {
-        if (event.key === 'Escape') close();
+    function hide() {
+        if (!preview) return;
+        preview.remove();
+        preview = null;
     }
 
-    function open(img) {
-        overlay = document.createElement('div');
-        overlay.className = 'lightbox-overlay';
-
-        var closeButton = document.createElement('button');
-        closeButton.className = 'lightbox-close';
-        closeButton.type = 'button';
-        closeButton.setAttribute('aria-label', 'Close');
-        closeButton.textContent = '×';
-
-        var fullImg = document.createElement('img');
-        fullImg.className = 'lightbox-img';
-        fullImg.src = img.src;
-        fullImg.alt = img.alt;
-
-        overlay.appendChild(closeButton);
-        overlay.appendChild(fullImg);
-
-        if (img.title) {
-            var caption = document.createElement('p');
-            caption.className = 'lightbox-caption';
-            caption.textContent = img.title;
-            overlay.appendChild(caption);
-        }
-
-        overlay.addEventListener('click', function (event) {
-            if (event.target === fullImg) return;
-            close();
-        });
-        closeButton.addEventListener('click', close);
-        document.addEventListener('keydown', onKeydown);
-
-        document.body.appendChild(overlay);
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('click', function (event) {
+    document.addEventListener('mouseover', function (event) {
         var img = event.target.closest('.set-hero-img');
-        if (img) open(img);
+        if (img && !preview) show(img);
     });
+
+    document.addEventListener('mouseout', function (event) {
+        if (event.target.closest('.set-hero-img')) hide();
+    });
+
+    document.addEventListener('scroll', hide, { passive: true });
 })();
