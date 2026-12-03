@@ -61,3 +61,22 @@
 
     document.addEventListener('scroll', hide, { passive: true });
 })();
+
+(function () {
+    var scrollers = document.querySelectorAll('.table-scroll');
+    if (!scrollers.length) return;
+
+    function update(el) {
+        var hasMore = el.scrollWidth - el.clientWidth - el.scrollLeft > 1;
+        el.classList.toggle('scrollable', hasMore);
+    }
+
+    scrollers.forEach(function (el) {
+        update(el);
+        el.addEventListener('scroll', function () { update(el); }, { passive: true });
+    });
+
+    window.addEventListener('resize', function () {
+        scrollers.forEach(update);
+    });
+})();

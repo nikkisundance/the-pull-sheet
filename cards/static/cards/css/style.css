@@ -452,8 +452,26 @@ form.filters button:hover { background: var(--tps-red-hover); }
 
 /* Checklist tables */
 .table-scroll {
+    position: relative;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
+}
+
+.table-scroll::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 28px;
+    pointer-events: none;
+    background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.14));
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.table-scroll.scrollable::after {
+    opacity: 1;
 }
 
 table.checklist {
