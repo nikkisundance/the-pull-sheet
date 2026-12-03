@@ -14,6 +14,13 @@ def ads_txt(request):
     )
 
 
+def robots_txt(request):
+    return HttpResponse(
+        'User-agent: *\nAllow: /\nSitemap: https://mypullsheet.com/sitemap.xml\n',
+        content_type='text/plain',
+    )
+
+
 urlpatterns = [
     path('', views.SetListView.as_view(), name='set_list'),
     path('search/', views.CardSearchView.as_view(), name='search'),
@@ -22,4 +29,5 @@ urlpatterns = [
     path('about/', TemplateView.as_view(template_name='cards/about.html'), name='about'),
     path('privacy/', TemplateView.as_view(template_name='cards/privacy.html'), name='privacy'),
     path('ads.txt', ads_txt, name='ads_txt'),
+    path('robots.txt', robots_txt, name='robots_txt'),
 ]

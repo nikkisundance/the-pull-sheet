@@ -1,6 +1,7 @@
 import re
 
 from django.db import models
+from django.urls import reverse
 
 
 def sequence_number(value):
@@ -83,6 +84,9 @@ class Set(models.Model):
     def __str__(self):
         return f'{self.year} {self.manufacturer} {self.name}'
 
+    def get_absolute_url(self):
+        return reverse('cards:set_detail', args=[self.pk])
+
 
 class Card(models.Model):
     set = models.ForeignKey(Set, on_delete=models.CASCADE, related_name='cards')
@@ -107,6 +111,9 @@ class Card(models.Model):
 
     def __str__(self):
         return f'{self.set} #{self.card_number}'
+
+    def get_absolute_url(self):
+        return reverse('cards:card_detail', args=[self.pk])
 
 
 class SetImage(models.Model):
