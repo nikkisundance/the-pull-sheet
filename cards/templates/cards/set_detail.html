@@ -38,6 +38,10 @@
 </details>
 {% endif %}
 
+{% if teams %}
+<a class="jump-to-team" href="#browse-by-team">Browse by team &darr;</a>
+{% endif %}
+
 {% for category in categories %}
 {% if category.name != 'Base' %}
 <h2 class="category-heading">{{ category.name }}</h2>
@@ -81,7 +85,7 @@
 {% endfor %}
 
 {% if teams %}
-<h2 class="category-heading">Browse by Team</h2>
+<h2 class="category-heading" id="browse-by-team">Browse by Team</h2>
 {% if team_count > 1 %}
 <details class="subset-toc">
     <summary class="subset-toc-label">Jump to team <span class="subset-toc-count">({{ team_count }})</span></summary>

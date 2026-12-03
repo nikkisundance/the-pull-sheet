@@ -136,14 +136,11 @@ def build_set_categories(set_obj):
         .order_by('subset', 'sort_key', 'card_number')
     )
     subsets = {}
-    teams = {}
     for card in cards:
         entry = subsets.setdefault(card.subset, {'cards': [], 'key': None})
         entry['cards'].append(card)
         if entry['key'] is None:
             entry['key'] = list(card.variations.all())
-        if card.team_id:
-            teams.setdefault(str(card.team), []).append(_serialize_card(card))
     subset_category = {
         name: category_for(name, data['cards']) for name, data in subsets.items()
     }
@@ -174,6 +171,15 @@ def build_set_categories(set_obj):
         for category in CATEGORY_ORDER
         if any(subset_category[name] == category for name in sorted_subset_names)
     ]
+
+    # Walk cards in the same base-first, then-everything-else-alphabetical
+    # order as the subset checklist above, so each team's cards read the
+    # same way: base cards first, then inserts/autographs.
+    teams = {}
+    for name in sorted_subset_names:
+        for card in subsets[name]['cards']:
+            if card.team_id:
+                teams.setdefault(str(card.team), []).append(_serialize_card(card))
     team_list = [(name, teams[name]) for name in sorted(teams)]
     return {
         'categories': categories,
