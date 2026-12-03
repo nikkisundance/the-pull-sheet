@@ -48,6 +48,6 @@
         </div>
     </footer>
     <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">&uarr;</button>
-    <script src="{% static 'cards/js/main.js' %}"></script>
+    <script src="{% static 'cards/js/main.js' %}?v={% now 'U' %}"></script>
 </body>
 </html>
