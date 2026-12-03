@@ -20,8 +20,12 @@
     var SCALE = 2;
     var EDGE_MARGIN = 8;
     var preview = null;
+    var pinnedImg = null;
 
     function show(img) {
+        if (preview && preview._img === img) return;
+        hide();
+
         var rect = img.getBoundingClientRect();
         var width = rect.width * SCALE;
         var height = rect.height * SCALE;
@@ -31,6 +35,7 @@
         top = Math.max(EDGE_MARGIN, Math.min(window.innerHeight - height - EDGE_MARGIN, top));
 
         preview = document.createElement('img');
+        preview._img = img;
         preview.className = 'set-hero-preview';
         preview.src = img.src;
         preview.alt = img.alt;
@@ -48,15 +53,33 @@
         if (!preview) return;
         preview.remove();
         preview = null;
+        pinnedImg = null;
     }
 
     document.addEventListener('mouseover', function (event) {
         var img = event.target.closest('.set-hero-img');
-        if (img && !preview) show(img);
+        if (img && !pinnedImg && !preview) show(img);
     });
 
     document.addEventListener('mouseout', function (event) {
+        if (pinnedImg) return;
         if (event.target.closest('.set-hero-img')) hide();
+    });
+
+    // Touch devices have no hover, so tapping an image pins the preview
+    // open; a second tap, or a tap outside it, closes it again.
+    document.addEventListener('click', function (event) {
+        var img = event.target.closest('.set-hero-img');
+        if (img) {
+            if (pinnedImg === img) {
+                hide();
+            } else {
+                show(img);
+                pinnedImg = img;
+            }
+            return;
+        }
+        if (pinnedImg && !event.target.closest('.set-hero-preview')) hide();
     });
 
     document.addEventListener('scroll', hide, { passive: true });
