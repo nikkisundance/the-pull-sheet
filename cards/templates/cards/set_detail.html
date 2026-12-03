@@ -25,6 +25,12 @@
 </div>
 {% endif %}
 
+{% if categories %}
+<div class="checklist-filter">
+    <input type="text" id="checklist-filter-input" placeholder="Filter by player, card #, or team…" aria-label="Filter checklist" autocomplete="off">
+</div>
+{% endif %}
+
 {% if teams %}
 <a class="jump-to-team" href="#browse-by-team">Browse by team &darr;</a>
 {% endif %}
@@ -43,10 +49,12 @@
 {% endif %}
 
 {% for category in categories %}
+<section class="category-group">
 {% if category.name != 'Base' %}
 <h2 class="category-heading">{{ category.name }}</h2>
 {% endif %}
 {% for subset, data in category.subsets %}
+<section class="checklist-group">
 <h3 class="subset-heading" id="{{ subset|slugify }}">{{ subset }} <span class="subset-count">({{ data.cards|length }})</span></h3>
 {% if data.key %}
 <details class="parallel-key"{% if data.key|length <= 10 %} open{% endif %}>
@@ -79,12 +87,15 @@
     </tbody>
 </table>
 </div>
+</section>
 {% endfor %}
+</section>
 {% empty %}
 <p class="empty-state">No cards in this set yet.</p>
 {% endfor %}
 
 {% if teams %}
+<section class="category-group">
 <h2 class="category-heading" id="browse-by-team">Browse by Team</h2>
 {% if team_count > 1 %}
 <details class="subset-toc">
@@ -97,6 +108,7 @@
 </details>
 {% endif %}
 {% for team, team_cards in teams %}
+<section class="checklist-group">
 <h3 class="subset-heading" id="team-{{ team|slugify }}">{{ team }} <span class="subset-count">({{ team_cards|length }})</span></h3>
 <div class="table-scroll">
 <table class="checklist">
@@ -119,6 +131,8 @@
     </tbody>
 </table>
 </div>
+</section>
 {% endfor %}
+</section>
 {% endif %}
 {% endblock %}

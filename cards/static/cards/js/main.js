@@ -103,3 +103,35 @@
         scrollers.forEach(update);
     });
 })();
+
+(function () {
+    var input = document.getElementById('checklist-filter-input');
+    if (!input) return;
+
+    var checklistGroups = document.querySelectorAll('.checklist-group');
+    var categoryGroups = document.querySelectorAll('.category-group');
+
+    function applyFilter() {
+        var query = input.value.trim().toLowerCase();
+
+        checklistGroups.forEach(function (group) {
+            var anyVisible = false;
+            group.querySelectorAll('tbody tr').forEach(function (row) {
+                var match = !query || row.textContent.toLowerCase().indexOf(query) !== -1;
+                row.style.display = match ? '' : 'none';
+                if (match) anyVisible = true;
+            });
+            group.style.display = anyVisible ? '' : 'none';
+        });
+
+        categoryGroups.forEach(function (catGroup) {
+            var anyVisible = Array.prototype.some.call(
+                catGroup.querySelectorAll('.checklist-group'),
+                function (group) { return group.style.display !== 'none'; }
+            );
+            catGroup.style.display = anyVisible ? '' : 'none';
+        });
+    }
+
+    input.addEventListener('input', applyFilter);
+})();
