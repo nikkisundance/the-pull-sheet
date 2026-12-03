@@ -3,6 +3,8 @@
 
 {% block title %}{{ set }} - The Pull Sheet{% endblock %}
 
+{% block meta_description %}{% if set.description %}{{ set.description|truncatechars:160 }}{% else %}Full checklist for {{ set }}: base cards, inserts, autographs, parallels, and print runs.{% endif %}{% endblock %}
+
 {% block content %}
 <a class="back-link" href="{% url 'cards:set_list' %}">&larr; All sets</a>
 <h2 class="page-title">{{ set.year }} {{ set.manufacturer }} {{ set.name }}</h2>
