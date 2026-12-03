@@ -112,6 +112,7 @@ def _serialize_card(card):
         'is_autograph': card.is_autograph,
         'is_relic': card.is_relic,
         'team': str(card.team) if card.team_id else None,
+        'subset': card.subset,
         'players': [p.name for p in card.players.all()],
     }
 
@@ -135,11 +136,14 @@ def build_set_categories(set_obj):
         .order_by('subset', 'sort_key', 'card_number')
     )
     subsets = {}
+    teams = {}
     for card in cards:
         entry = subsets.setdefault(card.subset, {'cards': [], 'key': None})
         entry['cards'].append(card)
         if entry['key'] is None:
             entry['key'] = list(card.variations.all())
+        if card.team_id:
+            teams.setdefault(str(card.team), []).append(_serialize_card(card))
     subset_category = {
         name: category_for(name, data['cards']) for name, data in subsets.items()
     }
@@ -170,7 +174,13 @@ def build_set_categories(set_obj):
         for category in CATEGORY_ORDER
         if any(subset_category[name] == category for name in sorted_subset_names)
     ]
-    return {'categories': categories, 'subset_count': len(sorted_subset_names)}
+    team_list = [(name, teams[name]) for name in sorted(teams)]
+    return {
+        'categories': categories,
+        'subset_count': len(sorted_subset_names),
+        'teams': team_list,
+        'team_count': len(team_list),
+    }
 
 
 def warm_set_categories_cache(set_obj):

@@ -79,4 +79,42 @@
 {% empty %}
 <p class="empty-state">No cards in this set yet.</p>
 {% endfor %}
+
+{% if teams %}
+<h2 class="category-heading">Browse by Team</h2>
+{% if team_count > 1 %}
+<details class="subset-toc">
+    <summary class="subset-toc-label">Jump to team <span class="subset-toc-count">({{ team_count }})</span></summary>
+    <div class="subset-toc-grid">
+        {% for team, team_cards in teams %}
+        <a href="#team-{{ team|slugify }}">{{ team }} <span class="subset-count">({{ team_cards|length }})</span></a>
+        {% endfor %}
+    </div>
+</details>
+{% endif %}
+{% for team, team_cards in teams %}
+<h3 class="subset-heading" id="team-{{ team|slugify }}">{{ team }} <span class="subset-count">({{ team_cards|length }})</span></h3>
+<div class="table-scroll">
+<table class="checklist">
+    <thead>
+        <tr><th>#</th><th>Player(s)</th><th>Subset</th></tr>
+    </thead>
+    <tbody>
+        {% for card in team_cards %}
+        <tr>
+            <td><a class="card-number" href="{% url 'cards:card_detail' card.pk %}">{{ card.card_number }}</a></td>
+            <td>
+                {% for player in card.players %}{{ player }}{% if not forloop.last %}, {% endif %}{% endfor %}
+                {% if card.is_rookie %}<span class="chip chip-rookie">RC</span>{% endif %}
+                {% if card.is_autograph %}<span class="chip chip-auto">Auto</span>{% endif %}
+                {% if card.is_relic %}<span class="chip chip-relic">Relic</span>{% endif %}
+            </td>
+            <td>{{ card.subset }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+</div>
+{% endfor %}
+{% endif %}
 {% endblock %}
