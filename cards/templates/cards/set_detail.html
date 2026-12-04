@@ -25,14 +25,17 @@
 </div>
 {% endif %}
 
-{% if categories %}
-<div class="checklist-filter">
-    <input type="text" id="checklist-filter-input" placeholder="Filter by player, card #, or team…" aria-label="Filter checklist" autocomplete="off">
+{% if categories or teams %}
+<div class="checklist-controls">
+    {% if categories %}
+    <div class="checklist-filter">
+        <input type="text" id="checklist-filter-input" placeholder="Filter by player, card #, or team…" aria-label="Filter checklist" autocomplete="off">
+    </div>
+    {% endif %}
+    {% if teams %}
+    <a class="jump-to-team" href="#browse-by-team">Browse by team &darr;</a>
+    {% endif %}
 </div>
-{% endif %}
-
-{% if teams %}
-<a class="jump-to-team" href="#browse-by-team">Browse by team &darr;</a>
 {% endif %}
 
 {% if subset_count > 1 %}
