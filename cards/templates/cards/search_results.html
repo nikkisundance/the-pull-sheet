@@ -7,7 +7,7 @@
 {% if query %}
 <p class="subtitle">{{ paginator.count }} result{{ paginator.count|pluralize }} for "{{ query }}"</p>
 {% else %}
-<p class="subtitle">Enter a player, card number, team, or set name above.</p>
+<p class="subtitle">Enter a player, card number, or team above.</p>
 {% endif %}
 
 {% if query and cards %}
@@ -40,9 +40,9 @@
 
 {% if is_paginated %}
 <p class="pagination">
-    {% if page_obj.has_previous %}<a href="?q={{ query }}&page={{ page_obj.previous_page_number }}">Previous</a>{% endif %}
+    {% if page_obj.has_previous %}<a href="?q={{ query|urlencode }}&page={{ page_obj.previous_page_number }}">Previous</a>{% endif %}
     Page {{ page_obj.number }} of {{ paginator.num_pages }}
-    {% if page_obj.has_next %}<a href="?q={{ query }}&page={{ page_obj.next_page_number }}">Next</a>{% endif %}
+    {% if page_obj.has_next %}<a href="?q={{ query|urlencode }}&page={{ page_obj.next_page_number }}">Next</a>{% endif %}
 </p>
 {% endif %}
 {% endblock %}

@@ -276,15 +276,11 @@ class CardSearchView(ListView):
             .annotate(
                 player_unaccented=Unaccent('players__name'),
                 team_unaccented=Unaccent('team__name'),
-                set_unaccented=Unaccent('set__name'),
-                subset_unaccented=Unaccent('subset'),
             )
             .filter(
                 Q(player_unaccented__icontains=query_unaccented)
                 | Q(card_number__icontains=self.query)
-                | Q(subset_unaccented__icontains=query_unaccented)
                 | Q(team_unaccented__icontains=query_unaccented)
-                | Q(set_unaccented__icontains=query_unaccented)
             )
             .distinct()
             .order_by('set', 'subset', 'sort_key', 'card_number')
