@@ -30,7 +30,7 @@
                 <img class="brand-mark" src="{% static 'cards/img/tps-wordmark-light.svg' %}" alt="The Pull Sheet">
             </a>
             <form class="search-form" method="get" action="{% url 'cards:search' %}">
-                <input type="text" name="q" placeholder="Search players, card #, or team…" value="{{ request.GET.q }}">
+                <input type="text" name="q" placeholder="Search players…" value="{{ request.GET.q }}">
                 <button type="submit" aria-label="Search">Search</button>
             </form>
         </div>
