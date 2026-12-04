@@ -111,13 +111,19 @@
     var checklistGroups = document.querySelectorAll('.checklist-group');
     var categoryGroups = document.querySelectorAll('.category-group');
 
+    // Strip accents (e.g. "Dončić" -> "doncic") so a plain-ASCII search
+    // still matches, same as the unaccent()-backed global search.
+    function normalize(text) {
+        return text.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    }
+
     function applyFilter() {
-        var query = input.value.trim().toLowerCase();
+        var query = normalize(input.value.trim());
 
         checklistGroups.forEach(function (group) {
             var anyVisible = false;
             group.querySelectorAll('tbody tr').forEach(function (row) {
-                var match = !query || row.textContent.toLowerCase().indexOf(query) !== -1;
+                var match = !query || normalize(row.textContent).indexOf(query) !== -1;
                 row.style.display = match ? '' : 'none';
                 if (match) anyVisible = true;
             });
