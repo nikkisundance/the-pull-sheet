@@ -255,6 +255,11 @@ form.filters input[type="text"] {
 
 form.filters input[type="text"]::placeholder { color: var(--text-muted); }
 
+form.filters .set-filter-input {
+    flex: 1 1 260px;
+    min-width: 0;
+}
+
 form.filters button {
     font: inherit;
     font-weight: 700;

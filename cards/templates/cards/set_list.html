@@ -22,7 +22,7 @@
             <option value="{{ manufacturer.id }}" {% if selected_manufacturer == manufacturer.id|stringformat:"s" %}selected{% endif %}>{{ manufacturer.name }}</option>
         {% endfor %}
     </select>
-    <input type="text" name="set_q" placeholder="Set name and/or year, e.g. Chrome 2026" value="{{ selected_q }}">
+    <input type="text" class="set-filter-input" name="set_q" placeholder="Set name and/or year, e.g. Chrome 2026" value="{{ selected_q }}">
     <button type="submit">Filter</button>
     <a href="{% url 'cards:set_list' %}">Clear</a>
 </form>
