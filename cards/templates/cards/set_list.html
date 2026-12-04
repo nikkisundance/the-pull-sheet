@@ -16,14 +16,13 @@
 
 <form class="filters" method="get">
     {% if selected_sport %}<input type="hidden" name="sport" value="{{ selected_sport }}">{% endif %}
-    <input type="text" name="name" placeholder="Set name, e.g. Chrome" value="{{ selected_name }}">
     <select name="manufacturer">
         <option value="">All manufacturers</option>
         {% for manufacturer in manufacturers %}
             <option value="{{ manufacturer.id }}" {% if selected_manufacturer == manufacturer.id|stringformat:"s" %}selected{% endif %}>{{ manufacturer.name }}</option>
         {% endfor %}
     </select>
-    <input type="text" name="year" placeholder="Year, e.g. 2026" value="{{ selected_year }}">
+    <input type="text" name="set_q" placeholder="Set name and/or year, e.g. Chrome 2026" value="{{ selected_q }}">
     <button type="submit">Filter</button>
     <a href="{% url 'cards:set_list' %}">Clear</a>
 </form>
