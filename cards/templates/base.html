@@ -11,8 +11,11 @@
     </script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{% block title %}The Pull Sheet{% endblock %}</title>
-    <meta name="description" content="{% block meta_description %}Full checklists, parallels, and print runs for sports trading card sets — browse by sport, manufacturer, or year on The Pull Sheet.{% endblock %}">
+    <title>{% block title %}My Pull Sheet{% endblock %}</title>
+    <meta name="description" content="{% block meta_description %}Full checklists, parallels, and print runs for sports trading card sets — browse by sport, manufacturer, or year on My Pull Sheet.{% endblock %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&display=swap">
     <link rel="stylesheet" href="{% static 'cards/css/style.css' %}?v={% now 'U' %}">
     <link rel="icon" href="{% static 'cards/img/favicon.ico' %}">
     <link rel="icon" type="image/png" sizes="512x512" href="{% static 'cards/img/icon-512.png' %}">
@@ -25,9 +28,12 @@
 <body>
     <header class="site-header">
         <div class="page header-row">
-            {# Header has a light background, so the light wordmark is used; swap to tps-wordmark-dark.svg if the header is ever given a dark background. #}
             <a class="brand" href="{% url 'cards:set_list' %}">
-                <img class="brand-mark" src="{% static 'cards/img/tps-wordmark-light.svg' %}" alt="The Pull Sheet">
+                <svg class="brand-icon" width="30" height="30" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                    <rect x="15" y="8" width="34" height="48" rx="8" fill="#1B1F26" stroke="#8E99A8" stroke-width="3"></rect>
+                    <path d="M22 33 L30 42 L43 20" fill="none" stroke="#E4572E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span class="brand-wordmark">My Pull Sheet</span>
             </a>
             <form class="search-form" method="get" action="{% url 'cards:search' %}">
                 <input type="text" name="q" placeholder="Search players…" value="{{ request.GET.q }}">
@@ -40,7 +46,7 @@
     </div>
     <footer class="site-footer">
         <div class="page footer-row">
-            <span>&copy; {% now "Y" %} The Pull Sheet</span>
+            <span>&copy; {% now "Y" %} My Pull Sheet</span>
             <nav class="footer-links">
                 <a href="{% url 'cards:about' %}">About</a>
                 <a href="{% url 'cards:privacy' %}">Privacy Policy</a>

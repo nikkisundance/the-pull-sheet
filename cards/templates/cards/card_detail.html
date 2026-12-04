@@ -1,9 +1,9 @@
 {% extends "base.html" %}
 {% load cards_extras %}
 
-{% block title %}{{ card }} - The Pull Sheet{% endblock %}
+{% block title %}{{ card }} - My Pull Sheet{% endblock %}
 
-{% block meta_description %}{% filter truncatechars:160 %}{{ card.set }} #{{ card.card_number }} {{ card.subset }}{% if card.players.all %} — {% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% endfor %}{% endif %}. Print runs, parallels, and variations on The Pull Sheet.{% endfilter %}{% endblock %}
+{% block meta_description %}{% filter truncatechars:160 %}{{ card.set }} #{{ card.card_number }} {{ card.subset }}{% if card.players.all %} — {% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% endfor %}{% endif %}. Print runs, parallels, and variations on My Pull Sheet.{% endfilter %}{% endblock %}
 
 {% block content %}
 <a class="back-link" href="{% url 'cards:set_detail' card.set.pk %}">&larr; {{ card.set.year }} {{ card.set.manufacturer }} {{ card.set.name }}</a>
