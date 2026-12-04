@@ -41,12 +41,15 @@ class SetListView(ListView):
         sport = self.request.GET.get('sport')
         manufacturer = self.request.GET.get('manufacturer')
         year = self.request.GET.get('year', '').replace('\x00', '') or None
+        name = self.request.GET.get('name', '').replace('\x00', '').strip()
         if sport and sport.isdigit():
             qs = qs.filter(sport_id=sport)
         if manufacturer and manufacturer.isdigit():
             qs = qs.filter(manufacturer_id=manufacturer)
         if year:
             qs = qs.filter(year__icontains=year)
+        if name:
+            qs = qs.filter(name__icontains=name)
         return qs
 
     def get_context_data(self, **kwargs):
@@ -60,6 +63,7 @@ class SetListView(ListView):
         context['selected_sport'] = self.request.GET.get('sport', '')
         context['selected_manufacturer'] = self.request.GET.get('manufacturer', '')
         context['selected_year'] = self.request.GET.get('year', '')
+        context['selected_name'] = self.request.GET.get('name', '')
         filters = self.request.GET.copy()
         filters.pop('page', None)
         context['querystring'] = filters.urlencode()
