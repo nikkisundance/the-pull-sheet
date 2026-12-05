@@ -1,0 +1,1595 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+USC1,Base,Munetaka Murakami,Chicago White Sox,True,False,False,
+USC2,Base,Sonny Gray,Boston Red Sox,False,False,False,
+USC3,Base,Justin Wrobleski,Los Angeles Dodgers,False,False,False,
+USC4,Base,Cristopher Sánchez,Philadelphia Phillies,False,False,False,
+USC5,Base,Bryce Harper,Philadelphia Phillies,False,False,False,
+USC6,Base,Yoshinobu Yamamoto,Los Angeles Dodgers,False,False,False,
+USC7,Base,Justin Crawford,Philadelphia Phillies,True,False,False,
+USC8,Base,Carter Jensen,Kansas City Royals,True,False,False,
+USC9,Base,James Wood,Washington Nationals,False,False,False,
+USC10,Base,Max Muncy,Los Angeles Dodgers,False,False,False,
+USC11,Base,Eduardo Rodriguez,Arizona Diamondbacks,False,False,False,
+USC12,Base,Josh Jung,Texas Rangers,False,False,False,
+USC13,Base,Robbie Ray,San Diego Padres,False,False,False,
+USC14,Base,Juan Soto,New York Mets,False,False,False,
+USC15,Base,Jacob Misiorowski,Milwaukee Brewers,True,False,False,
+USC16,Base,Travis Bazzana,Cleveland Guardians,True,False,False,
+USC17,Base,Ryan Weiss,Houston Astros,True,False,False,
+USC18,Base,Kendry Rojas,Minnesota Twins,True,False,False,
+USC19,Base,Sung-Mun Song,San Diego Padres,True,False,False,
+USC20,Base,Yordan Alvarez,Houston Astros,False,False,False,
+USC21,Base,Eric Cerantola,San Francisco Giants,True,False,False,
+USC22,Base,Evan Carter,Texas Rangers,False,False,False,
+USC23,Base,Trey Gibson,Baltimore Orioles,True,False,False,
+USC24,Base,Cody Ponce,Toronto Blue Jays,True,False,False,
+USC25,Base,Jesus Rodriguez,San Francisco Giants,True,False,False,
+USC26,Base,Cam Schlittler,New York Yankees,True,False,False,
+USC27,Base,Luis Castillo,Chicago White Sox,False,False,False,
+USC28,Base,Shea Langeliers,Athletics,False,False,False,
+USC29,Base,Ryan O'Hearn,Pittsburgh Pirates,False,False,False,
+USC30,Base,Brandon Marsh,Philadelphia Phillies,False,False,False,
+USC31,Base,Bryce Eldridge,San Francisco Giants,True,False,False,
+USC32,Base,Freddie Freeman,Los Angeles Dodgers,False,False,False,
+USC33,Base,Alex Hoppe,Baltimore Orioles,True,False,False,
+USC34,Base,Kyle Harrison,Milwaukee Brewers,False,False,False,
+USC35,Base,TJ Rumfield,Colorado Rockies,True,False,False,
+USC36,Base,Luis García Jr.,New York Yankees,False,False,False,
+USC37,Base,Casey Schmitt,San Francisco Giants,False,False,False,
+USC38,Base,Mickey Moniak,Colorado Rockies,False,False,False,
+USC39,Base,Riley O'Brien,St. Louis Cardinals,True,False,False,
+USC40,Base,Jonah Tong,New York Mets,True,False,False,
+USC41,Base,Tyler Samaniego,Boston Red Sox,True,False,False,
+USC42,Base,Mason Miller,San Diego Padres,False,False,False,
+USC43,Base,Brandon Sproat,New York Mets,True,False,False,
+USC44,Base,Jeferson Quero,Milwaukee Brewers,True,False,False,
+USC45,Base,Gavin Collyer,Texas Rangers,True,False,False,
+USC46,Base,Nathan Eovaldi,Texas Rangers,False,False,False,
+USC47,Base,Brandon Valenzuela,Toronto Blue Jays,True,False,False,
+USC48,Base,JR Ritchie,Atlanta Braves,True,False,False,
+USC49,Base,Travis Bazzana,Cleveland Guardians,True,False,False,
+USC50,Base,Ryan Watson,Boston Red Sox,True,False,False,
+USC51,Base,Anthony Nunez,Baltimore Orioles,True,False,False,
+USC52,Base,Brian Fitzpatrick,Milwaukee Brewers,True,False,False,
+USC53,Base,Liam Hicks,Tampa Bay Rays,False,False,False,
+USC54,Base,Chase DeLauter,Cleveland Guardians,True,False,False,
+USC55,Base,Roman Anthony,Boston Red Sox,True,False,False,
+USC56,Base,Pete Crow-Armstrong,Chicago Cubs,False,False,False,
+USC57,Base,Daniel Susac,San Francisco Giants,True,False,False,
+USC58,Base,Jose Fernandez,Arizona Diamondbacks,True,False,False,
+USC59,Base,Alec Gamboa,Boston Red Sox,True,False,False,
+USC60,Base,Jac Caglianone,Kansas City Royals,True,False,False,
+USC61,Base,Heliot Ramos,New York Yankees,False,False,False,
+USC62,Base,Justin Verlander,Detroit Tigers,False,False,False,
+USC63,Base,Noah Schultz,Chicago White Sox,True,False,False,
+USC64,Base,Didier Fuentes,Atlanta Braves,True,False,False,
+USC65,Base,Miguel Vargas,Chicago White Sox,False,False,False,
+USC66,Base,Connelly Early,Boston Red Sox,True,False,False,
+USC67,Base,David Bednar,New York Yankees,False,False,False,
+USC68,Base,Jose Franco,Cincinnati Reds,True,False,False,
+USC69,Base,Bubba Chandler,Pittsburgh Pirates,True,False,False,
+USC70,Base,Felix Reyes,Philadelphia Phillies,True,False,False,
+USC71,Base,Jack Anderson,Minnesota Twins,True,False,False,
+USC72,Base,Trevor Martin,Tampa Bay Rays,True,False,False,
+USC73,Base,Mike Trout,Los Angeles Angels,False,False,False,
+USC74,Base,Michael Harris II,Atlanta Braves,False,False,False,
+USC75,Base,Rodolfo Durán,San Diego Padres,True,False,False,
+USC76,Base,Freddy Peralta,Tampa Bay Rays,False,False,False,
+USC77,Base,Brayan Rocchio,Cleveland Guardians,False,False,False,
+USC78,Base,Tanner Murray,Chicago White Sox,True,False,False,
+USC79,Base,Chase Burns,Cincinnati Reds,True,False,False,
+USC80,Base,Willson Contreras,Boston Red Sox,False,False,False,
+USC81,Base,Foster Griffin,Cleveland Guardians,True,False,False,
+USC82,Base,Tatsuya Imai,Houston Astros,True,False,False,
+USC83,Base,Dalton Rushing,Los Angeles Dodgers,False,False,False,
+USC84,Base,Dustin May,Milwaukee Brewers,False,False,False,
+USC85,Base,Carlos Cortes,Athletics,True,False,False,
+USC86,Base,Tyler Glasnow,Los Angeles Dodgers,False,False,False,
+USC87,Base,Tyler Schweitzer,Chicago White Sox,True,False,False,
+USC88,Base,Shohei Ohtani,Los Angeles Dodgers,False,False,False,
+USC89,Base,Jake Burger,Texas Rangers,False,False,False,
+USC90,Base,Matt Pushard,Miami Marlins,True,False,False,
+USC91,Base,Dillon Dingler,Detroit Tigers,False,False,False,
+USC92,Base,Jacob Latz,Texas Rangers,False,False,False,
+USC93,Base,Luis Arraez,Philadelphia Phillies,False,False,False,
+USC94,Base,Andy Pages,Los Angeles Dodgers,False,False,False,
+USC95,Base,Dax Fulton,Miami Marlins,True,False,False,
+USC96,Base,Jack Perkins,Athletics,True,False,False,
+USC97,Base,Ildemaro Vargas,Arizona Diamondbacks,False,False,False,
+USC98,Base,Ozzie Albies,Atlanta Braves,False,False,False,
+USC99,Base,Aaron Nola,Philadelphia Phillies,False,False,False,
+USC100,Base,Carson Benge,New York Mets,True,False,False,
+USC101,Base,Otto Lopez,Miami Marlins,False,False,False,
+USC102,Base,Andrew Abbott,Cincinnati Reds,False,False,False,
+USC103,Base,Bradgley Rodriguez,San Diego Padres,True,False,False,
+USC104,Base,Deyvison De Los Santos,Miami Marlins,True,False,False,
+USC105,Base,JJ Bleday,Cincinnati Reds,False,False,False,
+USC106,Base,Cedric Mullins,Tampa Bay Rays,False,False,False,
+USC107,Base,Parker Messick,Cleveland Guardians,True,False,False,
+USC108,Base,Spencer Miles,Toronto Blue Jays,True,False,False,
+USC109,Base,Nolan McLean,New York Mets,True,False,False,
+USC110,Base,Alec Bohm,Philadelphia Phillies,False,False,False,
+USC111,Base,John Klein,Toronto Blue Jays,True,False,False,
+USC112,Base,Noah Schultz,Chicago White Sox,True,False,False,
+USC113,Base,Jordan Walker,St. Louis Cardinals,False,False,False,
+USC114,Base,Corbin Carroll,Arizona Diamondbacks,False,False,False,
+USC115,Base,Kiké Hernández,Los Angeles Dodgers,False,False,False,
+USC116,Base,Cody Bellinger,New York Yankees,False,False,False,
+USC117,Base,Yandy Díaz,Tampa Bay Rays,False,False,False,
+USC118,Base,Elmer Rodríguez,New York Yankees,True,False,False,
+USC119,Base,Travis Bazzana,Cleveland Guardians,True,False,False,
+USC120,Base,Ian Happ,Chicago Cubs,False,False,False,
+USC121,Base,Andrew Morris,Minnesota Twins,True,False,False,
+USC122,Base,Juan Brito,Cincinnati Reds,True,False,False,
+USC123,Base,Joe Mack,Miami Marlins,True,False,False,
+USC124,Base,Kyle Schwarber,Philadelphia Phillies,False,False,False,
+USC125,Base,Bobby Witt Jr.,Kansas City Royals,False,False,False,
+USC126,Base,Hunter Goodman,Colorado Rockies,False,False,False,
+USC127,Base,Jeferson Quero,Milwaukee Brewers,True,False,False,
+USC128,Base,Tyler Uberstine,Atlanta Braves,True,False,False,
+USC129,Base,Elmer Rodríguez,New York Yankees,True,False,False,
+USC130,Base,Brice Matthews,Houston Astros,True,False,False,
+USC131,Base,Adley Rutschman,Baltimore Orioles,False,False,False,
+USC132,Base,Brendan Beck,New York Yankees,True,False,False,
+USC133,Base,Ernie Clement,Toronto Blue Jays,False,False,False,
+USC134,Base,Colson Montgomery,Chicago White Sox,True,False,False,
+USC135,Base,Drake Baldwin,Atlanta Braves,False,False,False,
+USC136,Base,Jim Jarvis,Atlanta Braves,True,False,False,
+USC137,Base,Aaron Judge,New York Yankees,False,False,False,
+USC138,Base,Riley Martin,Chicago Cubs,True,False,False,
+USC139,Base,Hao-Yu Lee,Detroit Tigers,True,False,False,
+USC140,Base,Shane McClanahan,Tampa Bay Rays,False,False,False,
+USC141,Base,Edward Cabrera,Chicago Cubs,False,False,False,
+USC142,Base,Gavin Sheets,San Diego Padres,False,False,False,
+USC143,Base,Ryan Ward,Los Angeles Dodgers,True,False,False,
+USC144,Base,Kyle Teel,Chicago White Sox,True,False,False,
+USC145,Base,Connor Prielipp,Minnesota Twins,True,False,False,
+USC146,Base,Nathaniel Lowe,Cleveland Guardians,False,False,False,
+USC147,Base,Peyton Pallette,Chicago White Sox,True,False,False,
+USC148,Base,Jeremiah Jackson,Baltimore Orioles,True,False,False,
+USC149,Base,Kevin Gausman,Chicago Cubs,False,False,False,
+USC150,Base,Kevin McGonigle,Detroit Tigers,True,False,False,
+USC151,Base,Parker Messick,Cleveland Guardians,True,False,False,
+USC152,Base,Walbert Ureña,Los Angeles Angels,True,False,False,
+USC153,Base,Ben Rice,New York Yankees,False,False,False,
+USC154,Base,Sal Stewart,Cincinnati Reds,True,False,False,
+USC155,Base,Riley Greene,Detroit Tigers,False,False,False,
+USC156,Base,George Klassen,Los Angeles Angels,True,False,False,
+USC157,Base,Paul Skenes,Pittsburgh Pirates,False,False,False,
+USC158,Base,Joe Mack,Miami Marlins,True,False,False,
+USC159,Base,Ceddanne Rafaela,Boston Red Sox,False,False,False,
+USC160,Base,Tristan Peters,Chicago White Sox,True,False,False,
+USC161,Base,Samuel Basallo,Baltimore Orioles,True,False,False,
+USC162,Base,Junior Caminero,Tampa Bay Rays,False,False,False,
+USC163,Base,Jose Fernandez,Arizona Diamondbacks,True,False,False,
+USC164,Base,William Contreras,Milwaukee Brewers,False,False,False,
+USC165,Base,George Klassen,Los Angeles Angels,True,False,False,
+USC166,Base,Randy Arozarena,Seattle Mariners,False,False,False,
+USC167,Base,Troy Johnston,Colorado Rockies,True,False,False,
+USC168,Base,Cameron Foster,Baltimore Orioles,True,False,False,
+USC169,Base,Luis Arraez,San Francisco Giants,False,False,False,
+USC170,Base,Sung-Mun Song,San Diego Padres,True,False,False,
+USC171,Base,Andrew Painter,Philadelphia Phillies,True,False,False,
+USC172,Base,William Kempner,Miami Marlins,True,False,False,
+USC173,Base,Jacob Misiorowski,Milwaukee Brewers,True,False,False,
+USC174,Base,Teoscar Hernández,Los Angeles Dodgers,False,False,False,
+USC175,Base,José Caballero,New York Yankees,False,False,False,
+USC176,Base,Sal Stewart,Cincinnati Reds,True,False,False,
+USC177,Base,Sam Antonacci,Chicago White Sox,True,False,False,
+USC178,Base,Payton Tolle,Boston Red Sox,True,False,False,
+USC179,Base,Peyton Gray,Texas Rangers,True,False,False,
+USC180,Base,Nick Kurtz,Athletics,False,False,False,
+USC181,Base,Shane Drohan,Milwaukee Brewers,True,False,False,
+USC182,Base,Coleman Crow,Milwaukee Brewers,True,False,False,
+USC183,Base,Hunter Barco,Pittsburgh Pirates,True,False,False,
+USC184,Base,JJ Wetherholt,St. Louis Cardinals,True,False,False,
+USC185,Base,Yohendrick Piñango,Toronto Blue Jays,True,False,False,
+USC186,Base,Byron Buxton,Minnesota Twins,False,False,False,
+USC187,Base,Alex Freeland,Los Angeles Dodgers,True,False,False,
+USC188,Base,Chris Sale,Atlanta Braves,False,False,False,
+USC189,Base,Adley Rutschman,Boston Red Sox,False,False,False,
+USC190,Base,Tyler Davis,Chicago White Sox,True,False,False,
+USC191,Base,TJ Rumfield,Colorado Rockies,True,False,False,
+USC192,Base,Cole Young,Seattle Mariners,True,False,False,
+USC193,Base,Duncan Davitt,Atlanta Braves,True,False,False,
+USC194,Base,Trey Yesavage,Toronto Blue Jays,True,False,False,
+USC195,Base,JR Ritchie,Atlanta Braves,True,False,False,
+USC196,Base,CJ Abrams,Washington Nationals,False,False,False,
+USC197,Base,Jose Altuve,Houston Astros,False,False,False,
+USC198,Base,Tarik Skubal,Los Angeles Dodgers,False,False,False,
+USC199,Base,Kazuma Okamoto,Toronto Blue Jays,True,False,False,
+USC200,Base,Konnor Griffin,Pittsburgh Pirates,True,False,False,
+USC1,All-Star Game SSP,Munetaka Murakami,Chicago White Sox,False,False,False,
+USC5,All-Star Game SSP,Bryce Harper,Philadelphia Phillies,False,False,False,
+USC14,All-Star Game SSP,Juan Soto,New York Mets,False,False,False,
+USC20,All-Star Game SSP,Yordan Alvarez,Houston Astros,False,False,False,
+USC73,All-Star Game SSP,Mike Trout,Los Angeles Angels,False,False,False,
+USC119,All-Star Game SSP,Travis Bazzana,Cleveland Guardians,False,False,False,
+USC125,All-Star Game SSP,Bobby Witt Jr.,Kansas City Royals,False,False,False,
+USC150,All-Star Game SSP,Kevin McGonigle,Detroit Tigers,False,False,False,
+USC162,All-Star Game SSP,Junior Caminero,Tampa Bay Rays,False,False,False,
+USC173,All-Star Game SSP,Jacob Misiorowski,Milwaukee Brewers,False,False,False,
+USC1,Image Variations,Munetaka Murakami,Chicago White Sox,False,False,False,
+USC15,Image Variations,Jacob Misiorowski,Milwaukee Brewers,False,False,False,
+USC16,Image Variations,Travis Bazzana,Cleveland Guardians,False,False,False,
+USC23,Image Variations,Trey Gibson,Baltimore Orioles,False,False,False,
+USC31,Image Variations,Bryce Eldridge,San Francisco Giants,False,False,False,
+USC55,Image Variations,Roman Anthony,Boston Red Sox,False,False,False,
+USC63,Image Variations,Noah Schultz,Chicago White Sox,False,False,False,
+USC69,Image Variations,Bubba Chandler,Pittsburgh Pirates,False,False,False,
+USC82,Image Variations,Tatsuya Imai,Houston Astros,False,False,False,
+USC100,Image Variations,Carson Benge,New York Mets,False,False,False,
+USC120,Image Variations,Ian Happ,Chicago Cubs,False,False,False,
+USC127,Image Variations,Jeferson Quero,Milwaukee Brewers,False,False,False,
+USC134,Image Variations,Colson Montgomery,Chicago White Sox,False,False,False,
+USC139,Image Variations,Hao-Yu Lee,Detroit Tigers,False,False,False,
+USC150,Image Variations,Kevin McGonigle,Detroit Tigers,False,False,False,
+USC158,Image Variations,Joe Mack,Miami Marlins,False,False,False,
+USC165,Image Variations,George Klassen,Los Angeles Angels,False,False,False,
+USC171,Image Variations,Andrew Painter,Philadelphia Phillies,False,False,False,
+USC176,Image Variations,Sal Stewart,Cincinnati Reds,False,False,False,
+USC184,Image Variations,JJ Wetherholt,St. Louis Cardinals,False,False,False,
+USC191,Image Variations,TJ Rumfield,Colorado Rockies,False,False,False,
+USC195,Image Variations,JR Ritchie,Atlanta Braves,False,False,False,
+USC197,Image Variations,Jose Altuve,Houston Astros,False,False,False,
+USC199,Image Variations,Kazuma Okamoto,Toronto Blue Jays,False,False,False,
+USC200,Image Variations,Konnor Griffin,Pittsburgh Pirates,False,False,False,
+USC1,Lightboard Logo Variations,Munetaka Murakami,Chicago White Sox,False,False,False,
+USC3,Lightboard Logo Variations,Justin Wrobleski,Los Angeles Dodgers,False,False,False,
+USC7,Lightboard Logo Variations,Justin Crawford,Philadelphia Phillies,False,False,False,
+USC8,Lightboard Logo Variations,Carter Jensen,Kansas City Royals,False,False,False,
+USC12,Lightboard Logo Variations,Josh Jung,Texas Rangers,False,False,False,
+USC13,Lightboard Logo Variations,Robbie Ray,San Diego Padres,False,False,False,
+USC15,Lightboard Logo Variations,Jacob Misiorowski,Milwaukee Brewers,False,False,False,
+USC16,Lightboard Logo Variations,Travis Bazzana,Cleveland Guardians,False,False,False,
+USC19,Lightboard Logo Variations,Sung-Mun Song,San Diego Padres,False,False,False,
+USC21,Lightboard Logo Variations,Eric Cerantola,San Francisco Giants,False,False,False,
+USC22,Lightboard Logo Variations,Evan Carter,Texas Rangers,False,False,False,
+USC24,Lightboard Logo Variations,Cody Ponce,Toronto Blue Jays,False,False,False,
+USC25,Lightboard Logo Variations,Jesus Rodriguez,San Francisco Giants,False,False,False,
+USC27,Lightboard Logo Variations,Luis Castillo,Chicago White Sox,False,False,False,
+USC31,Lightboard Logo Variations,Bryce Eldridge,San Francisco Giants,False,False,False,
+USC35,Lightboard Logo Variations,TJ Rumfield,Colorado Rockies,False,False,False,
+USC36,Lightboard Logo Variations,Luis García Jr.,New York Yankees,False,False,False,
+USC37,Lightboard Logo Variations,Casey Schmitt,San Francisco Giants,False,False,False,
+USC39,Lightboard Logo Variations,Riley O'Brien,St. Louis Cardinals,False,False,False,
+USC40,Lightboard Logo Variations,Jonah Tong,New York Mets,False,False,False,
+USC43,Lightboard Logo Variations,Brandon Sproat,New York Mets,False,False,False,
+USC44,Lightboard Logo Variations,Jeferson Quero,Milwaukee Brewers,False,False,False,
+USC46,Lightboard Logo Variations,Nathan Eovaldi,Texas Rangers,False,False,False,
+USC47,Lightboard Logo Variations,Brandon Valenzuela,Toronto Blue Jays,False,False,False,
+USC48,Lightboard Logo Variations,JR Ritchie,Atlanta Braves,False,False,False,
+USC49,Lightboard Logo Variations,Travis Bazzana,Cleveland Guardians,False,False,False,
+USC53,Lightboard Logo Variations,Liam Hicks,Tampa Bay Rays,False,False,False,
+USC54,Lightboard Logo Variations,Chase DeLauter,Cleveland Guardians,False,False,False,
+USC55,Lightboard Logo Variations,Roman Anthony,Boston Red Sox,False,False,False,
+USC57,Lightboard Logo Variations,Daniel Susac,San Francisco Giants,False,False,False,
+USC58,Lightboard Logo Variations,Jose Fernandez,Arizona Diamondbacks,False,False,False,
+USC60,Lightboard Logo Variations,Jac Caglianone,Kansas City Royals,False,False,False,
+USC61,Lightboard Logo Variations,Heliot Ramos,New York Yankees,False,False,False,
+USC63,Lightboard Logo Variations,Noah Schultz,Chicago White Sox,False,False,False,
+USC64,Lightboard Logo Variations,Didier Fuentes,Atlanta Braves,False,False,False,
+USC66,Lightboard Logo Variations,Connelly Early,Boston Red Sox,False,False,False,
+USC67,Lightboard Logo Variations,David Bednar,New York Yankees,False,False,False,
+USC69,Lightboard Logo Variations,Bubba Chandler,Pittsburgh Pirates,False,False,False,
+USC74,Lightboard Logo Variations,Michael Harris II,Atlanta Braves,False,False,False,
+USC75,Lightboard Logo Variations,Rodolfo Durán,San Diego Padres,False,False,False,
+USC76,Lightboard Logo Variations,Freddy Peralta,Tampa Bay Rays,False,False,False,
+USC82,Lightboard Logo Variations,Tatsuya Imai,Houston Astros,False,False,False,
+USC83,Lightboard Logo Variations,Dalton Rushing,Los Angeles Dodgers,False,False,False,
+USC84,Lightboard Logo Variations,Dustin May,Milwaukee Brewers,False,False,False,
+USC85,Lightboard Logo Variations,Carlos Cortes,Athletics,False,False,False,
+USC86,Lightboard Logo Variations,Tyler Glasnow,Los Angeles Dodgers,False,False,False,
+USC89,Lightboard Logo Variations,Jake Burger,Texas Rangers,False,False,False,
+USC93,Lightboard Logo Variations,Luis Arraez,Philadelphia Phillies,False,False,False,
+USC99,Lightboard Logo Variations,Aaron Nola,Philadelphia Phillies,False,False,False,
+USC100,Lightboard Logo Variations,Carson Benge,New York Mets,False,False,False,
+USC104,Lightboard Logo Variations,Deyvison De Los Santos,Miami Marlins,False,False,False,
+USC106,Lightboard Logo Variations,Cedric Mullins,Tampa Bay Rays,False,False,False,
+USC109,Lightboard Logo Variations,Nolan McLean,New York Mets,False,False,False,
+USC110,Lightboard Logo Variations,Alec Bohm,Philadelphia Phillies,False,False,False,
+USC111,Lightboard Logo Variations,John Klein,Toronto Blue Jays,False,False,False,
+USC112,Lightboard Logo Variations,Noah Schultz,Chicago White Sox,False,False,False,
+USC118,Lightboard Logo Variations,Elmer Rodríguez,New York Yankees,False,False,False,
+USC120,Lightboard Logo Variations,Ian Happ,Chicago Cubs,False,False,False,
+USC122,Lightboard Logo Variations,Juan Brito,Cincinnati Reds,False,False,False,
+USC123,Lightboard Logo Variations,Joe Mack,Miami Marlins,False,False,False,
+USC127,Lightboard Logo Variations,Jeferson Quero,Milwaukee Brewers,False,False,False,
+USC129,Lightboard Logo Variations,Elmer Rodríguez,New York Yankees,False,False,False,
+USC130,Lightboard Logo Variations,Brice Matthews,Houston Astros,False,False,False,
+USC134,Lightboard Logo Variations,Colson Montgomery,Chicago White Sox,False,False,False,
+USC136,Lightboard Logo Variations,Jim Jarvis,Atlanta Braves,False,False,False,
+USC139,Lightboard Logo Variations,Hao-Yu Lee,Detroit Tigers,False,False,False,
+USC141,Lightboard Logo Variations,Edward Cabrera,Chicago Cubs,False,False,False,
+USC143,Lightboard Logo Variations,Ryan Ward,Los Angeles Dodgers,False,False,False,
+USC144,Lightboard Logo Variations,Kyle Teel,Chicago White Sox,False,False,False,
+USC146,Lightboard Logo Variations,Nathaniel Lowe,Cleveland Guardians,False,False,False,
+USC148,Lightboard Logo Variations,Jeremiah Jackson,Baltimore Orioles,False,False,False,
+USC149,Lightboard Logo Variations,Kevin Gausman,Chicago Cubs,False,False,False,
+USC150,Lightboard Logo Variations,Kevin McGonigle,Detroit Tigers,False,False,False,
+USC151,Lightboard Logo Variations,Parker Messick,Cleveland Guardians,False,False,False,
+USC156,Lightboard Logo Variations,George Klassen,Los Angeles Angels,False,False,False,
+USC158,Lightboard Logo Variations,Joe Mack,Miami Marlins,False,False,False,
+USC159,Lightboard Logo Variations,Ceddanne Rafaela,Boston Red Sox,False,False,False,
+USC160,Lightboard Logo Variations,Tristan Peters,Chicago White Sox,False,False,False,
+USC161,Lightboard Logo Variations,Samuel Basallo,Baltimore Orioles,False,False,False,
+USC163,Lightboard Logo Variations,Jose Fernandez,Arizona Diamondbacks,False,False,False,
+USC165,Lightboard Logo Variations,George Klassen,Los Angeles Angels,False,False,False,
+USC170,Lightboard Logo Variations,Sung-Mun Song,San Diego Padres,False,False,False,
+USC171,Lightboard Logo Variations,Andrew Painter,Philadelphia Phillies,False,False,False,
+USC174,Lightboard Logo Variations,Teoscar Hernández,Los Angeles Dodgers,False,False,False,
+USC175,Lightboard Logo Variations,José Caballero,New York Yankees,False,False,False,
+USC176,Lightboard Logo Variations,Sal Stewart,Cincinnati Reds,False,False,False,
+USC177,Lightboard Logo Variations,Sam Antonacci,Chicago White Sox,False,False,False,
+USC178,Lightboard Logo Variations,Payton Tolle,Boston Red Sox,False,False,False,
+USC184,Lightboard Logo Variations,JJ Wetherholt,St. Louis Cardinals,False,False,False,
+USC185,Lightboard Logo Variations,Yohendrick Piñango,Toronto Blue Jays,False,False,False,
+USC187,Lightboard Logo Variations,Alex Freeland,Los Angeles Dodgers,False,False,False,
+USC189,Lightboard Logo Variations,Adley Rutschman,Boston Red Sox,False,False,False,
+USC191,Lightboard Logo Variations,TJ Rumfield,Colorado Rockies,False,False,False,
+USC192,Lightboard Logo Variations,Cole Young,Seattle Mariners,False,False,False,
+USC194,Lightboard Logo Variations,Trey Yesavage,Toronto Blue Jays,False,False,False,
+USC195,Lightboard Logo Variations,JR Ritchie,Atlanta Braves,False,False,False,
+USC197,Lightboard Logo Variations,Jose Altuve,Houston Astros,False,False,False,
+USC198,Lightboard Logo Variations,Tarik Skubal,Los Angeles Dodgers,False,False,False,
+USC199,Lightboard Logo Variations,Kazuma Okamoto,Toronto Blue Jays,False,False,False,
+USC200,Lightboard Logo Variations,Konnor Griffin,Pittsburgh Pirates,False,False,False,
+USC1,Rookie SSP,Munetaka Murakami,Chicago White Sox,False,False,False,
+USC16,Rookie SSP,Travis Bazzana,Cleveland Guardians,False,False,False,
+USC54,Rookie SSP,Chase DeLauter,Cleveland Guardians,False,False,False,
+USC60,Rookie SSP,Jac Caglianone,Kansas City Royals,False,False,False,
+USC100,Rookie SSP,Carson Benge,New York Mets,False,False,False,
+USC134,Rookie SSP,Colson Montgomery,Chicago White Sox,False,False,False,
+USC150,Rookie SSP,Kevin McGonigle,Detroit Tigers,False,False,False,
+USC176,Rookie SSP,Sal Stewart,Cincinnati Reds,False,False,False,
+USC184,Rookie SSP,JJ Wetherholt,St. Louis Cardinals,False,False,False,
+USC200,Rookie SSP,Konnor Griffin,Pittsburgh Pirates,False,False,False,
+3,CupFractor Variations,Luke Keaschall,Minnesota Twins,False,False,False,
+27,CupFractor Variations,Matt Shaw,Chicago Cubs,False,False,False,
+37,CupFractor Variations,Jakob Marsee,Miami Marlins,True,False,False,
+97,CupFractor Variations,Nick Kurtz,Athletics,False,False,False,
+189,CupFractor Variations,Roman Anthony,Boston Red Sox,True,False,False,
+202,CupFractor Variations,Isaac Collins,Kansas City Royals,False,False,False,
+240,CupFractor Variations,Jacob Wilson,Athletics,False,False,False,
+287,CupFractor Variations,Agustín Ramírez,Miami Marlins,False,False,False,
+390,CupFractor Variations,Jack Dreyer,Los Angeles Dodgers,False,False,False,
+461,CupFractor Variations,Noah Cameron,Kansas City Royals,False,False,False,
+632,CupFractor Variations,Cade Horton,Chicago Cubs,False,False,False,
+692,CupFractor Variations,Drake Baldwin,Atlanta Braves,False,False,False,
+91CUA-AB,1991 Topps Autographs,Alex Bregman,Chicago Cubs,False,True,False,
+91CUA-BR,1991 Topps Autographs,Ben Rice,New York Yankees,False,True,False,
+91CUA-BW,1991 Topps Autographs,Bryan Woo,Seattle Mariners,False,True,False,
+91CUA-CB,1991 Topps Autographs,Cody Bellinger,New York Yankees,False,True,False,
+91CUA-CC,1991 Topps Autographs,Corbin Carroll,Arizona Diamondbacks,False,True,False,
+91CUA-CE,1991 Topps Autographs,Connelly Early,Boston Red Sox,False,True,False,
+91CUA-CS,1991 Topps Autographs,Cam Schlittler,New York Yankees,False,True,False,
+91CUA-CSA,1991 Topps Autographs,Cristopher Sánchez,Philadelphia Phillies,False,True,False,
+91CUA-JCA,1991 Topps Autographs,Junior Caminero,Tampa Bay Rays,False,True,False,
+91CUA-JF,1991 Topps Autographs,Jose Fernandez,Arizona Diamondbacks,False,True,False,
+91CUA-JH,1991 Topps Autographs,Jackson Holliday,Baltimore Orioles,False,True,False,
+91CUA-JMA,1991 Topps Autographs,Joe Mack,Miami Marlins,False,True,False,
+91CUA-JS,1991 Topps Autographs,Juan Soto,New York Mets,False,True,False,
+91CUA-JW,1991 Topps Autographs,JJ Wetherholt,St. Louis Cardinals,False,True,False,
+91CUA-KG,1991 Topps Autographs,Konnor Griffin,Pittsburgh Pirates,False,True,False,
+91CUA-KM,1991 Topps Autographs,Kevin McGonigle,Detroit Tigers,False,True,False,
+91CUA-KS,1991 Topps Autographs,Kyle Schwarber,Philadelphia Phillies,False,True,False,
+91CUA-MM,1991 Topps Autographs,Munetaka Murakami,Chicago White Sox,False,True,False,
+91CUA-MMI,1991 Topps Autographs,Mason Miller,San Diego Padres,False,True,False,
+91CUA-MMU,1991 Topps Autographs,Max Muncy,Los Angeles Dodgers,False,True,False,
+91CUA-MT,1991 Topps Autographs,Mike Trout,Los Angeles Angels,False,True,False,
+91CUA-MW,1991 Topps Autographs,Masyn Winn,St. Louis Cardinals,False,True,False,
+91CUA-NK,1991 Topps Autographs,Nick Kurtz,Athletics,False,True,False,
+91CUA-NM,1991 Topps Autographs,Nolan McLean,New York Mets,False,True,False,
+91CUA-NS,1991 Topps Autographs,Noah Schultz,Chicago White Sox,False,True,False,
+91CUA-OA,1991 Topps Autographs,Ozzie Albies,Atlanta Braves,False,True,False,
+91CUA-PM,1991 Topps Autographs,Parker Messick,Cleveland Guardians,False,True,False,
+91CUA-PS,1991 Topps Autographs,Paul Skenes,Pittsburgh Pirates,False,True,False,
+91CUA-PT,1991 Topps Autographs,Payton Tolle,Boston Red Sox,False,True,False,
+91CUA-SL,1991 Topps Autographs,Shea Langeliers,Athletics,False,True,False,
+91CUA-SMS,1991 Topps Autographs,Sung-Mun Song,San Diego Padres,False,True,False,
+91CUA-SO,1991 Topps Autographs,Shohei Ohtani,Los Angeles Dodgers,False,True,False,
+91CUA-SS,1991 Topps Autographs,Sal Stewart,Cincinnati Reds,False,True,False,
+91CUA-TB,1991 Topps Autographs,Travis Bazzana,Cleveland Guardians,False,True,False,
+91CUA-TR,1991 Topps Autographs,TJ Rumfield,Colorado Rockies,False,True,False,
+91CUA-TS,1991 Topps Autographs,Tarik Skubal,Detroit Tigers,False,True,False,
+91CUA-TY,1991 Topps Autographs,Trey Yesavage,Toronto Blue Jays,False,True,False,
+91CUA-YD,1991 Topps Autographs,Yu Darvish,San Diego Padres,False,True,False,
+91CUA-YP,1991 Topps Autographs,Yohendrick Piñango,Toronto Blue Jays,False,True,False,
+91CUA-YY,1991 Topps Autographs,Yoshinobu Yamamoto,Los Angeles Dodgers,False,True,False,
+AC-AB,Autographs,Alex Bregman,Chicago Cubs,False,True,False,
+AC-AG,Autographs,Adolis García,Philadelphia Phillies,False,True,False,
+AC-AR,Autographs,Austin Riley,Atlanta Braves,False,True,False,
+AC-AV,Autographs,Anthony Volpe,New York Yankees,False,True,False,
+AC-BA,Autographs,Braxton Ashcraft,Pittsburgh Pirates,False,True,False,
+AC-BB,Autographs,Byron Buxton,Minnesota Twins,False,True,False,
+AC-BD,Autographs,Brendan Donovan,Seattle Mariners,False,True,False,
+AC-BN,Autographs,Brandon Nimmo,Texas Rangers,False,True,False,
+AC-BSE,Autographs,Blake Snell,Los Angeles Dodgers,False,True,False,
+AC-BV,Autographs,Brandon Valenzuela,Toronto Blue Jays,False,True,False,
+AC-BW,Autographs,Ben Williamson,Tampa Bay Rays,False,True,False,
+AC-CC,Autographs,Coleman Crow,Milwaukee Brewers,False,True,False,
+AC-CM,Autographs,Cedric Mullins,Tampa Bay Rays,False,True,False,
+AC-CME,Autographs,Curtis Mead,Washington Nationals,False,True,False,
+AC-CS,Autographs,Cristopher Sánchez,Philadelphia Phillies,False,True,False,
+AC-DB,Autographs,David Bednar,New York Yankees,False,True,False,
+AC-DC,Autographs,Dylan Cease,Toronto Blue Jays,False,True,False,
+AC-DD,Autographs,Deyvison De Los Santos,Miami Marlins,False,True,False,
+AC-DM,Autographs,Dustin May,St. Louis Cardinals,False,True,False,
+AC-DMY,Autographs,Dane Myers,Cincinnati Reds,False,True,False,
+AC-DS,Autographs,Daniel Susac,San Francisco Giants,False,True,False,
+AC-ER,Autographs,Eduardo Rivera,Boston Red Sox,False,True,False,
+AC-ERO,Autographs,Elmer Rodríguez,New York Yankees,False,True,False,
+AC-EROD,Autographs,Eduardo Rodriguez,Arizona Diamondbacks,False,True,False,
+AC-ES,Autographs,Eugenio Suárez,Cincinnati Reds,False,True,False,
+AC-FP,Autographs,Freddy Peralta,New York Mets,False,True,False,
+AC-FR,Autographs,Felix Reyes,Philadelphia Phillies,False,True,False,
+AC-GH,Autographs,Gunnar Henderson,Baltimore Orioles,False,True,False,
+AC-JB,Autographs,Juan Brito,Cleveland Guardians,False,True,False,
+AC-JBE,Autographs,Jake Bennett,Boston Red Sox,False,True,False,
+AC-JD,Autographs,Jhoan Duran,Philadelphia Phillies,False,True,False,
+AC-JF,Autographs,Jose Fernandez,Arizona Diamondbacks,False,True,False,
+AC-JFR,Autographs,Jose Franco,Cincinnati Reds,False,True,False,
+AC-JJ,Autographs,Jim Jarvis,Atlanta Braves,False,True,False,
+AC-JJB,Autographs,JJ Bleday,Cincinnati Reds,False,True,False,
+AC-JP,Autographs,Jeremy Peña,Houston Astros,False,True,False,
+AC-JRAM,Autographs,José Ramírez,Cleveland Guardians,False,True,False,
+AC-JS,Autographs,Justin Steele,Chicago Cubs,False,True,False,
+AC-KB,Autographs,Kris Bryant,Colorado Rockies,False,True,False,
+AC-KH,Autographs,Kyle Harrison,Milwaukee Brewers,False,True,False,
+AC-KS,Autographs,Kyle Stowers,Miami Marlins,False,True,False,
+AC-KT,Autographs,Kyle Tucker,Los Angeles Dodgers,False,True,False,
+AC-LA,Autographs,Luis Arraez,San Francisco Giants,False,True,False,
+AC-LAC,Autographs,Luisangel Acuña,Chicago White Sox,False,True,False,
+AC-LL,Autographs,Landen Roupp,San Francisco Giants,False,True,False,
+AC-LW,Autographs,Luke Weaver,New York Mets,False,True,False,
+AC-MM,Autographs,Max Meyer,Miami Marlins,False,True,False,
+AC-MMI,Autographs,Mason Miller,San Diego Padres,False,True,False,
+AC-MO,Autographs,Marcell Ozuna,Pittsburgh Pirates,False,True,False,
+AC-ND,Autographs,Nick Davila,Seattle Mariners,False,True,False,
+AC-OC,Autographs,Owen Caissie,Miami Marlins,False,True,False,
+AC-OP,Autographs,Oswald Peraza,Los Angeles Angels,False,True,False,
+AC-PA,Autographs,Pete Alonso,Baltimore Orioles,False,True,False,
+AC-PG,Autographs,Paul Goldschmidt,New York Yankees,False,True,False,
+AC-RD,Autographs,Rodolfo Durán,San Diego Padres,False,True,False,
+AC-RH,Autographs,Rhys Hoskins,Cleveland Guardians,False,True,False,
+AC-RO,Autographs,Riley O'Brien,St. Louis Cardinals,False,True,False,
+AC-RW,Autographs,Ryan Ward,Los Angeles Dodgers,False,True,False,
+AC-SA,Autographs,Sam Antonacci,Chicago White Sox,False,True,False,
+AC-SM,Autographs,Spencer Miles,Toronto Blue Jays,False,True,False,
+AC-SS,Autographs,Sung-Mun Song,San Diego Padres,False,True,False,
+AC-TE,Autographs,Tommy Edman,Los Angeles Dodgers,False,True,False,
+AC-TJ,Autographs,Troy Johnston,Colorado Rockies,False,True,False,
+AC-TM,Autographs,Tanner Murray,Chicago White Sox,False,True,False,
+AC-TP,Autographs,Tyler Phillips,Miami Marlins,False,True,False,
+AC-TR,Autographs,TJ Rumfield,Colorado Rockies,False,True,False,
+AC-TS,Autographs,Tyler Schweitzer,Chicago White Sox,False,True,False,
+AC-TU,Autographs,Tyler Uberstine,Boston Red Sox,False,True,False,
+AC-WD,Autographs,Wilber Dotel,Pittsburgh Pirates,False,True,False,
+AC-WU,Autographs,Walbert Ureña,Los Angeles Angels,False,True,False,
+AC-BF,Autographs Retail,Brian Fitzpatrick,Milwaukee Brewers,False,True,False,
+AC-CB,Autographs Retail,Carter Baumler,Texas Rangers,False,True,False,
+AC-CF,Autographs Retail,Cameron Foster,Baltimore Orioles,False,True,False,
+AC-CSE,Autographs Retail,Christian Scott,New York Mets,False,True,False,
+AC-DDT,Autographs Retail,Duncan Davitt,Chicago White Sox,False,True,False,
+AC-DH,Autographs Retail,Darell Hernaiz,Athletics,False,True,False,
+AC-FF,Autographs Retail,Freddy Fermin,San Diego Padres,False,True,False,
+AC-GC,Autographs Retail,Gavin Collyer,Texas Rangers,False,True,False,
+AC-JE,Autographs Retail,Josh Ekness,Miami Marlins,False,True,False,
+AC-JT,Autographs Retail,Jared Triolo,Pittsburgh Pirates,False,True,False,
+AC-MP,Autographs Retail,Matt Pushard,St. Louis Cardinals,False,True,False,
+AC-MW,Autographs Retail,Matt Wallner,Minnesota Twins,False,True,False,
+AC-PPG,Autographs Retail,Pedro Pagés,St. Louis Cardinals,False,True,False,
+AC-RR,Autographs Retail,Randy Rodríguez,San Francisco Giants,False,True,False,
+AC-RWA,Autographs Retail,Ryan Watson,Boston Red Sox,False,True,False,
+AC-RWS,Autographs Retail,Ryan Weiss,Houston Astros,False,True,False,
+AC-SAB,Autographs Retail,Erik Sabrowski,Cleveland Guardians,False,True,False,
+AC-SB,Autographs Retail,Sean Burke,Chicago White Sox,False,True,False,
+AC-TG,Autographs Retail,Tristan Gray,Minnesota Twins,False,True,False,
+AC-TMR,Autographs Retail,Trevor Martin,Tampa Bay Rays,False,True,False,
+AC-TPH,Autographs Retail,Tyler Phillips,Miami Marlins,False,True,False,
+AC-TSG,Autographs Retail,Tyler Samaniego,Boston Red Sox,False,True,False,
+AC-WK,Autographs Retail,William Kempner,Miami Marlins,False,True,False,
+AAA-AB,Autumn Ascension Autographs,Alex Bregman,Chicago Cubs,False,True,False,
+AAA-AJ,Autumn Ascension Autographs,Aaron Judge,New York Yankees,False,True,False,
+AAA-BR,Autumn Ascension Autographs,Ben Rice,New York Yankees,False,True,False,
+AAA-CR,Autumn Ascension Autographs,Cal Raleigh,Seattle Mariners,False,True,False,
+AAA-CS,Autumn Ascension Autographs,Cam Schlittler,New York Yankees,False,True,False,
+AAA-CY,Autumn Ascension Autographs,Cole Young,Seattle Mariners,False,True,False,
+AAA-ED,Autumn Ascension Autographs,Elly De La Cruz,Cincinnati Reds,False,True,False,
+AAA-FF,Autumn Ascension Autographs,Freddie Freeman,Los Angeles Dodgers,False,True,False,
+AAA-FT,Autumn Ascension Autographs,Fernando Tatis Jr.,San Diego Padres,False,True,False,
+AAA-JR,Autumn Ascension Autographs,Julio Rodríguez,Seattle Mariners,False,True,False,
+AAA-KG,Autumn Ascension Autographs,Konnor Griffin,Pittsburgh Pirates,False,True,False,
+AAA-KM,Autumn Ascension Autographs,Kevin McGonigle,Detroit Tigers,False,True,False,
+AAA-KS,Autumn Ascension Autographs,Kyle Schwarber,Philadelphia Phillies,False,True,False,
+AAA-MM,Autumn Ascension Autographs,Manny Machado,San Diego Padres,False,True,False,
+AAA-MO,Autumn Ascension Autographs,Matt Olson,Atlanta Braves,False,True,False,
+AAA-NH,Autumn Ascension Autographs,Nico Hoerner,Chicago Cubs,False,True,False,
+AAA-OA,Autumn Ascension Autographs,Ozzie Albies,Atlanta Braves,False,True,False,
+AAA-PC,Autumn Ascension Autographs,Pete Crow-Armstrong,Chicago Cubs,False,True,False,
+AAA-PS,Autumn Ascension Autographs,Paul Skenes,Pittsburgh Pirates,False,True,False,
+AAA-RA,Autumn Ascension Autographs,Ronald Acuña Jr.,Atlanta Braves,False,True,False,
+AAA-RG,Autumn Ascension Autographs,Riley Greene,Detroit Tigers,False,True,False,
+AAA-SO,Autumn Ascension Autographs,Shohei Ohtani,Los Angeles Dodgers,False,True,False,
+AAA-TS,Autumn Ascension Autographs,Tarik Skubal,Detroit Tigers,False,True,False,
+AAA-TY,Autumn Ascension Autographs,Trey Yesavage,Toronto Blue Jays,False,True,False,
+AAA-YY,Autumn Ascension Autographs,Yoshinobu Yamamoto,Los Angeles Dodgers,False,True,False,
+CA-BH,Chrome Autographs,Bryce Harper,Philadelphia Phillies,False,True,False,
+CA-BW,Chrome Autographs,Bobby Witt Jr.,Kansas City Royals,False,True,False,
+CA-ED,Chrome Autographs,Elly De La Cruz,Cincinnati Reds,False,True,False,
+CA-VG,Chrome Autographs,Vladimir Guerrero Jr.,Toronto Blue Jays,False,True,False,
+CLA-AP,Chrome Legend Autographs,Albert Pujols,St. Louis Cardinals,False,True,False,
+CLA-AR,Chrome Legend Autographs,Alex Rodriguez,New York Yankees,False,True,False,
+CLA-AT,Chrome Legend Autographs,Alan Trammell,Detroit Tigers,False,True,False,
+CLA-BS,Chrome Legend Autographs,Bret Saberhagen,Kansas City Royals,False,True,False,
+CLA-BWI,Chrome Legend Autographs,Billy Williams,Chicago Cubs,False,True,False,
+CLA-CBE,Chrome Legend Autographs,Carlos Beltrán,Kansas City Royals,False,True,False,
+CLA-CK,Chrome Legend Autographs,Clayton Kershaw,Los Angeles Dodgers,False,True,False,
+CLA-DJ,Chrome Legend Autographs,Derek Jeter,New York Yankees,False,True,False,
+CLA-EMU,Chrome Legend Autographs,Eddie Murray,Baltimore Orioles,False,True,False,
+CLA-FH,Chrome Legend Autographs,Félix Hernández,Seattle Mariners,False,True,False,
+CLA-FJ,Chrome Legend Autographs,Fergie Jenkins,Chicago Cubs,False,True,False,
+CLA-FL,Chrome Legend Autographs,Fred Lynn,Boston Red Sox,False,True,False,
+CLA-GB,Chrome Legend Autographs,George Brett,Kansas City Royals,False,True,False,
+CLA-HM,Chrome Legend Autographs,Hideki Matsui,New York Yankees,False,True,False,
+CLA-I,Chrome Legend Autographs,Ichiro,Seattle Mariners,False,True,False,
+CLA-JB,Chrome Legend Autographs,Jeff Bagwell,Houston Astros,False,True,False,
+CLA-JP,Chrome Legend Autographs,Jorge Posada,New York Yankees,False,True,False,
+CLA-JS,Chrome Legend Autographs,John Smoltz,St. Louis Cardinals,False,True,False,
+CLA-JSA,Chrome Legend Autographs,Johan Santana,Minnesota Twins,False,True,False,
+CLA-JT,Chrome Legend Autographs,Jim Thome,Philadelphia Phillies,False,True,False,
+CLA-JVO,Chrome Legend Autographs,Joey Votto,Cincinnati Reds,False,True,False,
+CLA-KG,Chrome Legend Autographs,Kirk Gibson,Detroit Tigers,False,True,False,
+CLA-KH,Chrome Legend Autographs,Keith Hernandez,St. Louis Cardinals,False,True,False,
+CLA-LP,Chrome Legend Autographs,Lou Piniella,New York Yankees,False,True,False,
+CLA-MS,Chrome Legend Autographs,Mike Schmidt,Philadelphia Phillies,False,True,False,
+CLA-NR,Chrome Legend Autographs,Nolan Ryan,Texas Rangers,False,True,False,
+CLA-PF,Chrome Legend Autographs,Prince Fielder,Milwaukee Brewers,False,True,False,
+CLA-PM,Chrome Legend Autographs,Paul Molitor,Toronto Blue Jays,False,True,False,
+CLA-RC,Chrome Legend Autographs,Rod Carew,Los Angeles Angels,False,True,False,
+CLA-SR,Chrome Legend Autographs,Scott Rolen,Philadelphia Phillies,False,True,False,
+CLA-SS,Chrome Legend Autographs,Sammy Sosa,Texas Rangers,False,True,False,
+CLA-TP,Chrome Legend Autographs,Tony Perez,Cincinnati Reds,False,True,False,
+CLA-VG,Chrome Legend Autographs,Vladimir Guerrero,Montreal Expos,False,True,False,
+CLA-WC,Chrome Legend Autographs,Will Clark,St. Louis Cardinals,False,True,False,
+CHRU-AB,Chromeography,Alec Burleson,St. Louis Cardinals,False,True,False,
+CHRU-AD,Chromeography,Andre Dawson,Montreal Expos,False,True,False,
+CHRU-AJ,Chromeography,Andruw Jones,Atlanta Braves,False,True,False,
+CHRU-BL,Chromeography,Brooks Lee,Minnesota Twins,False,True,False,
+CHRU-BR,Chromeography,Bryan Reynolds,Pittsburgh Pirates,False,True,False,
+CHRU-CA,Chromeography,CJ Abrams,Washington Nationals,False,True,False,
+CHRU-CB,Chromeography,Craig Biggio,Houston Astros,False,True,False,
+CHRU-CD,Chromeography,Chase Dollander,Colorado Rockies,False,True,False,
+CHRU-CHS,Chromeography,Chris Sale,Atlanta Braves,False,True,False,
+CHRU-CM,Chromeography,Coby Mayo,Baltimore Orioles,False,True,False,
+CHRU-CR,Chromeography,Carlos Rodón,New York Yankees,False,True,False,
+CHRU-CS,Chromeography,Chandler Simpson,Tampa Bay Rays,False,True,False,
+CHRU-DG,Chromeography,Dwight Gooden,New York Mets,False,True,False,
+CHRU-DMA,Chromeography,Don Mattingly,New York Yankees,False,True,False,
+CHRU-DR,Chromeography,Dalton Rushing,Los Angeles Dodgers,False,True,False,
+CHRU-DS,Chromeography,Darryl Strawberry,New York Mets,False,True,False,
+CHRU-EC,Chromeography,Evan Carter,Texas Rangers,False,True,False,
+CHRU-EM,Chromeography,Edgar Martinez,Seattle Mariners,False,True,False,
+CHRU-FM,Chromeography,Fred McGriff,Atlanta Braves,False,True,False,
+CHRU-FT,Chromeography,Frank Thomas,Chicago White Sox,False,True,False,
+CHRU-GH,Chromeography,Grant Holmes,Atlanta Braves,False,True,False,
+CHRU-IS,Chromeography,Ichiro,Seattle Mariners,False,True,False,
+CHRU-JA,Chromeography,Jonathan Aranda,Tampa Bay Rays,False,True,False,
+CHRU-JC,Chromeography,Joe Carter,Toronto Blue Jays,False,True,False,
+CHRU-JG,Chromeography,Juan Gonzalez,Texas Rangers,False,True,False,
+CHRU-JH,Chromeography,Jackson Holliday,Baltimore Orioles,False,True,False,
+CHRU-JJ,Chromeography,Jackson Jobe,Detroit Tigers,False,True,False,
+CHRU-JL,Chromeography,Jung Hoo Lee,San Francisco Giants,False,True,False,
+CHRU-JO,Chromeography,Jose Altuve,Houston Astros,False,True,False,
+CHRU-JP,Chromeography,Jim Palmer,Baltimore Orioles,False,True,False,
+CHRU-JR,Chromeography,José Reyes,New York Mets,False,True,False,
+CHRU-JV,Chromeography,Jason Varitek,Boston Red Sox,False,True,False,
+CHRU-KS,Chromeography,Kodai Senga,New York Mets,False,True,False,
+CHRU-LW,Chromeography,Logan Webb,San Francisco Giants,False,True,False,
+CHRU-LWA,Chromeography,Larry Walker,St. Louis Cardinals,False,True,False,
+CHRU-MM,Chromeography,Michael McGreevy,St. Louis Cardinals,False,True,False,
+CHRU-MR,Chromeography,Mariano Rivera,New York Yankees,False,True,False,
+CHRU-MT,Chromeography,Mark Teixeira,New York Yankees,False,True,False,
+CHRU-MW,Chromeography,Masyn Winn,St. Louis Cardinals,False,True,False,
+CHRU-NH,Chromeography,Nico Hoerner,Chicago Cubs,False,True,False,
+CHRU-PM,Chromeography,Parker Messick,Cleveland Guardians,False,True,False,
+CHRU-PO,Chromeography,Paul O'Neill,New York Yankees,False,True,False,
+CHRU-RA,Chromeography,Randy Arozarena,Seattle Mariners,False,True,False,
+CHRU-RL,Chromeography,Rhett Lowder,Cincinnati Reds,False,True,False,
+CHRU-RLW,Chromeography,Royce Lewis,Minnesota Twins,False,True,False,
+CHRU-RS,Chromeography,Roki Sasaki,Los Angeles Dodgers,False,True,False,
+CUP-AR,CupFractor Autographs,Agustín Ramírez,Miami Marlins,False,True,False,Base print run /50
+CUP-CH,CupFractor Autographs,Cade Horton,Chicago Cubs,False,True,False,Base print run /50
+CUP-DB,CupFractor Autographs,Drake Baldwin,Atlanta Braves,False,True,False,Base print run /50
+CUP-IC,CupFractor Autographs,Isaac Collins,Kansas City Royals,False,True,False,Base print run /50
+CUP-JM,CupFractor Autographs,Jakob Marsee,Miami Marlins,False,True,False,Base print run /50
+CUP-JW,CupFractor Autographs,Jacob Wilson,Athletics,False,True,False,Base print run /50
+CUP-LK,CupFractor Autographs,Luke Keaschall,Minnesota Twins,False,True,False,Base print run /50
+CUP-MS,CupFractor Autographs,Matt Shaw,Chicago Cubs,False,True,False,Base print run /50
+CUP-NC,CupFractor Autographs,Noah Cameron,Kansas City Royals,False,True,False,Base print run /50
+CUP-NK,CupFractor Autographs,Nick Kurtz,Athletics,False,True,False,Base print run /50
+CUP-RA,CupFractor Autographs,Roman Anthony,Boston Red Sox,False,True,False,Base print run /50
+RRAU-AP,Radiating Rookies Autographs,Andrew Painter,Philadelphia Phillies,False,True,False,Hobby exclusive
+RRAU-BC,Radiating Rookies Autographs,Bubba Chandler,Pittsburgh Pirates,False,True,False,Hobby exclusive
+RRAU-CE,Radiating Rookies Autographs,Connelly Early,Boston Red Sox,False,True,False,Hobby exclusive
+RRAU-CW,Radiating Rookies Autographs,Carson Williams,Tampa Bay Rays,False,True,False,Hobby exclusive
+RRAU-JM,Radiating Rookies Autographs,Joe Mack,Miami Marlins,False,True,False,Hobby exclusive
+RRAU-JW,Radiating Rookies Autographs,JJ Wetherholt,St. Louis Cardinals,False,True,False,Hobby exclusive
+RRAU-KG,Radiating Rookies Autographs,Konnor Griffin,Pittsburgh Pirates,False,True,False,Hobby exclusive
+RRAU-KM,Radiating Rookies Autographs,Kevin McGonigle,Detroit Tigers,False,True,False,Hobby exclusive
+RRAU-MM,Radiating Rookies Autographs,Munetaka Murakami,Chicago White Sox,False,True,False,Hobby exclusive
+RRAU-OC,Radiating Rookies Autographs,Owen Caissie,Miami Marlins,False,True,False,Hobby exclusive
+RRAU-PM,Radiating Rookies Autographs,Parker Messick,Cleveland Guardians,False,True,False,Hobby exclusive
+RRAU-SS,Radiating Rookies Autographs,Sung-Mun Song,San Diego Padres,False,True,False,Hobby exclusive
+RRAU-TB,Radiating Rookies Autographs,Travis Bazzana,Cleveland Guardians,False,True,False,Hobby exclusive
+RA-BBE,Rookie Autographs,Brendan Beck,New York Yankees,False,True,False,
+RA-BM,Rookie Autographs,Brice Matthews,Houston Astros,False,True,False,
+RA-CBE,Rookie Autographs,Carson Benge,New York Mets,False,True,False,
+RA-CP,Rookie Autographs,Connor Prielipp,Minnesota Twins,False,True,False,
+RA-CRW,Rookie Autographs,Justin Crawford,Philadelphia Phillies,False,True,False,
+RA-DF,Rookie Autographs,Dax Fulton,Miami Marlins,False,True,False,
+RA-DGI,Rookie Autographs,Drew Gilbert,San Francisco Giants,False,True,False,
+RA-GE,Rookie Autographs,George Valera,Cleveland Guardians,False,True,False,
+RA-GK,Rookie Autographs,George Klassen,Los Angeles Angels,False,True,False,
+RA-HL,Rookie Autographs,Hao-Yu Lee,Detroit Tigers,False,True,False,
+RA-JQ,Rookie Autographs,Jeferson Quero,Milwaukee Brewers,False,True,False,
+RA-JR,Rookie Autographs,Jesus Rodriguez,San Francisco Giants,False,True,False,
+RA-KR,Rookie Autographs,Kendry Rojas,Minnesota Twins,False,True,False,
+RA-MCK,Rookie Autographs,Joe Mack,Miami Marlins,False,True,False,
+RA-TB,Rookie Autographs,Travis Bazzana,Cleveland Guardians,False,True,False,
+RA-TG,Rookie Autographs,Trey Gibson,Baltimore Orioles,False,True,False,
+RA-YP,Rookie Autographs,Yohendrick Piñango,Toronto Blue Jays,False,True,False,
+RDPA-AA,MLB Rookie Debut Patch Autographs,Andrew Alvarez,Washington Nationals,False,True,True,1/1
+RDPA-AC,MLB Rookie Debut Patch Autographs,Alex Carrillo,New York Mets,False,True,True,1/1
+RDPA-AF,MLB Rookie Debut Patch Autographs,Alex Freeland,Los Angeles Dodgers,False,True,True,1/1
+RDPA-AG,MLB Rookie Debut Patch Autographs,Andre Granillo,St. Louis Cardinals,False,True,True,1/1
+RDPA-AH,MLB Rookie Debut Patch Autographs,Andrew Hoffmann,Kansas City Royals,False,True,True,1/1
+RDPA-AL,MLB Rookie Debut Patch Autographs,Andry Lara,Washington Nationals,False,True,True,1/1
+RDPA-AM,MLB Rookie Debut Patch Autographs,Andrew Morris,Minnesota Twins,False,True,True,1/1
+RDPA-AN,MLB Rookie Debut Patch Autographs,Anthony Nunez,Baltimore Orioles,False,True,True,1/1
+RDPA-AP,MLB Rookie Debut Patch Autographs,Austin Pope,Arizona Diamondbacks,False,True,True,1/1
+RDPA-APA,MLB Rookie Debut Patch Autographs,Andrew Painter,Philadelphia Phillies,False,True,True,1/1
+RDPA-AR,MLB Rookie Debut Patch Autographs,Alan Rangel,Philadelphia Phillies,False,True,True,1/1
+RDPA-AS,MLB Rookie Debut Patch Autographs,Anthony Seigler,Milwaukee Brewers,False,True,True,1/1
+RDPA-BA,MLB Rookie Debut Patch Autographs,Carter Baumler,Texas Rangers,False,True,True,1/1
+RDPA-BB,MLB Rookie Debut Patch Autographs,Brendan Beck,New York Yankees,False,True,True,1/1
+RDPA-BC,MLB Rookie Debut Patch Autographs,Bubba Chandler,Pittsburgh Pirates,False,True,True,1/1
+RDPA-BCA,MLB Rookie Debut Patch Autographs,Blas Castaño,Seattle Mariners,False,True,True,1/1
+RDPA-BE,MLB Rookie Debut Patch Autographs,Bryce Eldridge,San Francisco Giants,False,True,True,1/1
+RDPA-BF,MLB Rookie Debut Patch Autographs,Brian Fitzpatrick,Milwaukee Brewers,False,True,True,1/1
+RDPA-BG,MLB Rookie Debut Patch Autographs,Brandyn Garcia,Seattle Mariners,False,True,True,1/1
+RDPA-BH,MLB Rookie Debut Patch Autographs,Brady House,Washington Nationals,False,True,True,1/1
+RDPA-BM,MLB Rookie Debut Patch Autographs,Brice Matthews,Houston Astros,False,True,True,1/1
+RDPA-BR,MLB Rookie Debut Patch Autographs,Bradgley Rodriguez,San Diego Padres,False,True,True,1/1
+RDPA-BRV,MLB Rookie Debut Patch Autographs,Brandon Valenzuela,Toronto Blue Jays,False,True,True,1/1
+RDPA-BS,MLB Rookie Debut Patch Autographs,Brandon Sproat,New York Mets,False,True,True,1/1
+RDPA-BSE,MLB Rookie Debut Patch Autographs,Bob Seymour,Tampa Bay Rays,False,True,True,1/1
+RDPA-BV,MLB Rookie Debut Patch Autographs,Brian Van Belle,Tampa Bay Rays,False,True,True,1/1
+RDPA-CA,MLB Rookie Debut Patch Autographs,Carson Benge,New York Mets,False,True,True,1/1
+RDPA-CB,MLB Rookie Debut Patch Autographs,Chase Burns,Cincinnati Reds,False,True,True,1/1
+RDPA-CC,MLB Rookie Debut Patch Autographs,Carlos Cortes,Athletics,False,True,True,1/1
+RDPA-CD,MLB Rookie Debut Patch Autographs,Cam Devanney,Pittsburgh Pirates,False,True,True,1/1
+RDPA-CDL,MLB Rookie Debut Patch Autographs,Chase DeLauter,Cleveland Guardians,False,True,True,1/1
+RDPA-CE,MLB Rookie Debut Patch Autographs,Connelly Early,Boston Red Sox,False,True,True,1/1
+RDPA-CF,MLB Rookie Debut Patch Autographs,Cody Freeman,Texas Rangers,False,True,True,1/1
+RDPA-CJ,MLB Rookie Debut Patch Autographs,Carter Jensen,Kansas City Royals,False,True,True,1/1
+RDPA-CK,MLB Rookie Debut Patch Autographs,CJ Kayfus,Cleveland Guardians,False,True,True,1/1
+RDPA-CL,MLB Rookie Debut Patch Autographs,Cody Laweryson,Minnesota Twins,False,True,True,1/1
+RDPA-CM,MLB Rookie Debut Patch Autographs,Colson Montgomery,Chicago White Sox,False,True,True,1/1
+RDPA-CMD,MLB Rookie Debut Patch Autographs,Christian Montes De Oca,Arizona Diamondbacks,False,True,True,1/1
+RDPA-CMO,MLB Rookie Debut Patch Autographs,Christian Moore,Los Angeles Angels,False,True,True,1/1
+RDPA-CO,MLB Rookie Debut Patch Autographs,Coleman Crow,Milwaukee Brewers,False,True,True,1/1
+RDPA-CP,MLB Rookie Debut Patch Autographs,César Prieto,St. Louis Cardinals,False,True,True,1/1
+RDPA-CR,MLB Rookie Debut Patch Autographs,Carson Ragsdale,Baltimore Orioles,False,True,True,1/1
+RDPA-CRO,MLB Rookie Debut Patch Autographs,Christian Roa,Miami Marlins,False,True,True,1/1
+RDPA-CS,MLB Rookie Debut Patch Autographs,C.J. Stubbs,Washington Nationals,False,True,True,1/1
+RDPA-CSA,MLB Rookie Debut Patch Autographs,Cam Sanders,Pittsburgh Pirates,False,True,True,1/1
+RDPA-CSC,MLB Rookie Debut Patch Autographs,Cam Schlittler,New York Yankees,False,True,True,1/1
+RDPA-CSE,MLB Rookie Debut Patch Autographs,Carson Seymour,San Francisco Giants,False,True,True,1/1
+RDPA-CST,MLB Rookie Debut Patch Autographs,Chad Stevens,Los Angeles Angels,False,True,True,1/1
+RDPA-CT,MLB Rookie Debut Patch Autographs,Colby Thomas,Athletics,False,True,True,1/1
+RDPA-CW,MLB Rookie Debut Patch Autographs,Cole Wilcox,Tampa Bay Rays,False,True,True,1/1
+RDPA-CWH,MLB Rookie Debut Patch Autographs,Carson Whisenhunt,San Francisco Giants,False,True,True,1/1
+RDPA-CY,MLB Rookie Debut Patch Autographs,Cole Young,Seattle Mariners,False,True,True,1/1
+RDPA-DAX,MLB Rookie Debut Patch Autographs,Dax Fulton,Miami Marlins,False,True,True,1/1
+RDPA-DB,MLB Rookie Debut Patch Autographs,Dylan Beavers,Baltimore Orioles,False,True,True,1/1
+RDPA-DD,MLB Rookie Debut Patch Autographs,Dugan Darnell,Colorado Rockies,False,True,True,1/1
+RDPA-DE,MLB Rookie Debut Patch Autographs,Deyvison De Los Santos,Miami Marlins,False,True,True,1/1
+RDPA-DF,MLB Rookie Debut Patch Autographs,Didier Fuentes,Atlanta Braves,False,True,True,1/1
+RDPA-DG,MLB Rookie Debut Patch Autographs,Denzer Guzman,Los Angeles Angels,False,True,True,1/1
+RDPA-DGI,MLB Rookie Debut Patch Autographs,Drew Gilbert,San Francisco Giants,False,True,True,1/1
+RDPA-DH,MLB Rookie Debut Patch Autographs,Dom Hamel,New York Mets,False,True,True,1/1
+RDPA-DS,MLB Rookie Debut Patch Autographs,Drew Sommers,Detroit Tigers,False,True,True,1/1
+RDPA-DSM,MLB Rookie Debut Patch Autographs,Dylan Smith,Detroit Tigers,False,True,True,1/1
+RDPA-DU,MLB Rookie Debut Patch Autographs,Duncan Davitt,Chicago White Sox,False,True,True,1/1
+RDPA-EC,MLB Rookie Debut Patch Autographs,Eric Cerantola,Kansas City Royals,False,True,True,1/1
+RDPA-EL,MLB Rookie Debut Patch Autographs,Elmer Rodríguez,New York Yankees,False,True,True,1/1
+RDPA-EN,MLB Rookie Debut Patch Autographs,Eduarniel Núñez,San Diego Padres,False,True,True,1/1
+RDPA-ER,MLB Rookie Debut Patch Autographs,Eduardo Rivera,Boston Red Sox,False,True,True,1/1
+RDPA-FO,MLB Rookie Debut Patch Autographs,Cameron Foster,Baltimore Orioles,False,True,True,1/1
+RDPA-FR,MLB Rookie Debut Patch Autographs,Felix Reyes,Philadelphia Phillies,False,True,True,1/1
+RDPA-GAM,MLB Rookie Debut Patch Autographs,Alec Gamboa,Boston Red Sox,False,True,True,1/1
+RDPA-GC,MLB Rookie Debut Patch Autographs,Gavin Collyer,Texas Rangers,False,True,True,1/1
+RDPA-GK,MLB Rookie Debut Patch Autographs,George Klassen,Los Angeles Angels,False,True,True,1/1
+RDPA-GT,MLB Rookie Debut Patch Autographs,Grant Taylor,Chicago White Sox,False,True,True,1/1
+RDPA-GV,MLB Rookie Debut Patch Autographs,George Valera,Cleveland Guardians,False,True,True,1/1
+RDPA-HB,MLB Rookie Debut Patch Autographs,Hunter Barco,Pittsburgh Pirates,False,True,True,1/1
+RDPA-HF,MLB Rookie Debut Patch Autographs,Harry Ford,Seattle Mariners,False,True,True,1/1
+RDPA-HH,MLB Rookie Debut Patch Autographs,Hayden Harris,Atlanta Braves,False,True,True,1/1
+RDPA-HHE,MLB Rookie Debut Patch Autographs,Heriberto Hernández,Miami Marlins,False,True,True,1/1
+RDPA-HL,MLB Rookie Debut Patch Autographs,Hao-Yu Lee,Detroit Tigers,False,True,True,1/1
+RDPA-HO,MLB Rookie Debut Patch Autographs,Alex Hoppe,Seattle Mariners,False,True,True,1/1
+RDPA-IS,MLB Rookie Debut Patch Autographs,Ian Seymour,Tampa Bay Rays,False,True,True,1/1
+RDPA-JA,MLB Rookie Debut Patch Autographs,Jack Anderson,Boston Red Sox,False,True,True,1/1
+RDPA-JB,MLB Rookie Debut Patch Autographs,Juan Burgos,Seattle Mariners,False,True,True,1/1
+RDPA-JBE,MLB Rookie Debut Patch Autographs,Jake Bennett,Boston Red Sox,False,True,True,1/1
+RDPA-JBR,MLB Rookie Debut Patch Autographs,Juan Brito,Cleveland Guardians,False,True,True,1/1
+RDPA-JC,MLB Rookie Debut Patch Autographs,Jose Corniell,Texas Rangers,False,True,True,1/1
+RDPA-JCA,MLB Rookie Debut Patch Autographs,Jac Caglianone,Kansas City Royals,False,True,True,1/1
+RDPA-JCR,MLB Rookie Debut Patch Autographs,Jimmy Crooks,St. Louis Cardinals,False,True,True,1/1
+RDPA-JD,MLB Rookie Debut Patch Autographs,Justin Dean,Los Angeles Dodgers,False,True,True,1/1
+RDPA-JE,MLB Rookie Debut Patch Autographs,Josh Ekness,Miami Marlins,False,True,True,1/1
+RDPA-JEP,MLB Rookie Debut Patch Autographs,Jedixson Paez,Chicago White Sox,False,True,True,1/1
+RDPA-JES,MLB Rookie Debut Patch Autographs,Jesus Rodriguez,San Francisco Giants,False,True,True,1/1
+RDPA-JF,MLB Rookie Debut Patch Autographs,Jose Franco,Cincinnati Reds,False,True,True,1/1
+RDPA-JG,MLB Rookie Debut Patch Autographs,Jhostynxon Garcia,Boston Red Sox,False,True,True,1/1
+RDPA-JIM,MLB Rookie Debut Patch Autographs,Jim Jarvis,Atlanta Braves,False,True,True,1/1
+RDPA-JJ,MLB Rookie Debut Patch Autographs,Jeremiah Jackson,Baltimore Orioles,False,True,True,1/1
+RDPA-JK,MLB Rookie Debut Patch Autographs,John Klein,Minnesota Twins,False,True,True,1/1
+RDPA-JL,MLB Rookie Debut Patch Autographs,Jack Little,Detroit Tigers,False,True,True,1/1
+RDPA-JM,MLB Rookie Debut Patch Autographs,Jayden Murray,Houston Astros,False,True,True,1/1
+RDPA-JMA,MLB Rookie Debut Patch Autographs,Jakob Marsee,Miami Marlins,False,True,True,1/1
+RDPA-JME,MLB Rookie Debut Patch Autographs,Jacob Melton,Houston Astros,False,True,True,1/1
+RDPA-JMI,MLB Rookie Debut Patch Autographs,Jacob Misiorowski,Milwaukee Brewers,False,True,True,1/1
+RDPA-JO,MLB Rookie Debut Patch Autographs,Jose Fernandez,Arizona Diamondbacks,False,True,True,1/1
+RDPA-JOE,MLB Rookie Debut Patch Autographs,Joe Mack,Miami Marlins,False,True,True,1/1
+RDPA-JP,MLB Rookie Debut Patch Autographs,Joel Peguero,San Francisco Giants,False,True,True,1/1
+RDPA-JPA,MLB Rookie Debut Patch Autographs,Jake Palisch,Chicago White Sox,False,True,True,1/1
+RDPA-JPE,MLB Rookie Debut Patch Autographs,Jack Perkins,Athletics,False,True,True,1/1
+RDPA-JPI,MLB Rookie Debut Patch Autographs,Jonathan Pintaro,New York Mets,False,True,True,1/1
+RDPA-JQ,MLB Rookie Debut Patch Autographs,Jeferson Quero,Milwaukee Brewers,False,True,True,1/1
+RDPA-JR,MLB Rookie Debut Patch Autographs,John Rooney,Houston Astros,False,True,True,1/1
+RDPA-JRO,MLB Rookie Debut Patch Autographs,Joe Rock,Tampa Bay Rays,False,True,True,1/1
+RDPA-JRR,MLB Rookie Debut Patch Autographs,JR Ritchie,Atlanta Braves,False,True,True,1/1
+RDPA-JS,MLB Rookie Debut Patch Autographs,Jayvien Sandridge,New York Yankees,False,True,True,1/1
+RDPA-JSI,MLB Rookie Debut Patch Autographs,Josh Simpson,Miami Marlins,False,True,True,1/1
+RDPA-JT,MLB Rookie Debut Patch Autographs,Jonah Tong,New York Mets,False,True,True,1/1
+RDPA-JU,MLB Rookie Debut Patch Autographs,Justin Crawford,Philadelphia Phillies,False,True,True,1/1
+RDPA-JW,MLB Rookie Debut Patch Autographs,Jack Winkler,Miami Marlins,False,True,True,1/1
+RDPA-KB,MLB Rookie Debut Patch Autographs,Kyle Backhus,Arizona Diamondbacks,False,True,True,1/1
+RDPA-KC,MLB Rookie Debut Patch Autographs,Kenedy Corona,Houston Astros,False,True,True,1/1
+RDPA-KG,MLB Rookie Debut Patch Autographs,Konnor Griffin,Pittsburgh Pirates,False,True,True,1/1
+RDPA-KK,MLB Rookie Debut Patch Autographs,Kyle Karros,Colorado Rockies,False,True,True,1/1
+RDPA-KM,MLB Rookie Debut Patch Autographs,Kevin McGonigle,Detroit Tigers,False,True,True,1/1
+RDPA-KR,MLB Rookie Debut Patch Autographs,Kendry Rojas,Minnesota Twins,False,True,True,1/1
+RDPA-KT,MLB Rookie Debut Patch Autographs,Kyle Teel,Chicago White Sox,False,True,True,1/1
+RDPA-LA,MLB Rookie Debut Patch Autographs,Luinder Avila,Kansas City Royals,False,True,True,1/1
+RDPA-LC,MLB Rookie Debut Patch Autographs,Luis Curvelo,Texas Rangers,False,True,True,1/1
+RDPA-LE,MLB Rookie Debut Patch Autographs,Lazaro Estrada,Toronto Blue Jays,False,True,True,1/1
+RDPA-LM,MLB Rookie Debut Patch Autographs,Luis Morales,Athletics,False,True,True,1/1
+RDPA-MA,MLB Rookie Debut Patch Autographs,Maximo Acosta,Miami Marlins,False,True,True,1/1
+RDPA-MB,MLB Rookie Debut Patch Autographs,Mason Barnett,Athletics,False,True,True,1/1
+RDPA-MBR,MLB Rookie Debut Patch Autographs,McCade Brown,Colorado Rockies,False,True,True,1/1
+RDPA-MF,MLB Rookie Debut Patch Autographs,Mitch Farris,Los Angeles Angels,False,True,True,1/1
+RDPA-MM,MLB Rookie Debut Patch Autographs,Munetaka Murakami,Chicago White Sox,False,True,True,1/1
+RDPA-MP,MLB Rookie Debut Patch Autographs,Matt Pushard,St. Louis Cardinals,False,True,True,1/1
+RDPA-NC,MLB Rookie Debut Patch Autographs,Nathan Church,St. Louis Cardinals,False,True,True,1/1
+RDPA-ND,MLB Rookie Debut Patch Autographs,Nick Davila,Seattle Mariners,False,True,True,1/1
+RDPA-NH,MLB Rookie Debut Patch Autographs,Nolan Hoffman,Philadelphia Phillies,False,True,True,1/1
+RDPA-NM,MLB Rookie Debut Patch Autographs,Nolan McLean,New York Mets,False,True,True,1/1
+RDPA-NR,MLB Rookie Debut Patch Autographs,Nick Raquet,St. Louis Cardinals,False,True,True,1/1
+RDPA-NS,MLB Rookie Debut Patch Autographs,Noah Schultz,Chicago White Sox,False,True,True,1/1
+RDPA-OC,MLB Rookie Debut Patch Autographs,Owen Caissie,Chicago Cubs,False,True,True,1/1
+RDPA-OK,MLB Rookie Debut Patch Autographs,Otto Kemp,Philadelphia Phillies,False,True,True,1/1
+RDPA-PA,MLB Rookie Debut Patch Autographs,Philip Abner,Arizona Diamondbacks,False,True,True,1/1
+RDPA-PE,MLB Rookie Debut Patch Autographs,Peyton Pallette,Cleveland Guardians,False,True,True,1/1
+RDPA-PG,MLB Rookie Debut Patch Autographs,Paul Gervase,Tampa Bay Rays,False,True,True,1/1
+RDPA-PGR,MLB Rookie Debut Patch Autographs,Peyton Gray,Texas Rangers,False,True,True,1/1
+RDPA-PH,MLB Rookie Debut Patch Autographs,Petey Halpin,Cleveland Guardians,False,True,True,1/1
+RDPA-PM,MLB Rookie Debut Patch Autographs,Parker Messick,Cleveland Guardians,False,True,True,1/1
+RDPA-PP,MLB Rookie Debut Patch Autographs,PJ Poulin,Washington Nationals,False,True,True,1/1
+RDPA-PR,MLB Rookie Debut Patch Autographs,Connor Prielipp,Minnesota Twins,False,True,True,1/1
+RDPA-RA,MLB Rookie Debut Patch Autographs,Roman Anthony,Boston Red Sox,False,True,True,1/1
+RDPA-RC,MLB Rookie Debut Patch Autographs,Riley Cornelio,Washington Nationals,False,True,True,1/1
+RDPA-RD,MLB Rookie Debut Patch Autographs,Rodolfo Durán,San Diego Padres,False,True,True,1/1
+RDPA-RF,MLB Rookie Debut Patch Autographs,Rafael Flores,Pittsburgh Pirates,False,True,True,1/1
+RDPA-RI,MLB Rookie Debut Patch Autographs,Riley Martin,Chicago Cubs,False,True,True,1/1
+RDPA-RM,MLB Rookie Debut Patch Autographs,Rolddy Muñoz,Atlanta Braves,False,True,True,1/1
+RDPA-RP,MLB Rookie Debut Patch Autographs,Robinson Piña,Toronto Blue Jays,False,True,True,1/1
+RDPA-RR,MLB Rookie Debut Patch Autographs,Ryan Ritter,Colorado Rockies,False,True,True,1/1
+RDPA-RW,MLB Rookie Debut Patch Autographs,Ryan Weiss,Houston Astros,False,True,True,1/1
+RDPA-RWA,MLB Rookie Debut Patch Autographs,Ryan Ward,Los Angeles Dodgers,False,True,True,1/1
+RDPA-SA,MLB Rookie Debut Patch Autographs,Sam Antonacci,Chicago White Sox,False,True,True,1/1
+RDPA-SB,MLB Rookie Debut Patch Autographs,Samuel Basallo,Baltimore Orioles,False,True,True,1/1
+RDPA-SD,MLB Rookie Debut Patch Autographs,Shane Drohan,Milwaukee Brewers,False,True,True,1/1
+RDPA-SM,MLB Rookie Debut Patch Autographs,Spencer Miles,Toronto Blue Jays,False,True,True,1/1
+RDPA-SO,MLB Rookie Debut Patch Autographs,Shinnosuke Ogasawara,Washington Nationals,False,True,True,1/1
+RDPA-SON,MLB Rookie Debut Patch Autographs,Sung-Mun Song,San Diego Padres,False,True,True,1/1
+RDPA-SS,MLB Rookie Debut Patch Autographs,Sal Stewart,Cincinnati Reds,False,True,True,1/1
+RDPA-SU,MLB Rookie Debut Patch Autographs,Daniel Susac,San Francisco Giants,False,True,True,1/1
+RDPA-TA,MLB Rookie Debut Patch Autographs,Travis Adams,Minnesota Twins,False,True,True,1/1
+RDPA-TB,MLB Rookie Debut Patch Autographs,Travis Bazzana,Cleveland Guardians,False,True,True,1/1
+RDPA-TE,MLB Rookie Debut Patch Autographs,Tristin English,Houston Astros,False,True,True,1/1
+RDPA-TG,MLB Rookie Debut Patch Autographs,Trey Gibson,Baltimore Orioles,False,True,True,1/1
+RDPA-TI,MLB Rookie Debut Patch Autographs,Tatsuya Imai,Houston Astros,False,True,True,1/1
+RDPA-TJ,MLB Rookie Debut Patch Autographs,Troy Johnston,Miami Marlins,False,True,True,1/1
+RDPA-TJR,MLB Rookie Debut Patch Autographs,TJ Rumfield,Colorado Rockies,False,True,True,1/1
+RDPA-TM,MLB Rookie Debut Patch Autographs,Troy Melton,Detroit Tigers,False,True,True,1/1
+RDPA-TMA,MLB Rookie Debut Patch Autographs,Trevor Martin,Tampa Bay Rays,False,True,True,1/1
+RDPA-TMU,MLB Rookie Debut Patch Autographs,Tanner Murray,Chicago White Sox,False,True,True,1/1
+RDPA-TP,MLB Rookie Debut Patch Autographs,Tristan Peters,Tampa Bay Rays,False,True,True,1/1
+RDPA-TR,MLB Rookie Debut Patch Autographs,Taylor Rashi,Arizona Diamondbacks,False,True,True,1/1
+RDPA-TS,MLB Rookie Debut Patch Autographs,Tyler Schweitzer,Chicago White Sox,False,True,True,1/1
+RDPA-TSA,MLB Rookie Debut Patch Autographs,Tyler Samaniego,Boston Red Sox,False,True,True,1/1
+RDPA-TU,MLB Rookie Debut Patch Autographs,Tyler Uberstine,Boston Red Sox,False,True,True,1/1
+RDPA-TY,MLB Rookie Debut Patch Autographs,Trey Yesavage,Toronto Blue Jays,False,True,True,1/1
+RDPA-WA,MLB Rookie Debut Patch Autographs,Ryan Watson,Boston Red Sox,False,True,True,1/1
+RDPA-WB,MLB Rookie Debut Patch Autographs,Will Banfield,Cincinnati Reds,False,True,True,1/1
+RDPA-WBE,MLB Rookie Debut Patch Autographs,Warming Bernabel,Colorado Rockies,False,True,True,1/1
+RDPA-WD,MLB Rookie Debut Patch Autographs,Wilber Dotel,Pittsburgh Pirates,False,True,True,1/1
+RDPA-WE,MLB Rookie Debut Patch Autographs,JJ Wetherholt,St. Louis Cardinals,False,True,True,1/1
+RDPA-WG,MLB Rookie Debut Patch Autographs,Wikelman González,Chicago White Sox,False,True,True,1/1
+RDPA-WK,MLB Rookie Debut Patch Autographs,William Kempner,Miami Marlins,False,True,True,1/1
+RDPA-WR,MLB Rookie Debut Patch Autographs,Will Robertson,Toronto Blue Jays,False,True,True,1/1
+RDPA-WU,MLB Rookie Debut Patch Autographs,Walbert Ureña,Los Angeles Angels,False,True,True,1/1
+RDPA-YF,MLB Rookie Debut Patch Autographs,Yanquiel Fernández,Colorado Rockies,False,True,True,1/1
+RDPA-YP,MLB Rookie Debut Patch Autographs,Yohendrick Piñango,Toronto Blue Jays,False,True,True,1/1
+RDPA-ZC,MLB Rookie Debut Patch Autographs,Zach Cole,Houston Astros,False,True,True,1/1
+RDPA-ZM,MLB Rookie Debut Patch Autographs,Zach Maxwell,Cincinnati Reds,False,True,True,1/1
+SS-AB,Signature Style,Adrian Beltré,Texas Rangers,False,True,False,
+SS-AD,Signature Style,Andre Dawson,Chicago Cubs,False,True,False,
+SS-AK,Signature Style,Alejandro Kirk,Toronto Blue Jays,False,True,False,
+SS-AP,Signature Style,Andy Pettitte,New York Yankees,False,True,False,
+SS-APA,Signature Style,Andy Pages,Los Angeles Dodgers,False,True,False,
+SS-BR,Signature Style,Brent Rooker,Athletics,False,True,False,
+SS-BW,Signature Style,Billy Wagner,Houston Astros,False,True,False,
+SS-BZ,Signature Style,Barry Zito,Athletics,False,True,False,
+SS-CC,Signature Style,Colton Cowser,Baltimore Orioles,False,True,False,
+SS-CF,Signature Style,Cecil Fielder,Detroit Tigers,False,True,False,
+SS-DB,Signature Style,Dusty Baker,Los Angeles Dodgers,False,True,False,
+SS-GC,Signature Style,Garrett Crochet,Boston Red Sox,False,True,False,
+SS-GG,Signature Style,Goose Gossage,New York Yankees,False,True,False,
+SS-GM,Signature Style,Greg Maddux,Atlanta Braves,False,True,False,
+SS-GS,Signature Style,Gary Sheffield,Los Angeles Dodgers,False,True,False,
+SS-IP,Signature Style,Isaac Paredes,Houston Astros,False,True,False,
+SS-JB,Signature Style,Jeff Bagwell,Houston Astros,False,True,False,
+SS-JBE,Signature Style,Johnny Bench,Cincinnati Reds,False,True,False,
+SS-JC,Signature Style,Jazz Chisholm Jr.,New York Yankees,False,True,False,
+SS-JD,Signature Style,Johnny Damon,Boston Red Sox,False,True,False,
+SS-JDU,Signature Style,Jarren Duran,Boston Red Sox,False,True,False,
+SS-JE,Signature Style,Jim Edmonds,St. Louis Cardinals,False,True,False,
+SS-JJ,Signature Style,Josh Jung,Texas Rangers,False,True,False,
+SS-JK,Signature Style,Jeff Kent,San Francisco Giants,False,True,False,
+SS-JOC,Signature Style,Jose Canseco,Athletics,False,True,False,
+SS-JR,Signature Style,Jimmy Rollins,Philadelphia Phillies,False,True,False,
+SS-JW,Signature Style,Jacob Wilson,Athletics,False,True,False,
+SS-KM,Signature Style,Kyle Manzardo,Cleveland Guardians,False,True,False,
+SS-MB,Signature Style,Mark Buehrle,Chicago White Sox,False,True,False,
+SS-MY,Signature Style,Masataka Yoshida,Boston Red Sox,False,True,False,
+SS-NE,Signature Style,Nathan Eovaldi,Texas Rangers,False,True,False,
+SS-NS,Signature Style,Nolan Schanuel,Los Angeles Angels,False,True,False,
+SS-PF,Signature Style,Prince Fielder,Texas Rangers,False,True,False,
+SS-PK,Signature Style,Paul Konerko,Chicago White Sox,False,True,False,
+SS-RGU,Signature Style,Ron Guidry,New York Yankees,False,True,False,
+SS-RH,Signature Style,Ryan Howard,Philadelphia Phillies,False,True,False,
+SS-SB,Signature Style,Shane Bieber,Toronto Blue Jays,False,True,False,
+SS-SI,Signature Style,Shota Imanaga,Chicago Cubs,False,True,False,
+SS-TE,Signature Style,Tommy Edman,Los Angeles Dodgers,False,True,False,
+SS-TG,Signature Style,Tom Glavine,Atlanta Braves,False,True,False,
+SS-TL,Signature Style,Tony La Russa,St. Louis Cardinals,False,True,False,
+SS-VP,Signature Style,Vinnie Pasquantino,Kansas City Royals,False,True,False,
+SS-WL,Signature Style,Wyatt Langford,Texas Rangers,False,True,False,
+CRDA-AF,Rookie Debut Autographs,Alex Freeland,Los Angeles Dodgers,False,True,False,
+CRDA-BC,Rookie Debut Autographs,Bubba Chandler,Pittsburgh Pirates,False,True,False,
+CRDA-BH,Rookie Debut Autographs,Brady House,Washington Nationals,False,True,False,
+CRDA-CB,Rookie Debut Autographs,Chase Burns,Cincinnati Reds,False,True,False,
+CRDA-CD,Rookie Debut Autographs,Chase DeLauter,Cleveland Guardians,False,True,False,
+CRDA-CF,Rookie Debut Autographs,Cody Freeman,Texas Rangers,False,True,False,
+CRDA-CJ,Rookie Debut Autographs,Carter Jensen,Kansas City Royals,False,True,False,
+CRDA-CK,Rookie Debut Autographs,CJ Kayfus,Cleveland Guardians,False,True,False,
+CRDA-CM,Rookie Debut Autographs,Colson Montgomery,Chicago White Sox,False,True,False,
+CRDA-CMO,Rookie Debut Autographs,Christian Moore,Los Angeles Angels,False,True,False,
+CRDA-CSE,Rookie Debut Autographs,Carson Seymour,San Francisco Giants,False,True,False,
+CRDA-CT,Rookie Debut Autographs,Colby Thomas,Athletics,False,True,False,
+CRDA-CW,Rookie Debut Autographs,Carson Williams,Tampa Bay Rays,False,True,False,
+CRDA-CWH,Rookie Debut Autographs,Carson Whisenhunt,San Francisco Giants,False,True,False,
+CRDA-CY,Rookie Debut Autographs,Cole Young,Seattle Mariners,False,True,False,
+CRDA-DB,Rookie Debut Autographs,Dylan Beavers,Baltimore Orioles,False,True,False,
+CRDA-GT,Rookie Debut Autographs,Grant Taylor,Chicago White Sox,False,True,False,
+CRDA-HF,Rookie Debut Autographs,Harry Ford,Washington Nationals,False,True,False,
+CRDA-JC,Rookie Debut Autographs,Jac Caglianone,Kansas City Royals,False,True,False,
+CRDA-JCR,Rookie Debut Autographs,Jimmy Crooks,St. Louis Cardinals,False,True,False,
+CRDA-JG,Rookie Debut Autographs,Jhostynxon Garcia,Pittsburgh Pirates,False,True,False,
+CRDA-JM,Rookie Debut Autographs,Jacob Melton,Houston Astros,False,True,False,
+CRDA-JMA,Rookie Debut Autographs,Jakob Marsee,Miami Marlins,False,True,False,
+CRDA-JT,Rookie Debut Autographs,Jonah Tong,New York Mets,False,True,False,
+CRDA-KK,Rookie Debut Autographs,Kyle Karros,Colorado Rockies,False,True,False,
+CRDA-KT,Rookie Debut Autographs,Kyle Teel,Chicago White Sox,False,True,False,
+CRDA-LM,Rookie Debut Autographs,Luis Morales,Athletics,False,True,False,
+CRDA-MA,Rookie Debut Autographs,Maximo Acosta,Miami Marlins,False,True,False,
+CRDA-MB,Rookie Debut Autographs,Mason Barnett,Athletics,False,True,False,
+CRDA-NC,Rookie Debut Autographs,Nathan Church,St. Louis Cardinals,False,True,False,
+CRDA-OK,Rookie Debut Autographs,Otto Kemp,Philadelphia Phillies,False,True,False,
+CRDA-PM,Rookie Debut Autographs,Parker Messick,Cleveland Guardians,False,True,False,
+CRDA-PT,Rookie Debut Autographs,Payton Tolle,Boston Red Sox,False,True,False,
+CRDA-RR,Rookie Debut Autographs,Ryan Ritter,Colorado Rockies,False,True,False,
+CRDA-SS,Rookie Debut Autographs,Sal Stewart,Cincinnati Reds,False,True,False,
+CRDA-TM,Rookie Debut Autographs,Troy Melton,Detroit Tigers,False,True,False,
+CRDA-WB,Rookie Debut Autographs,Will Banfield,Cincinnati Reds,False,True,False,
+CRDA-WBE,Rookie Debut Autographs,Warming Bernabel,Washington Nationals,False,True,False,
+CRDA-ZM,Rookie Debut Autographs,Zach Maxwell,Cincinnati Reds,False,True,False,
+RA-AA,Rookie Lava Lamp Autographs,Andrew Alvarez,Washington Nationals,False,True,False,
+RA-AF,Rookie Lava Lamp Autographs,Alex Freeland,Los Angeles Dodgers,False,True,False,
+RA-AM,Rookie Lava Lamp Autographs,Andrew Morris,Minnesota Twins,False,True,False,
+RA-AP,Rookie Lava Lamp Autographs,Andrew Painter,Philadelphia Phillies,False,True,False,
+RA-AS,Rookie Lava Lamp Autographs,Anthony Seigler,Milwaukee Brewers,False,True,False,
+RA-BBE,Rookie Lava Lamp Autographs,Brendan Beck,New York Yankees,False,True,False,
+RA-BC,Rookie Lava Lamp Autographs,Bubba Chandler,Pittsburgh Pirates,False,True,False,
+RA-BE,Rookie Lava Lamp Autographs,Bryce Eldridge,San Francisco Giants,False,True,False,
+RA-BHO,Rookie Lava Lamp Autographs,Brady House,Washington Nationals,False,True,False,
+RA-BR,Rookie Lava Lamp Autographs,Bradgley Rodriguez,San Diego Padres,False,True,False,
+RA-BSE,Rookie Lava Lamp Autographs,Bob Seymour,Tampa Bay Rays,False,True,False,
+RA-CB,Rookie Lava Lamp Autographs,Chase Burns,Cincinnati Reds,False,True,False,
+RA-CBE,Rookie Lava Lamp Autographs,Carson Benge,New York Mets,False,True,False,
+RA-CCO,Rookie Lava Lamp Autographs,Carlos Cortes,Athletics,False,True,False,
+RA-CD,Rookie Lava Lamp Autographs,Chase DeLauter,Cleveland Guardians,False,True,False,
+RA-CDE,Rookie Lava Lamp Autographs,Cam Devanney,Pittsburgh Pirates,False,True,False,
+RA-CEA,Rookie Lava Lamp Autographs,Connelly Early,Boston Red Sox,False,True,False,
+RA-CF,Rookie Lava Lamp Autographs,Cody Freeman,Texas Rangers,False,True,False,
+RA-CJ,Rookie Lava Lamp Autographs,Carter Jensen,Kansas City Royals,False,True,False,
+RA-CK,Rookie Lava Lamp Autographs,CJ Kayfus,Cleveland Guardians,False,True,False,
+RA-CM,Rookie Lava Lamp Autographs,Colson Montgomery,Chicago White Sox,False,True,False,
+RA-CMO,Rookie Lava Lamp Autographs,Christian Moore,Los Angeles Angels,False,True,False,
+RA-CP,Rookie Lava Lamp Autographs,Connor Prielipp,Minnesota Twins,False,True,False,
+RA-CPR,Rookie Lava Lamp Autographs,César Prieto,St. Louis Cardinals,False,True,False,
+RA-CRW,Rookie Lava Lamp Autographs,Justin Crawford,Philadelphia Phillies,False,True,False,
+RA-CS,Rookie Lava Lamp Autographs,Carson Seymour,San Francisco Giants,False,True,False,
+RA-CSC,Rookie Lava Lamp Autographs,Cam Schlittler,New York Yankees,False,True,False,
+RA-CST,Rookie Lava Lamp Autographs,Chad Stevens,Los Angeles Angels,False,True,False,
+RA-CT,Rookie Lava Lamp Autographs,Colby Thomas,Athletics,False,True,False,
+RA-CW,Rookie Lava Lamp Autographs,Carson Whisenhunt,San Francisco Giants,False,True,False,
+RA-CWS,Rookie Lava Lamp Autographs,Carson Williams,Tampa Bay Rays,False,True,False,
+RA-CY,Rookie Lava Lamp Autographs,Cole Young,Seattle Mariners,False,True,False,
+RA-DB,Rookie Lava Lamp Autographs,Dylan Beavers,Baltimore Orioles,False,True,False,
+RA-DF,Rookie Lava Lamp Autographs,Dax Fulton,Miami Marlins,False,True,False,
+RA-DFU,Rookie Lava Lamp Autographs,Didier Fuentes,Atlanta Braves,False,True,False,
+RA-DG,Rookie Lava Lamp Autographs,Denzer Guzman,Los Angeles Angels,False,True,False,
+RA-DGI,Rookie Lava Lamp Autographs,Drew Gilbert,San Francisco Giants,False,True,False,
+RA-DH,Rookie Lava Lamp Autographs,Dom Hamel,Texas Rangers,False,True,False,
+RA-DSM,Rookie Lava Lamp Autographs,Dylan Smith,Detroit Tigers,False,True,False,
+RA-EN,Rookie Lava Lamp Autographs,Eduarniel Núñez,Athletics,False,True,False,
+RA-GE,Rookie Lava Lamp Autographs,George Valera,Cleveland Guardians,False,True,False,
+RA-GK,Rookie Lava Lamp Autographs,George Klassen,Los Angeles Angels,False,True,False,
+RA-GT,Rookie Lava Lamp Autographs,Grant Taylor,Chicago White Sox,False,True,False,
+RA-HBA,Rookie Lava Lamp Autographs,Hunter Barco,Pittsburgh Pirates,False,True,False,
+RA-HF,Rookie Lava Lamp Autographs,Harry Ford,Washington Nationals,False,True,False,
+RA-HH,Rookie Lava Lamp Autographs,Hayden Harris,Atlanta Braves,False,True,False,
+RA-HHE,Rookie Lava Lamp Autographs,Heriberto Hernández,Miami Marlins,False,True,False,
+RA-HL,Rookie Lava Lamp Autographs,Hao-Yu Lee,Detroit Tigers,False,True,False,
+RA-JC,Rookie Lava Lamp Autographs,Jac Caglianone,Kansas City Royals,False,True,False,
+RA-JCO,Rookie Lava Lamp Autographs,Jose Corniell,Texas Rangers,False,True,False,
+RA-JCR,Rookie Lava Lamp Autographs,Jimmy Crooks,St. Louis Cardinals,False,True,False,
+RA-JDE,Rookie Lava Lamp Autographs,Justin Dean,Los Angeles Dodgers,False,True,False,
+RA-JGA,Rookie Lava Lamp Autographs,Jhostynxon Garcia,Boston Red Sox,False,True,False,
+RA-JJ,Rookie Lava Lamp Autographs,Jeremiah Jackson,Baltimore Orioles,False,True,False,
+RA-JJW,Rookie Lava Lamp Autographs,JJ Wetherholt,St. Louis Cardinals,False,True,False,
+RA-JM,Rookie Lava Lamp Autographs,Jacob Misiorowski,Milwaukee Brewers,False,True,False,
+RA-JMA,Rookie Lava Lamp Autographs,Jakob Marsee,Miami Marlins,False,True,False,
+RA-JME,Rookie Lava Lamp Autographs,Jacob Melton,Houston Astros,False,True,False,
+RA-JPE,Rookie Lava Lamp Autographs,Jack Perkins,Athletics,False,True,False,
+RA-JQ,Rookie Lava Lamp Autographs,Jeferson Quero,Milwaukee Brewers,False,True,False,
+RA-JR,Rookie Lava Lamp Autographs,Jesus Rodriguez,San Francisco Giants,False,True,False,
+RA-JTO,Rookie Lava Lamp Autographs,Jonah Tong,New York Mets,False,True,False,
+RA-JWI,Rookie Lava Lamp Autographs,Jack Winkler,Miami Marlins,False,True,False,
+RA-KC,Rookie Lava Lamp Autographs,Kenedy Corona,Houston Astros,False,True,False,
+RA-KG,Rookie Lava Lamp Autographs,Konnor Griffin,Pittsburgh Pirates,False,True,False,
+RA-KK,Rookie Lava Lamp Autographs,Kyle Karros,Colorado Rockies,False,True,False,
+RA-KM,Rookie Lava Lamp Autographs,Kevin McGonigle,Detroit Tigers,False,True,False,
+RA-KR,Rookie Lava Lamp Autographs,Kendry Rojas,Minnesota Twins,False,True,False,
+RA-KT,Rookie Lava Lamp Autographs,Kyle Teel,Chicago White Sox,False,True,False,
+RA-LC,Rookie Lava Lamp Autographs,Luis Curvelo,Texas Rangers,False,True,False,
+RA-LMO,Rookie Lava Lamp Autographs,Luis Morales,Athletics,False,True,False,
+RA-MAC,Rookie Lava Lamp Autographs,Maximo Acosta,Miami Marlins,False,True,False,
+RA-MBA,Rookie Lava Lamp Autographs,Mason Barnett,Athletics,False,True,False,
+RA-MMI,Rookie Lava Lamp Autographs,Munetaka Murakami,Chicago White Sox,False,True,False,
+RA-NC,Rookie Lava Lamp Autographs,Nathan Church,St. Louis Cardinals,False,True,False,
+RA-NM,Rookie Lava Lamp Autographs,Nolan McLean,New York Mets,False,True,False,
+RA-NS,Rookie Lava Lamp Autographs,Noah Schultz,Chicago White Sox,False,True,False,
+RA-OC,Rookie Lava Lamp Autographs,Owen Caissie,Chicago Cubs,False,True,False,
+RA-OK,Rookie Lava Lamp Autographs,Otto Kemp,Philadelphia Phillies,False,True,False,
+RA-OKA,Rookie Lava Lamp Autographs,Kazuma Okamoto,Toronto Blue Jays,False,True,False,
+RA-PG,Rookie Lava Lamp Autographs,Paul Gervase,Los Angeles Dodgers,False,True,False,
+RA-PH,Rookie Lava Lamp Autographs,Petey Halpin,Cleveland Guardians,False,True,False,
+RA-PM,Rookie Lava Lamp Autographs,Parker Messick,Cleveland Guardians,False,True,False,
+RA-PT,Rookie Lava Lamp Autographs,Payton Tolle,Boston Red Sox,False,True,False,
+RA-RA,Rookie Lava Lamp Autographs,Roman Anthony,Boston Red Sox,False,True,False,
+RA-RF,Rookie Lava Lamp Autographs,Rafael Flores,Pittsburgh Pirates,False,True,False,
+RA-RM,Rookie Lava Lamp Autographs,Rolddy Muñoz,Atlanta Braves,False,True,False,
+RA-RRI,Rookie Lava Lamp Autographs,Ryan Ritter,Colorado Rockies,False,True,False,
+RA-SB,Rookie Lava Lamp Autographs,Samuel Basallo,Baltimore Orioles,False,True,False,
+RA-SO,Rookie Lava Lamp Autographs,Shinnosuke Ogasawara,Washington Nationals,False,True,False,
+RA-STE,Rookie Lava Lamp Autographs,Sal Stewart,Cincinnati Reds,False,True,False,
+RA-STU,Rookie Lava Lamp Autographs,CJ Stubbs,Washington Nationals,False,True,False,
+RA-TB,Rookie Lava Lamp Autographs,Travis Bazzana,Cleveland Guardians,False,True,False,
+RA-TE,Rookie Lava Lamp Autographs,Tristin English,Arizona Diamondbacks,False,True,False,
+RA-TG,Rookie Lava Lamp Autographs,Trey Gibson,Baltimore Orioles,False,True,False,
+RA-TJO,Rookie Lava Lamp Autographs,Troy Johnston,Miami Marlins,False,True,False,
+RA-TME,Rookie Lava Lamp Autographs,Troy Melton,Detroit Tigers,False,True,False,
+RA-TP,Rookie Lava Lamp Autographs,Tristan Peters,Chicago White Sox,False,True,False,
+RA-TY,Rookie Lava Lamp Autographs,Trey Yesavage,Toronto Blue Jays,False,True,False,
+RA-WB,Rookie Lava Lamp Autographs,Will Banfield,Cincinnati Reds,False,True,False,
+RA-WBE,Rookie Lava Lamp Autographs,Warming Bernabel,Washington Nationals,False,True,False,
+RA-WG,Rookie Lava Lamp Autographs,Wikelman González,Chicago White Sox,False,True,False,
+RA-WR,Rookie Lava Lamp Autographs,Will Robertson,Pittsburgh Pirates,False,True,False,
+RA-YF,Rookie Lava Lamp Autographs,Yanquiel Fernández,New York Yankees,False,True,False,
+RA-YP,Rookie Lava Lamp Autographs,Yohendrick Piñango,Toronto Blue Jays,False,True,False,
+RA-ZC,Rookie Lava Lamp Autographs,Zach Cole,Houston Astros,False,True,False,
+RA-ZM,Rookie Lava Lamp Autographs,Zach Maxwell,Cincinnati Reds,False,True,False,
+DA-AO,Dual Autographs,Ronald Acuña Jr.;Matt Olson,Atlanta Braves,False,True,False,Base print run /25
+DA-AR,Dual Autographs,Pete Alonso;Cal Ripken Jr.,Baltimore Orioles,False,True,False,Base print run /25
+DA-BD,Dual Autographs,Chase DeLauter;Travis Bazzana,Cleveland Guardians,False,True,False,Base print run /25
+DA-BH,Dual Autographs,Samuel Basallo;Gunnar Henderson,Baltimore Orioles,False,True,False,Base print run /25
+DA-BSH,Dual Autographs,Moisés Ballesteros;Matt Shaw,Chicago Cubs,False,True,False,Base print run /25
+DA-DS,Dual Autographs,Elly De La Cruz;Sal Stewart,Cincinnati Reds,False,True,False,Base print run /25
+DA-FG,Dual Autographs,George Foster;Ken Griffey,Cincinnati Reds,False,True,False,Base print run /25
+DA-HM,Dual Autographs,Mason Miller;Trevor Hoffman,San Diego Padres,False,True,False,Base print run /25
+DA-HS,Dual Autographs,Keith Hernandez;Ted Simmons,St. Louis Cardinals,False,True,False,Base print run /25
+DA-IH,Dual Autographs,Cade Horton;Shota Imanaga,Chicago Cubs,False,True,False,Base print run /25
+DA-IM,Dual Autographs,Munetaka Murakami;Ichiro,Chicago White Sox / Seattle Mariners,False,True,False,Base print run /25
+DA-KC,Dual Autographs,Will Clark;Jeff Kent,San Francisco Giants,False,True,False,Base print run /25
+DA-KF,Dual Autographs,Hyeseong Kim;Alex Freeland,Los Angeles Dodgers,False,True,False,Base print run /25
+DA-MC,Dual Autographs,Miguel Cabrera;Kevin McGonigle,Detroit Tigers,False,True,False,Base print run /25
+DA-OR,Dual Autographs,Manny Ramirez;David Ortiz,Boston Red Sox,False,True,False,Base print run /25
+DA-PN,Dual Autographs,Mike Piazza;Hideo Nomo,Los Angeles Dodgers,False,True,False,Base print run /25
+DA-PW,Dual Autographs,JJ Wetherholt;Albert Pujols,St. Louis Cardinals,False,True,False,Base print run /25
+DA-RB,Dual Autographs,Cody Bellinger;Ben Rice,New York Yankees,False,True,False,Base print run /25
+DA-RK,Dual Autographs,TJ Rumfield;Kyle Karros,Colorado Rockies,False,True,False,Base print run /25
+DA-RS,Dual Autographs,Dalton Rushing;Will Smith,Los Angeles Dodgers,False,True,False,Base print run /25
+DA-RT,Dual Autographs,José Ramírez;Jim Thome,Cleveland Guardians,False,True,False,Base print run /25
+DA-SG,Dual Autographs,Konnor Griffin;Paul Skenes,Pittsburgh Pirates,False,True,False,Base print run /25
+DA-ST,Dual Autographs,Kyle Teel;Noah Schultz,Chicago White Sox,False,True,False,Base print run /25
+DA-TC,Dual Autographs,Joe Torre;Steve Carlton,St. Louis Cardinals,False,True,False,Base print run /25
+DA-TE,Dual Autographs,Payton Tolle;Connelly Early,Boston Red Sox,False,True,False,Base print run /25
+DA-TY,Dual Autographs,Yoshinobu Yamamoto;Kyle Tucker,Los Angeles Dodgers,False,True,False,Base print run /25
+DA-TYU,Dual Autographs,Robin Yount;Brice Turang,Milwaukee Brewers,False,True,False,Base print run /25
+DA-WM,Dual Autographs,Gavin Williams;Parker Messick,Cleveland Guardians,False,True,False,Base print run /25
+TA-AHB,Triple Autographs,Pete Alonso;Gunnar Henderson;Samuel Basallo,Baltimore Orioles,False,True,False,Base print run /25
+TA-AWL,Triple Autographs,CJ Abrams;Daylen Lile;James Wood,Washington Nationals,False,True,False,Base print run /25
+TA-BDR,Triple Autographs,José Ramírez;Travis Bazzana;Chase DeLauter,Cleveland Guardians,False,True,False,Base print run /25
+TA-BHH,Triple Autographs,Michael Busch;Nico Hoerner;Ian Happ,Chicago Cubs,False,True,False,Base print run /25
+TA-BSC,Triple Autographs,Jazz Chisholm Jr.;Cody Bellinger;Cam Schlittler,New York Yankees,False,True,False,Base print run /25
+TA-GRK,Triple Autographs,TJ Rumfield;Kyle Karros;Hunter Goodman,Colorado Rockies,False,True,False,Base print run /25
+TA-GSM,Triple Autographs,Konnor Griffin;Paul Skenes;Andrew McCutchen,Pittsburgh Pirates,False,True,False,Base print run /25
+TA-JMA,Triple Autographs,Chipper Jones Jr.;Ronald Acuña Jr.;Greg Maddux,Atlanta Braves,False,True,False,Base print run /25
+TA-JRP,Triple Autographs,Derek Jeter;Mariano Rivera;Jorge Posada,New York Yankees,False,True,False,Base print run /25
+TA-KWL,Triple Autographs,Shea Langeliers;Nick Kurtz;Jacob Wilson,Athletics,False,True,False,Base print run /25
+TA-MHS,Triple Autographs,Kyle Stowers;Joe Mack;Liam Hicks,Miami Marlins,False,True,False,Base print run /25
+TA-MMT,Triple Autographs,Munetaka Murakami;Kyle Teel;Colson Montgomery,Chicago White Sox,False,True,False,Base print run /25
+TA-PML,Triple Autographs,Yadier Molina;Albert Pujols;Tony La Russa,St. Louis Cardinals,False,True,False,Base print run /25
+TA-RSC,Triple Autographs,Roger Clemens;Nolan Ryan;Paul Skenes,Red Sox / Rangers / Pirates,False,True,False,Base print run /25
+TA-RYA,Triple Autographs,Randy Arozarena;Cole Young;Cal Raleigh,Seattle Mariners,False,True,False,Base print run /25
+TA-SLM,Triple Autographs,Francisco Lindor;Nolan McLean;Juan Soto,New York Mets,False,True,False,Base print run /25
+TA-TMC,Triple Autographs,Brice Turang;Jacob Misiorowski;Jackson Chourio,Milwaukee Brewers,False,True,False,Base print run /25
+TA-TMM,Triple Autographs,Mason Miller;Manny Machado;Fernando Tatis Jr.,San Diego Padres,False,True,False,Base print run /25
+TA-WMS,Triple Autographs,Masyn Winn;JJ Wetherholt;Ozzie Smith,St. Louis Cardinals,False,True,False,Base print run /25
+TA-YTM,Triple Autographs,Kyle Tucker;Yoshinobu Yamamoto;Max Muncy,Los Angeles Dodgers,False,True,False,Base print run /25
+AE-1,Alter Ego Super Heroes,Albert Pujols,St. Louis Cardinals,False,False,False,
+AE-2,Alter Ego Super Heroes,Mike Trout,Los Angeles Angels,False,False,False,
+AE-3,Alter Ego Super Heroes,Roman Anthony,Boston Red Sox,False,False,False,
+AE-4,Alter Ego Super Heroes,Munetaka Murakami,Chicago White Sox,False,False,False,
+AE-5,Alter Ego Super Heroes,Cal Raleigh,Seattle Mariners,False,False,False,
+AE-6,Alter Ego Super Heroes,David Ortiz,Boston Red Sox,False,False,False,
+AE-7,Alter Ego Super Heroes,Mariano Rivera,New York Yankees,False,False,False,
+AE-8,Alter Ego Super Heroes,Greg Maddux,Atlanta Braves,False,False,False,
+AE-9,Alter Ego Super Heroes,Ken Griffey Jr.,Seattle Mariners,False,False,False,
+AE-10,Alter Ego Super Heroes,Bryce Harper,Philadelphia Phillies,False,False,False,
+AA-1,Autumn Ascensions,Elly De La Cruz,Cincinnati Reds,False,False,False,
+AA-2,Autumn Ascensions,Kyle Schwarber,Philadelphia Phillies,False,False,False,
+AA-3,Autumn Ascensions,Tarik Skubal,Los Angeles Dodgers,False,False,False,
+AA-4,Autumn Ascensions,Trey Yesavage,Toronto Blue Jays,False,False,False,
+AA-5,Autumn Ascensions,Bryce Harper,Philadelphia Phillies,False,False,False,
+AA-6,Autumn Ascensions,Kevin McGonigle,Detroit Tigers,False,False,False,
+AA-7,Autumn Ascensions,Paul Skenes,Pittsburgh Pirates,False,False,False,
+AA-8,Autumn Ascensions,Ozzie Albies,Atlanta Braves,False,False,False,
+AA-9,Autumn Ascensions,Shohei Ohtani,Los Angeles Dodgers,False,False,False,
+AA-10,Autumn Ascensions,Cal Raleigh,Seattle Mariners,False,False,False,
+AA-11,Autumn Ascensions,Fernando Tatis Jr.,San Diego Padres,False,False,False,
+AA-12,Autumn Ascensions,Cole Young,Seattle Mariners,False,False,False,
+AA-13,Autumn Ascensions,Aaron Judge,New York Yankees,False,False,False,
+AA-14,Autumn Ascensions,Konnor Griffin,Pittsburgh Pirates,False,False,False,
+AA-15,Autumn Ascensions,Mookie Betts,Los Angeles Dodgers,False,False,False,
+AA-16,Autumn Ascensions,Vladimir Guerrero Jr.,Toronto Blue Jays,False,False,False,
+AA-17,Autumn Ascensions,Yoshinobu Yamamoto,Los Angeles Dodgers,False,False,False,
+AA-18,Autumn Ascensions,Cam Schlittler,New York Yankees,False,False,False,
+AA-19,Autumn Ascensions,Ben Rice,New York Yankees,False,False,False,
+AA-20,Autumn Ascensions,Ronald Acuña Jr.,Atlanta Braves,False,False,False,
+AA-21,Autumn Ascensions,Matt Olson,Atlanta Braves,False,False,False,
+AA-22,Autumn Ascensions,Nico Hoerner,Chicago Cubs,False,False,False,
+AA-23,Autumn Ascensions,Riley Greene,Detroit Tigers,False,False,False,
+AA-24,Autumn Ascensions,Pete Crow-Armstrong,Chicago Cubs,False,False,False,
+AA-25,Autumn Ascensions,Manny Machado,San Diego Padres,False,False,False,
+AA-26,Autumn Ascensions,Julio Rodríguez,Seattle Mariners,False,False,False,
+AA-27,Autumn Ascensions,Kazuma Okamoto,Toronto Blue Jays,False,False,False,
+AA-28,Autumn Ascensions,Freddie Freeman,Los Angeles Dodgers,False,False,False,
+AA-29,Autumn Ascensions,Alex Bregman,Chicago Cubs,False,False,False,
+AA-30,Autumn Ascensions,George Springer,Toronto Blue Jays,False,False,False,
+CT-1,Celebracion,Munetaka Murakami,Chicago White Sox,False,False,False,Mega / Value Blaster exclusive
+CT-2,Celebracion,Travis Bazzana,Cleveland Guardians,False,False,False,Mega / Value Blaster exclusive
+CT-3,Celebracion,JJ Wetherholt,St. Louis Cardinals,False,False,False,Mega / Value Blaster exclusive
+CT-4,Celebracion,Kevin McGonigle,Detroit Tigers,False,False,False,Mega / Value Blaster exclusive
+CT-5,Celebracion,Chase DeLauter,Cleveland Guardians,False,False,False,Mega / Value Blaster exclusive
+CT-6,Celebracion,Konnor Griffin,Pittsburgh Pirates,False,False,False,Mega / Value Blaster exclusive
+CT-7,Celebracion,Sal Stewart,Cincinnati Reds,False,False,False,Mega / Value Blaster exclusive
+CT-8,Celebracion,Nick Kurtz,Athletics,False,False,False,Mega / Value Blaster exclusive
+CT-9,Celebracion,Paul Skenes,Pittsburgh Pirates,False,False,False,Mega / Value Blaster exclusive
+CT-10,Celebracion,Ronald Acuña Jr.,Atlanta Braves,False,False,False,Mega / Value Blaster exclusive
+CT-11,Celebracion,Yordan Alvarez,Houston Astros,False,False,False,Mega / Value Blaster exclusive
+CT-12,Celebracion,Bryce Harper,Philadelphia Phillies,False,False,False,Mega / Value Blaster exclusive
+CT-13,Celebracion,Aaron Judge,New York Yankees,False,False,False,Mega / Value Blaster exclusive
+CT-14,Celebracion,Shohei Ohtani,Los Angeles Dodgers,False,False,False,Mega / Value Blaster exclusive
+CT-15,Celebracion,Julio Rodríguez,Seattle Mariners,False,False,False,Mega / Value Blaster exclusive
+CT-16,Celebracion,Kyle Schwarber,Philadelphia Phillies,False,False,False,Mega / Value Blaster exclusive
+CT-17,Celebracion,Juan Soto,New York Mets,False,False,False,Mega / Value Blaster exclusive
+CT-18,Celebracion,Roman Anthony,Boston Red Sox,False,False,False,Mega / Value Blaster exclusive
+CT-19,Celebracion,Mike Trout,Los Angeles Angels,False,False,False,Mega / Value Blaster exclusive
+CT-20,Celebracion,Bobby Witt Jr.,Kansas City Royals,False,False,False,Mega / Value Blaster exclusive
+CC-1,Chromatic Cornerstones,JJ Wetherholt,St. Louis Cardinals,False,False,False,Mega / Value Blaster exclusive
+CC-2,Chromatic Cornerstones,Kevin McGonigle,Detroit Tigers,False,False,False,Mega / Value Blaster exclusive
+CC-3,Chromatic Cornerstones,Konnor Griffin,Pittsburgh Pirates,False,False,False,Mega / Value Blaster exclusive
+CC-4,Chromatic Cornerstones,Travis Bazzana,Cleveland Guardians,False,False,False,Mega / Value Blaster exclusive
+CC-5,Chromatic Cornerstones,Munetaka Murakami,Chicago White Sox,False,False,False,Mega / Value Blaster exclusive
+CC-6,Chromatic Cornerstones,Ben Rice,New York Yankees,False,False,False,Mega / Value Blaster exclusive
+CC-7,Chromatic Cornerstones,Nick Kurtz,Athletics,False,False,False,Mega / Value Blaster exclusive
+CC-8,Chromatic Cornerstones,Jacob Wilson,Athletics,False,False,False,Mega / Value Blaster exclusive
+CC-9,Chromatic Cornerstones,Roman Anthony,Boston Red Sox,False,False,False,Mega / Value Blaster exclusive
+CC-10,Chromatic Cornerstones,Cam Schlittler,New York Yankees,False,False,False,Mega / Value Blaster exclusive
+CC-11,Chromatic Cornerstones,Nolan McLean,New York Mets,False,False,False,Mega / Value Blaster exclusive
+CC-12,Chromatic Cornerstones,Sal Stewart,Cincinnati Reds,False,False,False,Mega / Value Blaster exclusive
+CC-13,Chromatic Cornerstones,Drake Baldwin,Atlanta Braves,False,False,False,Mega / Value Blaster exclusive
+CC-14,Chromatic Cornerstones,Jordan Walker,St. Louis Cardinals,False,False,False,Mega / Value Blaster exclusive
+CC-15,Chromatic Cornerstones,Paul Skenes,Pittsburgh Pirates,False,False,False,Mega / Value Blaster exclusive
+CC-16,Chromatic Cornerstones,Junior Caminero,Tampa Bay Rays,False,False,False,Mega / Value Blaster exclusive
+CC-17,Chromatic Cornerstones,James Wood,Washington Nationals,False,False,False,Mega / Value Blaster exclusive
+CC-18,Chromatic Cornerstones,Trey Yesavage,Toronto Blue Jays,False,False,False,Mega / Value Blaster exclusive
+CC-19,Chromatic Cornerstones,Chase DeLauter,Cleveland Guardians,False,False,False,Mega / Value Blaster exclusive
+CC-20,Chromatic Cornerstones,Jacob Misiorowski,Milwaukee Brewers,False,False,False,Mega / Value Blaster exclusive
+CC-21,Chromatic Cornerstones,Jackson Merrill,San Diego Padres,False,False,False,Mega / Value Blaster exclusive
+CC-22,Chromatic Cornerstones,Colson Montgomery,Chicago White Sox,False,False,False,Mega / Value Blaster exclusive
+CC-23,Chromatic Cornerstones,Elly De La Cruz,Cincinnati Reds,False,False,False,Mega / Value Blaster exclusive
+CC-24,Chromatic Cornerstones,Bryce Eldridge,San Francisco Giants,False,False,False,Mega / Value Blaster exclusive
+CC-25,Chromatic Cornerstones,Chase Burns,Cincinnati Reds,False,False,False,Mega / Value Blaster exclusive
+CG-1,Clutch Gene,Nick Kurtz,Athletics,False,False,False,Hobby / Jumbo exclusive
+CG-2,Clutch Gene,Paul Skenes,Pittsburgh Pirates,False,False,False,Hobby / Jumbo exclusive
+CG-3,Clutch Gene,Jordan Walker,St. Louis Cardinals,False,False,False,Hobby / Jumbo exclusive
+CG-4,Clutch Gene,Ronald Acuña Jr.,Atlanta Braves,False,False,False,Hobby / Jumbo exclusive
+CG-5,Clutch Gene,Yordan Alvarez,Houston Astros,False,False,False,Hobby / Jumbo exclusive
+CG-6,Clutch Gene,Mookie Betts,Los Angeles Dodgers,False,False,False,Hobby / Jumbo exclusive
+CG-7,Clutch Gene,Elly De La Cruz,Cincinnati Reds,False,False,False,Hobby / Jumbo exclusive
+CG-8,Clutch Gene,Freddie Freeman,Los Angeles Dodgers,False,False,False,Hobby / Jumbo exclusive
+CG-9,Clutch Gene,Vladimir Guerrero Jr.,Toronto Blue Jays,False,False,False,Hobby / Jumbo exclusive
+CG-10,Clutch Gene,Bryce Harper,Philadelphia Phillies,False,False,False,Hobby / Jumbo exclusive
+CG-11,Clutch Gene,Aaron Judge,New York Yankees,False,False,False,Hobby / Jumbo exclusive
+CG-12,Clutch Gene,Shohei Ohtani,Los Angeles Dodgers,False,False,False,Hobby / Jumbo exclusive
+CG-13,Clutch Gene,Juan Soto,New York Mets,False,False,False,Hobby / Jumbo exclusive
+CG-14,Clutch Gene,Mike Trout,Los Angeles Angels,False,False,False,Hobby / Jumbo exclusive
+CG-15,Clutch Gene,Bobby Witt Jr.,Kansas City Royals,False,False,False,Hobby / Jumbo exclusive
+CG-16,Clutch Gene,Munetaka Murakami,Chicago White Sox,False,False,False,Hobby / Jumbo exclusive
+CG-17,Clutch Gene,Sal Stewart,Cincinnati Reds,False,False,False,Hobby / Jumbo exclusive
+CG-18,Clutch Gene,Roman Anthony,Boston Red Sox,False,False,False,Hobby / Jumbo exclusive
+CG-19,Clutch Gene,JJ Wetherholt,St. Louis Cardinals,False,False,False,Hobby / Jumbo exclusive
+CG-20,Clutch Gene,Kevin McGonigle,Detroit Tigers,False,False,False,Hobby / Jumbo exclusive
+CG-21,Clutch Gene,Konnor Griffin,Pittsburgh Pirates,False,False,False,Hobby / Jumbo exclusive
+CG-22,Clutch Gene,Jac Caglianone,Kansas City Royals,False,False,False,Hobby / Jumbo exclusive
+CG-23,Clutch Gene,Travis Bazzana,Cleveland Guardians,False,False,False,Hobby / Jumbo exclusive
+CG-24,Clutch Gene,Nolan McLean,New York Mets,False,False,False,Hobby / Jumbo exclusive
+CG-25,Clutch Gene,Colson Montgomery,Chicago White Sox,False,False,False,Hobby / Jumbo exclusive
+DI-1,Diamond Impact,Pete Crow-Armstrong,Chicago Cubs,False,False,False,
+DI-2,Diamond Impact,Ben Rice,New York Yankees,False,False,False,
+DI-3,Diamond Impact,Aaron Judge,New York Yankees,False,False,False,
+DI-4,Diamond Impact,Shohei Ohtani,Los Angeles Dodgers,False,False,False,
+DI-5,Diamond Impact,Bobby Witt Jr.,Kansas City Royals,False,False,False,
+DI-6,Diamond Impact,Kyle Schwarber,Philadelphia Phillies,False,False,False,
+DI-7,Diamond Impact,JJ Wetherholt,St. Louis Cardinals,False,False,False,
+DI-8,Diamond Impact,Kevin McGonigle,Detroit Tigers,False,False,False,
+DI-9,Diamond Impact,Ian Happ,Chicago Cubs,False,False,False,
+DI-10,Diamond Impact,Matt Olson,Atlanta Braves,False,False,False,
+DI-11,Diamond Impact,Jordan Walker,St. Louis Cardinals,False,False,False,
+DI-12,Diamond Impact,Nick Kurtz,Athletics,False,False,False,
+DI-13,Diamond Impact,Yordan Alvarez,Houston Astros,False,False,False,
+DI-14,Diamond Impact,James Wood,Washington Nationals,False,False,False,
+DI-15,Diamond Impact,Mike Trout,Los Angeles Angels,False,False,False,
+DI-16,Diamond Impact,Brice Turang,Milwaukee Brewers,False,False,False,
+DI-17,Diamond Impact,Munetaka Murakami,Chicago White Sox,False,False,False,
+DI-18,Diamond Impact,José Ramírez,Cleveland Guardians,False,False,False,
+DI-19,Diamond Impact,Andy Pages,Los Angeles Dodgers,False,False,False,
+DI-20,Diamond Impact,Junior Caminero,Tampa Bay Rays,False,False,False,
+DI-21,Diamond Impact,Julio Rodríguez,Seattle Mariners,False,False,False,
+DI-22,Diamond Impact,Sal Stewart,Cincinnati Reds,False,False,False,
+DI-23,Diamond Impact,Elly De La Cruz,Cincinnati Reds,False,False,False,
+DI-24,Diamond Impact,Corbin Carroll,Arizona Diamondbacks,False,False,False,
+DI-25,Diamond Impact,Juan Soto,New York Mets,False,False,False,
+DI-26,Diamond Impact,Shea Langeliers,Athletics,False,False,False,
+DI-27,Diamond Impact,Kazuma Okamoto,Toronto Blue Jays,False,False,False,
+DI-28,Diamond Impact,Carson Benge,New York Mets,False,False,False,
+DI-29,Diamond Impact,Freddie Freeman,Los Angeles Dodgers,False,False,False,
+DI-30,Diamond Impact,Konnor Griffin,Pittsburgh Pirates,False,False,False,
+DM-51,Diamond Moments,Mike Piazza,New York Mets,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-52,Diamond Moments,Ted Williams,Boston Red Sox,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-53,Diamond Moments,Willie Mays,New York Giants,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-54,Diamond Moments,Roger Clemens,Boston Red Sox,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-55,Diamond Moments,Derek Jeter,New York Yankees,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-56,Diamond Moments,Miguel Cabrera,Florida Marlins,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-57,Diamond Moments,Mariano Rivera,New York Yankees,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-58,Diamond Moments,David Eckstein,Los Angeles Angels,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-59,Diamond Moments,David Freese,St. Louis Cardinals,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-60,Diamond Moments,Jeremy Peña,Houston Astros,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-61,Diamond Moments,Shohei Ohtani,Los Angeles Dodgers,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-62,Diamond Moments,Shohei Ohtani,Los Angeles Dodgers,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-63,Diamond Moments,Lou Gehrig,New York Yankees,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-64,Diamond Moments,Randy Johnson,Arizona Diamondbacks,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-65,Diamond Moments,Yadier Molina,St. Louis Cardinals,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-66,Diamond Moments,Félix Hernández,Seattle Mariners,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-67,Diamond Moments,Ichiro,Seattle Mariners,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-68,Diamond Moments,Evan Longoria,Tampa Bay Rays,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-69,Diamond Moments,Derek Jeter,New York Yankees,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-70,Diamond Moments,Mike Trout,Los Angeles Angels,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-71,Diamond Moments,Mike Trout,Los Angeles Angels,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-72,Diamond Moments,Max Scherzer,Toronto Blue Jays,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-73,Diamond Moments,Félix Hernández,Seattle Mariners,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-74,Diamond Moments,Mariano Rivera,New York Yankees,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+DM-75,Diamond Moments,Justin Verlander,Detroit Tigers,False,False,False,Hobby / Jumbo exclusive; continuation numbering DM-51 to DM-75
+GC-1,Glass Canvas,Derek Jeter,New York Yankees,False,False,False,
+GC-2,Glass Canvas,Albert Pujols,St. Louis Cardinals,False,False,False,
+GC-3,Glass Canvas,Babe Ruth,New York Yankees,False,False,False,
+GC-4,Glass Canvas,Hank Aaron,Atlanta Braves,False,False,False,
+GC-5,Glass Canvas,Willie Mays,San Francisco Giants,False,False,False,
+GC-6,Glass Canvas,Ken Griffey Jr.,Seattle Mariners,False,False,False,
+GC-7,Glass Canvas,Stan Musial,St. Louis Cardinals,False,False,False,
+GC-8,Glass Canvas,Roberto Clemente,Pittsburgh Pirates,False,False,False,
+GC-9,Glass Canvas,Sandy Koufax,Los Angeles Dodgers,False,False,False,
+GC-10,Glass Canvas,Shohei Ohtani,Los Angeles Dodgers,False,False,False,
+GC-11,Glass Canvas,Aaron Judge,New York Yankees,False,False,False,
+GC-12,Glass Canvas,Juan Soto,New York Mets,False,False,False,
+GC-13,Glass Canvas,Ronald Acuña Jr.,Atlanta Braves,False,False,False,
+GC-14,Glass Canvas,Elly De La Cruz,Cincinnati Reds,False,False,False,
+GC-15,Glass Canvas,Cam Schlittler,New York Yankees,False,False,False,
+GC-16,Glass Canvas,JJ Wetherholt,St. Louis Cardinals,False,False,False,
+GC-17,Glass Canvas,Konnor Griffin,Pittsburgh Pirates,False,False,False,
+GC-18,Glass Canvas,Kevin McGonigle,Detroit Tigers,False,False,False,
+GC-19,Glass Canvas,Sal Stewart,Cincinnati Reds,False,False,False,
+GC-20,Glass Canvas,Travis Bazzana,Cleveland Guardians,False,False,False,
+HX-16,Helix,Munetaka Murakami,Chicago White Sox,False,False,False,Continuation numbering HX-16 to HX-25
+HX-17,Helix,Travis Bazzana,Cleveland Guardians,False,False,False,Continuation numbering HX-16 to HX-25
+HX-18,Helix,JJ Wetherholt,St. Louis Cardinals,False,False,False,Continuation numbering HX-16 to HX-25
+HX-19,Helix,Kevin McGonigle,Detroit Tigers,False,False,False,Continuation numbering HX-16 to HX-25
+HX-20,Helix,Konnor Griffin,Pittsburgh Pirates,False,False,False,Continuation numbering HX-16 to HX-25
+HX-21,Helix,Elly De La Cruz,Cincinnati Reds,False,False,False,Continuation numbering HX-16 to HX-25
+HX-22,Helix,Juan Soto,New York Mets,False,False,False,Continuation numbering HX-16 to HX-25
+HX-23,Helix,Ronald Acuña Jr.,Atlanta Braves,False,False,False,Continuation numbering HX-16 to HX-25
+HX-24,Helix,Ichiro,Seattle Mariners,False,False,False,Continuation numbering HX-16 to HX-25
+HX-25,Helix,Ken Griffey Jr.,Seattle Mariners,False,False,False,Continuation numbering HX-16 to HX-25
+LI-1,Locked In,Paul Skenes,Pittsburgh Pirates,False,False,False,
+LI-2,Locked In,Ronald Acuña Jr.,Atlanta Braves,False,False,False,
+LI-3,Locked In,Mookie Betts,Los Angeles Dodgers,False,False,False,
+LI-4,Locked In,Corbin Carroll,Arizona Diamondbacks,False,False,False,
+LI-5,Locked In,Bryce Harper,Philadelphia Phillies,False,False,False,
+LI-6,Locked In,Aaron Judge,New York Yankees,False,False,False,
+LI-7,Locked In,Shohei Ohtani,Los Angeles Dodgers,False,False,False,
+LI-8,Locked In,Juan Soto,New York Mets,False,False,False,
+LI-9,Locked In,Mike Trout,Los Angeles Angels,False,False,False,
+LI-10,Locked In,Bobby Witt Jr.,Kansas City Royals,False,False,False,
+LI-11,Locked In,Munetaka Murakami,Chicago White Sox,False,False,False,
+LI-12,Locked In,Travis Bazzana,Cleveland Guardians,False,False,False,
+LI-13,Locked In,JJ Wetherholt,St. Louis Cardinals,False,False,False,
+LI-14,Locked In,Kevin McGonigle,Detroit Tigers,False,False,False,
+LI-15,Locked In,Sal Stewart,Cincinnati Reds,False,False,False,
+LI-16,Locked In,Jac Caglianone,Kansas City Royals,False,False,False,
+LI-17,Locked In,Konnor Griffin,Pittsburgh Pirates,False,False,False,
+LI-18,Locked In,Roman Anthony,Boston Red Sox,False,False,False,
+LI-19,Locked In,Carson Benge,New York Mets,False,False,False,
+LI-20,Locked In,Nolan McLean,New York Mets,False,False,False,
+MM-1,Major League Minis,JJ Wetherholt,St. Louis Cardinals,False,False,False,
+MM-2,Major League Minis,Kevin McGonigle,Detroit Tigers,False,False,False,
+MM-3,Major League Minis,Ronald Acuña Jr.,Atlanta Braves,False,False,False,
+MM-4,Major League Minis,Aaron Judge,New York Yankees,False,False,False,
+MM-5,Major League Minis,Shohei Ohtani,Los Angeles Dodgers,False,False,False,
+MM-6,Major League Minis,Sal Stewart,Cincinnati Reds,False,False,False,
+MM-7,Major League Minis,Bobby Witt Jr.,Kansas City Royals,False,False,False,
+MM-8,Major League Minis,Konnor Griffin,Pittsburgh Pirates,False,False,False,
+MM-9,Major League Minis,Munetaka Murakami,Chicago White Sox,False,False,False,
+MM-10,Major League Minis,Roman Anthony,Boston Red Sox,False,False,False,
+MLBA-31,Mickey & Friends Away Jersey,Goofy,Los Angeles Dodgers,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-32,Mickey & Friends Away Jersey,Goofy,San Diego Padres,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-33,Mickey & Friends Away Jersey,Goofy,San Francisco Giants,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-34,Mickey & Friends Away Jersey,Goofy,Arizona Diamondbacks,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-35,Mickey & Friends Away Jersey,Goofy,Colorado Rockies,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-36,Mickey & Friends Away Jersey,Goofy,Los Angeles Angels,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-37,Mickey & Friends Away Jersey,Goofy,Athletics,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-38,Mickey & Friends Away Jersey,Goofy,Houston Astros,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-39,Mickey & Friends Away Jersey,Goofy,Seattle Mariners,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-40,Mickey & Friends Away Jersey,Goofy,Texas Rangers,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-41,Mickey & Friends Away Jersey,Mickey Mouse,Cleveland Guardians,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-42,Mickey & Friends Away Jersey,Mickey Mouse,Chicago White Sox,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-43,Mickey & Friends Away Jersey,Mickey Mouse,Detroit Tigers,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-44,Mickey & Friends Away Jersey,Mickey Mouse,Kansas City Royals,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-45,Mickey & Friends Away Jersey,Mickey Mouse,Minnesota Twins,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-46,Mickey & Friends Away Jersey,Mickey Mouse,St. Louis Cardinals,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-47,Mickey & Friends Away Jersey,Mickey Mouse,Milwaukee Brewers,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-48,Mickey & Friends Away Jersey,Mickey Mouse,Chicago Cubs,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-49,Mickey & Friends Away Jersey,Mickey Mouse,Cincinnati Reds,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-50,Mickey & Friends Away Jersey,Mickey Mouse,Pittsburgh Pirates,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-51,Mickey & Friends Away Jersey,Donald Duck,Atlanta Braves,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-52,Mickey & Friends Away Jersey,Donald Duck,New York Mets,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-53,Mickey & Friends Away Jersey,Donald Duck,Washington Nationals,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-54,Mickey & Friends Away Jersey,Donald Duck,Miami Marlins,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-55,Mickey & Friends Away Jersey,Donald Duck,Philadelphia Phillies,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-56,Mickey & Friends Away Jersey,Donald Duck,Toronto Blue Jays,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-57,Mickey & Friends Away Jersey,Donald Duck,Tampa Bay Rays,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-58,Mickey & Friends Away Jersey,Donald Duck,Boston Red Sox,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-59,Mickey & Friends Away Jersey,Donald Duck,Baltimore Orioles,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+MLBA-60,Mickey & Friends Away Jersey,Donald Duck,New York Yankees,False,False,False,Continuation numbering MLBA-31 to MLBA-60
+PX-1,Paradox,JJ Wetherholt,St. Louis Cardinals,False,False,False,
+PX-2,Paradox,Kevin McGonigle,Detroit Tigers,False,False,False,
+PX-3,Paradox,Carson Benge,New York Mets,False,False,False,
+PX-4,Paradox,Konnor Griffin,Pittsburgh Pirates,False,False,False,
+PX-5,Paradox,Roman Anthony,Boston Red Sox,False,False,False,
+PX-6,Paradox,Munetaka Murakami,Chicago White Sox,False,False,False,
+PX-7,Paradox,Sal Stewart,Cincinnati Reds,False,False,False,
+PX-8,Paradox,Samuel Basallo,Baltimore Orioles,False,False,False,
+PX-9,Paradox,Trey Yesavage,Toronto Blue Jays,False,False,False,
+PX-10,Paradox,Nolan McLean,New York Mets,False,False,False,
+PX-11,Paradox,Travis Bazzana,Cleveland Guardians,False,False,False,
+PX-12,Paradox,Bubba Chandler,Pittsburgh Pirates,False,False,False,
+PX-13,Paradox,Chase Burns,Cincinnati Reds,False,False,False,
+PX-14,Paradox,Cam Schlittler,New York Yankees,False,False,False,
+PX-15,Paradox,Ben Rice,New York Yankees,False,False,False,
+PX-16,Paradox,James Wood,Washington Nationals,False,False,False,
+PX-17,Paradox,Drake Baldwin,Atlanta Braves,False,False,False,
+PX-18,Paradox,Jacob Misiorowski,Milwaukee Brewers,False,False,False,
+PX-19,Paradox,Vladimir Guerrero Jr.,Toronto Blue Jays,False,False,False,
+PX-20,Paradox,Junior Caminero,Tampa Bay Rays,False,False,False,
+PX-21,Paradox,Pete Crow-Armstrong,Chicago Cubs,False,False,False,
+PX-22,Paradox,Corbin Carroll,Arizona Diamondbacks,False,False,False,
+PX-23,Paradox,Mike Trout,Los Angeles Angels,False,False,False,
+PX-24,Paradox,Ronald Acuña Jr.,Atlanta Braves,False,False,False,
+PX-25,Paradox,Jac Caglianone,Kansas City Royals,False,False,False,
+PX-26,Paradox,Jordan Walker,St. Louis Cardinals,False,False,False,
+PX-27,Paradox,Julio Rodríguez,Seattle Mariners,False,False,False,
+PX-28,Paradox,Shohei Ohtani,Los Angeles Dodgers,False,False,False,
+PX-29,Paradox,Aaron Judge,New York Yankees,False,False,False,
+PX-30,Paradox,Elly De La Cruz,Cincinnati Reds,False,False,False,
+PTP-26,Past to Present,Kevin McGonigle;Alan Trammell,Detroit Tigers,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-27,Past to Present,Munetaka Murakami;Frank Thomas,Chicago White Sox,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-28,Past to Present,Zack Wheeler;Steve Carlton,Philadelphia Phillies,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-29,Past to Present,Brice Turang;Robin Yount,Milwaukee Brewers,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-30,Past to Present,Steve Garvey;Freddie Freeman,Los Angeles Dodgers,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-31,Past to Present,José Ramírez;Jim Thome,Cleveland Guardians,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-32,Past to Present,Julio Rodríguez;Ken Griffey Jr.,Seattle Mariners,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-33,Past to Present,Tony Gwynn;Fernando Tatis Jr.,San Diego Padres,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-34,Past to Present,Mason Miller;Trevor Hoffman,San Diego Padres,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-35,Past to Present,Jackson Merrill;Dave Winfield,San Diego Padres,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-36,Past to Present,Seiya Suzuki;Ernie Banks,Chicago Cubs,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-37,Past to Present,Corbin Carroll;Luis Gonzalez,Arizona Diamondbacks,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-38,Past to Present,Chris Sale;Tom Glavine,Atlanta Braves,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-39,Past to Present,Jeff Bagwell;Yordan Alvarez,Houston Astros,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-40,Past to Present,Pete Alonso;Eddie Murray,Baltimore Orioles,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-41,Past to Present,Paul Skenes;Roberto Clemente,Pittsburgh Pirates,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-42,Past to Present,Chase Utley;Trea Turner,Philadelphia Phillies,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-43,Past to Present,James Wood;Andre Dawson,Washington Nationals / Montreal Expos,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-44,Past to Present,Kyle Schwarber;Ryan Howard,Philadelphia Phillies,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-45,Past to Present,Ben Rice;Don Mattingly,New York Yankees,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-46,Past to Present,Junior Caminero;Evan Longoria,Tampa Bay Rays,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-47,Past to Present,Mike Trout;Vladimir Guerrero,Los Angeles Angels,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-48,Past to Present,Kyle Teel;Carlton Fisk,Chicago White Sox,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-49,Past to Present,Shohei Ohtani;Sandy Koufax,Los Angeles Dodgers,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+PTP-50,Past to Present,Christian Yelich;Paul Molitor,Milwaukee Brewers,False,False,False,Mega / Value Blaster exclusive; continuation numbering PTP-26 to PTP-50
+P-11,Perspectives,Konnor Griffin,Pittsburgh Pirates,False,False,False,Continuation numbering P-11 to P-20
+P-12,Perspectives,Kazuma Okamoto,Toronto Blue Jays,False,False,False,Continuation numbering P-11 to P-20
+P-13,Perspectives,Aaron Judge,New York Yankees,False,False,False,Continuation numbering P-11 to P-20
+P-14,Perspectives,Kevin McGonigle,Detroit Tigers,False,False,False,Continuation numbering P-11 to P-20
+P-15,Perspectives,JJ Wetherholt,St. Louis Cardinals,False,False,False,Continuation numbering P-11 to P-20
+P-16,Perspectives,Carson Benge,New York Mets,False,False,False,Continuation numbering P-11 to P-20
+P-17,Perspectives,Munetaka Murakami,Chicago White Sox,False,False,False,Continuation numbering P-11 to P-20
+P-18,Perspectives,Bobby Witt Jr.,Kansas City Royals,False,False,False,Continuation numbering P-11 to P-20
+P-19,Perspectives,Julio Rodríguez,Seattle Mariners,False,False,False,Continuation numbering P-11 to P-20
+P-20,Perspectives,Shohei Ohtani,Los Angeles Dodgers,False,False,False,Continuation numbering P-11 to P-20
+RR-21,Radiating Rookies,Travis Bazzana,Cleveland Guardians,False,False,False,Continuation numbering RR-21 to RR-40
+RR-22,Radiating Rookies,Joe Mack,Miami Marlins,False,False,False,Continuation numbering RR-21 to RR-40
+RR-23,Radiating Rookies,Justin Crawford,Philadelphia Phillies,False,False,False,Continuation numbering RR-21 to RR-40
+RR-24,Radiating Rookies,Carter Jensen,Kansas City Royals,False,False,False,Continuation numbering RR-21 to RR-40
+RR-25,Radiating Rookies,Carson Williams,Tampa Bay Rays,False,False,False,Continuation numbering RR-21 to RR-40
+RR-26,Radiating Rookies,Cole Young,Seattle Mariners,False,False,False,Continuation numbering RR-21 to RR-40
+RR-27,Radiating Rookies,Andrew Painter,Philadelphia Phillies,False,False,False,Continuation numbering RR-21 to RR-40
+RR-28,Radiating Rookies,Konnor Griffin,Pittsburgh Pirates,False,False,False,Continuation numbering RR-21 to RR-40
+RR-29,Radiating Rookies,JR Ritchie,Atlanta Braves,False,False,False,Continuation numbering RR-21 to RR-40
+RR-30,Radiating Rookies,Jose Fernandez,Arizona Diamondbacks,False,False,False,Continuation numbering RR-21 to RR-40
+RR-31,Radiating Rookies,Noah Schultz,Chicago White Sox,False,False,False,Continuation numbering RR-21 to RR-40
+RR-32,Radiating Rookies,Elmer Rodríguez,New York Yankees,False,False,False,Continuation numbering RR-21 to RR-40
+RR-33,Radiating Rookies,TJ Rumfield,Colorado Rockies,False,False,False,Continuation numbering RR-21 to RR-40
+RR-34,Radiating Rookies,Jeferson Quero,Milwaukee Brewers,False,False,False,Continuation numbering RR-21 to RR-40
+RR-35,Radiating Rookies,Sung-Mun Song,San Diego Padres,False,False,False,Continuation numbering RR-21 to RR-40
+RR-36,Radiating Rookies,Payton Tolle,Boston Red Sox,False,False,False,Continuation numbering RR-21 to RR-40
+RR-37,Radiating Rookies,Brandon Valenzuela,Toronto Blue Jays,False,False,False,Continuation numbering RR-21 to RR-40
+RR-38,Radiating Rookies,Owen Caissie,Miami Marlins,False,False,False,Continuation numbering RR-21 to RR-40
+RR-39,Radiating Rookies,Parker Messick,Cleveland Guardians,False,False,False,Continuation numbering RR-21 to RR-40
+RR-40,Radiating Rookies,Cam Schlittler,New York Yankees,False,False,False,Continuation numbering RR-21 to RR-40
+RVA-26,Rivalries Away,Derek Jeter,New York Yankees,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-27,Rivalries Away,Pete Crow-Armstrong,Chicago Cubs,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-28,Rivalries Away,Shohei Ohtani,Los Angeles Dodgers,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-29,Rivalries Away,Mookie Betts,Los Angeles Dodgers,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-30,Rivalries Away,Bryce Harper,Philadelphia Phillies,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-31,Rivalries Away,Shota Imanaga,Chicago Cubs,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-32,Rivalries Away,Aaron Judge,New York Yankees,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-33,Rivalries Away,Juan Soto,New York Mets,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-34,Rivalries Away,Jacob Misiorowski,Milwaukee Brewers,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-35,Rivalries Away,Roman Anthony,Boston Red Sox,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-36,Rivalries Away,Travis Bazzana,Cleveland Guardians,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-37,Rivalries Away,Carlton Fisk,Boston Red Sox,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-38,Rivalries Away,Roger Clemens,New York Yankees,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-39,Rivalries Away,Yordan Alvarez,Houston Astros,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-40,Rivalries Away,Sandy Koufax,Los Angeles Dodgers,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-41,Rivalries Away,Sal Stewart,Cincinnati Reds,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-42,Rivalries Away,Yogi Berra,New York Yankees,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-43,Rivalries Away,Ben Rice,New York Yankees,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-44,Rivalries Away,Shawn Green,Toronto Blue Jays,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-45,Rivalries Away,Tony Gwynn,San Diego Padres,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-46,Rivalries Away,Mike Schmidt,Philadelphia Phillies,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-47,Rivalries Away,Hideki Matsui,New York Yankees,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-48,Rivalries Away,Mark McGwire,Athletics,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-49,Rivalries Away,Cecil Fielder,Detroit Tigers,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVA-50,Rivalries Away,Steve Garvey,Los Angeles Dodgers,False,False,False,Mega / Value Blaster exclusive; continuation numbering RVA-26 to RVA-50
+RVH-26,Rivalries Home,Pedro Martinez,Boston Red Sox,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-27,Rivalries Home,Jordan Walker,St. Louis Cardinals,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-28,Rivalries Home,Fernando Tatis Jr.,San Diego Padres,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-29,Rivalries Home,Manny Machado,San Diego Padres,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-30,Rivalries Home,Paul Skenes,Pittsburgh Pirates,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-31,Rivalries Home,Munetaka Murakami,Chicago White Sox,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-32,Rivalries Home,Juan Soto,New York Mets,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-33,Rivalries Home,Ronald Acuña Jr.,Atlanta Braves,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-34,Rivalries Home,JJ Wetherholt,St. Louis Cardinals,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-35,Rivalries Home,Cam Schlittler,New York Yankees,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-36,Rivalries Home,Kevin McGonigle,Detroit Tigers,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-37,Rivalries Home,Lou Piniella,New York Yankees,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-38,Rivalries Home,Manny Ramirez,Boston Red Sox,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-39,Rivalries Home,Corey Seager,Texas Rangers,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-40,Rivalries Home,Willie Mays,San Francisco Giants,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-41,Rivalries Home,Konnor Griffin,Pittsburgh Pirates,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-42,Rivalries Home,Johnny Mize,New York Giants,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-43,Rivalries Home,Junior Caminero,Tampa Bay Rays,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-44,Rivalries Home,Vladimir Guerrero,Montreal Expos,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-45,Rivalries Home,Greg Maddux,Atlanta Braves,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-46,Rivalries Home,Joe Torre,New York Mets,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-47,Rivalries Home,Ichiro,Seattle Mariners,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-48,Rivalries Home,Will Clark,San Francisco Giants,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-49,Rivalries Home,Kirby Puckett,Minnesota Twins,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+RVH-50,Rivalries Home,Johnny Bench,Cincinnati Reds,False,False,False,Hobby / Jumbo exclusive; continuation numbering RVH-26 to RVH-50
+SE-21,Shadow Etch,Aaron Judge,New York Yankees,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-22,Shadow Etch,Paul Skenes,Pittsburgh Pirates,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-23,Shadow Etch,Bobby Witt Jr.,Kansas City Royals,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-24,Shadow Etch,Freddie Freeman,Los Angeles Dodgers,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-25,Shadow Etch,Julio Rodríguez,Seattle Mariners,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-26,Shadow Etch,Corbin Carroll,Arizona Diamondbacks,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-27,Shadow Etch,Mike Trout,Los Angeles Angels,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-28,Shadow Etch,Kyle Tucker,Los Angeles Dodgers,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-29,Shadow Etch,Gunnar Henderson,Baltimore Orioles,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-30,Shadow Etch,Yoshinobu Yamamoto,Los Angeles Dodgers,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-31,Shadow Etch,Carson Benge,New York Mets,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-32,Shadow Etch,JJ Wetherholt,St. Louis Cardinals,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-33,Shadow Etch,Kevin McGonigle,Detroit Tigers,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-34,Shadow Etch,Sal Stewart,Cincinnati Reds,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-35,Shadow Etch,Colson Montgomery,Chicago White Sox,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-36,Shadow Etch,Konnor Griffin,Pittsburgh Pirates,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-37,Shadow Etch,Travis Bazzana,Cleveland Guardians,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-38,Shadow Etch,Bryce Eldridge,San Francisco Giants,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-39,Shadow Etch,Trey Yesavage,Toronto Blue Jays,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+SE-40,Shadow Etch,Bubba Chandler,Pittsburgh Pirates,False,False,False,Hobby / Jumbo / Breaker Delight exclusive; continuation numbering SE-21 to SE-40
+TCE-31,Topps Chrome Expose,Jordan Walker,St. Louis Cardinals,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-32,Topps Chrome Expose,James Wood,Washington Nationals,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-33,Topps Chrome Expose,Corbin Carroll,Arizona Diamondbacks,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-34,Topps Chrome Expose,Vladimir Guerrero Jr.,Toronto Blue Jays,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-35,Topps Chrome Expose,Aaron Judge,New York Yankees,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-36,Topps Chrome Expose,José Ramírez,Cleveland Guardians,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-37,Topps Chrome Expose,Julio Rodríguez,Seattle Mariners,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-38,Topps Chrome Expose,Tarik Skubal,Detroit Tigers,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-39,Topps Chrome Expose,Juan Soto,New York Mets,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-40,Topps Chrome Expose,Yoshinobu Yamamoto,Los Angeles Dodgers,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-41,Topps Chrome Expose,Nick Kurtz,Athletics,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-42,Topps Chrome Expose,Gunnar Henderson,Baltimore Orioles,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-43,Topps Chrome Expose,Fernando Tatis Jr.,San Diego Padres,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-44,Topps Chrome Expose,Pete Alonso,Baltimore Orioles,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-45,Topps Chrome Expose,Ketel Marte,Arizona Diamondbacks,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-46,Topps Chrome Expose,Kyle Tucker,Los Angeles Dodgers,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-47,Topps Chrome Expose,Jackson Merrill,San Diego Padres,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-48,Topps Chrome Expose,Ben Rice,New York Yankees,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-49,Topps Chrome Expose,JJ Wetherholt,St. Louis Cardinals,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-50,Topps Chrome Expose,Justin Crawford,Philadelphia Phillies,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-51,Topps Chrome Expose,Andrew Painter,Philadelphia Phillies,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-52,Topps Chrome Expose,Konnor Griffin,Pittsburgh Pirates,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-53,Topps Chrome Expose,Bryce Eldridge,San Francisco Giants,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-54,Topps Chrome Expose,Chase DeLauter,Cleveland Guardians,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-55,Topps Chrome Expose,Kyle Teel,Chicago White Sox,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-56,Topps Chrome Expose,Samuel Basallo,Baltimore Orioles,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-57,Topps Chrome Expose,Noah Schultz,Chicago White Sox,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-58,Topps Chrome Expose,Carson Benge,New York Mets,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-59,Topps Chrome Expose,Travis Bazzana,Cleveland Guardians,False,False,False,Continuation numbering TCE-31 to TCE-60
+TCE-60,Topps Chrome Expose,Kevin McGonigle,Detroit Tigers,False,False,False,Continuation numbering TCE-31 to TCE-60
+V-1,Vibin,Jackson Holliday,Baltimore Orioles,False,False,False,Mega / Value Blaster exclusive
+V-2,Vibin,Jackson Chourio,Milwaukee Brewers,False,False,False,Mega / Value Blaster exclusive
+V-3,Vibin,Freddie Freeman,Los Angeles Dodgers,False,False,False,Mega / Value Blaster exclusive
+V-4,Vibin,Jackson Merrill,San Diego Padres,False,False,False,Mega / Value Blaster exclusive
+V-5,Vibin,Ben Rice,New York Yankees,False,False,False,Mega / Value Blaster exclusive
+V-6,Vibin,Jazz Chisholm Jr.,New York Yankees,False,False,False,Mega / Value Blaster exclusive
+V-7,Vibin,Bryce Harper,Philadelphia Phillies,False,False,False,Mega / Value Blaster exclusive
+V-8,Vibin,Fernando Tatis Jr.,San Diego Padres,False,False,False,Mega / Value Blaster exclusive
+V-9,Vibin,Mookie Betts,Los Angeles Dodgers,False,False,False,Mega / Value Blaster exclusive
+V-10,Vibin,Lawrence Butler,Athletics,False,False,False,Mega / Value Blaster exclusive
+V-11,Vibin,Vladimir Guerrero Jr.,Toronto Blue Jays,False,False,False,Mega / Value Blaster exclusive
+V-12,Vibin,Ronald Acuña Jr.,Atlanta Braves,False,False,False,Mega / Value Blaster exclusive
+V-13,Vibin,Oneil Cruz,Pittsburgh Pirates,False,False,False,Mega / Value Blaster exclusive
+V-14,Vibin,Elly De La Cruz,Cincinnati Reds,False,False,False,Mega / Value Blaster exclusive
+V-15,Vibin,Junior Caminero,Tampa Bay Rays,False,False,False,Mega / Value Blaster exclusive
+V-16,Vibin,Masyn Winn,St. Louis Cardinals,False,False,False,Mega / Value Blaster exclusive
+V-17,Vibin,Randy Arozarena,Seattle Mariners,False,False,False,Mega / Value Blaster exclusive
+V-18,Vibin,Byron Buxton,Minnesota Twins,False,False,False,Mega / Value Blaster exclusive
+V-19,Vibin,Munetaka Murakami,Chicago White Sox,False,False,False,Mega / Value Blaster exclusive
+V-20,Vibin,Roman Anthony,Boston Red Sox,False,False,False,Mega / Value Blaster exclusive
+V-21,Vibin,Jac Caglianone,Kansas City Royals,False,False,False,Mega / Value Blaster exclusive
+V-22,Vibin,Konnor Griffin,Pittsburgh Pirates,False,False,False,Mega / Value Blaster exclusive
+V-23,Vibin,Travis Bazzana,Cleveland Guardians,False,False,False,Mega / Value Blaster exclusive
+V-24,Vibin,Chase DeLauter,Cleveland Guardians,False,False,False,Mega / Value Blaster exclusive
+V-25,Vibin,Sal Stewart,Cincinnati Reds,False,False,False,Mega / Value Blaster exclusive
+WS-26,Wild Style,Jacob Wilson,Athletics,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-27,Wild Style,Ronald Acuña Jr.,Atlanta Braves,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-28,Wild Style,Elly De La Cruz,Cincinnati Reds,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-29,Wild Style,Vladimir Guerrero Jr.,Toronto Blue Jays,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-30,Wild Style,Gunnar Henderson,Baltimore Orioles,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-31,Wild Style,Mike Trout,Los Angeles Angels,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-32,Wild Style,Travis Bazzana,Cleveland Guardians,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-33,Wild Style,Carson Benge,New York Mets,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-34,Wild Style,JJ Wetherholt,St. Louis Cardinals,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-35,Wild Style,Sal Stewart,Cincinnati Reds,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-36,Wild Style,Konnor Griffin,Pittsburgh Pirates,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-37,Wild Style,Chase DeLauter,Cleveland Guardians,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-38,Wild Style,Jordan Walker,St. Louis Cardinals,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-39,Wild Style,Bryce Eldridge,San Francisco Giants,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-40,Wild Style,Kyle Teel,Chicago White Sox,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-41,Wild Style,Yordan Alvarez,Houston Astros,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-42,Wild Style,Cody Bellinger,New York Yankees,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-43,Wild Style,Kyle Schwarber,Philadelphia Phillies,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-44,Wild Style,Ben Rice,New York Yankees,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-45,Wild Style,Noah Schultz,Chicago White Sox,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-46,Wild Style,Drake Baldwin,Atlanta Braves,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-47,Wild Style,Paul Skenes,Pittsburgh Pirates,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-48,Wild Style,Nolan McLean,New York Mets,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-49,Wild Style,Trey Yesavage,Toronto Blue Jays,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WS-50,Wild Style,Cam Schlittler,New York Yankees,False,False,False,Hobby / Jumbo exclusive; continuation numbering WS-26 to WS-50
+WC-26,Wrecking Crew,Munetaka Murakami,Chicago White Sox,False,False,False,Continuation numbering WC-26 to WC-55
+WC-27,Wrecking Crew,Junior Caminero,Tampa Bay Rays,False,False,False,Continuation numbering WC-26 to WC-55
+WC-28,Wrecking Crew,Sal Stewart,Cincinnati Reds,False,False,False,Continuation numbering WC-26 to WC-55
+WC-29,Wrecking Crew,Drake Baldwin,Atlanta Braves,False,False,False,Continuation numbering WC-26 to WC-55
+WC-30,Wrecking Crew,Jordan Walker,St. Louis Cardinals,False,False,False,Continuation numbering WC-26 to WC-55
+WC-31,Wrecking Crew,James Wood,Washington Nationals,False,False,False,Continuation numbering WC-26 to WC-55
+WC-32,Wrecking Crew,Ben Rice,New York Yankees,False,False,False,Continuation numbering WC-26 to WC-55
+WC-33,Wrecking Crew,Yordan Alvarez,Houston Astros,False,False,False,Continuation numbering WC-26 to WC-55
+WC-34,Wrecking Crew,Vladimir Guerrero Jr.,Toronto Blue Jays,False,False,False,Continuation numbering WC-26 to WC-55
+WC-35,Wrecking Crew,Manny Machado,San Diego Padres,False,False,False,Continuation numbering WC-26 to WC-55
+WC-36,Wrecking Crew,Julio Rodríguez,Seattle Mariners,False,False,False,Continuation numbering WC-26 to WC-55
+WC-37,Wrecking Crew,Kazuma Okamoto,Toronto Blue Jays,False,False,False,Continuation numbering WC-26 to WC-55
+WC-38,Wrecking Crew,Juan Soto,New York Mets,False,False,False,Continuation numbering WC-26 to WC-55
+WC-39,Wrecking Crew,Gunnar Henderson,Baltimore Orioles,False,False,False,Continuation numbering WC-26 to WC-55
+WC-40,Wrecking Crew,JJ Wetherholt,St. Louis Cardinals,False,False,False,Continuation numbering WC-26 to WC-55
+WC-41,Wrecking Crew,Kevin McGonigle,Detroit Tigers,False,False,False,Continuation numbering WC-26 to WC-55
+WC-42,Wrecking Crew,Konnor Griffin,Pittsburgh Pirates,False,False,False,Continuation numbering WC-26 to WC-55
+WC-43,Wrecking Crew,Hunter Goodman,Colorado Rockies,False,False,False,Continuation numbering WC-26 to WC-55
+WC-44,Wrecking Crew,Shea Langeliers,Athletics,False,False,False,Continuation numbering WC-26 to WC-55
+WC-45,Wrecking Crew,Matt Olson,Atlanta Braves,False,False,False,Continuation numbering WC-26 to WC-55
+WC-46,Wrecking Crew,Jazz Chisholm Jr.,New York Yankees,False,False,False,Continuation numbering WC-26 to WC-55
+WC-47,Wrecking Crew,Pete Alonso,Baltimore Orioles,False,False,False,Continuation numbering WC-26 to WC-55
+WC-48,Wrecking Crew,Mookie Betts,Los Angeles Dodgers,False,False,False,Continuation numbering WC-26 to WC-55
+WC-49,Wrecking Crew,Kyle Tucker,Los Angeles Dodgers,False,False,False,Continuation numbering WC-26 to WC-55
+WC-50,Wrecking Crew,Nolan Arenado,Arizona Diamondbacks,False,False,False,Continuation numbering WC-26 to WC-55
+WC-51,Wrecking Crew,Rafael Devers,San Francisco Giants,False,False,False,Continuation numbering WC-26 to WC-55
+WC-52,Wrecking Crew,Cody Bellinger,New York Yankees,False,False,False,Continuation numbering WC-26 to WC-55
+WC-53,Wrecking Crew,Austin Riley,Atlanta Braves,False,False,False,Continuation numbering WC-26 to WC-55
+WC-54,Wrecking Crew,Ronald Acuña Jr.,Atlanta Braves,False,False,False,Continuation numbering WC-26 to WC-55
+WC-55,Wrecking Crew,Paul Goldschmidt,New York Yankees,False,False,False,Continuation numbering WC-26 to WC-55
