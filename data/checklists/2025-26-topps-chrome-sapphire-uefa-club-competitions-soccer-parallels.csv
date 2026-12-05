@@ -1,0 +1,33 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Green Sapphire,99,False,False
+Base,Purple Sapphire,75,False,False
+Base,Gold Sapphire,50,False,False
+Base,Orange Sapphire,25,False,False
+Base,Black Sapphire,10,False,False
+Base,Red Sapphire,5,False,False
+Base,Padparadscha Sapphire,1,False,False
+Chrome Autographs Sapphire,Green Sapphire,99,True,False
+Chrome Autographs Sapphire,Purple Sapphire,75,True,False
+Chrome Autographs Sapphire,Gold Sapphire,50,True,False
+Chrome Autographs Sapphire,Orange Sapphire,25,True,False
+Chrome Autographs Sapphire,Black Sapphire,10,True,False
+Chrome Autographs Sapphire,Red Sapphire,5,True,False
+Chrome Autographs Sapphire,Padparadscha Sapphire,1,True,False
+Chrome Legends Autographs Sapphire,Gold Sapphire,50,True,False
+Chrome Legends Autographs Sapphire,Orange Sapphire,25,True,False
+Chrome Legends Autographs Sapphire,Black Sapphire,10,True,False
+Chrome Legends Autographs Sapphire,Red Sapphire,5,True,False
+Chrome Legends Autographs Sapphire,Padparadscha Sapphire,1,True,False
+Future Stars Autographs Sapphire,Gold Sapphire,50,True,False
+Future Stars Autographs Sapphire,Orange Sapphire,25,True,False
+Future Stars Autographs Sapphire,Black Sapphire,10,True,False
+Future Stars Autographs Sapphire,Red Sapphire,5,True,False
+Future Stars Autographs Sapphire,Padparadscha Sapphire,1,True,False
+Sapphire Selections Autographs,Black Sapphire,10,True,False
+Sapphire Selections Autographs,Red Sapphire,5,True,False
+Sapphire Selections Autographs,Padparadscha Sapphire,1,True,False
+Infinite Sapphire,Padparadscha Sapphire,1,False,False
+Sapphire Selections,Orange Sapphire,25,False,False
+Sapphire Selections,Black Sapphire,10,False,False
+Sapphire Selections,Red Sapphire,5,False,False
+Sapphire Selections,Padparadscha Sapphire,1,False,False
