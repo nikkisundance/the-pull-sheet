@@ -1,0 +1,13 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Gold Foil Patch,8,False,True
+Base,Red Foil Patch,4,False,True
+Base,Green Foil Patch,3,False,True
+Base,Black Foil Patch,1,False,True
+Base,Gold Spectrum Foil Auto,12,True,False
+Base,Black Foil Auto,1,True,False
+Base Rookie,Gold Foil Auto Patch,24,True,True
+Base Rookie,Red Foil Tag Auto Patch,4,True,True
+Base Rookie,Green Foil Button Auto Patch,3,True,True
+Base Rookie,Black Foil Shield Auto Patch,1,True,True
+Base Rookie,Gold Spectrum Foil Auto,36,True,False
+Base Rookie,Black Foil Auto,1,True,False
