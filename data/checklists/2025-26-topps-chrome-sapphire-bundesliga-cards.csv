@@ -1,0 +1,342 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Chrislain Matsima,FC Augsburg,False,False,False,,Soccer
+2,Base,Mert Kömür,FC Augsburg,False,False,False,,Soccer
+3,Base,Alexis Claude-Maurice,FC Augsburg,False,False,False,,Soccer
+4,Base,Ismaël Gharbi,FC Augsburg,False,False,False,,Soccer
+5,Base,Samuel Essende,FC Augsburg,False,False,False,,Soccer
+6,Base,Tom Rothe,1. FC Union Berlin,False,False,False,,Soccer
+7,Base,Leopold Querfeld,1. FC Union Berlin,False,False,False,,Soccer
+8,Base,Ilyas Ansah,1. FC Union Berlin,False,False,False,,Soccer
+9,Base,Oliver Burke,1. FC Union Berlin,False,False,False,,Soccer
+10,Base,Andrej Ilić,1. FC Union Berlin,True,False,False,,Soccer
+11,Base,Victor Boniface,1. FC Union Berlin,False,False,False,,Soccer
+12,Base,Yukinari Sugawara,SV Werder Bremen,False,False,False,,Soccer
+13,Base,Karim Coulibaly,SV Werder Bremen,True,False,False,,Soccer
+14,Base,Patrice Čović,SV Werder Bremen,True,False,False,Name rendered inconsistently across source checklists (also seen as a garbled encoding); Werder Bremen RC,Soccer
+15,Base,Cameron Puertas,SV Werder Bremen,False,False,False,,Soccer
+16,Base,Daniel Svensson,Borussia Dortmund,True,False,False,,Soccer
+17,Base,Nico Schlotterbeck,Borussia Dortmund,False,False,False,,Soccer
+18,Base,Jobe Bellingham,Borussia Dortmund,True,False,False,,Soccer
+19,Base,Karim Adeyemi,Borussia Dortmund,False,False,False,,Soccer
+20,Base,Ousmane Diallo,Borussia Dortmund,True,False,False,,Soccer
+21,Base,Carney Chukwuemeka,Borussia Dortmund,False,False,False,,Soccer
+22,Base,Serhou Guirassy,Borussia Dortmund,False,False,False,,Soccer
+23,Base,Nathaniel Brown,Eintracht Frankfurt,False,False,False,,Soccer
+24,Base,Ritsu Doan,Eintracht Frankfurt,False,False,False,,Soccer
+25,Base,Hugo Larsson,Eintracht Frankfurt,False,False,False,,Soccer
+26,Base,Jean-Mattéo Bahoya,Eintracht Frankfurt,False,False,False,,Soccer
+27,Base,Can Uzun,Eintracht Frankfurt,False,False,False,,Soccer
+28,Base,Jonathan Burkardt,Eintracht Frankfurt,False,False,False,,Soccer
+29,Base,Noah Atubolu,SC Freiburg,False,False,False,,Soccer
+30,Base,Cyriaque Irié,SC Freiburg,True,False,False,,Soccer
+31,Base,Johan Manzambi,SC Freiburg,False,False,False,,Soccer
+32,Base,Yuito Suzuki,SC Freiburg,False,False,False,,Soccer
+33,Base,Igor Matanović,SC Freiburg,False,False,False,,Soccer
+34,Base,Wisdom Mike,FC Bayern München,True,False,False,,Soccer
+35,Base,Luka Vušković,Hamburger SV,True,False,False,,Soccer
+36,Base,Fábio Vieira,Hamburger SV,False,False,False,,Soccer
+37,Base,Albert Lokonga,Hamburger SV,False,False,False,,Soccer
+38,Base,Jean-Luc Dompé,Hamburger SV,False,False,False,,Soccer
+39,Base,Ransford-Yeboah Königsdörffer,Hamburger SV,False,False,False,,Soccer
+40,Base,Patrick Mainka,1. FC Heidenheim 1846,False,False,False,,Soccer
+41,Base,Diant Ramaj,1. FC Heidenheim 1846,False,False,False,,Soccer
+42,Base,Mathias Honsak,1. FC Heidenheim 1846,False,False,False,,Soccer
+43,Base,Arijon Ibrahimović,1. FC Heidenheim 1846,False,False,False,,Soccer
+44,Base,Budu Zivzivadze,1. FC Heidenheim 1846,False,False,False,,Soccer
+45,Base,Leon Avdullahu,TSG Hoffenheim,True,False,False,,Soccer
+46,Base,Fisnik Asllani,TSG Hoffenheim,True,False,False,,Soccer
+47,Base,Bazoumana Touré,TSG Hoffenheim,True,False,False,,Soccer
+48,Base,Muhammed Damar,TSG Hoffenheim,False,False,False,,Soccer
+49,Base,Max Moerstedt,TSG Hoffenheim,False,False,False,,Soccer
+50,Base,Saïd El Mala,1. FC Köln,True,False,False,,Soccer
+51,Base,Ísak Jóhannesson,1. FC Köln,False,False,False,,Soccer
+52,Base,Rav van den Berg,1. FC Köln,True,False,False,,Soccer
+53,Base,Ragnar Ache,1. FC Köln,False,False,False,,Soccer
+54,Base,Eric Martel,1. FC Köln,False,False,False,,Soccer
+55,Base,Rômulo Cardoso,RB Leipzig,True,False,False,,Soccer
+56,Base,Ezechiel Banzuzi,RB Leipzig,True,False,False,,Soccer
+57,Base,Assan Ouédraogo,RB Leipzig,False,False,False,,Soccer
+58,Base,Johan Bakayoko,RB Leipzig,False,False,False,,Soccer
+59,Base,Yan Diomande,RB Leipzig,True,False,False,,Soccer
+60,Base,Conrad Harder,RB Leipzig,False,False,False,,Soccer
+61,Base,Antonio Nusa,RB Leipzig,False,False,False,,Soccer
+62,Base,Jarell Quansah,Bayer 04 Leverkusen,False,False,False,,Soccer
+63,Base,Axel Tape,Bayer 04 Leverkusen,True,False,False,,Soccer
+64,Base,Ernest Poku,Bayer 04 Leverkusen,True,False,False,,Soccer
+65,Base,Malik Tillman,Bayer 04 Leverkusen,False,False,False,,Soccer
+66,Base,Eliesse Ben Seghir,Bayer 04 Leverkusen,False,False,False,,Soccer
+67,Base,Christian Kofane,Bayer 04 Leverkusen,True,False,False,,Soccer
+68,Base,Claudio Echeverri,Bayer 04 Leverkusen,True,False,False,,Soccer
+69,Base,Kaishu Sano,1. FSV Mainz 05,False,False,False,,Soccer
+70,Base,Nadiem Amiri,1. FSV Mainz 05,False,False,False,,Soccer
+71,Base,Sota Kawasaki,1. FSV Mainz 05,False,False,False,,Soccer
+72,Base,Benedict Hollerbach,1. FSV Mainz 05,False,False,False,,Soccer
+73,Base,Paul Nebel,1. FSV Mainz 05,False,False,False,,Soccer
+74,Base,Kevin Diks,Borussia Mönchengladbach,False,False,False,,Soccer
+75,Base,Rocco Reitz,Borussia Mönchengladbach,False,False,False,,Soccer
+76,Base,Jens Castrop,Borussia Mönchengladbach,True,False,False,,Soccer
+77,Base,Wael Mohya,Borussia Mönchengladbach,True,False,False,,Soccer
+78,Base,Tim Kleindienst,Borussia Mönchengladbach,False,False,False,,Soccer
+79,Base,Nicolas Jackson,FC Bayern München,False,False,False,,Soccer
+80,Base,Michael Olise,FC Bayern München,False,False,False,,Soccer
+81,Base,Jamal Musiala,FC Bayern München,False,False,False,,Soccer
+82,Base,Lennart Karl,FC Bayern München,True,False,False,,Soccer
+83,Base,Luis Díaz,FC Bayern München,False,False,False,,Soccer
+84,Base,Harry Kane,FC Bayern München,False,False,False,,Soccer
+85,Base,Joshua Kimmich,FC St. Pauli,False,False,False,,Soccer
+86,Base,Eric Smith,FC St. Pauli,False,False,False,,Soccer
+87,Base,Louis Oppie,FC St. Pauli,True,False,False,,Soccer
+88,Base,Joel Chima Fujita,FC St. Pauli,False,False,False,,Soccer
+89,Base,Danel Sinani,FC St. Pauli,True,False,False,,Soccer
+90,Base,Andréas Hountondji,FC St. Pauli,True,False,False,,Soccer
+91,Base,Chema,VfB Stuttgart,True,False,False,,Soccer
+92,Base,Angelo Stiller,VfB Stuttgart,False,False,False,,Soccer
+93,Base,Finn Jeltsch,VfB Stuttgart,True,False,False,,Soccer
+94,Base,Lazar Jovanović,VfB Stuttgart,True,False,False,,Soccer
+95,Base,Bilal El Khannouss,VfB Stuttgart,False,False,False,,Soccer
+96,Base,Konstantinos Koulierakis,VfL Wolfsburg,False,False,False,,Soccer
+97,Base,Vinicius Souza,VfL Wolfsburg,False,False,False,,Soccer
+98,Base,Mohammed Amoura,VfL Wolfsburg,False,False,False,,Soccer
+99,Base,Adam Daghim,VfL Wolfsburg,False,False,False,,Soccer
+100,Base,Christian Eriksen,VfL Wolfsburg,False,False,False,,Soccer
+BA-ACM,Base Autographs,Alexis Claude-Maurice,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-ADH,Base Autographs,Adam Hložek,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AG,Base Autographs,Aleix García,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AGR,Base Autographs,Alejandro Grimaldo,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AH,Base Autographs,Andréas Hountondji,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AHL,Base Autographs,Aleksandr Hleb,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AI,Base Autographs,Andrej Ilić,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AIB,Base Autographs,Arijon Ibrahimović,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AK,Base Autographs,Ansgar Knauff,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AKA,Base Autographs,Atakan Karazor,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AKE,Base Autographs,Aljoscha Kemlein,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AKR,Base Autographs,Andrej Kramarić,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AM,Base Autographs,Andrija Maksimović,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AN,Base Autographs,Antonio Nusa,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AO,Base Autographs,Assan Ouédraogo,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AP,Base Autographs,Aleksandar Pavlović,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AR,Base Autographs,Arthur,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-ARL,Base Autographs,Alexander Røssing-Lelesiit,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AS,Base Autographs,Angelo Stiller,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-ASA,Base Autographs,Alejo Sarco,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-ASO,Base Autographs,Andreas Skov Olsen,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-AZ,Base Autographs,Aaron Zehnter,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-BD,Base Autographs,Bence Dardai,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-BE,Base Autographs,Bernardo,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-BH,Base Autographs,Benedict Hollerbach,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-BO,Base Autographs,Bruno Ogbus,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-BSC,Base Autographs,Bernd Schneider,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-BT,Base Autographs,Bazoumana Touré,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-BZ,Base Autographs,Budu Zivzivadze,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-CB,Base Autographs,Christoph Baumgartner,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-CC,Base Autographs,Carney Chukwuemeka,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-CCA,Base Autographs,Cole Campbell,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-CH,Base Autographs,Conrad Harder,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-CI,Base Autographs,Cyriaque Irié,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-CK,Base Autographs,Christian Kofane,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-CL,Base Autographs,Castello Lukeba,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-CM,Base Autographs,Chrislain Matsima,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-CU,Base Autographs,Can Uzun,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-DE,Base Autographs,Daniel Elfadli,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-DP,Base Autographs,Dzenan Pejcinovic,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-DS,Base Autographs,Daniel Svensson,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-DSC,Base Autographs,Derry Scherhant,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-DU,Base Autographs,Dayot Upamecano,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-DUN,Base Autographs,Deniz Undav,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-EBA,Base Autographs,Ezechiel Banzuzi,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-ECB,Base Autographs,El Chadaille Bitshiabu,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-ED,Base Autographs,Ermedin Demirović,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-EM,Base Autographs,Eric Martel,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-ES,Base Autographs,Elias Saad,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-ESD,Base Autographs,Eren Sami Dinkçi,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-ESM,Base Autographs,Eric Smith,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-ET,Base Autographs,Edmond Tapsoba,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-EW,Base Autographs,Elye Wahi,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-EWE,Base Autographs,Ewerthon,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-FA,Base Autographs,Fisnik Asllani,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-FB,Base Autographs,Fredi Bobic,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-FC,Base Autographs,Farès Chaïbi,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-FH,Base Autographs,Franck Honorat,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-FN,Base Autographs,Felix Nmecha,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-FV,Base Autographs,Fábio Vieira,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-GA,Base Autographs,Gerald Asamoah,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-GK,Base Autographs,Gregor Kobel,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-GP,Base Autographs,Grischa Prömel,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-HK,Base Autographs,Harry Kane,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-HL,Base Autographs,Hugo Larsson,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-IA,Base Autographs,Ilyas Ansah,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-IJ,Base Autographs,Ísak Jóhannesson,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-IM,Base Autographs,Igor Matanović,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-IMA,Base Autographs,Ibrahim Maza,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JB,Base Autographs,Jobe Bellingham,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JBA,Base Autographs,Johan Bakayoko,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JBE,Base Autographs,Jeanuël Belocian,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JBR,Base Autographs,Julian Brandt,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JBU,Base Autographs,Jonathan Burkardt,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JC,Base Autographs,Jens Castrop,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JI,Base Autographs,Jackson Irvine,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JJ,Base Autographs,Josip Juranovic,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JK,Base Autographs,Jakub Kamiński,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JKI,Base Autographs,Joshua Kimmich,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JLD,Base Autographs,Jean-Luc Dompé,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JM,Base Autographs,Jamal Musiala,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JMA,Base Autographs,Joakim Mæhle,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JMB,Base Autographs,Jean-Mattéo Bahoya,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JN,Base Autographs,Justin Njinmah,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JNO,Base Autographs,Jens Nowotny,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JQ,Base Autographs,Jarell Quansah,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JR,Base Autographs,Julian Ryerson,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JS,Base Autographs,Jens Stage,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JSA,Base Autographs,James Sands,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JSL,Base Autographs,Jae-sung Lee,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JST,Base Autographs,Josip Stanišić,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-JT,Base Autographs,Jonathan Tah,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-KA,Base Autographs,Karim Adeyemi,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-KB,Base Autographs,Krassimir Balakov,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-KCO,Base Autographs,Karim Coulibaly,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-KDI,Base Autographs,Kevin Diks,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-KK,Base Autographs,Konstantinos Koulierakis,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-KL,Base Autographs,Konrad Laimer,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-KSA,Base Autographs,Kaishu Sano,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-KSC,Base Autographs,Keven Schlotterbeck,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-LA,Base Autographs,Leon Avdullahu,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-LD,Base Autographs,Luis Díaz,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-LEM,Base Autographs,Lennard Maloney,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-LK,Base Autographs,Lennart Karl,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-LM,Base Autographs,Lovro Majer,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-LMA,Base Autographs,Linton Maina,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-LO,Base Autographs,Louis Oppie,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-LQ,Base Autographs,Leopold Querfeld,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-LU,Base Autographs,Lukas Ullrich,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-LV,Base Autographs,Luka Vušković,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MAM,Base Autographs,Mohammed Amoura,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MB,Base Autographs,Maximilian Beier,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MBU,Base Autographs,Marius Bülter,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MD,Base Autographs,Muhammed Damar,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MF,Base Autographs,Max Finkgräfe,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MFR,Base Autographs,Marco Friedl,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MG,Base Autographs,Mario Götze,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MGI,Base Autographs,Matthias Ginter,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MGR,Base Autographs,Marco Grüll,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MH,Base Autographs,Mathias Honsak,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MJ,Base Autographs,Moritz Jenz,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MJK,Base Autographs,Minjae Kim,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MK,Base Autographs,Mert Kömür,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MKL,Base Autographs,Miroslav Klose,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MM,Base Autographs,Miro Muheim,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MMO,Base Autographs,Max Moerstedt,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MO,Base Autographs,Michael Olise,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MP,Base Autographs,Mladen Petrić,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MT,Base Autographs,Malik Tillman,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MTE,Base Autographs,Martin Terrier,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MW,Base Autographs,Marius Wolf,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-MWO,Base Autographs,Maximilian Wöber,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-NA,Base Autographs,Noah Atubolu,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-NAL,Base Autographs,Naldo,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-NAM,Base Autographs,Nadiem Amiri,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-NB,Base Autographs,Nathaniel Brown,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-NBA,Base Autographs,Noahkai Banks,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-NBE,Base Autographs,Niklas Beste,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-NC,Base Autographs,Nicolas Capaldo,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-NCO,Base Autographs,Nnamdi Collins,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-ND,Base Autographs,Noah Darvich,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-NJ,Base Autographs,Nicolas Jackson,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-NS,Base Autographs,Nico Schlotterbeck,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-NSE,Base Autographs,Nicolas Seiwald,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-NW,Base Autographs,Nelson Weiper,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-OB,Base Autographs,Oliver Burke,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-OD,Base Autographs,Ousmane Diallo,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-PC,Base Autographs,Patrice Čović,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-PG,Base Autographs,Pascal Groß,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-PL,Base Autographs,Philipp Lienhart,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-PM,Base Autographs,Patrick Mainka,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-PN,Base Autographs,Paul Nebel,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-PS,Base Autographs,Patrik Schick,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-PSA,Base Autographs,Philipp Sander,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-PT,Base Autographs,Phillip Tietz,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-PW,Base Autographs,Patrick Wimmer,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-RA,Base Autographs,Ragnar Ache,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-RAN,Base Autographs,Robert Andrich,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-RC,Base Autographs,Rômulo Cardoso,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-RG,Base Autographs,Robert Glatzel,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-RK,Base Autographs,Rasmus Kristensen,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-RKO,Base Autographs,Robin Koch,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-RP,Base Autographs,Rayan Philippe,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-RR,Base Autographs,Rocco Reitz,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-RS,Base Autographs,Romano Schmid,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-RVO,Base Autographs,Rudi Völler,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-RYK,Base Autographs,Ransford-Yeboah Königsdörffer,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-SA,Base Autographs,Skelly Alvero,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-SE,Base Autographs,Samuel Essende,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-SEM,Base Autographs,Saïd El Mala,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-SG,Base Autographs,Serhou Guirassy,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-SK,Base Autographs,Sota Kawasaki,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-SKA,Base Autographs,Shinji Kagawa,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-SKH,Base Autographs,Sami Khedira,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-SKI,Base Autographs,Stefan Kießling,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-SM,Base Autographs,Shuto Machino,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-TB,Base Autographs,Tom Bischof,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-TF,Base Autographs,Torsten Frings,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-TG,Base Autographs,Tidiam Gomis,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-TK,Base Autographs,Tim Kleindienst,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-TM,Base Autographs,Thomas Müller,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-TR,Base Autographs,Tom Rothe,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-UH,Base Autographs,Uli Hoeneß,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-VBO,Base Autographs,Victor Boniface,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-VG,Base Autographs,Vincenzo Grifo,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-VS,Base Autographs,Vinicius Souza,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-WA,Base Autographs,Waldemar Anton,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-WM,Base Autographs,Wael Mohya,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-XSC,Base Autographs,Xaver Schlager,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-YD,Base Autographs,Yan Diomande,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-YP,Base Autographs,Yussuf Poulsen,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+BA-YS,Base Autographs,Yuito Suzuki,,False,True,False,On-card autograph; 1 per hobby box,Soccer
+SAA-CH,Sapphire Selections Autographs,Conrad Harder,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-CK,Sapphire Selections Autographs,Christian Kofane,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-CU,Sapphire Selections Autographs,Can Uzun,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-EH,Sapphire Selections Autographs,Erling Haaland,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-FB,Sapphire Selections Autographs,Franz Beckenbauer,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-FV,Sapphire Selections Autographs,Fábio Vieira,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-FW,Sapphire Selections Autographs,Florian Wirtz,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-HK,Sapphire Selections Autographs,Harry Kane,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-JB,Sapphire Selections Autographs,Jude Bellingham,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-JBA,Sapphire Selections Autographs,Johan Bakayoko,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-JM,Sapphire Selections Autographs,Jamal Musiala,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-JOB,Sapphire Selections Autographs,Jobe Bellingham,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-LD,Sapphire Selections Autographs,Luis Díaz,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-LK,Sapphire Selections Autographs,Lennart Karl,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-MT,Sapphire Selections Autographs,Malik Tillman,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-MVB,Sapphire Selections Autographs,Mark van Bommel,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-NB,Sapphire Selections Autographs,Nathaniel Brown,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-OD,Sapphire Selections Autographs,Ousmane Diallo,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-ODE,Sapphire Selections Autographs,Ousmane Dembélé,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-OK,Sapphire Selections Autographs,Oliver Kahn,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-SEM,Sapphire Selections Autographs,Saïd El Mala,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-SK,Sapphire Selections Autographs,Stefan Kießling,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-YD,Sapphire Selections Autographs,Yan Diomande,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+SAA-YS,Sapphire Selections Autographs,Yuito Suzuki,,False,True,False,"Short-printed autograph insert, tougher odds than Base Autographs",Soccer
+INS-1,Infinite Sapphire,Michael Olise,,False,False,False,Horizontal die-cut-style insert; 1:80 packs; only parallel is Padparadscha Sapphire 1/1,Soccer
+INS-2,Infinite Sapphire,Jamal Musiala,,False,False,False,Horizontal die-cut-style insert; 1:80 packs; only parallel is Padparadscha Sapphire 1/1,Soccer
+INS-3,Infinite Sapphire,Serhou Guirassy,,False,False,False,Horizontal die-cut-style insert; 1:80 packs; only parallel is Padparadscha Sapphire 1/1,Soccer
+INS-4,Infinite Sapphire,Uwe Seeler,,False,False,False,Horizontal die-cut-style insert; 1:80 packs; only parallel is Padparadscha Sapphire 1/1,Soccer
+INS-5,Infinite Sapphire,Angelo Stiller,,False,False,False,Horizontal die-cut-style insert; 1:80 packs; only parallel is Padparadscha Sapphire 1/1,Soccer
+INS-6,Infinite Sapphire,Malik Tillman,,False,False,False,Horizontal die-cut-style insert; 1:80 packs; only parallel is Padparadscha Sapphire 1/1,Soccer
+INS-7,Infinite Sapphire,Luka Vušković,,False,False,False,Horizontal die-cut-style insert; 1:80 packs; only parallel is Padparadscha Sapphire 1/1,Soccer
+INS-8,Infinite Sapphire,Jobe Bellingham,,False,False,False,Horizontal die-cut-style insert; 1:80 packs; only parallel is Padparadscha Sapphire 1/1,Soccer
+INS-9,Infinite Sapphire,Luis Díaz,,False,False,False,Horizontal die-cut-style insert; 1:80 packs; only parallel is Padparadscha Sapphire 1/1,Soccer
+INS-10,Infinite Sapphire,Claudio Echeverri,,False,False,False,Horizontal die-cut-style insert; 1:80 packs; only parallel is Padparadscha Sapphire 1/1,Soccer
+SAP-1,Sapphire Selections,Erling Haaland,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-2,Sapphire Selections,Jude Bellingham,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-3,Sapphire Selections,Florian Wirtz,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-4,Sapphire Selections,Lennart Karl,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-5,Sapphire Selections,Yan Diomande,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-6,Sapphire Selections,Christian Ziege,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-7,Sapphire Selections,Wisdom Mike,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-8,Sapphire Selections,Nathaniel Brown,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-9,Sapphire Selections,Arjen Robben,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-10,Sapphire Selections,Can Uzun,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-11,Sapphire Selections,Fábio Vieira,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-12,Sapphire Selections,Franz Beckenbauer,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-13,Sapphire Selections,Saïd El Mala,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-14,Sapphire Selections,Harry Kane,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
+SAP-15,Sapphire Selections,Christian Kofane,,False,False,False,Insert featuring Bundesliga stars and legends; 1:40 packs,Soccer
