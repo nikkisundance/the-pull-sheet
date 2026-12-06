@@ -19,7 +19,7 @@
     <tbody>
         {% for card in cards %}
         <tr>
-            <td><a href="{% url 'cards:set_detail' card.set.pk %}">{{ card.set.year }} {{ card.set.manufacturer }} {{ card.set.name }}</a></td>
+            <td><a href="{% url 'cards:set_detail' card.set.pk %}">{{ card.set.display_title }}</a></td>
             <td class="text-muted">{{ card.subset }}</td>
             <td><a class="card-number" href="{% url 'cards:card_detail' card.pk %}">{{ card.card_number }}</a></td>
             <td>

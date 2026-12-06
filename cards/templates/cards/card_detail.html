@@ -6,7 +6,7 @@
 {% block meta_description %}{% filter truncatechars:160 %}{{ card.set }} #{{ card.card_number }} {{ card.subset }}{% if card.players.all %} — {% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% endfor %}{% endif %}. Print runs, parallels, and variations on My Pull Sheet.{% endfilter %}{% endblock %}
 
 {% block content %}
-<a class="back-link" href="{% url 'cards:set_detail' card.set.pk %}">&larr; {{ card.set.year }} {{ card.set.manufacturer }} {{ card.set.name }}</a>
+<a class="back-link" href="{% url 'cards:set_detail' card.set.pk %}">&larr; {{ card.set.display_title }}</a>
 
 <div class="card-detail-header{% if card.image_url %} has-image{% endif %}">
     {% if card.image_url %}
@@ -19,7 +19,7 @@
             {% if card.is_autograph %}<span class="chip chip-auto">Autograph</span>{% endif %}
             {% if card.is_relic %}<span class="chip chip-relic">Relic</span>{% endif %}
         </h2>
-        <p class="subtitle">{{ card.set.year }} {{ card.set.manufacturer }} {{ card.set.name }} &middot; {{ card.subset }}</p>
+        <p class="subtitle">{{ card.set.display_title }} &middot; {{ card.subset }}</p>
 
         <dl class="detail-grid">
             <div>

@@ -81,8 +81,16 @@ class Set(models.Model):
         ordering = ['-year', 'name']
         unique_together = ('name', 'year', 'sport')
 
-    def __str__(self):
+    @property
+    def display_title(self):
+        # Avoids "Topps Topps Series 1"-style duplication for sets whose
+        # name already leads with the manufacturer (e.g. "Topps Chrome").
+        if self.name.lower().startswith(self.manufacturer.name.lower()):
+            return f'{self.year} {self.name}'
         return f'{self.year} {self.manufacturer} {self.name}'
+
+    def __str__(self):
+        return self.display_title
 
     def get_absolute_url(self):
         return reverse('cards:set_detail', args=[self.pk])

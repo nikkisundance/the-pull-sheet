@@ -7,7 +7,7 @@
 
 {% block content %}
 <a class="back-link" href="{% url 'cards:set_list' %}">&larr; All sets</a>
-<h2 class="page-title">{{ set.year }} {{ set.manufacturer }} {{ set.name }}</h2>
+<h2 class="page-title">{{ set.display_title }}</h2>
 <p class="subtitle">{{ set.sport }}</p>
 
 {% if set_images or set.description %}
