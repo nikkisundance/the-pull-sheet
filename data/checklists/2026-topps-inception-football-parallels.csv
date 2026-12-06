@@ -1,0 +1,105 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Green,,False,False
+Base,Purple,150,False,False
+Base,Red,99,False,False
+Base,Aqua,75,False,False
+Base,Gold Electricity,50,False,False
+Base,Hot Pink,35,False,False
+Base,Blue,25,False,False
+Base,FDI,18,False,False
+Base,Orange,10,False,False
+Base,Sky,5,False,False
+Base,Inception,1,False,False
+Base Rookies,Green,,False,False
+Base Rookies,Purple,150,False,False
+Base Rookies,Red,99,False,False
+Base Rookies,Aqua,75,False,False
+Base Rookies,Gold Electricity,50,False,False
+Base Rookies,Hot Pink,35,False,False
+Base Rookies,Blue,25,False,False
+Base Rookies,FDI,18,False,False
+Base Rookies,Orange,10,False,False
+Base Rookies,Sky,5,False,False
+Base Rookies,Inception,1,False,False
+Rookie Autographs,Green,,True,False
+Rookie Autographs,Purple,150,True,False
+Rookie Autographs,Red,99,True,False
+Rookie Autographs,Aqua,75,True,False
+Rookie Autographs,Gold,50,True,False
+Rookie Autographs,Blue,25,True,False
+Rookie Autographs,Orange,10,True,False
+Rookie Autographs,Sky,5,True,False
+Rookie Autographs,Inception,1,True,False
+Rookie Autograph Variations,Green,,True,False
+Rookie Autograph Variations,Purple,150,True,False
+Rookie Autograph Variations,Red,99,True,False
+Rookie Autograph Variations,Aqua,75,True,False
+Rookie Autograph Variations,Gold,50,True,False
+Rookie Autograph Variations,Blue,25,True,False
+Rookie Autograph Variations,Orange,10,True,False
+Rookie Autograph Variations,Sky,5,True,False
+Rookie Autograph Variations,Inception,1,True,False
+Charged Particles Autographs,Red,99,True,False
+Charged Particles Autographs,Gold,50,True,False
+Charged Particles Autographs,Blue,25,True,False
+Charged Particles Autographs,Orange,10,True,False
+Charged Particles Autographs,Sky,5,True,False
+Charged Particles Autographs,Inception,1,True,False
+Dawn of Greatness Autographs,Red,99,True,False
+Dawn of Greatness Autographs,Gold,50,True,False
+Dawn of Greatness Autographs,Blue,25,True,False
+Dawn of Greatness Autographs,Orange,10,True,False
+Dawn of Greatness Autographs,Sky,5,True,False
+Dawn of Greatness Autographs,Inception,1,True,False
+Immersion Autographs,Red,99,True,False
+Immersion Autographs,Gold,50,True,False
+Immersion Autographs,Blue,25,True,False
+Immersion Autographs,Orange,10,True,False
+Immersion Autographs,Sky,5,True,False
+Immersion Autographs,Inception,1,True,False
+Dual Rookie Autographs,Gold,50,True,False
+Dual Rookie Autographs,Blue,25,True,False
+Dual Rookie Autographs,Orange,10,True,False
+Dual Rookie Autographs,Sky,5,True,False
+Dual Rookie Autographs,Inception,1,True,False
+Inception Silver Signings,Gold Ink Inscription,1,True,False
+NFL Draft Commissioner Combo Autograph Book,Inception,1,True,False
+Genesis Autographed Relic Book,Purple,25,True,True
+Genesis Autographed Relic Book,Gold,15,True,True
+Genesis Autographed Relic Book,Blue,10,True,True
+Genesis Autographed Relic Book,Orange,5,True,True
+Genesis Autographed Relic Book,Sky,2,True,True
+Genesis Autographed Relic Book,Inception,1,True,True
+NFL First Milestone Autograph Relics,Serial Numbered,2,True,True
+NFL First Milestone Autograph Relics,Team Liner,2,True,True
+NFL First Milestone Autograph Relics,Brand Logo,1,True,True
+NFL First Milestone Autograph Relics,Button,1,True,True
+NFL First Milestone Autograph Relics,Laundry Tag,1,True,True
+NFL First Milestone Autograph Relics,NFL Draft Pin,1,True,True
+NFL First Milestone Autograph Relics,NFL Shield,1,True,True
+Provenance Patch Autographs,Purple,150,True,True
+Provenance Patch Autographs,Red,99,True,True
+Provenance Patch Autographs,Aqua,75,True,True
+Provenance Patch Autographs,Gold,50,True,True
+Provenance Patch Autographs,Blue,25,True,True
+Provenance Patch Autographs,FDI,22,True,True
+Provenance Patch Autographs,Orange,10,True,True
+Provenance Patch Autographs,Sky,5,True,True
+Provenance Patch Autographs,Inception,1,True,True
+Rookie Jumbo Relic Autographs,Purple,150,True,True
+Rookie Jumbo Relic Autographs,Red,99,True,True
+Rookie Jumbo Relic Autographs,Aqua,75,True,True
+Rookie Jumbo Relic Autographs,Gold,50,True,True
+Rookie Jumbo Relic Autographs,Blue,25,True,True
+Rookie Jumbo Relic Autographs,FDI,22,True,True
+Rookie Jumbo Relic Autographs,Orange,10,True,True
+Rookie Jumbo Relic Autographs,Sky,5,True,True
+Rookie Jumbo Relic Autographs,Inception,1,True,True
+Dual Rookie Relic Autographed Book,Base Serial Numbered,49,True,True
+Dual Rookie Relic Autographed Book,Gold,15,True,True
+Dual Rookie Relic Autographed Book,Blue,10,True,True
+Dual Rookie Relic Autographed Book,Orange,5,True,True
+Dual Rookie Relic Autographed Book,Sky,2,True,True
+Dual Rookie Relic Autographed Book,Inception,1,True,True
+Launch,Alpha,,False,False
+Rookie Short Prints,Alpha,,False,False
