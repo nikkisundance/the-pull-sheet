@@ -1,0 +1,606 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Brionna Jones,Atlanta Dream,False,False,False,,Basketball
+2,Base,Kamilla Cardoso,Chicago Sky,False,False,False,,Basketball
+3,Base,Caitlin Clark,Indiana Fever,False,False,False,,Basketball
+4,Base,Sonia Citron,Washington Mystics,False,False,False,,Basketball
+5,Base,Tina Charles,Connecticut Sun,False,False,False,,Basketball
+6,Base,Dana Evans,Las Vegas Aces,False,False,False,,Basketball
+7,Base,Aliyah Boston,Indiana Fever,False,False,False,,Basketball
+8,Base,Tina Thompson,Houston Comets,False,False,False,,Basketball
+9,Base,Dominique Malonga,Seattle Storm,False,False,False,,Basketball
+10,Base,Kayla Thornton,Golden State Valkyries,False,False,False,,Basketball
+11,Base,Brittney Sykes,Toronto Tempo,False,False,False,,Basketball
+12,Base,Kelsey Plum,Los Angeles Sparks,False,False,False,,Basketball
+13,Base,Aneesah Morrow,Connecticut Sun,False,False,False,,Basketball
+14,Base,NaLyssa Smith,Las Vegas Aces,False,False,False,,Basketball
+15,Base,Chelsea Gray,Las Vegas Aces,False,False,False,,Basketball
+16,Base,Lexie Hull,Indiana Fever,False,False,False,,Basketball
+17,Base,Lindsay Whalen,Minnesota Lynx,False,False,False,,Basketball
+18,Base,Rickea Jackson,Chicago Sky,False,False,False,,Basketball
+19,Base,Kayla McBride,Minnesota Lynx,False,False,False,,Basketball
+20,Base,Li Yueru,Dallas Wings,False,False,False,,Basketball
+21,Base,Nneka Ogwumike,Los Angeles Sparks,False,False,False,,Basketball
+22,Base,Veronica Burton,Golden State Valkyries,False,False,False,,Basketball
+23,Base,Aaliyah Edwards,Connecticut Sun,False,False,False,,Basketball
+24,Base,DiJonai Carrington,Chicago Sky,False,False,False,,Basketball
+25,Base,Sheryl Swoopes,Houston Comets,False,False,False,,Basketball
+26,Base,Courtney Williams,Minnesota Lynx,False,False,False,,Basketball
+27,Base,Rhyne Howard,Atlanta Dream,False,False,False,,Basketball
+28,Base,Kelsey Mitchell,Indiana Fever,False,False,False,,Basketball
+29,Base,Kiah Stokes,Golden State Valkyries,False,False,False,,Basketball
+30,Base,Jordin Canada,Atlanta Dream,False,False,False,,Basketball
+31,Base,Sandy Brondello,Seattle Storm,False,False,False,,Basketball
+32,Base,Kahleah Copper,Phoenix Mercury,False,False,False,,Basketball
+33,Base,Tiffany Hayes,Golden State Valkyries,False,False,False,,Basketball
+34,Base,Lucy Olsen,Washington Mystics,False,False,False,,Basketball
+35,Base,Alyssa Thomas,Phoenix Mercury,False,False,False,,Basketball
+36,Base,Seimone Augustus,Minnesota Lynx,False,False,False,,Basketball
+37,Base,Katie Lou Samuelson,Seattle Storm,False,False,False,,Basketball
+38,Base,Bridget Carleton,Portland Fire,False,False,False,,Basketball
+39,Base,Tamika Catchings,Indiana Fever,False,False,False,,Basketball
+40,Base,Cynthia Cooper,Houston Comets,False,False,False,,Basketball
+41,Base,Leonie Fiebich,New York Liberty,False,False,False,,Basketball
+42,Base,Brittney Griner,Connecticut Sun,False,False,False,,Basketball
+43,Base,Courtney Vandersloot,Chicago Sky,False,False,False,,Basketball
+44,Base,Napheesa Collier,Minnesota Lynx,False,False,False,,Basketball
+45,Base,Sue Bird,Seattle Storm,False,False,False,,Basketball
+46,Base,Natasha Howard,Minnesota Lynx,False,False,False,,Basketball
+47,Base,Sophie Cunningham,Indiana Fever,False,False,False,,Basketball
+48,Base,Odyssey Sims,Dallas Wings,False,False,False,,Basketball
+49,Base,Paige Bueckers,Dallas Wings,False,False,False,,Basketball
+50,Base,Ariel Atkins,Los Angeles Sparks,False,False,False,,Basketball
+51,Base,Dearica Hamby,Los Angeles Sparks,False,False,False,,Basketball
+52,Base,Sabrina Ionescu,New York Liberty,False,False,False,,Basketball
+53,Base,Lisa Leslie,Los Angeles Sparks,False,False,False,,Basketball
+54,Base,Breanna Stewart,New York Liberty,False,False,False,,Basketball
+55,Base,Azura Stevens,Chicago Sky,False,False,False,,Basketball
+56,Base,Jonquel Jones,New York Liberty,False,False,False,,Basketball
+57,Base,Sydney Colson,Indiana Fever,False,False,False,,Basketball
+58,Base,Georgia Amoore,Washington Mystics,False,False,False,,Basketball
+59,Base,Marine Johannes,New York Liberty,False,False,False,,Basketball
+60,Base,Marina Mabrey,Toronto Tempo,False,False,False,,Basketball
+61,Base,Kate Martin,Los Angeles Sparks,False,False,False,,Basketball
+62,Base,Kiki Iriafen,Washington Mystics,False,False,False,,Basketball
+63,Base,Jacy Sheldon,Chicago Sky,False,False,False,,Basketball
+64,Base,Sarah Ashlee Barker,Portland Fire,False,False,False,,Basketball
+65,Base,Natasha Cloud,Chicago Sky,False,False,False,,Basketball
+66,Base,Janelle Salaun,Golden State Valkyries,False,False,False,,Basketball
+67,Base,Megan DiLeo,Portland Fire,False,False,False,,Basketball
+68,Base,Alanna Smith,Dallas Wings,False,False,False,,Basketball
+69,Base,Arike Ogunbowale,Dallas Wings,False,False,False,,Basketball
+70,Base,Hailey Van Lith,Connecticut Sun,False,False,False,,Basketball
+71,Base,Naz Hillmon,Atlanta Dream,False,False,False,,Basketball
+72,Base,Allisha Gray,Atlanta Dream,False,False,False,,Basketball
+73,Base,Jewell Loyd,Las Vegas Aces,False,False,False,,Basketball
+74,Base,Gabby Williams,Golden State Valkyries,False,False,False,,Basketball
+75,Base,Kaitlyn Chen,Golden State Valkyries,False,False,False,,Basketball
+76,Base,Natisha Hiedeman,Seattle Storm,False,False,False,,Basketball
+77,Base,Maddy Siegrist,Dallas Wings,False,False,False,,Basketball
+78,Base,Cameron Brink,Los Angeles Sparks,False,False,False,,Basketball
+79,Base,Becky Hammon,New York Liberty,False,False,False,,Basketball
+80,Base,DeWanna Bonner,Phoenix Mercury,False,False,False,,Basketball
+81,Base,Angel Reese,Atlanta Dream,False,False,False,,Basketball
+82,Base,Satou Sabally,New York Liberty,False,False,False,,Basketball
+83,Base,Skylar Diggins,Chicago Sky,False,False,False,,Basketball
+84,Base,A'ja Wilson,Las Vegas Aces,False,False,False,,Basketball
+85,Base,Saniya Rivers,Connecticut Sun,False,False,False,,Basketball
+86,Base,Ezi Magbegor,Seattle Storm,False,False,False,,Basketball
+87,Base,Nyara Sabally,Toronto Tempo,False,False,False,,Basketball
+88,Base,Jackie Young,Las Vegas Aces,False,False,False,,Basketball
+89,Base,Olivia Miles,Minnesota Lynx,True,False,False,,Basketball
+90,Base,Lauren Betts,Washington Mystics,True,False,False,,Basketball
+91,Base,Awa Fam,Seattle Storm,True,False,False,,Basketball
+92,Base,Azzi Fudd,Dallas Wings,True,False,False,,Basketball
+93,Base,Gabriela Jaquez,Chicago Sky,True,False,False,,Basketball
+94,Base,Kiki Rice,Toronto Tempo,True,False,False,,Basketball
+95,Base,Flau'jae Johnson,Seattle Storm,True,False,False,,Basketball
+96,Base,Angela Dugalic,Washington Mystics,True,False,False,,Basketball
+97,Base,Raven Johnson,Indiana Fever,True,False,False,,Basketball
+98,Base,Cotie McMahon,Washington Mystics,True,False,False,,Basketball
+99,Base,Gianna Kneepkens,Connecticut Sun,True,False,False,,Basketball
+100,Base,Nell Angloma,Connecticut Sun,True,False,False,,Basketball
+1,Blank Slate,Sonia Citron,Washington Mystics,False,False,False,,Basketball
+2,Blank Slate,Breanna Stewart,New York Liberty,False,False,False,,Basketball
+3,Blank Slate,Becky Hammon,New York Liberty,False,False,False,,Basketball
+4,Blank Slate,Sue Bird,Seattle Storm,False,False,False,,Basketball
+5,Blank Slate,Caitlin Clark,Indiana Fever,False,False,False,,Basketball
+6,Blank Slate,Paige Bueckers,Dallas Wings,False,False,False,,Basketball
+7,Blank Slate,A'ja Wilson,Las Vegas Aces,False,False,False,,Basketball
+8,Blank Slate,Napheesa Collier,Minnesota Lynx,False,False,False,,Basketball
+9,Blank Slate,Sophie Cunningham,Indiana Fever,False,False,False,,Basketball
+10,Blank Slate,Lexie Hull,Indiana Fever,False,False,False,,Basketball
+11,Blank Slate,Azzi Fudd,Dallas Wings,True,False,False,,Basketball
+12,Blank Slate,Awa Fam,Seattle Storm,True,False,False,,Basketball
+13,Blank Slate,Lauren Betts,Washington Mystics,True,False,False,,Basketball
+14,Blank Slate,Olivia Miles,Minnesota Lynx,True,False,False,,Basketball
+15,Blank Slate,Gabriela Jaquez,Chicago Sky,True,False,False,,Basketball
+1,Crown Control,Breanna Stewart,New York Liberty,False,False,False,Numbered to 150,Basketball
+2,Crown Control,Sonia Citron,Washington Mystics,False,False,False,Numbered to 150,Basketball
+3,Crown Control,Sabrina Ionescu,New York Liberty,False,False,False,Numbered to 150,Basketball
+4,Crown Control,Kelsey Plum,Los Angeles Sparks,False,False,False,Numbered to 150,Basketball
+5,Crown Control,Angel Reese,Atlanta Dream,False,False,False,Numbered to 150,Basketball
+6,Crown Control,Paige Bueckers,Dallas Wings,False,False,False,Numbered to 150,Basketball
+7,Crown Control,Lexie Hull,Indiana Fever,False,False,False,Numbered to 150,Basketball
+8,Crown Control,Chelsea Gray,Las Vegas Aces,False,False,False,Numbered to 150,Basketball
+9,Crown Control,Arike Ogunbowale,Dallas Wings,False,False,False,Numbered to 150,Basketball
+10,Crown Control,Satou Sabally,New York Liberty,False,False,False,Numbered to 150,Basketball
+11,Crown Control,Hailey Van Lith,Connecticut Sun,False,False,False,Numbered to 150,Basketball
+12,Crown Control,Napheesa Collier,Minnesota Lynx,False,False,False,Numbered to 150,Basketball
+13,Crown Control,Caitlin Clark,Indiana Fever,False,False,False,Numbered to 150,Basketball
+14,Crown Control,Aliyah Boston,Indiana Fever,False,False,False,Numbered to 150,Basketball
+15,Crown Control,Kiki Iriafen,Washington Mystics,False,False,False,Numbered to 150,Basketball
+16,Crown Control,Sophie Cunningham,Indiana Fever,False,False,False,Numbered to 150,Basketball
+17,Crown Control,Kelsey Mitchell,Indiana Fever,False,False,False,Numbered to 150,Basketball
+18,Crown Control,Rhyne Howard,Atlanta Dream,False,False,False,Numbered to 150,Basketball
+19,Crown Control,A'ja Wilson,Las Vegas Aces,False,False,False,Numbered to 150,Basketball
+20,Crown Control,Cameron Brink,Los Angeles Sparks,False,False,False,Numbered to 150,Basketball
+21,Crown Control,Rickea Jackson,Chicago Sky,False,False,False,Numbered to 150,Basketball
+22,Crown Control,Dominique Malonga,Seattle Storm,False,False,False,Numbered to 150,Basketball
+23,Crown Control,Azzi Fudd,Dallas Wings,True,False,False,Numbered to 150,Basketball
+24,Crown Control,Awa Fam,Seattle Storm,True,False,False,Numbered to 150,Basketball
+25,Crown Control,Lauren Betts,Washington Mystics,True,False,False,Numbered to 150,Basketball
+1,Crown Jewels,Sue Bird,Seattle Storm,False,False,False,,Basketball
+2,Crown Jewels,Sabrina Ionescu,New York Liberty,False,False,False,,Basketball
+3,Crown Jewels,Olivia Miles,Minnesota Lynx,True,False,False,,Basketball
+4,Crown Jewels,Napheesa Collier,Minnesota Lynx,False,False,False,,Basketball
+5,Crown Jewels,A'ja Wilson,Las Vegas Aces,False,False,False,,Basketball
+6,Crown Jewels,Paige Bueckers,Dallas Wings,False,False,False,,Basketball
+7,Crown Jewels,Caitlin Clark,Indiana Fever,False,False,False,,Basketball
+8,Crown Jewels,Awa Fam,Seattle Storm,True,False,False,,Basketball
+9,Crown Jewels,Azzi Fudd,Dallas Wings,True,False,False,,Basketball
+10,Crown Jewels,Lauren Betts,Washington Mystics,True,False,False,,Basketball
+1,Rookie Royalty,Azzi Fudd,Dallas Wings,True,False,False,Numbered to 150,Basketball
+2,Rookie Royalty,Olivia Miles,Minnesota Lynx,True,False,False,Numbered to 150,Basketball
+3,Rookie Royalty,Awa Fam,Seattle Storm,True,False,False,Numbered to 150,Basketball
+4,Rookie Royalty,Lauren Betts,Washington Mystics,True,False,False,Numbered to 150,Basketball
+5,Rookie Royalty,Gabriela Jaquez,Chicago Sky,True,False,False,Numbered to 150,Basketball
+6,Rookie Royalty,Kiki Rice,Toronto Tempo,True,False,False,Numbered to 150,Basketball
+7,Rookie Royalty,Flau'jae Johnson,Seattle Storm,True,False,False,Numbered to 150,Basketball
+8,Rookie Royalty,Angela Dugalic,Washington Mystics,True,False,False,Numbered to 150,Basketball
+9,Rookie Royalty,Raven Johnson,Indiana Fever,True,False,False,Numbered to 150,Basketball
+10,Rookie Royalty,Cotie McMahon,Washington Mystics,True,False,False,Numbered to 150,Basketball
+1,Reign Makers,Sophie Cunningham,Indiana Fever,False,False,False,Numbered to 150,Basketball
+2,Reign Makers,Caitlin Clark,Indiana Fever,False,False,False,Numbered to 150,Basketball
+3,Reign Makers,Paige Bueckers,Dallas Wings,False,False,False,Numbered to 150,Basketball
+4,Reign Makers,Skylar Diggins,Chicago Sky,False,False,False,Numbered to 150,Basketball
+5,Reign Makers,Lexie Hull,Indiana Fever,False,False,False,Numbered to 150,Basketball
+6,Reign Makers,Sabrina Ionescu,New York Liberty,False,False,False,Numbered to 150,Basketball
+7,Reign Makers,Sonia Citron,Washington Mystics,False,False,False,Numbered to 150,Basketball
+8,Reign Makers,Becky Hammon,San Antonio Stars,False,False,False,Numbered to 150,Basketball
+9,Reign Makers,Courtney Williams,Minnesota Lynx,False,False,False,Numbered to 150,Basketball
+10,Reign Makers,Allisha Gray,Atlanta Dream,False,False,False,Numbered to 150,Basketball
+11,Reign Makers,Arike Ogunbowale,Dallas Wings,False,False,False,Numbered to 150,Basketball
+12,Reign Makers,Rickea Jackson,Chicago Sky,False,False,False,Numbered to 150,Basketball
+13,Reign Makers,Napheesa Collier,Minnesota Lynx,False,False,False,Numbered to 150,Basketball
+14,Reign Makers,Breanna Stewart,New York Liberty,False,False,False,Numbered to 150,Basketball
+15,Reign Makers,Jackie Young,Las Vegas Aces,False,False,False,Numbered to 150,Basketball
+1,Hand Crafted,Kahleah Copper,Phoenix Mercury,False,False,False,Numbered to 150,Basketball
+2,Hand Crafted,Becky Hammon,New York Liberty,False,False,False,Numbered to 150,Basketball
+3,Hand Crafted,Breanna Stewart,New York Liberty,False,False,False,Numbered to 150,Basketball
+4,Hand Crafted,A'ja Wilson,Las Vegas Aces,False,False,False,Numbered to 150,Basketball
+5,Hand Crafted,Jackie Young,Las Vegas Aces,False,False,False,Numbered to 150,Basketball
+6,Hand Crafted,Tamika Catchings,Indiana Fever,False,False,False,Numbered to 150,Basketball
+7,Hand Crafted,Tina Thompson,Houston Comets,False,False,False,Numbered to 150,Basketball
+8,Hand Crafted,Lisa Leslie,Los Angeles Sparks,False,False,False,Numbered to 150,Basketball
+9,Hand Crafted,Cynthia Cooper,Houston Comets,False,False,False,Numbered to 150,Basketball
+10,Hand Crafted,Sheryl Swoopes,Houston Comets,False,False,False,Numbered to 150,Basketball
+11,Hand Crafted,Sabrina Ionescu,New York Liberty,False,False,False,Numbered to 150,Basketball
+12,Hand Crafted,Sue Bird,Seattle Storm,False,False,False,Numbered to 150,Basketball
+13,Hand Crafted,Jewell Loyd,Las Vegas Aces,False,False,False,Numbered to 150,Basketball
+14,Hand Crafted,Jonquel Jones,New York Liberty,False,False,False,Numbered to 150,Basketball
+15,Hand Crafted,Seimone Augustus,Minnesota Lynx,False,False,False,Numbered to 150,Basketball
+16,Hand Crafted,DeWanna Bonner,Phoenix Mercury,False,False,False,Numbered to 150,Basketball
+17,Hand Crafted,Lauren Jackson,Seattle Storm,False,False,False,Numbered to 150,Basketball
+18,Hand Crafted,Kelsey Plum,Los Angeles Sparks,False,False,False,Numbered to 150,Basketball
+19,Hand Crafted,Nneka Ogwumike,Los Angeles Sparks,False,False,False,Numbered to 150,Basketball
+20,Hand Crafted,Chelsea Gray,Las Vegas Aces,False,False,False,Numbered to 150,Basketball
+1,Test of Time,Nneka Ogwumike,Los Angeles Sparks,False,False,False,Numbered to 150,Basketball
+2,Test of Time,DeWanna Bonner,Phoenix Mercury,False,False,False,Numbered to 150,Basketball
+3,Test of Time,Lisa Leslie,Los Angeles Sparks,False,False,False,Numbered to 150,Basketball
+4,Test of Time,Skylar Diggins,Chicago Sky,False,False,False,Numbered to 150,Basketball
+5,Test of Time,Sheryl Swoopes,Houston Comets,False,False,False,Numbered to 150,Basketball
+6,Test of Time,Brittney Griner,Connecticut Sun,False,False,False,Numbered to 150,Basketball
+7,Test of Time,Lauren Jackson,Seattle Storm,False,False,False,Numbered to 150,Basketball
+8,Test of Time,Tina Charles,Connecticut Sun,False,False,False,Numbered to 150,Basketball
+9,Test of Time,Katie Smith,Minnesota Lynx,False,False,False,Numbered to 150,Basketball
+10,Test of Time,Cynthia Cooper,Houston Comets,False,False,False,Numbered to 150,Basketball
+11,Test of Time,Alyssa Thomas,Phoenix Mercury,False,False,False,Numbered to 150,Basketball
+12,Test of Time,Tamika Catchings,Indiana Fever,False,False,False,Numbered to 150,Basketball
+13,Test of Time,Teresa Weatherspoon,New York Liberty,False,False,False,Numbered to 150,Basketball
+14,Test of Time,Sue Bird,Seattle Storm,False,False,False,Numbered to 150,Basketball
+15,Test of Time,Seimone Augustus,Minnesota Lynx,False,False,False,Numbered to 150,Basketball
+16,Test of Time,Rebecca Lobo,New York Liberty,False,False,False,Numbered to 150,Basketball
+17,Test of Time,Becky Hammon,San Antonio Stars,False,False,False,Numbered to 150,Basketball
+18,Test of Time,Tina Thompson,Houston Comets,False,False,False,Numbered to 150,Basketball
+19,Test of Time,Nancy Lieberman,Phoenix Mercury,False,False,False,Numbered to 150,Basketball
+20,Test of Time,Chelsea Gray,Las Vegas Aces,False,False,False,Numbered to 150,Basketball
+1,Coat of Arms,Veronica Burton,Golden State Valkyries,False,False,True,,Basketball
+2,Coat of Arms,Gabby Williams,Golden State Valkyries,False,False,True,,Basketball
+3,Coat of Arms,Georgia Amoore,Washington Mystics,False,False,True,,Basketball
+4,Coat of Arms,Kate Martin,Los Angeles Sparks,False,False,True,,Basketball
+5,Coat of Arms,Brittney Griner,Connecticut Sun,False,False,True,,Basketball
+6,Coat of Arms,Lucy Olsen,Washington Mystics,False,False,True,,Basketball
+7,Coat of Arms,A'ja Wilson,Las Vegas Aces,False,False,True,,Basketball
+8,Coat of Arms,Natasha Cloud,Chicago Sky,False,False,True,,Basketball
+9,Coat of Arms,Rhyne Howard,Atlanta Dream,False,False,True,,Basketball
+10,Coat of Arms,Sonia Citron,Washington Mystics,False,False,True,,Basketball
+11,Coat of Arms,Kelsey Plum,Los Angeles Sparks,False,False,True,,Basketball
+12,Coat of Arms,Aliyah Boston,Indiana Fever,False,False,True,,Basketball
+13,Coat of Arms,Kelsey Mitchell,Indiana Fever,False,False,True,,Basketball
+14,Coat of Arms,Dearica Hamby,Los Angeles Sparks,False,False,True,,Basketball
+15,Coat of Arms,Breanna Stewart,New York Liberty,False,False,True,,Basketball
+16,Coat of Arms,Paige Bueckers,Dallas Wings,False,False,True,,Basketball
+17,Coat of Arms,Angel Reese,Atlanta Dream,False,False,True,,Basketball
+18,Coat of Arms,Caitlin Clark,Indiana Fever,False,False,True,,Basketball
+19,Coat of Arms,Jackie Young,Las Vegas Aces,False,False,True,,Basketball
+20,Coat of Arms,Alyssa Thomas,Phoenix Mercury,False,False,True,,Basketball
+21,Coat of Arms,Saniya Rivers,Connecticut Sun,False,False,True,,Basketball
+22,Coat of Arms,Marine Johannes,New York Liberty,False,False,True,,Basketball
+23,Coat of Arms,Cameron Brink,Los Angeles Sparks,False,False,True,,Basketball
+24,Coat of Arms,Napheesa Collier,Minnesota Lynx,False,False,True,,Basketball
+25,Coat of Arms,Kiki Iriafen,Washington Mystics,False,False,True,,Basketball
+26,Coat of Arms,Marina Mabrey,Toronto Tempo,False,False,True,,Basketball
+27,Coat of Arms,Hailey Van Lith,Connecticut Sun,False,False,True,,Basketball
+28,Coat of Arms,Sabrina Ionescu,New York Liberty,False,False,True,,Basketball
+29,Coat of Arms,Kahleah Copper,Phoenix Mercury,False,False,True,,Basketball
+30,Coat of Arms,Sophie Cunningham,Indiana Fever,False,False,True,,Basketball
+31,Coat of Arms,Lauren Betts,Washington Mystics,True,False,True,,Basketball
+32,Coat of Arms,Azzi Fudd,Dallas Wings,True,False,True,,Basketball
+33,Coat of Arms,Olivia Miles,Minnesota Lynx,True,False,True,,Basketball
+34,Coat of Arms,Awa Fam,Seattle Storm,True,False,True,,Basketball
+35,Coat of Arms,Gabriela Jaquez,Chicago Sky,True,False,True,,Basketball
+1,Monarch Memorabilia,Lucy Olsen,Washington Mystics,False,False,True,,Basketball
+2,Monarch Memorabilia,A'ja Wilson,Las Vegas Aces,False,False,True,,Basketball
+3,Monarch Memorabilia,Courtney Williams,Minnesota Lynx,False,False,True,,Basketball
+4,Monarch Memorabilia,Dominique Malonga,Seattle Storm,False,False,True,,Basketball
+5,Monarch Memorabilia,Janelle Salaun,Golden State Valkyries,False,False,True,,Basketball
+6,Monarch Memorabilia,Tina Charles,Connecticut Sun,False,False,True,,Basketball
+7,Monarch Memorabilia,Pauline Astier,New York Liberty,False,False,True,,Basketball
+8,Monarch Memorabilia,DeWanna Bonner,Phoenix Mercury,False,False,True,,Basketball
+9,Monarch Memorabilia,Breanna Stewart,New York Liberty,False,False,True,,Basketball
+10,Monarch Memorabilia,Sophie Cunningham,Indiana Fever,False,False,True,,Basketball
+11,Monarch Memorabilia,Rickea Jackson,Chicago Sky,False,False,True,,Basketball
+12,Monarch Memorabilia,Sabrina Ionescu,New York Liberty,False,False,True,,Basketball
+13,Monarch Memorabilia,Nneka Ogwumike,Los Angeles Sparks,False,False,True,,Basketball
+14,Monarch Memorabilia,Sydney Colson,Indiana Fever,False,False,True,,Basketball
+15,Monarch Memorabilia,Aaliyah Edwards,Connecticut Sun,False,False,True,,Basketball
+16,Monarch Memorabilia,Caitlin Clark,Indiana Fever,False,False,True,,Basketball
+17,Monarch Memorabilia,Angel Reese,Atlanta Dream,False,False,True,,Basketball
+18,Monarch Memorabilia,Jewell Loyd,Las Vegas Aces,False,False,True,,Basketball
+19,Monarch Memorabilia,Lexie Hull,Indiana Fever,False,False,True,,Basketball
+20,Monarch Memorabilia,Chelsea Gray,Las Vegas Aces,False,False,True,,Basketball
+21,Monarch Memorabilia,Jordin Canada,Atlanta Dream,False,False,True,,Basketball
+22,Monarch Memorabilia,Bridget Carleton,Portland Fire,False,False,True,,Basketball
+23,Monarch Memorabilia,Leonie Fiebich,New York Liberty,False,False,True,,Basketball
+24,Monarch Memorabilia,Kelsey Plum,Los Angeles Sparks,False,False,True,,Basketball
+25,Monarch Memorabilia,Sonia Citron,Washington Mystics,False,False,True,,Basketball
+26,Monarch Memorabilia,Natasha Howard,Minnesota Lynx,False,False,True,,Basketball
+27,Monarch Memorabilia,Aliyah Boston,Indiana Fever,False,False,True,,Basketball
+28,Monarch Memorabilia,Paige Bueckers,Dallas Wings,False,False,True,,Basketball
+29,Monarch Memorabilia,Kayla McBride,Minnesota Lynx,False,False,True,,Basketball
+30,Monarch Memorabilia,Kiki Iriafen,Washington Mystics,False,False,True,,Basketball
+31,Monarch Memorabilia,Olivia Miles,Minnesota Lynx,True,False,True,,Basketball
+32,Monarch Memorabilia,Azzi Fudd,Dallas Wings,True,False,True,,Basketball
+33,Monarch Memorabilia,Awa Fam,Seattle Storm,True,False,True,,Basketball
+34,Monarch Memorabilia,Lauren Betts,Washington Mystics,True,False,True,,Basketball
+35,Monarch Memorabilia,Gabriela Jaquez,Chicago Sky,True,False,True,,Basketball
+36,Monarch Memorabilia,Kiki Rice,Toronto Tempo,True,False,True,,Basketball
+37,Monarch Memorabilia,Flau'jae Johnson,Seattle Storm,True,False,True,,Basketball
+38,Monarch Memorabilia,Raven Johnson,Indiana Fever,True,False,True,,Basketball
+1,Rookie Jerseys,Gabriela Jaquez,Chicago Sky,True,False,True,,Basketball
+2,Rookie Jerseys,Azzi Fudd,Dallas Wings,True,False,True,,Basketball
+3,Rookie Jerseys,Awa Fam,Seattle Storm,True,False,True,,Basketball
+4,Rookie Jerseys,Lauren Betts,Washington Mystics,True,False,True,,Basketball
+5,Rookie Jerseys,Flau'jae Johnson,Seattle Storm,True,False,True,,Basketball
+6,Rookie Jerseys,Raven Johnson,Indiana Fever,True,False,True,,Basketball
+7,Rookie Jerseys,Kiki Rice,Toronto Tempo,True,False,True,,Basketball
+8,Rookie Jerseys,Cotie McMahon,Washington Mystics,True,False,True,,Basketball
+9,Rookie Jerseys,Angela Dugalic,Washington Mystics,True,False,True,,Basketball
+10,Rookie Jerseys,Nell Angloma,Connecticut Sun,True,False,True,,Basketball
+11,Rookie Jerseys,Gianna Kneepkens,Connecticut Sun,True,False,True,,Basketball
+12,Rookie Jerseys,Madina Okot,Atlanta Dream,True,False,True,,Basketball
+1,Crown Jewel Signatures,Erica Wheeler,Los Angeles Sparks,False,True,False,Numbered to 99,Basketball
+2,Crown Jewel Signatures,Aliyah Boston,Indiana Fever,False,True,False,Numbered to 99,Basketball
+3,Crown Jewel Signatures,Aari McDonald,Indiana Fever,False,True,False,Numbered to 99,Basketball
+4,Crown Jewel Signatures,Kia Nurse,Toronto Tempo,False,True,False,Numbered to 99,Basketball
+5,Crown Jewel Signatures,Marine Johannes,New York Liberty,False,True,False,Numbered to 99,Basketball
+6,Crown Jewel Signatures,Nyara Sabally,Toronto Tempo,False,True,False,Numbered to 99,Basketball
+7,Crown Jewel Signatures,Caitlin Clark,Indiana Fever,False,True,False,Numbered to 25,Basketball
+8,Crown Jewel Signatures,Ezi Magbegor,Seattle Storm,False,True,False,Numbered to 99,Basketball
+9,Crown Jewel Signatures,Dana Evans,Las Vegas Aces,False,True,False,Numbered to 99,Basketball
+10,Crown Jewel Signatures,Chelsea Gray,Las Vegas Aces,False,True,False,Numbered to 49,Basketball
+11,Crown Jewel Signatures,Napheesa Collier,Minnesota Lynx,False,True,False,Numbered to 49,Basketball
+12,Crown Jewel Signatures,Georgia Amoore,Washington Mystics,False,True,False,Numbered to 99,Basketball
+13,Crown Jewel Signatures,Paige Bueckers,Dallas Wings,False,True,False,Numbered to 25,Basketball
+14,Crown Jewel Signatures,Marina Mabrey,Toronto Tempo,False,True,False,Numbered to 99,Basketball
+15,Crown Jewel Signatures,Cameron Brink,Los Angeles Sparks,False,True,False,Numbered to 99,Basketball
+16,Crown Jewel Signatures,Hailey Van Lith,Connecticut Sun,False,True,False,Numbered to 99,Basketball
+17,Crown Jewel Signatures,Saniya Rivers,Connecticut Sun,False,True,False,Numbered to 99,Basketball
+18,Crown Jewel Signatures,Kelsey Mitchell,Indiana Fever,False,True,False,Numbered to 99,Basketball
+19,Crown Jewel Signatures,Brittney Sykes,Toronto Tempo,False,True,False,Numbered to 99,Basketball
+20,Crown Jewel Signatures,Lucy Olsen,Washington Mystics,False,True,False,Numbered to 99,Basketball
+21,Crown Jewel Signatures,Olivia Miles,Minnesota Lynx,True,True,False,Numbered to 99,Basketball
+22,Crown Jewel Signatures,Azzi Fudd,Dallas Wings,True,True,False,Numbered to 99,Basketball
+23,Crown Jewel Signatures,Madina Okot,Atlanta Dream,True,True,False,Numbered to 99,Basketball
+24,Crown Jewel Signatures,Awa Fam,Seattle Storm,True,True,False,Numbered to 99,Basketball
+25,Crown Jewel Signatures,Kiki Rice,Toronto Tempo,True,True,False,Numbered to 99,Basketball
+1,Crown Royale Signatures,Teresa Edwards,Minnesota Lynx,False,True,False,,Basketball
+2,Crown Royale Signatures,Katie Smith,Minnesota Lynx,False,True,False,,Basketball
+3,Crown Royale Signatures,Gabby Williams,Golden State Valkyries,False,True,False,,Basketball
+4,Crown Royale Signatures,Stephanie White,Indiana Fever,False,True,False,,Basketball
+5,Crown Royale Signatures,Nancy Lieberman,Phoenix Mercury,False,True,False,,Basketball
+6,Crown Royale Signatures,Allisha Gray,Atlanta Dream,False,True,False,,Basketball
+7,Crown Royale Signatures,Maddy Siegrist,Dallas Wings,False,True,False,,Basketball
+8,Crown Royale Signatures,Charlisse Leger-Walker,Connecticut Sun,True,True,False,,Basketball
+9,Crown Royale Signatures,Kia Nurse,Toronto Tempo,False,True,False,,Basketball
+10,Crown Royale Signatures,Bridget Carleton,Portland Fire,False,True,False,,Basketball
+11,Crown Royale Signatures,Natasha Howard,Minnesota Lynx,False,True,False,,Basketball
+12,Crown Royale Signatures,Saniya Rivers,Connecticut Sun,False,True,False,,Basketball
+13,Crown Royale Signatures,Brionna Jones,Atlanta Dream,False,True,False,,Basketball
+14,Crown Royale Signatures,Ticha Penicheiro,Sacramento Monarchs,False,True,False,,Basketball
+15,Crown Royale Signatures,Alana Beard,Washington Mystics,False,True,False,,Basketball
+16,Crown Royale Signatures,Nyara Sabally,Toronto Tempo,False,True,False,,Basketball
+17,Crown Royale Signatures,Megan DiLeo,Portland Fire,False,True,False,,Basketball
+18,Crown Royale Signatures,Jaylyn Sherrod,Minnesota Lynx,False,True,False,,Basketball
+19,Crown Royale Signatures,Arike Ogunbowale,Dallas Wings,False,True,False,,Basketball
+20,Crown Royale Signatures,Yolanda Griffith,Sacramento Monarchs,False,True,False,,Basketball
+21,Crown Royale Signatures,Shey Peddy,Connecticut Sun,False,True,False,,Basketball
+22,Crown Royale Signatures,Ruthie Bolton,Sacramento Monarchs,False,True,False,,Basketball
+23,Crown Royale Signatures,Erica Wheeler,Los Angeles Sparks,False,True,False,,Basketball
+24,Crown Royale Signatures,Janelle Salaun,Golden State Valkyries,False,True,False,,Basketball
+25,Crown Royale Signatures,Rebecca Lobo,New York Liberty,False,True,False,,Basketball
+26,Crown Royale Signatures,Aliyah Boston,Indiana Fever,False,True,False,,Basketball
+27,Crown Royale Signatures,Allie Quigley,Chicago Sky,False,True,False,,Basketball
+28,Crown Royale Signatures,Tiffany Hayes,Golden State Valkyries,False,True,False,,Basketball
+29,Crown Royale Signatures,Ruth Riley,Detroit Shock,False,True,False,,Basketball
+30,Crown Royale Signatures,Cassandre Prosper,Washington Mystics,True,True,False,,Basketball
+31,Crown Royale Signatures,Kamilla Cardoso,Chicago Sky,False,True,False,,Basketball
+32,Crown Royale Signatures,NaLyssa Smith,Las Vegas Aces,False,True,False,,Basketball
+33,Crown Royale Signatures,Kelsey Mitchell,Indiana Fever,False,True,False,,Basketball
+34,Crown Royale Signatures,Natisha Hiedeman,Seattle Storm,False,True,False,,Basketball
+35,Crown Royale Signatures,Caitlin Clark,Indiana Fever,False,True,False,,Basketball
+36,Crown Royale Signatures,Teonni Key,Toronto Tempo,True,True,False,,Basketball
+37,Crown Royale Signatures,Ezi Magbegor,Seattle Storm,False,True,False,,Basketball
+38,Crown Royale Signatures,Shakira Austin,Washington Mystics,False,True,False,,Basketball
+39,Crown Royale Signatures,Nika Muhl,Portland Fire,False,True,False,,Basketball
+40,Crown Royale Signatures,Azzi Fudd,Dallas Wings,True,True,False,,Basketball
+41,Crown Royale Signatures,Awa Fam,Seattle Storm,True,True,False,,Basketball
+42,Crown Royale Signatures,Olivia Miles,Minnesota Lynx,True,True,False,,Basketball
+43,Crown Royale Signatures,Serah Williams,Portland Fire,False,True,False,,Basketball
+44,Crown Royale Signatures,Marta Suarez,Phoenix Mercury,True,True,False,,Basketball
+45,Crown Royale Signatures,Raegan Beers,Connecticut Sun,True,True,False,,Basketball
+46,Crown Royale Signatures,Gabriela Jaquez,Chicago Sky,True,True,False,,Basketball
+47,Crown Royale Signatures,Nell Angloma,Connecticut Sun,True,True,False,,Basketball
+48,Crown Royale Signatures,Taina Mair,Seattle Storm,True,True,False,,Basketball
+49,Crown Royale Signatures,Kiki Rice,Toronto Tempo,True,True,False,,Basketball
+50,Crown Royale Signatures,Laura Ziegler,Los Angeles Sparks,False,True,False,,Basketball
+1,Silhouettes Auto Relics,Saniya Rivers,Connecticut Sun,False,True,True,Numbered to 99,Basketball
+2,Silhouettes Auto Relics,Alanna Smith,Dallas Wings,False,True,True,Numbered to 99,Basketball
+3,Silhouettes Auto Relics,Jackie Young,Las Vegas Aces,False,True,True,Numbered to 99,Basketball
+4,Silhouettes Auto Relics,Dominique Malonga,Seattle Storm,False,True,True,Numbered to 99,Basketball
+5,Silhouettes Auto Relics,Tina Charles,Connecticut Sun,False,True,True,Numbered to 99,Basketball
+6,Silhouettes Auto Relics,Brittney Sykes,Toronto Tempo,False,True,True,Numbered to 99,Basketball
+7,Silhouettes Auto Relics,Natasha Howard,Minnesota Lynx,False,True,True,Numbered to 99,Basketball
+8,Silhouettes Auto Relics,Courtney Williams,Minnesota Lynx,False,True,True,Numbered to 49,Basketball
+9,Silhouettes Auto Relics,Marquesha Davis,New York Liberty,False,True,True,Numbered to 99,Basketball
+10,Silhouettes Auto Relics,Lucy Olsen,Washington Mystics,False,True,True,Numbered to 99,Basketball
+11,Silhouettes Auto Relics,Kelsey Mitchell,Indiana Fever,False,True,True,Numbered to 99,Basketball
+12,Silhouettes Auto Relics,Napheesa Collier,Minnesota Lynx,False,True,True,Numbered to 49,Basketball
+13,Silhouettes Auto Relics,Chelsea Gray,Las Vegas Aces,False,True,True,Numbered to 99,Basketball
+14,Silhouettes Auto Relics,Caitlin Clark,Indiana Fever,False,True,True,Numbered to 99,Basketball
+15,Silhouettes Auto Relics,Satou Sabally,New York Liberty,False,True,True,Numbered to 99,Basketball
+16,Silhouettes Auto Relics,Kiki Iriafen,Washington Mystics,False,True,True,Numbered to 99,Basketball
+17,Silhouettes Auto Relics,Satou Sabally,New York Liberty,False,True,True,Numbered to 99,Basketball
+18,Silhouettes Auto Relics,Alanna Smith,Dallas Wings,False,True,True,Numbered to 99,Basketball
+19,Silhouettes Auto Relics,Jackie Young,Las Vegas Aces,False,True,True,Numbered to 99,Basketball
+20,Silhouettes Auto Relics,Dominique Malonga,Seattle Storm,False,True,True,Numbered to 99,Basketball
+21,Silhouettes Auto Relics,Tina Charles,Connecticut Sun,False,True,True,Numbered to 99,Basketball
+22,Silhouettes Auto Relics,Brittney Sykes,Toronto Tempo,False,True,True,Numbered to 99,Basketball
+23,Silhouettes Auto Relics,Natasha Howard,Minnesota Lynx,False,True,True,Numbered to 99,Basketball
+24,Silhouettes Auto Relics,Kahleah Copper,Phoenix Mercury,False,True,True,Numbered to 99,Basketball
+25,Silhouettes Auto Relics,Marquesha Davis,New York Liberty,False,True,True,Numbered to 99,Basketball
+26,Silhouettes Auto Relics,Lucy Olsen,Washington Mystics,False,True,True,Numbered to 99,Basketball
+27,Silhouettes Auto Relics,Kelsey Mitchell,Indiana Fever,False,True,True,Numbered to 99,Basketball
+28,Silhouettes Auto Relics,Napheesa Collier,Minnesota Lynx,False,True,True,Numbered to 49,Basketball
+29,Silhouettes Auto Relics,Chelsea Gray,Las Vegas Aces,False,True,True,Numbered to 99,Basketball
+30,Silhouettes Auto Relics,Veronica Burton,Golden State Valkyries,False,True,True,Numbered to 99,Basketball
+31,Silhouettes Auto Relics,Nancy Lieberman,Phoenix Mercury,False,True,True,Numbered to 99,Basketball
+32,Silhouettes Auto Relics,Alyssa Thomas,Phoenix Mercury,False,True,True,Numbered to 99,Basketball
+33,Silhouettes Auto Relics,Lisa Leslie,Los Angeles Sparks,False,True,True,Numbered to 99,Basketball
+34,Silhouettes Auto Relics,Allisha Gray,Atlanta Dream,False,True,True,Numbered to 99,Basketball
+35,Silhouettes Auto Relics,Georgia Amoore,Washington Mystics,False,True,True,Numbered to 99,Basketball
+36,Silhouettes Auto Relics,Rhyne Howard,Atlanta Dream,False,True,True,Numbered to 99,Basketball
+37,Silhouettes Auto Relics,Lauren Jackson,Seattle Storm,False,True,True,Numbered to 99,Basketball
+38,Silhouettes Auto Relics,Kamilla Cardoso,Chicago Sky,False,True,True,Numbered to 99,Basketball
+39,Silhouettes Auto Relics,Jacy Sheldon,Chicago Sky,False,True,True,Numbered to 99,Basketball
+40,Silhouettes Auto Relics,Hailey Van Lith,Connecticut Sun,False,True,True,Numbered to 99,Basketball
+1,Jersey Autographs,Marina Mabrey,Toronto Tempo,False,True,True,Numbered to 99,Basketball
+2,Jersey Autographs,Rickea Jackson,Chicago Sky,False,True,True,Numbered to 99,Basketball
+3,Jersey Autographs,Georgia Amoore,Washington Mystics,False,True,True,Numbered to 99,Basketball
+4,Jersey Autographs,Jacy Sheldon,Chicago Sky,False,True,True,Numbered to 99,Basketball
+5,Jersey Autographs,Li Yueru,Dallas Wings,False,True,True,Numbered to 99,Basketball
+6,Jersey Autographs,Natasha Cloud,Chicago Sky,False,True,True,Numbered to 99,Basketball
+7,Jersey Autographs,Sonia Citron,Washington Mystics,False,True,True,Numbered to 25,Basketball
+8,Jersey Autographs,Paige Bueckers,Dallas Wings,False,True,True,Numbered to 35,Basketball
+9,Jersey Autographs,Makayla Timpson,Indiana Fever,False,True,True,Numbered to 99,Basketball
+10,Jersey Autographs,Gabby Williams,Golden State Valkyries,False,True,True,Numbered to 99,Basketball
+11,Jersey Autographs,Dana Evans,Las Vegas Aces,False,True,True,Numbered to 99,Basketball
+12,Jersey Autographs,Lucy Olsen,Washington Mystics,False,True,True,Numbered to 99,Basketball
+13,Jersey Autographs,Dearica Hamby,Los Angeles Sparks,False,True,True,Numbered to 99,Basketball
+14,Jersey Autographs,Rhyne Howard,Atlanta Dream,False,True,True,Numbered to 99,Basketball
+15,Jersey Autographs,Teresa Weatherspoon,New York Liberty,False,True,True,Numbered to 99,Basketball
+16,Jersey Autographs,Lexie Hull,Indiana Fever,False,True,True,Numbered to 99,Basketball
+17,Jersey Autographs,Kiki Iriafen,Washington Mystics,False,True,True,Numbered to 99,Basketball
+18,Jersey Autographs,Caitlin Clark,Indiana Fever,False,True,True,Numbered to 35,Basketball
+19,Jersey Autographs,Bridget Carleton,Portland Fire,False,True,True,Numbered to 99,Basketball
+20,Jersey Autographs,Chelsea Gray,Las Vegas Aces,False,True,True,Numbered to 99,Basketball
+21,Jersey Autographs,Marine Johannes,New York Liberty,False,True,True,Numbered to 99,Basketball
+22,Jersey Autographs,Nancy Lieberman,Phoenix Mercury,False,True,True,Numbered to 99,Basketball
+23,Jersey Autographs,Allisha Gray,Atlanta Dream,False,True,True,Numbered to 99,Basketball
+24,Jersey Autographs,Azzi Fudd,Dallas Wings,True,True,True,Numbered to 99,Basketball
+25,Jersey Autographs,Lauren Betts,Washington Mystics,True,True,True,Numbered to 99,Basketball
+26,Jersey Autographs,Awa Fam,Seattle Storm,True,True,True,Numbered to 99,Basketball
+27,Jersey Autographs,Olivia Miles,Minnesota Lynx,True,True,True,Numbered to 99,Basketball
+28,Jersey Autographs,Teonni Key,Toronto Tempo,True,True,True,Numbered to 99,Basketball
+29,Jersey Autographs,Ashlon Jackson,Connecticut Sun,True,True,True,Numbered to 99,Basketball
+30,Jersey Autographs,Gabriela Jaquez,Chicago Sky,True,True,True,Numbered to 99,Basketball
+31,Jersey Autographs,Serah Williams,Portland Fire,False,True,True,Numbered to 99,Basketball
+32,Jersey Autographs,Nell Angloma,Connecticut Sun,True,True,True,Numbered to 99,Basketball
+33,Jersey Autographs,Madina Okot,Atlanta Dream,True,True,True,Numbered to 99,Basketball
+1,Majestic Signatures,Natisha Hiedeman,Seattle Storm,False,True,False,Numbered to 99,Basketball
+2,Majestic Signatures,Alysha Clark,Dallas Wings,False,True,False,Numbered to 99,Basketball
+3,Majestic Signatures,Aari McDonald,Indiana Fever,False,True,False,Numbered to 99,Basketball
+4,Majestic Signatures,Jacy Sheldon,Chicago Sky,False,True,False,Numbered to 99,Basketball
+5,Majestic Signatures,Hailey Van Lith,Connecticut Sun,False,True,False,Numbered to 99,Basketball
+6,Majestic Signatures,Satou Sabally,New York Liberty,False,True,False,Numbered to 99,Basketball
+7,Majestic Signatures,Jordin Canada,Atlanta Dream,False,True,False,Numbered to 99,Basketball
+8,Majestic Signatures,Kelsey Mitchell,Indiana Fever,False,True,False,Numbered to 35,Basketball
+9,Majestic Signatures,Erica Wheeler,Los Angeles Sparks,False,True,False,Numbered to 99,Basketball
+10,Majestic Signatures,Aneesah Morrow,Connecticut Sun,False,True,False,Numbered to 99,Basketball
+11,Majestic Signatures,Dawn Staley,Charlotte Sting,False,True,False,Numbered to 99,Basketball
+12,Majestic Signatures,Kayla McBride,Minnesota Lynx,False,True,False,Numbered to 99,Basketball
+13,Majestic Signatures,Li Yueru,Dallas Wings,False,True,False,Numbered to 99,Basketball
+14,Majestic Signatures,Lauren Jackson,Seattle Storm,False,True,False,Numbered to 99,Basketball
+15,Majestic Signatures,Courtney Williams,Minnesota Lynx,False,True,False,Numbered to 49,Basketball
+16,Majestic Signatures,Lexie Hull,Indiana Fever,False,True,False,Numbered to 99,Basketball
+17,Majestic Signatures,Lucy Olsen,Washington Mystics,False,True,False,Numbered to 99,Basketball
+18,Majestic Signatures,Rickea Jackson,Chicago Sky,False,True,False,Numbered to 99,Basketball
+19,Majestic Signatures,Sylvia Fowles,Minnesota Lynx,False,True,False,Numbered to 99,Basketball
+20,Majestic Signatures,Alyssa Thomas,Phoenix Mercury,False,True,False,Numbered to 99,Basketball
+21,Majestic Signatures,Teresa Weatherspoon,New York Liberty,False,True,False,Numbered to 99,Basketball
+22,Majestic Signatures,Cynthia Cooper,Houston Comets,False,True,False,Numbered to 99,Basketball
+23,Majestic Signatures,Tina Charles,Connecticut Sun,False,True,False,Numbered to 99,Basketball
+24,Majestic Signatures,Kiki Iriafen,Washington Mystics,False,True,False,Numbered to 99,Basketball
+25,Majestic Signatures,Caitlin Clark,Indiana Fever,False,True,False,Numbered to 35,Basketball
+26,Majestic Signatures,Olivia Miles,Minnesota Lynx,True,True,False,Numbered to 75,Basketball
+27,Majestic Signatures,Lauren Betts,Washington Mystics,True,True,False,Numbered to 75,Basketball
+28,Majestic Signatures,Azzi Fudd,Dallas Wings,True,True,False,Numbered to 75,Basketball
+29,Majestic Signatures,Awa Fam,Seattle Storm,True,True,False,Numbered to 75,Basketball
+30,Majestic Signatures,Gabriela Jaquez,Chicago Sky,True,True,False,Numbered to 75,Basketball
+1,Rookie Silhouettes Auto Relics,Azzi Fudd,Dallas Wings,True,True,True,Numbered to 99,Basketball
+2,Rookie Silhouettes Auto Relics,Olivia Miles,Minnesota Lynx,True,True,True,Numbered to 99,Basketball
+3,Rookie Silhouettes Auto Relics,Awa Fam,Seattle Storm,True,True,True,Numbered to 99,Basketball
+4,Rookie Silhouettes Auto Relics,Lauren Betts,Washington Mystics,True,True,True,Numbered to 99,Basketball
+5,Rookie Silhouettes Auto Relics,Gabriela Jaquez,Chicago Sky,True,True,True,Numbered to 99,Basketball
+6,Rookie Silhouettes Auto Relics,Angela Dugalic,Washington Mystics,True,True,True,Numbered to 99,Basketball
+7,Rookie Silhouettes Auto Relics,Kiki Rice,Toronto Tempo,True,True,True,Numbered to 99,Basketball
+8,Rookie Silhouettes Auto Relics,Raven Johnson,Indiana Fever,True,True,True,Numbered to 99,Basketball
+9,Rookie Silhouettes Auto Relics,Cotie McMahon,Washington Mystics,True,True,True,Numbered to 99,Basketball
+10,Rookie Silhouettes Auto Relics,Gianna Kneepkens,Connecticut Sun,True,True,True,Numbered to 99,Basketball
+11,Rookie Silhouettes Auto Relics,Ta'Niya Latson,Los Angeles Sparks,True,True,True,Numbered to 99,Basketball
+12,Rookie Silhouettes Auto Relics,Marta Suarez,Phoenix Mercury,True,True,True,Numbered to 99,Basketball
+1,Rookie Stars Signatures,Azzi Fudd,Dallas Wings,True,True,False,Numbered to 99,Basketball
+2,Rookie Stars Signatures,Olivia Miles,Minnesota Lynx,True,True,False,Numbered to 99,Basketball
+3,Rookie Stars Signatures,Awa Fam,Seattle Storm,True,True,False,Numbered to 99,Basketball
+4,Rookie Stars Signatures,Lauren Betts,Washington Mystics,True,True,False,Numbered to 99,Basketball
+5,Rookie Stars Signatures,Raegan Beers,Connecticut Sun,True,True,False,Numbered to 99,Basketball
+6,Rookie Stars Signatures,Nell Angloma,Connecticut Sun,True,True,False,Numbered to 99,Basketball
+7,Rookie Stars Signatures,Madina Okot,Atlanta Dream,True,True,False,Numbered to 99,Basketball
+8,Rookie Stars Signatures,Gabriela Jaquez,Chicago Sky,True,True,False,Numbered to 99,Basketball
+9,Rookie Stars Signatures,Cotie McMahon,Washington Mystics,True,True,False,Numbered to 99,Basketball
+10,Rookie Stars Signatures,Raven Johnson,Indiana Fever,True,True,False,Numbered to 99,Basketball
+1,Royal Signatures,Veronica Burton,Golden State Valkyries,False,True,False,Numbered to 99,Basketball
+2,Royal Signatures,Becky Hammon,New York Liberty,False,True,False,Numbered to 99,Basketball
+3,Royal Signatures,Brittney Sykes,Toronto Tempo,False,True,False,Numbered to 99,Basketball
+4,Royal Signatures,Tina Charles,Connecticut Sun,False,True,False,Numbered to 99,Basketball
+5,Royal Signatures,Caitlin Clark,Indiana Fever,False,True,False,Numbered to 35,Basketball
+6,Royal Signatures,Kelsey Mitchell,Indiana Fever,False,True,False,Numbered to 99,Basketball
+7,Royal Signatures,Sue Bird,Seattle Storm,False,True,False,Numbered to 99,Basketball
+8,Royal Signatures,Cameron Brink,Los Angeles Sparks,False,True,False,Numbered to 99,Basketball
+9,Royal Signatures,Maddy Siegrist,Dallas Wings,False,True,False,Numbered to 99,Basketball
+10,Royal Signatures,Kiki Rice,Toronto Tempo,True,True,False,Numbered to 99,Basketball
+11,Royal Signatures,Paige Bueckers,Dallas Wings,False,True,False,Numbered to 35,Basketball
+12,Royal Signatures,Dearica Hamby,Los Angeles Sparks,False,True,False,Numbered to 49,Basketball
+13,Royal Signatures,Ezi Magbegor,Seattle Storm,False,True,False,Numbered to 99,Basketball
+14,Royal Signatures,Natasha Cloud,Chicago Sky,False,True,False,Numbered to 99,Basketball
+15,Royal Signatures,Maya Moore,Minnesota Lynx,False,True,False,Numbered to 99,Basketball
+16,Royal Signatures,Gabby Williams,Golden State Valkyries,False,True,False,Numbered to 99,Basketball
+17,Royal Signatures,Jackie Young,Las Vegas Aces,False,True,False,Numbered to 99,Basketball
+18,Royal Signatures,Kahleah Copper,Phoenix Mercury,False,True,False,Numbered to 99,Basketball
+19,Royal Signatures,Napheesa Collier,Minnesota Lynx,False,True,False,Numbered to 35,Basketball
+20,Royal Signatures,Makayla Timpson,Indiana Fever,False,True,False,Numbered to 99,Basketball
+21,Royal Signatures,Awa Fam,Seattle Storm,True,True,False,Numbered to 99,Basketball
+22,Royal Signatures,Lauren Betts,Washington Mystics,True,True,False,Numbered to 99,Basketball
+23,Royal Signatures,Olivia Miles,Minnesota Lynx,True,True,False,Numbered to 99,Basketball
+24,Royal Signatures,Azzi Fudd,Dallas Wings,True,True,False,Numbered to 99,Basketball
+25,Royal Signatures,Raven Johnson,Indiana Fever,True,True,False,Numbered to 99,Basketball
+1,Regal Achievements Signatures,Maya Moore,Minnesota Lynx,False,True,False,Numbered to 25,Basketball
+2,Regal Achievements Signatures,Jewell Loyd,Las Vegas Aces,False,True,False,Numbered to 25,Basketball
+3,Regal Achievements Signatures,Lisa Leslie,Los Angeles Sparks,False,True,False,Numbered to 25,Basketball
+4,Regal Achievements Signatures,Jonquel Jones,New York Liberty,False,True,False,Numbered to 25,Basketball
+5,Regal Achievements Signatures,Cynthia Cooper,Houston Comets,False,True,False,Numbered to 25,Basketball
+6,Regal Achievements Signatures,Sylvia Fowles,Minnesota Lynx,False,True,False,Numbered to 25,Basketball
+7,Regal Achievements Signatures,Paige Bueckers,Dallas Wings,False,True,False,Numbered to 25,Basketball
+8,Regal Achievements Signatures,Caitlin Clark,Indiana Fever,False,True,False,Numbered to 25,Basketball
+9,Regal Achievements Signatures,Sue Bird,Seattle Storm,False,True,False,Numbered to 25,Basketball
+10,Regal Achievements Signatures,A'ja Wilson,Las Vegas Aces,False,True,False,Numbered to 25,Basketball
+1,Ceremonial Orange Autographs,Lindsay Whalen,Minnesota Lynx,False,True,False,Numbered to 99,Basketball
+2,Ceremonial Orange Autographs,Lisa Leslie,Los Angeles Sparks,False,True,False,Numbered to 99,Basketball
+3,Ceremonial Orange Autographs,Teresa Weatherspoon,New York Liberty,False,True,False,Numbered to 99,Basketball
+4,Ceremonial Orange Autographs,Sheryl Swoopes,Houston Comets,False,True,False,Numbered to 99,Basketball
+5,Ceremonial Orange Autographs,Michael Cooper,Los Angeles Sparks,False,True,False,Numbered to 99,Basketball
+6,Ceremonial Orange Autographs,Cynthia Cooper,Houston Comets,False,True,False,Numbered to 99,Basketball
+7,Ceremonial Orange Autographs,Tamika Catchings,Indiana Fever,False,True,False,Numbered to 99,Basketball
+8,Ceremonial Orange Autographs,Sue Bird,Seattle Storm,False,True,False,Numbered to 99,Basketball
+9,Ceremonial Orange Autographs,Katie Smith,Minnesota Lynx,False,True,False,Numbered to 99,Basketball
+10,Ceremonial Orange Autographs,Maya Moore,Minnesota Lynx,False,True,False,Numbered to 99,Basketball
+11,Ceremonial Orange Autographs,Rebecca Lobo,New York Liberty,False,True,False,Numbered to 99,Basketball
+12,Ceremonial Orange Autographs,Seimone Augustus,Minnesota Lynx,False,True,False,Numbered to 99,Basketball
+13,Ceremonial Orange Autographs,Becky Hammon,San Antonio Stars,False,True,False,Numbered to 99,Basketball
+14,Ceremonial Orange Autographs,Tina Thompson,Houston Comets,False,True,False,Numbered to 99,Basketball
+15,Ceremonial Orange Autographs,Sylvia Fowles,Minnesota Lynx,False,True,False,Numbered to 99,Basketball
+1,Treasured Autographs,Yolanda Griffith,Sacramento Monarchs,False,True,False,Numbered to 99,Basketball
+2,Treasured Autographs,Katie Douglas,Indiana Fever,False,True,False,Numbered to 99,Basketball
+3,Treasured Autographs,Ticha Penicheiro,Sacramento Monarchs,False,True,False,Numbered to 99,Basketball
+4,Treasured Autographs,Dearica Hamby,Las Vegas Aces,False,True,False,Numbered to 99,Basketball
+5,Treasured Autographs,NaLyssa Smith,Las Vegas Aces,False,True,False,Numbered to 99,Basketball
+6,Treasured Autographs,Alysha Clark,Seattle Storm,False,True,False,Numbered to 99,Basketball
+7,Treasured Autographs,Natasha Howard,Seattle Storm,False,True,False,Numbered to 99,Basketball
+8,Treasured Autographs,Kayla Thornton,New York Liberty,False,True,False,Numbered to 99,Basketball
+9,Treasured Autographs,Van Chancellor,Houston Comets,False,True,False,Numbered to 99,Basketball
+10,Treasured Autographs,Kierstan Bell,Las Vegas Aces,False,True,False,Numbered to 99,Basketball
+11,Treasured Autographs,Tamika Catchings,Indiana Fever,False,True,False,Numbered to 99,Basketball
+12,Treasured Autographs,Kelsey Plum,Las Vegas Aces,False,True,False,Numbered to 99,Basketball
+13,Treasured Autographs,Cynthia Cooper,Houston Comets,False,True,False,Numbered to 99,Basketball
+14,Treasured Autographs,Kahleah Copper,Chicago Sky,False,True,False,Numbered to 99,Basketball
+15,Treasured Autographs,Jaylyn Sherrod,New York Liberty,False,True,False,Numbered to 99,Basketball
+16,Treasured Autographs,Sami Whitcomb,Seattle Storm,False,True,False,Numbered to 99,Basketball
+17,Treasured Autographs,Jewell Loyd,Las Vegas Aces,False,True,False,Numbered to 99,Basketball
+18,Treasured Autographs,Ariel Atkins,Washington Mystics,False,True,False,Numbered to 99,Basketball
+19,Treasured Autographs,Alana Beard,Los Angeles Sparks,False,True,False,Numbered to 99,Basketball
+20,Treasured Autographs,Jackie Young,Las Vegas Aces,False,True,False,Numbered to 99,Basketball
+21,Treasured Autographs,Ruth Riley,Detroit Shock,False,True,False,Numbered to 99,Basketball
+22,Treasured Autographs,Sydney Colson,Las Vegas Aces,False,True,False,Numbered to 99,Basketball
+23,Treasured Autographs,Marquesha Davis,New York Liberty,False,True,False,Numbered to 99,Basketball
+24,Treasured Autographs,Leonie Fiebich,New York Liberty,False,True,False,Numbered to 99,Basketball
+25,Treasured Autographs,Lindsay Whalen,Minnesota Lynx,False,True,False,Numbered to 99,Basketball
+26,Treasured Autographs,Dana Evans,Las Vegas Aces,False,True,False,Numbered to 99,Basketball
+27,Treasured Autographs,Cheyenne Parker-Tyus,Las Vegas Aces,False,True,False,Numbered to 99,Basketball
+28,Treasured Autographs,Sandy Brondello,New York Liberty,False,True,False,Numbered to 99,Basketball
+29,Treasured Autographs,Jordin Canada,Seattle Storm,False,True,False,Numbered to 99,Basketball
+30,Treasured Autographs,Seimone Augustus,Minnesota Lynx,False,True,False,Numbered to 99,Basketball
+31,Treasured Autographs,Aaliyah Nye,Las Vegas Aces,False,True,False,Numbered to 99,Basketball
+32,Treasured Autographs,Betnijah Laney-Hamilton,New York Liberty,False,True,False,Numbered to 99,Basketball
+33,Treasured Autographs,Allie Quigley,Chicago Sky,False,True,False,Numbered to 99,Basketball
+34,Treasured Autographs,Rebekkah Brunson,Sacramento Monarchs,False,True,False,Numbered to 99,Basketball
+35,Treasured Autographs,Stefanie Dolson,Chicago Sky,False,True,False,Numbered to 99,Basketball
+36,Treasured Autographs,Bill Laimbeer,Detroit Shock,False,True,False,Numbered to 99,Basketball
+37,Treasured Autographs,Katie Smith,Detroit Shock,False,True,False,Numbered to 99,Basketball
+38,Treasured Autographs,Azura Stevens,Chicago Sky,False,True,False,Numbered to 99,Basketball
+39,Treasured Autographs,Cheryl Ford,Detroit Shock,False,True,False,Numbered to 99,Basketball
+40,Treasured Autographs,Ezi Magbegor,Seattle Storm,False,True,False,Numbered to 99,Basketball
+1,Royal Rookie Signatures,Raegan Beers,Connecticut Sun,True,True,False,Numbered to 99,Basketball
+2,Royal Rookie Signatures,Gianna Kneepkens,Connecticut Sun,True,True,False,Numbered to 99,Basketball
+3,Royal Rookie Signatures,Marta Suarez,Phoenix Mercury,True,True,False,Numbered to 99,Basketball
+4,Royal Rookie Signatures,Charlisse Leger-Walker,Connecticut Sun,True,True,False,Numbered to 99,Basketball
+5,Royal Rookie Signatures,Cassandre Prosper,Washington Mystics,True,True,False,Numbered to 99,Basketball
+6,Royal Rookie Signatures,Ta'Niya Latson,Los Angeles Sparks,True,True,False,Numbered to 99,Basketball
+7,Royal Rookie Signatures,Teonni Key,Toronto Tempo,True,True,False,Numbered to 99,Basketball
+8,Royal Rookie Signatures,Ashlon Jackson,Connecticut Sun,True,True,False,Numbered to 99,Basketball
+9,Royal Rookie Signatures,Angela Dugalic,Washington Mystics,True,True,False,Numbered to 99,Basketball
+10,Royal Rookie Signatures,Taina Mair,Seattle Storm,True,True,False,Numbered to 99,Basketball
+1,Mystery Redemption Autographs,TBD,,False,True,False,"Emerald Redemption Autograph - player TBD, not yet revealed by manufacturer",Basketball
+2,Mystery Redemption Autographs,TBD,,False,True,False,"Gold Redemption Autograph - player TBD, not yet revealed by manufacturer",Basketball
+3,Mystery Redemption Autographs,TBD,,False,True,False,"Jersey Number Redemption Autograph - player TBD, not yet revealed by manufacturer",Basketball
+4,Mystery Redemption Autographs,TBD,,False,True,False,"Platinum Redemption Autograph - player TBD, not yet revealed by manufacturer",Basketball
+5,Mystery Redemption Autographs,TBD,,False,True,False,"Logowoman Autographs Redemption - player TBD, not yet revealed by manufacturer",Basketball

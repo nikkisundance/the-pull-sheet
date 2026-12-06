@@ -1,0 +1,104 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Crystal,,False,False
+Base,Tessellated,,False,False
+Base,Crystal Blue,99,False,False
+Base,Crystal Orange,75,False,False
+Base,Crystal Red,49,False,False
+Base,Crystal Teal,35,False,False
+Base,Crystal Purple,25,False,False
+Base,Crystal Gold,10,False,False
+Base,Crystal Pink FOTL,7,False,False
+Base,Crystal Green,5,False,False
+Base,Crystal Black FOTL,2,False,False
+Base,Crystal Platinum,1,False,False
+Crown Control,Blue,99,False,False
+Crown Control,Orange,75,False,False
+Crown Control,Red,50,False,False
+Crown Control,Purple,25,False,False
+Crown Control,Gold,10,False,False
+Crown Control,Platinum,1,False,False
+Rookie Royalty,Blue,99,False,False
+Rookie Royalty,Orange,75,False,False
+Rookie Royalty,Red,50,False,False
+Rookie Royalty,Purple,25,False,False
+Rookie Royalty,Gold,10,False,False
+Rookie Royalty,Platinum,1,False,False
+Reign Makers,Blue,99,False,False
+Reign Makers,Orange,75,False,False
+Reign Makers,Red,50,False,False
+Reign Makers,Purple,25,False,False
+Reign Makers,Gold,10,False,False
+Reign Makers,Platinum,1,False,False
+Hand Crafted,Blue,99,False,False
+Hand Crafted,Orange,75,False,False
+Hand Crafted,Red,50,False,False
+Hand Crafted,Purple,25,False,False
+Hand Crafted,Gold,10,False,False
+Hand Crafted,Platinum,1,False,False
+Test of Time,Blue,99,False,False
+Test of Time,Orange,75,False,False
+Test of Time,Red,50,False,False
+Test of Time,Purple,25,False,False
+Test of Time,Gold,10,False,False
+Test of Time,Platinum,1,False,False
+Coat of Arms,Red,49,False,True
+Coat of Arms,Holo Silver,25,False,True
+Coat of Arms,Holo Gold,10,False,True
+Coat of Arms,Platinum,1,False,True
+Monarch Memorabilia,Red,49,False,True
+Monarch Memorabilia,Holo Silver,25,False,True
+Monarch Memorabilia,Holo Gold,10,False,True
+Monarch Memorabilia,Platinum,1,False,True
+Rookie Jerseys,Red,49,False,True
+Rookie Jerseys,Holo Silver,25,False,True
+Rookie Jerseys,Holo Gold,10,False,True
+Rookie Jerseys,Platinum,1,False,True
+Crown Jewel Signatures,Red,49,True,False
+Crown Jewel Signatures,Purple,25,True,False
+Crown Jewel Signatures,Holo Gold,10,True,False
+Crown Jewel Signatures,Platinum,1,True,False
+Crown Royale Signatures,Red,49,True,False
+Crown Royale Signatures,Purple,25,True,False
+Crown Royale Signatures,Holo Gold,10,True,False
+Crown Royale Signatures,Platinum,1,True,False
+Royal Signatures,Red,49,True,False
+Royal Signatures,Purple,25,True,False
+Royal Signatures,Holo Gold,10,True,False
+Royal Signatures,Platinum,1,True,False
+Majestic Signatures,Red,49,True,False
+Majestic Signatures,Purple,25,True,False
+Majestic Signatures,Holo Gold,10,True,False
+Majestic Signatures,Platinum,1,True,False
+Ceremonial Orange Autographs,Holo Silver,25,True,False
+Ceremonial Orange Autographs,Holo Gold,10,True,False
+Ceremonial Orange Autographs,Platinum,1,True,False
+Treasured Autographs,Red,49,True,False
+Treasured Autographs,Purple,25,True,False
+Treasured Autographs,Holo Gold,10,True,False
+Treasured Autographs,Platinum,1,True,False
+Royal Rookie Signatures,Red,49,True,False
+Royal Rookie Signatures,Purple,25,True,False
+Royal Rookie Signatures,Holo Gold,10,True,False
+Royal Rookie Signatures,Platinum,1,True,False
+Rookie Stars Signatures,Red,49,True,False
+Rookie Stars Signatures,Purple,25,True,False
+Rookie Stars Signatures,Holo Gold,10,True,False
+Rookie Stars Signatures,Platinum,1,True,False
+Regal Achievements Signatures,Holo Gold,10,True,False
+Regal Achievements Signatures,Platinum,1,True,False
+Jersey Autographs,Gold,49,True,True
+Jersey Autographs,Prime,25,True,True
+Jersey Autographs,Pink FOTL,11,True,True
+Jersey Autographs,Holo Gold,10,True,True
+Jersey Autographs,Green,5,True,True
+Jersey Autographs,Super Prime,1,True,True
+Silhouettes Auto Relics,Prime,25,True,True
+Silhouettes Auto Relics,Pink FOTL,11,True,True
+Silhouettes Auto Relics,Holo Gold,10,True,True
+Silhouettes Auto Relics,Green,5,True,True
+Silhouettes Auto Relics,Super Prime,1,True,True
+Rookie Silhouettes Auto Relics,Prime,25,True,True
+Rookie Silhouettes Auto Relics,Pink FOTL,11,True,True
+Rookie Silhouettes Auto Relics,Holo Gold,10,True,True
+Rookie Silhouettes Auto Relics,Green,5,True,True
+Rookie Silhouettes Auto Relics,Super Prime,1,True,True
