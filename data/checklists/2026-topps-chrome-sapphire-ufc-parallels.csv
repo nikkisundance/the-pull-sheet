@@ -1,0 +1,28 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Yellow Sapphire,75,False,False
+Base,Gold Sapphire,50,False,False
+Base,Orange Sapphire,25,False,False
+Base,Black Sapphire,10,False,False
+Base,Red Sapphire,5,False,False
+Base,Padparadscha Sapphire,1,False,False
+Base Autographs Sapphire,Orange Sapphire,25,True,False
+Base Autographs Sapphire,Red Sapphire,5,True,False
+Base Autographs Sapphire,Padparadscha Sapphire,1,True,False
+1986 Topps Signatures Sapphire,Orange Sapphire,25,True,False
+1986 Topps Signatures Sapphire,Red Sapphire,5,True,False
+1986 Topps Signatures Sapphire,Padparadscha Sapphire,1,True,False
+Chrome Lineage Autographs Sapphire,Orange Sapphire,25,True,False
+Chrome Lineage Autographs Sapphire,Red Sapphire,5,True,False
+Chrome Lineage Autographs Sapphire,Padparadscha Sapphire,1,True,False
+Future Stars Autographs Sapphire,Orange Sapphire,25,True,False
+Future Stars Autographs Sapphire,Red Sapphire,5,True,False
+Future Stars Autographs Sapphire,Padparadscha Sapphire,1,True,False
+Marks of Champions Sapphire,Orange Sapphire,25,True,False
+Marks of Champions Sapphire,Red Sapphire,5,True,False
+Marks of Champions Sapphire,Padparadscha Sapphire,1,True,False
+Octagon Legends Autographs Sapphire,Orange Sapphire,25,True,False
+Octagon Legends Autographs Sapphire,Red Sapphire,5,True,False
+Octagon Legends Autographs Sapphire,Padparadscha Sapphire,1,True,False
+Sapphire Selections,Orange Sapphire,25,False,False
+Sapphire Selections,Red Sapphire,5,False,False
+Sapphire Selections,SuperFractor,1,False,False
