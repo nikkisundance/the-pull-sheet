@@ -1,0 +1,18 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Purple,75,False,False
+Base,Gold,50,False,False
+Base,Orange,25,False,False
+Base,Black,10,False,False
+Base,Red,5,False,False
+Base,Padparadscha,1,False,False
+Base Autographs I,Orange,25,True,False
+Base Autographs I,Black,10,True,False
+Base Autographs I,Red,5,True,False
+Base Autographs I,Padparadscha,1,True,False
+Base Autographs II,Orange,25,True,False
+Base Autographs II,Black,10,True,False
+Base Autographs II,Red,5,True,False
+Base Autographs II,Padparadscha,1,True,False
+Hidden Gems,Onyx,10,False,False
+Hidden Gems,Ruby,5,False,False
+Hidden Gems,Padparadscha,1,False,False

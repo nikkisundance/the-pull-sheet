@@ -1,0 +1,406 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Coco Gauff,,False,False,False,,Tennis
+2,Base,Beatriz Haddad Maia,,False,False,False,,Tennis
+3,Base,Novak Djokovic,,False,False,False,,Tennis
+4,Base,Sonay Kartal,,True,False,False,,Tennis
+5,Base,Mirra Andreeva,,False,False,False,,Tennis
+6,Base,Andre Agassi,,False,False,False,,Tennis
+7,Base,Lulu Sun,,True,False,False,,Tennis
+8,Base,Flavio Cobolli,,False,False,False,,Tennis
+9,Base,Colton Smith,,True,False,False,,Tennis
+10,Base,Madison Keys,,False,False,False,,Tennis
+11,Base,Francisco Comesana,,True,False,False,,Tennis
+12,Base,Ashlyn Krueger,,False,False,False,,Tennis
+13,Base,Paula Badosa,,False,False,False,,Tennis
+14,Base,Daria Kasatkina,,False,False,False,,Tennis
+15,Base,Emma Raducanu,,False,False,False,,Tennis
+16,Base,Camilo Ugo Carabelli,,True,False,False,,Tennis
+17,Base,Taylor Fritz,,False,False,False,,Tennis
+18,Base,Francesco Passaro,,True,False,False,,Tennis
+19,Base,Elmer Moller,,True,False,False,,Tennis
+20,Base,Qinwen Zheng,,False,False,False,,Tennis
+21,Base,Vilius Gaubas,,True,False,False,,Tennis
+22,Base,Tommy Paul,,False,False,False,,Tennis
+23,Base,João Fonseca,,True,False,False,,Tennis
+24,Base,Francisco Cerundolo,,False,False,False,,Tennis
+25,Base,Aryna Sabalenka,,False,False,False,,Tennis
+26,Base,Polina Kudermetova,,True,False,False,,Tennis
+27,Base,Rafael Nadal,,False,False,False,,Tennis
+28,Base,Barbora Krejcikova,,False,False,False,,Tennis
+29,Base,Stefanos Tsitsipas,,False,False,False,,Tennis
+30,Base,Linda Noskova,,False,False,False,,Tennis
+31,Base,Karen Khachanov,,False,False,False,,Tennis
+32,Base,Hannah Klugman,,True,False,False,,Tennis
+33,Base,Emma Navarro,,False,False,False,,Tennis
+34,Base,Denis Shapovalov,,False,False,False,,Tennis
+35,Base,Iga Swiatek,,False,False,False,,Tennis
+36,Base,Valentin Royer,,True,False,False,,Tennis
+37,Base,Xinyu Wang,,False,False,False,,Tennis
+38,Base,Andrey Rublev,,False,False,False,,Tennis
+39,Base,Wei Sijia,,True,False,False,,Tennis
+40,Base,Jasmine Paolini,,False,False,False,,Tennis
+41,Base,Yuliia Starodubtseva,,True,False,False,,Tennis
+42,Base,Ons Jabeur,,False,False,False,,Tennis
+43,Base,Sofia Kenin,,False,False,False,,Tennis
+44,Base,Alexander Zverev,,False,False,False,,Tennis
+45,Base,Valerie Glozman,,True,False,False,,Tennis
+46,Base,Marta Kostyuk,,False,False,False,,Tennis
+47,Base,Jelena Ostapenko,,False,False,False,,Tennis
+48,Base,Mika Stojsavljevic,,True,False,False,,Tennis
+49,Base,Anca Todoni,,True,False,False,,Tennis
+50,Base,Carlos Alcaraz,,False,False,False,,Tennis
+51,Base,Ivan Ivanov,,True,False,False,,Tennis
+52,Base,Ugo Humbert,,False,False,False,,Tennis
+53,Base,Antonia Ruzic,,True,False,False,,Tennis
+54,Base,Emerson Jones,,True,False,False,,Tennis
+55,Base,Jack Draper,,False,False,False,,Tennis
+56,Base,Steffi Graf,,False,False,False,,Tennis
+57,Base,Jessica Bouzas Maneiro,,True,False,False,,Tennis
+58,Base,Luciano Darderi,,False,False,False,,Tennis
+59,Base,Dino Prizmic,,True,False,False,,Tennis
+60,Base,Diana Shnaider,,False,False,False,,Tennis
+61,Base,Alex Michelsen,,False,False,False,,Tennis
+62,Base,Ekaterina Alexandrova,,False,False,False,,Tennis
+63,Base,Matteo Arnaldi,,False,False,False,,Tennis
+64,Base,Suzan Lamens,,True,False,False,,Tennis
+65,Base,Amanda Anisimova,,False,False,False,,Tennis
+66,Base,Naomi Osaka,,False,False,False,,Tennis
+67,Base,Jakub Mensik,,False,False,False,,Tennis
+68,Base,Tristan Schoolkate,,True,False,False,,Tennis
+69,Base,Renata Jamrichova,,True,False,False,,Tennis
+70,Base,Lorenzo Musetti,,False,False,False,,Tennis
+71,Base,Marketa Vondrousova,,False,False,False,,Tennis
+72,Base,Arthur Fils,,False,False,False,,Tennis
+73,Base,Mattia Bellucci,,True,False,False,,Tennis
+74,Base,Ethan Quinn,,False,False,False,,Tennis
+75,Base,Jessica Pegula,,False,False,False,,Tennis
+76,Base,Raphael Collignon,,False,False,False,,Tennis
+77,Base,Zeynep Sonmez,,True,False,False,,Tennis
+78,Base,Anna Kalinskaya,,False,False,False,,Tennis
+79,Base,Casper Ruud,,False,False,False,,Tennis
+80,Base,Elena Rybakina,,False,False,False,,Tennis
+81,Base,Mia Pohankova,,True,False,False,,Tennis
+82,Base,Nishesh Basavareddy,,True,False,False,,Tennis
+83,Base,Maria Sharapova,,False,False,False,,Tennis
+84,Base,Talia Gibson,,True,False,False,,Tennis
+85,Base,Karolina Muchova,,False,False,False,,Tennis
+86,Base,Terence Atmane,,False,False,False,,Tennis
+87,Base,McCartney Kessler,,True,False,False,,Tennis
+88,Base,Alycia Parks,,False,False,False,,Tennis
+89,Base,Eva Lys,,False,False,False,,Tennis
+90,Base,Ben Shelton,,False,False,False,,Tennis
+91,Base,Valentin Vacherot,,False,False,False,,Tennis
+92,Base,Darja Semenistaja,,True,False,False,,Tennis
+93,Base,Frances Tiafoe,,False,False,False,,Tennis
+94,Base,Solana Sierra,,True,False,False,,Tennis
+95,Base,Elina Svitolina,,False,False,False,,Tennis
+96,Base,Peyton Stearns,,False,False,False,,Tennis
+97,Base,Magdalena Frech,,False,False,False,,Tennis
+98,Base,Alex de Minaur,,False,False,False,,Tennis
+99,Base,Petra Marcinko,,True,False,False,,Tennis
+100,Base,Daniil Medvedev,,False,False,False,,Tennis
+101,Base,Alexandra Eala,,False,False,False,,Tennis
+102,Base,Holger Rune,,False,False,False,,Tennis
+103,Base,Erika Andreeva,,False,False,False,,Tennis
+104,Base,Marcos Giron,,False,False,False,,Tennis
+105,Base,Elisabetta Cocciaretto,,False,False,False,,Tennis
+106,Base,Tallon Griekspoor,,False,False,False,,Tennis
+107,Base,Coleman Wong,,False,False,False,,Tennis
+108,Base,Alexei Popyrin,,False,False,False,,Tennis
+109,Base,Clara Tauson,,False,False,False,,Tennis
+110,Base,John Isner,,False,False,False,,Tennis
+111,Base,Carlos Moya,,False,False,False,,Tennis
+112,Base,Learner Tien,,False,False,False,,Tennis
+113,Base,Aleksandar Kovacevic,,False,False,False,,Tennis
+114,Base,Kim Clijsters,,False,False,False,,Tennis
+115,Base,Matteo Gigante,,False,False,False,,Tennis
+116,Base,Claire Liu,,False,False,False,,Tennis
+117,Base,Alejandro Tabilo,,False,False,False,,Tennis
+118,Base,Mariano Navone,,False,False,False,,Tennis
+119,Base,Elina Avanesyan,,False,False,False,,Tennis
+120,Base,Belinda Bencic,,False,False,False,,Tennis
+121,Base,Zhizhen Zhang,,False,False,False,,Tennis
+122,Base,Louisa Chirico,,False,False,False,,Tennis
+123,Base,Hugo Gaston,,False,False,False,,Tennis
+124,Base,Alexander Bublik,,False,False,False,,Tennis
+125,Base,Daniela Hantuchova,,False,False,False,,Tennis
+126,Base,Martina Navratilova,,False,False,False,,Tennis
+127,Base,Yulia Putintseva,,False,False,False,,Tennis
+128,Base,Borna Coric,,False,False,False,,Tennis
+129,Base,Michael Chang,,False,False,False,,Tennis
+130,Base,Brenda Fruhvirtova,,False,False,False,,Tennis
+131,Base,Leylah Fernandez,,False,False,False,,Tennis
+132,Base,Sergi Bruguera,,False,False,False,,Tennis
+133,Base,Jagger Leach,,False,False,False,,Tennis
+134,Base,Chris Evert,,False,False,False,,Tennis
+135,Base,Maria Sakkari,,False,False,False,,Tennis
+136,Base,Whitney Osuigwe,,False,False,False,,Tennis
+137,Base,Camila Osorio,,False,False,False,,Tennis
+138,Base,Lindsay Davenport,,False,False,False,,Tennis
+139,Base,Nick Kyrgios,,False,False,False,,Tennis
+140,Base,Clervie Ngounoue,,False,False,False,,Tennis
+141,Base,Andy Roddick,,False,False,False,,Tennis
+142,Base,Cooper Woestendick,,False,False,False,,Tennis
+143,Base,Liudmila Samsonova,,False,False,False,,Tennis
+144,Base,Jim Courier,,False,False,False,,Tennis
+145,Base,Miomir Kecmanovic,,False,False,False,,Tennis
+146,Base,Ajla Tomljanovic,,False,False,False,,Tennis
+147,Base,Caroline Garcia,,False,False,False,,Tennis
+148,Base,Sebastian Baez,,False,False,False,,Tennis
+149,Base,Magda Linette,,False,False,False,,Tennis
+150,Base,Tristan Boyer,,False,False,False,,Tennis
+151,Base,Jan-Lennard Struff,,False,False,False,,Tennis
+152,Base,Karolina Pliskova,,False,False,False,,Tennis
+153,Base,Carel Ngounoue,,False,False,False,,Tennis
+154,Base,Anastasia Pavlyuchenkova,,False,False,False,,Tennis
+155,Base,Carlos Costa,,False,False,False,,Tennis
+156,Base,Abdullah Shelbayh,,False,False,False,,Tennis
+157,Base,Max Purcell,,False,False,False,,Tennis
+158,Base,Boris Becker,,False,False,False,,Tennis
+159,Base,Danielle Collins,,False,False,False,,Tennis
+160,Base,Sebastian Korda,,False,False,False,,Tennis
+161,Base,Chris Eubanks,,False,False,False,,Tennis
+162,Base,Arthur Cazaux,,False,False,False,,Tennis
+163,Base,Garbine Muguruza,,False,False,False,,Tennis
+164,Base,Hubert Hurkacz,,False,False,False,,Tennis
+165,Base,Marina Stakusic,,False,False,False,,Tennis
+166,Base,Arthur Rinderknech,,False,False,False,,Tennis
+167,Base,Billie Jean King,,False,False,False,,Tennis
+168,Base,Felix Auger-Aliassime,,False,False,False,,Tennis
+169,Base,Ivan Lendl,,False,False,False,,Tennis
+170,Base,Daniel Rincon,,False,False,False,,Tennis
+171,Base,Hailey Baptiste,,False,False,False,,Tennis
+172,Base,Jake Fearnley,,False,False,False,,Tennis
+173,Base,Otto Virtanen,,False,False,False,,Tennis
+174,Base,Iva Jovic,,False,False,False,,Tennis
+175,Base,Victoria Azarenka,,False,False,False,,Tennis
+176,Base,Katerina Siniakova,,False,False,False,,Tennis
+177,Base,Clara Burel,,False,False,False,,Tennis
+178,Base,Benoit Paire,,False,False,False,,Tennis
+179,Base,Mackenzie McDonald,,False,False,False,,Tennis
+180,Base,Tracy Austin,,False,False,False,,Tennis
+181,Base,Martina Hingis,,False,False,False,,Tennis
+182,Base,Bianca Andreescu,,False,False,False,,Tennis
+183,Base,Giovanni Mpetshi Perricard,,False,False,False,,Tennis
+184,Base,Veronika Kudermetova,,False,False,False,,Tennis
+185,Base,Caroline Wozniacki,,False,False,False,,Tennis
+186,Base,Sloane Stephens,,False,False,False,,Tennis
+187,Base,Nicolas Mejia,,False,False,False,,Tennis
+188,Base,Emiliana Arango,,False,False,False,,Tennis
+189,Base,Maya Joint,,False,False,False,,Tennis
+190,Base,Bjorn Fratangelo,,False,False,False,,Tennis
+191,Base,Petra Kvitova,,False,False,False,,Tennis
+192,Base,Taylah Preston,,False,False,False,,Tennis
+193,Base,Fabian Marozsan,,False,False,False,,Tennis
+194,Base,Diane Parry,,False,False,False,,Tennis
+195,Base,Giulio Zeppieri,,False,False,False,,Tennis
+196,Base,Brandon Nakashima,,False,False,False,,Tennis
+197,Base,Olivia Gadecki,,False,False,False,,Tennis
+198,Base,Kaylan Bigun,,False,False,False,,Tennis
+199,Base,Genie Bouchard,,False,False,False,,Tennis
+200,Base,Pete Sampras,,False,False,False,,Tennis
+HG-AS,Hidden Gems,Aryna Sabalenka,,False,False,False,,Tennis
+HG-CA,Hidden Gems,Carlos Alcaraz,,False,False,False,,Tennis
+HG-CG,Hidden Gems,Coco Gauff,,False,False,False,,Tennis
+HG-JF,Hidden Gems,João Fonseca,,True,False,False,,Tennis
+HG-RN,Hidden Gems,Rafael Nadal,,False,False,False,,Tennis
+IS-ALE,Infinite Sapphire,Alexander Zverev,,False,False,False,,Tennis
+IS-AMA,Infinite Sapphire,Amanda Anisimova,,False,False,False,,Tennis
+IS-CAR,Infinite Sapphire,Carlos Alcaraz,,False,False,False,,Tennis
+IS-COC,Infinite Sapphire,Coco Gauff,,False,False,False,,Tennis
+IS-ELE,Infinite Sapphire,Elena Rybakina,,False,False,False,,Tennis
+IS-EMM,Infinite Sapphire,Emma Raducanu,,False,False,False,,Tennis
+IS-IGA,Infinite Sapphire,Iga Swiatek,,False,False,False,,Tennis
+IS-JOA,Infinite Sapphire,João Fonseca,,True,False,False,,Tennis
+IS-LEA,Infinite Sapphire,Learner Tien,,False,False,False,,Tennis
+IS-MIR,Infinite Sapphire,Mirra Andreeva,,False,False,False,,Tennis
+IS-NAO,Infinite Sapphire,Naomi Osaka,,False,False,False,,Tennis
+IS-NOV,Infinite Sapphire,Novak Djokovic,,False,False,False,,Tennis
+IS-QIN,Infinite Sapphire,Qinwen Zheng,,False,False,False,,Tennis
+IS-TAY,Infinite Sapphire,Taylor Fritz,,False,False,False,,Tennis
+IS-VIC,Infinite Sapphire,Victoria Mboko,,False,False,False,,Tennis
+AO-AAA,Base Autographs I,Amanda Anisimova,,False,True,False,,Tennis
+AO-AAI,Base Autographs I,Andre Agassi,,False,True,False,,Tennis
+AO-AKA,Base Autographs I,Anna Kalinskaya,,False,True,False,,Tennis
+AO-AMN,Base Autographs I,Alex Michelsen,,False,True,False,,Tennis
+AO-ARK,Base Autographs I,Andy Roddick,,False,True,False,,Tennis
+AO-ARV,Base Autographs I,Andrey Rublev,,False,True,False,,Tennis
+AO-ASA,Base Autographs I,Aryna Sabalenka,,False,True,False,,Tennis
+AO-ATC,Base Autographs I,Ajla Tomljanovic,,False,True,False,,Tennis
+AO-ATO,Base Autographs I,Alejandro Tabilo,,False,True,False,,Tennis
+AO-BAU,Base Autographs I,Bianca Andreescu,,False,True,False,,Tennis
+AO-BBR,Base Autographs I,Boris Becker,,False,True,False,,Tennis
+AO-BEB,Base Autographs I,Belinda Bencic,,False,True,False,,Tennis
+AO-BHM,Base Autographs I,Beatriz Haddad Maia,,False,True,False,,Tennis
+AO-BJK,Base Autographs I,Billie Jean King,,False,True,False,,Tennis
+AO-BKA,Base Autographs I,Barbora Krejcikova,,False,True,False,,Tennis
+AO-BNA,Base Autographs I,Brandon Nakashima,,False,True,False,,Tennis
+AO-BSN,Base Autographs I,Ben Shelton,,False,True,False,,Tennis
+AO-CAZ,Base Autographs I,Carlos Alcaraz,,False,True,False,,Tennis
+AO-CET,Base Autographs I,Chris Evert,,False,True,False,,Tennis
+AO-CGF,Base Autographs I,Coco Gauff,,False,True,False,,Tennis
+AO-CRD,Base Autographs I,Casper Ruud,,False,True,False,,Tennis
+AO-CWI,Base Autographs I,Caroline Wozniacki,,False,True,False,,Tennis
+AO-DCS,Base Autographs I,Danielle Collins,,False,True,False,,Tennis
+AO-DHA,Base Autographs I,Daniela Hantuchova,,False,True,False,,Tennis
+AO-DKA,Base Autographs I,Daria Kasatkina,,False,True,False,,Tennis
+AO-DMV,Base Autographs I,Daniil Medvedev,,False,True,False,,Tennis
+AO-DSR,Base Autographs I,Diana Shnaider,,False,True,False,,Tennis
+AO-DSV,Base Autographs I,Denis Shapovalov,,False,True,False,,Tennis
+AO-EAA,Base Autographs I,Ekaterina Alexandrova,,False,True,False,,Tennis
+AO-ECO,Base Autographs I,Elisabetta Cocciaretto,,False,True,False,,Tennis
+AO-ENO,Base Autographs I,Emma Navarro,,False,True,False,,Tennis
+AO-ERA,Base Autographs I,Elena Rybakina,,False,True,False,,Tennis
+AO-ERU,Base Autographs I,Emma Raducanu,,False,True,False,,Tennis
+AO-ESA,Base Autographs I,Elina Svitolina,,False,True,False,,Tennis
+AO-FCI,Base Autographs I,Flavio Cobolli,,False,True,False,,Tennis
+AO-FCO,Base Autographs I,Francisco Cerundolo,,False,True,False,,Tennis
+AO-FTE,Base Autographs I,Frances Tiafoe,,False,True,False,,Tennis
+AO-GMP,Base Autographs I,Giovanni Mpetshi Perricard,,False,True,False,,Tennis
+AO-HHZ,Base Autographs I,Hubert Hurkacz,,False,True,False,,Tennis
+AO-HRE,Base Autographs I,Holger Rune,,False,True,False,,Tennis
+AO-ILL,Base Autographs I,Ivan Lendl,,False,True,False,,Tennis
+AO-ISK,Base Autographs I,Iga Swiatek,,False,True,False,,Tennis
+AO-JCR,Base Autographs I,Jim Courier,,False,True,False,,Tennis
+AO-JDR,Base Autographs I,Jack Draper,,False,True,False,,Tennis
+AO-JFA,Base Autographs I,João Fonseca,,True,True,False,,Tennis
+AO-JLS,Base Autographs I,Jan-Lennard Struff,,False,True,False,,Tennis
+AO-JME,Base Autographs I,John McEnroe,,False,True,False,,Tennis
+AO-JOO,Base Autographs I,Jelena Ostapenko,,False,True,False,,Tennis
+AO-JPA,Base Autographs I,Jessica Pegula,,False,True,False,,Tennis
+AO-JPI,Base Autographs I,Jasmine Paolini,,False,True,False,,Tennis
+AO-KCS,Base Autographs I,Kim Clijsters,,False,True,False,,Tennis
+AO-KKV,Base Autographs I,Karen Khachanov,,False,True,False,,Tennis
+AO-KMA,Base Autographs I,Karolina Muchova,,False,True,False,,Tennis
+AO-KPA,Base Autographs I,Karolina Pliskova,,False,True,False,,Tennis
+AO-KSA,Base Autographs I,Katerina Siniakova,,False,True,False,,Tennis
+AO-LDT,Base Autographs I,Lindsay Davenport,,False,True,False,,Tennis
+AO-LMI,Base Autographs I,Lorenzo Musetti,,False,True,False,,Tennis
+AO-LSA,Base Autographs I,Liudmila Samsonova,,False,True,False,,Tennis
+AO-LSN,Base Autographs I,Lulu Sun,,True,True,False,,Tennis
+AO-MAA,Base Autographs I,Mirra Andreeva,,False,True,False,,Tennis
+AO-MCG,Base Autographs I,Michael Chang,,False,True,False,,Tennis
+AO-MHS,Base Autographs I,Martina Hingis,,False,True,False,,Tennis
+AO-MKK,Base Autographs I,Marta Kostyuk,,False,True,False,,Tennis
+AO-MKR,Base Autographs I,McCartney Kessler,,True,True,False,,Tennis
+AO-MKS,Base Autographs I,Madison Keys,,False,True,False,,Tennis
+AO-MLE,Base Autographs I,Magda Linette,,False,True,False,,Tennis
+AO-MNA,Base Autographs I,Martina Navratilova,,False,True,False,,Tennis
+AO-MSA,Base Autographs I,Maria Sharapova,,False,True,False,,Tennis
+AO-MVA,Base Autographs I,Marketa Vondrousova,,False,True,False,,Tennis
+AO-NDC,Base Autographs I,Novak Djokovic,,False,True,False,,Tennis
+AO-NKS,Base Autographs I,Nick Kyrgios,,False,True,False,,Tennis
+AO-NOA,Base Autographs I,Naomi Osaka,,False,True,False,,Tennis
+AO-PBA,Base Autographs I,Paula Badosa,,False,True,False,,Tennis
+AO-PKA,Base Autographs I,Petra Kvitova,,False,True,False,,Tennis
+AO-PSS,Base Autographs I,Pete Sampras,,False,True,False,,Tennis
+AO-QZG,Base Autographs I,Qinwen Zheng,,False,True,False,,Tennis
+AO-RNL,Base Autographs I,Rafael Nadal,,False,True,False,,Tennis
+AO-SGF,Base Autographs I,Steffi Graf,,False,True,False,,Tennis
+AO-SKN,Base Autographs I,Sofia Kenin,,False,True,False,,Tennis
+AO-SSS,Base Autographs I,Sloane Stephens,,False,True,False,,Tennis
+AO-STS,Base Autographs I,Stefanos Tsitsipas,,False,True,False,,Tennis
+AO-TAN,Base Autographs I,Tracy Austin,,False,True,False,,Tennis
+AO-TFZ,Base Autographs I,Taylor Fritz,,False,True,False,,Tennis
+AO-TPL,Base Autographs I,Tommy Paul,,False,True,False,,Tennis
+AO-UHT,Base Autographs I,Ugo Humbert,,False,True,False,,Tennis
+AO-VAA,Base Autographs I,Victoria Azarenka,,False,True,False,,Tennis
+AO-VKA,Base Autographs I,Veronika Kudermetova,,False,True,False,,Tennis
+AO-XWG,Base Autographs I,Xinyu Wang,,False,True,False,,Tennis
+AT-ABK,Base Autographs II,Alexander Bublik,,False,True,False,,Tennis
+AT-ACX,Base Autographs II,Arthur Cazaux,,False,True,False,,Tennis
+AT-AEA,Base Autographs II,Alexandra Eala,,False,True,False,,Tennis
+AT-AKR,Base Autographs II,Ashlyn Krueger,,False,True,False,,Tennis
+AT-APA,Base Autographs II,Anastasia Pavlyuchenkova,,False,True,False,,Tennis
+AT-APN,Base Autographs II,Alexei Popyrin,,False,True,False,,Tennis
+AT-APS,Base Autographs II,Alycia Parks,,False,True,False,,Tennis
+AT-ARC,Base Autographs II,Antonia Ruzic,,True,True,False,,Tennis
+AT-ARH,Base Autographs II,Arthur Rinderknech,,False,True,False,,Tennis
+AT-ASA,Base Autographs II,Yuliia Starodubtseva,,True,True,False,,Tennis
+AT-ASH,Base Autographs II,Abdullah Shelbayh,,False,True,False,,Tennis
+AT-ATI,Base Autographs II,Anca Todoni,,True,True,False,,Tennis
+AT-BCC,Base Autographs II,Borna Coric,,False,True,False,,Tennis
+AT-BFO,Base Autographs II,Bjorn Fratangelo,,False,True,False,,Tennis
+AT-CBL,Base Autographs II,Clara Burel,,False,True,False,,Tennis
+AT-CES,Base Autographs II,Chris Eubanks,,False,True,False,,Tennis
+AT-CGA,Base Autographs II,Caroline Garcia,,False,True,False,,Tennis
+AT-CLN,Base Autographs II,Clervie Ngounoue,,False,True,False,,Tennis
+AT-CNE,Base Autographs II,Carel Ngounoue,,False,True,False,,Tennis
+AT-COO,Base Autographs II,Camila Osorio,,False,True,False,,Tennis
+AT-CSH,Base Autographs II,Colton Smith,,True,True,False,,Tennis
+AT-CTN,Base Autographs II,Clara Tauson,,False,True,False,,Tennis
+AT-CUC,Base Autographs II,Camilo Ugo Carabelli,,True,True,False,,Tennis
+AT-CWG,Base Autographs II,Coleman Wong,,False,True,False,,Tennis
+AT-CWK,Base Autographs II,Cooper Woestendick,,False,True,False,,Tennis
+AT-DPC,Base Autographs II,Dino Prizmic,,True,True,False,,Tennis
+AT-DPY,Base Autographs II,Diane Parry,,False,True,False,,Tennis
+AT-DRN,Base Autographs II,Daniel Rincon,,False,True,False,,Tennis
+AT-DSA,Base Autographs II,Darja Semenistaja,,True,True,False,,Tennis
+AT-EAA,Base Autographs II,Erika Andreeva,,False,True,False,,Tennis
+AT-EAN,Base Autographs II,Elina Avanesyan,,False,True,False,,Tennis
+AT-EAO,Base Autographs II,Emiliana Arango,,False,True,False,,Tennis
+AT-EJS,Base Autographs II,Emerson Jones,,True,True,False,,Tennis
+AT-ELS,Base Autographs II,Eva Lys,,False,True,False,,Tennis
+AT-EMR,Base Autographs II,Elmer Moller,,True,True,False,,Tennis
+AT-EQN,Base Autographs II,Ethan Quinn,,False,True,False,,Tennis
+AT-FCA,Base Autographs II,Francisco Comesana,,True,True,False,,Tennis
+AT-FMN,Base Autographs II,Fabian Marozsan,,False,True,False,,Tennis
+AT-FPO,Base Autographs II,Francesco Passaro,,True,True,False,,Tennis
+AT-GBD,Base Autographs II,Genie Bouchard,,False,True,False,,Tennis
+AT-GZI,Base Autographs II,Giulio Zeppieri,,False,True,False,,Tennis
+AT-HBE,Base Autographs II,Hailey Baptiste,,False,True,False,,Tennis
+AT-HGN,Base Autographs II,Hugo Gaston,,False,True,False,,Tennis
+AT-HKM,Base Autographs II,Hannah Klugman,,True,True,False,,Tennis
+AT-IIV,Base Autographs II,Ivan Ivanov,,True,True,False,,Tennis
+AT-IJC,Base Autographs II,Iva Jovic,,False,True,False,,Tennis
+AT-JBM,Base Autographs II,Jessica Bouzas Maneiro,,True,True,False,,Tennis
+AT-JFY,Base Autographs II,Jake Fearnley,,False,True,False,,Tennis
+AT-JLH,Base Autographs II,Jagger Leach,,False,True,False,,Tennis
+AT-JMK,Base Autographs II,Jakub Mensik,,False,True,False,,Tennis
+AT-KBN,Base Autographs II,Kaylan Bigun,,False,True,False,,Tennis
+AT-LCO,Base Autographs II,Louisa Chirico,,False,True,False,,Tennis
+AT-LDI,Base Autographs II,Luciano Darderi,,False,True,False,,Tennis
+AT-LFZ,Base Autographs II,Leylah Fernandez,,False,True,False,,Tennis
+AT-LNA,Base Autographs II,Linda Noskova,,False,True,False,,Tennis
+AT-LTN,Base Autographs II,Learner Tien,,False,True,False,,Tennis
+AT-MAI,Base Autographs II,Matteo Arnaldi,,False,True,False,,Tennis
+AT-MBI,Base Autographs II,Mattia Bellucci,,True,True,False,,Tennis
+AT-MFH,Base Autographs II,Magdalena Frech,,False,True,False,,Tennis
+AT-MGE,Base Autographs II,Matteo Gigante,,False,True,False,,Tennis
+AT-MGN,Base Autographs II,Marcos Giron,,False,True,False,,Tennis
+AT-MJT,Base Autographs II,Maya Joint,,False,True,False,,Tennis
+AT-MKC,Base Autographs II,Miomir Kecmanovic,,False,True,False,,Tennis
+AT-MMD,Base Autographs II,Mackenzie McDonald,,False,True,False,,Tennis
+AT-MNE,Base Autographs II,Mariano Navone,,False,True,False,,Tennis
+AT-MPA,Base Autographs II,Mia Pohankova,,True,True,False,,Tennis
+AT-MPL,Base Autographs II,Max Purcell,,False,True,False,,Tennis
+AT-MSC,Base Autographs II,Marina Stakusic,,False,True,False,,Tennis
+AT-MST,Base Autographs II,Mika Stojsavljevic,,True,True,False,,Tennis
+AT-NBY,Base Autographs II,Nishesh Basavareddy,,True,True,False,,Tennis
+AT-NMA,Base Autographs II,Nicolas Mejia,,False,True,False,,Tennis
+AT-OGI,Base Autographs II,Olivia Gadecki,,False,True,False,,Tennis
+AT-OVN,Base Autographs II,Otto Virtanen,,False,True,False,,Tennis
+AT-PKA,Base Autographs II,Polina Kudermetova,,True,True,False,,Tennis
+AT-PMO,Base Autographs II,Petra Marcinko,,True,True,False,,Tennis
+AT-PSS,Base Autographs II,Peyton Stearns,,False,True,False,,Tennis
+AT-RCN,Base Autographs II,Raphael Collignon,,False,True,False,,Tennis
+AT-RJA,Base Autographs II,Renata Jamrichova,,True,True,False,,Tennis
+AT-SBZ,Base Autographs II,Sebastian Baez,,False,True,False,,Tennis
+AT-SKA,Base Autographs II,Sebastian Korda,,False,True,False,,Tennis
+AT-SKI,Base Autographs II,Maria Sakkari,,False,True,False,,Tennis
+AT-SKL,Base Autographs II,Sonay Kartal,,True,True,False,,Tennis
+AT-SLS,Base Autographs II,Suzan Lamens,,True,True,False,,Tennis
+AT-SSA,Base Autographs II,Solana Sierra,,True,True,False,,Tennis
+AT-TAE,Base Autographs II,Terence Atmane,,False,True,False,,Tennis
+AT-TBR,Base Autographs II,Tristan Boyer,,False,True,False,,Tennis
+AT-TGN,Base Autographs II,Talia Gibson,,True,True,False,,Tennis
+AT-TGR,Base Autographs II,Tallon Griekspoor,,False,True,False,,Tennis
+AT-TPN,Base Autographs II,Taylah Preston,,False,True,False,,Tennis
+AT-TSE,Base Autographs II,Tristan Schoolkate,,True,True,False,,Tennis
+AT-VGN,Base Autographs II,Valerie Glozman,,True,True,False,,Tennis
+AT-VGS,Base Autographs II,Vilius Gaubas,,True,True,False,,Tennis
+AT-VNR,Base Autographs II,Valentin Royer,,True,True,False,,Tennis
+AT-VVT,Base Autographs II,Valentin Vacherot,,False,True,False,,Tennis
+AT-WOE,Base Autographs II,Whitney Osuigwe,,False,True,False,,Tennis
+AT-YPA,Base Autographs II,Yulia Putintseva,,False,True,False,,Tennis
+AT-ZSZ,Base Autographs II,Zeynep Sonmez,,True,True,False,,Tennis
