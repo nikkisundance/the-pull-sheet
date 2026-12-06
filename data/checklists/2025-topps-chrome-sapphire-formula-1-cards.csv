@@ -1,0 +1,347 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base F1 Drivers,Max Verstappen,Red Bull Racing,False,False,False,,Racing
+2,Base F1 Drivers,Yuki Tsunoda,Red Bull Racing,False,False,False,,Racing
+3,Base F1 Drivers,Charles Leclerc,Ferrari,False,False,False,,Racing
+4,Base F1 Drivers,Lewis Hamilton,Ferrari,False,False,False,,Racing
+5,Base F1 Drivers,Lando Norris,McLaren,False,False,False,,Racing
+6,Base F1 Drivers,Oscar Piastri,McLaren,False,False,False,,Racing
+7,Base F1 Drivers,George Russell,Mercedes,False,False,False,,Racing
+8,Base F1 Drivers,Kimi Antonelli,Mercedes,True,False,False,Rookie card (RC),Racing
+9,Base F1 Drivers,Fernando Alonso,Aston Martin,False,False,False,,Racing
+10,Base F1 Drivers,Lance Stroll,Aston Martin,False,False,False,,Racing
+11,Base F1 Drivers,Liam Lawson,Racing Bulls,True,False,False,Rookie card (RC),Racing
+12,Base F1 Drivers,Isack Hadjar,Racing Bulls,True,False,False,Rookie card (RC),Racing
+13,Base F1 Drivers,Esteban Ocon,Haas,False,False,False,,Racing
+14,Base F1 Drivers,Oliver Bearman,Haas,True,False,False,Rookie card (RC),Racing
+15,Base F1 Drivers,Franco Colapinto,Alpine,False,False,False,,Racing
+16,Base F1 Drivers,Pierre Gasly,Alpine,False,False,False,,Racing
+17,Base F1 Drivers,Alex Albon,Williams,False,False,False,,Racing
+18,Base F1 Drivers,Carlos Sainz,Williams,False,False,False,,Racing
+19,Base F1 Drivers,Nico Hülkenberg,Sauber,False,False,False,,Racing
+20,Base F1 Drivers,Gabriel Bortoleto,Sauber,True,False,False,Rookie card (RC),Racing
+21,Base F2 Drivers,Leonardo Fornaroli,,False,False,False,,Racing
+22,Base F2 Drivers,Roman Staněk,,False,False,False,,Racing
+23,Base F2 Drivers,Arvid Lindblad,,False,False,False,,Racing
+24,Base F2 Drivers,Josep María Martí,,False,False,False,,Racing
+25,Base F2 Drivers,Richard Verschoor,,False,False,False,,Racing
+26,Base F2 Drivers,Oliver Goethe,,False,False,False,,Racing
+27,Base F2 Drivers,Dino Beganovic,,False,False,False,,Racing
+28,Base F2 Drivers,Luke Browning,,False,False,False,,Racing
+29,Base F2 Drivers,Gabriele Minì,,False,False,False,,Racing
+30,Base F2 Drivers,Sebastián Montoya,,False,False,False,,Racing
+31,Base F2 Drivers,Jak Crawford,,False,False,False,,Racing
+32,Base F2 Drivers,Kush Maini,,False,False,False,,Racing
+33,Base F2 Drivers,Ritomo Miyata,,False,False,False,,Racing
+34,Base F2 Drivers,Victor Martins,,False,False,False,,Racing
+35,Base F2 Drivers,Alexander Dunne,,False,False,False,,Racing
+36,Base F2 Drivers,Amaury Cordeel,,False,False,False,,Racing
+37,Base F2 Drivers,Joshua Dürksen,,False,False,False,,Racing
+38,Base F2 Drivers,Cian Shields,,False,False,False,,Racing
+39,Base F2 Drivers,Max Esterson,,False,False,False,,Racing
+40,Base F2 Drivers,Sami Meguetounif,,False,False,False,,Racing
+41,Base F2 Drivers,John Bennett,,False,False,False,,Racing
+42,Base F2 Drivers,Rafael Villagómez,,False,False,False,,Racing
+43,Base F3 Drivers,Noel León,,False,False,False,,Racing
+44,Base F3 Drivers,Brando Badoer,,False,False,False,,Racing
+45,Base F3 Drivers,Ugo Ugochukwu,,False,False,False,,Racing
+46,Base F3 Drivers,Noah Strømsted,,False,False,False,,Racing
+47,Base F3 Drivers,Rafael Câmara,,False,False,False,,Racing
+48,Base F3 Drivers,Charlie Wurz,,False,False,False,,Racing
+49,Base F3 Drivers,Tim Tramnitz,,False,False,False,,Racing
+50,Base F3 Drivers,Bruno del Pino,,False,False,False,,Racing
+51,Base F3 Drivers,Alessandro Giusti,,False,False,False,,Racing
+52,Base F3 Drivers,Nikola Tsolov,,False,False,False,,Racing
+53,Base F3 Drivers,Tasanapol Inthraphuvasak,,False,False,False,,Racing
+54,Base F3 Drivers,Mari Boya,,False,False,False,,Racing
+55,Base F3 Drivers,Joshua Dufek,,False,False,False,,Racing
+56,Base F3 Drivers,Gerrard Xie,,False,False,False,,Racing
+57,Base F3 Drivers,Martinius Stenshorne,,False,False,False,,Racing
+58,Base F3 Drivers,Théophile Naël,,False,False,False,,Racing
+59,Base F3 Drivers,Santiago Ramos,,False,False,False,,Racing
+60,Base F3 Drivers,Ivan Domingues,,False,False,False,,Racing
+61,Base F3 Drivers,James Wharton,,False,False,False,,Racing
+62,Base F3 Drivers,Tuukka Taponen,,False,False,False,,Racing
+63,Base F3 Drivers,Laurens van Hoepen,,False,False,False,,Racing
+64,Base F3 Drivers,Javier Sagrera,,False,False,False,,Racing
+65,Base F3 Drivers,Nicola Marinangeli,,False,False,False,,Racing
+66,Base F3 Drivers,Nikita Bedrin,,False,False,False,,Racing
+67,Base F3 Drivers,Callum Voisin,,False,False,False,,Racing
+68,Base F3 Drivers,Louis Sharp,,False,False,False,,Racing
+69,Base F3 Drivers,Roman Bilinski,,False,False,False,,Racing
+70,Base F3 Drivers,Matías Zagazeta,,False,False,False,,Racing
+71,Base F3 Drivers,Nicola Lacorte,,False,False,False,,Racing
+72,Base F3 Drivers,Christian Ho,,False,False,False,,Racing
+73,Base F1 Cars,Max Verstappen,Red Bull Racing,False,False,False,,Racing
+74,Base F1 Cars,Yuki Tsunoda,Red Bull Racing,False,False,False,,Racing
+75,Base F1 Cars,Charles Leclerc,Ferrari,False,False,False,,Racing
+76,Base F1 Cars,Lewis Hamilton,Ferrari,False,False,False,,Racing
+77,Base F1 Cars,Lando Norris,McLaren,False,False,False,,Racing
+78,Base F1 Cars,Oscar Piastri,McLaren,False,False,False,,Racing
+79,Base F1 Cars,George Russell,Mercedes,False,False,False,,Racing
+80,Base F1 Cars,Kimi Antonelli,Mercedes,True,False,False,Rookie card (RC),Racing
+81,Base F1 Cars,Fernando Alonso,Aston Martin,False,False,False,,Racing
+82,Base F1 Cars,Lance Stroll,Aston Martin,False,False,False,,Racing
+83,Base F1 Cars,Liam Lawson,Racing Bulls,True,False,False,Rookie card (RC),Racing
+84,Base F1 Cars,Isack Hadjar,Racing Bulls,True,False,False,Rookie card (RC),Racing
+85,Base F1 Cars,Esteban Ocon,Haas,False,False,False,,Racing
+86,Base F1 Cars,Oliver Bearman,Haas,True,False,False,Rookie card (RC),Racing
+87,Base F1 Cars,Franco Colapinto,Alpine,False,False,False,,Racing
+88,Base F1 Cars,Pierre Gasly,Alpine,False,False,False,,Racing
+89,Base F1 Cars,Alex Albon,Williams,False,False,False,,Racing
+90,Base F1 Cars,Carlos Sainz,Williams,False,False,False,,Racing
+91,Base F1 Cars,Nico Hülkenberg,Sauber,False,False,False,,Racing
+92,Base F1 Cars,Gabriel Bortoleto,Sauber,True,False,False,Rookie card (RC),Racing
+93,Base Grand Prix Winners,Max Verstappen,Red Bull Racing,False,False,False,,Racing
+94,Base Grand Prix Winners,Max Verstappen,Red Bull Racing,False,False,False,,Racing
+95,Base Grand Prix Winners,Carlos Sainz,Williams,False,False,False,,Racing
+96,Base Grand Prix Winners,Max Verstappen,Red Bull Racing,False,False,False,,Racing
+97,Base Grand Prix Winners,Max Verstappen,Red Bull Racing,False,False,False,,Racing
+98,Base Grand Prix Winners,Lando Norris,McLaren,False,False,False,,Racing
+99,Base Grand Prix Winners,Max Verstappen,Red Bull Racing,False,False,False,,Racing
+100,Base Grand Prix Winners,Charles Leclerc,Ferrari,False,False,False,,Racing
+101,Base Grand Prix Winners,Max Verstappen,Red Bull Racing,False,False,False,,Racing
+102,Base Grand Prix Winners,Max Verstappen,Red Bull Racing,False,False,False,,Racing
+103,Base Grand Prix Winners,George Russell,Mercedes,False,False,False,,Racing
+104,Base Grand Prix Winners,Lewis Hamilton,Ferrari,False,False,False,,Racing
+105,Base Grand Prix Winners,Oscar Piastri,McLaren,False,False,False,,Racing
+106,Base Grand Prix Winners,Lewis Hamilton,Ferrari,False,False,False,,Racing
+107,Base Grand Prix Winners,Lando Norris,McLaren,False,False,False,,Racing
+108,Base Grand Prix Winners,Charles Leclerc,Ferrari,False,False,False,,Racing
+109,Base Grand Prix Winners,Oscar Piastri,McLaren,False,False,False,,Racing
+110,Base Grand Prix Winners,Lando Norris,McLaren,False,False,False,,Racing
+111,Base Grand Prix Winners,Charles Leclerc,Ferrari,False,False,False,,Racing
+112,Base Grand Prix Winners,Carlos Sainz,Williams,False,False,False,,Racing
+113,Base Grand Prix Winners,Max Verstappen,Red Bull Racing,False,False,False,,Racing
+114,Base Grand Prix Winners,George Russell,Mercedes,False,False,False,,Racing
+115,Base Grand Prix Winners,Max Verstappen,Red Bull Racing,False,False,False,,Racing
+116,Base Grand Prix Winners,Lando Norris,McLaren,False,False,False,,Racing
+117,Base Pole Position,Max Verstappen,Red Bull Racing,False,False,False,,Racing
+118,Base Pole Position,Charles Leclerc,Ferrari,False,False,False,,Racing
+119,Base Pole Position,George Russell,Mercedes,False,False,False,,Racing
+120,Base Pole Position,Lando Norris,McLaren,False,False,False,,Racing
+121,Base Pole Position,Carlos Sainz,Williams,False,False,False,,Racing
+122,Base Grand Prix Driver of the Day,Carlos Sainz,Williams,False,False,False,,Racing
+123,Base Grand Prix Driver of the Day,Oliver Bearman,Haas,True,False,False,Rookie card (RC),Racing
+124,Base Grand Prix Driver of the Day,Carlos Sainz,Williams,False,False,False,,Racing
+125,Base Grand Prix Driver of the Day,Charles Leclerc,Ferrari,False,False,False,,Racing
+126,Base Grand Prix Driver of the Day,Lando Norris,McLaren,False,False,False,,Racing
+127,Base Grand Prix Driver of the Day,Lando Norris,McLaren,False,False,False,,Racing
+128,Base Grand Prix Driver of the Day,Lando Norris,McLaren,False,False,False,,Racing
+129,Base Grand Prix Driver of the Day,Charles Leclerc,Ferrari,False,False,False,,Racing
+130,Base Grand Prix Driver of the Day,Lando Norris,McLaren,False,False,False,,Racing
+131,Base Grand Prix Driver of the Day,Lando Norris,McLaren,False,False,False,,Racing
+132,Base Grand Prix Driver of the Day,Lando Norris,McLaren,False,False,False,,Racing
+133,Base Grand Prix Driver of the Day,Lewis Hamilton,Ferrari,False,False,False,,Racing
+134,Base Grand Prix Driver of the Day,Oscar Piastri,McLaren,False,False,False,,Racing
+135,Base Grand Prix Driver of the Day,Lewis Hamilton,Ferrari,False,False,False,,Racing
+136,Base Grand Prix Driver of the Day,Lando Norris,McLaren,False,False,False,,Racing
+137,Base Grand Prix Driver of the Day,Charles Leclerc,Ferrari,False,False,False,,Racing
+138,Base Grand Prix Driver of the Day,Oscar Piastri,McLaren,False,False,False,,Racing
+139,Base Grand Prix Driver of the Day,Daniel Ricciardo,,False,False,False,Not on the 2025 grid,Racing
+140,Base Grand Prix Driver of the Day,Charles Leclerc,Ferrari,False,False,False,,Racing
+141,Base Grand Prix Driver of the Day,Carlos Sainz,Williams,False,False,False,,Racing
+142,Base Grand Prix Driver of the Day,Max Verstappen,Red Bull Racing,False,False,False,,Racing
+143,Base Grand Prix Driver of the Day,Lewis Hamilton,Ferrari,False,False,False,,Racing
+144,Base Grand Prix Driver of the Day,Zhou Guanyu,,False,False,False,Not on the 2025 grid,Racing
+145,Base Grand Prix Driver of the Day,Charles Leclerc,Ferrari,False,False,False,,Racing
+146,Base F1 Award Winners,Red Bull Racing Team,Red Bull Racing,False,False,False,Constructors' award,Racing
+147,Base F1 Award Winners,Lando Norris,McLaren,False,False,False,Drivers' award,Racing
+148,Base F1 Award Winners,Max Verstappen,Red Bull Racing,False,False,False,Drivers' award,Racing
+149,Base F1 Legends,Alain Prost,,False,False,False,Legend insert,Racing
+150,Base F1 Legends,Damon Hill,,False,False,False,Legend insert,Racing
+151,Base F1 Legends,David Coulthard,,False,False,False,Legend insert,Racing
+152,Base F1 Legends,Emerson Fittipaldi,,False,False,False,Legend insert,Racing
+153,Base F1 Legends,Gerhard Berger,,False,False,False,Legend insert,Racing
+154,Base F1 Legends,Jackie Stewart,,False,False,False,Legend insert,Racing
+155,Base F1 Legends,James Hunt,,False,False,False,Legend insert,Racing
+156,Base F1 Legends,Juan Pablo Montoya,,False,False,False,Legend insert,Racing
+157,Base F1 Legends,Kimi Räikkönen,,False,False,False,Legend insert,Racing
+158,Base F1 Legends,Michael Schumacher,,False,False,False,Legend insert,Racing
+159,Base F1 Legends,Mika Häkkinen,,False,False,False,Legend insert,Racing
+160,Base F1 Legends,Nigel Mansell,,False,False,False,Legend insert,Racing
+161,Base F1 Legends,Mario Andretti,,False,False,False,Legend insert,Racing
+162,Base F1 Legends,Ayrton Senna,,False,False,False,Legend insert,Racing
+163,Base F1 Legends,Jacques Villeneuve,,False,False,False,Legend insert,Racing
+164,Base F1 Duo Cards,"Max Verstappen, Yuki Tsunoda",Red Bull Racing,False,False,False,Teammate duo card,Racing
+165,Base F1 Duo Cards,"Lewis Hamilton, Charles Leclerc",Ferrari,False,False,False,Teammate duo card,Racing
+166,Base F1 Duo Cards,"Lando Norris, Oscar Piastri",McLaren,False,False,False,Teammate duo card,Racing
+167,Base F1 Duo Cards,"Kimi Antonelli, George Russell",Mercedes,True,False,False,Teammate duo card; Antonelli is a rookie,Racing
+168,Base F1 Duo Cards,"Lance Stroll, Fernando Alonso",Aston Martin,False,False,False,Teammate duo card,Racing
+169,Base F1 Duo Cards,"Liam Lawson, Isack Hadjar",Racing Bulls,True,False,False,Teammate duo card; both rookies,Racing
+170,Base F1 Duo Cards,"Oliver Bearman, Esteban Ocon",Haas,True,False,False,Teammate duo card; Bearman is a rookie,Racing
+171,Base F1 Duo Cards,"Franco Colapinto, Pierre Gasly",Alpine,False,False,False,Teammate duo card,Racing
+172,Base F1 Duo Cards,"Carlos Sainz, Alex Albon",Williams,False,False,False,Teammate duo card,Racing
+173,Base F1 Duo Cards,"Gabriel Bortoleto, Nico Hülkenberg",Sauber,True,False,False,Teammate duo card; Bortoleto is a rookie,Racing
+174,Base F1 Team Logo Cards,Oracle Red Bull Racing,Red Bull Racing,False,False,False,Team logo card,Racing
+175,Base F1 Team Logo Cards,Scuderia Ferrari HP,Ferrari,False,False,False,Team logo card,Racing
+176,Base F1 Team Logo Cards,McLaren Formula 1 Team,McLaren,False,False,False,Team logo card,Racing
+177,Base F1 Team Logo Cards,Mercedes-AMG PETRONAS F1 Team,Mercedes,False,False,False,Team logo card,Racing
+178,Base F1 Team Logo Cards,Aston Martin Aramco Formula One Team,Aston Martin,False,False,False,Team logo card,Racing
+179,Base F1 Team Logo Cards,Visa Cash App RB Formula One Team,Racing Bulls,False,False,False,Team logo card,Racing
+180,Base F1 Team Logo Cards,MoneyGram Haas F1 Team,Haas,False,False,False,Team logo card,Racing
+181,Base F1 Team Logo Cards,BWT Alpine Formula One Team,Alpine,False,False,False,Team logo card,Racing
+182,Base F1 Team Logo Cards,Atlassian Williams Racing,Williams,False,False,False,Team logo card,Racing
+183,Base F1 Team Logo Cards,Stake F1 Team Kick Sauber,Sauber,False,False,False,Team logo card,Racing
+184,Base F1 On The Move,Yuki Tsunoda,Red Bull Racing,False,False,False,Driver swap/move subset,Racing
+185,Base F1 On The Move,Kimi Antonelli,Mercedes,True,False,False,Rookie card (RC); driver swap/move subset,Racing
+186,Base F1 On The Move,Oliver Bearman,Haas,True,False,False,Rookie card (RC); driver swap/move subset,Racing
+187,Base F1 On The Move,Franco Colapinto,Alpine,False,False,False,Driver swap/move subset,Racing
+188,Base F1 On The Move,Nico Hülkenberg,Sauber,False,False,False,Driver swap/move subset,Racing
+189,Base F1 On The Move,Carlos Sainz,Williams,False,False,False,Driver swap/move subset,Racing
+190,Base F1 On The Move,Esteban Ocon,Haas,False,False,False,Driver swap/move subset,Racing
+191,Base F1 On The Move,Lewis Hamilton,Ferrari,False,False,False,Driver swap/move subset,Racing
+192,Base F1 Team Principals,Christian Horner,Red Bull Racing,False,False,False,,Racing
+193,Base F1 Team Principals,Frédéric Vasseur,Ferrari,False,False,False,,Racing
+194,Base F1 Team Principals,Andrea Stella,McLaren,False,False,False,,Racing
+195,Base F1 Team Principals,Toto Wolff,Mercedes,False,False,False,,Racing
+196,Base F1 Team Principals,Andy Cowell,Aston Martin,False,False,False,,Racing
+197,Base F1 Team Principals,Laurent Mekies,Racing Bulls,False,False,False,,Racing
+198,Base F1 Team Principals,Ayao Komatsu,Haas,False,False,False,,Racing
+199,Base F1 Team Principals,Flavio Briatore,Alpine,False,False,False,,Racing
+200,Base F1 Team Principals,James Vowles,Williams,False,False,False,,Racing
+IV-1,F1 Drivers Image Variations,Yuki Tsunoda,Red Bull Racing,False,False,False,Unnumbered alternate-image variation of the base driver card,Racing
+IV-2,F1 Drivers Image Variations,Lewis Hamilton,Ferrari,False,False,False,Unnumbered alternate-image variation of the base driver card,Racing
+IV-3,F1 Drivers Image Variations,Lando Norris,McLaren,False,False,False,Unnumbered alternate-image variation of the base driver card,Racing
+IV-4,F1 Drivers Image Variations,Kimi Antonelli,Mercedes,True,False,False,Rookie; unnumbered alternate-image variation of the base driver card,Racing
+IV-5,F1 Drivers Image Variations,Fernando Alonso,Aston Martin,False,False,False,Unnumbered alternate-image variation of the base driver card,Racing
+IV-6,F1 Drivers Image Variations,Isack Hadjar,Racing Bulls,True,False,False,Rookie; unnumbered alternate-image variation of the base driver card,Racing
+IV-7,F1 Drivers Image Variations,Oliver Bearman,Haas,True,False,False,Rookie; unnumbered alternate-image variation of the base driver card,Racing
+IV-8,F1 Drivers Image Variations,Franco Colapinto,Alpine,False,False,False,Unnumbered alternate-image variation of the base driver card,Racing
+IV-9,F1 Drivers Image Variations,Carlos Sainz,Williams,False,False,False,Unnumbered alternate-image variation of the base driver card,Racing
+IV-10,F1 Drivers Image Variations,Gabriel Bortoleto,Sauber,True,False,False,Rookie; unnumbered alternate-image variation of the base driver card,Racing
+75-ALP,1975 Speed Wheels,Pierre Gasly,Alpine,False,False,False,Sapphire-exclusive insert; one driver per team,Racing
+75-AM,1975 Speed Wheels,Lance Stroll,Aston Martin,False,False,False,Sapphire-exclusive insert; one driver per team,Racing
+75-HF1,1975 Speed Wheels,Esteban Ocon,Haas,False,False,False,Sapphire-exclusive insert; one driver per team,Racing
+75-KICK,1975 Speed Wheels,Gabriel Bortoleto,Sauber,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+75-MAMG,1975 Speed Wheels,George Russell,Mercedes,False,False,False,Sapphire-exclusive insert; one driver per team,Racing
+75-MCL,1975 Speed Wheels,Lando Norris,McLaren,False,False,False,Sapphire-exclusive insert; one driver per team,Racing
+75-RBR,1975 Speed Wheels,Yuki Tsunoda,Red Bull Racing,False,False,False,Sapphire-exclusive insert; one driver per team,Racing
+75-SF,1975 Speed Wheels,Charles Leclerc,Ferrari,False,False,False,Sapphire-exclusive insert; one driver per team,Racing
+75-VCARB,1975 Speed Wheels,Isack Hadjar,Racing Bulls,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+75-WR,1975 Speed Wheels,Carlos Sainz,Williams,False,False,False,Sapphire-exclusive insert; one driver per team,Racing
+SCA-1,Ace of Trades,George Russell,Mercedes,False,False,False,Sapphire-exclusive insert,Racing
+SCA-2,Ace of Trades,Charles Leclerc,Ferrari,False,False,False,Sapphire-exclusive insert,Racing
+SCA-3,Ace of Trades,Max Verstappen,Red Bull Racing,False,False,False,Sapphire-exclusive insert,Racing
+SCA-4,Ace of Trades,Lando Norris,McLaren,False,False,False,Sapphire-exclusive insert,Racing
+SCA-5,Ace of Trades,Liam Lawson,Racing Bulls,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+SCA-6,Ace of Trades,Fernando Alonso,Aston Martin,False,False,False,Sapphire-exclusive insert,Racing
+SCA-7,Ace of Trades,Carlos Sainz,Williams,False,False,False,Sapphire-exclusive insert,Racing
+SCA-8,Ace of Trades,Esteban Ocon,Haas,False,False,False,Sapphire-exclusive insert,Racing
+SCA-9,Ace of Trades,Pierre Gasly,Alpine,False,False,False,Sapphire-exclusive insert,Racing
+SCA-10,Ace of Trades,Nico Hülkenberg,Sauber,False,False,False,Sapphire-exclusive insert,Racing
+FI-1,Floor It,Alain Prost,,False,False,False,Legends insert; Sapphire-exclusive,Racing
+FI-2,Floor It,Damon Hill,,False,False,False,Legends insert; Sapphire-exclusive,Racing
+FI-3,Floor It,Gerhard Berger,,False,False,False,Legends insert; Sapphire-exclusive,Racing
+FI-4,Floor It,Jackie Stewart,,False,False,False,Legends insert; Sapphire-exclusive,Racing
+FI-5,Floor It,James Hunt,,False,False,False,Legends insert; Sapphire-exclusive,Racing
+FI-6,Floor It,Kimi Räikkönen,,False,False,False,Legends insert; Sapphire-exclusive,Racing
+FI-7,Floor It,Michael Schumacher,,False,False,False,Legends insert; Sapphire-exclusive,Racing
+FI-8,Floor It,Mika Häkkinen,,False,False,False,Legends insert; Sapphire-exclusive,Racing
+FI-9,Floor It,Nigel Mansell,,False,False,False,Legends insert; Sapphire-exclusive,Racing
+FI-10,Floor It,Ayrton Senna,,False,False,False,Legends insert; Sapphire-exclusive,Racing
+HC-1,Helmet Collection,Kimi Antonelli,Mercedes,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+HC-2,Helmet Collection,Lewis Hamilton,Ferrari,False,False,False,Sapphire-exclusive insert,Racing
+HC-3,Helmet Collection,Yuki Tsunoda,Red Bull Racing,False,False,False,Sapphire-exclusive insert,Racing
+HC-4,Helmet Collection,Lando Norris,McLaren,False,False,False,Sapphire-exclusive insert,Racing
+HC-5,Helmet Collection,Isack Hadjar,Racing Bulls,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+HC-6,Helmet Collection,Fernando Alonso,Aston Martin,False,False,False,Sapphire-exclusive insert,Racing
+HC-7,Helmet Collection,Carlos Sainz,Williams,False,False,False,Sapphire-exclusive insert,Racing
+HC-8,Helmet Collection,Oliver Bearman,Haas,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+HC-9,Helmet Collection,Franco Colapinto,Alpine,False,False,False,Sapphire-exclusive insert,Racing
+HC-10,Helmet Collection,Gabriel Bortoleto,Sauber,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+SD-1,Speed Demons,Kimi Antonelli,Mercedes,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+SD-2,Speed Demons,Lewis Hamilton,Ferrari,False,False,False,Sapphire-exclusive insert,Racing
+SD-3,Speed Demons,Yuki Tsunoda,Red Bull Racing,False,False,False,Sapphire-exclusive insert,Racing
+SD-4,Speed Demons,Oscar Piastri,McLaren,False,False,False,Sapphire-exclusive insert,Racing
+SD-5,Speed Demons,Isack Hadjar,Racing Bulls,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+SD-6,Speed Demons,Lance Stroll,Aston Martin,False,False,False,Sapphire-exclusive insert,Racing
+SD-7,Speed Demons,Alex Albon,Williams,False,False,False,Sapphire-exclusive insert,Racing
+SD-8,Speed Demons,Oliver Bearman,Haas,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+SD-9,Speed Demons,Franco Colapinto,Alpine,False,False,False,Sapphire-exclusive insert,Racing
+SD-10,Speed Demons,Gabriel Bortoleto,Sauber,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+SD-11,Speed Demons,Kimi Räikkönen,,False,False,False,Legend driver; Sapphire-exclusive insert,Racing
+IS-1,Infinite Sapphire,Max Verstappen,Red Bull Racing,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+IS-2,Infinite Sapphire,Lewis Hamilton,Ferrari,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+IS-3,Infinite Sapphire,Lando Norris,McLaren,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+IS-4,Infinite Sapphire,George Russell,Mercedes,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+IS-5,Infinite Sapphire,Fernando Alonso,Aston Martin,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+IS-6,Infinite Sapphire,Liam Lawson,Racing Bulls,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+IS-7,Infinite Sapphire,Esteban Ocon,Haas,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+IS-8,Infinite Sapphire,Pierre Gasly,Alpine,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+IS-9,Infinite Sapphire,Carlos Sainz,Williams,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+IS-10,Infinite Sapphire,Nico Hülkenberg,Sauber,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+SS-1,Sapphire Selections,Gabriel Bortoleto,Sauber,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+SS-2,Sapphire Selections,Charles Leclerc,Ferrari,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+SS-3,Sapphire Selections,Oscar Piastri,McLaren,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+SS-4,Sapphire Selections,Kimi Antonelli,Mercedes,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+SS-5,Sapphire Selections,Lance Stroll,Aston Martin,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+SS-6,Sapphire Selections,Isack Hadjar,Racing Bulls,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+SS-7,Sapphire Selections,Oliver Bearman,Haas,True,False,False,Rookie; Sapphire-exclusive insert,Racing
+SS-8,Sapphire Selections,Franco Colapinto,Alpine,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+SS-9,Sapphire Selections,Alex Albon,Williams,False,False,False,Sapphire-exclusive insert; only parallel is the 1/1 SuperFractor,Racing
+CAC-VER,Chrome Autographs,Max Verstappen,Red Bull Racing,False,True,False,Sapphire Autograph; chase signer,Racing
+CAC-TSU,Chrome Autographs,Yuki Tsunoda,Red Bull Racing,False,True,False,Sapphire Autograph,Racing
+CAC-HAM,Chrome Autographs,Lewis Hamilton,Ferrari,False,True,False,Sapphire Autograph,Racing
+CAC-NOR,Chrome Autographs,Lando Norris,McLaren,False,True,False,Sapphire Autograph; chase signer,Racing
+CAC-PIA,Chrome Autographs,Oscar Piastri,McLaren,False,True,False,Sapphire Autograph,Racing
+CAC-RUS,Chrome Autographs,George Russell,Mercedes,False,True,False,Sapphire Autograph,Racing
+CAC-ANT,Chrome Autographs,Kimi Antonelli,Mercedes,True,True,False,Rookie autograph,Racing
+CAC-ALO,Chrome Autographs,Fernando Alonso,Aston Martin,False,True,False,Sapphire Autograph,Racing
+CAC-STR,Chrome Autographs,Lance Stroll,Aston Martin,False,True,False,Sapphire Autograph,Racing
+CAC-LAW,Chrome Autographs,Liam Lawson,Racing Bulls,True,True,False,Rookie autograph,Racing
+CAC-HAD,Chrome Autographs,Isack Hadjar,Racing Bulls,True,True,False,Rookie autograph,Racing
+CAC-OCO,Chrome Autographs,Esteban Ocon,Haas,False,True,False,Sapphire Autograph,Racing
+CAC-BEA,Chrome Autographs,Oliver Bearman,Haas,True,True,False,Rookie autograph,Racing
+CAC-COL,Chrome Autographs,Franco Colapinto,Alpine,False,True,False,Sapphire Autograph,Racing
+CAC-GAS,Chrome Autographs,Pierre Gasly,Alpine,False,True,False,Sapphire Autograph,Racing
+CAC-ALB,Chrome Autographs,Alex Albon,Williams,False,True,False,Sapphire Autograph,Racing
+CAC-SAI,Chrome Autographs,Carlos Sainz,Williams,False,True,False,Sapphire Autograph; chase signer,Racing
+CAC-HUL,Chrome Autographs,Nico Hülkenberg,Sauber,False,True,False,Sapphire Autograph,Racing
+CAC-BOR,Chrome Autographs,Gabriel Bortoleto,Sauber,True,True,False,Rookie autograph,Racing
+CAC-HOR,Chrome Autographs,Christian Horner,Red Bull Racing,False,True,False,Team principal autograph,Racing
+CAC-VAS,Chrome Autographs,Frédéric Vasseur,Ferrari,False,True,False,Team principal autograph,Racing
+CAC-STE,Chrome Autographs,Andrea Stella,McLaren,False,True,False,Team principal autograph,Racing
+CAC-WOL,Chrome Autographs,Toto Wolff,Mercedes,False,True,False,Team principal autograph,Racing
+CAC-COW,Chrome Autographs,Andy Cowell,Aston Martin,False,True,False,Team principal autograph,Racing
+CAC-MEK,Chrome Autographs,Laurent Mekies,Racing Bulls,False,True,False,Team principal autograph,Racing
+CAC-KOM,Chrome Autographs,Ayao Komatsu,Haas,False,True,False,Team principal autograph,Racing
+CAC-VOW,Chrome Autographs,James Vowles,Williams,False,True,False,Team principal autograph,Racing
+CAC-WHE,Chrome Autographs,Jonathan Wheatley,Sauber,False,True,False,Team principal autograph,Racing
+CAC-FOR,Chrome Autographs,Leonardo Fornaroli,,False,True,False,F2 prospect autograph,Racing
+CAC-STA,Chrome Autographs,Roman Staněk,,False,True,False,F2 prospect autograph,Racing
+CAC-LIN,Chrome Autographs,Arvid Lindblad,,False,True,False,F2 prospect autograph,Racing
+CAC-MAR,Chrome Autographs,Josep María Martí,,False,True,False,F2 prospect autograph,Racing
+CAC-VERS,Chrome Autographs,Richard Verschoor,,False,True,False,F2 prospect autograph,Racing
+CAC-GOE,Chrome Autographs,Oliver Goethe,,False,True,False,F2 prospect autograph,Racing
+CAC-BEG,Chrome Autographs,Dino Beganovic,,False,True,False,F2 prospect autograph,Racing
+CAC-BRO,Chrome Autographs,Luke Browning,,False,True,False,F2 prospect autograph,Racing
+CAC-MIN,Chrome Autographs,Gabriele Minì,,False,True,False,F2 prospect autograph,Racing
+CAC-MON,Chrome Autographs,Sebastián Montoya,,False,True,False,F2 prospect autograph,Racing
+CAC-CRA,Chrome Autographs,Jak Crawford,,False,True,False,F2 prospect autograph,Racing
+CAC-MAI,Chrome Autographs,Kush Maini,,False,True,False,F2 prospect autograph,Racing
+CAC-MIY,Chrome Autographs,Ritomo Miyata,,False,True,False,F2 prospect autograph,Racing
+CAC-MART,Chrome Autographs,Victor Martins,,False,True,False,F2 prospect autograph,Racing
+CAC-DUN,Chrome Autographs,Alexander Dunne,,False,True,False,F2 prospect autograph,Racing
+CAC-COR,Chrome Autographs,Amaury Cordeel,,False,True,False,F2 prospect autograph,Racing
+CAC-DUR,Chrome Autographs,Joshua Dürksen,,False,True,False,F2 prospect autograph,Racing
+CAC-SHI,Chrome Autographs,Cian Shields,,False,True,False,F2 prospect autograph,Racing
+CAC-EST,Chrome Autographs,Max Esterson,,False,True,False,F2 prospect autograph,Racing
+CAC-MEG,Chrome Autographs,Sami Meguetounif,,False,True,False,F2 prospect autograph,Racing
+CAC-BEN,Chrome Autographs,John Bennett,,False,True,False,F2 prospect autograph,Racing
+CAC-VIL,Chrome Autographs,Rafael Villagómez,,False,True,False,F2 prospect autograph,Racing
+CAC-BAD,Chrome Autographs,Brando Badoer,,False,True,False,F3 prospect autograph,Racing
+CAC-GIU,Chrome Autographs,Alessandro Giusti,,False,True,False,F3 prospect autograph,Racing
+CAC-DEL,Chrome Autographs,Bruno del Pino,,False,True,False,F3 prospect autograph,Racing
+CAC-XIE,Chrome Autographs,Gerrard Xie,,False,True,False,F3 prospect autograph,Racing
+CAC-SAG,Chrome Autographs,Javier Sagrera,,False,True,False,F3 prospect autograph,Racing
+CAC-WHA,Chrome Autographs,James Wharton,,False,True,False,F3 prospect autograph,Racing
+CAC-LAC,Chrome Autographs,Nicola Lacorte,,False,True,False,F3 prospect autograph,Racing
+CAC-MARI,Chrome Autographs,Nicola Marinangeli,,False,True,False,F3 prospect autograph,Racing
+CAC-STRO,Chrome Autographs,Noah Strømsted,,False,True,False,F3 prospect autograph,Racing
+CAC-NAE,Chrome Autographs,Théophile Naël,,False,True,False,F3 prospect autograph,Racing
+CAC-TAP,Chrome Autographs,Tuukka Taponen,,False,True,False,F3 prospect autograph,Racing
+CAC-UGO,Chrome Autographs,Ugo Ugochukwu,,False,True,False,F3 prospect autograph,Racing
+CAC-CAM,Chrome Autographs,Rafael Câmara,,False,True,False,F3 prospect autograph,Racing
+CAC-BIL,Chrome Autographs,Roman Bilinski,,False,True,False,F3 prospect autograph,Racing
+CAC-SHA,Chrome Autographs,Louis Sharp,,False,True,False,F3 prospect autograph,Racing
+CAC-DOM,Chrome Autographs,Ivan Domingues,,False,True,False,F3 prospect autograph,Racing
