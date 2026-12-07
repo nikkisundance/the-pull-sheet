@@ -1,9 +1,13 @@
 {% extends "base.html" %}
-{% load cards_extras %}
+{% load static cards_extras %}
 
 {% block title %}{{ set }} - My Pull Sheet{% endblock %}
 
 {% block meta_description %}{% if set.description %}{{ set.description|truncatechars:160 }}{% else %}Full checklist for {{ set }}: base cards, inserts, autographs, parallels, and print runs.{% endif %}{% endblock %}
+
+{% block og_title %}{{ set }} Checklist{% endblock %}
+{% block og_description %}{% if set.description %}{{ set.description|truncatechars:160 }}{% else %}Full checklist for {{ set }}: base cards, inserts, autographs, parallels, and print runs.{% endif %}{% endblock %}
+{% block og_image %}{% if set_images %}{{ set_images.0.image_url }}{% else %}https://mypullsheet.com{% static 'cards/img/icon-512.png' %}{% endif %}{% endblock %}
 
 {% block content %}
 <a class="back-link" href="{% url 'cards:set_list' %}">&larr; All sets</a>

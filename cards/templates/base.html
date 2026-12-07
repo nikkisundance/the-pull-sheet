@@ -13,14 +13,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{% block title %}My Pull Sheet{% endblock %}</title>
     <meta name="description" content="{% block meta_description %}Full checklists, parallels, and print runs for sports trading card sets — browse by sport, manufacturer, or year on My Pull Sheet.{% endblock %}">
+    <link rel="canonical" href="{% block canonical_url %}https://mypullsheet.com{{ request.path }}{% endblock %}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&display=swap">
-    <link rel="stylesheet" href="{% static 'cards/css/style.css' %}?v={% now 'U' %}">
+    <link rel="stylesheet" href="{% static 'cards/css/style.css' %}">
     <link rel="icon" href="{% static 'cards/img/favicon.ico' %}">
     <link rel="icon" type="image/png" sizes="512x512" href="{% static 'cards/img/icon-512.png' %}">
     <link rel="apple-touch-icon" sizes="180x180" href="{% static 'cards/img/apple-touch-icon.png' %}">
-    <meta property="og:image" content="{% static 'cards/img/icon-512.png' %}">
+    <meta property="og:site_name" content="My Pull Sheet">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{% block og_url %}https://mypullsheet.com{{ request.path }}{% endblock %}">
+    <meta property="og:title" content="{% block og_title %}My Pull Sheet{% endblock %}">
+    <meta property="og:description" content="{% block og_description %}Full checklists, parallels, and print runs for sports trading card sets — browse by sport, manufacturer, or year on My Pull Sheet.{% endblock %}">
+    <meta property="og:image" content="{% block og_image %}https://mypullsheet.com{% static 'cards/img/icon-512.png' %}{% endblock %}">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name='impact-site-verification' value='da2b3f3c-ae72-4607-84b8-0acd931f989c'>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4609847600405491"
      crossorigin="anonymous"></script>
@@ -54,6 +61,6 @@
         </div>
     </footer>
     <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">&uarr;</button>
-    <script src="{% static 'cards/js/main.js' %}?v={% now 'U' %}"></script>
+    <script src="{% static 'cards/js/main.js' %}"></script>
 </body>
 </html>
