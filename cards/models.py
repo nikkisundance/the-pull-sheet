@@ -1,7 +1,12 @@
 import re
+import unicodedata
 
 from django.db import models
 from django.urls import reverse
+
+
+def strip_accents(value):
+    return ''.join(c for c in unicodedata.normalize('NFD', value) if unicodedata.category(c) != 'Mn')
 
 
 def sequence_number(value):
@@ -59,7 +64,18 @@ class Team(models.Model):
 
 class Player(models.Model):
     name = models.CharField(max_length=150)
+    # Diacritic-stripped copy of name, kept in sync in save(), so search can
+    # match "Jose Ramirez" against "José Ramírez" via a plain-column trigram
+    # index — Postgres won't allow indexing unaccent() directly since it's
+    # STABLE, not IMMUTABLE.
+    name_unaccent = models.CharField(max_length=150, editable=False)
     sport = models.ForeignKey(Sport, on_delete=models.CASCADE, related_name='players')
+
+    # A trigram GIN index on UPPER(name_unaccent) backs the icontains search
+    # in CardSearchView — see migration 0016. It's expression-based (to
+    # match the UPPER(col) LIKE UPPER(%pattern%) SQL Django's icontains
+    # generates on PostgreSQL) so it's created via raw SQL rather than
+    # Meta.indexes, which can't represent it correctly.
 
     class Meta:
         ordering = ['name']
@@ -67,6 +83,10 @@ class Player(models.Model):
 
     def __str__(self):
         return self.name
+
+    def save(self, *args, **kwargs):
+        self.name_unaccent = strip_accents(self.name)
+        super().save(*args, **kwargs)
 
 
 class Set(models.Model):

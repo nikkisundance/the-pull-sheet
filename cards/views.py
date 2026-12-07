@@ -1,22 +1,10 @@
-import unicodedata
-
 from django.core.cache import cache
-from django.db.models import Count, Func, Prefetch, Q
+from django.db.models import Count, Prefetch, Q
 from django.http import HttpResponse
 from django.test import RequestFactory
 from django.views.generic import DetailView, ListView
 
-from .models import Card, Manufacturer, Set, SetImage, Sport
-
-
-class Unaccent(Func):
-    """Postgres unaccent() — lets search match regardless of whether either
-    side has diacritics, e.g. "Jose Ramirez" finding "José Ramírez"."""
-    function = 'unaccent'
-
-
-def strip_accents(value):
-    return ''.join(c for c in unicodedata.normalize('NFD', value) if unicodedata.category(c) != 'Mn')
+from .models import Card, Manufacturer, Set, SetImage, Sport, strip_accents
 
 
 class SetListView(ListView):
@@ -275,12 +263,7 @@ class CardSearchView(ListView):
             Card.objects
             .select_related('set', 'set__sport', 'set__manufacturer', 'team')
             .prefetch_related('players')
-            .annotate(
-                player_unaccented=Unaccent('players__name'),
-            )
-            .filter(
-                Q(player_unaccented__icontains=query_unaccented)
-            )
+            .filter(players__name_unaccent__icontains=query_unaccented)
             .distinct()
             .order_by('set', 'subset', 'sort_key', 'card_number')
         )
