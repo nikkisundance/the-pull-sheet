@@ -1,13 +1,134 @@
-2025 Topps Chrome WWE x Cactus Jack Wrestling pairs the Topps Chrome brand with musician Travis Scott (performing under his "Cactus Jack" persona, itself a reference to Mick Foley's old wrestling alter ego) for the main, wide-release follow-up to the earlier event-exclusive 2025 Topps Chrome WWE Cactus Jack x WrestleMania edition — this is a distinct, larger product (80 cards per box vs. 8 for the WrestleMania release), not a reprint of it. Released August 29, 2025. Hobby boxes (4 cards per pack, 20 packs per box, 12 boxes per case) average 4 numbered base parallels, 2 base Refractors, 1 base White Refractor, and 1 base Red & Black Refractor per box.
+2025 Topps Chrome WWE x Cactus Jack (Main Retail/Hobby Release)
+=================================================================
 
-The 100-card base set includes both current roster talent and legends, with Travis Scott himself and Cactus Jack (Mick Foley) each appearing as their own base cards (#100 and #50 respectively). Two base cards carry Rookie Card (RC) designations: Jordynne Grace (#69) and Zaria (#95).
+PRODUCT IDENTIFICATION / DISAMBIGUATION
+----------------------------------------
+This checklist covers the MAIN 2025 Topps Chrome WWE x Cactus Jack release
+(TCDB sid 552334), released August 29, 2025, with a 100-card base set
+co-designed with musician Travis Scott (performing as "Cactus Jack").
+Hobby boxes contain 20 four-card packs and carried an MSRP of $449.99.
 
-Base parallels (18 total): Refractor, Red & Black Refractor, White Refractor, Black & Yellow Refractor, Speckle Refractor (/325), Purple Refractor (/250), Aqua Shimmer Refractor (/199), Teal Lasers Refractor (/175), Blue Refractor (/150), Blue Sonar Refractor (/125), Green Refractor (/99), Yellow Mini-Diamonds Refractor (/75), Gold Refractor (/50), Cactus Jack Refractor (/41), Orange Refractor (/25), Black Refractor (/10), Red Refractor (/5), SuperFractor (1/1).
+This is NOT the same product as "2025 Topps Chrome WWE Cactus Jack x
+WrestleMania," a separate, smaller event-exclusive variant released around
+April 17, 2025 (tied to WrestleMania 41 week) with its own distinct
+checklist, numbering, and parallel structure. The two products share the
+"Cactus Jack" branding and visual theme but are different releases from
+Topps with different card pools. Do not merge their checklists.
 
-Autograph subsets (hard-signed per Topps): Base Autographs (33), AstroKnights Autographs (37), Famed Phantoms Autographs (25) — these three share Refractor/Orange Refractor (/25)/Black Refractor (/10)/Red Refractor (/5)/SuperFractor (1/1) parallel tiers — plus three low-count continuation inserts with no documented standard parallel run: Celebrating Cena Autographs (CCA-6 to CCA-9), The Rock Retrospective (RRA-3), and Triple H Tribute Autographs (TTA-1, TTA-2). These are marked "Continuation insert" in the notes column: their numbering is part of a single running checklist shared across multiple 2025 Topps WWE releases — Celebrating Cena Autographs continues as CCA-10/11/12/13 in Universe WWE and CCA-14/15/16/17 in Finest WWE; The Rock Retrospective continues as RRA-4 (Universe WWE) and RRA-5 (Finest WWE); Triple H Tribute Autographs continues as TTA-3/4/5 (Universe WWE) and TTA-6/7/8 (Finest WWE). Only the cards that actually appear in this specific product are listed here, so what looks like an odd starting number (e.g. CCA-6, not CCA-1) is by design, not a gap.
+SOURCES USED
+------------
+Because TCDB's own checklist page (tcdb.com/Checklist.cfm/sid/552334) and
+several secondary outlets (beckett.com, ripped.topps.com) returned HTTP 403
+Forbidden to automated fetches, this checklist was compiled and
+cross-verified from:
+- checklistinsider.com/2025-topps-chrome-cactus-jack-wwe (primary source;
+  provided the full base set 1-100, all base/insert parallel ladders, and
+  complete card-by-card rosters for every insert and autograph subset)
+- cardsmithsbreaks.com/full-checklist/2025-topps-chrome-wwe-cactus-jack
+  (cross-check on parallel print runs)
+- checklistcenter.com/2025-topps-chrome-wwe-x-cactus-jack-wrestling-card-checklist
+  (cross-check on parallel print runs and release date)
+- launches.topps.com (official Topps hobby box product/launch page; source
+  of the box hero image URL and price)
+- web search aggregation of tcdb.com/Inserts.cfm, blowoutcards.com, and
+  other secondary checklist sites to corroborate subset sizes/odds
 
-Standard inserts: Astro Knights (60, 1:20 packs), Famed Phantoms (50, 1:11 packs), Festival Fury (40, 1:14 packs), Rodeo Rebels (50, 1:11 packs) — these four share Green Refractor/Gold Refractor (/50)/Orange Refractor (/25)/Black Refractor (/10)/Red Refractor (/5)/SuperFractor (1/1) parallel tiers, with Green Refractor numbered to /99 per the primary checklist source (one secondary aggregator listed Rodeo Rebels' Green Refractor as /75 instead; /99 is used here as the figure given by the primary, most internally-consistent source) — plus two case-hit short-print inserts with only a SuperFractor (1/1) parallel documented: Kings of the Night (60, 1:288 packs, spanning current roster and a deep Legends lineup; note that one secondary source misspells this subset "Kings of the Knight") and Trance Tacticians (40, 1:1,209 packs).
+All three independent checklist sites agree on the base set's 100 names and
+on the insert/autograph rosters, giving reasonably high confidence despite
+the inability to fetch TCDB's own page directly.
 
-No relic/memorabilia cards or parallels were found for this product in any source; is_relic is False throughout.
+BASE SET
+--------
+All 100 base card numbers (1-100) were resolved with player names - no
+gaps remain. This fully fills in the numbers the prior research pass could
+not confirm (23, 26, 28, 30, 40-45, 51-58, 61, 63-69, 80-89, 91-99).
+Card #100 is a non-wrestler "guest" card for musician Travis Scott, who
+co-designed the set.
 
-Sources: checklistinsider.com/2025-topps-chrome-cactus-jack-wwe (primary, full numbered checklist, cross-checked against Topps' own downloadable Excel checklist); beckett.com/news/2025-topps-chrome-wwe-x-cactus-jack-wrestling-cards; dacardworld.com (box image and release details).
+Two base cards are marked "RC" in the source checklist's brand/division
+column: #69 Jordynne Grace and #95 Zaria. This was interpreted as a Rookie
+Card designation (is_rookie = True for these two) rather than a brand
+abbreviation, since no WWE brand is called "NXT RC."
+
+INSERTS AND AUTOGRAPHS
+-----------------------
+Full card-by-card rosters were recovered for every named subset:
+- Astro Knights (60 cards, AOK-1 to AOK-60) - insert, ~1:20 packs
+- Famed Phantoms (50 cards, FMP-1 to FMP-50) - insert, ~1:11 packs
+- Festival Fury (40 cards, FVF-1 to FVF-40) - insert, ~1:14 packs
+- Kings of the Night (60 cards, KON-1 to KON-60) - short-print case hit,
+  ~1:288 packs (note: one secondary source misspells this "Kings of the
+  Knight" - a typo; the correct name per Topps/most sources is "Kings of
+  the Night")
+- Rodeo Rebels (50 cards, RDR-1 to RDR-50) - insert, ~1:11 packs
+- Trance Tacticians (40 cards, TRT-1 to TRT-40) - short-print case hit,
+  ~1:1,209 packs
+
+Autograph subsets:
+- Base Autographs (33 cards, BAV-xxx)
+- AstroKnights Autographs (37 cards, AKA-xxx)
+- Famed Phantoms Autographs (25 cards, FPA-xxx)
+- Celebrating Cena Autographs (4 cards: CCA-6, CCA-7, CCA-8, CCA-9 - all
+  John Cena; numbering suggests this is a subset of a larger tribute run,
+  but only these 4 numbers were confirmed across sources)
+- The Rock Retrospective (only RRA-3 confirmed; the numbering implies a
+  larger checklist, but no source enumerated any other number for this
+  subset - flagged as a genuine unresolved gap, not fabricated)
+- Triple H Tribute Autographs (2 cards: TTA-1, TTA-2, both Triple H)
+
+PARALLELS
+---------
+Base set parallels (18 total): unnumbered Refractor, Red & Black
+Refractor, White Refractor, and Black & Yellow Refractor, plus numbered
+Speckle /325, Purple /250, Aqua Shimmer /199, Teal Lasers /175, Blue /150,
+Blue Sonar /125, Green /99, Yellow Mini-Diamonds /75, Gold /50, Cactus Jack
+/41, Orange /25, Black /10, Red /5, and SuperFractor 1/1.
+
+Insert parallels: Astro Knights, Famed Phantoms, Festival Fury, and Rodeo
+Rebels each carry a Green /99, Gold /50, Orange /25, Black /10, Red /5,
+and SuperFractor 1/1 ladder. Kings of the Night and Trance Tacticians,
+being short-print case hits, carry only a SuperFractor 1/1 parallel (no
+intermediate colored parallels were found for these two subsets in any
+source).
+
+DISCREPANCY NOTE: One source (cardsmithsbreaks.com) listed the Rodeo
+Rebels "Green" parallel as numbered /75 rather than /99, breaking from the
+otherwise consistent /99-/50-/25-/10-/5-1/1 ladder shared by the other
+three standard insert sets. A second source (checklistcenter.com) listed
+Rodeo Rebels with the same /99 ladder as the other inserts. This checklist
+uses /99 for Rodeo Rebels' Green Refractor, matching the majority/
+consistent source; the /75 figure could not be independently confirmed
+and may be a transcription error on the one site that reported it.
+
+No relic/memorabilia cards or parallels were found for this product in any
+source; is_relic is False throughout.
+
+UNRESOLVED GAPS
+----------------
+- Base set: NONE. All 100 numbers resolved.
+- The Rock Retrospective: only card RRA-3 could be confirmed anywhere
+  online. If this subset in fact has additional numbered cards (RRA-1,
+  RRA-2, etc.), their player(s)/content could not be found in any source
+  checked (checklistinsider, cardsmithsbreaks, checklistcenter, web search,
+  TCDB search results) and are therefore omitted rather than invented.
+- Celebrating Cena Autographs: card numbers begin at CCA-6, implying
+  CCA-1 through CCA-5 may exist elsewhere in the product's numbering
+  scheme (e.g., as part of a different, non-autograph Cena tribute insert
+  not separately documented). No source identified those lower numbers,
+  so they are omitted.
+- TCDB's own per-subset checklist pages (tcdb.com/Checklist.cfm/sid/552334
+  and tcdb.com/Inserts.cfm/sid/552334) returned HTTP 403 Forbidden on every
+  direct fetch attempt and could not be used as a primary source; all data
+  above was triangulated from secondary checklist-aggregator sites instead.
+- All checklist details in this product remain "subject to change" per
+  Topps' own pre-release disclaimers (several sources explicitly carry
+  this caveat), as is standard for trading card releases before full
+  retail distribution completes.
+
+IMAGE
+-----
+The images CSV contains the official Topps hobby box hero image pulled
+from the product's official launch page (launches.topps.com). No separate
+official pack-wrapper image was located; third-party marketplace photos
+(eBay listings) were deliberately excluded since they are not official
+product imagery and may not remain stable URLs.
