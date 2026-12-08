@@ -10,7 +10,7 @@
 {% block og_image %}{% if card.image_url %}{{ card.image_url }}{% else %}https://mypullsheet.com{% static 'cards/img/icon-512.png' %}{% endif %}{% endblock %}
 
 {% block content %}
-<a class="back-link" href="{% url 'cards:set_detail' card.set.pk %}">&larr; {{ card.set.display_title }}</a>
+<a class="back-link" href="{% url 'cards:set_detail' card.set.pk card.set.slug %}">&larr; {{ card.set.display_title }}</a>
 
 <div class="card-detail-header{% if card.image_url %} has-image{% endif %}">
     {% if card.image_url %}

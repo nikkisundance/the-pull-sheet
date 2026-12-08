@@ -30,7 +30,7 @@
 {% if sets %}
 <div class="set-grid">
     {% for set in sets %}
-    <a class="set-tile" data-sport="{{ set.sport.name }}" href="{% url 'cards:set_detail' set.pk %}">
+    <a class="set-tile" data-sport="{{ set.sport.name }}" href="{% url 'cards:set_detail' set.pk set.slug %}">
         <div class="set-tile-image">
             {% if set.cover_images %}
                 <img src="{{ set.cover_images.0.image_url }}" alt="" loading="lazy">

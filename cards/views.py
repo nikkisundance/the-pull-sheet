@@ -1,10 +1,25 @@
 from django.core.cache import cache
 from django.db.models import Count, Prefetch, Q
 from django.http import HttpResponse
+from django.shortcuts import get_object_or_404
 from django.test import RequestFactory
-from django.views.generic import DetailView, ListView
+from django.views.generic import DetailView, ListView, RedirectView
 
 from .models import Card, Manufacturer, Set, SetImage, Sport, strip_accents
+
+
+class SetDetailRedirectView(RedirectView):
+    permanent = True
+
+    def get_redirect_url(self, *args, **kwargs):
+        return get_object_or_404(Set, pk=kwargs['pk']).get_absolute_url()
+
+
+class CardDetailRedirectView(RedirectView):
+    permanent = True
+
+    def get_redirect_url(self, *args, **kwargs):
+        return get_object_or_404(Card, pk=kwargs['pk']).get_absolute_url()
 
 
 class SetListView(ListView):
@@ -97,6 +112,7 @@ def _serialize_card(card):
     # cheaper than a real model instance (no _state, no related managers).
     return {
         'pk': card.pk,
+        'slug': card.slug,
         'card_number': card.card_number,
         'is_rookie': card.is_rookie,
         'is_autograph': card.is_autograph,

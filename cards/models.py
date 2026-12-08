@@ -3,6 +3,7 @@ import unicodedata
 
 from django.db import models
 from django.urls import reverse
+from django.utils.text import slugify
 
 
 def strip_accents(value):
@@ -96,6 +97,10 @@ class Set(models.Model):
     year = models.CharField(max_length=10, help_text='e.g. "2026" or "2024-25"')
     release_date = models.DateField(null=True, blank=True)
     description = models.TextField(blank=True, help_text='Short overview of the release, shown at the top of the set page')
+    # Cosmetic copy of display_title for SEO-friendly URLs (see get_absolute_url) —
+    # lookups are always by pk, so a stale slug after a rename just means an
+    # outdated-looking but still-working URL, never a 404.
+    slug = models.SlugField(max_length=220, blank=True, editable=False)
 
     class Meta:
         ordering = ['-year', 'name']
@@ -112,8 +117,12 @@ class Set(models.Model):
     def __str__(self):
         return self.display_title
 
+    def save(self, *args, **kwargs):
+        self.slug = slugify(self.display_title)[:220]
+        super().save(*args, **kwargs)
+
     def get_absolute_url(self):
-        return reverse('cards:set_detail', args=[self.pk])
+        return reverse('cards:set_detail', args=[self.pk, self.slug])
 
 
 class Card(models.Model):
@@ -128,6 +137,8 @@ class Card(models.Model):
     notes = models.CharField(max_length=255, blank=True)
     image_url = models.URLField(blank=True, help_text='Manufacturer-promoted image of this card, if available')
     sort_key = models.IntegerField(default=0, editable=False)
+    # See Set.slug — same cosmetic, pk-is-canonical-lookup approach.
+    slug = models.SlugField(max_length=255, blank=True, editable=False)
 
     class Meta:
         ordering = ['set', 'subset', 'sort_key', 'card_number']
@@ -135,13 +146,14 @@ class Card(models.Model):
 
     def save(self, *args, **kwargs):
         self.sort_key = sequence_number(self.card_number)
+        self.slug = slugify(f'{self.set.display_title} {self.subset} {self.card_number}')[:255]
         super().save(*args, **kwargs)
 
     def __str__(self):
         return f'{self.set} #{self.card_number}'
 
     def get_absolute_url(self):
-        return reverse('cards:card_detail', args=[self.pk])
+        return reverse('cards:card_detail', args=[self.pk, self.slug])
 
 
 class SetImage(models.Model):

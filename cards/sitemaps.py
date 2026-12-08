@@ -20,7 +20,7 @@ class SetSitemap(Sitemap):
     priority = 0.8
 
     def items(self):
-        return Set.objects.only('pk')
+        return Set.objects.only('pk', 'slug')
 
 
 class CardSitemap(Sitemap):
@@ -32,4 +32,4 @@ class CardSitemap(Sitemap):
     priority = 0.5
 
     def items(self):
-        return Card.objects.only('pk')
+        return Card.objects.only('pk', 'slug')
