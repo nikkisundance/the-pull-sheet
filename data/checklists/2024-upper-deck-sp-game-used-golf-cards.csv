@@ -1,0 +1,101 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Tiger Woods,,False,False,False,,Golf
+2,Base,David Duval,,False,False,False,,Golf
+3,Base,Chris DiMarco,,False,False,False,,Golf
+4,Base,Justin Thomas,,False,False,False,,Golf
+5,Base,Collin Morikawa,,False,False,False,,Golf
+6,Base,Luke List,,False,False,False,,Golf
+7,Base,Maverick McNealy,,False,False,False,,Golf
+8,Base,Luke Donald,,False,False,False,,Golf
+9,Base,Gary Player,,False,False,False,,Golf
+10,Base,D.A. Points,,False,False,False,,Golf
+11,Base,Cameron Tringale,,False,False,False,,Golf
+12,Base,Charley Hoffman,,False,False,False,,Golf
+13,Base,Paula Creamer,,False,False,False,,Golf
+14,Base,Garrick Higgo,,False,False,False,,Golf
+15,Base,Hudson Swafford,,False,False,False,,Golf
+16,Base,Michael Thompson,,False,False,False,,Golf
+17,Base,Adam Hadwin,,False,False,False,,Golf
+18,Base,Annika Sorenstam,,False,False,False,,Golf
+19,Base,Adam Long,,False,False,False,,Golf
+20,Base,Dylan Frittelli,,False,False,False,,Golf
+21,Base,Matt Kuchar,,False,False,False,,Golf
+22,Base,Tom Lehman,,False,False,False,,Golf
+23,Base,Bernd Wiesberger,,False,False,False,,Golf
+24,Base,Juli Inkster,,False,False,False,,Golf
+25,Base,Nick Taylor,,False,False,False,,Golf
+26,Base,Tony Finau,,False,False,False,,Golf
+27,Base,Jason Dufner,,False,False,False,,Golf
+28,Base,Fred Couples,,False,False,False,,Golf
+29,Base,John Daly,,False,False,False,,Golf
+30,Base,Pat Perez,,False,False,False,,Golf
+31,Base,Danielle Kang,,False,False,False,,Golf
+32,Base,Nancy Lopez,,False,False,False,,Golf
+33,Base,Danny Willett,,False,False,False,,Golf
+34,Base,Justin Suh,,False,False,False,,Golf
+35,Base,Curtis Luck,,False,False,False,,Golf
+36,Base,Doc Redman,,False,False,False,,Golf
+37,Base,Si Woo Kim,,False,False,False,,Golf
+38,Base,Nicolai Hojgaard,,False,False,False,,Golf
+39,Base,Rasmus Hojgaard,,False,False,False,,Golf
+40,Base,Michelle Wie West,,False,False,False,,Golf
+41,Base,Stacy Lewis,,False,False,False,,Golf
+42,Base,Thorbjorn Olesen,,False,False,False,,Golf
+43,Base,Ashleigh Buhai,,False,False,False,,Golf
+44,Base,Jordan Smith,,False,False,False,,Golf
+45,Base,Ryan Fox,,False,False,False,,Golf
+46,Base,Patrick Rodgers,,False,False,False,,Golf
+47,Base,Victor Perez,,False,False,False,,Golf
+48,Base,Bernhard Langer,,False,False,False,,Golf
+49,Base,Troy Merritt,,False,False,False,,Golf
+50,Base,Lucas Glover,,False,False,False,,Golf
+51,Base Rookies,Andrea Lee,,True,False,False,,Golf
+52,Base Rookies,Lucas Herbert,,True,False,False,,Golf
+53,Base Rookies,Vince Whaley,,True,False,False,,Golf
+54,Base Rookies,Preston Summerhays,,True,False,False,,Golf
+55,Base Rookies,Lanto Griffin,,True,False,False,,Golf
+56,Base Rookies,Alex Fitzpatrick,,True,False,False,,Golf
+57,Base Rookies,Nanna Koerstz Madsen,,True,False,False,,Golf
+58,Base Rookies,John Pak,,True,False,False,,Golf
+59,Base Rookies,Yannik Paul,,True,False,False,,Golf
+60,Base Rookies,Aman Gupta,,True,False,False,,Golf
+61,Base Rookies,Filippo Celli,,True,False,False,,Golf
+62,Base Rookies,Vincent Norrman,,True,False,False,,Golf
+63,Base Rookies,Cole Hammer,,True,False,False,,Golf
+64,Base Rookies,Harry Hall,,True,False,False,,Golf
+65,Base Rookies,Chris Gotterup,,True,False,False,,Golf
+66,Base Rookies,Ryan Palmer,,True,False,False,,Golf
+67,Base Rookies,Lee Hodges,,True,False,False,,Golf
+68,Base Rookies,Thomas Detry,,True,False,False,,Golf
+69,Base Rookies,Yuka Saso,,True,False,False,,Golf
+70,Base Rookies,Anna Nordqvist,,True,False,False,,Golf
+71,Base Rookies,Pauline Roussin-Bouchard,,True,False,False,,Golf
+72,Base Rookies,John Augenstein,,True,False,False,,Golf
+73,Base Rookies,Joel Dahmen,,True,False,False,,Golf
+74,Base Rookies,Brooke Henderson,,True,False,False,,Golf
+75,Base Rookies,Rachel Heck,,True,False,False,,Golf
+76,Base Rookies,Cameron Champ,,True,False,False,,Golf
+77,Base Rookies,Nick Hardy,,True,False,False,,Golf
+78,Base Rookies,Daniel Berger,,True,False,False,,Golf
+79,Base Rookies,Aaron Wise,,True,False,False,,Golf
+80,Base Rookies,Sam Bennett,,True,False,False,,Golf
+81,Base Rookies,Michael Thorbjornsen,,True,False,False,,Golf
+82,Base Rookies,Brandon Wu,,True,False,False,,Golf
+83,Base Rookies,Seamus Power,,True,False,False,,Golf
+84,Base Rookies,Zander Lombard,,True,False,False,,Golf
+85,Base Rookies,Chad Ramey,,True,False,False,,Golf
+86,Base Rookies,Robby Shelton,,True,False,False,,Golf
+87,Base Rookies,John Daly II,,True,False,False,,Golf
+88,Base Rookies,Amari Avery,,True,False,False,,Golf
+89,Base Rookies,Billy Horschel,,True,False,False,,Golf
+90,Base Rookies,Gordon Sargent,,True,False,False,,Golf
+91,Base Rookies,Talor Gooch,,True,False,False,,Golf
+92,Base Rookies,Mito Pereira,,True,False,False,,Golf
+93,Base Rookies,Thomas Pieters,,True,False,False,,Golf
+94,Base Rookies,Max Homa,,True,False,False,,Golf
+95,Base Rookies,Corey Conners,,True,False,False,,Golf
+96,Base Rookies,Viktor Hovland,,True,False,False,,Golf
+97,Base Rookies,Will Zalatoris,,True,False,False,,Golf
+98,Base Rookies,Sahith Theegala,,True,False,False,,Golf
+99,Base Rookies,Matthew Fitzpatrick,,True,False,False,,Golf
+100,Base Rookies,Matt NeSmith,,True,False,False,,Golf
