@@ -1,0 +1,50 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Rainbow Foil,125,False,False
+Base,Green Foil,99,False,False
+Base,Purple Foil,75,False,False
+Base,Gold Foil,50,False,False
+Base,Green Camo Foil,35,False,False
+Base,Orange Foil,25,False,False
+Base,Prototype Foil,23,False,False
+Base,Championship Gold Foil,17,False,False
+Base,Black Foil,10,False,False
+Base,Red Foil,5,False,False
+Base,FoilFractor,1,False,False
+Framed Foes,Rainbow Foil,125,False,False
+Framed Foes,Green Foil,99,False,False
+Framed Foes,Purple Foil,75,False,False
+Framed Foes,Gold Foil,50,False,False
+Framed Foes,Green Camo Foil,35,False,False
+Framed Foes,Orange Foil,25,False,False
+Framed Foes,Prototype Foil,23,False,False
+Framed Foes,Championship Gold Foil,17,False,False
+Framed Foes,Black Foil,10,False,False
+Framed Foes,Red Foil,5,False,False
+Framed Foes,FoilFractor,1,False,False
+Marquee Moves,Rainbow Foil,125,False,False
+Marquee Moves,Green Foil,99,False,False
+Marquee Moves,Purple Foil,75,False,False
+Marquee Moves,Gold Foil,50,False,False
+Marquee Moves,Green Camo Foil,35,False,False
+Marquee Moves,Orange Foil,25,False,False
+Marquee Moves,Prototype Foil,23,False,False
+Marquee Moves,Championship Gold Foil,17,False,False
+Marquee Moves,Black Foil,10,False,False
+Marquee Moves,Red Foil,5,False,False
+Marquee Moves,FoilFractor,1,False,False
+Base Autographs (Redemption),Black Foil,10,True,False
+Base Autographs (Redemption),Red Foil,5,True,False
+Base Autographs (Redemption),FoilFractor,1,True,False
+Famed Foes Dual Autographs,Red Foil,5,True,False
+Famed Foes Dual Autographs,FoilFractor,1,True,False
+Farewell Tour Autographed Jumbo Relics (Redemption),Red Foil,5,True,True
+Farewell Tour Autographed Jumbo Relics (Redemption),FoilFractor,1,True,True
+Farewell Tour Relics,Green Camo Foil,35,False,True
+Farewell Tour Relics,Orange Foil,25,False,True
+Farewell Tour Relics,Prototype Foil,23,False,True
+Farewell Tour Relics,Championship Gold Foil,17,False,True
+Farewell Tour Relics,Black Foil,10,False,True
+Farewell Tour Relics,Red Foil,5,False,True
+Farewell Tour Relics,FoilFractor,1,False,True
+Farewell Tour Jumbo Relics,Red Foil,5,False,True
+Farewell Tour Jumbo Relics,FoilFractor,1,False,True

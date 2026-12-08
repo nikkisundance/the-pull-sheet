@@ -1,0 +1,83 @@
+subset,name,print_run,is_autograph,is_relic
+Base,White,150,False,False
+Base,Aqua,99,False,False
+Base,Green,50,False,False
+Base,Blue,25,False,False
+Base,Purple,10,False,False
+Base,Red,5,False,False
+Base,Black,1,False,False
+Ambient Autographs,Aqua,99,True,False
+Ambient Autographs,Green,50,True,False
+Ambient Autographs,Blue,25,True,False
+Ambient Autographs,Red,5,True,False
+Ambient Autographs,Black,1,True,False
+Apparition Autographs,Aqua,99,True,False
+Apparition Autographs,Green,50,True,False
+Apparition Autographs,Blue,25,True,False
+Apparition Autographs,Red,5,True,False
+Apparition Autographs,Black,1,True,False
+Black and White Signatures,Aqua,99,True,False
+Black and White Signatures,Green,50,True,False
+Black and White Signatures,Blue,25,True,False
+Black and White Signatures,Red,5,True,False
+Black and White Signatures,Black,1,True,False
+Elevated Ink,Aqua,99,True,False
+Elevated Ink,Green,50,True,False
+Elevated Ink,Blue,25,True,False
+Elevated Ink,Red,5,True,False
+Elevated Ink,Black,1,True,False
+Exalted Autographs,Aqua,99,True,False
+Exalted Autographs,Green,50,True,False
+Exalted Autographs,Blue,25,True,False
+Exalted Autographs,Red,5,True,False
+Exalted Autographs,Black,1,True,False
+Insignia Ink,Aqua,99,True,False
+Insignia Ink,Green,50,True,False
+Insignia Ink,Blue,25,True,False
+Insignia Ink,Red,5,True,False
+Insignia Ink,Black,1,True,False
+John Cena: The Last Time is Now Autographs,Green,50,True,False
+John Cena: The Last Time is Now Autographs,Blue,25,True,False
+John Cena: The Last Time is Now Autographs,Red,5,True,False
+John Cena: The Last Time is Now Autographs,Black,1,True,False
+Streamline Signatures,Aqua,99,True,False
+Streamline Signatures,Green,50,True,False
+Streamline Signatures,Blue,25,True,False
+Streamline Signatures,Red,5,True,False
+Streamline Signatures,Black,1,True,False
+Superstar Rivalry Signatures,SuperFractor,1,True,False
+Superstar Rivalry Variation Signatures,Black Refractor,10,True,False
+Superstar Rivalry Variation Signatures,Red Refractor,5,True,False
+Superstar Rivalry Variation Signatures,SuperFractor,1,True,False
+The Rock Retrospective Autographs,Red Refractor,5,True,False
+The Rock Retrospective Autographs,SuperFractor,1,True,False
+Exalted Relics,Aqua,99,False,True
+Exalted Relics,Green,50,False,True
+Exalted Relics,Blue,25,False,True
+Exalted Relics,Red,5,False,True
+Exalted Relics,Black,1,False,True
+John Cena: The Last Time is Now Relics,Aqua,99,False,True
+John Cena: The Last Time is Now Relics,Green,50,False,True
+John Cena: The Last Time is Now Relics,Blue,25,False,True
+John Cena: The Last Time is Now Relics,Red,5,False,True
+John Cena: The Last Time is Now Relics,Black,1,False,True
+Mega Materials,Aqua,99,False,True
+Mega Materials,Green,50,False,True
+Mega Materials,Blue,25,False,True
+Mega Materials,Red,5,False,True
+Mega Materials,Black,1,False,True
+Quad Relics,Aqua,99,False,True
+Quad Relics,Green,50,False,True
+Quad Relics,Blue,25,False,True
+Quad Relics,Red,5,False,True
+Quad Relics,Black,1,False,True
+Rivaled Relics,Aqua,99,False,True
+Rivaled Relics,Green,50,False,True
+Rivaled Relics,Blue,25,False,True
+Rivaled Relics,Red,5,False,True
+Rivaled Relics,Black,1,False,True
+Tag Team Relics,Aqua,99,False,True
+Tag Team Relics,Green,50,False,True
+Tag Team Relics,Blue,25,False,True
+Tag Team Relics,Red,5,False,True
+Tag Team Relics,Black,1,False,True

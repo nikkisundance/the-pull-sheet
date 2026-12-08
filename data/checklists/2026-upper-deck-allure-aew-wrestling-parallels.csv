@@ -1,0 +1,53 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Black Rainbow,,False,False
+Base,Red Pulsar,,False,False
+Base,Orange Slice,,False,False
+Base,Mist,,False,False
+Base,AEW Logo,199,False,False
+Base,Green Quartz,99,False,False
+Base,Black & Blue,35,False,False
+Base,Purple Diamond,10,False,False
+Base,Golden Treasures,1,False,False
+Base In Action,Black Rainbow,,False,False
+Base In Action,Red Pulsar,,False,False
+Base In Action,Orange Slice,,False,False
+Base In Action,Mist,,False,False
+Base In Action,AEW Logo,199,False,False
+Base In Action,Green Quartz,99,False,False
+Base In Action,Black & Blue,35,False,False
+Base In Action,Purple Diamond,10,False,False
+Base In Action,Golden Treasures,1,False,False
+Base Autographs,Purple Diamond,10,True,False
+Base Autographs,Golden Treasures,1,True,False
+Base In Action Autographs,Purple Diamond,10,True,False
+Base In Action Autographs,Golden Treasures,1,True,False
+AEW Collision Course,Red,199,False,False
+AEW Collision Course,Green,99,False,False
+AEW Collision Course,Purple Diamond,10,False,False
+AEW Collision Course,Golden Treasures,1,False,False
+AEW Collision Course,Printing Plates,1,False,False
+Continental Competitors,Red,199,False,False
+Continental Competitors,Green,99,False,False
+Continental Competitors,Purple Diamond,10,False,False
+Continental Competitors,Golden Treasures,1,False,False
+Continental Competitors,Printing Plates,1,False,False
+Glow Vectors,Red,199,False,False
+Glow Vectors,Green,99,False,False
+Glow Vectors,Purple Diamond,10,False,False
+Glow Vectors,Golden Treasures,1,False,False
+Glow Vectors,Printing Plates,1,False,False
+Star Attractions,Red,199,False,False
+Star Attractions,Green,99,False,False
+Star Attractions,Purple Diamond,10,False,False
+Star Attractions,Golden Treasures,1,False,False
+Star Attractions,Printing Plates,1,False,False
+Color Flow,Red-Orange,,False,False
+Color Flow,Orange-Yellow,,False,False
+Color Flow,Yellow-Green,,False,False
+Color Flow,Green-Blue,,False,False
+Color Flow,Blue-Purple,,False,False
+Color Flow,Red-Orange Spectrum,299,False,False
+Color Flow,Orange-Yellow Spectrum,199,False,False
+Color Flow,Yellow-Green Spectrum,99,False,False
+Color Flow,Green-Blue Spectrum,50,False,False
+Color Flow,Blue-Purple Spectrum,25,False,False
