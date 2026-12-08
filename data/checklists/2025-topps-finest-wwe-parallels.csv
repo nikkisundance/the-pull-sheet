@@ -61,20 +61,6 @@ Finishers,Gold Refractor,50,False,False
 Finishers,Black Refractor,25,False,False
 Finishers,Red Refractor,5,False,False
 Finishers,SuperFractor,1,False,False
-Full Segment,Refractor,,False,False
-Full Segment,Checkerboard Refractor,,False,False
-Full Segment,Die-Cut Refractor,75,False,False
-Full Segment,Gold Refractor,50,False,False
-Full Segment,Black Refractor,25,False,False
-Full Segment,Red Refractor,5,False,False
-Full Segment,SuperFractor,1,False,False
-Intimidators,Refractor,,False,False
-Intimidators,Checkerboard Refractor,,False,False
-Intimidators,Die-Cut Refractor,75,False,False
-Intimidators,Gold Refractor,50,False,False
-Intimidators,Black Refractor,25,False,False
-Intimidators,Red Refractor,5,False,False
-Intimidators,SuperFractor,1,False,False
 Showstoppers,Refractor,,False,False
 Showstoppers,Checkerboard Refractor,,False,False
 Showstoppers,Die-Cut Refractor,75,False,False
@@ -82,6 +68,13 @@ Showstoppers,Gold Refractor,50,False,False
 Showstoppers,Black Refractor,25,False,False
 Showstoppers,Red Refractor,5,False,False
 Showstoppers,SuperFractor,1,False,False
+Full Segment,Refractor,,False,False
+Full Segment,Checkerboard Refractor,,False,False
+Full Segment,Die-Cut Refractor,75,False,False
+Full Segment,Gold Refractor,50,False,False
+Full Segment,Black Refractor,25,False,False
+Full Segment,Red Refractor,5,False,False
+Full Segment,SuperFractor,1,False,False
 The Turn,Refractor,,False,False
 The Turn,Checkerboard Refractor,,False,False
 The Turn,Die-Cut Refractor,75,False,False
@@ -89,3 +82,10 @@ The Turn,Gold Refractor,50,False,False
 The Turn,Black Refractor,25,False,False
 The Turn,Red Refractor,5,False,False
 The Turn,SuperFractor,1,False,False
+Intimidators,Refractor,,False,False
+Intimidators,Checkerboard Refractor,,False,False
+Intimidators,Die-Cut Refractor,75,False,False
+Intimidators,Gold Refractor,50,False,False
+Intimidators,Black Refractor,25,False,False
+Intimidators,Red Refractor,5,False,False
+Intimidators,SuperFractor,1,False,False
