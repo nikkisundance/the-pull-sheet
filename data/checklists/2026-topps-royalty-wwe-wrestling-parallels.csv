@@ -1,0 +1,9 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Red,75,False,False
+Base,Purple,50,False,False
+Base,Blue,25,False,False
+Base,Gold,10,False,False
+Base,Green,5,False,False
+Base,Platinum,1,False,False
+Crowning Achievements Autographs,Platinum,1,True,False
+Dual Autographs,Platinum,1,True,False
