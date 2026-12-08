@@ -1,1 +1,8 @@
 subset,name,print_run,is_autograph,is_relic
+Base Autographs,Green,99,True,False
+Base Autographs,Purple,75,True,False
+Base Autographs,Gold,50,True,False
+Base Autographs,Orange,25,True,False
+Base Autographs,Black,10,True,False
+Base Autographs,Red,5,True,False
+Base Autographs,FoilFractor,1,True,False
