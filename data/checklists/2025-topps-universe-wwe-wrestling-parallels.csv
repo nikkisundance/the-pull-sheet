@@ -1,0 +1,121 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Galaxy,,False,False
+Base,Flare,,False,False
+Base,Rings,,False,False
+Base,"Red, White & Blue Stars",,False,False
+Base,Purple Glass,399,False,False
+Base,Blue Pulse,175,False,False
+Base,Green Electric,125,False,False
+Base,Gold Stone,99,False,False
+Base,Blast,50,False,False
+Base,Orange Warp,25,False,False
+Base,Red Magma,10,False,False
+Base,FoilFractor,1,False,False
+Next Level Autographs,Blue Pulse,199,True,False
+Next Level Autographs,Green Electric,99,True,False
+Next Level Autographs,Gold Stone,50,True,False
+Next Level Autographs,Orange Warp,25,True,False
+Next Level Autographs,Red Magma,10,True,False
+Next Level Autographs,FoilFractor,1,True,False
+Legends Autographs,Blue Pulse,199,True,False
+Legends Autographs,Green Electric,99,True,False
+Legends Autographs,Gold Stone,50,True,False
+Legends Autographs,Orange Warp,25,True,False
+Legends Autographs,Red Magma,10,True,False
+Legends Autographs,FoilFractor,1,True,False
+Universe Autographs,Blue Pulse,199,True,False
+Universe Autographs,Green Electric,99,True,False
+Universe Autographs,Gold Stone,50,True,False
+Universe Autographs,Orange Warp,25,True,False
+Universe Autographs,Red Magma,10,True,False
+Universe Autographs,FoilFractor,1,True,False
+Worldwide Relic Autographs,Gold Stone,50,True,True
+Worldwide Relic Autographs,Orange Warp,25,True,True
+Worldwide Relic Autographs,Red Magma,10,True,True
+Worldwide Relic Autographs,FoilFractor,1,True,True
+Superstar Relic Autographs,Gold Stone,50,True,True
+Superstar Relic Autographs,Orange Warp,25,True,True
+Superstar Relic Autographs,Red Magma,10,True,True
+Superstar Relic Autographs,FoilFractor,1,True,True
+Tag Team Relic Autographs,Gold Stone,50,True,True
+Tag Team Relic Autographs,Orange Warp,25,True,True
+Tag Team Relic Autographs,Red Magma,10,True,True
+Tag Team Relic Autographs,FoilFractor,1,True,True
+Title Marks Autograph Relics,Gold Stone,50,True,True
+Title Marks Autograph Relics,Orange Warp,25,True,True
+Title Marks Autograph Relics,Red Magma,10,True,True
+Title Marks Autograph Relics,FoilFractor,1,True,True
+Triple Superstar Relics,Green Electric,99,False,True
+Triple Superstar Relics,Gold Stone,50,False,True
+Triple Superstar Relics,Orange Warp,25,False,True
+Triple Superstar Relics,Red Magma,10,False,True
+Triple Superstar Relics,FoilFractor,1,False,True
+Ringside Relics,Green Electric,99,False,True
+Ringside Relics,Gold Stone,50,False,True
+Ringside Relics,Orange Warp,25,False,True
+Ringside Relics,Red Magma,10,False,True
+Ringside Relics,FoilFractor,1,False,True
+WWE Authentics,Green Electric,99,False,True
+WWE Authentics,Gold Stone,50,False,True
+WWE Authentics,Orange Warp,25,False,True
+WWE Authentics,Red Magma,10,False,True
+WWE Authentics,FoilFractor,1,False,True
+Universe Relics,Green Electric,99,False,True
+Universe Relics,Gold Stone,50,False,True
+Universe Relics,Orange Warp,25,False,True
+Universe Relics,Red Magma,10,False,True
+Universe Relics,FoilFractor,1,False,True
+Star Portal,Galaxy,,False,False
+Star Portal,Green Electric,99,False,False
+Star Portal,Gold Stone,75,False,False
+Star Portal,Orange Warp,25,False,False
+Star Portal,Red Magma,10,False,False
+Star Portal,FoilFractor,1,False,False
+International Impact,Galaxy,,False,False
+International Impact,Green Electric,99,False,False
+International Impact,Gold Stone,75,False,False
+International Impact,Orange Warp,25,False,False
+International Impact,Red Magma,10,False,False
+International Impact,FoilFractor,1,False,False
+Namesakes,Galaxy,,False,False
+Namesakes,Green Electric,99,False,False
+Namesakes,Gold Stone,75,False,False
+Namesakes,Orange Warp,25,False,False
+Namesakes,Red Magma,10,False,False
+Namesakes,FoilFractor,1,False,False
+Remarkable Returns,Galaxy,,False,False
+Remarkable Returns,Green Electric,99,False,False
+Remarkable Returns,Gold Stone,75,False,False
+Remarkable Returns,Orange Warp,25,False,False
+Remarkable Returns,Red Magma,10,False,False
+Remarkable Returns,FoilFractor,1,False,False
+Foreign Objects,Galaxy,,False,False
+Foreign Objects,Green Electric,99,False,False
+Foreign Objects,Gold Stone,75,False,False
+Foreign Objects,Orange Warp,25,False,False
+Foreign Objects,Red Magma,10,False,False
+Foreign Objects,FoilFractor,1,False,False
+Rage,Galaxy,,False,False
+Rage,Green Electric,99,False,False
+Rage,Gold Stone,75,False,False
+Rage,Orange Warp,25,False,False
+Rage,Red Magma,10,False,False
+Rage,FoilFractor,1,False,False
+Forever Factions,Galaxy,,False,False
+Forever Factions,Green Electric,99,False,False
+Forever Factions,Gold Stone,75,False,False
+Forever Factions,Orange Warp,25,False,False
+Forever Factions,Red Magma,10,False,False
+Forever Factions,FoilFractor,1,False,False
+Ring Leaders,Galaxy,,False,False
+Ring Leaders,Green Electric,99,False,False
+Ring Leaders,Gold Stone,75,False,False
+Ring Leaders,Orange Warp,25,False,False
+Ring Leaders,Red Magma,10,False,False
+Ring Leaders,FoilFractor,1,False,False
+Dazzling Debuts,Galaxy,,False,False
+Dazzling Debuts,Green Electric,99,False,False
+Dazzling Debuts,Gold Stone,75,False,False
+Dazzling Debuts,Orange Warp,25,False,False
+Dazzling Debuts,Red Magma,10,False,False
+Dazzling Debuts,FoilFractor,1,False,False

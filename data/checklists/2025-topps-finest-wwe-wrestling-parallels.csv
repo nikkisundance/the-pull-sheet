@@ -1,0 +1,91 @@
+subset,name,print_run,is_autograph,is_relic
+Base Common,Refractor,,False,False
+Base Common,Checkerboard Refractor,,False,False
+Base Common,Purple Checkerboard Refractor,199,False,False
+Base Common,Blue Checkerboard Refractor,149,False,False
+Base Common,Die-Cut Refractor,99,False,False
+Base Common,Gold Refractor,75,False,False
+Base Common,Black Refractor,50,False,False
+Base Common,Red/Black Vapor Refractor,25,False,False
+Base Common,Red Refractor,10,False,False
+Base Common,SuperFractor,1,False,False
+Base Uncommon,Refractor,,False,False
+Base Uncommon,Checkerboard Refractor,,False,False
+Base Uncommon,Blue Checkerboard Refractor,75,False,False
+Base Uncommon,Die-Cut Refractor,35,False,False
+Base Uncommon,Gold Refractor,25,False,False
+Base Uncommon,Black Refractor,20,False,False
+Base Uncommon,Red/Black Vapor Refractor,15,False,False
+Base Uncommon,Red Refractor,5,False,False
+Base Uncommon,SuperFractor,1,False,False
+Base Rare,Refractor,,False,False
+Base Rare,Checkerboard Refractor,,False,False
+Base Rare,Die-Cut Refractor,25,False,False
+Base Rare,Gold Refractor,20,False,False
+Base Rare,Black Refractor,15,False,False
+Base Rare,Red/Black Vapor Refractor,10,False,False
+Base Rare,Red Refractor,3,False,False
+Base Rare,SuperFractor,1,False,False
+Finest Autographs,Refractor,,True,False
+Finest Autographs,Blue Checkerboard Refractor,75,True,False
+Finest Autographs,Gold Refractor,50,True,False
+Finest Autographs,Black Refractor,25,True,False
+Finest Autographs,Red/Black Vapor Refractor,10,True,False
+Finest Autographs,Red Refractor,5,True,False
+Finest Autographs,SuperFractor,1,True,False
+Finest Masters Autographs,Refractor,,True,False
+Finest Masters Autographs,Blue Checkerboard Refractor,75,True,False
+Finest Masters Autographs,Gold Refractor,50,True,False
+Finest Masters Autographs,Black Refractor,25,True,False
+Finest Masters Autographs,Red/Black Vapor Refractor,10,True,False
+Finest Masters Autographs,Red Refractor,5,True,False
+Finest Masters Autographs,SuperFractor,1,True,False
+Finest Moments Signatures,Refractor,,True,False
+Finest Moments Signatures,Blue Checkerboard Refractor,75,True,False
+Finest Moments Signatures,Gold Refractor,50,True,False
+Finest Moments Signatures,Black Refractor,25,True,False
+Finest Moments Signatures,Red/Black Vapor Refractor,10,True,False
+Finest Moments Signatures,Red Refractor,5,True,False
+Finest Moments Signatures,SuperFractor,1,True,False
+The Finest Autographs,Refractor,,True,False
+The Finest Autographs,Blue Checkerboard Refractor,75,True,False
+The Finest Autographs,Gold Refractor,50,True,False
+The Finest Autographs,Black Refractor,25,True,False
+The Finest Autographs,Red/Black Vapor Refractor,10,True,False
+The Finest Autographs,Red Refractor,5,True,False
+The Finest Autographs,SuperFractor,1,True,False
+Finishers,Refractor,,False,False
+Finishers,Checkerboard Refractor,,False,False
+Finishers,Die-Cut Refractor,75,False,False
+Finishers,Gold Refractor,50,False,False
+Finishers,Black Refractor,25,False,False
+Finishers,Red Refractor,5,False,False
+Finishers,SuperFractor,1,False,False
+Full Segment,Refractor,,False,False
+Full Segment,Checkerboard Refractor,,False,False
+Full Segment,Die-Cut Refractor,75,False,False
+Full Segment,Gold Refractor,50,False,False
+Full Segment,Black Refractor,25,False,False
+Full Segment,Red Refractor,5,False,False
+Full Segment,SuperFractor,1,False,False
+Intimidators,Refractor,,False,False
+Intimidators,Checkerboard Refractor,,False,False
+Intimidators,Die-Cut Refractor,75,False,False
+Intimidators,Gold Refractor,50,False,False
+Intimidators,Black Refractor,25,False,False
+Intimidators,Red Refractor,5,False,False
+Intimidators,SuperFractor,1,False,False
+Showstoppers,Refractor,,False,False
+Showstoppers,Checkerboard Refractor,,False,False
+Showstoppers,Die-Cut Refractor,75,False,False
+Showstoppers,Gold Refractor,50,False,False
+Showstoppers,Black Refractor,25,False,False
+Showstoppers,Red Refractor,5,False,False
+Showstoppers,SuperFractor,1,False,False
+The Turn,Refractor,,False,False
+The Turn,Checkerboard Refractor,,False,False
+The Turn,Die-Cut Refractor,75,False,False
+The Turn,Gold Refractor,50,False,False
+The Turn,Black Refractor,25,False,False
+The Turn,Red Refractor,5,False,False
+The Turn,SuperFractor,1,False,False

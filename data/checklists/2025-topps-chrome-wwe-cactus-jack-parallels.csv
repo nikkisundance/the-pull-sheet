@@ -1,0 +1,60 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Refractor,,False,False
+Base,Red & Black Refractor,,False,False
+Base,White Refractor,,False,False
+Base,Black & Yellow Refractor,,False,False
+Base,Speckle Refractor,325,False,False
+Base,Purple Refractor,250,False,False
+Base,Aqua Shimmer Refractor,199,False,False
+Base,Teal Lasers Refractor,175,False,False
+Base,Blue Refractor,150,False,False
+Base,Blue Sonar Refractor,125,False,False
+Base,Green Refractor,99,False,False
+Base,Yellow Mini-Diamonds Refractor,75,False,False
+Base,Gold Refractor,50,False,False
+Base,Cactus Jack Refractor,41,False,False
+Base,Orange Refractor,25,False,False
+Base,Black Refractor,10,False,False
+Base,Red Refractor,5,False,False
+Base,SuperFractor,1,False,False
+Base Autographs,Refractor,,True,False
+Base Autographs,Orange Refractor,25,True,False
+Base Autographs,Black Refractor,10,True,False
+Base Autographs,Red Refractor,5,True,False
+Base Autographs,SuperFractor,1,True,False
+AstroKnights Autographs,Refractor,,True,False
+AstroKnights Autographs,Orange Refractor,25,True,False
+AstroKnights Autographs,Black Refractor,10,True,False
+AstroKnights Autographs,Red Refractor,5,True,False
+AstroKnights Autographs,SuperFractor,1,True,False
+Famed Phantoms Autographs,Refractor,,True,False
+Famed Phantoms Autographs,Orange Refractor,25,True,False
+Famed Phantoms Autographs,Black Refractor,10,True,False
+Famed Phantoms Autographs,Red Refractor,5,True,False
+Famed Phantoms Autographs,SuperFractor,1,True,False
+Astro Knights,Green Refractor,99,False,False
+Astro Knights,Gold Refractor,50,False,False
+Astro Knights,Orange Refractor,25,False,False
+Astro Knights,Black Refractor,10,False,False
+Astro Knights,Red Refractor,5,False,False
+Astro Knights,SuperFractor,1,False,False
+Famed Phantoms,Green Refractor,99,False,False
+Famed Phantoms,Gold Refractor,50,False,False
+Famed Phantoms,Orange Refractor,25,False,False
+Famed Phantoms,Black Refractor,10,False,False
+Famed Phantoms,Red Refractor,5,False,False
+Famed Phantoms,SuperFractor,1,False,False
+Rodeo Rebels,Green Refractor,99,False,False
+Rodeo Rebels,Gold Refractor,50,False,False
+Rodeo Rebels,Orange Refractor,25,False,False
+Rodeo Rebels,Black Refractor,10,False,False
+Rodeo Rebels,Red Refractor,5,False,False
+Rodeo Rebels,SuperFractor,1,False,False
+Festival Fury,Green Refractor,99,False,False
+Festival Fury,Gold Refractor,50,False,False
+Festival Fury,Orange Refractor,25,False,False
+Festival Fury,Black Refractor,10,False,False
+Festival Fury,Red Refractor,5,False,False
+Festival Fury,SuperFractor,1,False,False
+Kings of the Night,SuperFractor,1,False,False
+Trance Tacticians,SuperFractor,1,False,False
