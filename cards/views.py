@@ -82,8 +82,21 @@ CATEGORY_ORDER = ['Base', 'Inserts', 'Autographs']
 # (e.g. "Base Variation Autographs") still route to Autographs below.
 BASE_PREFIXES = ('Base', 'Rookie')
 
+# Panini Select brands split their base checklist into several "venue
+# level" tiers (an arena-seating metaphor) instead of one "Base" subset —
+# e.g. Terrace/Mezzanine/Field Level for soccer, Concourse/Premier
+# Level/Ringside for WWE. Matched by exact name, not prefix, since a name
+# like "Ringside" (WWE Select's base tier) must not also catch a real
+# insert/autograph subset that happens to share the word, such as
+# "Ringside Relics" or "Ringside Action Signatures".
+BASE_TIER_NAMES = {
+    'Concourse', 'Mezzanine', 'Field Level', 'Terrace', 'Premier Level', 'Ringside',
+}
+
 
 def category_for(subset, cards):
+    if subset in BASE_TIER_NAMES:
+        return 'Base'
     if subset.startswith(BASE_PREFIXES) and 'Autograph' not in subset:
         return 'Base'
     # A subset can genuinely mix signed and unsigned cards under one name
@@ -152,13 +165,20 @@ def build_set_categories(set_obj):
     }
 
     def subset_rank(name):
-        if name in ('Base', 'Base Cards'):
+        if name in ('Base', 'Base Cards') or name in BASE_TIER_NAMES:
             return 0
         if name.startswith(BASE_PREFIXES):
             return 1
         return 2
 
-    sorted_subset_names = sorted(subsets, key=lambda name: (subset_rank(name), name))
+    def subset_sort_key(name):
+        # Venue-tier base subsets (see BASE_TIER_NAMES) read in printed card
+        # order, not alphabetical — e.g. Terrace/Mezzanine/Field Level must
+        # come out in that order, not "Field Level" first.
+        tiebreak = subsets[name]['cards'][0].sort_key if name in BASE_TIER_NAMES else 0
+        return (subset_rank(name), tiebreak, name)
+
+    sorted_subset_names = sorted(subsets, key=subset_sort_key)
     categories = [
         {
             'name': category,
