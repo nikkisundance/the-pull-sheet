@@ -1,0 +1,23 @@
+2019-20 Topps Museum Collection UEFA Champions League Soccer
+
+Each 8-card Hobby box (1 pack per box) contains one autograph, one autograph relic, one relic, and one base parallel. Release date: October 23, 2020.
+
+Structure (230 cards total across 14 subsets):
+- Base (75 cards): parallels Copper #/99, Sapphire #/75, Gold #/50, Ruby #/25, Emerald 1/1.
+- Archival Autographs (32 cards): on-card autograph subset combining the AA- and FA- prefixed card codes into one 32-card checklist, per the source page's stated count. Parallels: Sapphire #/75, Gold #/50, Ruby #/25, Emerald 1/1.
+- Archival Dual Autographs (2 cards): dual-player on-card autographs (Jorginho/Mateo Kovacic; Virgil van Dijk/Jordan Henderson), numbered #/25. Emerald 1/1 parallel.
+- Superstar Footballer Showpieces (10 cards): new-for-2019-20 on-card autograph insert. Serial numbered, but the checklist page does not state a specific print run; no parallels are listed for this subset.
+- Framed Autographs (14 cards): on-card autograph. Serial numbered, print run not stated on the checklist for the base card. Parallels: Ruby #/25, Emerald 1/1.
+- Museum Autograph Relics (12 cards): on-card autograph plus swatch. Parallels: Sapphire #/75, Gold #/50, Ruby #/25, Emerald 1/1.
+- Autograph Jumbo Relics (16 cards): on-card autograph plus jumbo swatch. Parallels: Gold #/50, Ruby #/25, Emerald 1/1 (no Sapphire tier).
+- Museum Framed Autograph Patch Cards (7 cards): true 1-of-1 on-card autograph plus patch; no parallels since each card is itself unique.
+- Single-Player Triple Relics Auto (11 cards): on-card autograph plus triple swatch, numbered #/35. Emerald 1/1 parallel.
+- Meaningful Material Single Relics (17 cards): single swatch relic, numbered #/99. Parallels: Sapphire #/75, Gold #/50, Ruby #/25, Emerald 1/1.
+- Momentous Material Jumbo Relics (12 cards): jumbo swatch relic, numbered #/99. Same parallel ladder as above.
+- Momentous Material Prime Patch Relics (4 cards): patch relic, numbered #/10. Emerald 1/1 parallel.
+- Single-Player Triple Relics (15 cards): triple-swatch relic, no autograph. The source checklist lists its parallel tier as "TBD" with no runs ever specified, so no parallels.csv rows are recorded for this subset. This is a distinct subset from "Single-Player Triple Relics Auto" above despite sharing the same STR- card-code prefix on the source spreadsheet -- the two are listed as separate checklists (11 cards serial #/35 with autograph, vs. 15 cards non-auto) and are kept separate here.
+- Triple-Player Primary Pieces Patch Relics (3 cards): 3-player patch relic cards, numbered #/50 (Kepa Arrizabalaga/Marcos Alonso/Jorginho for Chelsea FC; Carlos Soler/Kang-in Lee/Dani Parejo for Valencia CF; Andre Onana/Dusan Tadic/Donny van de Beek for AFC Ajax). Parallels: Ruby #/25, Emerald 1/1. A Liverpool-FC-themed image captioned with this subset's name turned up during image sourcing (Virgil van Dijk/Andrew Robertson/Adam Lallana) but does not match any of the 3 cards on the official checklist spreadsheet or the CardboardConnection text checklist (both agree on exactly 3 cards, none featuring Liverpool players); it was not used here since it cannot be verified against the checklist.
+
+Two team-name spellings were corrected from the source spreadsheet's mangled encoding to the clean spellings confirmed on the CardboardConnection checklist page: "FC LOKOMOTIV MOSKVA" to "FC Lokomotiv Moscow" (Anton Miranchuk, Museum Autograph Relics) and a corrupted "Galatasaray A?" to "Galatasaray" (Ryan Donk, Meaningful Material Single Relics).
+
+Card-level data sourced from the official checklist Excel spreadsheet linked from CardboardConnection.com's product page (downloaded directly from cconnect.s3.amazonaws.com), cross-checked against the page's prose checklist and per-subset card/parallel counts, which matched exactly.

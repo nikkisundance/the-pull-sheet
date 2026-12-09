@@ -1,0 +1,121 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+2,Base,Masaya Okugawa,FC Salzburg,False,False,False,,Soccer
+3,Base,Ángel Di María,Paris Saint-Germain,False,False,False,,Soccer
+4,Base,Mauro Icardi,Paris Saint-Germain,False,False,False,,Soccer
+5,Base,Alex Meret,SSC Napoli,False,False,False,,Soccer
+6,Base,Alex Sandro,Juventus,False,False,False,,Soccer
+7,Base,Lukas Klostermann,RB Leipzig,False,False,False,,Soccer
+8,Base,Kieran Trippier,Club Atlético de Madrid,False,False,False,,Soccer
+9,Base,Miralem Pjanic,Juventus,False,False,False,,Soccer
+10,Base,Thibaut Courtois,Real Madrid C.F.,False,False,False,,Soccer
+11,Base,Pizzi,SL Benfica,False,False,False,,Soccer
+12,Base,Achraf Hakimi,Borussia Dortmund,False,False,False,,Soccer
+13,Base,Philippe Coutinho,FC Bayern München,False,False,False,,Soccer
+14,Base,Alisson Becker,Liverpool FC,False,False,False,,Soccer
+15,Base,Artem Dzyuba,FC Zenit,False,False,False,,Soccer
+16,Base,Jadon Sancho,Borussia Dortmund,False,False,False,,Soccer
+17,Base,Júnior Moraes,FC Shakhtar Donetsk,False,False,False,,Soccer
+18,Base,Harry Kane,Tottenham Hotspur,False,False,False,,Soccer
+19,Base,Kevin De Bruyne,Manchester City FC,False,False,False,,Soccer
+20,Base,Jonathan Tah,Bayer 04 Leverkusen,False,False,False,,Soccer
+21,Base,Kai Havertz,Bayer 04 Leverkusen,False,False,False,,Soccer
+22,Base,Zlatko Junuzovic,FC Salzburg,False,False,False,,Soccer
+23,Base,Tammy Abraham,Chelsea FC,False,False,False,,Soccer
+24,Base,Dries Mertens,SSC Napoli,False,False,False,,Soccer
+25,Base,João Félix,Club Atlético de Madrid,False,False,False,,Soccer
+26,Base,Kylian Mbappé,Paris Saint-Germain,False,False,False,,Soccer
+27,Base,Keylor Navas,Paris Saint-Germain,False,False,False,,Soccer
+28,Base,Raheem Sterling,Manchester City FC,False,False,False,,Soccer
+29,Base,Arkadiusz Milik,SSC Napoli,False,False,False,,Soccer
+30,Base,Mason Mount,Chelsea FC,False,False,False,,Soccer
+31,Base,Luka Modric,Real Madrid C.F.,False,False,False,,Soccer
+32,Base,Marcel Sabitzer,RB Leipzig,False,False,False,,Soccer
+33,Base,Vinícius Júnior,Real Madrid C.F.,False,False,False,,Soccer
+34,Base,Kyle Walker,Manchester City FC,False,False,False,,Soccer
+35,Base,Kevin Volland,Bayer 04 Leverkusen,False,False,False,,Soccer
+36,Base,Marco Reus,Borussia Dortmund,False,False,False,,Soccer
+37,Base,César Azpilicueta,Chelsea FC,False,False,False,,Soccer
+38,Base,Saúl Ñíguez,Club Atlético de Madrid,False,False,False,,Soccer
+39,Base,Erik Lamela,Tottenham Hotspur,False,False,False,,Soccer
+40,Base,Emil Forsberg,RB Leipzig,False,False,False,,Soccer
+41,Base,Fabián Ruiz,SSC Napoli,False,False,False,,Soccer
+42,Base,Timo Werner,RB Leipzig,False,False,False,,Soccer
+43,Base,Tetê,FC Shakhtar Donetsk,False,False,False,,Soccer
+44,Base,Hee Chan Hwang,FC Salzburg,False,False,False,,Soccer
+45,Base,Ansu Fati,FC Barcelona,False,False,False,,Soccer
+46,Base,Ismaily,FC Shakhtar Donetsk,False,False,False,,Soccer
+47,Base,Christian Pulisic,Chelsea FC,False,False,False,,Soccer
+48,Base,Trent Alexander-Arnold,Liverpool FC,False,False,False,,Soccer
+49,Base,Lukas Hradecky,Bayer 04 Leverkusen,False,False,False,,Soccer
+50,Base,Virgil van Dijk,Liverpool FC,False,False,False,,Soccer
+51,Base,Kepa Arrizabalaga,Chelsea FC,False,False,False,,Soccer
+52,Base,Houssem Aouar,Olympique Lyonnais,False,False,False,,Soccer
+53,Base,Sardar Azmoun,FC Zenit,False,False,False,,Soccer
+54,Base,Roman Bürki,Borussia Dortmund,False,False,False,,Soccer
+55,Base,Péter Gulácsi,RB Leipzig,False,False,False,,Soccer
+56,Base,Toby Alderweireld,Tottenham Hotspur,False,False,False,,Soccer
+57,Base,Sergio Ramos,Real Madrid C.F.,False,False,False,,Soccer
+58,Base,Marc-André ter Stegen,FC Barcelona,False,False,False,,Soccer
+59,Base,Antoine Griezmann,FC Barcelona,False,False,False,,Soccer
+60,Base,Sebastian Driussi,FC Zenit,False,False,False,,Soccer
+61,Base,Benjamin Pavard,FC Bayern München,False,False,False,,Soccer
+62,Base,Jasper Cillessen,Valencia CF,False,False,False,,Soccer
+63,Base,Haris Seferovic,SL Benfica,False,False,False,,Soccer
+64,Base,Gareth Bale,Real Madrid C.F.,False,False,False,,Soccer
+65,Base,Nuno Tavares,SL Benfica,False,False,False,,Soccer
+66,Base,Dani Parejo,Valencia CF,False,False,False,,Soccer
+67,Base,Serge Gnabry,FC Bayern München,False,False,False,,Soccer
+68,Base,Manuel Neuer,FC Bayern München,False,False,False,,Soccer
+69,Base,Mohamed Salah,Liverpool FC,False,False,False,,Soccer
+70,Base,Wojciech Szczesny,Juventus,False,False,False,,Soccer
+71,Base,Luis Suárez,FC Barcelona,False,False,False,,Soccer
+72,Base,Denis Cheryshev,Valencia CF,False,False,False,,Soccer
+73,Base,Robert Lewandowski,FC Bayern München,False,False,False,,Soccer
+74,Base,Erling Haaland,Borussia Dortmund,False,False,False,,Soccer
+75,Base,Jason Denayer,Olympique Lyonnais,False,False,False,,Soccer
+76,Base,Taison,FC Shakhtar Donetsk,False,False,False,,Soccer
+77,Base,Leon Bailey,Bayer 04 Leverkusen,False,False,False,,Soccer
+78,Base,Sekou Koita,FC Salzburg,False,False,False,,Soccer
+79,Base,Andrei Lunev,FC Zenit,False,False,False,,Soccer
+80,Base,Anthony Lopes,Olympique Lyonnais,False,False,False,,Soccer
+81,Base,Jan Oblak,Club Atlético de Madrid,False,False,False,,Soccer
+82,Base,Hugo Lloris,Tottenham Hotspur,False,False,False,,Soccer
+83,Base,Odysseas Vlachodimos,SL Benfica,False,False,False,,Soccer
+84,Base,Gonzalo Higuaín,Juventus,False,False,False,,Soccer
+85,Base,Heung-Min Son,Tottenham Hotspur,False,False,False,,Soccer
+86,Base,Rodrigo,Valencia CF,False,False,False,,Soccer
+87,Base,Ángel Correa,Club Atlético de Madrid,False,False,False,,Soccer
+88,Base,Andriy Pyatov,FC Shakhtar Donetsk,False,False,False,,Soccer
+89,Base,Ederson,Manchester City FC,False,False,False,,Soccer
+90,Base,Sadio Mané,Liverpool FC,False,False,False,,Soccer
+91,Base,Douglas Santos,FC Zenit,False,False,False,,Soccer
+92,Base,Sergio Agüero,Manchester City FC,False,False,False,,Soccer
+93,Base,Rafa Silva,SL Benfica,False,False,False,,Soccer
+94,Base,Memphis Depay,Olympique Lyonnais,False,False,False,,Soccer
+95,Base,Neymar Jr.,Paris Saint-Germain,False,False,False,,Soccer
+96,Base,Cican Stankovic,FC Salzburg,False,False,False,,Soccer
+97,Base,Lorenzo Insigne,SSC Napoli,False,False,False,,Soccer
+98,Base,Moussa Dembélé,Olympique Lyonnais,False,False,False,,Soccer
+99,Base,Kang-in Lee,Valencia CF,False,False,False,,Soccer
+100,Base,Cristiano Ronaldo,Juventus,False,False,False,,Soccer
+1,Base Image Variations,Lionel Messi,FC Barcelona,False,False,False,Alternate base photo,Soccer
+25,Base Image Variations,João Félix,Club Atlético De Madrid,False,False,False,Alternate base photo,Soccer
+47,Base Image Variations,Christian Pulisic,Chelsea FC,False,False,False,Alternate base photo,Soccer
+50,Base Image Variations,Virgil van Dijk,Liverpool FC,False,False,False,Alternate base photo,Soccer
+100,Base Image Variations,Cristiano Ronaldo,Juventus,False,False,False,Alternate base photo,Soccer
+FS-AD,Future Stars,Alphonso Davies,FC Bayern München,False,False,False,,Soccer
+FS-ADI,Future Stars,Abdou Diallo,Paris Saint-Germain,False,False,False,,Soccer
+FS-AM,Future Stars,Alex Meret,SSC Napoli,False,False,False,,Soccer
+FS-FDJ,Future Stars,Frenkie de Jong,FC Barcelona,False,False,False,,Soccer
+FS-HA,Future Stars,Houssem Aouar,Olympique Lyonnais,False,False,False,,Soccer
+FS-HW,Future Stars,Harry Winks,Tottenham Hotspur,False,False,False,,Soccer
+FS-JF,Future Stars,João Félix,Club Atlético De Madrid,False,False,False,,Soccer
+FS-JS,Future Stars,Jadon Sancho,Borussia Dortmund,False,False,False,,Soccer
+FS-KH,Future Stars,Kai Havertz,Bayer 04 Leverkusen,False,False,False,,Soccer
+FS-KIL,Future Stars,Kang-in Lee,Valencia CF,False,False,False,,Soccer
+FS-LK,Future Stars,Lukas Klostermann,RB Leipzig,False,False,False,,Soccer
+FS-MDL,Future Stars,Matthijs de Ligt,Juventus,False,False,False,,Soccer
+FS-TAA,Future Stars,Trent Alexander-Arnold,Liverpool FC,False,False,False,,Soccer
+FS-TH,Future Stars,Tammy Abraham,Chelsea FC,False,False,False,,Soccer
+FS-VJ,Future Stars,Vinícius Júnior,Real Madrid C.F.,False,False,False,,Soccer

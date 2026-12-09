@@ -1,0 +1,32 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Copper,99,False,False
+Base,Sapphire,75,False,False
+Base,Gold,50,False,False
+Base,Ruby,25,False,False
+Base,Emerald,1,False,False
+Archival Autographs,Sapphire,75,True,False
+Archival Autographs,Gold,50,True,False
+Archival Autographs,Ruby,25,True,False
+Archival Autographs,Emerald,1,True,False
+Archival Dual Autographs,Emerald,1,True,False
+Framed Autographs,Ruby,25,True,False
+Framed Autographs,Emerald,1,True,False
+Museum Autograph Relics,Sapphire,75,True,True
+Museum Autograph Relics,Gold,50,True,True
+Museum Autograph Relics,Ruby,25,True,True
+Museum Autograph Relics,Emerald,1,True,True
+Autograph Jumbo Relics,Gold,50,True,True
+Autograph Jumbo Relics,Ruby,25,True,True
+Autograph Jumbo Relics,Emerald,1,True,True
+Single-Player Triple Relics Auto,Emerald,1,True,True
+Meaningful Material Single Relics,Sapphire,75,False,True
+Meaningful Material Single Relics,Gold,50,False,True
+Meaningful Material Single Relics,Ruby,25,False,True
+Meaningful Material Single Relics,Emerald,1,False,True
+Momentous Material Jumbo Relics,Sapphire,75,False,True
+Momentous Material Jumbo Relics,Gold,50,False,True
+Momentous Material Jumbo Relics,Ruby,25,False,True
+Momentous Material Jumbo Relics,Emerald,1,False,True
+Momentous Material Prime Patch Relics,Emerald,1,False,True
+Triple-Player Primary Pieces Patch Relics,Ruby,25,False,True
+Triple-Player Primary Pieces Patch Relics,Emerald,1,False,True

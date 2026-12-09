@@ -1,0 +1,231 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+2,Base,Gonzalo Higuaín,Juventus,False,False,False,,Soccer
+3,Base,Virgil van Dijk,Liverpool FC,False,False,False,,Soccer
+4,Base,Frenkie de Jong,FC Barcelona,False,False,False,,Soccer
+5,Base,Alisson Becker,Liverpool FC,False,False,False,,Soccer
+6,Base,Jan Vertonghen,Tottenham Hotspur,False,False,False,,Soccer
+7,Base,Miralem Pjanic,Juventus,False,False,False,,Soccer
+8,Base,Sadio Mané,Liverpool FC,False,False,False,,Soccer
+9,Base,Leon Bailey,Bayer 04 Leverkusen,False,False,False,,Soccer
+10,Base,Tammy Abraham,Chelsea FC,False,False,False,,Soccer
+11,Base,Gareth Bale,Real Madrid C.F.,False,False,False,,Soccer
+12,Base,Erling Haaland,Borussia Dortmund,False,False,False,,Soccer
+13,Base,Sergio Agüero,Manchester City FC,False,False,False,,Soccer
+14,Base,Robert Lewandowski,FC Bayern München,False,False,False,,Soccer
+15,Base,Kai Havertz,Bayer 04 Leverkusen,False,False,False,,Soccer
+16,Base,Cristiano Ronaldo,Juventus,False,False,False,,Soccer
+17,Base,Marc-André ter Stegen,FC Barcelona,False,False,False,,Soccer
+18,Base,Kevin De Bruyne,Manchester City FC,False,False,False,,Soccer
+19,Base,Kepa Arrizabalaga,Chelsea FC,False,False,False,,Soccer
+20,Base,Lukas Hradecky,Bayer 04 Leverkusen,False,False,False,,Soccer
+21,Base,Moussa Dembélé,Olympique Lyonnais,False,False,False,,Soccer
+22,Base,Jasper Cillessen,Valencia CF,False,False,False,,Soccer
+23,Base,Dani Parejo,Valencia CF,False,False,False,,Soccer
+24,Base,Houssem Aouar,Olympique Lyonnais,False,False,False,,Soccer
+25,Base,César Azpilicueta,Chelsea FC,False,False,False,,Soccer
+26,Base,Saúl Ñíguez,Club Atlético De Madrid,False,False,False,,Soccer
+27,Base,Kevin Volland,Bayer 04 Leverkusen,False,False,False,,Soccer
+28,Base,Kieran Trippier,Club Atlético De Madrid,False,False,False,,Soccer
+29,Base,Christian Pulisic,Chelsea FC,False,False,False,,Soccer
+30,Base,Marco Reus,Borussia Dortmund,False,False,False,,Soccer
+31,Base,Anthony Lopes,Olympique Lyonnais,False,False,False,,Soccer
+32,Base,Fabián Ruiz,SSC Napoli,False,False,False,,Soccer
+33,Base,Rodrigo,Valencia CF,False,False,False,,Soccer
+34,Base,Mauro Icardi,Paris Saint-Germain,False,False,False,,Soccer
+35,Base,Thibaut Courtois,Real Madrid C.F.,False,False,False,,Soccer
+36,Base,Neymar Jr.,Paris Saint-Germain,False,False,False,,Soccer
+37,Base,João Félix,Club Atlético De Madrid,False,False,False,,Soccer
+38,Base,Hugo Lloris,Tottenham Hotspur,False,False,False,,Soccer
+39,Base,Lorenzo Insigne,SSC Napoli,False,False,False,,Soccer
+40,Base,Matthijs de Ligt,Juventus,False,False,False,,Soccer
+41,Base,Roman Bürki,Borussia Dortmund,False,False,False,,Soccer
+42,Base,Lucas Alario,Bayer 04 Leverkusen,False,False,False,,Soccer
+43,Base,Manuel Neuer,FC Bayern München,False,False,False,,Soccer
+44,Base,Trent Alexander-Arnold,Liverpool FC,False,False,False,,Soccer
+45,Base,Jan Oblak,Club Atlético De Madrid,False,False,False,,Soccer
+46,Base,Serge Gnabry,FC Bayern München,False,False,False,,Soccer
+47,Base,Arkadiusz Milik,SSC Napoli,False,False,False,,Soccer
+48,Base,Mohamed Salah,Liverpool FC,False,False,False,,Soccer
+49,Base,Kyle Walker,Manchester City FC,False,False,False,,Soccer
+50,Base,Keylor Navas,Paris Saint-Germain,False,False,False,,Soccer
+51,Base,Benjamin Pavard,FC Bayern München,False,False,False,,Soccer
+52,Base,Mason Mount,Chelsea FC,False,False,False,,Soccer
+53,Base,Antoine Griezmann,FC Barcelona,False,False,False,,Soccer
+54,Base,Maxi Gómez,Valencia CF,False,False,False,,Soccer
+55,Base,Philippe Coutinho,FC Bayern München,False,False,False,,Soccer
+56,Base,Raheem Sterling,Manchester City FC,False,False,False,,Soccer
+57,Base,Karim Benzema,Real Madrid C.F.,False,False,False,,Soccer
+58,Base,Luis Suárez,FC Barcelona,False,False,False,,Soccer
+59,Base,Memphis Depay,Olympique Lyonnais,False,False,False,,Soccer
+60,Base,Thorgan Hazard,Borussia Dortmund,False,False,False,,Soccer
+61,Base,Juan Bernat,Paris Saint-Germain,False,False,False,,Soccer
+62,Base,Dele Alli,Tottenham Hotspur,False,False,False,,Soccer
+63,Base,Ederson,Manchester City FC,False,False,False,,Soccer
+64,Base,Ángel Correa,Club Atlético De Madrid,False,False,False,,Soccer
+65,Base,Kylian Mbappé,Paris Saint-Germain,False,False,False,,Soccer
+66,Base,Thiago Mendes,Olympique Lyonnais,False,False,False,,Soccer
+67,Base,Sergio Ramos,Real Madrid C.F.,False,False,False,,Soccer
+68,Base,Dries Mertens,SSC Napoli,False,False,False,,Soccer
+69,Base,Alex Meret,SSC Napoli,False,False,False,,Soccer
+70,Base,Jadon Sancho,Borussia Dortmund,False,False,False,,Soccer
+71,Base,Ferrán Torres,Valencia CF,False,False,False,,Soccer
+72,Base,Heung-Min Son,Tottenham Hotspur,False,False,False,,Soccer
+73,Base,Harry Kane,Tottenham Hotspur,False,False,False,,Soccer
+74,Base,Wojciech Szczesny,Juventus,False,False,False,,Soccer
+75,Base,Luka Modric,Real Madrid C.F.,False,False,False,,Soccer
+AA-ALM,Archival Autographs,Aleksei Miranchuk,FC Lokomotiv Moscow,False,True,False,,Soccer
+AA-CR,Archival Autographs,Cristiano Ronaldo,Juventus,False,True,False,,Soccer
+AA-DM,Archival Autographs,Dries Mertens,S.S.C. Napoli,False,True,False,,Soccer
+AA-DP,Archival Autographs,Daniel Parejo,Valencia CF,False,True,False,,Soccer
+AA-EH,Archival Autographs,Giovanni Reyna,Borussia Dortmund,False,True,False,,Soccer
+AA-GR,Archival Autographs,Erling Haaland,Borussia Dortmund,False,True,False,,Soccer
+AA-HH,Archival Autographs,Hans Hateboer,Atalanta B.C.,False,True,False,,Soccer
+AA-IR,Archival Autographs,Ivan Rakitic,FC Barcelona,False,True,False,,Soccer
+AA-JA,Archival Autographs,Jordi Alba,FC Barcelona,False,True,False,,Soccer
+AA-JB,Archival Autographs,Julian Brandt,Borussia Dortmund,False,True,False,,Soccer
+AA-JH,Archival Autographs,Jordan Henderson,Liverpool FC,False,True,False,,Soccer
+AA-K,Archival Autographs,Kepa Arrizabalaga,Chelsea FC,False,True,False,,Soccer
+AA-LM,Archival Autographs,Lionel Messi,FC Barcelona,False,True,False,,Soccer
+AA-LS,Archival Autographs,Luis Suárez,FC Barcelona,False,True,False,,Soccer
+AA-MA,Archival Autographs,Marcos Alonso,Chelsea FC,False,True,False,,Soccer
+AA-MD,Archival Autographs,Moussa Dembélé,Olympique Lyonnais,False,True,False,,Soccer
+AA-MM,Archival Autographs,Mason Mount,Chelsea FC,False,True,False,,Soccer
+AA-OD,Archival Autographs,Ousmane Dembélé,FC Barcelona,False,True,False,,Soccer
+AA-R,Archival Autographs,Rodrigo,Valencia CF,False,True,False,,Soccer
+AA-RS,Archival Autographs,Ryan Sessegnon,Tottenham Hotspur,False,True,False,,Soccer
+AA-SD,Archival Autographs,Sergino Dest,AFC Ajax,False,True,False,,Soccer
+AA-TA,Archival Autographs,Thiago Alcantara,FC Bayern München,False,True,False,,Soccer
+AA-VVD,Archival Autographs,Virgil van Dijk,Liverpool FC,False,True,False,,Soccer
+FA-DC,Archival Autographs,Dani Carvajal,Real Madrid C.F.,False,True,False,,Soccer
+FA-GLS,Archival Autographs,Giovani Lo Celso,Tottenham Hotspur,False,True,False,,Soccer
+FA-HHE,Archival Autographs,Hector Herrera,Club Atlético De Madrid,False,True,False,,Soccer
+FA-JF,Archival Autographs,Juan Foyth,Tottenham Hotspur,False,True,False,,Soccer
+FA-MK,Archival Autographs,Mateo Kovacic,Chelsea FC,False,True,False,,Soccer
+FA-OV,Archival Autographs,Odisseas Vlachodimos,SL Benfica,False,True,False,,Soccer
+FA-PS,Archival Autographs,Pablo Sarabia,Paris Saint-Germain,False,True,False,,Soccer
+FA-RB,Archival Autographs,Ryan Babel,AFC Ajax,False,True,False,,Soccer
+FA-TWE,Archival Autographs,Tim Weah,Lille OSC,False,True,False,,Soccer
+ADA-JK,Archival Dual Autographs,Jorginho;Mateo Kovacic,Chelsea FC;Chelsea FC,False,True,False,Numbered to 25,Soccer
+ADA-VDH,Archival Dual Autographs,Virgil van Dijk;Jordan Henderson,Liverpool FC;Liverpool FC,False,True,False,Numbered to 25,Soccer
+SFS-CA,Superstar Footballer Showpieces,César Azpilicueta,Chelsea FC,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+SFS-CR,Superstar Footballer Showpieces,Cristiano Ronaldo,Juventus,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+SFS-DA,Superstar Footballer Showpieces,David Alaba,FC Bayern München,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+SFS-HH,Superstar Footballer Showpieces,Hector Herrera,Club Atlético De Madrid,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+SFS-JF,Superstar Footballer Showpieces,João Félix,Club Atlético De Madrid,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+SFS-K,Superstar Footballer Showpieces,Kepa Arrizabalaga,Chelsea FC,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+SFS-LM,Superstar Footballer Showpieces,Lionel Messi,FC Barcelona,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+SFS-MD,Superstar Footballer Showpieces,Moussa Dembélé,Olympique Lyonnais,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+SFS-TWE,Superstar Footballer Showpieces,Timothy Weah,Lille OSC,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+SFS-VVD,Superstar Footballer Showpieces,Virgil van Dijk,Liverpool FC,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-CA,Framed Autographs,César Azpilicueta,Chelsea FC,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-CR,Framed Autographs,Cristiano Ronaldo,Juventus,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-CS,Framed Autographs,Carlos Soler,Valencia CF,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-DA,Framed Autographs,David Alaba,FC Bayern München,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-HH,Framed Autographs,Hector Herrera,Club Atlético De Madrid,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-J,Framed Autographs,Jorginho,Chelsea FC,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-JF,Framed Autographs,João Félix,Club Atlético De Madrid,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-JH,Framed Autographs,Jordan Henderson,Liverpool FC,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-JMO,Framed Autographs,Júnior Moraes,FC Shakhtar Donetsk,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-K,Framed Autographs,Kepa Arrizabalaga,Chelsea FC,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-LM,Framed Autographs,Lionel Messi,FC Barcelona,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-MD,Framed Autographs,Moussa Dembélé,Olympique Lyonnais,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-TWE,Framed Autographs,Timothy Weah,Lille OSC,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MFA-VVD,Framed Autographs,Virgil van Dijk,Liverpool FC,False,True,False,Serial numbered (print run not stated on checklist),Soccer
+MAR-AM,Museum Autograph Relics,Anton Miranchuk,FC Lokomotiv Moscow,False,True,True,,Soccer
+MAR-AR,Museum Autograph Relics,Antonio Rüdiger,Chelsea FC,False,True,True,,Soccer
+MAR-DT,Museum Autograph Relics,Dušan Tadic,AFC Ajax,False,True,True,,Soccer
+MAR-HH,Museum Autograph Relics,Hans Hateboer,Atalanta B.C.,False,True,True,,Soccer
+MAR-JB,Museum Autograph Relics,Juan Bernat,Paris Saint-Germain,False,True,True,,Soccer
+MAR-KK,Museum Autograph Relics,Kalidou Koulibaly,SSC Napoli,False,True,True,,Soccer
+MAR-LKI,Museum Autograph Relics,Kang-in Lee,Valencia CF,False,True,True,,Soccer
+MAR-LV,Museum Autograph Relics,Lucas Vázquez,Real Madrid C.F.,False,True,True,,Soccer
+MAR-MA,Museum Autograph Relics,Marcos Alonso,Chelsea FC,False,True,True,,Soccer
+MAR-MM,Museum Autograph Relics,Mason Mount,Chelsea FC,False,True,True,,Soccer
+MAR-PS,Museum Autograph Relics,Pablo Sarabia,Paris Saint-Germain,False,True,True,,Soccer
+MAR-SD,Museum Autograph Relics,Sergino Dest,AFC Ajax,False,True,True,,Soccer
+AJR-AL,Autograph Jumbo Relics,Adam Lallana,Liverpool FC,False,True,True,,Soccer
+AJR-CS,Autograph Jumbo Relics,Carlos Soler,Valencia CF,False,True,True,,Soccer
+AJR-DT,Autograph Jumbo Relics,Dušan Tadic,AFC Ajax,False,True,True,,Soccer
+AJR-HH,Autograph Jumbo Relics,Hans Hateboer,Atalanta B.C.,False,True,True,,Soccer
+AJR-JB,Autograph Jumbo Relics,Juan Bernat,Paris Saint-Germain,False,True,True,,Soccer
+AJR-KK,Autograph Jumbo Relics,Kalidou Koulibaly,SSC Napoli,False,True,True,,Soccer
+AJR-LKI,Autograph Jumbo Relics,Kang-in Lee,Valencia CF,False,True,True,,Soccer
+AJR-LV,Autograph Jumbo Relics,Lucas Vázquez,Real Madrid C.F.,False,True,True,,Soccer
+AJR-MM,Autograph Jumbo Relics,Mason Mount,Chelsea FC,False,True,True,,Soccer
+AJR-PS,Autograph Jumbo Relics,Pablo Sarabia,Paris Saint-Germain,False,True,True,,Soccer
+AJR-RB,Autograph Jumbo Relics,Ryan Babel,AFC Ajax,False,True,True,,Soccer
+AJR-SA,Autograph Jumbo Relics,Sergio Agüero,Manchester City FC,False,True,True,,Soccer
+AJR-SD,Autograph Jumbo Relics,Sergino Dest,AFC Ajax,False,True,True,,Soccer
+AJR-SG,Autograph Jumbo Relics,Serge Gnabry,FC Bayern München,False,True,True,,Soccer
+AJR-TW,Autograph Jumbo Relics,Timothy Weah,LOSC Lille,False,True,True,,Soccer
+AJR-VVD,Autograph Jumbo Relics,Virgil van Dijk,Liverpool FC,False,True,True,,Soccer
+MFAP-DP,Museum Framed Autograph Patch Cards,Dani Parejo,Valencia CF,False,True,True,True 1-of-1,Soccer
+MFAP-DT,Museum Framed Autograph Patch Cards,Dušan Tadic,AFC Ajax,False,True,True,True 1-of-1,Soccer
+MFAP-LM,Museum Framed Autograph Patch Cards,Lionel Messi,FC Barcelona,False,True,True,True 1-of-1,Soccer
+MFAP-SA,Museum Framed Autograph Patch Cards,Sergio Agüero,Manchester City FC,False,True,True,True 1-of-1,Soccer
+MFAP-SG,Museum Framed Autograph Patch Cards,Serge Gnabry,FC Bayern München,False,True,True,True 1-of-1,Soccer
+MFAP-TW,Museum Framed Autograph Patch Cards,Timothy Weah,LOSC Lille,False,True,True,True 1-of-1,Soccer
+MFAP-VVD,Museum Framed Autograph Patch Cards,Virgil van Dijk,Liverpool FC,False,True,True,True 1-of-1,Soccer
+STR-AR,Single-Player Triple Relics Auto,Antonio Rudiger,Chelsea FC,False,True,True,Numbered to 35,Soccer
+STR-DT,Single-Player Triple Relics Auto,Dušan Tadic,AFC Ajax,False,True,True,Numbered to 35,Soccer
+STR-JA,Single-Player Triple Relics Auto,Jordi Alba,FC Barcelona,False,True,True,Numbered to 35,Soccer
+STR-JFO,Single-Player Triple Relics Auto,Juan Foyth,Tottenham Hotspur,False,True,True,Numbered to 35,Soccer
+STR-KA,Single-Player Triple Relics Auto,Kepa Arrizabalaga,Chelsea FC,False,True,True,Numbered to 35,Soccer
+STR-LV,Single-Player Triple Relics Auto,Lucas Vázquez,Real Madrid C.F.,False,True,True,Numbered to 35,Soccer
+STR-MA,Single-Player Triple Relics Auto,Marcos Alonso,Chelsea FC,False,True,True,Numbered to 35,Soccer
+STR-RL,Single-Player Triple Relics Auto,Robert Lewandowski,FC Bayern München,False,True,True,Numbered to 35,Soccer
+STR-SG,Single-Player Triple Relics Auto,Serge Gnabry,FC Bayern München,False,True,True,Numbered to 35,Soccer
+STR-TW,Single-Player Triple Relics Auto,Tim Weah,Lille OSC,False,True,True,Numbered to 35,Soccer
+STR-VVD,Single-Player Triple Relics Auto,Virgil van Dijk,Liverpool FC,False,True,True,Numbered to 35,Soccer
+MMSR-AR,Meaningful Material Single Relics,Antonio Rüdiger,Chelsea FC,False,False,True,Numbered to 99,Soccer
+MMSR-CS,Meaningful Material Single Relics,Carlos Soler,Valencia CF,False,False,True,Numbered to 99,Soccer
+MMSR-DVD,Meaningful Material Single Relics,Donny van de Beek,AFC Ajax,False,False,True,Numbered to 99,Soccer
+MMSR-J,Meaningful Material Single Relics,Jorginho,Chelsea FC,False,False,True,Numbered to 99,Soccer
+MMSR-JA,Meaningful Material Single Relics,Jordi Alba,FC Barcelona,False,False,True,Numbered to 99,Soccer
+MMSR-JB,Meaningful Material Single Relics,Juan Bernat,Paris Saint-Germain,False,False,True,Numbered to 99,Soccer
+MMSR-JFO,Meaningful Material Single Relics,Juan Foyth,Tottenham Hotspur,False,False,True,Numbered to 99,Soccer
+MMSR-JH,Meaningful Material Single Relics,Jordan Henderson,Liverpool FC,False,False,True,Numbered to 99,Soccer
+MMSR-KA,Meaningful Material Single Relics,Kepa Arrizabalaga,Chelsea FC,False,False,True,Numbered to 99,Soccer
+MMSR-ML,Meaningful Material Single Relics,Marcos Llorente,Club Atlético De Madrid,False,False,True,Numbered to 99,Soccer
+MMSR-OV,Meaningful Material Single Relics,Odysseas Vlachodimos,SL Benfica,False,False,True,Numbered to 99,Soccer
+MMSR-PG,Meaningful Material Single Relics,Pierluigi Gollini,Atalanta B.C.,False,False,True,Numbered to 99,Soccer
+MMSR-PS,Meaningful Material Single Relics,Pablo Sarabia,Paris Saint-Germain,False,False,True,Numbered to 99,Soccer
+MMSR-RB,Meaningful Material Single Relics,Ryan Babel,AFC Ajax,False,False,True,Numbered to 99,Soccer
+MMSR-RDO,Meaningful Material Single Relics,Ryan Donk,Galatasaray,False,False,True,Numbered to 99,Soccer
+MMSR-SA,Meaningful Material Single Relics,Sergio Agüero,Manchester City FC,False,False,True,Numbered to 99,Soccer
+MMSR-SG,Meaningful Material Single Relics,Serge Gnabry,FC Bayern München,False,False,True,Numbered to 99,Soccer
+MMJR-DP,Momentous Material Jumbo Relics,Dani Parejo,Valencia CF,False,False,True,Numbered to 99,Soccer
+MMJR-DT,Momentous Material Jumbo Relics,Dušan Tadic,AFC Ajax,False,False,True,Numbered to 99,Soccer
+MMJR-J,Momentous Material Jumbo Relics,Jorginho,Chelsea FC,False,False,True,Numbered to 99,Soccer
+MMJR-JFO,Momentous Material Jumbo Relics,Juan Foyth,Tottenham Hotspur,False,False,True,Numbered to 99,Soccer
+MMJR-LM,Momentous Material Jumbo Relics,Lionel Messi,FC Barcelona,False,False,True,Numbered to 99,Soccer
+MMJR-OV,Momentous Material Jumbo Relics,Odisseas Vlachodimos,SL Benfica,False,False,True,Numbered to 99,Soccer
+MMJR-OZ,Momentous Material Jumbo Relics,Oleksandr Zinchenko,Manchester City FC,False,False,True,Numbered to 99,Soccer
+MMJR-SA,Momentous Material Jumbo Relics,Sergio Agüero,Manchester City FC,False,False,True,Numbered to 99,Soccer
+MMJR-SG,Momentous Material Jumbo Relics,Serge Gnabry,FC Bayern München,False,False,True,Numbered to 99,Soccer
+MMJR-TM,Momentous Material Jumbo Relics,Thomas Müller,FC Bayern München,False,False,True,Numbered to 99,Soccer
+MMJR-TW,Momentous Material Jumbo Relics,Timothy Weah,LOSC Lille,False,False,True,Numbered to 99,Soccer
+MMJR-VVD,Momentous Material Jumbo Relics,Virgil van Dijk,Liverpool FC,False,False,True,Numbered to 99,Soccer
+MMPR-DA,Momentous Material Prime Patch Relics,David Alaba,FC Bayern München,False,False,True,Numbered to 10,Soccer
+MMPR-DT,Momentous Material Prime Patch Relics,Dušan Tadic,AFC Ajax,False,False,True,Numbered to 10,Soccer
+MMPR-KA,Momentous Material Prime Patch Relics,Kepa Arrizabalaga,Chelsea FC,False,False,True,Numbered to 10,Soccer
+MMPR-SA,Momentous Material Prime Patch Relics,Sergio Agüero,Manchester City FC,False,False,True,Numbered to 10,Soccer
+STR-AR,Single-Player Triple Relics,Antonio Rüdiger,Chelsea FC,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-DT,Single-Player Triple Relics,Dušan Tadic,AFC Ajax,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-J,Single-Player Triple Relics,Jorginho,Chelsea FC,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-JA,Single-Player Triple Relics,Jordi Alba,FC Barcelona,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-JFO,Single-Player Triple Relics,Juan Foyth,Tottenham Hotspur,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-KA,Single-Player Triple Relics,Kepa Arrizabalaga,Chelsea FC,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-LM,Single-Player Triple Relics,Lionel Messi,FC Barcelona,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-LV,Single-Player Triple Relics,Lucas Vázquez,Real Madrid C.F.,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-MA,Single-Player Triple Relics,Marcos Alonso,Chelsea FC,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-RL,Single-Player Triple Relics,Robert Lewandowski,FC Bayern München,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-SA,Single-Player Triple Relics,Sergio Agüero,Manchester City FC,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-SG,Single-Player Triple Relics,Serge Gnabry,FC Bayern München,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-T,Single-Player Triple Relics,Taison,FC Shakhtar Donetsk,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-TW,Single-Player Triple Relics,Timothy Weah,LOSC Lille,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+STR-VVD,Single-Player Triple Relics,Virgil van Dijk,Liverpool FC,False,False,True,Serial numbered (print run not stated on checklist),Soccer
+TPP-AJK,Triple-Player Primary Pieces Patch Relics,Kepa Arrizabalaga;Marcos Alonso;Jorginho,Chelsea FC;Chelsea FC;Chelsea FC,False,False,True,Numbered to 50,Soccer
+TPP-PSK,Triple-Player Primary Pieces Patch Relics,Carlos Soler;Kang-in Lee;Dani Parejo,Valencia CF;Valencia CF;Valencia CF,False,False,True,Numbered to 50,Soccer
+TPP-TOV,Triple-Player Primary Pieces Patch Relics,André Onana;Dušan Tadic;Donny van de Beek,AFC Ajax;AFC Ajax;AFC Ajax,False,False,True,Numbered to 50,Soccer

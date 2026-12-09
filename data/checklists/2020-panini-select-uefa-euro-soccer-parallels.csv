@@ -1,0 +1,107 @@
+subset,name,print_run,is_autograph,is_relic
+Terrace,Silver,,False,False
+Terrace,Tri-Color,,False,False
+Terrace,Zebra,,False,False
+Terrace,Tiger,,False,False
+Terrace,Blue,225,False,False
+Terrace,Maroon,165,False,False
+Terrace,Orange,125,False,False
+Terrace,Purple,79,False,False
+Terrace,Camo,60,False,False
+Terrace,Tie-Dye,25,False,False
+Terrace,Gold,10,False,False
+Terrace,Green,5,False,False
+Terrace,Black Mosaic,1,False,False
+Mezzanine,Silver,,False,False
+Mezzanine,Tri-Color,,False,False
+Mezzanine,Zebra Die-Cut,,False,False
+Mezzanine,Tiger Die-Cut,,False,False
+Mezzanine,Light Blue Die-Cut,175,False,False
+Mezzanine,Neon Green Die-Cut,149,False,False
+Mezzanine,Pink Die-Cut,99,False,False
+Mezzanine,Red Die-Cut,65,False,False
+Mezzanine,Camo,49,False,False
+Mezzanine,Tie-Dye Die-Cut,25,False,False
+Mezzanine,Gold Die-Cut,10,False,False
+Mezzanine,Green Die-Cut,5,False,False
+Mezzanine,Black Die-Cut,1,False,False
+Field Level,Silver,,False,False
+Field Level,Tri-Color,,False,False
+Field Level,Zebra,,False,False
+Field Level,Tiger,,False,False
+Field Level,White,60,False,False
+Field Level,Copper,49,False,False
+Field Level,Tie-Dye,25,False,False
+Field Level,Camo,25,False,False
+Field Level,Gold,10,False,False
+Field Level,Green,5,False,False
+Field Level,Black,1,False,False
+Base Nameplate Color Variation,Silver,,False,False
+Base Nameplate Color Variation,Tiger,,False,False
+Base Nameplate Color Variation,Tri-Color,,False,False
+Base Nameplate Color Variation,Zebra,,False,False
+Base Nameplate Color Variation,Light Blue,175,False,False
+Base Nameplate Color Variation,Neon Green,149,False,False
+Base Nameplate Color Variation,Pink,99,False,False
+Base Nameplate Color Variation,Red,65,False,False
+Base Nameplate Color Variation,Camo,49,False,False
+Base Nameplate Color Variation,Tie-Dye,25,False,False
+Base Nameplate Color Variation,Gold,10,False,False
+Base Nameplate Color Variation,Green,5,False,False
+Base Nameplate Color Variation,Black,1,False,False
+Access Denied,Silver,25,False,False
+Access Denied,Gold,10,False,False
+Access Denied,Black,1,False,False
+Equalizers,Silver,25,False,False
+Equalizers,Gold,10,False,False
+Equalizers,Black,1,False,False
+Top of the Class,Silver,25,False,False
+Top of the Class,Gold,10,False,False
+Top of the Class,Black,1,False,False
+Unlimited Potential,Silver,25,False,False
+Unlimited Potential,Gold,10,False,False
+Unlimited Potential,Black,1,False,False
+X Factor,Silver,25,False,False
+X Factor,Gold,10,False,False
+X Factor,Black,1,False,False
+Visionary,Black Mosaic,1,False,False
+Historical Significance,Black,1,True,False
+Historical Significance,Copper,,True,False
+Historical Significance,Gold,,True,False
+Historical Significance,Green,15,True,False
+Historical Significance,Purple,,True,False
+Select Signatures,Black,1,True,False
+Select Signatures,Copper,,True,False
+Select Signatures,Gold,,True,False
+Select Signatures,Green,,True,False
+Select Signatures,Purple,,True,False
+Select Stars,Black,1,False,True
+Select Stars,Gold,,False,True
+Select Stars,Red,,False,True
+Select Stars,Tie-Dye,,False,True
+Triumph,Black,1,False,True
+Triumph,Gold,,False,True
+Triumph,Red,,False,True
+Triumph,Tie-Dye,,False,True
+Dual Jerseys,Black,1,False,True
+Dual Jerseys,Gold,,False,True
+Dual Jerseys,Red,,False,True
+Dual Jerseys,Tie-Dye,,False,True
+Patch Autographs,Black,1,True,True
+Patch Autographs,Gold,,True,True
+Patch Autographs,Red,,True,True
+Patch Autographs,Tie-Dye,,True,True
+Past and Present,Black,1,True,False
+Past and Present,Copper,,True,False
+Past and Present,Gold,,True,False
+Past and Present,Green,,True,False
+Past and Present,Purple,,True,False
+Tandems,Black,1,True,False
+Tandems,Copper,,True,False
+Tandems,Gold,,True,False
+Tandems,Green,,True,False
+Tandems,Purple,,True,False
+Mascot,Black Mosaic,1,False,False
+Squads,Black Mosaic,1,False,False
+Team Crests,Black Mosaic,1,False,False
+Trophy / UEFA Euro Logo,Black Mosaic,1,False,False
