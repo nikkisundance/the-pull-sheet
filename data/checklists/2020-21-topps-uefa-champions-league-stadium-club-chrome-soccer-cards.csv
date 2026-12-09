@@ -1,0 +1,207 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+2,Base,Mitchel Bakker,Paris Saint-Germain,True,False,False,,Soccer
+3,Base,Malik Tillman,FC Bayern München,True,False,False,,Soccer
+4,Base,Noa Lang,Club Brugge,True,False,False,,Soccer
+5,Base,Edouard Mendy,Chelsea FC,True,False,False,,Soccer
+6,Base,Timo Werner,Chelsea FC,False,False,False,,Soccer
+7,Base,Jurrien Timber,AFC Ajax,True,False,False,,Soccer
+8,Base,Francisco Trincão,FC Barcelona,True,False,False,,Soccer
+9,Base,Erling Haaland,Borussia Dortmund,False,False,False,,Soccer
+10,Base,Alessandro Del Piero,Juventus,False,False,False,,Soccer
+11,Base,Tino Anjorin,Chelsea FC,True,False,False,,Soccer
+12,Base,Billy Gilmour,Chelsea FC,True,False,False,,Soccer
+13,Base,Radu Drăgușin,Juventus,True,False,False,,Soccer
+14,Base,Dejan Kulusevski,Juventus,False,False,False,,Soccer
+15,Base,Jadon Sancho,Borussia Dortmund,False,False,False,,Soccer
+16,Base,Sergiño Dest,FC Barcelona,False,False,False,,Soccer
+17,Base,Leroy Sané,FC Bayern München,False,False,False,,Soccer
+18,Base,Jan Oblak,Atlético de Madrid,False,False,False,,Soccer
+19,Base,Raheem Sterling,Manchester City FC,False,False,False,,Soccer
+20,Base,Karim Adeyemi,FC Salzburg,True,False,False,,Soccer
+21,Base,Fábio Vieira,FC Porto,True,False,False,,Soccer
+22,Base,Jérémy Doku,Stade Rennais F.C.,True,False,False,,Soccer
+23,Base,Curtis Jones,Liverpool FC,True,False,False,,Soccer
+24,Base,Gianluca Vialli,Juventus,False,False,False,,Soccer
+25,Base,João Félix,Atlético de Madrid,False,False,False,,Soccer
+26,Base,Pedri,FC Barcelona,True,False,False,,Soccer
+27,Base,Neco Williams,Liverpool FC,True,False,False,,Soccer
+28,Base,Mason Mount,Chelsea FC,False,False,False,,Soccer
+29,Base,Amadou Haidara,RB Leipzig,True,False,False,,Soccer
+30,Base,Sadio Mané,Liverpool FC,False,False,False,,Soccer
+31,Base,Duje Ćaleta-Car,Olympique de Marseille,True,False,False,,Soccer
+32,Base,Phil Foden,Manchester City FC,False,False,False,,Soccer
+33,Base,Ryan Gravenberch,AFC Ajax,True,False,False,,Soccer
+34,Base,Konrad de la Fuente,FC Barcelona,True,False,False,,Soccer
+35,Base,Eduardo Camavinga,Stade Rennais F.C.,True,False,False,,Soccer
+36,Base,Charles De Ketelaere,Club Brugge,True,False,False,,Soccer
+37,Base,Reinier Jesus,Borussia Dortmund,True,False,False,,Soccer
+38,Base,Anthony Martial,Manchester United,False,False,False,,Soccer
+39,Base,Romelu Lukaku,FC Internazionale Milano,False,False,False,,Soccer
+40,Base,Rhys Williams,Liverpool FC,True,False,False,,Soccer
+41,Base,Jamal Musiala,FC Bayern München,True,False,False,,Soccer
+42,Base,Robin Gosens,Atalanta B.C.,False,False,False,,Soccer
+43,Base,Lassina Traoré,AFC Ajax,True,False,False,,Soccer
+44,Base,Giovanni Reyna,Borussia Dortmund,False,False,False,,Soccer
+45,Base,Marcus Thuram,VfL Borussia Mönchengladbach,False,False,False,,Soccer
+46,Base,Kai Havertz,Chelsea FC,False,False,False,,Soccer
+47,Base,Júlio César,FC Internazionale Milano,False,False,False,,Soccer
+48,Base,Noah Okafor,FC Salzburg,True,False,False,,Soccer
+49,Base,Antony,AFC Ajax,True,False,False,,Soccer
+50,Base,Christian Pulisic,Chelsea FC,False,False,False,,Soccer
+51,Base,Dayot Upamecano,RB Leipzig,False,False,False,,Soccer
+52,Base,Eric García,Manchester City FC,True,False,False,,Soccer
+53,Base,Jules Koundé,Sevilla FC,False,False,False,,Soccer
+54,Base,Jude Bellingham,Borussia Dortmund,True,False,False,,Soccer
+55,Base,Dodô,FC Shakhtar Donetsk,True,False,False,,Soccer
+56,Base,Marley Aké,Juventus,True,False,False,,Soccer
+57,Base,Youssoufa Moukoko,Borussia Dortmund,True,False,False,,Soccer
+58,Base,Ibrahima Konaté,RB Leipzig,True,False,False,,Soccer
+59,Base,Brandon Williams,Manchester United,True,False,False,,Soccer
+60,Base,Alassane Plea,VfL Borussia Mönchengladbach,False,False,False,,Soccer
+61,Base,Michaël Cuisance,Olympique de Marseille,True,False,False,,Soccer
+62,Base,Lucas Perrin,Olympique de Marseille,True,False,False,,Soccer
+63,Base,Xavi Simons,Paris Saint-Germain,True,False,False,,Soccer
+64,Base,Romário Baró,FC Porto,True,False,False,,Soccer
+65,Base,Christopher Nkunku,RB Leipzig,False,False,False,,Soccer
+66,Base,İlkay Gündoğan,Manchester City FC,False,False,False,,Soccer
+67,Base,Weston McKennie,Juventus,False,False,False,,Soccer
+68,Base,Robert Lewandowski,FC Bayern München,False,False,False,,Soccer
+69,Base,Ciro Immobile,SS Lazio,False,False,False,,Soccer
+70,Base,Amad Diallo,Manchester United,True,False,False,,Soccer
+71,Base,João Cancelo,Manchester City FC,False,False,False,,Soccer
+72,Base,Diogo Jota,Liverpool FC,False,False,False,,Soccer
+73,Base,Rodrygo,Real Madrid C.F.,False,False,False,,Soccer
+74,Base,Brandon Soppy,Stade Rennais F.C.,True,False,False,,Soccer
+75,Base,Kylian Mbappé,Paris Saint-Germain,False,False,False,,Soccer
+76,Base,Vinícius Júnior,Real Madrid C.F.,False,False,False,,Soccer
+77,Base,Dominik Szoboszlai,RB Leipzig,False,False,False,,Soccer
+78,Base,Malang Sarr,FC Porto,True,False,False,,Soccer
+79,Base,Luka Modrić,Real Madrid C.F.,False,False,False,,Soccer
+80,Base,Bruno Fernandes,Manchester United,False,False,False,,Soccer
+81,Base,Ferran Torres,Manchester City FC,False,False,False,,Soccer
+82,Base,Luis Alberto,SS Lazio,False,False,False,,Soccer
+83,Base,Ansu Fati,FC Barcelona,False,False,False,,Soccer
+84,Base,Andreas Pereira,SS Lazio,False,False,False,,Soccer
+85,Base,Sergio Arribas,Real Madrid C.F.,True,False,False,,Soccer
+86,Base,Marcus Rashford,Manchester United,False,False,False,,Soccer
+87,Base,Federico Valverde,Real Madrid C.F.,False,False,False,,Soccer
+88,Base,Thiago Alcântara,Liverpool FC,False,False,False,,Soccer
+89,Base,Neymar Jr,Paris Saint-Germain,False,False,False,,Soccer
+90,Base,Tyler Adams,RB Leipzig,False,False,False,,Soccer
+91,Base,Colin Dagba,Paris Saint-Germain,True,False,False,,Soccer
+92,Base,Ivan Rakitić,Sevilla FC,False,False,False,,Soccer
+93,Base,Achraf Hakimi,FC Internazionale Milano,False,False,False,,Soccer
+94,Base,Simon Mignolet,Club Brugge,False,False,False,,Soccer
+95,Base,Hee-chan Hwang,RB Leipzig,False,False,False,,Soccer
+96,Base,Wesley Sneijder,FC Internazionale Milano,False,False,False,,Soccer
+97,Base,Alphonso Davies,FC Bayern München,False,False,False,,Soccer
+98,Base,Kevin De Bruyne,Manchester City FC,False,False,False,,Soccer
+99,Base,Kenneth Taylor,AFC Ajax,True,False,False,,Soccer
+100,Base,Cristiano Ronaldo,Juventus,False,False,False,,Soccer
+23,Base Rookie Image Variations,Curtis Jones,Liverpool FC,True,False,False,,Soccer
+33,Base Rookie Image Variations,Ryan Gravenberch,AFC Ajax,True,False,False,,Soccer
+35,Base Rookie Image Variations,Eduardo Camavinga,Stade Rennais F.C.,True,False,False,,Soccer
+41,Base Rookie Image Variations,Jamal Musiala,FC Bayern München,True,False,False,,Soccer
+54,Base Rookie Image Variations,Jude Bellingham,Borussia Dortmund,True,False,False,,Soccer
+CHH-AD,Cup Holder's Honour,Dušan Tadić,AFC Ajax,False,False,False,,Soccer
+CHH-ADN,Cup Holder's Honour,David Neres,AFC Ajax,False,False,False,,Soccer
+CHH-BA,Cup Holder's Honour,Antoine Griezmann,FC Barcelona,False,False,False,,Soccer
+CHH-BAF,Cup Holder's Honour,Ansu Fati,FC Barcelona,False,False,False,,Soccer
+CHH-BL,Cup Holder's Honour,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+CHH-BMA,Cup Holder's Honour,Alphonso Davies,FC Bayern München,False,False,False,,Soccer
+CHH-BMM,Cup Holder's Honour,Manuel Neuer,FC Bayern München,False,False,False,,Soccer
+CHH-BMR,Cup Holder's Honour,Robert Lewandowski,FC Bayern München,False,False,False,,Soccer
+CHH-LM,Cup Holder's Honour,Mohamed Salah,Liverpool FC,False,False,False,,Soccer
+CHH-LR,Cup Holder's Honour,Roberto Firmino,Liverpool FC,False,False,False,,Soccer
+CHH-LV,Cup Holder's Honour,Virgil van Dijk,Liverpool FC,False,False,False,,Soccer
+CHH-RK,Cup Holder's Honour,Karim Benzema,Real Madrid C.F.,False,False,False,,Soccer
+CHH-RL,Cup Holder's Honour,Luka Modrić,Real Madrid C.F.,False,False,False,,Soccer
+CHH-RS,Cup Holder's Honour,Sergio Ramos,Real Madrid C.F.,False,False,False,,Soccer
+CHH-RT,Cup Holder's Honour,Toni Kroos,Real Madrid C.F.,False,False,False,,Soccer
+GG-AD,Glimpses of Gold,Amad Diallo,Manchester United,True,False,False,,Soccer
+GG-CD,Glimpses of Gold,Charles De Ketelaere,Club Brugge,True,False,False,,Soccer
+GG-CJ,Glimpses of Gold,Curtis Jones,Liverpool FC,True,False,False,,Soccer
+GG-EC,Glimpses of Gold,Eduardo Camavinga,Stade Rennais F.C.,True,False,False,,Soccer
+GG-JB,Glimpses of Gold,Jude Bellingham,Borussia Dortmund,True,False,False,,Soccer
+GG-JD,Glimpses of Gold,Jérémy Doku,Stade Rennais F.C.,True,False,False,,Soccer
+GG-JM,Glimpses of Gold,Jamal Musiala,FC Bayern München,True,False,False,,Soccer
+GG-KD,Glimpses of Gold,Konrad de la Fuente,FC Barcelona,True,False,False,,Soccer
+GG-NO,Glimpses of Gold,Noah Okafor,FC Salzburg,True,False,False,,Soccer
+GG-P,Glimpses of Gold,Pedri,FC Barcelona,True,False,False,,Soccer
+GG-RD,Glimpses of Gold,Radu Drăgușin,Juventus,True,False,False,,Soccer
+GG-RG,Glimpses of Gold,Ryan Gravenberch,AFC Ajax,True,False,False,,Soccer
+GG-RJ,Glimpses of Gold,Reinier Jesus,Borussia Dortmund,True,False,False,,Soccer
+GG-TA,Glimpses of Gold,Tino Anjorin,Chelsea FC,True,False,False,,Soccer
+GG-YM,Glimpses of Gold,Youssoufa Moukoko,Borussia Dortmund,True,False,False,,Soccer
+CC-CR,Championship Contributions,Cristiano Ronaldo,Juventus,False,False,False,,Soccer
+CC-DJ,Championship Contributions,Diogo Jota,Liverpool FC,False,False,False,,Soccer
+CC-DT,Championship Contributions,Dušan Tadić,AFC Ajax,False,False,False,,Soccer
+CC-EH,Championship Contributions,Erling Haaland,Borussia Dortmund,False,False,False,,Soccer
+CC-JF,Championship Contributions,João Félix,Atlético de Madrid,False,False,False,,Soccer
+CC-KB,Championship Contributions,Karim Benzema,Real Madrid C.F.,False,False,False,,Soccer
+CC-KD,Championship Contributions,Kevin de Bruyne,Manchester City FC,False,False,False,,Soccer
+CC-LM,Championship Contributions,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+CC-MR,Championship Contributions,Marcus Rashford,Manchester United,False,False,False,,Soccer
+CC-N,Championship Contributions,Neymar Jr,Paris Saint-Germain,False,False,False,,Soccer
+CC-R,Championship Contributions,Rodrygo,Real Madrid C.F.,False,False,False,,Soccer
+CC-RL,Championship Contributions,Romelu Lukaku,FC Internazionale Milano,False,False,False,,Soccer
+CC-RLW,Championship Contributions,Robert Lewandowski,FC Bayern München,False,False,False,,Soccer
+CC-SG,Championship Contributions,Serge Gnabry,FC Bayern München,False,False,False,,Soccer
+CC-TW,Championship Contributions,Timo Werner,Chelsea FC,False,False,False,,Soccer
+CA-AD,Chrome Autographs,Alphonso Davies,FC Bayern München,False,True,False,,Soccer
+CA-AF,Chrome Autographs,Ansu Fati,FC Barcelona,False,True,False,,Soccer
+CA-AH,Chrome Autographs,Amadou Haidara,RB Leipzig,True,True,False,,Soccer
+CA-AP,Chrome Autographs,Andreas Pereira,SS Lazio,False,True,False,,Soccer
+CA-AR,Chrome Autographs,Antonio Rüdiger,Chelsea FC,False,True,False,,Soccer
+CA-BG,Chrome Autographs,Billy Gilmour,Chelsea FC,True,True,False,,Soccer
+CA-BW,Chrome Autographs,Brandon Williams,Manchester United,True,True,False,,Soccer
+CA-CN,Chrome Autographs,Christopher Nkunku,RB Leipzig,False,True,False,,Soccer
+CA-E,Chrome Autographs,Evanilson,FC Porto,True,True,False,,Soccer
+CA-FT,Chrome Autographs,Ferran Torres,Manchester City FC,False,True,False,,Soccer
+CA-GR,Chrome Autographs,Giovanni Reyna,Borussia Dortmund,False,True,False,,Soccer
+CA-JBL,Chrome Autographs,Jude Bellingham,Borussia Dortmund,True,True,False,,Soccer
+CA-KA,Chrome Autographs,Karim Adeyemi,FC Salzburg,True,True,False,,Soccer
+CA-KAZ,Chrome Autographs,Kepa Arrizabalaga,Chelsea FC,False,True,False,,Soccer
+CA-KH,Chrome Autographs,Kai Havertz,Chelsea FC,False,True,False,,Soccer
+CA-KT,Chrome Autographs,Kenneth Taylor,AFC Ajax,True,True,False,,Soccer
+CA-LK,Chrome Autographs,Lukas Klostermann,RB Leipzig,False,True,False,,Soccer
+CA-LL,Chrome Autographs,Lucas Leiva,SS Lazio,False,True,False,,Soccer
+CA-LP,Chrome Autographs,Lucas Perrin,Olympique de Marseille,True,True,False,,Soccer
+CA-LT,Chrome Autographs,Lassina Traoré,AFC Ajax,True,True,False,,Soccer
+CA-MA,Chrome Autographs,Marley Aké,Juventus,True,True,False,,Soccer
+CA-MF,Chrome Autographs,Matheus Fernandes,FC Barcelona,True,True,False,,Soccer
+CA-MT,Chrome Autographs,Malik Tillman,FC Bayern München,True,True,False,,Soccer
+CA-MV,Chrome Autographs,Marco Verratti,Paris Saint-Germain,False,True,False,,Soccer
+CA-NL,Chrome Autographs,Noa Lang,Club Brugge,True,True,False,,Soccer
+CA-NU,Chrome Autographs,Naci Ünüvar,AFC Ajax,False,True,False,,Soccer
+CA-P,Chrome Autographs,Pedri,FC Barcelona,True,True,False,,Soccer
+CA-SG,Chrome Autographs,Serge Gnabry,FC Bayern München,False,True,False,,Soccer
+CA-SM,Chrome Autographs,Simon Mignolet,Club Brugge,False,True,False,,Soccer
+CA-TA,Chrome Autographs,Tino Anjorin,Chelsea FC,True,True,False,,Soccer
+CA-TAL,Chrome Autographs,Thiago Alcântara,Liverpool FC,False,True,False,,Soccer
+CA-TK,Chrome Autographs,Thilo Kehrer,Paris Saint-Germain,False,True,False,,Soccer
+CA-TW,Chrome Autographs,Timo Werner,Chelsea FC,False,True,False,,Soccer
+41,Base Rookie Image Variation Autographs,Jude Bellingham,Borussia Dortmund,True,True,False,,Soccer
+55,Base Rookie Image Variation Autographs,Eduardo Camavinga,Stade Rennais F.C.,True,True,False,,Soccer
+81,Base Rookie Image Variation Autographs,Ryan Gravenberch,AFC Ajax,True,True,False,,Soccer
+CC-DJ,Championship Contributions Autographs,Diogo Jota,Liverpool FC,False,True,False,,Soccer
+CC-JF,Championship Contributions Autographs,João Félix,Atlético de Madrid,False,True,False,,Soccer
+CC-LM,Championship Contributions Autographs,Lionel Messi,FC Barcelona,False,True,False,,Soccer
+CC-N,Championship Contributions Autographs,Neymar Jr,Paris Saint-Germain,False,True,False,,Soccer
+CC-R,Championship Contributions Autographs,Rodrygo,Real Madrid C.F.,False,True,False,,Soccer
+CC-RLW,Championship Contributions Autographs,Robert Lewandowski,FC Bayern München,False,True,False,,Soccer
+CC-SG,Championship Contributions Autographs,Serge Gnabry,FC Bayern München,False,True,False,,Soccer
+CC-TW,Championship Contributions Autographs,Timo Werner,Chelsea FC,False,True,False,,Soccer
+CHH-ADN,Cup Holder's Honour Autographs,David Neres,AFC Ajax,False,True,False,,Soccer
+CHH-BAF,Cup Holder's Honour Autographs,Ansu Fati,FC Barcelona,False,True,False,,Soccer
+CHH-BL,Cup Holder's Honour Autographs,Lionel Messi,FC Barcelona,False,True,False,,Soccer
+CHH-BMA,Cup Holder's Honour Autographs,Alphonso Davies,FC Bayern München,False,True,False,,Soccer
+CHH-BMR,Cup Holder's Honour Autographs,Robert Lewandowski,FC Bayern München,False,True,False,,Soccer
+CHH-LR,Cup Holder's Honour Autographs,Roberto Firmino,Liverpool FC,False,True,False,,Soccer
+CHH-RL,Cup Holder's Honour Autographs,Luka Modrić,Real Madrid C.F.,False,True,False,,Soccer
+GG-EC,Glimpses of Gold Autographs,Eduardo Camavinga,Stade Rennais F.C.,True,True,False,,Soccer
+GG-JB,Glimpses of Gold Autographs,Jude Bellingham,Borussia Dortmund,True,True,False,,Soccer
+GG-P,Glimpses of Gold Autographs,Pedri,FC Barcelona,True,True,False,,Soccer
+GG-RG,Glimpses of Gold Autographs,Ryan Gravenberch,AFC Ajax,True,True,False,,Soccer
+GG-TA,Glimpses of Gold Autographs,Tino Anjorin,Chelsea FC,True,True,False,,Soccer

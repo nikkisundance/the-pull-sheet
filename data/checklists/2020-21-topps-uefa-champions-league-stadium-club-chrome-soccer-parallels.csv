@@ -1,0 +1,40 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Refractor,,False,False
+Base,Orange/Yellow Electric Wave,,False,False
+Base,Aqua,199,False,False
+Base,Aqua/Green Electric,150,False,False
+Base,Green,99,False,False
+Base,Green/Yellow Electric,75,False,False
+Base,Gold,50,False,False
+Base,Orange,25,False,False
+Base,Orange/Blue Electric,10,False,False
+Base,Red,5,False,False
+Base,Red/Orange Electric,4,False,False
+Base,SuperFractor,1,False,False
+Base Rookie Image Variations,Gold,50,False,False
+Base Rookie Image Variations,Red,10,False,False
+Base Rookie Image Variations,Black,5,False,False
+Base Rookie Image Variations,SuperFractor,1,False,False
+Cup Holder's Honour,Gold,50,False,False
+Cup Holder's Honour,Red,10,False,False
+Cup Holder's Honour,Black,5,False,False
+Cup Holder's Honour,SuperFractor,1,False,False
+Glimpses of Gold,Gold,50,False,False
+Glimpses of Gold,Red,10,False,False
+Glimpses of Gold,Black,5,False,False
+Glimpses of Gold,SuperFractor,1,False,False
+Championship Contributions,Gold,50,False,False
+Championship Contributions,Red,10,False,False
+Championship Contributions,Black,5,False,False
+Championship Contributions,SuperFractor,1,False,False
+Chrome Autographs,Neon Green,99,True,False
+Chrome Autographs,Blue Wave,75,True,False
+Chrome Autographs,Gold,50,True,False
+Chrome Autographs,Orange Prism,25,True,False
+Chrome Autographs,Black,10,True,False
+Chrome Autographs,Red Wave,5,True,False
+Chrome Autographs,SuperFractor,1,True,False
+Base Rookie Image Variation Autographs,SuperFractor,1,True,False
+Championship Contributions Autographs,SuperFractor,1,True,False
+Cup Holder's Honour Autographs,SuperFractor,1,True,False
+Glimpses of Gold Autographs,SuperFractor,1,True,False

@@ -1,0 +1,61 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Refractor,,False,False
+Base,Speckle,,False,False
+Base,Pink X-Fractor,,False,False
+Base,Yellow Mini-Diamond,299,False,False
+Base,Purple,250,False,False
+Base,Purple Mini-Diamond,250,False,False
+Base,Purple Carbon Fiber,,False,False
+Base,Aqua,199,False,False
+Base,Aqua Wave,199,False,False
+Base,Pink,175,False,False
+Base,Pink Mini-Diamond,175,False,False
+Base,Blue,150,False,False
+Base,Aqua Bubbles,,False,False
+Base,Blue Bubbles,,False,False
+Base,Neon Green,99,False,False
+Base,Neon Green Bubbles,,False,False
+Base,Blue Wave,75,False,False
+Base,Gold Bubbles,,False,False
+Base,Gold,50,False,False
+Base,Orange,25,False,False
+Base,Orange Bubbles,,False,False
+Base,Red Carbon Fiber,,False,False
+Base,Red,10,False,False
+Base,Red Wave,5,False,False
+Base,SuperFractor,1,False,False
+Base Image Variations,SuperFractor,1,False,False
+Future Stars,Aqua,199,False,False
+Future Stars,Gold,50,False,False
+Future Stars,Gold Bubbles,,False,False
+Future Stars,Orange,25,False,False
+Future Stars,Orange Bubbles,,False,False
+Future Stars,Red,10,False,False
+Future Stars,SuperFractor,1,False,False
+Golazo,Aqua,199,False,False
+Golazo,Gold,50,False,False
+Golazo,Gold Bubbles,,False,False
+Golazo,Orange,25,False,False
+Golazo,Orange Bubbles,,False,False
+Golazo,Red,10,False,False
+Golazo,SuperFractor,1,False,False
+Joga Bonito,Aqua,199,False,False
+Joga Bonito,Gold,50,False,False
+Joga Bonito,Gold Bubbles,,False,False
+Joga Bonito,Orange,25,False,False
+Joga Bonito,Orange Bubbles,,False,False
+Joga Bonito,Red,10,False,False
+Joga Bonito,SuperFractor,1,False,False
+Chrome Autographs,Blue,150,True,False
+Chrome Autographs,Neon Green,99,True,False
+Chrome Autographs,Blue Wave,75,True,False
+Chrome Autographs,Gold,50,True,False
+Chrome Autographs,Gold Bubbles,,True,False
+Chrome Autographs,Orange,25,True,False
+Chrome Autographs,Orange Bubbles,,True,False
+Chrome Autographs,Red,10,True,False
+Chrome Autographs,Red Wave,5,True,False
+Chrome Autographs,SuperFractor,1,True,False
+Future Stars Autographs,SuperFractor,1,True,False
+Golazo Autographs,SuperFractor,1,True,False
+Joga Bonito Autographs,SuperFractor,1,True,False

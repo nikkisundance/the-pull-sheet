@@ -1,0 +1,44 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Refractor,,False,False
+Base,Aqua Prism,,False,False
+Base,Purple,299,False,False
+Base,Atomic,250,False,False
+Base,Aqua,199,False,False
+Base,Speckle,150,False,False
+Base,Green,99,False,False
+Base,Green Mojo,99,False,False
+Base,Blue,75,False,False
+Base,Blue Shimmer,75,False,False
+Base,Gold,50,False,False
+Base,Gold Atomic,50,False,False
+Base,Orange,25,False,False
+Base,Black,15,False,False
+Base,Red,10,False,False
+Base,Red Wave,5,False,False
+Base,SuperFractor,1,False,False
+Base Rookie Image Variations,Gold,50,False,False
+Base Rookie Image Variations,Orange,25,False,False
+Base Rookie Image Variations,Red,10,False,False
+Base Rookie Image Variations,SuperFractor,1,False,False
+U23 Stars,Gold,50,False,False
+U23 Stars,Orange,25,False,False
+U23 Stars,Red,10,False,False
+U23 Stars,SuperFractor,1,False,False
+Ageless Alchemy,Gold,50,False,False
+Ageless Alchemy,Orange,25,False,False
+Ageless Alchemy,Red,10,False,False
+Ageless Alchemy,SuperFractor,1,False,False
+Wizards of the Pitch,Gold,50,False,False
+Wizards of the Pitch,Orange,25,False,False
+Wizards of the Pitch,Red,10,False,False
+Wizards of the Pitch,SuperFractor,1,False,False
+Chrome Autographs,Speckle,150,True,False
+Chrome Autographs,Mojo,99,True,False
+Chrome Autographs,Blue,75,True,False
+Chrome Autographs,Gold,50,True,False
+Chrome Autographs,Orange,25,True,False
+Chrome Autographs,Red,10,True,False
+Chrome Autographs,SuperFractor,1,True,False
+Ageless Alchemy Autographs,SuperFractor,1,True,False
+U23 Stars Autographs,SuperFractor,1,True,False
+Wizards of the Pitch Autographs,SuperFractor,1,True,False
