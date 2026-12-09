@@ -1,0 +1,148 @@
+subset,name,print_run,is_autograph,is_relic
+Atomic Material Relics,Blue Finite,1,False,True
+Atomic Material Relics,Green,,False,True
+Atomic Material Relics,Orange,,False,True
+Atomic Material Relics,Purple,,False,True
+Atomic Material Relics,Red,,False,True
+Atomic Material Relics,Red Flood,44,False,True
+Atomic Material Relics,Red Pulsar,8,False,True
+Atomic Material Relics,Yellow,,False,True
+Aurora Autographs,Blue Finite,1,True,False
+Aurora Autographs,Green,,True,False
+Aurora Autographs,Orange,,True,False
+Aurora Autographs,Purple,,True,False
+Aurora Autographs,Red,,True,False
+Aurora Autographs,Red Flood,,True,False
+Aurora Autographs,Red Pulsar,,True,False
+Aurora Autographs,Yellow,,True,False
+Base,Blue,30,False,False
+Base,Blue Finite,1,False,False
+Base,Contra,9,False,False
+Base,Green,25,False,False
+Base,Orange,50,False,False
+Base,Purple,75,False,False
+Base,Red,5,False,False
+Base,Red Flood,28,False,False
+Base,Red Pulsar,28,False,False
+Base,White Pulsar,11,False,False
+Base,Yellow,10,False,False
+Cutting Edge Relics,Blue Finite,1,False,True
+Cutting Edge Relics,Green,,False,True
+Cutting Edge Relics,Orange,,False,True
+Cutting Edge Relics,Purple,,False,True
+Cutting Edge Relics,Red,,False,True
+Cutting Edge Relics,Red Flood,,False,True
+Cutting Edge Relics,Red Pulsar,,False,True
+Cutting Edge Relics,Yellow,,False,True
+Dual Jersey Ink,Blue Finite,1,True,True
+Dual Jersey Ink,Green,,True,True
+Dual Jersey Ink,Orange,,True,True
+Dual Jersey Ink,Purple,,True,True
+Dual Jersey Ink,Red,,True,True
+Dual Jersey Ink,Red Flood,,True,True
+Dual Jersey Ink,Red Pulsar,8,True,True
+Dual Jersey Ink,Yellow,,True,True
+Eruption Relics,Blue Finite,1,False,True
+Eruption Relics,Green,,False,True
+Eruption Relics,Orange,,False,True
+Eruption Relics,Purple,,False,True
+Eruption Relics,Red,,False,True
+Eruption Relics,Red Flood,44,False,True
+Eruption Relics,Red Pulsar,,False,True
+Eruption Relics,Yellow,,False,True
+Galaxy Gear Relics,Blue Finite,1,False,True
+Galaxy Gear Relics,Green,,False,True
+Galaxy Gear Relics,Orange,,False,True
+Galaxy Gear Relics,Purple,,False,True
+Galaxy Gear Relics,Red,,False,True
+Galaxy Gear Relics,Red Flood,44,False,True
+Galaxy Gear Relics,Red Pulsar,,False,True
+Galaxy Gear Relics,Yellow,,False,True
+Jersey Autographs,Blue Finite,1,True,True
+Jersey Autographs,Green,,True,True
+Jersey Autographs,Orange,,True,True
+Jersey Autographs,Purple,,True,True
+Jersey Autographs,Red,,True,True
+Jersey Autographs,Red Flood,,True,True
+Jersey Autographs,Red Pulsar,,True,True
+Jersey Autographs,Yellow,,True,True
+Lightning Strike Autographs,Blue Finite,1,True,False
+Lightning Strike Autographs,Green,,True,False
+Lightning Strike Autographs,Orange,,True,False
+Lightning Strike Autographs,Purple,,True,False
+Lightning Strike Autographs,Red,,True,False
+Lightning Strike Autographs,Red Flood,,True,False
+Lightning Strike Autographs,Red Pulsar,,True,False
+Lightning Strike Autographs,Yellow,,True,False
+Matrix Material Autographs,Blue Finite,1,True,True
+Matrix Material Autographs,Green,,True,True
+Matrix Material Autographs,Orange,,True,True
+Matrix Material Autographs,Purple,,True,True
+Matrix Material Autographs,Red,,True,True
+Matrix Material Autographs,Red Flood,,True,True
+Matrix Material Autographs,Red Pulsar,8,True,True
+Matrix Material Autographs,Yellow,,True,True
+Mosaic Material Relics,Blue Finite,1,False,True
+Mosaic Material Relics,Green,,False,True
+Mosaic Material Relics,Orange,,False,True
+Mosaic Material Relics,Purple,,False,True
+Mosaic Material Relics,Red,,False,True
+Mosaic Material Relics,Red Flood,,False,True
+Mosaic Material Relics,Red Pulsar,,False,True
+Mosaic Material Relics,Yellow,,False,True
+Obsidian Autographs,Blue Finite,1,True,False
+Obsidian Autographs,Green,,True,False
+Obsidian Autographs,Orange,,True,False
+Obsidian Autographs,Purple,,True,False
+Obsidian Autographs,Red,,True,False
+Obsidian Autographs,Red Flood,,True,False
+Obsidian Autographs,Red Pulsar,,True,False
+Obsidian Autographs,Yellow,,True,False
+Pitch Black,Blue Finite,1,False,False
+Pitch Black,Contra,9,False,False
+Pitch Black,Green,20,False,False
+Pitch Black,Orange,30,False,False
+Pitch Black,Purple,60,False,False
+Pitch Black,Red,5,False,False
+Pitch Black,Red Flood,28,False,False
+Pitch Black,Red Pulsar,28,False,False
+Pitch Black,White Pulsar,11,False,False
+Pitch Black,Yellow,10,False,False
+Supernova,Blue Finite,1,False,False
+Supernova,Contra,9,False,False
+Supernova,Green,20,False,False
+Supernova,Orange,30,False,False
+Supernova,Purple,60,False,False
+Supernova,Red,5,False,False
+Supernova,Red Flood,28,False,False
+Supernova,Red Pulsar,28,False,False
+Supernova,White Pulsar,11,False,False
+Supernova,Yellow,10,False,False
+Tunnel Vision,Blue Finite,1,False,False
+Tunnel Vision,Contra,9,False,False
+Tunnel Vision,Green,20,False,False
+Tunnel Vision,Orange,30,False,False
+Tunnel Vision,Purple,60,False,False
+Tunnel Vision,Red,5,False,False
+Tunnel Vision,Red Flood,28,False,False
+Tunnel Vision,Red Pulsar,28,False,False
+Tunnel Vision,White Pulsar,11,False,False
+Tunnel Vision,Yellow,10,False,False
+Vitreous,Blue Finite,1,False,False
+Vitreous,Contra,9,False,False
+Vitreous,Green,20,False,False
+Vitreous,Orange,30,False,False
+Vitreous,Purple,60,False,False
+Vitreous,Red,5,False,False
+Vitreous,Red Flood,28,False,False
+Vitreous,Red Pulsar,28,False,False
+Vitreous,White Pulsar,11,False,False
+Vitreous,Yellow,10,False,False
+Volcanic Material Signatures,Blue Finite,1,True,True
+Volcanic Material Signatures,Green,,True,True
+Volcanic Material Signatures,Orange,,True,True
+Volcanic Material Signatures,Purple,,True,True
+Volcanic Material Signatures,Red,,True,True
+Volcanic Material Signatures,Red Flood,,True,True
+Volcanic Material Signatures,Red Pulsar,,True,True
+Volcanic Material Signatures,Yellow,,True,True

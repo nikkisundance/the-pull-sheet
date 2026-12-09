@@ -1,0 +1,45 @@
+2020-21 Panini Obsidian Soccer (release date: April 16, 2021) is Panini's black Optichrome-stock
+flagship, mixing current club/national-team stars with retired legends (Pele, Maradona, Beckenbauer,
+Zico, Figo, and others) across a heavily serial-numbered, hit-driven checklist. 19 subsets, 582
+cards total: Base (100), Black Colorblast (10), Pitch Black (30), Supernova (10), Tunnel Vision
+(20), Vitreous (30), Atomic Material Relics (30), Cutting Edge Relics (30), Eruption Relics (40),
+Galaxy Gear Relics (30), Mosaic Material Relics (30), Aurora Autographs (30), Jersey Autographs
+(32), Dual Jersey Ink (17), Lightning Strike Autographs (39), Matrix Material Autographs (37),
+Obsidian Autographs (29), Private Signings (1), and Volcanic Material Signatures (37).
+
+DATA SOURCE: the official Panini/CardboardConnection checklist spreadsheet, which (unlike most
+other products in this collection) gives an exact per-card serial number in its own Seq. column for
+every single card, cross-checked against CardboardConnection's own written checklist page; every
+subset's card count matched exactly between the two sources.
+
+SERIAL NUMBERS: this is an unusually heavily-numbered product - even the "unparalleled" base-tier
+printing of every subset carries its own stated print run (e.g. the Base set itself is numbered to
+195, not just its colored parallels; Pitch Black/Supernova/Tunnel Vision/Vitreous are numbered to 99
+each). Those per-card numbers are recorded directly as a "Numbered to N" note on each card rather
+than as a generic parallels.csv entry, since they describe the specific card itself rather than an
+optional parallel version of it. Only Black Colorblast and Private Signings (Lionel Messi's lone
+card) carry no stated print run anywhere in the source material, so they ship with no note.
+
+ELECTRIC ETCH PARALLELS: every subset additionally carries a ladder of named "Electric Etch" color
+parallels (Purple, Orange, Blue/Blue Finite, Green, Yellow, Red, Red Flood, Red Pulsar, Contra, White
+Pulsar depending on the subset). For Base and the four main inserts (Pitch Black, Supernova, Tunnel
+Vision, Vitreous), each color's print run is constant and is recorded directly in parallels.csv.
+For every autograph/relic "hit" subset, CardboardConnection's own text flags most of these colors as
+"or less" (i.e. the real print run varies card-to-card depending on how many were actually produced
+for that specific player) - confirmed directly in the source spreadsheet, where the same color tier
+shows different Seq values from card to card within one subset. Per house convention, those ambiguous
+colors ship with a blank print_run in parallels.csv rather than a guessed or averaged number; only
+Blue Finite (always a true 1-of-1 across every subject) and, for a few subsets, Red Pulsar (also
+frequently a true 1/1) carry a constant number in parallels.csv.
+
+JERSEY/MATERIAL/SIGNATURE NAMING: Jersey Autographs, Dual Jersey Ink, Matrix Material Autographs,
+and Volcanic Material Signatures are each modeled as both an autograph AND a relic, since
+CardboardConnection's own text explicitly describes all four as adding "a relic piece alongside the
+autograph." Atomic Material, Cutting Edge, Eruption, Galaxy Gear, and Mosaic Material Relics are
+relic-only (no autograph). Lightning Strike, Aurora, and Obsidian Autographs, along with Private
+Signings, are signature-only with no accompanying relic.
+
+WHITE PULSAR: CardboardConnection also documents a separate "White Pulsar" Electric Etch parallel
+(numbered to 11) sold directly through Panini's redemption-point storefront for Base and the four
+main inserts only; it's included in parallels.csv for those five subsets exactly as it is in the
+official spreadsheet.

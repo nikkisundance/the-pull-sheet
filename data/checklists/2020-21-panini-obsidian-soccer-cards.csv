@@ -1,0 +1,583 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Atomic Material Relics,Mats Hummels,Borussia Dortmund,False,False,True,Numbered to 149,Soccer
+2,Atomic Material Relics,Arturo Vidal,FC Internazionale Milano,False,False,True,Numbered to 149,Soccer
+3,Atomic Material Relics,Blaise Matuidi,Paris Saint-Germain,False,False,True,Numbered to 40,Soccer
+4,Atomic Material Relics,Andrea Pirlo,Juventus,False,False,True,Numbered to 149,Soccer
+5,Atomic Material Relics,David Luiz,SL Benfica,False,False,True,Numbered to 149,Soccer
+6,Atomic Material Relics,Joao Moutinho,FC Porto,False,False,True,Numbered to 149,Soccer
+7,Atomic Material Relics,Mesut Ozil,FC Schalke 04,False,False,True,Numbered to 40,Soccer
+8,Atomic Material Relics,Grzegorz Krychowiak,Paris Saint-Germain,False,False,True,Numbered to 149,Soccer
+9,Atomic Material Relics,Petr Cech,Czech Republic,False,False,True,Numbered to 40,Soccer
+10,Atomic Material Relics,Asmir Begovic,Chelsea FC,False,False,True,Numbered to 149,Soccer
+11,Atomic Material Relics,Memphis Depay,Manchester United,False,False,True,Numbered to 149,Soccer
+12,Atomic Material Relics,Olivier Giroud,Chelsea FC,False,False,True,Numbered to 149,Soccer
+13,Atomic Material Relics,Philipp Lahm,FC Bayern Munich,False,False,True,Numbered to 40,Soccer
+14,Atomic Material Relics,Santi Cazorla,Spain,False,False,True,Numbered to 40,Soccer
+15,Atomic Material Relics,Joe Hart,Tottenham Hotspur,False,False,True,Numbered to 149,Soccer
+16,Atomic Material Relics,Iker Casillas,Real Madrid,False,False,True,Numbered to 40,Soccer
+17,Atomic Material Relics,Bastian Schweinsteiger,FC Bayern Munich,False,False,True,Numbered to 40,Soccer
+18,Atomic Material Relics,James Rodriguez,Everton,False,False,True,Numbered to 40,Soccer
+19,Atomic Material Relics,Renato Sanches,SL Benfica,False,False,True,Numbered to 10,Soccer
+20,Atomic Material Relics,Wesley Sneijder,Galatasaray AS,False,False,True,Numbered to 40,Soccer
+21,Atomic Material Relics,Cristiano Ronaldo,Juventus,False,False,True,Numbered to 149,Soccer
+22,Atomic Material Relics,Felipe Melo,Galatasaray AS,False,False,True,Numbered to 149,Soccer
+23,Atomic Material Relics,Tim Howard,United States,False,False,True,Numbered to 149,Soccer
+24,Atomic Material Relics,Cesc Fabregas,FC Barcelona,False,False,True,Numbered to 149,Soccer
+25,Atomic Material Relics,Robin van Persie,Arsenal,False,False,True,Numbered to 149,Soccer
+26,Atomic Material Relics,Xavi Hernandez,FC Barcelona,False,False,True,Numbered to 149,Soccer
+27,Atomic Material Relics,Nikola Kalinic,Atletico de Madrid,False,False,True,Numbered to 149,Soccer
+28,Atomic Material Relics,Didier Drogba,Olympique de Marseille,False,False,True,Numbered to 40,Soccer
+29,Atomic Material Relics,Per Mertesacker,Germany,False,False,True,Numbered to 40,Soccer
+30,Atomic Material Relics,Samuel Eto'o,FC Barcelona,False,False,True,Numbered to 10,Soccer
+1,Aurora Autographs,Diego Simeone,Argentina,False,True,False,Numbered to 20,Soccer
+2,Aurora Autographs,Marc Wilmots,Belgium,False,True,False,Numbered to 99,Soccer
+3,Aurora Autographs,Cesar Sampaio,Brazil,False,True,False,Numbered to 20,Soccer
+4,Aurora Autographs,Falcao,Brazil,False,True,False,Numbered to 20,Soccer
+5,Aurora Autographs,Franca,Brazil,False,True,False,Numbered to 149,Soccer
+6,Aurora Autographs,Pele,Brazil,False,True,False,Numbered to 20,Soccer
+7,Aurora Autographs,Rai Souza de Oliveira,Brazil,False,True,False,Numbered to 149,Soccer
+8,Aurora Autographs,Rivaldo,Brazil,False,True,False,Numbered to 149,Soccer
+9,Aurora Autographs,Roberto Carlos,Brazil,False,True,False,Numbered to 99,Soccer
+10,Aurora Autographs,Zico,Brazil,False,True,False,Numbered to 20,Soccer
+11,Aurora Autographs,Jean Beausejour,Chile,False,True,False,Numbered to 149,Soccer
+12,Aurora Autographs,Mauricio Pinilla,Chile,False,True,False,Numbered to 149,Soccer
+13,Aurora Autographs,Franz Beckenbauer,Germany,False,True,False,Numbered to 20,Soccer
+14,Aurora Autographs,Mario Gomez,Germany,False,True,False,Numbered to 149,Soccer
+15,Aurora Autographs,Sepp Maier,Germany,False,True,False,Numbered to 20,Soccer
+16,Aurora Autographs,Aldo Serena,Italy,False,True,False,Numbered to 149,Soccer
+17,Aurora Autographs,Alessandro Del Piero,Italy,False,True,False,Numbered to 20,Soccer
+18,Aurora Autographs,Alessandro Nesta,Italy,False,True,False,Numbered to 149,Soccer
+19,Aurora Autographs,Antonio Conte,Italy,False,True,False,Numbered to 20,Soccer
+20,Aurora Autographs,Carlo Ancelotti,Italy,False,True,False,Numbered to 20,Soccer
+21,Aurora Autographs,Christian Vieri,Italy,False,True,False,Numbered to 20,Soccer
+22,Aurora Autographs,Fabio Cannavaro,Italy,False,True,False,Numbered to 20,Soccer
+23,Aurora Autographs,Federico Marchetti,Italy,False,True,False,Numbered to 149,Soccer
+24,Aurora Autographs,Roberto Donadoni,Italy,False,True,False,Numbered to 149,Soccer
+25,Aurora Autographs,Luis Figo,Portugal,False,True,False,Numbered to 20,Soccer
+26,Aurora Autographs,Nani,Portugal,False,True,False,Numbered to 99,Soccer
+27,Aurora Autographs,Luis Enrique,Spain,False,True,False,Numbered to 20,Soccer
+28,Aurora Autographs,Julian Brandt,Borussia Dortmund,False,True,False,Numbered to 149,Soccer
+29,Aurora Autographs,Alexi Lalas,United States,False,True,False,Numbered to 20,Soccer
+30,Aurora Autographs,Jordan Morris,United States,False,True,False,Numbered to 149,Soccer
+1,Base,Manuel Neuer,Germany,False,False,False,Numbered to 195,Soccer
+2,Base,Cristiano Ronaldo,Portugal,False,False,False,Numbered to 195,Soccer
+3,Base,Chris Richards,FC Bayern Munich,False,False,False,Numbered to 195,Soccer
+4,Base,Josh Brownhill,Burnley,False,False,False,Numbered to 195,Soccer
+5,Base,Oliver McBurnie,Sheffield United,False,False,False,Numbered to 195,Soccer
+6,Base,Will Smallbone,Southampton,False,False,False,Numbered to 195,Soccer
+7,Base,Giovanni Reyna,Borussia Dortmund,False,False,False,Numbered to 195,Soccer
+8,Base,Ben Johnson,West Ham United,False,False,False,Numbered to 195,Soccer
+9,Base,Noussair Mazraoui,AFC Ajax,False,False,False,Numbered to 195,Soccer
+10,Base,Sander Berge,Sheffield United,False,False,False,Numbered to 195,Soccer
+11,Base,Joshua Zirkzee,FC Bayern Munich,False,False,False,Numbered to 195,Soccer
+12,Base,Sergino Dest,FC Barcelona,False,False,False,Numbered to 195,Soccer
+13,Base,Federico Valverde,Real Madrid,False,False,False,Numbered to 195,Soccer
+14,Base,Perr Schuurs,AFC Ajax,False,False,False,Numbered to 195,Soccer
+15,Base,Brandon Williams,Manchester United,False,False,False,Numbered to 195,Soccer
+16,Base,Leroy Sane,FC Bayern Munich,False,False,False,Numbered to 195,Soccer
+17,Base,Trincao,FC Barcelona,False,False,False,Numbered to 195,Soccer
+18,Base,Pape Abou Cisse,Olympiacos FC,False,False,False,Numbered to 195,Soccer
+19,Base,Frenkie de Jong,FC Barcelona,False,False,False,Numbered to 195,Soccer
+20,Base,Leonardo Balerdi,Olympique de Marseille,False,False,False,Numbered to 195,Soccer
+21,Base,Lassina Traore,AFC Ajax,False,False,False,Numbered to 195,Soccer
+22,Base,Jarrod Bowen,West Ham United,False,False,False,Numbered to 195,Soccer
+23,Base,James Justin,Leicester City,False,False,False,Numbered to 195,Soccer
+24,Base,Grady Diangana,West Bromwich Albion,False,False,False,Numbered to 195,Soccer
+25,Base,Kostas Fortounis,Olympiacos FC,False,False,False,Numbered to 195,Soccer
+26,Base,Gabriel,Arsenal,False,False,False,Numbered to 195,Soccer
+27,Base,Sergio Aguero,Argentina,False,False,False,Numbered to 195,Soccer
+28,Base,Conor Gallagher,West Bromwich Albion,False,False,False,Numbered to 195,Soccer
+29,Base,Julian Brandt,Germany,False,False,False,Numbered to 195,Soccer
+30,Base,Roberto Firmino,Brazil,False,False,False,Numbered to 195,Soccer
+31,Base,Can Bozdogan,FC Schalke 04,False,False,False,Numbered to 195,Soccer
+32,Base,Phil Foden,Manchester City,False,False,False,Numbered to 195,Soccer
+33,Base,Youssoufa Moukoko,Borussia Dortmund,False,False,False,Numbered to 195,Soccer
+34,Base,Curtis Jones,Liverpool FC,False,False,False,Numbered to 195,Soccer
+35,Base,Yunus Musah,Valencia CF,False,False,False,Numbered to 195,Soccer
+36,Base,Darwin Nunez,SL Benfica,False,False,False,Numbered to 195,Soccer
+37,Base,Eric Garcia,Manchester City,False,False,False,Numbered to 195,Soccer
+38,Base,Jakub Jankto,Czech Republic,False,False,False,Numbered to 195,Soccer
+39,Base,Emil Krafth,Newcastle United,False,False,False,Numbered to 195,Soccer
+40,Base,Riqui Puig,FC Barcelona,False,False,False,Numbered to 195,Soccer
+41,Base,Ryan Gravenberch,AFC Ajax,False,False,False,Numbered to 195,Soccer
+42,Base,Mauricio Isla,Chile,False,False,False,Numbered to 195,Soccer
+43,Base,Mbaye Diagne,Galatasaray AS,False,False,False,Numbered to 195,Soccer
+44,Base,Matthijs de Ligt,Juventus,False,False,False,Numbered to 195,Soccer
+45,Base,Eberechi Eze,Crystal Palace,False,False,False,Numbered to 195,Soccer
+46,Base,Lionel Messi,Argentina,False,False,False,Numbered to 195,Soccer
+47,Base,Ronald Araujo,FC Barcelona,False,False,False,Numbered to 195,Soccer
+48,Base,Mohammed Kudus,AFC Ajax,False,False,False,Numbered to 195,Soccer
+49,Base,Alfredo Morelos,Colombia,False,False,False,Numbered to 195,Soccer
+50,Base,Lisandro Martinez,AFC Ajax,False,False,False,Numbered to 195,Soccer
+51,Base,Federico Chiesa,Italy,False,False,False,Numbered to 195,Soccer
+52,Base,Timo Becker,FC Schalke 04,False,False,False,Numbered to 195,Soccer
+53,Base,Richarlison,Everton,False,False,False,Numbered to 195,Soccer
+54,Base,Mateu Morey,Borussia Dortmund,False,False,False,Numbered to 195,Soccer
+55,Base,Richarlison,Brazil,False,False,False,Numbered to 195,Soccer
+56,Base,Richard Sanchez,Club America,False,False,False,Numbered to 195,Soccer
+57,Base,Luis Muriel,Colombia,False,False,False,Numbered to 195,Soccer
+58,Base,Matheus Pereira,West Bromwich Albion,False,False,False,Numbered to 195,Soccer
+59,Base,Kingsley Coman,FC Bayern Munich,False,False,False,Numbered to 195,Soccer
+60,Base,Callum Wilson,Newcastle United,False,False,False,Numbered to 195,Soccer
+61,Base,Marcao,Galatasaray AS,False,False,False,Numbered to 195,Soccer
+62,Base,Thomas Strakosha,SS Lazio,False,False,False,Numbered to 195,Soccer
+63,Base,Pedri,FC Barcelona,False,False,False,Numbered to 195,Soccer
+64,Base,Eden Hazard,Belgium,False,False,False,Numbered to 195,Soccer
+65,Base,Federico Vinas,Club America,False,False,False,Numbered to 195,Soccer
+66,Base,Luis Diaz,FC Porto,False,False,False,Numbered to 195,Soccer
+67,Base,Colin Dagba,Paris Saint-Germain,False,False,False,Numbered to 195,Soccer
+68,Base,Everton,SL Benfica,False,False,False,Numbered to 195,Soccer
+69,Base,Vinicius Junior,Real Madrid,False,False,False,Numbered to 195,Soccer
+70,Base,Marc-Andre ter Stegen,FC Barcelona,False,False,False,Numbered to 195,Soccer
+71,Base,Amine Harit,FC Schalke 04,False,False,False,Numbered to 195,Soccer
+72,Base,Jamal Musiala,FC Bayern Munich,False,False,False,Numbered to 195,Soccer
+73,Base,Timo Werner,Germany,False,False,False,Numbered to 195,Soccer
+74,Base,Ryan Babel,Galatasaray AS,False,False,False,Numbered to 195,Soccer
+75,Base,Antony,AFC Ajax,False,False,False,Numbered to 195,Soccer
+76,Base,Boubacar Kamara,Olympique de Marseille,False,False,False,Numbered to 195,Soccer
+77,Base,Youri Tielemans,Leicester City,False,False,False,Numbered to 195,Soccer
+78,Base,Romario Baro,FC Porto,False,False,False,Numbered to 195,Soccer
+79,Base,Kylian Mbappe,Paris Saint-Germain,False,False,False,Numbered to 195,Soccer
+80,Base,Morgan Sanson,Olympique de Marseille,False,False,False,Numbered to 195,Soccer
+81,Base,Fabio Vieira,FC Porto,False,False,False,Numbered to 195,Soccer
+82,Base,Luis Alberto,SS Lazio,False,False,False,Numbered to 195,Soccer
+83,Base,Henry Martin,Club America,False,False,False,Numbered to 195,Soccer
+84,Base,Reinier,Borussia Dortmund,False,False,False,Numbered to 195,Soccer
+85,Base,Daniel Podence,Wolverhampton Wanderers,False,False,False,Numbered to 195,Soccer
+86,Base,Erling Haaland,Borussia Dortmund,False,False,False,Numbered to 195,Soccer
+87,Base,Tomas Soucek,Czech Republic,False,False,False,Numbered to 195,Soccer
+88,Base,Romelu Lukaku,FC Internazionale Milano,False,False,False,Numbered to 195,Soccer
+89,Base,Kilian Ludewig,FC Schalke 04,False,False,False,Numbered to 195,Soccer
+90,Base,Mady Camara,Olympiacos FC,False,False,False,Numbered to 195,Soccer
+91,Base,Sebastian Cordova,Club America,False,False,False,Numbered to 195,Soccer
+92,Base,Nicolo Barella,FC Internazionale Milano,False,False,False,Numbered to 195,Soccer
+93,Base,Dani Olmo,Spain,False,False,False,Numbered to 195,Soccer
+94,Base,Billy Gilmour,Chelsea FC,False,False,False,Numbered to 195,Soccer
+95,Base,Marcos Llorente,Atletico de Madrid,False,False,False,Numbered to 195,Soccer
+96,Base,Jude Bellingham,Borussia Dortmund,False,False,False,Numbered to 195,Soccer
+97,Base,Rose Lavelle,United States,False,False,False,Numbered to 195,Soccer
+98,Base,Mallory Pugh,United States,False,False,False,Numbered to 195,Soccer
+99,Base,Tierna Davidson,United States,False,False,False,Numbered to 195,Soccer
+100,Base,Andi Sullivan,United States,False,False,False,Numbered to 195,Soccer
+1,Black Colorblast,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+2,Black Colorblast,Robert Lewandowski,FC Bayern Munich,False,False,False,,Soccer
+3,Black Colorblast,Erling Haaland,Borussia Dortmund,False,False,False,,Soccer
+4,Black Colorblast,Kylian Mbappe,Paris Saint-Germain,False,False,False,,Soccer
+5,Black Colorblast,Cristiano Ronaldo,Juventus,False,False,False,,Soccer
+6,Black Colorblast,Mohamed Salah,Liverpool FC,False,False,False,,Soccer
+7,Black Colorblast,Raheem Sterling,Manchester City,False,False,False,,Soccer
+8,Black Colorblast,Mason Greenwood,Manchester United,False,False,False,,Soccer
+9,Black Colorblast,Pierre-Emerick Aubameyang,Arsenal,False,False,False,,Soccer
+10,Black Colorblast,Kai Havertz,Chelsea FC,False,False,False,,Soccer
+1,Cutting Edge Relics,Juan Guillermo Cuadrado,Colombia,False,False,True,Numbered to 149,Soccer
+2,Cutting Edge Relics,Arturo Vidal,Chile,False,False,True,Numbered to 149,Soccer
+3,Cutting Edge Relics,Andrea Pirlo,Italy,False,False,True,Numbered to 149,Soccer
+4,Cutting Edge Relics,David Luiz,Brazil,False,False,True,Numbered to 149,Soccer
+5,Cutting Edge Relics,Paco Alcacer,Spain,False,False,True,Numbered to 40,Soccer
+6,Cutting Edge Relics,Felipe Pardo,Colombia,False,False,True,Numbered to 149,Soccer
+7,Cutting Edge Relics,Riccardo Montolivo,Italy,False,False,True,Numbered to 40,Soccer
+8,Cutting Edge Relics,Luis Suarez,Atletico de Madrid,False,False,True,Numbered to 149,Soccer
+9,Cutting Edge Relics,Christian Benteke,Belgium,False,False,True,Numbered to 149,Soccer
+10,Cutting Edge Relics,Petr Cech,Czech Republic,False,False,True,Numbered to 40,Soccer
+11,Cutting Edge Relics,Joshua Kimmich,Germany,False,False,True,Numbered to 149,Soccer
+12,Cutting Edge Relics,Diego Costa,Spain,False,False,True,Numbered to 149,Soccer
+13,Cutting Edge Relics,Stephan El Shaarawy,Italy,False,False,True,Numbered to 149,Soccer
+14,Cutting Edge Relics,Philipp Lahm,Germany,False,False,True,Numbered to 40,Soccer
+15,Cutting Edge Relics,Jose Luis Gaya,Spain,False,False,True,Numbered to 149,Soccer
+16,Cutting Edge Relics,Santi Cazorla,Spain,False,False,True,Numbered to 40,Soccer
+17,Cutting Edge Relics,Antonio Candreva,Italy,False,False,True,Numbered to 149,Soccer
+18,Cutting Edge Relics,Bastian Schweinsteiger,Germany,False,False,True,Numbered to 40,Soccer
+19,Cutting Edge Relics,Kevin De Bruyne,Belgium,False,False,True,Numbered to 149,Soccer
+20,Cutting Edge Relics,Adrian Ramos,Colombia,False,False,True,Numbered to 149,Soccer
+21,Cutting Edge Relics,Renato Sanches,Portugal,False,False,True,Numbered to 10,Soccer
+22,Cutting Edge Relics,Andrea Belotti,Italy,False,False,True,Numbered to 149,Soccer
+23,Cutting Edge Relics,Alvaro Morata,Spain,False,False,True,Numbered to 149,Soccer
+24,Cutting Edge Relics,Felipe Melo,Brazil,False,False,True,Numbered to 149,Soccer
+25,Cutting Edge Relics,David Ospina,Colombia,False,False,True,Numbered to 149,Soccer
+26,Cutting Edge Relics,Xavi Hernandez,Spain,False,False,True,Numbered to 149,Soccer
+27,Cutting Edge Relics,Antonio Nocerino,Italy,False,False,True,Numbered to 149,Soccer
+28,Cutting Edge Relics,Per Mertesacker,Germany,False,False,True,Numbered to 149,Soccer
+29,Cutting Edge Relics,Graziano Pelle,Italy,False,False,True,Numbered to 149,Soccer
+30,Cutting Edge Relics,Maxi Rodriguez,Argentina,False,False,True,Numbered to 7,Soccer
+1,Dual Jersey Ink,Mats Hummels,Germany,False,True,True,Numbered to 20,Soccer
+2,Dual Jersey Ink,Andre Schurrle,Germany,False,True,True,Numbered to 149,Soccer
+3,Dual Jersey Ink,Mario Gotze,Germany,False,True,True,Numbered to 20,Soccer
+4,Dual Jersey Ink,Maxi Rodriguez,Argentina,False,True,True,Numbered to 20,Soccer
+5,Dual Jersey Ink,Lazar Markovic,Liverpool FC,False,True,True,Numbered to 149,Soccer
+6,Dual Jersey Ink,Ramiro Funes Mori,Argentina,False,True,True,Numbered to 49,Soccer
+8,Dual Jersey Ink,Edin Dzeko,Manchester City,False,True,True,Numbered to 20,Soccer
+9,Dual Jersey Ink,Felipe Pardo,Olympiacos FC,False,True,True,Numbered to 149,Soccer
+11,Dual Jersey Ink,Jasper Cillessen,AFC Ajax,False,True,True,Numbered to 99,Soccer
+12,Dual Jersey Ink,Nico Gaitan,Atletico de Madrid,False,True,True,Numbered to 49,Soccer
+13,Dual Jersey Ink,Arturo Vidal,Chile,False,True,True,Numbered to 20,Soccer
+14,Dual Jersey Ink,Gonzalo Martinez,Argentina,False,True,True,Numbered to 105,Soccer
+15,Dual Jersey Ink,Malcom,FC Barcelona,False,True,True,Numbered to 149,Soccer
+16,Dual Jersey Ink,Paco Alcacer,Borussia Dortmund,False,True,True,Numbered to 149,Soccer
+17,Dual Jersey Ink,Wesley Sneijder,Galatasaray AS,False,True,True,Numbered to 20,Soccer
+18,Dual Jersey Ink,Xavi Hernandez,Spain,False,True,True,Numbered to 20,Soccer
+20,Dual Jersey Ink,Nick Pope,Burnley,False,True,True,Numbered to 4,Soccer
+1,Eruption Relics,Mats Hummels,Borussia Dortmund,False,False,True,Numbered to 149,Soccer
+2,Eruption Relics,Juan Guillermo Cuadrado,Juventus,False,False,True,Numbered to 149,Soccer
+3,Eruption Relics,Patrice Evra,Juventus,False,False,True,Numbered to 149,Soccer
+4,Eruption Relics,Arturo Vidal,FC Barcelona,False,False,True,Numbered to 149,Soccer
+5,Eruption Relics,Blaise Matuidi,Juventus,False,False,True,Numbered to 40,Soccer
+6,Eruption Relics,Andrea Pirlo,FC Internazionale Milano,False,False,True,Numbered to 149,Soccer
+7,Eruption Relics,Erik Lamela,Tottenham Hotspur,False,False,True,Numbered to 149,Soccer
+8,Eruption Relics,David Luiz,Arsenal,False,False,True,Numbered to 149,Soccer
+9,Eruption Relics,Joao Moutinho,Wolverhampton Wanderers,False,False,True,Numbered to 149,Soccer
+10,Eruption Relics,Vincent Kompany,Belgium,False,False,True,Numbered to 149,Soccer
+11,Eruption Relics,Felipe Pardo,Olympiacos FC,False,False,True,Numbered to 149,Soccer
+12,Eruption Relics,Gareth Bale,Tottenham Hotspur,False,False,True,Numbered to 149,Soccer
+13,Eruption Relics,Mesut Ozil,Arsenal,False,False,True,Numbered to 149,Soccer
+14,Eruption Relics,Luke Shaw,Manchester United,False,False,True,Numbered to 149,Soccer
+15,Eruption Relics,Paulo Dybala,Juventus,False,False,True,Numbered to 149,Soccer
+16,Eruption Relics,Luis Suarez,Atletico de Madrid,False,False,True,Numbered to 149,Soccer
+17,Eruption Relics,Jamie Vardy,Leicester City,False,False,True,Numbered to 149,Soccer
+18,Eruption Relics,Christian Benteke,Crystal Palace,False,False,True,Numbered to 149,Soccer
+19,Eruption Relics,Thomas Muller,FC Bayern Munich,False,False,True,Numbered to 149,Soccer
+20,Eruption Relics,Joshua Kimmich,FC Bayern Munich,False,False,True,Numbered to 149,Soccer
+21,Eruption Relics,Phil Jagielka,Sheffield United,False,False,True,Numbered to 149,Soccer
+22,Eruption Relics,Diego Costa,Atletico de Madrid,False,False,True,Numbered to 149,Soccer
+23,Eruption Relics,Jonas Olsson,West Bromwich Albion,False,False,True,Numbered to 149,Soccer
+24,Eruption Relics,Seamus Coleman,Everton,False,False,True,Numbered to 40,Soccer
+25,Eruption Relics,Andres Iniesta,FC Barcelona,False,False,True,Numbered to 149,Soccer
+26,Eruption Relics,Jose Luis Gaya,Valencia CF,False,False,True,Numbered to 149,Soccer
+27,Eruption Relics,Pepe,FC Porto,False,False,True,Numbered to 149,Soccer
+28,Eruption Relics,Antonio Candreva,Italy,False,False,True,Numbered to 149,Soccer
+29,Eruption Relics,Neymar Jr,Paris Saint-Germain,False,False,True,Numbered to 149,Soccer
+30,Eruption Relics,Branislav Ivanovic,West Bromwich Albion,False,False,True,Numbered to 149,Soccer
+31,Eruption Relics,Marco Verratti,Paris Saint-Germain,False,False,True,Numbered to 149,Soccer
+32,Eruption Relics,Kevin De Bruyne,Manchester City,False,False,True,Numbered to 149,Soccer
+33,Eruption Relics,Stefan de Vrij,FC Internazionale Milano,False,False,True,Numbered to 149,Soccer
+34,Eruption Relics,Lionel Messi,FC Barcelona,False,False,True,Numbered to 149,Soccer
+35,Eruption Relics,James Rodriguez,Everton,False,False,True,Numbered to 40,Soccer
+36,Eruption Relics,Alvaro Morata,Atletico de Madrid,False,False,True,Numbered to 149,Soccer
+37,Eruption Relics,Cristiano Ronaldo,Juventus,False,False,True,Numbered to 149,Soccer
+38,Eruption Relics,Gianluigi Buffon,Juventus,False,False,True,Numbered to 149,Soccer
+39,Eruption Relics,Harry Kane,Tottenham Hotspur,False,False,True,Numbered to 149,Soccer
+40,Eruption Relics,Anthony Martial,Manchester United,False,False,True,Numbered to 149,Soccer
+1,Galaxy Gear Relics,Mats Hummels,Germany,False,False,True,Numbered to 40,Soccer
+2,Galaxy Gear Relics,Carlos Bacca,Colombia,False,False,True,Numbered to 149,Soccer
+3,Galaxy Gear Relics,Ignazio Abate,Italy,False,False,True,Numbered to 149,Soccer
+4,Galaxy Gear Relics,Erik Lamela,Argentina,False,False,True,Numbered to 149,Soccer
+5,Galaxy Gear Relics,Joao Moutinho,Portugal,False,False,True,Numbered to 149,Soccer
+6,Galaxy Gear Relics,Vincent Kompany,Belgium,False,False,True,Numbered to 149,Soccer
+7,Galaxy Gear Relics,Mesut Ozil,Germany,False,False,True,Numbered to 40,Soccer
+8,Galaxy Gear Relics,Paulo Dybala,Argentina,False,False,True,Numbered to 149,Soccer
+9,Galaxy Gear Relics,Thomas Muller,Germany,False,False,True,Numbered to 149,Soccer
+10,Galaxy Gear Relics,Rafael Santos Borre,Colombia,False,False,True,Numbered to 149,Soccer
+11,Galaxy Gear Relics,Fernando Gago,Argentina,False,False,True,Numbered to 10,Soccer
+12,Galaxy Gear Relics,Jonas Olsson,West Bromwich Albion,False,False,True,Numbered to 149,Soccer
+13,Galaxy Gear Relics,Matteo Darmian,FC Internazionale Milano,False,False,True,Numbered to 149,Soccer
+14,Galaxy Gear Relics,Andres Iniesta,Spain,False,False,True,Numbered to 149,Soccer
+15,Galaxy Gear Relics,Pepe,Portugal,False,False,True,Numbered to 149,Soccer
+16,Galaxy Gear Relics,Iker Casillas,Spain,False,False,True,Numbered to 40,Soccer
+17,Galaxy Gear Relics,Neymar Jr,Brazil,False,False,True,Numbered to 149,Soccer
+18,Galaxy Gear Relics,Mario Gotze,Germany,False,False,True,Numbered to 149,Soccer
+19,Galaxy Gear Relics,Marco Verratti,Italy,False,False,True,Numbered to 149,Soccer
+20,Galaxy Gear Relics,Lionel Messi,Argentina,False,False,True,Numbered to 149,Soccer
+21,Galaxy Gear Relics,James Rodriguez,Colombia,False,False,True,Numbered to 40,Soccer
+22,Galaxy Gear Relics,Cristiano Ronaldo,Portugal,False,False,True,Numbered to 149,Soccer
+23,Galaxy Gear Relics,Gianluigi Buffon,Italy,False,False,True,Numbered to 149,Soccer
+24,Galaxy Gear Relics,Mauricio Pinilla,Chile,False,False,True,Numbered to 149,Soccer
+25,Galaxy Gear Relics,Cesc Fabregas,Spain,False,False,True,Numbered to 149,Soccer
+26,Galaxy Gear Relics,Nacer Chadli,Belgium,False,False,True,Numbered to 40,Soccer
+27,Galaxy Gear Relics,Antonio Di Natale,Italy,False,False,True,Numbered to 149,Soccer
+28,Galaxy Gear Relics,Oscar,Brazil,False,False,True,Numbered to 149,Soccer
+29,Galaxy Gear Relics,Ezequiel Lavezzi,Argentina,False,False,True,Numbered to 149,Soccer
+30,Galaxy Gear Relics,Joao Felix,Portugal,False,False,True,Numbered to 15,Soccer
+1,Jersey Autographs,Adrien Silva,Portugal,False,True,True,Numbered to 149,Soccer
+2,Jersey Autographs,Alfred Finnbogason,Olympiacos FC,False,True,True,Numbered to 149,Soccer
+3,Jersey Autographs,Alvaro Morata,Juventus,False,True,True,Numbered to 20,Soccer
+4,Jersey Autographs,Andre Schurrle,Borussia Dortmund,False,True,True,Numbered to 149,Soccer
+5,Jersey Autographs,Andrea Pirlo,FC Internazionale Milano,False,True,True,Numbered to 20,Soccer
+6,Jersey Autographs,Antonio Candreva,Italy,False,True,True,Numbered to 99,Soccer
+7,Jersey Autographs,Arda Turan,Atletico de Madrid,False,True,True,Numbered to 20,Soccer
+9,Jersey Autographs,Asmir Begovic,Chelsea FC,False,True,True,Numbered to 20,Soccer
+10,Jersey Autographs,Bobby Wood,United States,False,True,True,Numbered to 149,Soccer
+11,Jersey Autographs,Carlos Bacca,Colombia,False,True,True,Numbered to 20,Soccer
+12,Jersey Autographs,Cristiano Ronaldo,Juventus,False,True,True,Numbered to 20,Soccer
+13,Jersey Autographs,David Villa,Valencia CF,False,True,True,Numbered to 20,Soccer
+14,Jersey Autographs,Mauricio Pinilla,Chile,False,True,True,Numbered to 149,Soccer
+16,Jersey Autographs,Felipe Pardo,Olympiacos FC,False,True,True,Numbered to 149,Soccer
+17,Jersey Autographs,Filippo Inzaghi,Italy,False,True,True,Numbered to 20,Soccer
+19,Jersey Autographs,Gianluigi Buffon,Juventus,False,True,True,Numbered to 20,Soccer
+22,Jersey Autographs,Grzegorz Krychowiak,Paris Saint-Germain,False,True,True,Numbered to 149,Soccer
+23,Jersey Autographs,Ivan Rakitic,FC Schalke 04,False,True,True,Numbered to 20,Soccer
+24,Jersey Autographs,Jasper Cillessen,Valencia CF,False,True,True,Numbered to 99,Soccer
+26,Jersey Autographs,Javier Mascherano,FC Barcelona,False,True,True,Numbered to 20,Soccer
+27,Jersey Autographs,Joao Felix,SL Benfica,False,True,True,Numbered to 20,Soccer
+28,Jersey Autographs,Jordan Morris,United States,False,True,True,Numbered to 149,Soccer
+29,Jersey Autographs,Jose Luis Gaya,Valencia CF,False,True,True,Numbered to 99,Soccer
+30,Jersey Autographs,Kevin Strootman,Olympique de Marseille,False,True,True,Numbered to 149,Soccer
+31,Jersey Autographs,Kyle Lafferty,Burnley,False,True,True,Numbered to 149,Soccer
+32,Jersey Autographs,Lazar Markovic,SL Benfica,False,True,True,Numbered to 149,Soccer
+34,Jersey Autographs,Luciano Vietto,Atletico de Madrid,False,True,True,Numbered to 149,Soccer
+35,Jersey Autographs,Marc Janko,FC Porto,False,True,True,Numbered to 149,Soccer
+36,Jersey Autographs,Mario Gotze,Germany,False,True,True,Numbered to 20,Soccer
+37,Jersey Autographs,Mats Hummels,Borussia Dortmund,False,True,True,Numbered to 20,Soccer
+38,Jersey Autographs,Maxi Rodriguez,Atletico de Madrid,False,True,True,Numbered to 20,Soccer
+40,Jersey Autographs,Neymar Jr,Brazil,False,True,True,Numbered to 20,Soccer
+1,Lightning Strike Autographs,Donny van de Beek,Manchester United,False,True,False,Numbered to 149,Soccer
+2,Lightning Strike Autographs,Bernd Schuster,Atletico de Madrid,False,True,False,Numbered to 104,Soccer
+3,Lightning Strike Autographs,Deco,Portugal,False,True,False,Numbered to 149,Soccer
+4,Lightning Strike Autographs,Luis Enrique,FC Barcelona,False,True,False,Numbered to 20,Soccer
+5,Lightning Strike Autographs,Serge Gnabry,FC Bayern Munich,False,True,False,Numbered to 149,Soccer
+6,Lightning Strike Autographs,Kyle Lafferty,Burnley,False,True,False,Numbered to 149,Soccer
+7,Lightning Strike Autographs,Carlos Valderrama,Colombia,False,True,False,Numbered to 20,Soccer
+8,Lightning Strike Autographs,Joe Ledley,Crystal Palace,False,True,False,Numbered to 149,Soccer
+9,Lightning Strike Autographs,Bafetimbi Gomis,Galatasaray AS,False,True,False,Numbered to 149,Soccer
+10,Lightning Strike Autographs,Mehmet Scholl,Germany,False,True,False,Numbered to 20,Soccer
+11,Lightning Strike Autographs,Oliver Kahn,Germany,False,True,False,Numbered to 20,Soccer
+12,Lightning Strike Autographs,Gabriel Batistuta,FC Internazionale Milano,False,True,False,Numbered to 20,Soccer
+13,Lightning Strike Autographs,Karl-Heinz Rummenigge,FC Internazionale Milano,False,True,False,Numbered to 20,Soccer
+14,Lightning Strike Autographs,Lothar Matthaus,FC Internazionale Milano,False,True,False,Numbered to 20,Soccer
+15,Lightning Strike Autographs,Roberto Baggio,FC Internazionale Milano,False,True,False,Numbered to 20,Soccer
+16,Lightning Strike Autographs,Victor Moses,FC Internazionale Milano,False,True,False,Numbered to 95,Soccer
+17,Lightning Strike Autographs,Matt Miazga,United States,False,True,False,Numbered to 145,Soccer
+18,Lightning Strike Autographs,Massimo Ambrosini,Italy,False,True,False,Numbered to 149,Soccer
+19,Lightning Strike Autographs,Alessandro Del Piero,Juventus,False,True,False,Numbered to 20,Soccer
+20,Lightning Strike Autographs,Antonio Conte,Juventus,False,True,False,Numbered to 20,Soccer
+21,Lightning Strike Autographs,Arturo Vidal,FC Internazionale Milano,False,True,False,Numbered to 20,Soccer
+22,Lightning Strike Autographs,Christian Vieri,Juventus,False,True,False,Numbered to 20,Soccer
+23,Lightning Strike Autographs,David Trezeguet,Juventus,False,True,False,Numbered to 149,Soccer
+24,Lightning Strike Autographs,Edin Dzeko,Manchester City,False,True,False,Numbered to 20,Soccer
+25,Lightning Strike Autographs,Diego Reyes,FC Porto,False,True,False,Numbered to 99,Soccer
+26,Lightning Strike Autographs,Roberto Carlos,FC Internazionale Milano,False,True,False,Numbered to 99,Soccer
+27,Lightning Strike Autographs,Marc Wilmots,FC Schalke 04,False,True,False,Numbered to 99,Soccer
+28,Lightning Strike Autographs,Steven Davis,Southampton,False,True,False,Numbered to 149,Soccer
+30,Lightning Strike Autographs,Jose Gimenez,Atletico de Madrid,False,True,False,Numbered to 20,Soccer
+31,Lightning Strike Autographs,Bobby Wood,United States,False,True,False,Numbered to 149,Soccer
+32,Lightning Strike Autographs,Francesco Totti,Italy,False,True,False,Numbered to 20,Soccer
+33,Lightning Strike Autographs,Paolo Maldini,Italy,False,True,False,Numbered to 20,Soccer
+34,Lightning Strike Autographs,Massimo Oddo,Italy,False,True,False,Numbered to 149,Soccer
+35,Lightning Strike Autographs,Carlo Ancelotti,Italy,False,True,False,Numbered to 20,Soccer
+36,Lightning Strike Autographs,Pavel Pardo,Club America,False,True,False,Numbered to 149,Soccer
+37,Lightning Strike Autographs,Bernardo Silva,Portugal,False,True,False,Numbered to 149,Soccer
+38,Lightning Strike Autographs,Rai Souza de Oliveira,Paris Saint-Germain,False,True,False,Numbered to 149,Soccer
+39,Lightning Strike Autographs,Mauro Tassotti,Italy,False,True,False,Numbered to 149,Soccer
+40,Lightning Strike Autographs,Daniele De Rossi,Italy,False,True,False,Numbered to 20,Soccer
+1,Matrix Material Autographs,Adrien Silva,Portugal,False,True,True,Numbered to 149,Soccer
+2,Matrix Material Autographs,Andrea Pirlo,Juventus,False,True,True,Numbered to 20,Soccer
+4,Matrix Material Autographs,Asmir Begovic,Chelsea FC,False,True,True,Numbered to 20,Soccer
+5,Matrix Material Autographs,Gianluigi Buffon,Italy,False,True,True,Numbered to 20,Soccer
+7,Matrix Material Autographs,Ivan Rakitic,FC Schalke 04,False,True,True,Numbered to 20,Soccer
+8,Matrix Material Autographs,Luca Antonelli,Italy,False,True,True,Numbered to 147,Soccer
+9,Matrix Material Autographs,Marc Janko,FC Porto,False,True,True,Numbered to 149,Soccer
+10,Matrix Material Autographs,Matt Miazga,United States,False,True,True,Numbered to 145,Soccer
+11,Matrix Material Autographs,Neymar Jr,Paris Saint-Germain,False,True,True,Numbered to 20,Soccer
+12,Matrix Material Autographs,Nico Gaitan,Argentina,False,True,True,Numbered to 49,Soccer
+13,Matrix Material Autographs,Ramiro Funes Mori,Argentina,False,True,True,Numbered to 49,Soccer
+14,Matrix Material Autographs,Renato Sanches,SL Benfica,False,True,True,Numbered to 149,Soccer
+15,Matrix Material Autographs,Iker Casillas,Spain,False,True,True,Numbered to 20,Soccer
+16,Matrix Material Autographs,Jesus Corona,FC Porto,False,True,True,Numbered to 149,Soccer
+17,Matrix Material Autographs,Federico Marchetti,Italy,False,True,True,Numbered to 149,Soccer
+18,Matrix Material Autographs,Miroslav Klose,Germany,False,True,True,Numbered to 20,Soccer
+19,Matrix Material Autographs,Stefano Mauri,SS Lazio,False,True,True,Numbered to 149,Soccer
+20,Matrix Material Autographs,Felipe Melo,Galatasaray AS,False,True,True,Numbered to 149,Soccer
+21,Matrix Material Autographs,Filippo Inzaghi,Juventus,False,True,True,Numbered to 20,Soccer
+22,Matrix Material Autographs,Guillermo Ochoa,Club America,False,True,True,Numbered to 20,Soccer
+23,Matrix Material Autographs,Chris Wood,Burnley,False,True,True,Numbered to 149,Soccer
+24,Matrix Material Autographs,Ignazio Abate,Italy,False,True,True,Numbered to 99,Soccer
+25,Matrix Material Autographs,Koke,Spain,False,True,True,Numbered to 99,Soccer
+26,Matrix Material Autographs,Luciano Vietto,Atletico de Madrid,False,True,True,Numbered to 149,Soccer
+27,Matrix Material Autographs,Malcom,FC Barcelona,False,True,True,Numbered to 149,Soccer
+28,Matrix Material Autographs,Miguel Layun,FC Porto,False,True,True,Numbered to 20,Soccer
+29,Matrix Material Autographs,Paco Alcacer,Spain,False,True,True,Numbered to 149,Soccer
+30,Matrix Material Autographs,Ronaldo,Brazil,False,True,True,Numbered to 20,Soccer
+31,Matrix Material Autographs,Stephan El Shaarawy,Italy,False,True,True,Numbered to 99,Soccer
+32,Matrix Material Autographs,Thomas Muller,Germany,False,True,True,Numbered to 20,Soccer
+33,Matrix Material Autographs,Virgil van Dijk,Liverpool FC,False,True,True,Numbered to 99,Soccer
+34,Matrix Material Autographs,Wesley Sneijder,AFC Ajax,False,True,True,Numbered to 20,Soccer
+35,Matrix Material Autographs,Jordan Henderson,Liverpool FC,False,True,True,Numbered to 20,Soccer
+36,Matrix Material Autographs,Kasper Schmeichel,Leicester City,False,True,True,Numbered to 49,Soccer
+37,Matrix Material Autographs,Dean Henderson,Manchester United,False,True,True,Numbered to 20,Soccer
+38,Matrix Material Autographs,Raul Jimenez,Wolverhampton Wanderers,False,True,True,Numbered to 20,Soccer
+39,Matrix Material Autographs,Harry Kane,Tottenham Hotspur,False,True,True,Numbered to 20,Soccer
+1,Mosaic Material Relics,Juan Guillermo Cuadrado,Juventus,False,False,True,Numbered to 149,Soccer
+2,Mosaic Material Relics,Patrice Evra,Juventus,False,False,True,Numbered to 149,Soccer
+3,Mosaic Material Relics,Arturo Vidal,FC Bayern Munich,False,False,True,Numbered to 149,Soccer
+4,Mosaic Material Relics,Martin Skrtel,Liverpool FC,False,False,True,Numbered to 10,Soccer
+5,Mosaic Material Relics,David Luiz,Paris Saint-Germain,False,False,True,Numbered to 149,Soccer
+6,Mosaic Material Relics,Paco Alcacer,Borussia Dortmund,False,False,True,Numbered to 40,Soccer
+7,Mosaic Material Relics,Grzegorz Krychowiak,Paris Saint-Germain,False,False,True,Numbered to 149,Soccer
+8,Mosaic Material Relics,Luis Suarez,AFC Ajax,False,False,True,Numbered to 149,Soccer
+9,Mosaic Material Relics,Petr Cech,Czech Republic,False,False,True,Numbered to 40,Soccer
+10,Mosaic Material Relics,Fernando Gago,Valencia CF,False,False,True,Numbered to 10,Soccer
+11,Mosaic Material Relics,Diego Costa,Atletico de Madrid,False,False,True,Numbered to 149,Soccer
+12,Mosaic Material Relics,John Stones,Manchester City,False,False,True,Numbered to 40,Soccer
+13,Mosaic Material Relics,Matteo Darmian,FC Internazionale Milano,False,False,True,Numbered to 149,Soccer
+14,Mosaic Material Relics,Theo Walcott,Southampton,False,False,True,Numbered to 149,Soccer
+15,Mosaic Material Relics,Chris Wood,Burnley,False,False,True,Numbered to 15,Soccer
+16,Mosaic Material Relics,Neymar Jr,FC Barcelona,False,False,True,Numbered to 149,Soccer
+17,Mosaic Material Relics,Bastian Schweinsteiger,FC Bayern Munich,False,False,True,Numbered to 40,Soccer
+18,Mosaic Material Relics,Adrian Ramos,Borussia Dortmund,False,False,True,Numbered to 149,Soccer
+19,Mosaic Material Relics,Renato Sanches,FC Bayern Munich,False,False,True,Numbered to 10,Soccer
+20,Mosaic Material Relics,Alvaro Morata,Juventus,False,False,True,Numbered to 149,Soccer
+21,Mosaic Material Relics,Wesley Sneijder,FC Internazionale Milano,False,False,True,Numbered to 40,Soccer
+22,Mosaic Material Relics,Gylfi Sigurdsson,Everton,False,False,True,Numbered to 10,Soccer
+23,Mosaic Material Relics,Cesc Fabregas,FC Barcelona,False,False,True,Numbered to 149,Soccer
+24,Mosaic Material Relics,Shay Given,Newcastle United,False,False,True,Numbered to 149,Soccer
+25,Mosaic Material Relics,Robin van Persie,Manchester United,False,False,True,Numbered to 149,Soccer
+26,Mosaic Material Relics,Dele Alli,Tottenham Hotspur,False,False,True,Numbered to 149,Soccer
+27,Mosaic Material Relics,John Terry,Chelsea FC,False,False,True,Numbered to 40,Soccer
+28,Mosaic Material Relics,Nacer Chadli,Belgium,False,False,True,Numbered to 40,Soccer
+29,Mosaic Material Relics,Robert Lewandowski,FC Bayern Munich,False,False,True,Numbered to 149,Soccer
+30,Mosaic Material Relics,Samuel Eto'o,FC Internazionale Milano,False,False,True,Numbered to 10,Soccer
+1,Obsidian Autographs,Jose Gimenez,Atletico de Madrid,False,True,False,Numbered to 20,Soccer
+2,Obsidian Autographs,Bernd Schuster,FC Barcelona,False,True,False,Numbered to 104,Soccer
+3,Obsidian Autographs,Diego Maradona,FC Barcelona,False,True,False,Numbered to 20,Soccer
+4,Obsidian Autographs,Karl-Heinz Rummenigge,FC Bayern Munich,False,True,False,Numbered to 20,Soccer
+5,Obsidian Autographs,Mario Gomez,FC Bayern Munich,False,True,False,Numbered to 149,Soccer
+6,Obsidian Autographs,Mehmet Scholl,FC Bayern Munich,False,True,False,Numbered to 20,Soccer
+7,Obsidian Autographs,Neco Williams,Liverpool FC,False,True,False,Numbered to 149,Soccer
+8,Obsidian Autographs,Victor Moses,FC Internazionale Milano,False,True,False,Numbered to 95,Soccer
+9,Obsidian Autographs,Cuauhtemoc Blanco,Club America,False,True,False,Numbered to 20,Soccer
+10,Obsidian Autographs,Diego Reyes,FC Porto,False,True,False,Numbered to 99,Soccer
+11,Obsidian Autographs,Deco,FC Porto,False,True,False,Numbered to 149,Soccer
+12,Obsidian Autographs,Danny Ings,Southampton,False,True,False,Numbered to 149,Soccer
+13,Obsidian Autographs,Pavel Pardo,Club America,False,True,False,Numbered to 149,Soccer
+14,Obsidian Autographs,Wesley Sneijder,Galatasaray AS,False,True,False,Numbered to 20,Soccer
+15,Obsidian Autographs,Aldo Serena,FC Internazionale Milano,False,True,False,Numbered to 149,Soccer
+16,Obsidian Autographs,Dino Zoff,Juventus,False,True,False,Numbered to 20,Soccer
+17,Obsidian Autographs,Fabio Cannavaro,Juventus,False,True,False,Numbered to 20,Soccer
+18,Obsidian Autographs,Alessandro Nesta,SS Lazio,False,True,False,Numbered to 149,Soccer
+19,Obsidian Autographs,Diego Simeone,SS Lazio,False,True,False,Numbered to 20,Soccer
+20,Obsidian Autographs,Massimo Oddo,SS Lazio,False,True,False,Numbered to 149,Soccer
+21,Obsidian Autographs,Aaron Wan-Bissaka,Manchester United,False,True,False,Numbered to 149,Soccer
+22,Obsidian Autographs,Nani,SS Lazio,False,True,False,Numbered to 99,Soccer
+24,Obsidian Autographs,David Beckham,Manchester United,False,True,False,Numbered to 25,Soccer
+25,Obsidian Autographs,Bafetimbi Gomis,Olympique de Marseille,False,True,False,Numbered to 149,Soccer
+26,Obsidian Autographs,Rivaldo,Olympiacos FC,False,True,False,Numbered to 149,Soccer
+27,Obsidian Autographs,Mauricio Pochettino,Paris Saint-Germain,False,True,False,Numbered to 20,Soccer
+28,Obsidian Autographs,Adil Rami,Valencia CF,False,True,False,Numbered to 149,Soccer
+29,Obsidian Autographs,Mario Kempes,Valencia CF,False,True,False,Numbered to 20,Soccer
+30,Obsidian Autographs,Bernardo Silva,Manchester City,False,True,False,Numbered to 149,Soccer
+1,Pitch Black,Quincy Promes,AFC Ajax,False,False,False,Numbered to 99,Soccer
+2,Pitch Black,Thibaut Courtois,Belgium,False,False,False,Numbered to 99,Soccer
+3,Pitch Black,Gabriel Jesus,Brazil,False,False,False,Numbered to 99,Soccer
+4,Pitch Black,James Tarkowski,Burnley,False,False,False,Numbered to 99,Soccer
+5,Pitch Black,Christian Pulisic,Chelsea FC,False,False,False,Numbered to 99,Soccer
+6,Pitch Black,Vladimir Darida,Czech Republic,False,False,False,Numbered to 99,Soccer
+7,Pitch Black,Ozan Kabak,FC Schalke 04,False,False,False,Numbered to 99,Soccer
+8,Pitch Black,Gianluigi Donnarumma,Italy,False,False,False,Numbered to 99,Soccer
+9,Pitch Black,Carlos Soler,Valencia CF,False,False,False,Numbered to 99,Soccer
+10,Pitch Black,Ruben Semedo,Olympiacos FC,False,False,False,Numbered to 99,Soccer
+11,Pitch Black,Danilo,Brazil,False,False,False,Numbered to 99,Soccer
+12,Pitch Black,Marquinhos,Paris Saint-Germain,False,False,False,Numbered to 99,Soccer
+13,Pitch Black,Karim Benzema,Real Madrid,False,False,False,Numbered to 99,Soccer
+14,Pitch Black,Oliver Norwood,Sheffield United,False,False,False,Numbered to 99,Soccer
+15,Pitch Black,Luca Waldschmidt,SL Benfica,False,False,False,Numbered to 99,Soccer
+16,Pitch Black,Raphael Guerreiro,Borussia Dortmund,False,False,False,Numbered to 99,Soccer
+17,Pitch Black,Thiago Alcantara,Spain,False,False,False,Numbered to 99,Soccer
+18,Pitch Black,Sergej Milinkovic-Savic,SS Lazio,False,False,False,Numbered to 99,Soccer
+19,Pitch Black,Claudio Bravo,Chile,False,False,False,Numbered to 99,Soccer
+20,Pitch Black,Luka Milivojevic,Crystal Palace,False,False,False,Numbered to 99,Soccer
+21,Pitch Black,Tomas Vaclik,Czech Republic,False,False,False,Numbered to 99,Soccer
+22,Pitch Black,Dominic Calvert-Lewin,Everton,False,False,False,Numbered to 99,Soccer
+23,Pitch Black,Florian Thauvin,Olympique de Marseille,False,False,False,Numbered to 99,Soccer
+24,Pitch Black,Leon Goretzka,Germany,False,False,False,Numbered to 99,Soccer
+25,Pitch Black,Heung-Min Son,Tottenham Hotspur,False,False,False,Numbered to 99,Soccer
+26,Pitch Black,Douglas Luiz,Brazil,False,False,False,Numbered to 99,Soccer
+27,Pitch Black,Jonjo Shelvey,Newcastle United,False,False,False,Numbered to 99,Soccer
+28,Pitch Black,Maxi Gomez,Valencia CF,False,False,False,Numbered to 99,Soccer
+29,Pitch Black,Sam Johnstone,West Bromwich Albion,False,False,False,Numbered to 99,Soccer
+30,Pitch Black,Declan Rice,West Ham United,False,False,False,Numbered to 99,Soccer
+1,Private Signings,Lionel Messi,FC Barcelona,False,True,False,,Soccer
+1,Supernova,Ansu Fati,FC Barcelona,False,False,False,Numbered to 99,Soccer
+2,Supernova,Rodrygo,Real Madrid,False,False,False,Numbered to 99,Soccer
+3,Supernova,Alphonso Davies,FC Bayern Munich,False,False,False,Numbered to 99,Soccer
+4,Supernova,Jadon Sancho,Borussia Dortmund,False,False,False,Numbered to 99,Soccer
+5,Supernova,Ciro Immobile,SS Lazio,False,False,False,Numbered to 99,Soccer
+6,Supernova,Danny Ings,Southampton,False,False,False,Numbered to 99,Soccer
+7,Supernova,Trent Alexander-Arnold,Liverpool FC,False,False,False,Numbered to 99,Soccer
+8,Supernova,Marcus Rashford,Manchester United,False,False,False,Numbered to 99,Soccer
+9,Supernova,Bukayo Saka,Arsenal,False,False,False,Numbered to 99,Soccer
+10,Supernova,Lautaro Martinez,Argentina,False,False,False,Numbered to 99,Soccer
+1,Tunnel Vision,Marco Reus,Borussia Dortmund,False,False,False,Numbered to 99,Soccer
+2,Tunnel Vision,Everton Ribeiro,Brazil,False,False,False,Numbered to 99,Soccer
+3,Tunnel Vision,Jadon Sancho,Borussia Dortmund,False,False,False,Numbered to 99,Soccer
+4,Tunnel Vision,Timo Werner,Chelsea FC,False,False,False,Numbered to 99,Soccer
+5,Tunnel Vision,Alexis Sanchez,Chile,False,False,False,Numbered to 99,Soccer
+6,Tunnel Vision,Radamel Falcao Garcia,Galatasaray AS,False,False,False,Numbered to 99,Soccer
+7,Tunnel Vision,Suat Serdar,FC Schalke 04,False,False,False,Numbered to 99,Soccer
+8,Tunnel Vision,Florian Neuhaus,Germany,False,False,False,Numbered to 99,Soccer
+9,Tunnel Vision,Leonardo Bonucci,Juventus,False,False,False,Numbered to 99,Soccer
+10,Tunnel Vision,James Maddison,Leicester City,False,False,False,Numbered to 99,Soccer
+11,Tunnel Vision,Allan Saint-Maximin,Newcastle United,False,False,False,Numbered to 99,Soccer
+12,Tunnel Vision,Jose Sa,Olympiacos FC,False,False,False,Numbered to 99,Soccer
+13,Tunnel Vision,Angel Di Maria,Paris Saint-Germain,False,False,False,Numbered to 99,Soccer
+14,Tunnel Vision,Toni Kroos,Real Madrid,False,False,False,Numbered to 99,Soccer
+15,Tunnel Vision,Rafa Silva,SL Benfica,False,False,False,Numbered to 99,Soccer
+16,Tunnel Vision,Kyle Walker-Peters,Southampton,False,False,False,Numbered to 99,Soccer
+17,Tunnel Vision,Joaquin Correa,SS Lazio,False,False,False,Numbered to 99,Soccer
+18,Tunnel Vision,Vladimir Coufal,Czech Republic,False,False,False,Numbered to 99,Soccer
+19,Tunnel Vision,Michail Antonio,West Ham United,False,False,False,Numbered to 99,Soccer
+20,Tunnel Vision,Adama Traore,Wolverhampton Wanderers,False,False,False,Numbered to 99,Soccer
+1,Vitreous,Andre Onana,AFC Ajax,False,False,False,Numbered to 99,Soccer
+2,Vitreous,Axel Witsel,Belgium,False,False,False,Numbered to 99,Soccer
+3,Vitreous,Philippe Coutinho,Brazil,False,False,False,Numbered to 99,Soccer
+4,Vitreous,Dwight McNeil,Burnley,False,False,False,Numbered to 99,Soccer
+5,Vitreous,Mason Mount,Chelsea FC,False,False,False,Numbered to 99,Soccer
+6,Vitreous,Wilfried Zaha,Crystal Palace,False,False,False,Numbered to 99,Soccer
+7,Vitreous,Cesar Pinares,Chile,False,False,False,Numbered to 99,Soccer
+8,Vitreous,Vinicius Junior,Brazil,False,False,False,Numbered to 99,Soccer
+9,Vitreous,Christian Eriksen,FC Internazionale Milano,False,False,False,Numbered to 99,Soccer
+10,Vitreous,Otavio,FC Porto,False,False,False,Numbered to 99,Soccer
+11,Vitreous,Sofiane Feghouli,Galatasaray AS,False,False,False,Numbered to 99,Soccer
+12,Vitreous,Miguel Almiron,Newcastle United,False,False,False,Numbered to 99,Soccer
+13,Vitreous,Lazar Randjelovic,Olympiacos FC,False,False,False,Numbered to 99,Soccer
+14,Vitreous,Dimitri Payet,Olympique de Marseille,False,False,False,Numbered to 99,Soccer
+15,Vitreous,Mauro Icardi,Paris Saint-Germain,False,False,False,Numbered to 99,Soccer
+16,Vitreous,Luka Modric,Real Madrid,False,False,False,Numbered to 99,Soccer
+17,Vitreous,Giorgio Chiellini,Italy,False,False,False,Numbered to 99,Soccer
+18,Vitreous,Lys Mousset,Sheffield United,False,False,False,Numbered to 99,Soccer
+19,Vitreous,Pizzi,SL Benfica,False,False,False,Numbered to 99,Soccer
+20,Vitreous,Alejandro Grimaldo,SL Benfica,False,False,False,Numbered to 99,Soccer
+21,Vitreous,Manuel Lazzari,SS Lazio,False,False,False,Numbered to 99,Soccer
+22,Vitreous,Alex Kral,Czech Republic,False,False,False,Numbered to 99,Soccer
+23,Vitreous,Fabian Orellana,Chile,False,False,False,Numbered to 99,Soccer
+24,Vitreous,Jordan Ayew,Crystal Palace,False,False,False,Numbered to 99,Soccer
+25,Vitreous,David Alaba,FC Bayern Munich,False,False,False,Numbered to 99,Soccer
+26,Vitreous,David Beckham,Real Madrid,False,False,False,Numbered to 99,Soccer
+27,Vitreous,Goncalo Guedes,Valencia CF,False,False,False,Numbered to 99,Soccer
+28,Vitreous,Callum Robinson,West Bromwich Albion,False,False,False,Numbered to 99,Soccer
+29,Vitreous,Pablo Fornals,West Ham United,False,False,False,Numbered to 99,Soccer
+30,Vitreous,Ruben Neves,Wolverhampton Wanderers,False,False,False,Numbered to 99,Soccer
+1,Volcanic Material Signatures,Alfred Finnbogason,Olympiacos FC,False,True,True,Numbered to 149,Soccer
+2,Volcanic Material Signatures,Alvaro Morata,Juventus,False,True,True,Numbered to 20,Soccer
+3,Volcanic Material Signatures,Antonio Candreva,Italy,False,True,True,Numbered to 99,Soccer
+4,Volcanic Material Signatures,Arda Turan,Galatasaray AS,False,True,True,Numbered to 20,Soccer
+5,Volcanic Material Signatures,Carlos Bacca,Colombia,False,True,True,Numbered to 20,Soccer
+6,Volcanic Material Signatures,David Villa,Spain,False,True,True,Numbered to 20,Soccer
+8,Volcanic Material Signatures,Javier Mascherano,Argentina,False,True,True,Numbered to 20,Soccer
+9,Volcanic Material Signatures,Joao Felix,Atletico de Madrid,False,True,True,Numbered to 20,Soccer
+10,Volcanic Material Signatures,Jose Luis Gaya,Spain,False,True,True,Numbered to 99,Soccer
+11,Volcanic Material Signatures,Miroslav Klose,SS Lazio,False,True,True,Numbered to 20,Soccer
+12,Volcanic Material Signatures,Renato Sanches,Portugal,False,True,True,Numbered to 149,Soccer
+13,Volcanic Material Signatures,Steven Davis,Southampton,False,True,True,Numbered to 149,Soccer
+14,Volcanic Material Signatures,Virgil van Dijk,Liverpool FC,False,True,True,Numbered to 99,Soccer
+16,Volcanic Material Signatures,Guillermo Ochoa,Club America,False,True,True,Numbered to 20,Soccer
+17,Volcanic Material Signatures,Luca Antonelli,Italy,False,True,True,Numbered to 147,Soccer
+18,Volcanic Material Signatures,Adil Rami,Olympique de Marseille,False,True,True,Numbered to 149,Soccer
+19,Volcanic Material Signatures,Miguel Layun,FC Porto,False,True,True,Numbered to 20,Soccer
+20,Volcanic Material Signatures,James Ward-Prowse,Southampton,False,True,True,Numbered to 149,Soccer
+21,Volcanic Material Signatures,Aaron Wan-Bissaka,Manchester United,False,True,True,Numbered to 149,Soccer
+22,Volcanic Material Signatures,Felipe Melo,FC Internazionale Milano,False,True,True,Numbered to 149,Soccer
+23,Volcanic Material Signatures,Gonzalo Martinez,Argentina,False,True,True,Numbered to 105,Soccer
+24,Volcanic Material Signatures,Grzegorz Krychowiak,Paris Saint-Germain,False,True,True,Numbered to 149,Soccer
+25,Volcanic Material Signatures,Ignazio Abate,Italy,False,True,True,Numbered to 99,Soccer
+26,Volcanic Material Signatures,Iker Casillas,FC Porto,False,True,True,Numbered to 20,Soccer
+27,Volcanic Material Signatures,Jesus Corona,FC Porto,False,True,True,Numbered to 149,Soccer
+28,Volcanic Material Signatures,Kevin Strootman,Olympique de Marseille,False,True,True,Numbered to 149,Soccer
+29,Volcanic Material Signatures,Koke,Atletico de Madrid,False,True,True,Numbered to 99,Soccer
+30,Volcanic Material Signatures,Stefano Mauri,SS Lazio,False,True,True,Numbered to 149,Soccer
+31,Volcanic Material Signatures,Stephan El Shaarawy,Italy,False,True,True,Numbered to 99,Soccer
+32,Volcanic Material Signatures,Thomas Muller,FC Bayern Munich,False,True,True,Numbered to 20,Soccer
+33,Volcanic Material Signatures,Xavi Hernandez,FC Barcelona,False,True,True,Numbered to 20,Soccer
+35,Volcanic Material Signatures,Nick Pope,Burnley,False,True,True,Numbered to 4,Soccer
+36,Volcanic Material Signatures,Jordan Henderson,Liverpool FC,False,True,True,Numbered to 20,Soccer
+37,Volcanic Material Signatures,Kasper Schmeichel,Leicester City,False,True,True,Numbered to 49,Soccer
+38,Volcanic Material Signatures,Dean Henderson,Manchester United,False,True,True,Numbered to 20,Soccer
+39,Volcanic Material Signatures,Raul Jimenez,Wolverhampton Wanderers,False,True,True,Numbered to 20,Soccer
+40,Volcanic Material Signatures,Harry Kane,Tottenham Hotspur,False,True,True,Numbered to 20,Soccer
