@@ -1,0 +1,40 @@
+2022-23 Panini Chronicles Soccer is a three-league mega-product, bundling dozens of Panini brand
+names into one release and splitting each one across Spain's La Liga, England's Premier League, and
+Italy's Serie A. 22 brands x 3 leagues = 66 subsets, 1,485 cards total. Release date: July 7, 2023.
+
+BASE/INSERT BRANDS (no auto/relic, 13 brands x 3 leagues = 39 subsets): Certified, Chronicles,
+Contenders Optic Rookie Ticket, Dynagon, Essentials, Gala Rookies, Illusions, Origins, Panini,
+Phoenix, Playoff, Prizm, and XR. Most share a similar ~10-color parallel ladder per league (exact
+colors and print runs vary slightly by brand family - e.g. Astro/Lasers naming for the "Panini-style"
+brands, Mojo/Ice naming for the "Prizm-style" brands). Gala Rookies carries no parallels at all - a
+flat #/8 serial-numbered short-print rookie insert, recorded as a "Numbered to 8" note on every card.
+Illusions' top parallel tier is additionally rebranded "Trophy Collection" (Trophy Collection
+Silver/Red/Blue/Gold/Platinum) layered on top of its own five standard colors.
+
+AUTOGRAPH BRANDS (3 brands x 3 leagues = 9 subsets): Contenders Autographs, Origins Autographs, and
+Limited Jersey Autos (which also carries a player-worn swatch, so it is flagged as both autograph and
+relic). All three carry PER-CARD serial numbers even at the unparalleled base tier - e.g. a Contenders
+Autographs La Liga card might read #/4, #/44, or #/299 depending on the player - sourced directly from
+the official spreadsheet's own per-row Seq column and recorded as a "Numbered to N" note on each card,
+the same convention used for 2020-21 Obsidian's heavily serial-numbered hits.
+
+MEMORABILIA BRANDS (6 brands x 3 leagues = 18 subsets): Absolute Tools of the Trade, Zenith Color
+Guard, Cornerstones, Elements Fusion Swatches, Gold Standard Gold Rush, and Crown Royal Silhouettes
+(Limited Jersey Autos above also qualifies as a relic). Like the three autograph brands, these also
+carry per-card base-tier serial numbers recorded as "Numbered to N" notes rather than a flat parallel.
+A spreadsheet-template quirk duplicates the same player's name twice with a "/" separator on every
+row of these dual-swatch-window relic brands (e.g. "Thomas Lemar/Thomas Lemar") - confirmed as a
+same-name artifact (never two different players) and collapsed to the single real name during import.
+
+SHORT-PRINT / "NOT IN EVERY PARALLEL" GAPS: several hit brands are explicitly short-printed within
+their own colored tiers relative to their base-tier count (e.g. Cornerstones' and Limited Jersey
+Autos' Gold/Silver tiers run fewer cards than their own base count), and CardboardConnection flags
+specific named exceptions directly ("Ronaldo only in Platinum" for Limited Jersey Autos La Liga and
+Zenith Color Guard La Liga; "Amadou Onana only in Platinum" for Gold Standard Gold Rush Premier
+League). These are documented here as known source-confirmed gaps rather than modeled structurally,
+since the parallels.csv schema has no per-card granularity to represent "this parallel doesn't exist
+for this specific card."
+
+DATA SOURCE: the official Panini/CardboardConnection checklist spreadsheet (12,327 raw rows across
+518 unique Card Set names), cross-checked against CardboardConnection's own written checklist page;
+every subset's card count matched exactly between the two sources.

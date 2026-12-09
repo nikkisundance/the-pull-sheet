@@ -1,0 +1,38 @@
+2022-23 Panini Donruss Soccer is the follow-up to the "Road to Qatar" release, now covering the
+global club/international calendar after the 2022 World Cup. 17 subsets, 650 cards total: Base
+(175), Rated Rookies (25), 1992 Donruss Tribute (25), Craftsmen (25), Elite Series (25), Kaboom!
+(25), Kit Kings (50), Kit Series (50), Net Marvels (25), Night Moves (25), Pitch Kings (25), Rookie
+Kings (25), The Rookies (25), Zero Gravity (25), Signature Series (45), The Beautiful Game
+Autographs (45), and The Beautiful Game Dual Autographs (10).
+
+DATA SOURCE: the official Panini/CardboardConnection checklist spreadsheet, cross-checked against
+CardboardConnection's own written checklist page; every subset's card count matched exactly between
+the two sources.
+
+BASE/OPTIC FINISHES: Base and Rated Rookies are each issued in a standard Donruss finish and a
+separate "Optic" chrome finish sharing the same card numbers and player pool. As with 2021-22
+Donruss, Optic's full color ladder (Optic, Optic Blue, Optic Dragon, the Ice/Mojo tiers, etc.) is
+folded directly into Base's/Rated Rookies' own parallels.csv list alongside the standard numbered
+colors, rather than shipped as a duplicate subset.
+
+INSERT PARALLELS: the ten simple inserts (1992 Donruss Tribute, Craftsmen, Elite Series, Net
+Marvels, Pitch Kings, Rookie Kings, The Rookies, Zero Gravity) each carry the same six-color ladder
+(Green/Orange/Silver unnumbered, Purple #/25, Pink #/5, Black 1-of-1). Kaboom! and Night Moves have
+no parallel structure at all - pure unnumbered short-print inserts. Pitch Kings Purple is short one
+card versus its own base tier (24 vs. 25) per the source spreadsheet - a known short-print gap, not
+a data error.
+
+AUTOGRAPH/RELIC PRINT RUNS: for Signature Series, The Beautiful Game Autographs, and The Beautiful
+Game Dual Autographs, the Blue, Gold, Red, and Dragon colors are stated by CardboardConnection only
+as a range ("#/99 or less", etc.) because the real print run varies card-to-card, confirmed directly
+against the spreadsheet (the same color tier shows different exact numbers from card to card); those
+colors ship with a blank print_run per house convention rather than a guessed number. Black is a true
+1-of-1 and Green Ice/Orange Ice are genuinely unnumbered on every source, so those ship as-is. The
+same ambiguous-vs-true-1-of-1 split applies to Kit Kings' and Kit Series' "Gold" (varies, left blank)
+and "Black" (always a true 1-of-1) relic tiers.
+
+THE BEAUTIFUL GAME DUAL AUTOGRAPHS: all 10 cards are unnumbered at the base (unparalleled) tier this
+year, with Gold #/5 or less, Red #/10 or less, Dragon #/8 or less, Blue #/15 or less, Black 1/1, and
+Green Ice/Orange Ice unnumbered as parallels. Unlike the 2021-22 release, this year's spreadsheet
+already delimits each pair cleanly with a "/" separator (e.g. "Charles De Ketelaere/Kaka"), so no
+hand-transcription from prose was needed.

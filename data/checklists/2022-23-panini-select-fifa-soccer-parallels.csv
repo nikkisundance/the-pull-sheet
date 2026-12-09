@@ -1,0 +1,123 @@
+subset,name,print_run,is_autograph,is_relic
+Autographed Memorabilia,Black,1,True,True
+Autographed Memorabilia,Blue Pulsar,,True,True
+Autographed Memorabilia,Gold,,True,True
+Autographed Memorabilia,Green,,True,True
+Autographed Memorabilia,Peacock,,True,True
+Autographed Memorabilia,Purple,,True,True
+Autographed Memorabilia,Tie-Dye,,True,True
+Field Level,Black,1,False,False
+Field Level,Blue,,False,False
+Field Level,Checkerboard,,False,False
+Field Level,Gold,10,False,False
+Field Level,Gold Mojo,10,False,False
+Field Level,Gold Wave,10,False,False
+Field Level,Green,5,False,False
+Field Level,Multi-Color,,False,False
+Field Level,Orange,60,False,False
+Field Level,Peacock,,False,False
+Field Level,Purple,75,False,False
+Field Level,Purple Mojo,,False,False
+Field Level,Red,,False,False
+Field Level,Red Wave,,False,False
+Field Level,Silver,,False,False
+Field Level,Tie-Dye,49,False,False
+Field Level,White,20,False,False
+Field Level,Zebra,25,False,False
+Mezzanine,Black,1,False,False
+Mezzanine,Blue,,False,False
+Mezzanine,Checkerboard,,False,False
+Mezzanine,Gold,10,False,False
+Mezzanine,Gold Mojo,10,False,False
+Mezzanine,Gold Wave,10,False,False
+Mezzanine,Green,5,False,False
+Mezzanine,Multi-Color,,False,False
+Mezzanine,Orange,60,False,False
+Mezzanine,Peacock,,False,False
+Mezzanine,Purple,75,False,False
+Mezzanine,Purple Mojo,,False,False
+Mezzanine,Red,,False,False
+Mezzanine,Red Wave,,False,False
+Mezzanine,Silver,,False,False
+Mezzanine,Tie-Dye,49,False,False
+Mezzanine,White,20,False,False
+Mezzanine,Zebra,25,False,False
+Terrace,Black,1,False,False
+Terrace,Blue,,False,False
+Terrace,Checkerboard,,False,False
+Terrace,Gold,10,False,False
+Terrace,Gold Mojo,10,False,False
+Terrace,Gold Wave,10,False,False
+Terrace,Green,5,False,False
+Terrace,Multi-Color,,False,False
+Terrace,Orange,60,False,False
+Terrace,Peacock,,False,False
+Terrace,Purple,75,False,False
+Terrace,Purple Mojo,,False,False
+Terrace,Red,,False,False
+Terrace,Red Wave,,False,False
+Terrace,Silver,,False,False
+Terrace,Tie-Dye,49,False,False
+Terrace,White,20,False,False
+Terrace,Zebra,25,False,False
+Dual Swatches,Black,1,False,True
+Dual Swatches,Gold,10,False,True
+Dual Swatches,Green,5,False,True
+Dual Swatches,Purple,49,False,True
+Dual Swatches,Tie-Dye,25,False,True
+Equalizers,Black,1,False,False
+Equalizers,Gold,10,False,False
+Equalizers,Green,5,False,False
+Equalizers,Peacock,,False,False
+Equalizers,Pink,25,False,False
+Jumbo Swatches,Black,1,False,True
+Jumbo Swatches,Gold,,False,True
+Jumbo Swatches,Green,,False,True
+Jumbo Swatches,Purple,,False,True
+Jumbo Swatches,Tie-Dye,,False,True
+Pitchside Signatures,Blue Pulsar,,True,False
+Pitchside Signatures,Gold,,True,False
+Pitchside Signatures,Green,,True,False
+Pitchside Signatures,Peacock,,True,False
+Pitchside Signatures,Purple,,True,False
+Pitchside Signatures,Tie-Dye,,True,False
+Pitchside Signatures,Black,1,True,False
+Select Future,Black,1,False,False
+Select Future,Gold,10,False,False
+Select Future,Green,5,False,False
+Select Future,Peacock,,False,False
+Select Future,Pink,25,False,False
+Select Memorabilia,Black,1,False,True
+Select Memorabilia,Gold,,False,True
+Select Memorabilia,Green,,False,True
+Select Memorabilia,Purple,,False,True
+Select Memorabilia,Tie-Dye,,False,True
+Select Signatures,Black,1,True,False
+Select Signatures,Blue Pulsar,,True,False
+Select Signatures,Gold,,True,False
+Select Signatures,Green,,True,False
+Select Signatures,Peacock,,True,False
+Select Signatures,Purple,,True,False
+Select Signatures,Tie-Dye,,True,False
+Select Stars,Black,1,False,False
+Select Stars,Gold,10,False,False
+Select Stars,Green,5,False,False
+Select Stars,Peacock,,False,False
+Select Stars,Pink,25,False,False
+Select Swatches,Black,1,False,True
+Select Swatches,Gold,,False,True
+Select Swatches,Green,,False,True
+Select Swatches,Purple,,False,True
+Select Swatches,Tie-Dye,,False,True
+Signatures,Black,1,True,False
+Signatures,Blue Pulsar,,True,False
+Signatures,Gold,,True,False
+Signatures,Green,,True,False
+Signatures,Peacock,,True,False
+Signatures,Purple,,True,False
+Signatures,Tie-Dye,,True,False
+Unstoppable,Black,1,False,False
+Unstoppable,Gold,10,False,False
+Unstoppable,Green,5,False,False
+Unstoppable,Peacock,,False,False
+Unstoppable,Pink,25,False,False
