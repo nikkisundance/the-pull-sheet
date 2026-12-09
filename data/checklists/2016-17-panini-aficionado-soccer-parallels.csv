@@ -1,0 +1,33 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Artist's Proof,,False,False
+Base,First Kick,,False,False
+Base,Artist's Proof Red,99,False,False
+Base,Artist's Proof Bronze,49,False,False
+Base,Artist's Proof Gold,1,False,False
+Global Reach,Artist's Proof,,False,False
+Global Reach,Artist's Proof Red,99,False,False
+Global Reach,Artist's Proof Bronze,49,False,False
+Global Reach,Artist's Proof Gold,1,False,False
+Endorsements Autographs,Artist's Proof Red,99,True,False
+Endorsements Autographs,Artist's Proof Bronze,49,True,False
+Endorsements Autographs,Artist's Proof Gold,1,True,False
+Authentics Relics,Prime,25,False,True
+Dual Authentics Relics,Prime,25,False,True
+First Impressions Autographs,Artist's Proof Red,75,True,False
+First Impressions Autographs,Artist's Proof Bronze,49,True,False
+First Impressions Autographs,Artist's Proof Gold,1,True,False
+Heroes,Artist's Proof,,False,False
+Heroes,Artist's Proof Red,99,False,False
+Heroes,Artist's Proof Bronze,49,False,False
+Heroes,Artist's Proof Gold,1,False,False
+International Ink Autographs,Artist's Proof Red,75,True,False
+International Ink Autographs,Artist's Proof Bronze,49,True,False
+International Ink Autographs,Artist's Proof Gold,1,True,False
+Magic Numbers,Artist's Proof,,False,False
+Magic Numbers,Artist's Proof Red,99,False,False
+Magic Numbers,Artist's Proof Bronze,49,False,False
+Magic Numbers,Artist's Proof Gold,1,False,False
+Power Surge,Artist's Proof,,False,False
+Power Surge,Artist's Proof Red,99,False,False
+Power Surge,Artist's Proof Bronze,49,False,False
+Power Surge,Artist's Proof Gold,1,False,False

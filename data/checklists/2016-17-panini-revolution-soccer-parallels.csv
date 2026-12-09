@@ -1,0 +1,35 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Astro,,False,False
+Base,Fractal,,False,False
+Base,Hyperplaid,,False,False
+Base,Infinite,,False,False
+Base,Sunburst,,False,False
+Base,Galactic,,False,False
+Base,Cosmic,100,False,False
+Base,Magna,49,False,False
+Base,Disco,25,False,False
+Autograph,Magna,49,True,False
+Autograph,Disco,25,True,False
+Autograph,Kaleido,1,True,False
+On the Rise,Astro,,False,False
+On the Rise,Fractal,,False,False
+On the Rise,Galactic,,False,False
+On the Rise,Cosmic,100,False,False
+On the Rise,Magna,49,False,False
+On the Rise,Disco,25,False,False
+Revolutionaries,Astro,,False,False
+Revolutionaries,Fractal,,False,False
+Revolutionaries,Galactic,,False,False
+Revolutionaries,Cosmic,100,False,False
+Revolutionaries,Magna,49,False,False
+Revolutionaries,Disco,25,False,False
+Showstoppers,Galactic,,False,False
+Star-Gazing,Astro,,False,False
+Star-Gazing,Fractal,,False,False
+Star-Gazing,Galactic,,False,False
+Star-Gazing,Cosmic,100,False,False
+Star-Gazing,Magna,49,False,False
+Star-Gazing,Disco,25,False,False
+Vortex,Magna,49,False,False
+Vortex,Disco,25,False,False
+Vortex,Kaleido,1,False,False
