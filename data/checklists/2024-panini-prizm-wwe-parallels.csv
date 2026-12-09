@@ -1,0 +1,153 @@
+subset,name,print_run,is_autograph,is_relic
+Base Horizontal,Green Prizms,,false,false
+Base Horizontal,Green Ice Prizms,,false,false
+Base Horizontal,Ice Prizms,,false,false
+Base Horizontal,Ruby Wave Prizms,,false,false
+Base Horizontal,Silver Prizms,,false,false
+Base Horizontal,Pulsar Prizms,499,false,false
+Base Horizontal,Red Pulsar Prizms,399,false,false
+Base Horizontal,Red Prizms,299,false,false
+Base Horizontal,Blue Prizms,199,false,false
+Base Horizontal,Premium Box Set Prizms,199,false,false
+Base Horizontal,Purple Prizms,149,false,false
+Base Horizontal,Orange Prizms,99,false,false
+Base Horizontal,Blue Pulsar Prizms,75,false,false
+Base Horizontal,Teal Prizms,49,false,false
+Base Horizontal,WrestleMania Prizms,40,false,false
+Base Horizontal,Green Pulsar Prizms,25,false,false
+Base Horizontal,Mojo Prizms,25,false,false
+Base Horizontal,Blue Shimmer FOTL Prizms,11,false,false
+Base Horizontal,Gold Prizms,10,false,false
+Base Horizontal,Lucky Envelopes Prizms,8,false,false
+Base Horizontal,Gold Shimmer FOTL Prizms,5,false,false
+Base Horizontal,Premium Box Set Gold Prizms,5,false,false
+Base Horizontal,Black Prizms,1,false,false
+Base Horizontal,Black Finite Prizms,1,false,false
+Base Horizontal,White Sparkle Prizms,1,false,false
+Base Vertical,Green Prizms,,false,false
+Base Vertical,Green Ice Prizms,,false,false
+Base Vertical,Ice Prizms,,false,false
+Base Vertical,Ruby Wave Prizms,,false,false
+Base Vertical,Silver Prizms,,false,false
+Base Vertical,Pulsar Prizms,499,false,false
+Base Vertical,Red Pulsar Prizms,399,false,false
+Base Vertical,Red Prizms,299,false,false
+Base Vertical,Blue Prizms,199,false,false
+Base Vertical,Premium Box Set Prizms,199,false,false
+Base Vertical,Purple Prizms,149,false,false
+Base Vertical,Orange Prizms,99,false,false
+Base Vertical,Blue Pulsar Prizms,75,false,false
+Base Vertical,Teal Prizms,49,false,false
+Base Vertical,WrestleMania Prizms,40,false,false
+Base Vertical,Green Pulsar Prizms,25,false,false
+Base Vertical,Mojo Prizms,25,false,false
+Base Vertical,Blue Shimmer FOTL Prizms,11,false,false
+Base Vertical,Gold Prizms,10,false,false
+Base Vertical,Lucky Envelopes Prizms,8,false,false
+Base Vertical,Gold Shimmer FOTL Prizms,5,false,false
+Base Vertical,Premium Box Set Gold Prizms,5,false,false
+Base Vertical,Black Prizms,1,false,false
+Base Vertical,Black Finite Prizms,1,false,false
+Base Vertical,White Sparkle Prizms,1,false,false
+Base Horizontal Under Card Variation,Under Card Prizms,,false,false
+Base Horizontal Under Card Variation,Under Card Red Prizms,99,false,false
+Base Horizontal Under Card Variation,Under Card Green Prizms,49,false,false
+Base Horizontal Under Card Variation,Under Card Blue Prizms,25,false,false
+Base Horizontal Under Card Variation,Under Card Gold Prizms,10,false,false
+Base Horizontal Under Card Variation,Under Card Black Prizms,1,false,false
+Base Vertical Under Card Variation,Under Card Prizms,,false,false
+Base Vertical Under Card Variation,Under Card Red Prizms,99,false,false
+Base Vertical Under Card Variation,Under Card Green Prizms,49,false,false
+Base Vertical Under Card Variation,Under Card Blue Prizms,25,false,false
+Base Vertical Under Card Variation,Under Card Gold Prizms,10,false,false
+Base Vertical Under Card Variation,Under Card Black Prizms,1,false,false
+Champion Signatures,Green Prizms,,true,false
+Champion Signatures,Under Card Prizms,,true,false
+Champion Signatures,Red Prizms,99,true,false
+Champion Signatures,Blue Prizms,49,true,false
+Champion Signatures,Mojo Prizms,25,true,false
+Champion Signatures,Gold Prizms,10,true,false
+Champion Signatures,Under Card Gold Prizms,10,true,false
+Champion Signatures,Green Pulsar Prizms,10,true,false
+Champion Signatures,Gold Shimmer FOTL Prizms,3,true,false
+Champion Signatures,Black Prizms,1,true,false
+Champion Signatures,White Sparkle Prizms,1,true,false
+Legendary Signatures,Green Prizms,,true,false
+Legendary Signatures,Under Card Prizms,,true,false
+Legendary Signatures,Red Prizms,99,true,false
+Legendary Signatures,Blue Prizms,49,true,false
+Legendary Signatures,Mojo Prizms,25,true,false
+Legendary Signatures,Gold Prizms,10,true,false
+Legendary Signatures,Under Card Gold Prizms,10,true,false
+Legendary Signatures,Green Pulsar Prizms,10,true,false
+Legendary Signatures,Gold Shimmer FOTL Prizms,3,true,false
+Legendary Signatures,Black Prizms,1,true,false
+Legendary Signatures,White Sparkle Prizms,1,true,false
+Sensational Signatures,Green Prizms,,true,false
+Sensational Signatures,Under Card Prizms,,true,false
+Sensational Signatures,Red Prizms,99,true,false
+Sensational Signatures,Blue Prizms,49,true,false
+Sensational Signatures,Mojo Prizms,25,true,false
+Sensational Signatures,Gold Prizms,10,true,false
+Sensational Signatures,Under Card Gold Prizms,10,true,false
+Sensational Signatures,Green Pulsar Prizms,10,true,false
+Sensational Signatures,Gold Shimmer FOTL Prizms,3,true,false
+Sensational Signatures,Black Prizms,1,true,false
+Sensational Signatures,White Sparkle Prizms,1,true,false
+Superstar Autographs,Green Prizms,,true,false
+Superstar Autographs,Under Card Prizms,,true,false
+Superstar Autographs,Red Prizms,99,true,false
+Superstar Autographs,Blue Prizms,49,true,false
+Superstar Autographs,Mojo Prizms,25,true,false
+Superstar Autographs,Gold Prizms,10,true,false
+Superstar Autographs,Under Card Gold Prizms,10,true,false
+Superstar Autographs,Green Pulsar Prizms,10,true,false
+Superstar Autographs,Gold Shimmer FOTL Prizms,3,true,false
+Superstar Autographs,Black Prizms,1,true,false
+Superstar Autographs,White Sparkle Prizms,1,true,false
+Throwback Signatures,Green Prizms,,true,false
+Throwback Signatures,Under Card Prizms,,true,false
+Throwback Signatures,Red Prizms,99,true,false
+Throwback Signatures,Blue Prizms,49,true,false
+Throwback Signatures,Mojo Prizms,25,true,false
+Throwback Signatures,Gold Prizms,10,true,false
+Throwback Signatures,Under Card Gold Prizms,10,true,false
+Throwback Signatures,Green Pulsar Prizms,10,true,false
+Throwback Signatures,Gold Shimmer FOTL Prizms,3,true,false
+Throwback Signatures,Black Prizms,1,true,false
+Throwback Signatures,White Sparkle Prizms,1,true,false
+Iconic Rivals Dual Autographs,Gold Prizms,10,true,false
+Iconic Rivals Dual Autographs,Gold Shimmer FOTL Prizms,3,true,false
+Iconic Rivals Dual Autographs,Black Prizms,1,true,false
+Emergent,Green Prizms,,false,false
+Emergent,Under Card Prizms,,false,false
+Emergent,Silver Prizms,,false,false
+Emergent,Green Pulsar Prizms,25,false,false
+Emergent,Mojo Prizms,25,false,false
+Emergent,Gold Prizms,10,false,false
+Emergent,Under Card Gold Prizms,10,false,false
+Emergent,Black Prizms,1,false,false
+Prizmatic Entrances,Green Prizms,,false,false
+Prizmatic Entrances,Under Card Prizms,,false,false
+Prizmatic Entrances,Silver Prizms,,false,false
+Prizmatic Entrances,Green Pulsar Prizms,25,false,false
+Prizmatic Entrances,Mojo Prizms,25,false,false
+Prizmatic Entrances,Gold Prizms,10,false,false
+Prizmatic Entrances,Under Card Gold Prizms,10,false,false
+Prizmatic Entrances,Black Prizms,1,false,false
+Rumble Performances,Green Prizms,,false,false
+Rumble Performances,Under Card Prizms,,false,false
+Rumble Performances,Silver Prizms,,false,false
+Rumble Performances,Green Pulsar Prizms,25,false,false
+Rumble Performances,Mojo Prizms,25,false,false
+Rumble Performances,Gold Prizms,10,false,false
+Rumble Performances,Under Card Gold Prizms,10,false,false
+Rumble Performances,Black Prizms,1,false,false
+WrestleMania Moments,Green Prizms,,false,false
+WrestleMania Moments,Under Card Prizms,,false,false
+WrestleMania Moments,Silver Prizms,,false,false
+WrestleMania Moments,Green Pulsar Prizms,25,false,false
+WrestleMania Moments,Mojo Prizms,25,false,false
+WrestleMania Moments,Gold Prizms,10,false,false
+WrestleMania Moments,Under Card Gold Prizms,10,false,false
+WrestleMania Moments,Black Prizms,1,false,false
