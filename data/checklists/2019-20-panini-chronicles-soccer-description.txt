@@ -1,0 +1,96 @@
+2019-20 Panini Chronicles Soccer
+Release date: July 8, 2020. A "brand mashup" release: each box contains three
+league-specific mini-boxes (Premier League, Serie A, La Liga), each built around a
+different classic Panini/Donruss design.
+
+Source: official checklist spreadsheet linked from CardboardConnection
+(https://www.cardboardconnection.com/2019-20-panini-chronicles-soccer-cards),
+downloaded directly from https://cconnect.s3.amazonaws.com/ rather than scraped from
+the page (5,277 rows, every base card, parallel tier, and insert/autograph subset).
+Sample card images sourced from the same cconnect.s3.amazonaws.com bucket.
+
+BASE SETS (440 cards total, numbered continuously across the four design themes)
+- Base Donruss (200 cards, #1-200): Premier League, all 20 clubs.
+  Parallels: Mosaic (unnumbered); Press Proof Orange (unnumbered); Press Proof
+  Purple (Tmall-exclusive); Press Proof Red /99; Press Proof Blue /75; Press Proof
+  Green /50; Press Proof Gold /25; Press Proof Black 1/1.
+- Base Prestige (100 cards, #201-300): Serie A.
+  Parallels ("Xtra Points"): Blue, Orange (unnumbered); Red (Tmall-exclusive);
+  Purple /199; Green /55; Platinum /25; Black 1/1.
+- Premier League Prizm Update (40 cards, #301-340): a Premier League rookie/
+  update subset using Prizm-style card design, reusing the same number range
+  logic as the other bases.
+  Parallels: Prizm (unnumbered); Blue Ice /99; Gold Prizm /10; Gold Vinyl /5;
+  Black 1/1.
+- Base Panini (100 cards, #341-440): La Liga.
+  Parallels: Blue, Green (unnumbered); Red (Tmall-exclusive); Purple /105;
+  Silver /50; Canvas /35; Gold 1/1.
+
+BASE-NUMBERED AUTOGRAPH SUBSETS (reuse the base card numbers above)
+- Base Donruss Signature Edition (20 cards): each card's own print run varies by
+  player (recorded per card in notes, e.g. "Numbered to 250"). Parallels:
+  Gold #/10 (not available for every player), Platinum 1/1.
+- Base Prestige Xtra Points Signatures (6 cards): per-card print run in notes.
+  Parallels: Platinum #/10, Black 1/1.
+- Base Panini Signatures (15 cards): per-card print run in notes. Parallels:
+  Silver #/10, Gold 1/1.
+
+OTHER AUTOGRAPH / MEMORABILIA SUBSETS
+- Absolute Autographs (10 cards, legends, multi-league): Parallels Blue /49,
+  Red /51, Purple 1/1.
+- Absolute Tools of the Trade (20 cards, memorabilia): per-card print run in
+  notes (varies, as low as 1/1). Parallels: Prime (card-by-card print run, left
+  blank at the tier level — see Data Notes), Platinum 1/1.
+- Contenders Rookie Ticket Autographs (7 cards, serial #/99) and Contenders
+  Historic Rookie Ticket Autographs (9 cards, serial #/25 — a retro-design
+  insert featuring retired stars like Messi, Ronaldo and Buffon, not actual
+  rookies despite the "Rookie Ticket" branding): Parallels Cracked Ice #/23,
+  Championship 1/1.
+- Cornerstones (18 cards): per-card print run in notes. Parallels: Prime
+  (card-by-card, left blank), Platinum 1/1.
+- Crown Royale Silhouettes (26 cards, autograph + patch relic): per-card print
+  run in notes (as high as #/199). Parallels: Prime (card-by-card, left blank),
+  Platinum 1/1.
+- Elite Autographs (21 cards): Parallels Purple 1/1; Aspirations and Status
+  print runs vary by player (left blank at the tier level).
+- Limited Jersey Autographs (25 cards, jersey-swatch autographs): per-card print
+  run in notes. Parallels: Prime (card-by-card, left blank), Platinum 1/1.
+- Double Coverage (15 cards, two-player dual-swatch relics, Serie A pairings —
+  players and teams ";"-joined): Parallels Prime (card-by-card, left blank),
+  Platinum 1/1.
+- Elite Throwback Threads (10 cards, relic), Fabric of the Game (15 cards,
+  relic, La Liga), Rise'N Shine (20 cards, relic, Premier League): Parallels
+  Prime (card-by-card, left blank), Platinum 1/1.
+- Threads (20 cards) and Treble Threads (20 cards): relic inserts, no parallels
+  listed on the source.
+
+PURE INSERTS (no base-numbering reuse, no autograph/relic)
+- Absolute (10), Contenders Rookie Ticket (40), Contenders Historic Rookie
+  Ticket (10), Elite (40, Serie A), Illusions (10), XR Rookies (20): share a
+  "rainbow" parallel ladder of Blue/Green/Orange/Purple/Red (unnumbered) plus
+  Gold #/10 where listed; Elite additionally carries Aspirations and Status
+  tiers whose print run varies by player (left blank).
+- Forza (20, Hobby-only, Serie A, 1 per case) and Fuego (20, Hobby-only, La
+  Liga, 1 per case): no parallels.
+- Gala Rookies (20 cards, serial #/8): no further parallels.
+- Pitch Kings (10 base cards) plus Pitch Kings - Rookies I/II/III/IV (10 cards
+  each, 50 total): modeled as five separate subsets since the source spreadsheet
+  keeps them as five distinct card-number ranges rather than one continuous list.
+- Titan (20, Premier League): Parallels Prizm (unnumbered), Blue Ice /99, Gold
+  Prizm /10, Gold Vinyl /5, Black 1/1.
+
+DATA NOTES
+- "Prime" parallel tiers across the relic subsets above (Absolute Tools of the
+  Trade, Cornerstones, Crown Royale Silhouettes, Limited Jersey Autographs,
+  Double Coverage, Elite Throwback Threads, Fabric of the Game, Rise'N Shine)
+  have a print run that varies by individual card rather than being uniform
+  across the tier (as low as #/5 for some players, as high as #/50 for others)
+  — left blank rather than stating a single number that wouldn't hold for every
+  card.
+- Contenders Historic Rookie Ticket (and its Autographs subset) is a retro
+  design reprinting retired/legendary players, not a rookie-designation insert —
+  is_rookie is left False for these despite the "Rookie Ticket" name, consistent
+  with the actual (legend-heavy) checklist.
+- Both "Dual" relic subsets in this release (Double Coverage, which is
+  genuinely a two-player card) should not be confused with the single-player
+  "Absolute Tools of the Trade" memorabilia cards.

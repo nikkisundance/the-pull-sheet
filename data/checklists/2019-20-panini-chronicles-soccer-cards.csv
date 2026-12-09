@@ -1,0 +1,978 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+105,Base Donruss Signature Edition,Aaron Wan-Bissaka,Manchester United,False,True,False,Numbered to 400,Soccer
+111,Base Donruss Signature Edition,Marcus Rashford,Manchester United,False,True,False,Numbered to 300,Soccer
+116,Base Donruss Signature Edition,Javier Manquillo,Newcastle United,False,True,False,Numbered to 400,Soccer
+119,Base Donruss Signature Edition,Miguel Almiron,Newcastle United,False,True,False,Numbered to 250,Soccer
+139,Base Donruss Signature Edition,Dean Henderson,Sheffield United,False,True,False,Numbered to 400,Soccer
+154,Base Donruss Signature Edition,Yan Valery,Southampton,False,True,False,Numbered to 300,Soccer
+161,Base Donruss Signature Edition,Toby Alderweireld,Tottenham Hotspur,False,True,False,Numbered to 100,Soccer
+169,Base Donruss Signature Edition,Danny Welbeck,Watford,False,True,False,Numbered to 300,Soccer
+182,Base Donruss Signature Edition,Jack Wilshere,West Ham United,False,True,False,Numbered to 100,Soccer
+183,Base Donruss Signature Edition,Lukasz Fabianski,West Ham United,False,True,False,Numbered to 100,Soccer
+184,Base Donruss Signature Edition,Manuel Lanzini,West Ham United,False,True,False,Numbered to 100,Soccer
+199,Base Donruss Signature Edition,Ruben Neves,Wolverhampton Wanderers,False,True,False,Numbered to 250,Soccer
+42,Base Donruss Signature Edition,Dwight McNeil,Burnley,False,True,False,Numbered to 250,Soccer
+46,Base Donruss Signature Edition,Johann Berg Gudmundsson,Burnley,False,True,False,Numbered to 400,Soccer
+47,Base Donruss Signature Edition,Nick Pope,Burnley,False,True,False,Numbered to 250,Soccer
+53,Base Donruss Signature Edition,Christian Pulisic,Chelsea FC,False,True,False,Numbered to 50,Soccer
+54,Base Donruss Signature Edition,Kepa Arrizabalaga,Chelsea FC,False,True,False,Numbered to 100,Soccer
+59,Base Donruss Signature Edition,Christian Benteke,Crystal Palace,False,True,False,Numbered to 1,Soccer
+73,Base Donruss Signature Edition,Jordan Pickford,Everton,False,True,False,Numbered to 100,Soccer
+92,Base Donruss Signature Edition,Virgil van Dijk,Liverpool FC,False,True,False,Numbered to 100,Soccer
+207,Base Prestige Xtra Points Signatures,Gary Medel,Bologna FC,False,True,False,Numbered to 445,Soccer
+230,Base Prestige Xtra Points Signatures,Stefano Sturaro,Genoa CFC,False,True,False,Numbered to 500,Soccer
+241,Base Prestige Xtra Points Signatures,Aaron Ramsey,Juventus,False,True,False,Numbered to 200,Soccer
+242,Base Prestige Xtra Points Signatures,Cristiano Ronaldo,Juventus,False,True,False,Numbered to 25,Soccer
+256,Base Prestige Xtra Points Signatures,Alessio Romagnoli,AC Milan,False,True,False,Numbered to 500,Soccer
+263,Base Prestige Xtra Points Signatures,Hirving Lozano,SSC Napoli,False,True,False,Numbered to 200,Soccer
+1,Absolute Tools of the Trade,Alvaro Morata,Atlético de Madrid,False,False,True,Numbered to 50,Soccer
+10,Absolute Tools of the Trade,Marco Asensio,Real Madrid CF,False,False,True,Numbered to 1,Soccer
+11,Absolute Tools of the Trade,Gareth Bale,Real Madrid CF,False,False,True,Numbered to 50,Soccer
+12,Absolute Tools of the Trade,Jose Luis Gaya,Valencia CF,False,False,True,Numbered to 99,Soccer
+13,Absolute Tools of the Trade,Thibaut Courtois,Real Madrid CF,False,False,True,Numbered to 50,Soccer
+14,Absolute Tools of the Trade,Koke,Atlético de Madrid,False,False,True,Numbered to 99,Soccer
+15,Absolute Tools of the Trade,Diego Costa,Atlético de Madrid,False,False,True,Numbered to 10,Soccer
+16,Absolute Tools of the Trade,Samuel Umtiti,FC Barcelona,False,False,True,Numbered to 10,Soccer
+17,Absolute Tools of the Trade,Lionel Messi,FC Barcelona,False,False,True,Numbered to 25,Soccer
+18,Absolute Tools of the Trade,Luka Modric,Real Madrid CF,False,False,True,Numbered to 50,Soccer
+19,Absolute Tools of the Trade,Denis Suarez,RC Celta de Vigo,False,False,True,Numbered to 99,Soccer
+2,Absolute Tools of the Trade,Carlos Bacca,Villarreal CF,False,False,True,Numbered to 99,Soccer
+20,Absolute Tools of the Trade,Raphael Varane,Real Madrid CF,False,False,True,Numbered to 99,Soccer
+3,Absolute Tools of the Trade,William Carvalho,Real Betis Balompie,False,False,True,Numbered to 99,Soccer
+4,Absolute Tools of the Trade,Stefano Sturaro,Genoa CFC,False,False,True,Numbered to 99,Soccer
+5,Absolute Tools of the Trade,Matteo Darmian,Parma Calcio 1913,False,False,True,Numbered to 99,Soccer
+6,Absolute Tools of the Trade,Ramiro Funes Mori,Villarreal CF,False,False,True,Numbered to 99,Soccer
+7,Absolute Tools of the Trade,Edin Dzeko,AS Roma,False,False,True,Numbered to 35,Soccer
+8,Absolute Tools of the Trade,Jasper Cillessen,Valencia CF,False,False,True,Numbered to 99,Soccer
+9,Absolute Tools of the Trade,Luis Suarez,FC Barcelona,False,False,True,Numbered to 50,Soccer
+1,Contenders Historic Rookie Ticket Autographs,Lionel Messi,FC Barcelona,False,True,False,,Soccer
+10,Contenders Historic Rookie Ticket Autographs,Daniele De Rossi,AS Roma,False,True,False,,Soccer
+2,Contenders Historic Rookie Ticket Autographs,Neymar Jr,FC Barcelona,False,True,False,,Soccer
+3,Contenders Historic Rookie Ticket Autographs,Mesut Ozil,Real Madrid CF,False,True,False,,Soccer
+4,Contenders Historic Rookie Ticket Autographs,Cristiano Ronaldo,Manchester United,False,True,False,,Soccer
+5,Contenders Historic Rookie Ticket Autographs,Javier Hernandez,Manchester United,False,True,False,,Soccer
+6,Contenders Historic Rookie Ticket Autographs,Cesc Fabregas,Arsenal,False,True,False,,Soccer
+7,Contenders Historic Rookie Ticket Autographs,Luka Modric,Tottenham Hotspur,False,True,False,,Soccer
+8,Contenders Historic Rookie Ticket Autographs,Gianluigi Buffon,Juventus,False,True,False,,Soccer
+16,Contenders Rookie Ticket Autographs,Dwight McNeil,Burnley,True,True,False,,Soccer
+18,Contenders Rookie Ticket Autographs,Mason Mount,Chelsea FC,True,True,False,,Soccer
+21,Contenders Rookie Ticket Autographs,James Maddison,Leicester City,True,True,False,,Soccer
+24,Contenders Rookie Ticket Autographs,Daniel James,Manchester United,True,True,False,,Soccer
+25,Contenders Rookie Ticket Autographs,Diogo Dalot,Manchester United,True,True,False,,Soccer
+27,Contenders Rookie Ticket Autographs,Dean Henderson,Sheffield United,True,True,False,,Soccer
+29,Contenders Rookie Ticket Autographs,Morgan Gibbs-White,Wolverhampton Wanderers,True,True,False,,Soccer
+1,Limited Jersey Autographs,Cristiano Ronaldo,Juventus,False,True,True,Numbered to 25,Soccer
+11,Limited Jersey Autographs,Etrit Berisha,SPAL,False,True,True,Numbered to 99,Soccer
+12,Limited Jersey Autographs,Carlos Bacca,Villarreal CF,False,True,True,Numbered to 99,Soccer
+13,Limited Jersey Autographs,Marco Asensio,Real Madrid CF,False,True,True,Numbered to 10,Soccer
+14,Limited Jersey Autographs,Thibaut Courtois,Real Madrid CF,False,True,True,Numbered to 50,Soccer
+15,Limited Jersey Autographs,Alvaro Morata,Atlético de Madrid,False,True,True,Numbered to 50,Soccer
+16,Limited Jersey Autographs,Jamaal Lascelles,Newcastle United,False,True,True,Numbered to 99,Soccer
+17,Limited Jersey Autographs,Michail Antonio,West Ham United,False,True,True,Numbered to 25,Soccer
+19,Limited Jersey Autographs,Miguel Almiron,Newcastle United,False,True,True,Numbered to 99,Soccer
+2,Limited Jersey Autographs,Edin Dzeko,AS Roma,False,True,True,Numbered to 99,Soccer
+22,Limited Jersey Autographs,Yan Valery,Southampton,False,True,True,Numbered to 99,Soccer
+23,Limited Jersey Autographs,Gareth Bale,Real Madrid CF,False,True,True,Numbered to 50,Soccer
+24,Limited Jersey Autographs,Arturo Vidal,FC Barcelona,False,True,True,Numbered to 50,Soccer
+25,Limited Jersey Autographs,Luis Suarez,FC Barcelona,False,True,True,Numbered to 50,Soccer
+26,Limited Jersey Autographs,Patrice Evra,Juventus,False,True,True,Numbered to 99,Soccer
+27,Limited Jersey Autographs,Stefano Mauri,SS Lazio,False,True,True,Numbered to 99,Soccer
+28,Limited Jersey Autographs,Andrea Pirlo,AC Milan,False,True,True,Numbered to 50,Soccer
+29,Limited Jersey Autographs,Tim Howard,Everton,False,True,True,Numbered to 50,Soccer
+3,Limited Jersey Autographs,Wojciech Szczesny,Juventus,False,True,True,Numbered to 99,Soccer
+30,Limited Jersey Autographs,Ignazio Abate,AC Milan,False,True,True,Numbered to 99,Soccer
+4,Limited Jersey Autographs,Gianluigi Buffon,Juventus,False,True,True,Numbered to 50,Soccer
+5,Limited Jersey Autographs,Mesut Ozil,Arsenal,False,True,True,Numbered to 50,Soccer
+7,Limited Jersey Autographs,Johann Berg Gudmundsson,Burnley,False,True,True,Numbered to 99,Soccer
+8,Limited Jersey Autographs,Michy Batshuayi,Chelsea FC,False,True,True,Numbered to 50,Soccer
+9,Limited Jersey Autographs,Gerard Pique,FC Barcelona,False,True,True,Numbered to 50,Soccer
+301,Premier League Prizm Update,Nicolas Pepe,Arsenal,False,False,False,,Soccer
+302,Premier League Prizm Update,Kieran Tierney,Arsenal,False,False,False,,Soccer
+303,Premier League Prizm Update,Tyrone Mings,Aston Villa,False,False,False,,Soccer
+304,Premier League Prizm Update,Tom Heaton,Aston Villa,False,False,False,,Soccer
+305,Premier League Prizm Update,Aaron Ramsdale,AFC Bournemouth,False,False,False,,Soccer
+306,Premier League Prizm Update,Philip Billing,AFC Bournemouth,False,False,False,,Soccer
+307,Premier League Prizm Update,Adam Webster,Brighton & Hove Albion,False,False,False,,Soccer
+308,Premier League Prizm Update,Aaron Mooy,Brighton & Hove Albion,False,False,False,,Soccer
+309,Premier League Prizm Update,Jay Rodriguez,Burnley,False,False,False,,Soccer
+310,Premier League Prizm Update,Matej Vydra,Burnley,False,False,False,,Soccer
+311,Premier League Prizm Update,Tammy Abraham,Chelsea FC,False,False,False,,Soccer
+312,Premier League Prizm Update,Mason Mount,Chelsea FC,False,False,False,,Soccer
+313,Premier League Prizm Update,Jordan Ayew,Crystal Palace,False,False,False,,Soccer
+314,Premier League Prizm Update,Gary Cahill,Crystal Palace,False,False,False,,Soccer
+315,Premier League Prizm Update,Moise Kean,Everton,False,False,False,,Soccer
+316,Premier League Prizm Update,Alex Iwobi,Everton,False,False,False,,Soccer
+317,Premier League Prizm Update,Ayoze Perez,Leicester City,False,False,False,,Soccer
+318,Premier League Prizm Update,Dennis Praet,Leicester City,False,False,False,,Soccer
+319,Premier League Prizm Update,Takumi Minamino,Liverpool FC,False,False,False,,Soccer
+320,Premier League Prizm Update,Adrian,Liverpool FC,False,False,False,,Soccer
+321,Premier League Prizm Update,Joao Cancelo,Manchester City,False,False,False,,Soccer
+322,Premier League Prizm Update,Rodrigo,Manchester City,False,False,False,,Soccer
+323,Premier League Prizm Update,Harry Maguire,Manchester United,False,False,False,,Soccer
+324,Premier League Prizm Update,Axel Tuanzebe,Manchester United,False,False,False,,Soccer
+325,Premier League Prizm Update,Allan Saint-Maximin,Newcastle United,False,False,False,,Soccer
+326,Premier League Prizm Update,Joelinton,Newcastle United,False,False,False,,Soccer
+327,Premier League Prizm Update,Todd Cantwell,Norwich City,False,False,False,,Soccer
+328,Premier League Prizm Update,Tom Trybull,Norwich City,False,False,False,,Soccer
+329,Premier League Prizm Update,John Lundstram,Sheffield United,False,False,False,,Soccer
+330,Premier League Prizm Update,Lys Mousset,Sheffield United,False,False,False,,Soccer
+331,Premier League Prizm Update,Kevin Danso,Southampton,False,False,False,,Soccer
+332,Premier League Prizm Update,Moussa Djenepo,Southampton,False,False,False,,Soccer
+333,Premier League Prizm Update,Ryan Sessegnon,Tottenham Hotspur,False,False,False,,Soccer
+334,Premier League Prizm Update,Tanguy Ndombele,Tottenham Hotspur,False,False,False,,Soccer
+335,Premier League Prizm Update,Ismaila Sarr,Watford,False,False,False,,Soccer
+336,Premier League Prizm Update,Craig Dawson,Watford,False,False,False,,Soccer
+337,Premier League Prizm Update,Sebastien Haller,West Ham United,False,False,False,,Soccer
+338,Premier League Prizm Update,Pablo Zabaleta,West Ham United,False,False,False,,Soccer
+339,Premier League Prizm Update,Pedro Neto,Wolverhampton Wanderers,False,False,False,,Soccer
+340,Premier League Prizm Update,Max Kilman,Wolverhampton Wanderers,False,False,False,,Soccer
+1,Elite Throwback Threads,Cristiano Ronaldo,Real Madrid CF,False,False,True,,Soccer
+10,Elite Throwback Threads,Alvaro Morata,Juventus,False,False,True,,Soccer
+2,Elite Throwback Threads,Nico Gaitan,Atlético de Madrid,False,False,True,,Soccer
+3,Elite Throwback Threads,Grzegorz Krychowiak,Sevilla FC,False,False,True,,Soccer
+4,Elite Throwback Threads,Neymar Jr,FC Barcelona,False,False,True,,Soccer
+5,Elite Throwback Threads,Branislav Ivanovic,Chelsea FC,False,False,True,,Soccer
+6,Elite Throwback Threads,Samir Nasri,Manchester City,False,False,True,,Soccer
+7,Elite Throwback Threads,Graziano Pelle,Southampton,False,False,True,,Soccer
+8,Elite Throwback Threads,Kevin Mirallas,Everton,False,False,True,,Soccer
+9,Elite Throwback Threads,Michu,SSC Napoli,False,False,True,,Soccer
+1,Contenders Historic Rookie Ticket,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+10,Contenders Historic Rookie Ticket,Daniele De Rossi,AS Roma,False,False,False,,Soccer
+2,Contenders Historic Rookie Ticket,Neymar Jr,FC Barcelona,False,False,False,,Soccer
+3,Contenders Historic Rookie Ticket,Mesut Ozil,Real Madrid CF,False,False,False,,Soccer
+4,Contenders Historic Rookie Ticket,Cristiano Ronaldo,Manchester United,False,False,False,,Soccer
+5,Contenders Historic Rookie Ticket,Javier Hernandez,Manchester United,False,False,False,,Soccer
+6,Contenders Historic Rookie Ticket,Cesc Fabregas,Arsenal,False,False,False,,Soccer
+7,Contenders Historic Rookie Ticket,Luka Modric,Tottenham Hotspur,False,False,False,,Soccer
+8,Contenders Historic Rookie Ticket,Gianluigi Buffon,Juventus,False,False,False,,Soccer
+9,Contenders Historic Rookie Ticket,Paul Pogba,Juventus,False,False,False,,Soccer
+370,Base Panini Signatures,William Carvalho,Real Betis Balompie,False,True,False,Numbered to 300,Soccer
+372,Base Panini Signatures,Gareth Bale,Real Madrid CF,False,True,False,Numbered to 100,Soccer
+373,Base Panini Signatures,Luka Modric,Real Madrid CF,False,True,False,Numbered to 99,Soccer
+382,Base Panini Signatures,Ever Banega,Sevilla FC,False,True,False,Numbered to 99,Soccer
+391,Base Panini Signatures,Carlos Bacca,Villarreal CF,False,True,False,Numbered to 300,Soccer
+401,Base Panini Signatures,Jasper Cillessen,Valencia CF,False,True,False,Numbered to 300,Soccer
+404,Base Panini Signatures,Jose Luis Gaya,Valencia CF,False,True,False,Numbered to 300,Soccer
+416,Base Panini Signatures,Alvaro Morata,Atlético de Madrid,False,True,False,Numbered to 500,Soccer
+417,Base Panini Signatures,Joao Felix,Atlético de Madrid,False,True,False,Numbered to 100,Soccer
+419,Base Panini Signatures,Koke,Atlético de Madrid,False,True,False,Numbered to 99,Soccer
+420,Base Panini Signatures,Jose Gimenez,Atlético de Madrid,False,True,False,Numbered to 300,Soccer
+422,Base Panini Signatures,Ivan Rakitic,FC Barcelona,False,True,False,Numbered to 99,Soccer
+424,Base Panini Signatures,Lionel Messi,FC Barcelona,False,True,False,Numbered to 25,Soccer
+425,Base Panini Signatures,Luis Suarez,FC Barcelona,False,True,False,Numbered to 99,Soccer
+426,Base Panini Signatures,Denis Suarez,RC Celta de Vigo,False,True,False,Numbered to 25,Soccer
+1,Pitch Kings - Rookies I,Joan Sastre,RCD Mallorca,True,False,False,,Soccer
+10,Pitch Kings - Rookies I,Matteo Guendouzi,Arsenal,True,False,False,,Soccer
+2,Pitch Kings - Rookies I,Ferran Torres,Valencia CF,True,False,False,,Soccer
+3,Pitch Kings - Rookies I,Junior Firpo,FC Barcelona,True,False,False,,Soccer
+4,Pitch Kings - Rookies I,Merih Demiral,Juventus,True,False,False,,Soccer
+5,Pitch Kings - Rookies I,Alessandro Bastoni,FC Internazionale Milano,True,False,False,,Soccer
+6,Pitch Kings - Rookies I,Paolo Ghiglione,Genoa CFC,True,False,False,,Soccer
+7,Pitch Kings - Rookies I,Mason Greenwood,Manchester United,True,False,False,,Soccer
+8,Pitch Kings - Rookies I,Fikayo Tomori,Chelsea FC,True,False,False,,Soccer
+9,Pitch Kings - Rookies I,Declan Rice,West Ham United,True,False,False,,Soccer
+1,Pitch Kings - Rookies II,Eder Militao,Real Madrid CF,True,False,False,,Soccer
+10,Pitch Kings - Rookies II,Daniel James,Manchester United,True,False,False,,Soccer
+2,Pitch Kings - Rookies II,Jules Kounde,Sevilla FC,True,False,False,,Soccer
+3,Pitch Kings - Rookies II,Frenkie de Jong,FC Barcelona,True,False,False,,Soccer
+4,Pitch Kings - Rookies II,Samuel Chukwueze,Villarreal CF,True,False,False,,Soccer
+5,Pitch Kings - Rookies II,Dejan Kulusevski,Parma Calcio 1913,True,False,False,,Soccer
+6,Pitch Kings - Rookies II,Nikola Milenkovic,ACF Fiorentina,True,False,False,,Soccer
+7,Pitch Kings - Rookies II,Lucas Paqueta,AC Milan,True,False,False,,Soccer
+8,Pitch Kings - Rookies II,Mason Mount,Chelsea FC,True,False,False,,Soccer
+9,Pitch Kings - Rookies II,Max Aarons,Norwich City,True,False,False,,Soccer
+1,Pitch Kings - Rookies III,Nikolas Spalek,Brescia Calcio,True,False,False,,Soccer
+10,Pitch Kings - Rookies III,Reece James,Chelsea FC,True,False,False,,Soccer
+2,Pitch Kings - Rookies III,Cristian Romero,Genoa CFC,True,False,False,,Soccer
+3,Pitch Kings - Rookies III,Rafael Leao,AC Milan,True,False,False,,Soccer
+4,Pitch Kings - Rookies III,Alex Meret,SSC Napoli,True,False,False,,Soccer
+5,Pitch Kings - Rookies III,Rodrygo,Real Madrid CF,True,False,False,,Soccer
+6,Pitch Kings - Rookies III,Kang-in Lee,Valencia CF,True,False,False,,Soccer
+7,Pitch Kings - Rookies III,Mikel Oyarzabal,Real Sociedad de Futbol,True,False,False,,Soccer
+8,Pitch Kings - Rookies III,Douglas Luiz,Aston Villa,True,False,False,,Soccer
+9,Pitch Kings - Rookies III,Ainsley Maitland-Niles,Arsenal,True,False,False,,Soccer
+1,Pitch Kings - Rookies IV,Ansu Fati,FC Barcelona,True,False,False,,Soccer
+10,Pitch Kings - Rookies IV,Sebastiano Esposito,FC Internazionale Milano,True,False,False,,Soccer
+2,Pitch Kings - Rookies IV,Renan Lodi,Atlético de Madrid,True,False,False,,Soccer
+3,Pitch Kings - Rookies IV,Takefusa Kubo,RCD Mallorca,True,False,False,,Soccer
+4,Pitch Kings - Rookies IV,Tammy Abraham,Chelsea FC,True,False,False,,Soccer
+5,Pitch Kings - Rookies IV,Bukayo Saka,Arsenal,True,False,False,,Soccer
+6,Pitch Kings - Rookies IV,James Maddison,Leicester City,True,False,False,,Soccer
+7,Pitch Kings - Rookies IV,Takumi Minamino,Liverpool FC,True,False,False,,Soccer
+8,Pitch Kings - Rookies IV,Alex Berenguer,Torino FC,True,False,False,,Soccer
+9,Pitch Kings - Rookies IV,Nicolo Zaniolo,AS Roma,True,False,False,,Soccer
+1,Contenders Rookie Ticket,Renan Lodi,Atlético de Madrid,True,False,False,,Soccer
+10,Contenders Rookie Ticket,Ferran Torres,Valencia CF,True,False,False,,Soccer
+11,Contenders Rookie Ticket,Kang-in Lee,Valencia CF,True,False,False,,Soccer
+12,Contenders Rookie Ticket,Samuel Chukwueze,Villarreal CF,True,False,False,,Soccer
+13,Contenders Rookie Ticket,Reiss Nelson,Arsenal,True,False,False,,Soccer
+14,Contenders Rookie Ticket,Joe Willock,Arsenal,True,False,False,,Soccer
+15,Contenders Rookie Ticket,Douglas Luiz,Aston Villa,True,False,False,,Soccer
+16,Contenders Rookie Ticket,Dwight McNeil,Burnley,True,False,False,,Soccer
+17,Contenders Rookie Ticket,Fikayo Tomori,Chelsea FC,True,False,False,,Soccer
+18,Contenders Rookie Ticket,Mason Mount,Chelsea FC,True,False,False,,Soccer
+19,Contenders Rookie Ticket,Reece James,Chelsea FC,True,False,False,,Soccer
+2,Contenders Rookie Ticket,Carlos Neva,Granada CF,True,False,False,,Soccer
+20,Contenders Rookie Ticket,Tammy Abraham,Chelsea FC,True,False,False,,Soccer
+21,Contenders Rookie Ticket,James Maddison,Leicester City,True,False,False,,Soccer
+22,Contenders Rookie Ticket,Takumi Minamino,Liverpool FC,True,False,False,,Soccer
+23,Contenders Rookie Ticket,Mason Greenwood,Manchester United,True,False,False,,Soccer
+24,Contenders Rookie Ticket,Daniel James,Manchester United,True,False,False,,Soccer
+25,Contenders Rookie Ticket,Diogo Dalot,Manchester United,True,False,False,,Soccer
+26,Contenders Rookie Ticket,Max Aarons,Norwich City,True,False,False,,Soccer
+27,Contenders Rookie Ticket,Dean Henderson,Sheffield United,True,False,False,,Soccer
+28,Contenders Rookie Ticket,Declan Rice,West Ham United,True,False,False,,Soccer
+29,Contenders Rookie Ticket,Morgan Gibbs-White,Wolverhampton Wanderers,True,False,False,,Soccer
+3,Contenders Rookie Ticket,Frenkie de Jong,FC Barcelona,True,False,False,,Soccer
+30,Contenders Rookie Ticket,Andrea Cistana,Brescia Calcio,True,False,False,,Soccer
+31,Contenders Rookie Ticket,Dusan Vlahovic,ACF Fiorentina,True,False,False,,Soccer
+32,Contenders Rookie Ticket,Andrea Pinamonti,Genoa CFC,True,False,False,,Soccer
+33,Contenders Rookie Ticket,Thomas Strakosha,SS Lazio,True,False,False,,Soccer
+34,Contenders Rookie Ticket,Alessandro Bastoni,FC Internazionale Milano,True,False,False,,Soccer
+35,Contenders Rookie Ticket,Sebastiano Esposito,FC Internazionale Milano,True,False,False,,Soccer
+36,Contenders Rookie Ticket,Merih Demiral,Juventus,True,False,False,,Soccer
+37,Contenders Rookie Ticket,Bremer,Torino FC,True,False,False,,Soccer
+38,Contenders Rookie Ticket,Rafael Leao,AC Milan,True,False,False,,Soccer
+39,Contenders Rookie Ticket,Alex Meret,SSC Napoli,True,False,False,,Soccer
+4,Contenders Rookie Ticket,Ansu Fati,FC Barcelona,True,False,False,,Soccer
+40,Contenders Rookie Ticket,Nicolo Zaniolo,AS Roma,True,False,False,,Soccer
+5,Contenders Rookie Ticket,Takefusa Kubo,RCD Mallorca,True,False,False,,Soccer
+6,Contenders Rookie Ticket,Eder Militao,Real Madrid CF,True,False,False,,Soccer
+7,Contenders Rookie Ticket,Rodrygo,Real Madrid CF,True,False,False,,Soccer
+8,Contenders Rookie Ticket,Mikel Oyarzabal,Real Sociedad de Futbol,True,False,False,,Soccer
+9,Contenders Rookie Ticket,Jules Kounde,Sevilla FC,True,False,False,,Soccer
+1,Fabric of the Game,Ramiro Funes Mori,Villarreal CF,False,False,True,,Soccer
+10,Fabric of the Game,Sergio Ramos,Real Madrid CF,False,False,True,,Soccer
+11,Fabric of the Game,Gareth Bale,Real Madrid CF,False,False,True,,Soccer
+12,Fabric of the Game,Lionel Messi,FC Barcelona,False,False,True,,Soccer
+13,Fabric of the Game,Arturo Vidal,FC Barcelona,False,False,True,,Soccer
+14,Fabric of the Game,Fernando Torres,Atlético de Madrid,False,False,True,,Soccer
+15,Fabric of the Game,Andres Iniesta,FC Barcelona,False,False,True,,Soccer
+2,Fabric of the Game,Ivan Rakitic,FC Barcelona,False,False,True,,Soccer
+3,Fabric of the Game,Jasper Cillessen,Valencia CF,False,False,True,,Soccer
+4,Fabric of the Game,Hector Herrera,Atlético de Madrid,False,False,True,,Soccer
+5,Fabric of the Game,Diego Costa,Atlético de Madrid,False,False,True,,Soccer
+6,Fabric of the Game,Santi Cazorla,Villarreal CF,False,False,True,,Soccer
+7,Fabric of the Game,Alvaro Morata,Atlético de Madrid,False,False,True,,Soccer
+8,Fabric of the Game,Andres Guardado,Real Betis Balompie,False,False,True,,Soccer
+9,Fabric of the Game,Luis Suarez,FC Barcelona,False,False,True,,Soccer
+1,Absolute Autographs,Christian Vieri,Atlético de Madrid,False,True,False,,Soccer
+10,Absolute Autographs,Diego Forlan,Villarreal CF,False,True,False,,Soccer
+2,Absolute Autographs,Carles Puyol,FC Barcelona,False,True,False,,Soccer
+3,Absolute Autographs,Samuel Eto'o,FC Barcelona,False,True,False,,Soccer
+4,Absolute Autographs,Aleksandr Mostovoi,RC Celta de Vigo,False,True,False,,Soccer
+5,Absolute Autographs,Luis Figo,Real Madrid CF,False,True,False,,Soccer
+6,Absolute Autographs,Raul,Real Madrid CF,False,True,False,,Soccer
+7,Absolute Autographs,Hugo Sanchez,Real Madrid CF,False,True,False,,Soccer
+8,Absolute Autographs,Mario Kempes,Valencia CF,False,True,False,,Soccer
+9,Absolute Autographs,David Villa,Valencia CF,False,True,False,,Soccer
+1,Treble Threads,Alvaro Morata,Atlético de Madrid,False,False,True,,Soccer
+10,Treble Threads,Christian Benteke,Crystal Palace,False,False,True,,Soccer
+11,Treble Threads,Wayne Hennessey,Crystal Palace,False,False,True,,Soccer
+12,Treble Threads,Theo Walcott,Everton,False,False,True,,Soccer
+13,Treble Threads,Kelechi Iheanacho,Leicester City,False,False,True,,Soccer
+14,Treble Threads,Hector Bellerin,Arsenal,False,False,True,,Soccer
+15,Treble Threads,Harry Winks,Tottenham Hotspur,False,False,True,,Soccer
+16,Treble Threads,Antonio Candreva,FC Internazionale Milano,False,False,True,,Soccer
+17,Treble Threads,Andrea Ranocchia,FC Internazionale Milano,False,False,True,,Soccer
+18,Treble Threads,Andrea Belotti,Torino FC,False,False,True,,Soccer
+19,Treble Threads,Alessio Romagnoli,AC Milan,False,False,True,,Soccer
+2,Treble Threads,Toni Kroos,Real Madrid CF,False,False,True,,Soccer
+20,Treble Threads,Gianluigi Buffon,Juventus,False,False,True,,Soccer
+3,Treble Threads,Thibaut Courtois,Real Madrid CF,False,False,True,,Soccer
+4,Treble Threads,James Rodriguez,Real Madrid CF,False,False,True,,Soccer
+5,Treble Threads,Luis Suarez,FC Barcelona,False,False,True,,Soccer
+6,Treble Threads,Isco,Real Madrid CF,False,False,True,,Soccer
+7,Treble Threads,Blaise Matuidi,Juventus,False,False,True,,Soccer
+8,Treble Threads,Juan Guillermo Cuadrado,Juventus,False,False,True,,Soccer
+9,Treble Threads,Adam Lallana,Liverpool FC,False,False,True,,Soccer
+1,Rise'N Shine,Eric Bailly,Manchester United,False,False,False,,Soccer
+10,Rise'N Shine,Sadio Mane,Liverpool FC,False,False,False,,Soccer
+11,Rise'N Shine,Alex McCarthy,Southampton,False,False,False,,Soccer
+12,Rise'N Shine,Ben Mee,Burnley,False,False,False,,Soccer
+13,Rise'N Shine,Jonny Evans,Leicester City,False,False,False,,Soccer
+14,Rise'N Shine,Davinson Sanchez,Tottenham Hotspur,False,False,False,,Soccer
+15,Rise'N Shine,Kurt Zouma,Chelsea FC,False,False,False,,Soccer
+16,Rise'N Shine,Mesut Ozil,Arsenal,False,False,False,,Soccer
+17,Rise'N Shine,Lewis Cook,AFC Bournemouth,False,False,False,,Soccer
+18,Rise'N Shine,Demarai Gray,Leicester City,False,False,False,,Soccer
+19,Rise'N Shine,Juan Foyth,Tottenham Hotspur,False,False,False,,Soccer
+2,Rise'N Shine,Seamus Coleman,Everton,False,False,False,,Soccer
+20,Rise'N Shine,Robin van Persie,Manchester United,False,False,False,,Soccer
+3,Rise'N Shine,Christian Pulisic,Chelsea FC,False,False,False,,Soccer
+4,Rise'N Shine,Michail Antonio,West Ham United,False,False,False,,Soccer
+5,Rise'N Shine,Trent Alexander-Arnold,Liverpool FC,False,False,False,,Soccer
+6,Rise'N Shine,Kasper Schmeichel,Leicester City,False,False,False,,Soccer
+7,Rise'N Shine,Jamie Vardy,Leicester City,False,False,False,,Soccer
+8,Rise'N Shine,Paul Pogba,Manchester United,False,False,False,,Soccer
+9,Rise'N Shine,Sergio Aguero,Manchester City,False,False,False,,Soccer
+1,Double Coverage,Gareth Bale;Luka Modric,Real Madrid CF;Real Madrid CF,False,False,True,,Soccer
+10,Double Coverage,Harry Kane;Dele Alli,Tottenham Hotspur;Tottenham Hotspur,False,False,True,,Soccer
+11,Double Coverage,Cristiano Ronaldo;Paulo Dybala,Juventus;Juventus,False,False,True,,Soccer
+12,Double Coverage,Antonio Candreva;Samir Handanovic,FC Internazionale Milano;FC Internazionale Milano,False,False,True,,Soccer
+13,Double Coverage,Gianluigi Buffon;Paulo Dybala,Juventus;Juventus,False,False,True,,Soccer
+14,Double Coverage,Marcelo Brozovic;Stefan de Vrij,FC Internazionale Milano;FC Internazionale Milano,False,False,True,,Soccer
+15,Double Coverage,Hirving Lozano;David Ospina,SSC Napoli;SSC Napoli,False,False,True,,Soccer
+2,Double Coverage,Andres Iniesta;Lionel Messi,FC Barcelona;FC Barcelona,False,False,True,,Soccer
+3,Double Coverage,Diego Costa;Fernando Torres,Atlético de Madrid;Atlético de Madrid,False,False,True,,Soccer
+4,Double Coverage,Gerard Pique;Luis Suarez,FC Barcelona;FC Barcelona,False,False,True,,Soccer
+5,Double Coverage,Virgil van Dijk;Sadio Mane,Liverpool FC;Liverpool FC,False,False,True,,Soccer
+6,Double Coverage,Seamus Coleman;Tim Howard,Everton;Everton,False,False,True,,Soccer
+7,Double Coverage,Kasper Schmeichel;Jamie Vardy,Leicester City;Leicester City,False,False,True,,Soccer
+8,Double Coverage,Paul Pogba;Marcus Rashford,Manchester United;Manchester United,False,False,True,,Soccer
+9,Double Coverage,Ashley Barnes;Chris Wood,Burnley;Burnley,False,False,True,,Soccer
+20,Elite Autographs,Luigi Riva,Cagliari Calcio,False,True,False,,Soccer
+21,Elite Autographs,Riccardo Montolivo,ACF Fiorentina,False,True,False,,Soccer
+22,Elite Autographs,Gabriel Batistuta,ACF Fiorentina,False,True,False,,Soccer
+23,Elite Autographs,Diego Milito,Genoa CFC,False,True,False,,Soccer
+24,Elite Autographs,Aldo Serena,FC Internazionale Milano,False,True,False,,Soccer
+25,Elite Autographs,Christian Vieri,FC Internazionale Milano,False,True,False,,Soccer
+26,Elite Autographs,Roberto Baggio,Juventus,False,True,False,,Soccer
+27,Elite Autographs,Alessandro Del Piero,Juventus,False,True,False,,Soccer
+28,Elite Autographs,Massimo Oddo,SS Lazio,False,True,False,,Soccer
+29,Elite Autographs,Alessandro Nesta,SS Lazio,False,True,False,,Soccer
+30,Elite Autographs,Paolo Maldini,AC Milan,False,True,False,,Soccer
+31,Elite Autographs,Marco Van Basten,AC Milan,False,True,False,,Soccer
+32,Elite Autographs,Ruud Gullit,AC Milan,False,True,False,,Soccer
+33,Elite Autographs,Mauro Tassotti,AC Milan,False,True,False,,Soccer
+34,Elite Autographs,Andriy Shevchenko,AC Milan,False,True,False,,Soccer
+35,Elite Autographs,Diego Maradona,SSC Napoli,False,True,False,,Soccer
+36,Elite Autographs,Fabio Cannavaro,Parma Calcio 1913,False,True,False,,Soccer
+37,Elite Autographs,Daniele De Rossi,AS Roma,False,True,False,,Soccer
+38,Elite Autographs,Falcao,AS Roma,False,True,False,,Soccer
+39,Elite Autographs,Francesco Totti,AS Roma,False,True,False,,Soccer
+40,Elite Autographs,Antonio Di Natale,Udinese Calcio,False,True,False,,Soccer
+201,Base Prestige,Josip Ilicic,Atalanta BC,False,False,False,,Soccer
+202,Base Prestige,Mario Pasalic,Atalanta BC,False,False,False,,Soccer
+203,Base Prestige,Papu Gomez,Atalanta BC,False,False,False,,Soccer
+204,Base Prestige,Pierluigi Gollini,Atalanta BC,False,False,False,,Soccer
+205,Base Prestige,Remo Freuler,Atalanta BC,False,False,False,,Soccer
+206,Base Prestige,Andrea Poli,Bologna FC,False,False,False,,Soccer
+207,Base Prestige,Gary Medel,Bologna FC,False,False,False,,Soccer
+208,Base Prestige,Mattia Bani,Bologna FC,False,False,False,,Soccer
+209,Base Prestige,Roberto Soriano,Bologna FC,False,False,False,,Soccer
+210,Base Prestige,Takehiro Tomiyasu,Bologna FC,False,False,False,,Soccer
+211,Base Prestige,Alfredo Donnarumma,Brescia Calcio,False,False,False,,Soccer
+212,Base Prestige,Jesse Joronen,Brescia Calcio,False,False,False,,Soccer
+213,Base Prestige,Dimitri Bisoli,Brescia Calcio,False,False,False,,Soccer
+214,Base Prestige,Ernesto Torregrossa,Brescia Calcio,False,False,False,,Soccer
+215,Base Prestige,Stefano Sabelli,Brescia Calcio,False,False,False,,Soccer
+216,Base Prestige,Joao Pedro,Cagliari Calcio,False,False,False,,Soccer
+217,Base Prestige,Luca Ceppitelli,Cagliari Calcio,False,False,False,,Soccer
+218,Base Prestige,Luca Cigarini,Cagliari Calcio,False,False,False,,Soccer
+219,Base Prestige,Luca Pellegrini,Cagliari Calcio,False,False,False,,Soccer
+220,Base Prestige,Marko Rog,Cagliari Calcio,False,False,False,,Soccer
+221,Base Prestige,Bartlomiej Dragowski,ACF Fiorentina,False,False,False,,Soccer
+222,Base Prestige,Patrick Cutrone,ACF Fiorentina,False,False,False,,Soccer
+223,Base Prestige,Erick Pulgar,ACF Fiorentina,False,False,False,,Soccer
+224,Base Prestige,German Pezzella,ACF Fiorentina,False,False,False,,Soccer
+225,Base Prestige,Franck Ribery,ACF Fiorentina,False,False,False,,Soccer
+226,Base Prestige,Andrea Pinamonti,Genoa CFC,False,False,False,,Soccer
+227,Base Prestige,Cristian Zapata,Genoa CFC,False,False,False,,Soccer
+228,Base Prestige,Goran Pandev,Genoa CFC,False,False,False,,Soccer
+229,Base Prestige,Lukas Lerager,Genoa CFC,False,False,False,,Soccer
+230,Base Prestige,Stefano Sturaro,Genoa CFC,False,False,False,,Soccer
+231,Base Prestige,Darko Lazovic,Hellas Verona FC,False,False,False,,Soccer
+232,Base Prestige,Davide Faraoni,Hellas Verona FC,False,False,False,,Soccer
+233,Base Prestige,Marco Silvestri,Hellas Verona FC,False,False,False,,Soccer
+234,Base Prestige,Sofyan Amrabat,Hellas Verona FC,False,False,False,,Soccer
+235,Base Prestige,Valerio Verre,Hellas Verona FC,False,False,False,,Soccer
+236,Base Prestige,Lautaro Martinez,FC Internazionale Milano,False,False,False,,Soccer
+237,Base Prestige,Marcelo Brozovic,FC Internazionale Milano,False,False,False,,Soccer
+238,Base Prestige,Milan Skriniar,FC Internazionale Milano,False,False,False,,Soccer
+239,Base Prestige,Nicolo Barella,FC Internazionale Milano,False,False,False,,Soccer
+240,Base Prestige,Stefano Sensi,FC Internazionale Milano,False,False,False,,Soccer
+241,Base Prestige,Aaron Ramsey,Juventus,False,False,False,,Soccer
+242,Base Prestige,Cristiano Ronaldo,Juventus,False,False,False,,Soccer
+243,Base Prestige,Gonzalo Higuain,Juventus,False,False,False,,Soccer
+244,Base Prestige,Miralem Pjanic,Juventus,False,False,False,,Soccer
+245,Base Prestige,Rodrigo Bentancur,Juventus,False,False,False,,Soccer
+246,Base Prestige,Francesco Acerbi,SS Lazio,False,False,False,,Soccer
+247,Base Prestige,Luis Alberto,SS Lazio,False,False,False,,Soccer
+248,Base Prestige,Joaquin Correa,SS Lazio,False,False,False,,Soccer
+249,Base Prestige,Manuel Lazzari,SS Lazio,False,False,False,,Soccer
+250,Base Prestige,Senad Lulic,SS Lazio,False,False,False,,Soccer
+251,Base Prestige,Khouma Babacar,US Lecce,False,False,False,,Soccer
+252,Base Prestige,Filippo Falco,US Lecce,False,False,False,,Soccer
+253,Base Prestige,Gabriel,US Lecce,False,False,False,,Soccer
+254,Base Prestige,Marco Calderoni,US Lecce,False,False,False,,Soccer
+255,Base Prestige,Zan Majer,US Lecce,False,False,False,,Soccer
+256,Base Prestige,Alessio Romagnoli,AC Milan,False,False,False,,Soccer
+257,Base Prestige,Ismael Bennacer,AC Milan,False,False,False,,Soccer
+258,Base Prestige,Franck Kessie,AC Milan,False,False,False,,Soccer
+259,Base Prestige,Gianluigi Donnarumma,AC Milan,False,False,False,,Soccer
+260,Base Prestige,Zlatan Ibrahimovic,AC Milan,False,False,False,,Soccer
+261,Base Prestige,Arkadiusz Milik,SSC Napoli,False,False,False,,Soccer
+262,Base Prestige,Fabian Ruiz,SSC Napoli,False,False,False,,Soccer
+263,Base Prestige,Hirving Lozano,SSC Napoli,False,False,False,,Soccer
+264,Base Prestige,Lorenzo Insigne,SSC Napoli,False,False,False,,Soccer
+265,Base Prestige,Allan,SSC Napoli,False,False,False,,Soccer
+266,Base Prestige,Antonino Barilla,Parma Calcio 1913,False,False,False,,Soccer
+267,Base Prestige,Hernani,Parma Calcio 1913,False,False,False,,Soccer
+268,Base Prestige,Juraj Kucka,Parma Calcio 1913,False,False,False,,Soccer
+269,Base Prestige,Luigi Sepe,Parma Calcio 1913,False,False,False,,Soccer
+270,Base Prestige,Simone Iacoponi,Parma Calcio 1913,False,False,False,,Soccer
+271,Base Prestige,Aleksandar Kolarov,AS Roma,False,False,False,,Soccer
+272,Base Prestige,Cengiz Under,AS Roma,False,False,False,,Soccer
+273,Base Prestige,Chris Smalling,AS Roma,False,False,False,,Soccer
+274,Base Prestige,Lorenzo Pellegrini,AS Roma,False,False,False,,Soccer
+275,Base Prestige,Pau Lopez,AS Roma,False,False,False,,Soccer
+276,Base Prestige,Emil Audero,UC Sampdoria,False,False,False,,Soccer
+277,Base Prestige,Fabio Quagliarella,UC Sampdoria,False,False,False,,Soccer
+278,Base Prestige,Gaston Ramirez,UC Sampdoria,False,False,False,,Soccer
+279,Base Prestige,Jakub Jankto,UC Sampdoria,False,False,False,,Soccer
+280,Base Prestige,Karol Linetty,UC Sampdoria,False,False,False,,Soccer
+281,Base Prestige,Alessandro Murgia,SPAL,False,False,False,,Soccer
+282,Base Prestige,Arkadiusz Reca,SPAL,False,False,False,,Soccer
+283,Base Prestige,Francesco Vicari,SPAL,False,False,False,,Soccer
+284,Base Prestige,Gabriel Strefezza,SPAL,False,False,False,,Soccer
+285,Base Prestige,Thiago Cionek,SPAL,False,False,False,,Soccer
+286,Base Prestige,Daniele Baselli,Torino FC,False,False,False,,Soccer
+287,Base Prestige,Nicolas N'Koulou,Torino FC,False,False,False,,Soccer
+288,Base Prestige,Salvatore Sirigu,Torino FC,False,False,False,,Soccer
+289,Base Prestige,Simone Verdi,Torino FC,False,False,False,,Soccer
+290,Base Prestige,Tomas Rincon,Torino FC,False,False,False,,Soccer
+291,Base Prestige,Juan Musso,Udinese Calcio,False,False,False,,Soccer
+292,Base Prestige,Rodrigo Becao,Udinese Calcio,False,False,False,,Soccer
+293,Base Prestige,Samir,Udinese Calcio,False,False,False,,Soccer
+294,Base Prestige,Seko Fofana,Udinese Calcio,False,False,False,,Soccer
+295,Base Prestige,Stefano Okaka,Udinese Calcio,False,False,False,,Soccer
+296,Base Prestige,Alfred Duncan,US Sassuolo Calcio,False,False,False,,Soccer
+297,Base Prestige,Andrea Consigli,US Sassuolo Calcio,False,False,False,,Soccer
+298,Base Prestige,Jeremie Boga,US Sassuolo Calcio,False,False,False,,Soccer
+299,Base Prestige,Jeremy Toljan,US Sassuolo Calcio,False,False,False,,Soccer
+300,Base Prestige,Manuel Locatelli,US Sassuolo Calcio,False,False,False,,Soccer
+1,Base Donruss,Bernd Leno,Arsenal,False,False,False,,Soccer
+10,Base Donruss,Jack Grealish,Aston Villa,False,False,False,,Soccer
+100,Base Donruss,Nicolas Otamendi,Manchester City,False,False,False,,Soccer
+101,Base Donruss,Phil Foden,Manchester City,False,False,False,,Soccer
+102,Base Donruss,Raheem Sterling,Manchester City,False,False,False,,Soccer
+103,Base Donruss,Riyad Mahrez,Manchester City,False,False,False,,Soccer
+104,Base Donruss,Rodrigo,Manchester City,False,False,False,,Soccer
+105,Base Donruss,Aaron Wan-Bissaka,Manchester United,False,False,False,,Soccer
+106,Base Donruss,Daniel James,Manchester United,False,False,False,,Soccer
+107,Base Donruss,David de Gea,Manchester United,False,False,False,,Soccer
+108,Base Donruss,Harry Maguire,Manchester United,False,False,False,,Soccer
+109,Base Donruss,Mason Greenwood,Manchester United,False,False,False,,Soccer
+11,Base Donruss,James Chester,Aston Villa,False,False,False,,Soccer
+110,Base Donruss,Paul Pogba,Manchester United,False,False,False,,Soccer
+111,Base Donruss,Marcus Rashford,Manchester United,False,False,False,,Soccer
+112,Base Donruss,Allan Saint-Maximin,Newcastle United,False,False,False,,Soccer
+113,Base Donruss,Christian Atsu,Newcastle United,False,False,False,,Soccer
+114,Base Donruss,Fabian Schar,Newcastle United,False,False,False,,Soccer
+115,Base Donruss,Isaac Hayden,Newcastle United,False,False,False,,Soccer
+116,Base Donruss,Javier Manquillo,Newcastle United,False,False,False,,Soccer
+117,Base Donruss,Joelinton,Newcastle United,False,False,False,,Soccer
+118,Base Donruss,Martin Dubravka,Newcastle United,False,False,False,,Soccer
+119,Base Donruss,Miguel Almiron,Newcastle United,False,False,False,,Soccer
+12,Base Donruss,John McGinn,Aston Villa,False,False,False,,Soccer
+120,Base Donruss,Paul Dummett,Newcastle United,False,False,False,,Soccer
+121,Base Donruss,Sean Longstaff,Newcastle United,False,False,False,,Soccer
+122,Base Donruss,Yoshinori Muto,Newcastle United,False,False,False,,Soccer
+123,Base Donruss,Dwight Gayle,Newcastle United,False,False,False,,Soccer
+124,Base Donruss,Ben Godfrey,Norwich City,False,False,False,,Soccer
+125,Base Donruss,Christoph Zimmermann,Norwich City,False,False,False,,Soccer
+126,Base Donruss,Emiliano Buendia,Norwich City,False,False,False,,Soccer
+127,Base Donruss,Jamal Lewis,Norwich City,False,False,False,,Soccer
+128,Base Donruss,Kenny McLean,Norwich City,False,False,False,,Soccer
+129,Base Donruss,Max Aarons,Norwich City,False,False,False,,Soccer
+13,Base Donruss,Tom Heaton,Aston Villa,False,False,False,,Soccer
+130,Base Donruss,Teemu Pukki,Norwich City,False,False,False,,Soccer
+131,Base Donruss,Tim Krul,Norwich City,False,False,False,,Soccer
+132,Base Donruss,Todd Cantwell,Norwich City,False,False,False,,Soccer
+133,Base Donruss,Alexander Tettey,Norwich City,False,False,False,,Soccer
+134,Base Donruss,Grant Hanley,Norwich City,False,False,False,,Soccer
+135,Base Donruss,Sam Byram,Norwich City,False,False,False,,Soccer
+136,Base Donruss,Billy Sharp,Sheffield United,False,False,False,,Soccer
+137,Base Donruss,John Fleck,Sheffield United,False,False,False,,Soccer
+138,Base Donruss,Chris Basham,Sheffield United,False,False,False,,Soccer
+139,Base Donruss,Dean Henderson,Sheffield United,False,False,False,,Soccer
+14,Base Donruss,Trezeguet,Aston Villa,False,False,False,,Soccer
+140,Base Donruss,Enda Stevens,Sheffield United,False,False,False,,Soccer
+141,Base Donruss,George Baldock,Sheffield United,False,False,False,,Soccer
+142,Base Donruss,Jack O'Connell,Sheffield United,False,False,False,,Soccer
+143,Base Donruss,John Egan,Sheffield United,False,False,False,,Soccer
+144,Base Donruss,Luke Freeman,Sheffield United,False,False,False,,Soccer
+145,Base Donruss,Lys Mousset,Sheffield United,False,False,False,,Soccer
+146,Base Donruss,Oliver Norwood,Sheffield United,False,False,False,,Soccer
+147,Base Donruss,Angus Gunn,Southampton,False,False,False,,Soccer
+148,Base Donruss,Danny Ings,Southampton,False,False,False,,Soccer
+149,Base Donruss,James Ward-Prowse,Southampton,False,False,False,,Soccer
+15,Base Donruss,Tyrone Mings,Aston Villa,False,False,False,,Soccer
+150,Base Donruss,Jan Bednarek,Southampton,False,False,False,,Soccer
+151,Base Donruss,Jannik Vestergaard,Southampton,False,False,False,,Soccer
+152,Base Donruss,Moussa Djenepo,Southampton,False,False,False,,Soccer
+153,Base Donruss,Pierre-Emile Hojbjerg,Southampton,False,False,False,,Soccer
+154,Base Donruss,Yan Valery,Southampton,False,False,False,,Soccer
+155,Base Donruss,Michael Obafemi,Southampton,False,False,False,,Soccer
+156,Base Donruss,Heung-Min Son,Tottenham Hotspur,False,False,False,,Soccer
+157,Base Donruss,Hugo Lloris,Tottenham Hotspur,False,False,False,,Soccer
+158,Base Donruss,Dele Alli,Tottenham Hotspur,False,False,False,,Soccer
+159,Base Donruss,Erik Lamela,Tottenham Hotspur,False,False,False,,Soccer
+16,Base Donruss,Wesley,Aston Villa,False,False,False,,Soccer
+160,Base Donruss,Tanguy Ndombele,Tottenham Hotspur,False,False,False,,Soccer
+161,Base Donruss,Toby Alderweireld,Tottenham Hotspur,False,False,False,,Soccer
+162,Base Donruss,Lucas Moura,Tottenham Hotspur,False,False,False,,Soccer
+163,Base Donruss,Abdoulaye Doucoure,Watford,False,False,False,,Soccer
+164,Base Donruss,Andre Gray,Watford,False,False,False,,Soccer
+165,Base Donruss,Ben Foster,Watford,False,False,False,,Soccer
+166,Base Donruss,Christian Kabasele,Watford,False,False,False,,Soccer
+167,Base Donruss,Craig Cathcart,Watford,False,False,False,,Soccer
+168,Base Donruss,Craig Dawson,Watford,False,False,False,,Soccer
+169,Base Donruss,Danny Welbeck,Watford,False,False,False,,Soccer
+17,Base Donruss,Ezri Konsa,Aston Villa,False,False,False,,Soccer
+170,Base Donruss,Etienne Capoue,Watford,False,False,False,,Soccer
+171,Base Donruss,Gerard Deulofeu,Watford,False,False,False,,Soccer
+172,Base Donruss,Ismaila Sarr,Watford,False,False,False,,Soccer
+173,Base Donruss,Kiko Femenia,Watford,False,False,False,,Soccer
+174,Base Donruss,Nathaniel Chalobah,Watford,False,False,False,,Soccer
+175,Base Donruss,Troy Deeney,Watford,False,False,False,,Soccer
+176,Base Donruss,Will Hughes,Watford,False,False,False,,Soccer
+177,Base Donruss,Aaron Cresswell,West Ham United,False,False,False,,Soccer
+178,Base Donruss,Andriy Yarmolenko,West Ham United,False,False,False,,Soccer
+179,Base Donruss,Declan Rice,West Ham United,False,False,False,,Soccer
+18,Base Donruss,Matt Targett,Aston Villa,False,False,False,,Soccer
+180,Base Donruss,Fabian Balbuena,West Ham United,False,False,False,,Soccer
+181,Base Donruss,Felipe Anderson,West Ham United,False,False,False,,Soccer
+182,Base Donruss,Jack Wilshere,West Ham United,False,False,False,,Soccer
+183,Base Donruss,Lukasz Fabianski,West Ham United,False,False,False,,Soccer
+184,Base Donruss,Manuel Lanzini,West Ham United,False,False,False,,Soccer
+185,Base Donruss,Mark Noble,West Ham United,False,False,False,,Soccer
+186,Base Donruss,Robert Snodgrass,West Ham United,False,False,False,,Soccer
+187,Base Donruss,Ryan Fredericks,West Ham United,False,False,False,,Soccer
+188,Base Donruss,Sebastien Haller,West Ham United,False,False,False,,Soccer
+189,Base Donruss,Adama Traore,Wolverhampton Wanderers,False,False,False,,Soccer
+19,Base Donruss,Joshua King,AFC Bournemouth,False,False,False,,Soccer
+190,Base Donruss,Conor Coady,Wolverhampton Wanderers,False,False,False,,Soccer
+191,Base Donruss,Diogo Jota,Wolverhampton Wanderers,False,False,False,,Soccer
+192,Base Donruss,Joao Moutinho,Wolverhampton Wanderers,False,False,False,,Soccer
+193,Base Donruss,Jonny Castro Otto,Wolverhampton Wanderers,False,False,False,,Soccer
+194,Base Donruss,Leander Dendoncker,Wolverhampton Wanderers,False,False,False,,Soccer
+195,Base Donruss,Matt Doherty,Wolverhampton Wanderers,False,False,False,,Soccer
+196,Base Donruss,Morgan Gibbs-White,Wolverhampton Wanderers,False,False,False,,Soccer
+197,Base Donruss,Pedro Neto,Wolverhampton Wanderers,False,False,False,,Soccer
+198,Base Donruss,Raul Jimenez,Wolverhampton Wanderers,False,False,False,,Soccer
+199,Base Donruss,Ruben Neves,Wolverhampton Wanderers,False,False,False,,Soccer
+2,Base Donruss,Lucas Torreira,Arsenal,False,False,False,,Soccer
+20,Base Donruss,Callum Wilson,AFC Bournemouth,False,False,False,,Soccer
+200,Base Donruss,Willy Boly,Wolverhampton Wanderers,False,False,False,,Soccer
+21,Base Donruss,Steve Cook,AFC Bournemouth,False,False,False,,Soccer
+22,Base Donruss,Jefferson Lerma,AFC Bournemouth,False,False,False,,Soccer
+23,Base Donruss,Harry Wilson,AFC Bournemouth,False,False,False,,Soccer
+24,Base Donruss,Philip Billing,AFC Bournemouth,False,False,False,,Soccer
+25,Base Donruss,Ryan Fraser,AFC Bournemouth,False,False,False,,Soccer
+26,Base Donruss,Nathan Ake,AFC Bournemouth,False,False,False,,Soccer
+27,Base Donruss,Aaron Connolly,Brighton & Hove Albion,False,False,False,,Soccer
+28,Base Donruss,Adam Webster,Brighton & Hove Albion,False,False,False,,Soccer
+29,Base Donruss,Davy Propper,Brighton & Hove Albion,False,False,False,,Soccer
+3,Base Donruss,Nicolas Pepe,Arsenal,False,False,False,,Soccer
+30,Base Donruss,Leandro Trossard,Brighton & Hove Albion,False,False,False,,Soccer
+31,Base Donruss,Lewis Dunk,Brighton & Hove Albion,False,False,False,,Soccer
+32,Base Donruss,Martin Montoya,Brighton & Hove Albion,False,False,False,,Soccer
+33,Base Donruss,Mathew Ryan,Brighton & Hove Albion,False,False,False,,Soccer
+34,Base Donruss,Neal Maupay,Brighton & Hove Albion,False,False,False,,Soccer
+35,Base Donruss,Pascal Gross,Brighton & Hove Albion,False,False,False,,Soccer
+36,Base Donruss,Shane Duffy,Brighton & Hove Albion,False,False,False,,Soccer
+37,Base Donruss,Yves Bissouma,Brighton & Hove Albion,False,False,False,,Soccer
+38,Base Donruss,Bernardo,Brighton & Hove Albion,False,False,False,,Soccer
+39,Base Donruss,Ashley Barnes,Burnley,False,False,False,,Soccer
+4,Base Donruss,Pierre-Emerick Aubameyang,Arsenal,False,False,False,,Soccer
+40,Base Donruss,Ben Mee,Burnley,False,False,False,,Soccer
+41,Base Donruss,Chris Wood,Burnley,False,False,False,,Soccer
+42,Base Donruss,Dwight McNeil,Burnley,False,False,False,,Soccer
+43,Base Donruss,Jack Cork,Burnley,False,False,False,,Soccer
+44,Base Donruss,James Tarkowski,Burnley,False,False,False,,Soccer
+45,Base Donruss,Jeff Hendrick,Burnley,False,False,False,,Soccer
+46,Base Donruss,Johann Berg Gudmundsson,Burnley,False,False,False,,Soccer
+47,Base Donruss,Nick Pope,Burnley,False,False,False,,Soccer
+48,Base Donruss,Robbie Brady,Burnley,False,False,False,,Soccer
+49,Base Donruss,Jay Rodriguez,Burnley,False,False,False,,Soccer
+5,Base Donruss,Sead Kolasinac,Arsenal,False,False,False,,Soccer
+50,Base Donruss,Matej Vydra,Burnley,False,False,False,,Soccer
+51,Base Donruss,Antonio Rudiger,Chelsea FC,False,False,False,,Soccer
+52,Base Donruss,Cesar Azpilicueta,Chelsea FC,False,False,False,,Soccer
+53,Base Donruss,Christian Pulisic,Chelsea FC,False,False,False,,Soccer
+54,Base Donruss,Kepa Arrizabalaga,Chelsea FC,False,False,False,,Soccer
+55,Base Donruss,N'Golo Kante,Chelsea FC,False,False,False,,Soccer
+56,Base Donruss,Reece James,Chelsea FC,False,False,False,,Soccer
+57,Base Donruss,Tammy Abraham,Chelsea FC,False,False,False,,Soccer
+58,Base Donruss,Andros Townsend,Crystal Palace,False,False,False,,Soccer
+59,Base Donruss,Christian Benteke,Crystal Palace,False,False,False,,Soccer
+6,Base Donruss,Alexandre Lacazette,Arsenal,False,False,False,,Soccer
+60,Base Donruss,James McArthur,Crystal Palace,False,False,False,,Soccer
+61,Base Donruss,Jeffrey Schlupp,Crystal Palace,False,False,False,,Soccer
+62,Base Donruss,Jordan Ayew,Crystal Palace,False,False,False,,Soccer
+63,Base Donruss,Luka Milivojevic,Crystal Palace,False,False,False,,Soccer
+64,Base Donruss,Mamadou Sakho,Crystal Palace,False,False,False,,Soccer
+65,Base Donruss,Max Meyer,Crystal Palace,False,False,False,,Soccer
+66,Base Donruss,Patrick van Aanholt,Crystal Palace,False,False,False,,Soccer
+67,Base Donruss,Wilfried Zaha,Crystal Palace,False,False,False,,Soccer
+68,Base Donruss,Alex Iwobi,Everton,False,False,False,,Soccer
+69,Base Donruss,Mason Holgate,Everton,False,False,False,,Soccer
+7,Base Donruss,Anwar El Ghazi,Aston Villa,False,False,False,,Soccer
+70,Base Donruss,Djibril Sidibe,Everton,False,False,False,,Soccer
+71,Base Donruss,Dominic Calvert-Lewin,Everton,False,False,False,,Soccer
+72,Base Donruss,Gylfi Sigurdsson,Everton,False,False,False,,Soccer
+73,Base Donruss,Jordan Pickford,Everton,False,False,False,,Soccer
+74,Base Donruss,Lucas Digne,Everton,False,False,False,,Soccer
+75,Base Donruss,Moise Kean,Everton,False,False,False,,Soccer
+76,Base Donruss,Morgan Schneiderlin,Everton,False,False,False,,Soccer
+77,Base Donruss,Richarlison,Everton,False,False,False,,Soccer
+78,Base Donruss,Yerry Mina,Everton,False,False,False,,Soccer
+79,Base Donruss,Ayoze Perez,Leicester City,False,False,False,,Soccer
+8,Base Donruss,Bjorn Engels,Aston Villa,False,False,False,,Soccer
+80,Base Donruss,Ben Chilwell,Leicester City,False,False,False,,Soccer
+81,Base Donruss,Caglar Soyuncu,Leicester City,False,False,False,,Soccer
+82,Base Donruss,Jamie Vardy,Leicester City,False,False,False,,Soccer
+83,Base Donruss,Ricardo Pereira,Leicester City,False,False,False,,Soccer
+84,Base Donruss,Youri Tielemans,Leicester City,False,False,False,,Soccer
+85,Base Donruss,Fabinho,Liverpool FC,False,False,False,,Soccer
+86,Base Donruss,Joe Gomez,Liverpool FC,False,False,False,,Soccer
+87,Base Donruss,Mohamed Salah,Liverpool FC,False,False,False,,Soccer
+88,Base Donruss,Naby Keita,Liverpool FC,False,False,False,,Soccer
+89,Base Donruss,Roberto Firmino,Liverpool FC,False,False,False,,Soccer
+9,Base Donruss,Douglas Luiz,Aston Villa,False,False,False,,Soccer
+90,Base Donruss,Sadio Mane,Liverpool FC,False,False,False,,Soccer
+91,Base Donruss,Trent Alexander-Arnold,Liverpool FC,False,False,False,,Soccer
+92,Base Donruss,Virgil van Dijk,Liverpool FC,False,False,False,,Soccer
+93,Base Donruss,Bernardo Silva,Manchester City,False,False,False,,Soccer
+94,Base Donruss,David Silva,Manchester City,False,False,False,,Soccer
+95,Base Donruss,Ederson,Manchester City,False,False,False,,Soccer
+96,Base Donruss,Gabriel Jesus,Manchester City,False,False,False,,Soccer
+97,Base Donruss,Ilkay Gundogan,Manchester City,False,False,False,,Soccer
+98,Base Donruss,Joao Cancelo,Manchester City,False,False,False,,Soccer
+99,Base Donruss,Sergio Aguero,Manchester City,False,False,False,,Soccer
+1,Gala Rookies,Tammy Abraham,Chelsea FC,True,False,False,,Soccer
+10,Gala Rookies,Dwight McNeil,Burnley,True,False,False,,Soccer
+11,Gala Rookies,Callum Hudson-Odoi,Chelsea FC,True,False,False,,Soccer
+12,Gala Rookies,Axel Tuanzebe,Manchester United,True,False,False,,Soccer
+13,Gala Rookies,Aaron Ramsdale,AFC Bournemouth,True,False,False,,Soccer
+14,Gala Rookies,Adam Webster,Brighton & Hove Albion,True,False,False,,Soccer
+15,Gala Rookies,Aymeric Laporte,Manchester City,True,False,False,,Soccer
+16,Gala Rookies,Che Adams,Southampton,True,False,False,,Soccer
+17,Gala Rookies,Lys Mousset,Sheffield United,True,False,False,,Soccer
+18,Gala Rookies,John McGinn,Aston Villa,True,False,False,,Soccer
+19,Gala Rookies,Sean Longstaff,Newcastle United,True,False,False,,Soccer
+2,Gala Rookies,Mason Mount,Chelsea FC,True,False,False,,Soccer
+20,Gala Rookies,Issa Diop,West Ham United,True,False,False,,Soccer
+3,Gala Rookies,James Maddison,Leicester City,True,False,False,,Soccer
+4,Gala Rookies,Harvey Barnes,Leicester City,True,False,False,,Soccer
+5,Gala Rookies,Eddie Nketiah,Arsenal,True,False,False,,Soccer
+6,Gala Rookies,Declan Rice,West Ham United,True,False,False,,Soccer
+7,Gala Rookies,Juan Foyth,Tottenham Hotspur,True,False,False,,Soccer
+8,Gala Rookies,Harry Wilson,AFC Bournemouth,True,False,False,,Soccer
+9,Gala Rookies,Matteo Guendouzi,Arsenal,True,False,False,,Soccer
+1,Cornerstones,Arturo Vidal,FC Barcelona,False,False,True,Numbered to 50,Soccer
+10,Cornerstones,Nick Pope,Burnley,False,False,True,Numbered to 99,Soccer
+12,Cornerstones,David Villa,Valencia CF,False,False,True,Numbered to 25,Soccer
+13,Cornerstones,Robin van Persie,Arsenal,False,False,True,Numbered to 25,Soccer
+14,Cornerstones,Xavi Hernandez,FC Barcelona,False,False,True,Numbered to 25,Soccer
+15,Cornerstones,Samuel Eto'o,FC Barcelona,False,False,True,Numbered to 50,Soccer
+16,Cornerstones,Ignazio Abate,AC Milan,False,False,True,Numbered to 99,Soccer
+17,Cornerstones,Fernando Torres,Atlético de Madrid,False,False,True,Numbered to 50,Soccer
+18,Cornerstones,Andrea Pirlo,Juventus,False,False,True,Numbered to 25,Soccer
+19,Cornerstones,Steven Gerrard,Liverpool FC,False,False,True,Numbered to 25,Soccer
+2,Cornerstones,Gareth Bale,Real Madrid CF,False,False,True,Numbered to 25,Soccer
+20,Cornerstones,Patrice Evra,Manchester United,False,False,True,Numbered to 50,Soccer
+4,Cornerstones,Lionel Messi,FC Barcelona,False,False,True,Numbered to 25,Soccer
+5,Cornerstones,Antonio Candreva,FC Internazionale Milano,False,False,True,Numbered to 99,Soccer
+6,Cornerstones,Edin Dzeko,AS Roma,False,False,True,Numbered to 99,Soccer
+7,Cornerstones,Gianluigi Buffon,Juventus,False,False,True,Numbered to 25,Soccer
+8,Cornerstones,Miguel Almiron,Newcastle United,False,False,True,Numbered to 99,Soccer
+9,Cornerstones,Jordan Pickford,Everton,False,False,True,Numbered to 99,Soccer
+341,Base Panini,David Soria,Getafe CF,False,False,False,,Soccer
+342,Base Panini,Kenedy,Getafe CF,False,False,False,,Soccer
+343,Base Panini,Marc Cucurella,Getafe CF,False,False,False,,Soccer
+344,Base Panini,Mauro Arambarri,Getafe CF,False,False,False,,Soccer
+345,Base Panini,Nemanja Maksimovic,Getafe CF,False,False,False,,Soccer
+346,Base Panini,Alvaro Vadillo,Granada CF,False,False,False,,Soccer
+347,Base Panini,Carlos Fernandez,Granada CF,False,False,False,,Soccer
+348,Base Panini,Domingos Duarte,Granada CF,False,False,False,,Soccer
+349,Base Panini,Rui Silva,Granada CF,False,False,False,,Soccer
+350,Base Panini,Yangel Herrera,Granada CF,False,False,False,,Soccer
+351,Base Panini,Ivan Cuellar,CD Leganes,False,False,False,,Soccer
+352,Base Panini,Guido Carrillo,CD Leganes,False,False,False,,Soccer
+353,Base Panini,Jonathan Silva,CD Leganes,False,False,False,,Soccer
+354,Base Panini,Unai Bustinza,CD Leganes,False,False,False,,Soccer
+355,Base Panini,Ruben Perez,CD Leganes,False,False,False,,Soccer
+356,Base Panini,Aitor Fernandez,Levante UD,False,False,False,,Soccer
+357,Base Panini,Ruben Vezo,Levante UD,False,False,False,,Soccer
+358,Base Panini,Jose Campana,Levante UD,False,False,False,,Soccer
+359,Base Panini,Jose Luis Morales,Levante UD,False,False,False,,Soccer
+360,Base Panini,Roger Marti,Levante UD,False,False,False,,Soccer
+361,Base Panini,Chimy Avila,CA Osasuna,False,False,False,,Soccer
+362,Base Panini,Nacho Vidal,CA Osasuna,False,False,False,,Soccer
+363,Base Panini,Oier,CA Osasuna,False,False,False,,Soccer
+364,Base Panini,Pervis Estupinan,CA Osasuna,False,False,False,,Soccer
+365,Base Panini,Roberto Torres,CA Osasuna,False,False,False,,Soccer
+366,Base Panini,Diego Lainez,Real Betis Balompie,False,False,False,,Soccer
+367,Base Panini,Emerson,Real Betis Balompie,False,False,False,,Soccer
+368,Base Panini,Joel Robles,Real Betis Balompie,False,False,False,,Soccer
+369,Base Panini,Marc Bartra,Real Betis Balompie,False,False,False,,Soccer
+370,Base Panini,William Carvalho,Real Betis Balompie,False,False,False,,Soccer
+371,Base Panini,Casemiro,Real Madrid CF,False,False,False,,Soccer
+372,Base Panini,Gareth Bale,Real Madrid CF,False,False,False,,Soccer
+373,Base Panini,Luka Modric,Real Madrid CF,False,False,False,,Soccer
+374,Base Panini,Eden Hazard,Real Madrid CF,False,False,False,,Soccer
+375,Base Panini,Rodrygo,Real Madrid CF,False,False,False,,Soccer
+376,Base Panini,Alexander Isak,Real Sociedad de Futbol,False,False,False,,Soccer
+377,Base Panini,Mikel Merino,Real Sociedad de Futbol,False,False,False,,Soccer
+378,Base Panini,Igor Zubeldia,Real Sociedad de Futbol,False,False,False,,Soccer
+379,Base Panini,Martin Odegaard,Real Sociedad de Futbol,False,False,False,,Soccer
+380,Base Panini,Diego Llorente,Real Sociedad de Futbol,False,False,False,,Soccer
+381,Base Panini,Diego Carlos,Sevilla FC,False,False,False,,Soccer
+382,Base Panini,Ever Banega,Sevilla FC,False,False,False,,Soccer
+383,Base Panini,Lucas Ocampos,Sevilla FC,False,False,False,,Soccer
+384,Base Panini,Sergio Reguilon,Sevilla FC,False,False,False,,Soccer
+385,Base Panini,Tomas Vaclik,Sevilla FC,False,False,False,,Soccer
+386,Base Panini,Mohammed Salisu,Real Valladolid CF,False,False,False,,Soccer
+387,Base Panini,Enes Unal,Real Valladolid CF,False,False,False,,Soccer
+388,Base Panini,Jordi Masip,Real Valladolid CF,False,False,False,,Soccer
+389,Base Panini,Nacho Martinez,Real Valladolid CF,False,False,False,,Soccer
+390,Base Panini,Pedro Porro,Real Valladolid CF,False,False,False,,Soccer
+391,Base Panini,Carlos Bacca,Villarreal CF,False,False,False,,Soccer
+392,Base Panini,Moi Gomez,Villarreal CF,False,False,False,,Soccer
+393,Base Panini,Pau Torres,Villarreal CF,False,False,False,,Soccer
+394,Base Panini,Paco Alcacer,Villarreal CF,False,False,False,,Soccer
+395,Base Panini,Gerard Moreno,Villarreal CF,False,False,False,,Soccer
+396,Base Panini,Aleix Febas,RCD Mallorca,False,False,False,,Soccer
+397,Base Panini,Ante Budimir,RCD Mallorca,False,False,False,,Soccer
+398,Base Panini,Cucho Hernandez,RCD Mallorca,False,False,False,,Soccer
+399,Base Panini,Lago Junior,RCD Mallorca,False,False,False,,Soccer
+400,Base Panini,Takefusa Kubo,RCD Mallorca,False,False,False,,Soccer
+401,Base Panini,Jasper Cillessen,Valencia CF,False,False,False,,Soccer
+402,Base Panini,Daniel Parejo,Valencia CF,False,False,False,,Soccer
+403,Base Panini,Carlos Soler,Valencia CF,False,False,False,,Soccer
+404,Base Panini,Jose Luis Gaya,Valencia CF,False,False,False,,Soccer
+405,Base Panini,Maxi Gomez,Valencia CF,False,False,False,,Soccer
+406,Base Panini,Aleix Vidal,Deportivo Alaves,False,False,False,,Soccer
+407,Base Panini,Fernando Pacheco,Deportivo Alaves,False,False,False,,Soccer
+408,Base Panini,Martin Aguirregabiria,Deportivo Alaves,False,False,False,,Soccer
+409,Base Panini,Ruben Duarte,Deportivo Alaves,False,False,False,,Soccer
+410,Base Panini,Tomas Pina,Deportivo Alaves,False,False,False,,Soccer
+411,Base Panini,Iker Muniain,Athletic Club,False,False,False,,Soccer
+412,Base Panini,Raul Garcia,Athletic Club,False,False,False,,Soccer
+413,Base Panini,Unai Simon,Athletic Club,False,False,False,,Soccer
+414,Base Panini,Yeray Alvarez,Athletic Club,False,False,False,,Soccer
+415,Base Panini,Yuri Berchiche,Athletic Club,False,False,False,,Soccer
+416,Base Panini,Alvaro Morata,Atlético de Madrid,False,False,False,,Soccer
+417,Base Panini,Joao Felix,Atlético de Madrid,False,False,False,,Soccer
+418,Base Panini,Jan Oblak,Atlético de Madrid,False,False,False,,Soccer
+419,Base Panini,Koke,Atlético de Madrid,False,False,False,,Soccer
+420,Base Panini,Jose Gimenez,Atlético de Madrid,False,False,False,,Soccer
+421,Base Panini,Marc-Andre ter Stegen,FC Barcelona,False,False,False,,Soccer
+422,Base Panini,Ivan Rakitic,FC Barcelona,False,False,False,,Soccer
+423,Base Panini,Frenkie de Jong,FC Barcelona,False,False,False,,Soccer
+424,Base Panini,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+425,Base Panini,Luis Suarez,FC Barcelona,False,False,False,,Soccer
+426,Base Panini,Denis Suarez,RC Celta de Vigo,False,False,False,,Soccer
+427,Base Panini,Fran Beltran,RC Celta de Vigo,False,False,False,,Soccer
+428,Base Panini,Hugo Mallo,RC Celta de Vigo,False,False,False,,Soccer
+429,Base Panini,Rafinha,RC Celta de Vigo,False,False,False,,Soccer
+430,Base Panini,Iago Aspas,RC Celta de Vigo,False,False,False,,Soccer
+431,Base Panini,Edu Exposito,SD Eibar,False,False,False,,Soccer
+432,Base Panini,Gonzalo Escalante,SD Eibar,False,False,False,,Soccer
+433,Base Panini,Marko Dmitrovic,SD Eibar,False,False,False,,Soccer
+434,Base Panini,Paulo Oliveira,SD Eibar,False,False,False,,Soccer
+435,Base Panini,Takashi Inui,SD Eibar,False,False,False,,Soccer
+436,Base Panini,Diego Lopez,RCD Espanyol,False,False,False,,Soccer
+437,Base Panini,Javi Lopez,RCD Espanyol,False,False,False,,Soccer
+438,Base Panini,Jonathan Calleri,RCD Espanyol,False,False,False,,Soccer
+439,Base Panini,Wu Lei,RCD Espanyol,False,False,False,,Soccer
+440,Base Panini,Sergi Darder,RCD Espanyol,False,False,False,,Soccer
+1,Crown Royale Silhouettes,Cristiano Ronaldo,Juventus,False,False,True,Numbered to 25,Soccer
+11,Crown Royale Silhouettes,Andrea Belotti,Torino FC,False,False,True,Numbered to 199,Soccer
+12,Crown Royale Silhouettes,Hector Bellerin,Arsenal,False,False,True,Numbered to 199,Soccer
+13,Crown Royale Silhouettes,Anthony Martial,Manchester United,False,False,True,Numbered to 65,Soccer
+14,Crown Royale Silhouettes,Oleksandr Zinchenko,Manchester City,False,False,True,Numbered to 199,Soccer
+15,Crown Royale Silhouettes,Olivier Giroud,Chelsea FC,False,False,True,Numbered to 99,Soccer
+16,Crown Royale Silhouettes,Theo Walcott,Everton,False,False,True,Numbered to 99,Soccer
+18,Crown Royale Silhouettes,Nick Pope,Burnley,False,False,True,Numbered to 199,Soccer
+19,Crown Royale Silhouettes,Michail Antonio,West Ham United,False,False,True,Numbered to 25,Soccer
+2,Crown Royale Silhouettes,Lionel Messi,FC Barcelona,False,False,True,Numbered to 35,Soccer
+20,Crown Royale Silhouettes,Christian Pulisic,Chelsea FC,False,False,True,Numbered to 65,Soccer
+21,Crown Royale Silhouettes,Daniel James,Manchester United,False,False,True,Numbered to 49,Soccer
+23,Crown Royale Silhouettes,Dean Henderson,Sheffield United,False,False,True,Numbered to 199,Soccer
+24,Crown Royale Silhouettes,Federico Marchetti,Genoa CFC,False,False,True,Numbered to 199,Soccer
+25,Crown Royale Silhouettes,Alexandre Lacazette,Arsenal,False,False,True,Numbered to 50,Soccer
+26,Crown Royale Silhouettes,Fernando Torres,Atlético de Madrid,False,False,True,Numbered to 65,Soccer
+27,Crown Royale Silhouettes,Ronaldinho,FC Barcelona,False,False,True,Numbered to 25,Soccer
+28,Crown Royale Silhouettes,Petr Cech,Arsenal,False,False,True,Numbered to 99,Soccer
+29,Crown Royale Silhouettes,Xavi Hernandez,FC Barcelona,False,False,True,Numbered to 65,Soccer
+3,Crown Royale Silhouettes,Edin Dzeko,AS Roma,False,False,True,Numbered to 195,Soccer
+30,Crown Royale Silhouettes,Samuel Eto'o,FC Barcelona,False,False,True,Numbered to 50,Soccer
+4,Crown Royale Silhouettes,Marcus Rashford,Manchester United,False,False,True,Numbered to 65,Soccer
+5,Crown Royale Silhouettes,Luis Suarez,FC Barcelona,False,False,True,Numbered to 65,Soccer
+6,Crown Royale Silhouettes,Luka Modric,Real Madrid CF,False,False,True,Numbered to 65,Soccer
+8,Crown Royale Silhouettes,James Maddison,Leicester City,False,False,True,Numbered to 199,Soccer
+9,Crown Royale Silhouettes,Mason Mount,Chelsea FC,False,False,True,Numbered to 199,Soccer
+1,Illusions,Lucas Perez,Deportivo Alaves,False,False,False,,Soccer
+10,Illusions,Sergi Guardiola,Real Valladolid CF,False,False,False,,Soccer
+2,Illusions,Inigo Martinez,Athletic Club,False,False,False,,Soccer
+3,Illusions,Ruben Blanco,RC Celta de Vigo,False,False,False,,Soccer
+4,Illusions,Kike Garcia,SD Eibar,False,False,False,,Soccer
+5,Illusions,Matias Vargas,RCD Espanyol,False,False,False,,Soccer
+6,Illusions,Jaime Mata,Getafe CF,False,False,False,,Soccer
+7,Illusions,Roque Mesa,CD Leganes,False,False,False,,Soccer
+8,Illusions,Enis Bardhi,Levante UD,False,False,False,,Soccer
+9,Illusions,David Garcia,CA Osasuna,False,False,False,,Soccer
+1,XR Rookies,Timothy Castagne,Atalanta BC,True,False,False,,Soccer
+10,XR Rookies,Luiz Felipe,SS Lazio,True,False,False,,Soccer
+11,XR Rookies,Jacopo Petriccione,US Lecce,True,False,False,,Soccer
+12,XR Rookies,Theo Hernandez,AC Milan,True,False,False,,Soccer
+13,XR Rookies,Alex Meret,SSC Napoli,True,False,False,,Soccer
+14,XR Rookies,Dejan Kulusevski,Parma Calcio 1913,True,False,False,,Soccer
+15,XR Rookies,Gianluca Mancini,AS Roma,True,False,False,,Soccer
+16,XR Rookies,Julian Chabot,UC Sampdoria,True,False,False,,Soccer
+17,XR Rookies,Hamed Junior Traore,US Sassuolo Calcio,True,False,False,,Soccer
+18,XR Rookies,Mattia Valoti,SPAL,True,False,False,,Soccer
+19,XR Rookies,Ola Aina,Torino FC,True,False,False,,Soccer
+2,XR Rookies,Riccardo Orsolini,Bologna FC,True,False,False,,Soccer
+20,XR Rookies,Rolando Mandragora,Udinese Calcio,True,False,False,,Soccer
+3,XR Rookies,Sandro Tonali,Brescia Calcio,True,False,False,,Soccer
+4,XR Rookies,Nahitan Nandez,Cagliari Calcio,True,False,False,,Soccer
+5,XR Rookies,Gaetano Castrovilli,ACF Fiorentina,True,False,False,,Soccer
+6,XR Rookies,Cristian Romero,Genoa CFC,True,False,False,,Soccer
+7,XR Rookies,Marash Kumbulla,Hellas Verona FC,True,False,False,,Soccer
+8,XR Rookies,Sebastiano Esposito,FC Internazionale Milano,True,False,False,,Soccer
+9,XR Rookies,Merih Demiral,Juventus,True,False,False,,Soccer
+1,Pitch Kings,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+10,Pitch Kings,Sergej Milinkovic-Savic,SS Lazio,False,False,False,,Soccer
+2,Pitch Kings,Eden Hazard,Real Madrid CF,False,False,False,,Soccer
+3,Pitch Kings,Joao Felix,Atlético de Madrid,False,False,False,,Soccer
+4,Pitch Kings,Mohamed Salah,Liverpool FC,False,False,False,,Soccer
+5,Pitch Kings,Christian Pulisic,Chelsea FC,False,False,False,,Soccer
+6,Pitch Kings,Paul Pogba,Manchester United,False,False,False,,Soccer
+7,Pitch Kings,Cristiano Ronaldo,Juventus,False,False,False,,Soccer
+8,Pitch Kings,Romelu Lukaku,FC Internazionale Milano,False,False,False,,Soccer
+9,Pitch Kings,Kalidou Koulibaly,SSC Napoli,False,False,False,,Soccer
+1,Absolute,Christian Vieri,Atlético de Madrid,False,False,False,,Soccer
+10,Absolute,Diego Forlan,Villarreal CF,False,False,False,,Soccer
+2,Absolute,Carles Puyol,FC Barcelona,False,False,False,,Soccer
+3,Absolute,Samuel Eto'o,FC Barcelona,False,False,False,,Soccer
+4,Absolute,Aleksandr Mostovoi,RC Celta de Vigo,False,False,False,,Soccer
+5,Absolute,Luis Figo,Real Madrid CF,False,False,False,,Soccer
+6,Absolute,Raul,Real Madrid CF,False,False,False,,Soccer
+7,Absolute,Hugo Sanchez,Real Madrid CF,False,False,False,,Soccer
+8,Absolute,Mario Kempes,Valencia CF,False,False,False,,Soccer
+9,Absolute,David Villa,Valencia CF,False,False,False,,Soccer
+1,Threads,Ezequiel Garay,Valencia CF,False,False,True,,Soccer
+10,Threads,Eric Dier,Tottenham Hotspur,False,False,True,,Soccer
+11,Threads,Alisson,Liverpool FC,False,False,True,,Soccer
+12,Threads,Anthony Martial,Manchester United,False,False,True,,Soccer
+13,Threads,John Stones,Manchester City,False,False,True,,Soccer
+14,Threads,Mesut Ozil,Arsenal,False,False,True,,Soccer
+15,Threads,Gervinho,Parma Calcio 1913,False,False,True,,Soccer
+16,Threads,Seamus Coleman,Everton,False,False,True,,Soccer
+17,Threads,Paulo Dybala,Juventus,False,False,True,,Soccer
+18,Threads,Matthijs de Ligt,Juventus,False,False,True,,Soccer
+19,Threads,Stefan de Vrij,FC Internazionale Milano,False,False,True,,Soccer
+2,Threads,Alvaro Morata,Atlético de Madrid,False,False,True,,Soccer
+20,Threads,Stefano Sturaro,Genoa CFC,False,False,True,,Soccer
+3,Threads,Jose Luis Gaya,Valencia CF,False,False,True,,Soccer
+4,Threads,Isco,Real Madrid CF,False,False,True,,Soccer
+5,Threads,Gareth Bale,Real Madrid CF,False,False,True,,Soccer
+6,Threads,James Rodriguez,Real Madrid CF,False,False,True,,Soccer
+7,Threads,Lionel Messi,FC Barcelona,False,False,True,,Soccer
+8,Threads,Kevin De Bruyne,Manchester City,False,False,True,,Soccer
+9,Threads,Harry Kane,Tottenham Hotspur,False,False,True,,Soccer
+1,Titan,Bernd Leno,Arsenal,False,False,False,,Soccer
+10,Titan,Sadio Mane,Liverpool FC,False,False,False,,Soccer
+11,Titan,Gabriel Jesus,Manchester City,False,False,False,,Soccer
+12,Titan,David de Gea,Manchester United,False,False,False,,Soccer
+13,Titan,Miguel Almiron,Newcastle United,False,False,False,,Soccer
+14,Titan,Teemu Pukki,Norwich City,False,False,False,,Soccer
+15,Titan,Dean Henderson,Sheffield United,False,False,False,,Soccer
+16,Titan,Danny Ings,Southampton,False,False,False,,Soccer
+17,Titan,Harry Kane,Tottenham Hotspur,False,False,False,,Soccer
+18,Titan,Troy Deeney,Watford,False,False,False,,Soccer
+19,Titan,Andriy Yarmolenko,West Ham United,False,False,False,,Soccer
+2,Titan,Jack Grealish,Aston Villa,False,False,False,,Soccer
+20,Titan,Rui Patricio,Wolverhampton Wanderers,False,False,False,,Soccer
+3,Titan,Nathan Ake,AFC Bournemouth,False,False,False,,Soccer
+4,Titan,Lewis Dunk,Brighton & Hove Albion,False,False,False,,Soccer
+5,Titan,James Tarkowski,Burnley,False,False,False,,Soccer
+6,Titan,N'Golo Kante,Chelsea FC,False,False,False,,Soccer
+7,Titan,Christian Benteke,Crystal Palace,False,False,False,,Soccer
+8,Titan,Gylfi Sigurdsson,Everton,False,False,False,,Soccer
+9,Titan,Kasper Schmeichel,Leicester City,False,False,False,,Soccer
+1,Elite,Marten de Roon,Atalanta BC,False,False,False,,Soccer
+10,Elite,Panagiotis Tachtsidis,US Lecce,False,False,False,,Soccer
+11,Elite,Gervinho,Parma Calcio 1913,False,False,False,,Soccer
+12,Elite,Bruno Alves,Parma Calcio 1913,False,False,False,,Soccer
+13,Elite,Manolo Gabbiadini,UC Sampdoria,False,False,False,,Soccer
+14,Elite,Albin Ekdal,UC Sampdoria,False,False,False,,Soccer
+15,Elite,Vlad Chiriches,US Sassuolo Calcio,False,False,False,,Soccer
+16,Elite,Domenico Berardi,US Sassuolo Calcio,False,False,False,,Soccer
+17,Elite,Federico Di Francesco,SPAL,False,False,False,,Soccer
+18,Elite,Kevin Lasagna,Udinese Calcio,False,False,False,,Soccer
+19,Elite,Jens Stryger Larsen,Udinese Calcio,False,False,False,,Soccer
+2,Elite,Duvan Zapata,Atalanta BC,False,False,False,,Soccer
+20,Elite,Luigi Riva,Cagliari Calcio,False,False,False,,Soccer
+21,Elite,Riccardo Montolivo,ACF Fiorentina,False,False,False,,Soccer
+22,Elite,Gabriel Batistuta,ACF Fiorentina,False,False,False,,Soccer
+23,Elite,Diego Milito,Genoa CFC,False,False,False,,Soccer
+24,Elite,Aldo Serena,FC Internazionale Milano,False,False,False,,Soccer
+25,Elite,Christian Vieri,FC Internazionale Milano,False,False,False,,Soccer
+26,Elite,Roberto Baggio,Juventus,False,False,False,,Soccer
+27,Elite,Alessandro Del Piero,Juventus,False,False,False,,Soccer
+28,Elite,Massimo Oddo,SS Lazio,False,False,False,,Soccer
+29,Elite,Alessandro Nesta,SS Lazio,False,False,False,,Soccer
+3,Elite,Rodrigo Palacio,Bologna FC,False,False,False,,Soccer
+30,Elite,Paolo Maldini,AC Milan,False,False,False,,Soccer
+31,Elite,Marco Van Basten,AC Milan,False,False,False,,Soccer
+32,Elite,Ruud Gullit,AC Milan,False,False,False,,Soccer
+33,Elite,Mauro Tassotti,AC Milan,False,False,False,,Soccer
+34,Elite,Andriy Shevchenko,AC Milan,False,False,False,,Soccer
+35,Elite,Diego Maradona,SSC Napoli,False,False,False,,Soccer
+36,Elite,Fabio Cannavaro,Parma Calcio 1913,False,False,False,,Soccer
+37,Elite,Daniele De Rossi,AS Roma,False,False,False,,Soccer
+38,Elite,Falcao,AS Roma,False,False,False,,Soccer
+39,Elite,Francesco Totti,AS Roma,False,False,False,,Soccer
+4,Elite,Nicola Sansone,Bologna FC,False,False,False,,Soccer
+40,Elite,Antonio Di Natale,Udinese Calcio,False,False,False,,Soccer
+5,Elite,Giovanni Simeone,Cagliari Calcio,False,False,False,,Soccer
+6,Elite,Robin Olsen,Cagliari Calcio,False,False,False,,Soccer
+7,Elite,Amir Rrahmani,Hellas Verona FC,False,False,False,,Soccer
+8,Elite,Miguel Veloso,Hellas Verona FC,False,False,False,,Soccer
+9,Elite,Gianluca Lapadula,US Lecce,False,False,False,,Soccer
+1,Forza,Luis Muriel,Atalanta BC,False,False,False,,Soccer
+10,Forza,Ciro Immobile,SS Lazio,False,False,False,,Soccer
+11,Forza,Marco Mancosu,US Lecce,False,False,False,,Soccer
+12,Forza,Hakan Calhanoglu,AC Milan,False,False,False,,Soccer
+13,Forza,Dries Mertens,SSC Napoli,False,False,False,,Soccer
+14,Forza,Andreas Cornelius,Parma Calcio 1913,False,False,False,,Soccer
+15,Forza,Justin Kluivert,AS Roma,False,False,False,,Soccer
+16,Forza,Bartosz Bereszynski,UC Sampdoria,False,False,False,,Soccer
+17,Forza,Francesco Caputo,US Sassuolo Calcio,False,False,False,,Soccer
+18,Forza,Andrea Petagna,SPAL,False,False,False,,Soccer
+19,Forza,Andrea Belotti,Torino FC,False,False,False,,Soccer
+2,Forza,Lukasz Skorupski,Bologna FC,False,False,False,,Soccer
+20,Forza,Rodrigo de Paul,Udinese Calcio,False,False,False,,Soccer
+3,Forza,Mario Balotelli,Brescia Calcio,False,False,False,,Soccer
+4,Forza,Radja Nainggolan,Cagliari Calcio,False,False,False,,Soccer
+5,Forza,Federico Chiesa,ACF Fiorentina,False,False,False,,Soccer
+6,Forza,Lasse Schone,Genoa CFC,False,False,False,,Soccer
+7,Forza,Matteo Pessina,Hellas Verona FC,False,False,False,,Soccer
+8,Forza,Romelu Lukaku,FC Internazionale Milano,False,False,False,,Soccer
+9,Forza,Cristiano Ronaldo,Juventus,False,False,False,,Soccer
+1,Fuego,Victor Laguardia,Deportivo Alaves,False,False,False,,Soccer
+10,Fuego,Oscar Rodriguez,CD Leganes,False,False,False,,Soccer
+11,Fuego,Borja Mayoral,Levante UD,False,False,False,,Soccer
+12,Fuego,Dani Rodriguez,RCD Mallorca,False,False,False,,Soccer
+13,Fuego,Ruben Garcia,CA Osasuna,False,False,False,,Soccer
+14,Fuego,Nabil Fekir,Real Betis Balompie,False,False,False,,Soccer
+15,Fuego,Eden Hazard,Real Madrid CF,False,False,False,,Soccer
+16,Fuego,Willian Jose,Real Sociedad de Futbol,False,False,False,,Soccer
+17,Fuego,Joan Jordan,Sevilla FC,False,False,False,,Soccer
+18,Fuego,Rodrigo Moreno,Valencia CF,False,False,False,,Soccer
+19,Fuego,Oscar Plano,Real Valladolid CF,False,False,False,,Soccer
+2,Fuego,Inaki Williams,Athletic Club,False,False,False,,Soccer
+20,Fuego,Samuel Chukwueze,Villarreal CF,False,False,False,,Soccer
+3,Fuego,Joao Felix,Atlético de Madrid,False,False,False,,Soccer
+4,Fuego,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+5,Fuego,Santi Mina,RC Celta de Vigo,False,False,False,,Soccer
+6,Fuego,Fabian Orellana,SD Eibar,False,False,False,,Soccer
+7,Fuego,Marc Roca,RCD Espanyol,False,False,False,,Soccer
+8,Fuego,Djene,Getafe CF,False,False,False,,Soccer
+9,Fuego,Antonio Puertas,Granada CF,False,False,False,,Soccer

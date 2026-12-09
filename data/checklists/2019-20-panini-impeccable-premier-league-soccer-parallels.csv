@@ -1,0 +1,67 @@
+subset,name,print_run,is_autograph,is_relic
+Elegance Rookie Patch Autographs,Emerald,5,True,True
+Elegance Rookie Patch Autographs,Gold,10,True,True
+Elegance Rookie Patch Autographs,Platinum,1,True,True
+Elegance Rookie Patch Autographs,Silver,25,True,True
+Extravagance Patch Autographs,Emerald,5,True,True
+Extravagance Patch Autographs,Gold,10,True,True
+Extravagance Patch Autographs,Platinum,1,True,True
+Extravagance Patch Autographs,Silver,,True,True
+Dual Material Autographs,Gold,,True,True
+Dual Material Autographs,Platinum,1,True,True
+Dual Material Autographs,Silver,25,True,True
+Elegance Jersey Autographs,Gold,,True,True
+Elegance Jersey Autographs,Platinum,1,True,True
+Elegance Jersey Autographs,Silver,,True,True
+Impeccable Dual Materials,Emerald,,False,True
+Impeccable Dual Materials,Gold,,False,True
+Impeccable Dual Materials,Platinum,1,False,True
+Impeccable Dual Materials,Silver,,False,True
+Impeccable Trio Signatures,Base,10,True,False
+Impeccable Champion Signatures,Base,10,True,False
+Premier League Logo - Gold,Base,3,False,True
+Premier League Logo - Silver,Base,25,False,True
+Rookie Metal Signatures,Base,25,True,False
+Stainless Stars Signatures,Base,25,True,False
+Impeccable Materials,Emerald,,False,True
+Impeccable Materials,Gold,,False,True
+Impeccable Materials,Platinum,1,False,True
+Impeccable Materials,Silver,,False,True
+Rookie Autographs,Base,99,True,False
+Rookie Autographs,Emerald,5,True,False
+Rookie Autographs,Gold,10,True,False
+Rookie Autographs,Platinum,1,True,False
+Rookie Autographs,Silver,25,True,False
+All-Time Legends,Gold,10,False,False
+All-Time Legends,Platinum,1,False,False
+All-Time Legends,Silver,,False,False
+Canvas Creations,Emerald,5,False,False
+Canvas Creations,Gold,10,False,False
+Canvas Creations,Platinum,1,False,False
+Canvas Creations,Silver,25,False,False
+Illustrious Ink,Gold,,False,False
+Illustrious Ink,Platinum,1,False,False
+Illustrious Ink,Silver,,False,False
+Immortal Ink,Emerald,5,False,False
+Immortal Ink,Gold,10,False,False
+Immortal Ink,Platinum,1,False,False
+Immortal Ink,Silver,25,False,False
+Indelible Ink,Emerald,,False,False
+Indelible Ink,Gold,,False,False
+Indelible Ink,Platinum,1,False,False
+Indelible Ink,Silver,,False,False
+Victory Signatures,Emerald,5,False,False
+Victory Signatures,Gold,10,False,False
+Victory Signatures,Platinum,1,False,False
+Victory Signatures,Silver,25,False,False
+Rookie Metal,Base,50,False,False
+Stainless Stars,Base,50,False,False
+Base,Base,65,False,False
+Base,Emerald,5,False,False
+Base,Gold,20,False,False
+Base,Platinum,1,False,False
+Base,Printing Plate Black,1,False,False
+Base,Printing Plate Cyan,1,False,False
+Base,Printing Plate Magenta,1,False,False
+Base,Printing Plate Yellow,1,False,False
+Base,Silver,35,False,False

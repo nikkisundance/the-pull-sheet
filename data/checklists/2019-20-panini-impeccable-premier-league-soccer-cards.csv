@@ -1,0 +1,630 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Impeccable Club History Autographs,Andy Robertson,Liverpool FC,False,True,False,Numbered to 92,Soccer
+10,Impeccable Club History Autographs,Oleksandr Zinchenko,Manchester City,False,True,False,Numbered to 94,Soccer
+11,Impeccable Club History Autographs,Michail Antonio,West Ham United,False,True,False,Numbered to 19,Soccer
+12,Impeccable Club History Autographs,Miguel Almiron,Newcastle United,False,True,False,Numbered to 92,Soccer
+13,Impeccable Club History Autographs,Kieran Tierney,Arsenal,False,True,False,Numbered to 86,Soccer
+14,Impeccable Club History Autographs,Nicolas Anelka,Chelsea FC,False,True,False,Numbered to 5,Soccer
+15,Impeccable Club History Autographs,Alexandre Lacazette,Arsenal,False,True,False,Numbered to 86,Soccer
+16,Impeccable Club History Autographs,Gareth Bale,Tottenham Hotspur,False,True,False,Numbered to 82,Soccer
+18,Impeccable Club History Autographs,Rafael van der Vaart,Tottenham Hotspur,False,True,False,Numbered to 82,Soccer
+2,Impeccable Club History Autographs,Danny Welbeck,Watford,False,True,False,Numbered to 81,Soccer
+23,Impeccable Club History Autographs,Shaun Wright-Phillips,Manchester City,False,True,False,Numbered to 94,Soccer
+28,Impeccable Club History Autographs,Christian Pulisic,Chelsea FC,False,True,False,Numbered to 5,Soccer
+29,Impeccable Club History Autographs,Luis Suarez,Liverpool FC,False,True,False,Numbered to 92,Soccer
+3,Impeccable Club History Autographs,Davinson Sanchez,Tottenham Hotspur,False,True,False,Numbered to 82,Soccer
+30,Impeccable Club History Autographs,Cristiano Ronaldo,Manchester United,False,True,False,Numbered to 78,Soccer
+5,Impeccable Club History Autographs,Jamaal Lascelles,Newcastle United,False,True,False,Numbered to 92,Soccer
+6,Impeccable Club History Autographs,Javier Manquillo,Newcastle United,False,True,False,Numbered to 92,Soccer
+8,Impeccable Club History Autographs,Johann Berg Gudmundsson,Burnley,False,True,False,Numbered to 82,Soccer
+9,Impeccable Club History Autographs,Jordan Pickford,Everton,False,True,False,Numbered to 78,Soccer
+1,Elegance Rookie Patch Autographs,Emile Smith Rowe,Arsenal,True,True,True,Numbered to 99,Soccer
+10,Elegance Rookie Patch Autographs,Morgan Gibbs-White,Wolverhampton Wanderers,True,True,True,Numbered to 35,Soccer
+3,Elegance Rookie Patch Autographs,Dwight McNeil,Burnley,True,True,True,Numbered to 50,Soccer
+5,Elegance Rookie Patch Autographs,Mason Mount,Chelsea FC,True,True,True,Numbered to 35,Soccer
+6,Elegance Rookie Patch Autographs,Rhian Brewster,Liverpool FC,True,True,True,Numbered to 40,Soccer
+1,Impeccable Jersey Number Autographs,Manuel Lanzini,West Ham United,False,True,True,Numbered to 10,Soccer
+10,Impeccable Jersey Number Autographs,Michail Antonio,West Ham United,False,True,True,Numbered to 30,Soccer
+11,Impeccable Jersey Number Autographs,Miguel Almiron,Newcastle United,False,True,True,Numbered to 24,Soccer
+12,Impeccable Jersey Number Autographs,Nick Pope,Burnley,False,True,True,Numbered to 1,Soccer
+13,Impeccable Jersey Number Autographs,Yan Valery,Southampton,False,True,True,Numbered to 43,Soccer
+14,Impeccable Jersey Number Autographs,Lloyd Kelly,AFC Bournemouth,False,True,True,Numbered to 26,Soccer
+15,Impeccable Jersey Number Autographs,Daniel James,Manchester United,False,True,True,Numbered to 21,Soccer
+17,Impeccable Jersey Number Autographs,James Maddison,Leicester City,False,True,True,Numbered to 10,Soccer
+2,Impeccable Jersey Number Autographs,Lewis Cook,AFC Bournemouth,False,True,True,Numbered to 16,Soccer
+20,Impeccable Jersey Number Autographs,Javier Manquillo,Newcastle United,False,True,True,Numbered to 19,Soccer
+23,Impeccable Jersey Number Autographs,Johann Berg Gudmundsson,Burnley,False,True,True,Numbered to 7,Soccer
+24,Impeccable Jersey Number Autographs,Harry Kane,Tottenham Hotspur,False,True,True,Numbered to 10,Soccer
+25,Impeccable Jersey Number Autographs,Christian Pulisic,Chelsea FC,False,True,True,Numbered to 22,Soccer
+3,Impeccable Jersey Number Autographs,Kieran Tierney,Arsenal,False,True,True,Numbered to 3,Soccer
+5,Impeccable Jersey Number Autographs,Danny Welbeck,Watford,False,True,True,Numbered to 10,Soccer
+9,Impeccable Jersey Number Autographs,Jamaal Lascelles,Newcastle United,False,True,True,Numbered to 6,Soccer
+10,Extravagance Patch Autographs,Virgil van Dijk,Liverpool FC,False,True,True,Numbered to 50,Soccer
+11,Extravagance Patch Autographs,Jamie Vardy,Leicester City,False,True,True,Numbered to 99,Soccer
+12,Extravagance Patch Autographs,Andreas Christensen,Chelsea FC,False,True,True,Numbered to 99,Soccer
+13,Extravagance Patch Autographs,Mesut Ozil,Arsenal,False,True,True,Numbered to 49,Soccer
+14,Extravagance Patch Autographs,Christian Benteke,Crystal Palace,False,True,True,Numbered to 99,Soccer
+15,Extravagance Patch Autographs,Theo Walcott,Everton,False,True,True,Numbered to 99,Soccer
+2,Extravagance Patch Autographs,Aaron Wan-Bissaka,Manchester United,False,True,True,Numbered to 65,Soccer
+3,Extravagance Patch Autographs,James Maddison,Leicester City,False,True,True,Numbered to 35,Soccer
+4,Extravagance Patch Autographs,Jordan Pickford,Everton,False,True,True,Numbered to 75,Soccer
+5,Extravagance Patch Autographs,Lewis Cook,AFC Bournemouth,False,True,True,Numbered to 99,Soccer
+6,Extravagance Patch Autographs,Davinson Sanchez,Tottenham Hotspur,False,True,True,Numbered to 25,Soccer
+7,Extravagance Patch Autographs,Toby Alderweireld,Tottenham Hotspur,False,True,True,Numbered to 65,Soccer
+8,Extravagance Patch Autographs,Danny Welbeck,Watford,False,True,True,Numbered to 49,Soccer
+9,Extravagance Patch Autographs,Christian Pulisic,Chelsea FC,False,True,True,Numbered to 99,Soccer
+1,Dual Material Autographs,Mesut Ozil,Arsenal,False,True,True,Numbered to 65,Soccer
+10,Dual Material Autographs,Nathan Redmond,Southampton,False,True,True,Numbered to 75,Soccer
+11,Dual Material Autographs,Kyle Walker,Manchester City,False,True,True,Numbered to 35,Soccer
+12,Dual Material Autographs,Marcus Rashford,Manchester United,False,True,True,Numbered to 65,Soccer
+13,Dual Material Autographs,Anthony Martial,Manchester United,False,True,True,Numbered to 49,Soccer
+14,Dual Material Autographs,Harry Kane,Tottenham Hotspur,False,True,True,Numbered to 35,Soccer
+15,Dual Material Autographs,Harry Winks,Tottenham Hotspur,False,True,True,Numbered to 99,Soccer
+16,Dual Material Autographs,Dele Alli,Tottenham Hotspur,False,True,True,Numbered to 35,Soccer
+17,Dual Material Autographs,Christian Eriksen,Tottenham Hotspur,False,True,True,Numbered to 65,Soccer
+18,Dual Material Autographs,Lukasz Fabianski,West Ham United,False,True,True,Numbered to 99,Soccer
+19,Dual Material Autographs,Rui Patricio,Wolverhampton Wanderers,False,True,True,Numbered to 99,Soccer
+2,Dual Material Autographs,David Luiz,Arsenal,False,True,True,Numbered to 65,Soccer
+3,Dual Material Autographs,Hector Bellerin,Arsenal,False,True,True,Numbered to 99,Soccer
+4,Dual Material Autographs,Aaron Mooy,Brighton & Hove Albion,False,True,True,Numbered to 99,Soccer
+5,Dual Material Autographs,Olivier Giroud,Chelsea FC,False,True,True,Numbered to 99,Soccer
+6,Dual Material Autographs,Christian Benteke,Crystal Palace,False,True,True,Numbered to 35,Soccer
+7,Dual Material Autographs,Wayne Hennessey,Crystal Palace,False,True,True,Numbered to 49,Soccer
+8,Dual Material Autographs,Theo Walcott,Everton,False,True,True,Numbered to 99,Soccer
+1,Elegance Jersey Autographs,Mesut Ozil,Arsenal,False,True,True,Numbered to 50,Soccer
+10,Elegance Jersey Autographs,Jamie Vardy,Leicester City,False,True,True,Numbered to 15,Soccer
+11,Elegance Jersey Autographs,Kyle Walker,Manchester City,False,True,True,Numbered to 35,Soccer
+12,Elegance Jersey Autographs,Marcus Rashford,Manchester United,False,True,True,Numbered to 99,Soccer
+13,Elegance Jersey Autographs,Anthony Martial,Manchester United,False,True,True,Numbered to 49,Soccer
+14,Elegance Jersey Autographs,Harry Kane,Tottenham Hotspur,False,True,True,Numbered to 35,Soccer
+15,Elegance Jersey Autographs,Erik Lamela,Tottenham Hotspur,False,True,True,Numbered to 99,Soccer
+16,Elegance Jersey Autographs,Harry Winks,Tottenham Hotspur,False,True,True,Numbered to 49,Soccer
+17,Elegance Jersey Autographs,Dele Alli,Tottenham Hotspur,False,True,True,Numbered to 35,Soccer
+18,Elegance Jersey Autographs,Christian Eriksen,Tottenham Hotspur,False,True,True,Numbered to 99,Soccer
+19,Elegance Jersey Autographs,Lukasz Fabianski,West Ham United,False,True,True,Numbered to 99,Soccer
+2,Elegance Jersey Autographs,David Luiz,Arsenal,False,True,True,Numbered to 99,Soccer
+20,Elegance Jersey Autographs,Rui Patricio,Wolverhampton Wanderers,False,True,True,Numbered to 99,Soccer
+23,Elegance Jersey Autographs,Cristiano Ronaldo,Manchester United,False,True,True,Numbered to 35,Soccer
+24,Elegance Jersey Autographs,Luis Suarez,Liverpool FC,False,True,True,Numbered to 49,Soccer
+25,Elegance Jersey Autographs,Fernando Torres,Liverpool FC,False,True,True,Numbered to 25,Soccer
+26,Elegance Jersey Autographs,Diego Costa,Chelsea FC,False,True,True,Numbered to 25,Soccer
+27,Elegance Jersey Autographs,Robin van Persie,Arsenal,False,True,True,Numbered to 25,Soccer
+3,Elegance Jersey Autographs,Hector Bellerin,Arsenal,False,True,True,Numbered to 99,Soccer
+4,Elegance Jersey Autographs,Aaron Mooy,Brighton & Hove Albion,False,True,True,Numbered to 99,Soccer
+5,Elegance Jersey Autographs,Olivier Giroud,Chelsea FC,False,True,True,Numbered to 99,Soccer
+6,Elegance Jersey Autographs,Christian Benteke,Crystal Palace,False,True,True,Numbered to 25,Soccer
+7,Elegance Jersey Autographs,Wayne Hennessey,Crystal Palace,False,True,True,Numbered to 35,Soccer
+8,Elegance Jersey Autographs,Theo Walcott,Everton,False,True,True,Numbered to 99,Soccer
+9,Elegance Jersey Autographs,Kelechi Iheanacho,Leicester City,False,True,True,Numbered to 99,Soccer
+1,Impeccable Dual Materials,Michail Antonio,West Ham United,False,False,True,Numbered to 99,Soccer
+10,Impeccable Dual Materials,Lewis Cook,AFC Bournemouth,False,False,True,Numbered to 99,Soccer
+12,Impeccable Dual Materials,Hector Bellerin,Arsenal,False,False,True,Numbered to 99,Soccer
+13,Impeccable Dual Materials,Mesut Ozil,Arsenal,False,False,True,Numbered to 99,Soccer
+14,Impeccable Dual Materials,Wayne Hennessey,Crystal Palace,False,False,True,Numbered to 99,Soccer
+15,Impeccable Dual Materials,Theo Walcott,Everton,False,False,True,Numbered to 99,Soccer
+16,Impeccable Dual Materials,John Stones,Manchester City,False,False,True,Numbered to 99,Soccer
+18,Impeccable Dual Materials,Kelechi Iheanacho,Leicester City,False,False,True,Numbered to 99,Soccer
+19,Impeccable Dual Materials,Jamie Vardy,Leicester City,False,False,True,Numbered to 99,Soccer
+2,Impeccable Dual Materials,Trent Alexander-Arnold,Liverpool FC,False,False,True,Numbered to 49,Soccer
+20,Impeccable Dual Materials,Sergio Aguero,Manchester City,False,False,True,Numbered to 99,Soccer
+21,Impeccable Dual Materials,Paul Pogba,Manchester United,False,False,True,Numbered to 99,Soccer
+22,Impeccable Dual Materials,Kasper Schmeichel,Leicester City,False,False,True,Numbered to 99,Soccer
+23,Impeccable Dual Materials,Kevin De Bruyne,Manchester City,False,False,True,Numbered to 99,Soccer
+24,Impeccable Dual Materials,Gary Cahill,Crystal Palace,False,False,True,Numbered to 99,Soccer
+25,Impeccable Dual Materials,Harry Kane,Tottenham Hotspur,False,False,True,Numbered to 99,Soccer
+3,Impeccable Dual Materials,Mohamed Salah,Liverpool FC,False,False,True,Numbered to 25,Soccer
+4,Impeccable Dual Materials,Virgil van Dijk,Liverpool FC,False,False,True,Numbered to 99,Soccer
+5,Impeccable Dual Materials,Davinson Sanchez,Tottenham Hotspur,False,False,True,Numbered to 99,Soccer
+6,Impeccable Dual Materials,Jordan Pickford,Everton,False,False,True,Numbered to 99,Soccer
+7,Impeccable Dual Materials,Andreas Christensen,Chelsea FC,False,False,True,Numbered to 99,Soccer
+8,Impeccable Dual Materials,Morgan Gibbs-White,Wolverhampton Wanderers,False,False,True,Numbered to 99,Soccer
+9,Impeccable Dual Materials,Phil Jagielka,Sheffield United,False,False,True,Numbered to 99,Soccer
+1,Impeccable Stats Autographs,Andy Robertson,Liverpool FC,False,True,False,Numbered to 11,Soccer
+10,Impeccable Stats Autographs,Christian Pulisic,Chelsea FC,False,True,False,Numbered to 13,Soccer
+12,Impeccable Stats Autographs,Daniel James,Manchester United,False,True,False,Numbered to 3,Soccer
+14,Impeccable Stats Autographs,Lewis Cook,AFC Bournemouth,False,True,False,Numbered to 4,Soccer
+15,Impeccable Stats Autographs,Oleksandr Zinchenko,Manchester City,False,True,False,Numbered to 10,Soccer
+2,Impeccable Stats Autographs,Danny Welbeck,Watford,False,True,False,Numbered to 42,Soccer
+3,Impeccable Stats Autographs,Davinson Sanchez,Tottenham Hotspur,False,True,False,Numbered to 19,Soccer
+4,Impeccable Stats Autographs,Jordan Pickford,Everton,False,True,False,Numbered to 14,Soccer
+5,Impeccable Stats Autographs,Miguel Almiron,Newcastle United,False,True,False,Numbered to 5,Soccer
+9,Impeccable Stats Autographs,Toby Alderweireld,Tottenham Hotspur,False,True,False,Numbered to 12,Soccer
+1,Impeccable Trio Signatures,Dennis Bergkamp;Robert Pires;Thierry Henry,Arsenal;Arsenal;Arsenal,False,True,False,,Soccer
+10,Impeccable Trio Signatures,Christian Fuchs;James Maddison;Jamie Vardy,Leicester City;Leicester City;Leicester City,False,True,False,,Soccer
+2,Impeccable Trio Signatures,Christian Pulisic;Kepa Arrizabalaga;Olivier Giroud,Chelsea FC;Chelsea FC;Chelsea FC,False,True,False,,Soccer
+3,Impeccable Trio Signatures,Cristiano Ronaldo;Paul Scholes;Ryan Giggs,Manchester United;Manchester United;Manchester United,False,True,False,,Soccer
+4,Impeccable Trio Signatures,Alisson;Andy Robertson;Jordan Henderson,Liverpool FC;Liverpool FC;Liverpool FC,False,True,False,,Soccer
+5,Impeccable Trio Signatures,Christian Eriksen;Dele Alli;Harry Kane,Tottenham Hotspur;Tottenham Hotspur;Tottenham Hotspur,False,True,False,,Soccer
+6,Impeccable Trio Signatures,Andriy Yarmolenko;Manuel Lanzini;Michail Antonio,West Ham United;West Ham United;West Ham United,False,True,False,,Soccer
+7,Impeccable Trio Signatures,Joao Moutinho;Ruben Neves;Rui Patricio,Wolverhampton Wanderers;Wolverhampton Wanderers;Wolverhampton Wanderers,False,True,False,,Soccer
+8,Impeccable Trio Signatures,Alan Shearer;Miguel Almiron;Shay Given,Newcastle United;Newcastle United;Newcastle United,False,True,False,,Soccer
+9,Impeccable Trio Signatures,Gylfi Sigurdsson;Jordan Pickford;Theo Walcott,Everton;Everton;Everton,False,True,False,,Soccer
+1,Impeccable Champion Signatures,Jamie Vardy,Leicester City,False,True,False,,Soccer
+10,Impeccable Champion Signatures,Thibaut Courtois,Chelsea FC,False,True,False,,Soccer
+11,Impeccable Champion Signatures,David Seaman,Arsenal,False,True,False,,Soccer
+12,Impeccable Champion Signatures,Robert Pires,Arsenal,False,True,False,,Soccer
+13,Impeccable Champion Signatures,Vincent Kompany,Manchester City,False,True,False,,Soccer
+14,Impeccable Champion Signatures,Rio Ferdinand,Manchester United,False,True,False,,Soccer
+15,Impeccable Champion Signatures,Cristiano Ronaldo,Manchester United,False,True,False,,Soccer
+2,Impeccable Champion Signatures,Kevin De Bruyne,Manchester City,False,True,False,,Soccer
+3,Impeccable Champion Signatures,Oleksandr Zinchenko,Manchester City,False,True,False,,Soccer
+4,Impeccable Champion Signatures,Robin van Persie,Manchester United,False,True,False,,Soccer
+5,Impeccable Champion Signatures,Diego Costa,Chelsea FC,False,True,False,,Soccer
+6,Impeccable Champion Signatures,Petr Cech,Chelsea FC,False,True,False,,Soccer
+8,Impeccable Champion Signatures,Ryan Giggs,Manchester United,False,True,False,,Soccer
+9,Impeccable Champion Signatures,Javier Hernandez,Manchester United,False,True,False,,Soccer
+1,Premier League Logo - Gold,Jack Grealish,Aston Villa,False,False,True,,Soccer
+10,Premier League Logo - Gold,Declan Rice,West Ham United,False,False,True,,Soccer
+11,Premier League Logo - Gold,Joelinton,Newcastle United,False,False,True,,Soccer
+12,Premier League Logo - Gold,Mohamed Salah,Liverpool FC,False,False,True,,Soccer
+13,Premier League Logo - Gold,Callum Wilson,AFC Bournemouth,False,False,True,,Soccer
+14,Premier League Logo - Gold,Chris Wood,Burnley,False,False,True,,Soccer
+15,Premier League Logo - Gold,Jamie Vardy,Leicester City,False,False,True,,Soccer
+16,Premier League Logo - Gold,Pierre-Emerick Aubameyang,Arsenal,False,False,True,,Soccer
+17,Premier League Logo - Gold,Teemu Pukki,Norwich City,False,False,True,,Soccer
+18,Premier League Logo - Gold,Tammy Abraham,Chelsea FC,False,False,True,,Soccer
+19,Premier League Logo - Gold,Danny Ings,Southampton,False,False,True,,Soccer
+2,Premier League Logo - Gold,Sergio Aguero,Manchester City,False,False,True,,Soccer
+20,Premier League Logo - Gold,Wilfried Zaha,Crystal Palace,False,False,True,,Soccer
+3,Premier League Logo - Gold,Richarlison,Everton,False,False,True,,Soccer
+4,Premier League Logo - Gold,David de Gea,Manchester United,False,False,True,,Soccer
+5,Premier League Logo - Gold,Troy Deeney,Watford,False,False,True,,Soccer
+6,Premier League Logo - Gold,Oliver Norwood,Sheffield United,False,False,True,,Soccer
+7,Premier League Logo - Gold,Davy Propper,Brighton & Hove Albion,False,False,True,,Soccer
+8,Premier League Logo - Gold,Harry Kane,Tottenham Hotspur,False,False,True,,Soccer
+9,Premier League Logo - Gold,Raul Jimenez,Wolverhampton Wanderers,False,False,True,,Soccer
+1,Premier League Logo - Silver,Kevin De Bruyne,Manchester City,False,False,True,,Soccer
+10,Premier League Logo - Silver,Youri Tielemans,Leicester City,False,False,True,,Soccer
+11,Premier League Logo - Silver,Kasper Schmeichel,Leicester City,False,False,True,,Soccer
+12,Premier League Logo - Silver,Wilfred Ndidi,Leicester City,False,False,True,,Soccer
+13,Premier League Logo - Silver,Pierre-Emile Hojbjerg,Southampton,False,False,True,,Soccer
+14,Premier League Logo - Silver,Oriol Romeu,Southampton,False,False,True,,Soccer
+15,Premier League Logo - Silver,James Ward-Prowse,Southampton,False,False,True,,Soccer
+16,Premier League Logo - Silver,Nathan Redmond,Southampton,False,False,True,,Soccer
+17,Premier League Logo - Silver,Jamal Lewis,Norwich City,False,False,True,,Soccer
+18,Premier League Logo - Silver,Emiliano Buendia,Norwich City,False,False,True,,Soccer
+19,Premier League Logo - Silver,Todd Cantwell,Norwich City,False,False,True,,Soccer
+2,Premier League Logo - Silver,Gabriel Jesus,Manchester City,False,False,True,,Soccer
+20,Premier League Logo - Silver,Ben Godfrey,Norwich City,False,False,True,,Soccer
+21,Premier League Logo - Silver,Anthony Martial,Manchester United,False,False,True,,Soccer
+22,Premier League Logo - Silver,Daniel James,Manchester United,False,False,True,,Soccer
+23,Premier League Logo - Silver,Marcus Rashford,Manchester United,False,False,True,,Soccer
+24,Premier League Logo - Silver,Paul Pogba,Manchester United,False,False,True,,Soccer
+25,Premier League Logo - Silver,Jordan Pickford,Everton,False,False,True,,Soccer
+26,Premier League Logo - Silver,Lucas Digne,Everton,False,False,True,,Soccer
+27,Premier League Logo - Silver,Gylfi Sigurdsson,Everton,False,False,True,,Soccer
+28,Premier League Logo - Silver,Dominic Calvert-Lewin,Everton,False,False,True,,Soccer
+29,Premier League Logo - Silver,Anwar El Ghazi,Aston Villa,False,False,True,,Soccer
+3,Premier League Logo - Silver,Raheem Sterling,Manchester City,False,False,True,,Soccer
+30,Premier League Logo - Silver,John McGinn,Aston Villa,False,False,True,,Soccer
+31,Premier League Logo - Silver,Wesley,Aston Villa,False,False,True,,Soccer
+32,Premier League Logo - Silver,Tom Heaton,Aston Villa,False,False,True,,Soccer
+33,Premier League Logo - Silver,Andros Townsend,Crystal Palace,False,False,True,,Soccer
+34,Premier League Logo - Silver,Jordan Ayew,Crystal Palace,False,False,True,,Soccer
+35,Premier League Logo - Silver,Luka Milivojevic,Crystal Palace,False,False,True,,Soccer
+36,Premier League Logo - Silver,Patrick van Aanholt,Crystal Palace,False,False,True,,Soccer
+37,Premier League Logo - Silver,Hector Bellerin,Arsenal,False,False,True,,Soccer
+38,Premier League Logo - Silver,Alexandre Lacazette,Arsenal,False,False,True,,Soccer
+39,Premier League Logo - Silver,Bernd Leno,Arsenal,False,False,True,,Soccer
+4,Premier League Logo - Silver,Bernardo Silva,Manchester City,False,False,True,,Soccer
+40,Premier League Logo - Silver,Nicolas Pepe,Arsenal,False,False,True,,Soccer
+41,Premier League Logo - Silver,Dean Henderson,Sheffield United,False,False,True,,Soccer
+42,Premier League Logo - Silver,Billy Sharp,Sheffield United,False,False,True,,Soccer
+43,Premier League Logo - Silver,Enda Stevens,Sheffield United,False,False,True,,Soccer
+44,Premier League Logo - Silver,Lys Mousset,Sheffield United,False,False,True,,Soccer
+45,Premier League Logo - Silver,Abdoulaye Doucoure,Watford,False,False,True,,Soccer
+46,Premier League Logo - Silver,Etienne Capoue,Watford,False,False,True,,Soccer
+47,Premier League Logo - Silver,Gerard Deulofeu,Watford,False,False,True,,Soccer
+48,Premier League Logo - Silver,Will Hughes,Watford,False,False,True,,Soccer
+49,Premier League Logo - Silver,Alisson,Liverpool FC,False,False,True,,Soccer
+5,Premier League Logo - Silver,Ryan Fraser,AFC Bournemouth,False,False,True,,Soccer
+50,Premier League Logo - Silver,Roberto Firmino,Liverpool FC,False,False,True,,Soccer
+51,Premier League Logo - Silver,Sadio Mane,Liverpool FC,False,False,True,,Soccer
+52,Premier League Logo - Silver,Virgil van Dijk,Liverpool FC,False,False,True,,Soccer
+53,Premier League Logo - Silver,Mason Mount,Chelsea FC,False,False,True,,Soccer
+54,Premier League Logo - Silver,Christian Pulisic,Chelsea FC,False,False,True,,Soccer
+55,Premier League Logo - Silver,Callum Hudson-Odoi,Chelsea FC,False,False,True,,Soccer
+56,Premier League Logo - Silver,Kepa Arrizabalaga,Chelsea FC,False,False,True,,Soccer
+57,Premier League Logo - Silver,Matt Ritchie,Newcastle United,False,False,True,,Soccer
+58,Premier League Logo - Silver,Sean Longstaff,Newcastle United,False,False,True,,Soccer
+59,Premier League Logo - Silver,Miguel Almiron,Newcastle United,False,False,True,,Soccer
+6,Premier League Logo - Silver,Lewis Cook,AFC Bournemouth,False,False,True,,Soccer
+60,Premier League Logo - Silver,Allan Saint-Maximin,Newcastle United,False,False,True,,Soccer
+61,Premier League Logo - Silver,Mark Noble,West Ham United,False,False,True,,Soccer
+62,Premier League Logo - Silver,Felipe Anderson,West Ham United,False,False,True,,Soccer
+63,Premier League Logo - Silver,Sebastien Haller,West Ham United,False,False,True,,Soccer
+64,Premier League Logo - Silver,Andriy Yarmolenko,West Ham United,False,False,True,,Soccer
+65,Premier League Logo - Silver,Neal Maupay,Brighton & Hove Albion,False,False,True,,Soccer
+66,Premier League Logo - Silver,Pascal Gross,Brighton & Hove Albion,False,False,True,,Soccer
+67,Premier League Logo - Silver,Lewis Dunk,Brighton & Hove Albion,False,False,True,,Soccer
+68,Premier League Logo - Silver,Mathew Ryan,Brighton & Hove Albion,False,False,True,,Soccer
+69,Premier League Logo - Silver,Dele Alli,Tottenham Hotspur,False,False,True,,Soccer
+7,Premier League Logo - Silver,Joshua King,AFC Bournemouth,False,False,True,,Soccer
+70,Premier League Logo - Silver,Christian Eriksen,Tottenham Hotspur,False,False,True,,Soccer
+71,Premier League Logo - Silver,Tanguy Ndombele,Tottenham Hotspur,False,False,True,,Soccer
+72,Premier League Logo - Silver,Heung-Min Son,Tottenham Hotspur,False,False,True,,Soccer
+73,Premier League Logo - Silver,Ashley Barnes,Burnley,False,False,True,,Soccer
+74,Premier League Logo - Silver,Dwight McNeil,Burnley,False,False,True,,Soccer
+75,Premier League Logo - Silver,Jack Cork,Burnley,False,False,True,,Soccer
+76,Premier League Logo - Silver,James Tarkowski,Burnley,False,False,True,,Soccer
+77,Premier League Logo - Silver,Adama Traore,Wolverhampton Wanderers,False,False,True,,Soccer
+78,Premier League Logo - Silver,Leander Dendoncker,Wolverhampton Wanderers,False,False,True,,Soccer
+79,Premier League Logo - Silver,Ruben Neves,Wolverhampton Wanderers,False,False,True,,Soccer
+8,Premier League Logo - Silver,Harry Wilson,AFC Bournemouth,False,False,True,,Soccer
+80,Premier League Logo - Silver,Rui Patricio,Wolverhampton Wanderers,False,False,True,,Soccer
+9,Premier League Logo - Silver,James Maddison,Leicester City,False,False,True,,Soccer
+1,Rookie Metal Signatures,Lloyd Kelly,AFC Bournemouth,True,True,False,,Soccer
+10,Rookie Metal Signatures,Rhian Brewster,Liverpool FC,True,True,False,,Soccer
+11,Rookie Metal Signatures,Diogo Dalot,Manchester United,True,True,False,,Soccer
+12,Rookie Metal Signatures,Daniel James,Manchester United,True,True,False,,Soccer
+13,Rookie Metal Signatures,Aaron Wan-Bissaka,Manchester United,True,True,False,,Soccer
+15,Rookie Metal Signatures,Yan Valery,Southampton,True,True,False,,Soccer
+16,Rookie Metal Signatures,Davinson Sanchez,Tottenham Hotspur,True,True,False,,Soccer
+19,Rookie Metal Signatures,Morgan Gibbs-White,Wolverhampton Wanderers,True,True,False,,Soccer
+3,Rookie Metal Signatures,Emile Smith Rowe,Arsenal,True,True,False,,Soccer
+4,Rookie Metal Signatures,Dwight McNeil,Burnley,True,True,False,,Soccer
+6,Rookie Metal Signatures,Mason Mount,Chelsea FC,True,True,False,,Soccer
+8,Rookie Metal Signatures,James Maddison,Leicester City,True,True,False,,Soccer
+9,Rookie Metal Signatures,Lewis Cook,AFC Bournemouth,True,True,False,,Soccer
+1,Stainless Stars Signatures,Andy Robertson,Liverpool FC,False,True,False,,Soccer
+10,Stainless Stars Signatures,Michail Antonio,West Ham United,False,True,False,,Soccer
+11,Stainless Stars Signatures,Miguel Almiron,Newcastle United,False,True,False,,Soccer
+14,Stainless Stars Signatures,Javier Manquillo,Newcastle United,False,True,False,,Soccer
+16,Stainless Stars Signatures,Rafael van der Vaart,Tottenham Hotspur,False,True,False,,Soccer
+2,Stainless Stars Signatures,Danny Welbeck,Watford,False,True,False,,Soccer
+21,Stainless Stars Signatures,Shaun Wright-Phillips,Manchester City,False,True,False,,Soccer
+23,Stainless Stars Signatures,Toby Alderweireld,Tottenham Hotspur,False,True,False,,Soccer
+25,Stainless Stars Signatures,Christian Pulisic,Chelsea FC,False,True,False,,Soccer
+3,Stainless Stars Signatures,Kieran Tierney,Arsenal,False,True,False,,Soccer
+5,Stainless Stars Signatures,Jamaal Lascelles,Newcastle United,False,True,False,,Soccer
+6,Stainless Stars Signatures,Nick Pope,Burnley,False,True,False,,Soccer
+8,Stainless Stars Signatures,Jordan Pickford,Everton,False,True,False,,Soccer
+9,Stainless Stars Signatures,Oleksandr Zinchenko,Manchester City,False,True,False,,Soccer
+1,Impeccable Materials,Michail Antonio,West Ham United,False,False,True,Numbered to 99,Soccer
+10,Impeccable Materials,Danny Ings,Southampton,False,False,True,Numbered to 99,Soccer
+11,Impeccable Materials,Ben Mee,Burnley,False,False,True,Numbered to 99,Soccer
+12,Impeccable Materials,Hector Bellerin,Arsenal,False,False,True,Numbered to 99,Soccer
+13,Impeccable Materials,Mesut Ozil,Arsenal,False,False,True,Numbered to 99,Soccer
+14,Impeccable Materials,Wayne Hennessey,Crystal Palace,False,False,True,Numbered to 99,Soccer
+15,Impeccable Materials,Theo Walcott,Everton,False,False,True,Numbered to 99,Soccer
+16,Impeccable Materials,John Stones,Manchester City,False,False,True,Numbered to 99,Soccer
+18,Impeccable Materials,Kelechi Iheanacho,Leicester City,False,False,True,Numbered to 99,Soccer
+19,Impeccable Materials,Harvey Barnes,Leicester City,False,False,True,Numbered to 99,Soccer
+2,Impeccable Materials,Trent Alexander-Arnold,Liverpool FC,False,False,True,Numbered to 49,Soccer
+20,Impeccable Materials,Sergio Aguero,Manchester City,False,False,True,Numbered to 99,Soccer
+21,Impeccable Materials,Paul Pogba,Manchester United,False,False,True,Numbered to 99,Soccer
+22,Impeccable Materials,Kasper Schmeichel,Leicester City,False,False,True,Numbered to 99,Soccer
+23,Impeccable Materials,Kevin De Bruyne,Manchester City,False,False,True,Numbered to 99,Soccer
+24,Impeccable Materials,Joao Moutinho,Wolverhampton Wanderers,False,False,True,Numbered to 99,Soccer
+25,Impeccable Materials,Harry Kane,Tottenham Hotspur,False,False,True,Numbered to 99,Soccer
+26,Impeccable Materials,Christian Pulisic,Chelsea FC,False,False,True,Numbered to 99,Soccer
+27,Impeccable Materials,Andros Townsend,Crystal Palace,False,False,True,Numbered to 99,Soccer
+28,Impeccable Materials,Kyle Walker,Manchester City,False,False,True,Numbered to 99,Soccer
+29,Impeccable Materials,Joe Hart,Burnley,False,False,True,Numbered to 99,Soccer
+3,Impeccable Materials,Mohamed Salah,Liverpool FC,False,False,True,Numbered to 25,Soccer
+30,Impeccable Materials,Willian,Chelsea FC,False,False,True,Numbered to 49,Soccer
+4,Impeccable Materials,Virgil van Dijk,Liverpool FC,False,False,True,Numbered to 99,Soccer
+5,Impeccable Materials,Michy Batshuayi,Chelsea FC,False,False,True,Numbered to 99,Soccer
+6,Impeccable Materials,Jordan Pickford,Everton,False,False,True,Numbered to 99,Soccer
+7,Impeccable Materials,Andreas Christensen,Chelsea FC,False,False,True,Numbered to 99,Soccer
+8,Impeccable Materials,Morgan Gibbs-White,Wolverhampton Wanderers,False,False,True,Numbered to 99,Soccer
+9,Impeccable Materials,Harry Winks,Tottenham Hotspur,False,False,True,Numbered to 99,Soccer
+1,Rookie Autographs,Lloyd Kelly,AFC Bournemouth,True,True,False,,Soccer
+10,Rookie Autographs,Daniel James,Manchester United,True,True,False,,Soccer
+11,Rookie Autographs,Aaron Wan-Bissaka,Manchester United,True,True,False,,Soccer
+12,Rookie Autographs,Yan Valery,Southampton,True,True,False,,Soccer
+14,Rookie Autographs,Morgan Gibbs-White,Wolverhampton Wanderers,True,True,False,,Soccer
+3,Rookie Autographs,Dwight McNeil,Burnley,True,True,False,,Soccer
+5,Rookie Autographs,Mason Mount,Chelsea FC,True,True,False,,Soccer
+7,Rookie Autographs,James Maddison,Leicester City,True,True,False,,Soccer
+8,Rookie Autographs,Rhian Brewster,Liverpool FC,True,True,False,,Soccer
+9,Rookie Autographs,Diogo Dalot,Manchester United,True,True,False,,Soccer
+1,All-Time Legends,Thierry Henry,Arsenal,False,False,False,Numbered to 50,Soccer
+10,All-Time Legends,David Seaman,Arsenal,False,False,False,Numbered to 99,Soccer
+11,All-Time Legends,Petr Cech,Chelsea FC,False,False,False,Numbered to 99,Soccer
+12,All-Time Legends,Patrick Vieira,Arsenal,False,False,False,Numbered to 99,Soccer
+13,All-Time Legends,Sir Geoff Hurst,West Ham United,False,False,False,Numbered to 40,Soccer
+14,All-Time Legends,Gary Neville,Manchester United,False,False,False,Numbered to 99,Soccer
+15,All-Time Legends,Freddie Ljungberg,Arsenal,False,False,False,Numbered to 24,Soccer
+16,All-Time Legends,Tim Howard,Everton,False,False,False,Numbered to 99,Soccer
+17,All-Time Legends,Arjen Robben,Chelsea FC,False,False,False,Numbered to 75,Soccer
+18,All-Time Legends,Robin van Persie,Arsenal,False,False,False,Numbered to 50,Soccer
+19,All-Time Legends,Vincent Kompany,Manchester City,False,False,False,Numbered to 99,Soccer
+2,All-Time Legends,Ian Rush,Liverpool FC,False,False,False,Numbered to 25,Soccer
+20,All-Time Legends,Patrice Evra,Manchester United,False,False,False,Numbered to 99,Soccer
+3,All-Time Legends,Eric Cantona,Manchester United,False,False,False,Numbered to 99,Soccer
+4,All-Time Legends,Peter Schmeichel,Manchester United,False,False,False,Numbered to 99,Soccer
+5,All-Time Legends,Rio Ferdinand,Manchester United,False,False,False,Numbered to 50,Soccer
+6,All-Time Legends,Alan Shearer,Newcastle United,False,False,False,Numbered to 99,Soccer
+7,All-Time Legends,Luis Suarez,Liverpool FC,False,False,False,Numbered to 49,Soccer
+8,All-Time Legends,Michael Owen,Liverpool FC,False,False,False,Numbered to 99,Soccer
+9,All-Time Legends,Michael Ballack,Chelsea FC,False,False,False,Numbered to 99,Soccer
+1,Canvas Creations,Andy Robertson,Liverpool FC,False,False,False,Numbered to 75,Soccer
+10,Canvas Creations,Robin van Persie,Arsenal,False,False,False,Numbered to 99,Soccer
+11,Canvas Creations,Dennis Bergkamp,Arsenal,False,False,False,Numbered to 99,Soccer
+12,Canvas Creations,Eric Cantona,Manchester United,False,False,False,Numbered to 99,Soccer
+13,Canvas Creations,Alan Shearer,Newcastle United,False,False,False,Numbered to 99,Soccer
+14,Canvas Creations,Manuel Lanzini,West Ham United,False,False,False,Numbered to 99,Soccer
+15,Canvas Creations,Claude Makelele,Chelsea FC,False,False,False,Numbered to 99,Soccer
+2,Canvas Creations,Nick Pope,Burnley,False,False,False,Numbered to 99,Soccer
+3,Canvas Creations,Nicolas Anelka,Chelsea FC,False,False,False,Numbered to 99,Soccer
+5,Canvas Creations,Shaun Wright-Phillips,Manchester City,False,False,False,Numbered to 99,Soccer
+7,Canvas Creations,Toby Alderweireld,Tottenham Hotspur,False,False,False,Numbered to 65,Soccer
+8,Canvas Creations,Oleksandr Zinchenko,Manchester City,False,False,False,Numbered to 65,Soccer
+9,Canvas Creations,Cristiano Ronaldo,Manchester United,False,False,False,Numbered to 49,Soccer
+1,Illustrious Ink,Mesut Ozil,Arsenal,False,False,False,Numbered to 65,Soccer
+10,Illustrious Ink,Juan Mata,Manchester United,False,False,False,Numbered to 15,Soccer
+11,Illustrious Ink,Adam Lallana,Liverpool FC,False,False,False,Numbered to 15,Soccer
+12,Illustrious Ink,Gary Cahill,Crystal Palace,False,False,False,Numbered to 99,Soccer
+13,Illustrious Ink,Jack Wilshere,West Ham United,False,False,False,Numbered to 99,Soccer
+14,Illustrious Ink,Virgil van Dijk,Liverpool FC,False,False,False,Numbered to 99,Soccer
+15,Illustrious Ink,Lukasz Fabianski,West Ham United,False,False,False,Numbered to 99,Soccer
+16,Illustrious Ink,Kepa Arrizabalaga,Chelsea FC,False,False,False,Numbered to 99,Soccer
+17,Illustrious Ink,Alisson,Liverpool FC,False,False,False,Numbered to 99,Soccer
+18,Illustrious Ink,Paulo Wanchope,Manchester City,False,False,False,Numbered to 99,Soccer
+19,Illustrious Ink,Andy Cole,Newcastle United,False,False,False,Numbered to 99,Soccer
+2,Illustrious Ink,Christian Pulisic,Chelsea FC,False,False,False,Numbered to 25,Soccer
+20,Illustrious Ink,Claudio Reyna,Manchester City,False,False,False,Numbered to 99,Soccer
+21,Illustrious Ink,Fernando Torres,Liverpool FC,False,False,False,Numbered to 49,Soccer
+22,Illustrious Ink,Claude Makelele,Chelsea FC,False,False,False,Numbered to 99,Soccer
+23,Illustrious Ink,Thierry Henry,Arsenal,False,False,False,Numbered to 55,Soccer
+24,Illustrious Ink,Ian Rush,Liverpool FC,False,False,False,Numbered to 25,Soccer
+25,Illustrious Ink,Alan Shearer,Newcastle United,False,False,False,Numbered to 99,Soccer
+3,Illustrious Ink,Jamie Vardy,Leicester City,False,False,False,Numbered to 10,Soccer
+4,Illustrious Ink,Anthony Martial,Manchester United,False,False,False,Numbered to 49,Soccer
+5,Illustrious Ink,Marcus Rashford,Manchester United,False,False,False,Numbered to 99,Soccer
+6,Illustrious Ink,Toby Alderweireld,Tottenham Hotspur,False,False,False,Numbered to 99,Soccer
+7,Illustrious Ink,Theo Walcott,Everton,False,False,False,Numbered to 99,Soccer
+8,Illustrious Ink,Olivier Giroud,Chelsea FC,False,False,False,Numbered to 99,Soccer
+9,Illustrious Ink,Christian Benteke,Crystal Palace,False,False,False,Numbered to 49,Soccer
+10,Immortal Ink,David Seaman,Arsenal,False,False,False,Numbered to 99,Soccer
+11,Immortal Ink,Petr Cech,Arsenal,False,False,False,Numbered to 99,Soccer
+12,Immortal Ink,Shay Given,Newcastle United,False,False,False,Numbered to 99,Soccer
+14,Immortal Ink,Sir Geoff Hurst,West Ham United,False,False,False,Numbered to 49,Soccer
+15,Immortal Ink,Ian Rush,Liverpool FC,False,False,False,Numbered to 49,Soccer
+16,Immortal Ink,Steven Gerrard,Liverpool FC,False,False,False,Numbered to 49,Soccer
+17,Immortal Ink,Rio Ferdinand,Manchester United,False,False,False,Numbered to 99,Soccer
+18,Immortal Ink,Gary Neville,Manchester United,False,False,False,Numbered to 99,Soccer
+19,Immortal Ink,Peter Schmeichel,Manchester United,False,False,False,Numbered to 99,Soccer
+2,Immortal Ink,Nicolas Anelka,Chelsea FC,False,False,False,Numbered to 99,Soccer
+20,Immortal Ink,Ryan Giggs,Manchester United,False,False,False,Numbered to 49,Soccer
+21,Immortal Ink,Eric Cantona,Manchester United,False,False,False,Numbered to 99,Soccer
+22,Immortal Ink,Paul Scholes,Manchester United,False,False,False,Numbered to 99,Soccer
+23,Immortal Ink,Andy Cole,Manchester United,False,False,False,Numbered to 99,Soccer
+24,Immortal Ink,Ruud van Nistelrooy,Manchester United,False,False,False,Numbered to 99,Soccer
+25,Immortal Ink,Alan Shearer,Newcastle United,False,False,False,Numbered to 99,Soccer
+4,Immortal Ink,Shaun Wright-Phillips,Manchester City,False,False,False,Numbered to 99,Soccer
+6,Immortal Ink,Robert Pires,Arsenal,False,False,False,Numbered to 49,Soccer
+7,Immortal Ink,Dennis Bergkamp,Arsenal,False,False,False,Numbered to 99,Soccer
+8,Immortal Ink,Patrick Vieira,Arsenal,False,False,False,Numbered to 99,Soccer
+9,Immortal Ink,Freddie Ljungberg,Arsenal,False,False,False,Numbered to 99,Soccer
+1,Indelible Ink,Cristiano Ronaldo,Manchester United,False,False,False,Numbered to 25,Soccer
+10,Indelible Ink,Christian Pulisic,Chelsea FC,False,False,False,Numbered to 25,Soccer
+11,Indelible Ink,Robin van Persie,Arsenal,False,False,False,Numbered to 50,Soccer
+12,Indelible Ink,Tim Howard,Everton,False,False,False,Numbered to 50,Soccer
+13,Indelible Ink,Luka Modric,Tottenham Hotspur,False,False,False,Numbered to 50,Soccer
+14,Indelible Ink,Rio Ferdinand,Manchester United,False,False,False,Numbered to 25,Soccer
+15,Indelible Ink,Dean Henderson,Sheffield United,False,False,False,Numbered to 99,Soccer
+16,Indelible Ink,Anthony Martial,Manchester United,False,False,False,Numbered to 50,Soccer
+17,Indelible Ink,Robert Pires,Arsenal,False,False,False,Numbered to 50,Soccer
+18,Indelible Ink,Alan Shearer,Newcastle United,False,False,False,Numbered to 99,Soccer
+19,Indelible Ink,Marcus Rashford,Manchester United,False,False,False,Numbered to 99,Soccer
+2,Indelible Ink,Thierry Henry,Arsenal,False,False,False,Numbered to 50,Soccer
+20,Indelible Ink,Eric Cantona,Manchester United,False,False,False,Numbered to 99,Soccer
+21,Indelible Ink,Michael Ballack,Chelsea FC,False,False,False,Numbered to 99,Soccer
+22,Indelible Ink,Theo Walcott,Everton,False,False,False,Numbered to 99,Soccer
+23,Indelible Ink,Petr Cech,Arsenal,False,False,False,Numbered to 99,Soccer
+24,Indelible Ink,Olivier Giroud,Chelsea FC,False,False,False,Numbered to 99,Soccer
+25,Indelible Ink,Christian Eriksen,Tottenham Hotspur,False,False,False,Numbered to 99,Soccer
+26,Indelible Ink,David Luiz,Arsenal,False,False,False,Numbered to 99,Soccer
+27,Indelible Ink,Christian Benteke,Crystal Palace,False,False,False,Numbered to 35,Soccer
+28,Indelible Ink,Gylfi Sigurdsson,Everton,False,False,False,Numbered to 10,Soccer
+29,Indelible Ink,Johann Berg Gudmundsson,Burnley,False,False,False,Numbered to 99,Soccer
+3,Indelible Ink,Gary Cahill,Crystal Palace,False,False,False,Numbered to 99,Soccer
+30,Indelible Ink,Dele Alli,Tottenham Hotspur,False,False,False,Numbered to 25,Soccer
+31,Indelible Ink,Seamus Coleman,Everton,False,False,False,Numbered to 10,Soccer
+32,Indelible Ink,Rui Patricio,Wolverhampton Wanderers,False,False,False,Numbered to 99,Soccer
+33,Indelible Ink,John Stones,Manchester City,False,False,False,Numbered to 15,Soccer
+34,Indelible Ink,Harry Kane,Tottenham Hotspur,False,False,False,Numbered to 99,Soccer
+35,Indelible Ink,Nathan Redmond,Southampton,False,False,False,Numbered to 99,Soccer
+4,Indelible Ink,Ian Rush,Liverpool FC,False,False,False,Numbered to 25,Soccer
+5,Indelible Ink,Sir Geoff Hurst,West Ham United,False,False,False,Numbered to 50,Soccer
+6,Indelible Ink,Luis Suarez,Liverpool FC,False,False,False,Numbered to 50,Soccer
+7,Indelible Ink,Ryan Giggs,Manchester United,False,False,False,Numbered to 50,Soccer
+8,Indelible Ink,Mesut Ozil,Arsenal,False,False,False,Numbered to 65,Soccer
+9,Indelible Ink,Didier Drogba,Chelsea FC,False,False,False,Numbered to 25,Soccer
+1,Masterstrokes,Christian Pulisic,Chelsea FC,False,True,False,Numbered to 19,Soccer
+10,Masterstrokes,Robert Pires,Arsenal,False,True,False,Numbered to 19,Soccer
+11,Masterstrokes,Divock Origi,Liverpool FC,False,True,False,Numbered to 19,Soccer
+12,Masterstrokes,Rui Patricio,Wolverhampton Wanderers,False,True,False,Numbered to 19,Soccer
+15,Masterstrokes,Harry Kane,Tottenham Hotspur,False,True,False,Numbered to 50,Soccer
+2,Masterstrokes,Rafael van der Vaart,Tottenham Hotspur,False,True,False,Numbered to 19,Soccer
+3,Masterstrokes,Emile Smith Rowe,Arsenal,False,True,False,Numbered to 50,Soccer
+5,Masterstrokes,Jamaal Lascelles,Newcastle United,False,True,False,Numbered to 50,Soccer
+6,Masterstrokes,Javier Manquillo,Newcastle United,False,True,False,Numbered to 19,Soccer
+8,Masterstrokes,Michail Antonio,West Ham United,False,True,False,Numbered to 19,Soccer
+9,Masterstrokes,Alexandre Lacazette,Arsenal,False,True,False,Numbered to 50,Soccer
+1,Victory Signatures,Mason Mount,Chelsea FC,False,False,False,Numbered to 49,Soccer
+11,Victory Signatures,Raul Jimenez,Wolverhampton Wanderers,False,False,False,Numbered to 99,Soccer
+14,Victory Signatures,Davinson Sanchez,Tottenham Hotspur,False,False,False,Numbered to 35,Soccer
+15,Victory Signatures,Robin van Persie,Arsenal,False,False,False,Numbered to 99,Soccer
+16,Victory Signatures,Harry Kane,Tottenham Hotspur,False,False,False,Numbered to 35,Soccer
+17,Victory Signatures,Dele Alli,Tottenham Hotspur,False,False,False,Numbered to 99,Soccer
+18,Victory Signatures,Virgil van Dijk,Liverpool FC,False,False,False,Numbered to 99,Soccer
+19,Victory Signatures,Patrice Evra,Manchester United,False,False,False,Numbered to 99,Soccer
+2,Victory Signatures,Daniel James,Manchester United,False,False,False,Numbered to 50,Soccer
+20,Victory Signatures,Cristiano Ronaldo,Manchester United,False,False,False,Numbered to 49,Soccer
+3,Victory Signatures,Christian Pulisic,Chelsea FC,False,False,False,Numbered to 99,Soccer
+5,Victory Signatures,Yan Valery,Southampton,False,False,False,Numbered to 25,Soccer
+7,Victory Signatures,Morgan Gibbs-White,Wolverhampton Wanderers,False,False,False,Numbered to 15,Soccer
+8,Victory Signatures,Jordan Pickford,Everton,False,False,False,Numbered to 15,Soccer
+1,Rookie Metal,Aaron Ramsdale,AFC Bournemouth,True,False,False,,Soccer
+10,Rookie Metal,Mason Holgate,Everton,True,False,False,,Soccer
+11,Rookie Metal,Moise Kean,Everton,True,False,False,,Soccer
+12,Rookie Metal,Caglar Soyuncu,Leicester City,True,False,False,,Soccer
+13,Rookie Metal,Naby Keita,Liverpool FC,True,False,False,,Soccer
+14,Rookie Metal,Aymeric Laporte,Manchester City,True,False,False,,Soccer
+15,Rookie Metal,Mason Greenwood,Manchester United,True,False,False,,Soccer
+16,Rookie Metal,Sean Longstaff,Newcastle United,True,False,False,,Soccer
+17,Rookie Metal,Matthew Longstaff,Newcastle United,True,False,False,,Soccer
+18,Rookie Metal,Max Aarons,Norwich City,True,False,False,,Soccer
+19,Rookie Metal,Lys Mousset,Sheffield United,True,False,False,,Soccer
+2,Rookie Metal,Bukayo Saka,Arsenal,True,False,False,,Soccer
+20,Rookie Metal,Jan Bednarek,Southampton,True,False,False,,Soccer
+21,Rookie Metal,Kyle Walker-Peters,Tottenham Hotspur,True,False,False,,Soccer
+22,Rookie Metal,Ismaila Sarr,Watford,True,False,False,,Soccer
+23,Rookie Metal,Will Hughes,Watford,True,False,False,,Soccer
+24,Rookie Metal,Albian Ajeti,West Ham United,True,False,False,,Soccer
+25,Rookie Metal,Ruben Vinagre,Wolverhampton Wanderers,True,False,False,,Soccer
+3,Rookie Metal,Douglas Luiz,Aston Villa,True,False,False,,Soccer
+4,Rookie Metal,Aaron Connolly,Brighton & Hove Albion,True,False,False,,Soccer
+5,Rookie Metal,Neal Maupay,Brighton & Hove Albion,True,False,False,,Soccer
+6,Rookie Metal,James Tarkowski,Burnley,True,False,False,,Soccer
+7,Rookie Metal,Dwight McNeil,Burnley,True,False,False,,Soccer
+8,Rookie Metal,Fikayo Tomori,Chelsea FC,True,False,False,,Soccer
+9,Rookie Metal,Reece James,Chelsea FC,True,False,False,,Soccer
+1,Stainless Stars,Nathan Ake,AFC Bournemouth,False,False,False,,Soccer
+10,Stainless Stars,Ashley Westwood,Burnley,False,False,False,,Soccer
+11,Stainless Stars,Pedro,Chelsea FC,False,False,False,,Soccer
+12,Stainless Stars,Willian,Chelsea FC,False,False,False,,Soccer
+13,Stainless Stars,N'Golo Kante,Chelsea FC,False,False,False,,Soccer
+14,Stainless Stars,Cesar Azpilicueta,Chelsea FC,False,False,False,,Soccer
+15,Stainless Stars,Gylfi Sigurdsson,Everton,False,False,False,,Soccer
+16,Stainless Stars,Michael Keane,Everton,False,False,False,,Soccer
+17,Stainless Stars,Ayoze Perez,Leicester City,False,False,False,,Soccer
+18,Stainless Stars,Georginio Wijnaldum,Liverpool FC,False,False,False,,Soccer
+19,Stainless Stars,James Milner,Liverpool FC,False,False,False,,Soccer
+2,Stainless Stars,Callum Wilson,AFC Bournemouth,False,False,False,,Soccer
+20,Stainless Stars,Ederson,Manchester City,False,False,False,,Soccer
+21,Stainless Stars,Raheem Sterling,Manchester City,False,False,False,,Soccer
+22,Stainless Stars,Ilkay Gundogan,Manchester City,False,False,False,,Soccer
+23,Stainless Stars,David Silva,Manchester City,False,False,False,,Soccer
+24,Stainless Stars,Harry Maguire,Manchester United,False,False,False,,Soccer
+25,Stainless Stars,Jonjo Shelvey,Newcastle United,False,False,False,,Soccer
+26,Stainless Stars,DeAndre Yedlin,Newcastle United,False,False,False,,Soccer
+27,Stainless Stars,Martin Dubravka,Newcastle United,False,False,False,,Soccer
+28,Stainless Stars,Christian Atsu,Newcastle United,False,False,False,,Soccer
+29,Stainless Stars,Joelinton,Newcastle United,False,False,False,,Soccer
+3,Stainless Stars,Ryan Fraser,AFC Bournemouth,False,False,False,,Soccer
+30,Stainless Stars,Isaac Hayden,Newcastle United,False,False,False,,Soccer
+31,Stainless Stars,Fabian Schar,Newcastle United,False,False,False,,Soccer
+32,Stainless Stars,Ben Godfrey,Norwich City,False,False,False,,Soccer
+33,Stainless Stars,Jamal Lewis,Norwich City,False,False,False,,Soccer
+34,Stainless Stars,Chris Basham,Sheffield United,False,False,False,,Soccer
+35,Stainless Stars,John Lundstram,Sheffield United,False,False,False,,Soccer
+36,Stainless Stars,Callum Robinson,Sheffield United,False,False,False,,Soccer
+37,Stainless Stars,Jannik Vestergaard,Southampton,False,False,False,,Soccer
+38,Stainless Stars,Ryan Bertrand,Southampton,False,False,False,,Soccer
+39,Stainless Stars,Lucas Moura,Tottenham Hotspur,False,False,False,,Soccer
+4,Stainless Stars,Tyrone Mings,Aston Villa,False,False,False,,Soccer
+40,Stainless Stars,Ben Foster,Watford,False,False,False,,Soccer
+41,Stainless Stars,Gerard Deulofeu,Watford,False,False,False,,Soccer
+42,Stainless Stars,Roberto Pereyra,Watford,False,False,False,,Soccer
+43,Stainless Stars,Andre Gray,Watford,False,False,False,,Soccer
+44,Stainless Stars,Manuel Lanzini,West Ham United,False,False,False,,Soccer
+45,Stainless Stars,Sebastien Haller,West Ham United,False,False,False,,Soccer
+5,Stainless Stars,Trezeguet,Aston Villa,False,False,False,,Soccer
+6,Stainless Stars,Wesley,Aston Villa,False,False,False,,Soccer
+7,Stainless Stars,Pascal Gross,Brighton & Hove Albion,False,False,False,,Soccer
+8,Stainless Stars,Ashley Barnes,Burnley,False,False,False,,Soccer
+9,Stainless Stars,Chris Wood,Burnley,False,False,False,,Soccer
+1,Base,Jefferson Lerma,AFC Bournemouth,False,False,False,,Soccer
+10,Base,Neil Taylor,Aston Villa,False,False,False,,Soccer
+100,Base,Conor Coady,Wolverhampton Wanderers,False,False,False,,Soccer
+11,Base,Anwar El Ghazi,Aston Villa,False,False,False,,Soccer
+12,Base,Jack Grealish,Aston Villa,False,False,False,,Soccer
+13,Base,Tyrone Mings,Aston Villa,False,False,False,,Soccer
+14,Base,Wesley,Aston Villa,False,False,False,,Soccer
+15,Base,Bjorn Engels,Aston Villa,False,False,False,,Soccer
+16,Base,Conor Hourihane,Aston Villa,False,False,False,,Soccer
+17,Base,Leandro Trossard,Brighton & Hove Albion,False,False,False,,Soccer
+18,Base,Dale Stephens,Brighton & Hove Albion,False,False,False,,Soccer
+19,Base,Adam Webster,Brighton & Hove Albion,False,False,False,,Soccer
+2,Base,Joshua King,AFC Bournemouth,False,False,False,,Soccer
+20,Base,Martin Montoya,Brighton & Hove Albion,False,False,False,,Soccer
+21,Base,Davy Propper,Brighton & Hove Albion,False,False,False,,Soccer
+22,Base,Mathew Ryan,Brighton & Hove Albion,False,False,False,,Soccer
+23,Base,Ben Mee,Burnley,False,False,False,,Soccer
+24,Base,Jay Rodriguez,Burnley,False,False,False,,Soccer
+25,Base,Chris Wood,Burnley,False,False,False,,Soccer
+26,Base,Jack Cork,Burnley,False,False,False,,Soccer
+27,Base,Ashley Barnes,Burnley,False,False,False,,Soccer
+28,Base,Jeff Hendrick,Burnley,False,False,False,,Soccer
+29,Base,Johann Berg Gudmundsson,Burnley,False,False,False,,Soccer
+3,Base,Nathan Ake,AFC Bournemouth,False,False,False,,Soccer
+30,Base,Robbie Brady,Burnley,False,False,False,,Soccer
+31,Base,N'Golo Kante,Chelsea FC,False,False,False,,Soccer
+32,Base,Jorginho,Chelsea FC,False,False,False,,Soccer
+33,Base,Emerson Palmieri,Chelsea FC,False,False,False,,Soccer
+34,Base,Kepa Arrizabalaga,Chelsea FC,False,False,False,,Soccer
+35,Base,Tammy Abraham,Chelsea FC,False,False,False,,Soccer
+36,Base,Mateo Kovacic,Chelsea FC,False,False,False,,Soccer
+37,Base,Alex Iwobi,Everton,False,False,False,,Soccer
+38,Base,Dominic Calvert-Lewin,Everton,False,False,False,,Soccer
+39,Base,Richarlison,Everton,False,False,False,,Soccer
+4,Base,Ryan Fraser,AFC Bournemouth,False,False,False,,Soccer
+40,Base,Yerry Mina,Everton,False,False,False,,Soccer
+41,Base,Takumi Minamino,Liverpool FC,False,False,False,,Soccer
+42,Base,Fernandinho,Manchester City,False,False,False,,Soccer
+43,Base,Riyad Mahrez,Manchester City,False,False,False,,Soccer
+44,Base,Rodrigo,Manchester City,False,False,False,,Soccer
+45,Base,Raheem Sterling,Manchester City,False,False,False,,Soccer
+46,Base,Phil Foden,Manchester City,False,False,False,,Soccer
+47,Base,Gabriel Jesus,Manchester City,False,False,False,,Soccer
+48,Base,Scott McTominay,Manchester United,False,False,False,,Soccer
+49,Base,Fabian Schar,Newcastle United,False,False,False,,Soccer
+5,Base,Diego Rico,AFC Bournemouth,False,False,False,,Soccer
+50,Base,Joelinton,Newcastle United,False,False,False,,Soccer
+51,Base,Isaac Hayden,Newcastle United,False,False,False,,Soccer
+52,Base,Matt Ritchie,Newcastle United,False,False,False,,Soccer
+53,Base,DeAndre Yedlin,Newcastle United,False,False,False,,Soccer
+54,Base,Jonjo Shelvey,Newcastle United,False,False,False,,Soccer
+55,Base,Martin Dubravka,Newcastle United,False,False,False,,Soccer
+56,Base,Allan Saint-Maximin,Newcastle United,False,False,False,,Soccer
+57,Base,Jetro Willems,Newcastle United,False,False,False,,Soccer
+58,Base,Emiliano Buendia,Norwich City,False,False,False,,Soccer
+59,Base,Tim Krul,Norwich City,False,False,False,,Soccer
+6,Base,Steve Cook,AFC Bournemouth,False,False,False,,Soccer
+60,Base,Marco Stiepermann,Norwich City,False,False,False,,Soccer
+61,Base,Kenny McLean,Norwich City,False,False,False,,Soccer
+62,Base,Todd Cantwell,Norwich City,False,False,False,,Soccer
+63,Base,Moritz Leitner,Norwich City,False,False,False,,Soccer
+64,Base,John Egan,Sheffield United,False,False,False,,Soccer
+65,Base,Callum Robinson,Sheffield United,False,False,False,,Soccer
+66,Base,Jack O'Connell,Sheffield United,False,False,False,,Soccer
+67,Base,John Fleck,Sheffield United,False,False,False,,Soccer
+68,Base,Luke Freeman,Sheffield United,False,False,False,,Soccer
+69,Base,Billy Sharp,Sheffield United,False,False,False,,Soccer
+7,Base,Harry Wilson,AFC Bournemouth,False,False,False,,Soccer
+70,Base,George Baldock,Sheffield United,False,False,False,,Soccer
+71,Base,James Ward-Prowse,Southampton,False,False,False,,Soccer
+72,Base,Jannik Vestergaard,Southampton,False,False,False,,Soccer
+73,Base,Danny Ings,Southampton,False,False,False,,Soccer
+74,Base,Angus Gunn,Southampton,False,False,False,,Soccer
+75,Base,Sofiane Boufal,Southampton,False,False,False,,Soccer
+76,Base,Che Adams,Southampton,False,False,False,,Soccer
+77,Base,Pierre-Emile Hojbjerg,Southampton,False,False,False,,Soccer
+78,Base,Moussa Sissoko,Tottenham Hotspur,False,False,False,,Soccer
+79,Base,Etienne Capoue,Watford,False,False,False,,Soccer
+8,Base,Philip Billing,AFC Bournemouth,False,False,False,,Soccer
+80,Base,Craig Cathcart,Watford,False,False,False,,Soccer
+81,Base,Andre Gray,Watford,False,False,False,,Soccer
+82,Base,Ben Foster,Watford,False,False,False,,Soccer
+83,Base,Tom Cleverley,Watford,False,False,False,,Soccer
+84,Base,Troy Deeney,Watford,False,False,False,,Soccer
+85,Base,Craig Dawson,Watford,False,False,False,,Soccer
+86,Base,Abdoulaye Doucoure,Watford,False,False,False,,Soccer
+87,Base,Roberto Pereyra,Watford,False,False,False,,Soccer
+88,Base,Felipe Anderson,West Ham United,False,False,False,,Soccer
+89,Base,Mark Noble,West Ham United,False,False,False,,Soccer
+9,Base,Callum Wilson,AFC Bournemouth,False,False,False,,Soccer
+90,Base,Andriy Yarmolenko,West Ham United,False,False,False,,Soccer
+91,Base,Ryan Fredericks,West Ham United,False,False,False,,Soccer
+92,Base,Fabian Balbuena,West Ham United,False,False,False,,Soccer
+93,Base,Sebastien Haller,West Ham United,False,False,False,,Soccer
+94,Base,Arthur Masuaku,West Ham United,False,False,False,,Soccer
+95,Base,Aaron Cresswell,West Ham United,False,False,False,,Soccer
+96,Base,Pablo Fornals,West Ham United,False,False,False,,Soccer
+97,Base,Jonny Castro Otto,Wolverhampton Wanderers,False,False,False,,Soccer
+98,Base,Matt Doherty,Wolverhampton Wanderers,False,False,False,,Soccer
+99,Base,Diogo Jota,Wolverhampton Wanderers,False,False,False,,Soccer

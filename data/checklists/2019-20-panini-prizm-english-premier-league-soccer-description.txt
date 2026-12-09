@@ -1,0 +1,58 @@
+2019-20 Panini Prizm English Premier League Soccer
+Release date: September 20, 2019 (Panini's first Premier League-licensed release).
+
+Source: official checklist spreadsheet linked from CardboardConnection
+(https://www.cardboardconnection.com/2019-20-panini-prizm-premier-league-soccer-cards),
+downloaded directly from https://cconnect.s3.amazonaws.com/ rather than scraped from the
+page, which gave a clean, complete, row-per-card listing (8,638 rows covering every
+base card, parallel tier and insert/autograph subset) instead of the partial text a
+page fetch returns. Sample card images sourced from the same cconnect.s3.amazonaws.com
+bucket (individual card scans linked from the CardboardConnection article).
+
+SUBSETS (16 total, 619 cards)
+- Base: 300 cards, 20 Premier League clubs, 15 players per club.
+  Parallels: Silver, Hyper, Green Wave, MultiColor (unnumbered); Blue /199; Red /149;
+  Red Mosaic /109; Purple /99; Blue Ice /75; Orange /25; Blue Shimmer FOTL /8;
+  Gold /10; Gold Power /5; Black 1/1; Red White and Blue (unnumbered, Fat Pack retail
+  exclusive). Breakaway-box-exclusive parallel ladder: Breakaway (unnumbered),
+  Breakaway Violet /75, Breakaway Teal /35, Breakaway Bronze /20, Breakaway Gold /10,
+  Breakaway Lime Green /5, Breakaway Black 1/1.
+- Signatures (48 cards) and Flashback Autographs (20 cards): on-card autograph
+  subsets. Parallels: Silver, Blue Shimmer, Breakaway, Purple (unnumbered); Gold /10;
+  Breakaway Gold; Black 1/1; Breakaway Black 1/1. Per-card availability of each
+  parallel tier varies by player (not every player appears in every tier) — the
+  source spreadsheet confirms this per-card, but this site's schema applies a
+  named parallel at the subset level, so a small number of players may not
+  actually exist in every listed parallel tier for these two subsets.
+- Club Legends Signatures (21 cards): retired-legend autographs. Same parallel
+  ladder and per-card-availability caveat as above.
+- Dual Signatures (10 cards): two-player on-card autographs, one subject per club
+  (e.g. Alan Shearer / Michael Owen — Newcastle United). Players and teams are
+  ";"-joined. Each card's own print run varies by pairing (recorded in that card's
+  notes field, e.g. "Numbered to 25"). Parallels: Breakaway /5, Breakaway Gold /3,
+  Black 1/1, Breakaway Black 1/1 (uniform); Blue Shimmer, Gold, Purple, Silver
+  (unnumbered in the source — per-pairing print run not given at the parallel-tier
+  level, left blank rather than guessed).
+- Brilliance (30), Stadiums (20), Team Logos (20): inserts. Parallels: Blue
+  Shimmer FOTL /8, Gold Power /5.
+- Color Blast (30 cards, one per club's top player): insert. Parallel: Gold
+  Power /5 only.
+- Emergent (20), Fireworks (25), Fundamentals (20), Legendary Talents (10),
+  Scorers Club (15), Undeniable (10): inserts. Parallels: Silver, Hyper
+  (unnumbered); Gold /10; Gold Power /5; Black 1/1.
+- Kaboom (20 cards, one per club): insert, no parallels.
+
+DATA NOTES
+- Team Logos is a crest/logo insert, not a player card: the source data stores the
+  club name in the player-name column and the literal string "Team Logo" in the
+  team column. To avoid a bogus "Team Logo" entry polluting the Browse-by-Team
+  index, these 20 cards are modeled with a blank players field, the real club name
+  in the team field, and a "Team logo card" note.
+- Several named parallel tiers (seen above as "unnumbered") carry no print run on
+  the source spreadsheet — these are true unnumbered rarities, not omissions.
+- Several autograph-subset parallel tiers (Signatures, Flashback Autographs,
+  Dual Signatures — Breakaway, Breakaway Gold, Purple, Silver) have a print run
+  that varies by individual player rather than being uniform across the whole
+  tier; this site's schema records one print run per subset+parallel pairing, so
+  these are left blank rather than stating a single number that wouldn't hold for
+  every card.

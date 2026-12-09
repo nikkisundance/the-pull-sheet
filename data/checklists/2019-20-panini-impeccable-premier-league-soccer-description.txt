@@ -1,0 +1,86 @@
+2019-20 Panini Impeccable Premier League Soccer
+Release date: July 29, 2020. Ultra-high-end release: 8 cards per pack, 1 pack per
+box, every Hobby box averaging 4-5 autographs/relics.
+
+Source: official checklist spreadsheet linked from CardboardConnection
+(https://www.cardboardconnection.com/2019-20-panini-impeccable-premier-league-soccer-cards),
+downloaded directly from https://cconnect.s3.amazonaws.com/ rather than scraped from
+the page (2,273 rows, every base card, parallel tier, and insert/autograph subset).
+Sample card images sourced from the same cconnect.s3.amazonaws.com bucket.
+
+BASE SET
+- Base (100 cards, serial numbered #/65): all 20 Premier League clubs.
+  Parallels: Silver #/35, Gold #/20, Emerald #/5, Platinum 1/1, and four
+  Printing Plate (Black/Cyan/Magenta/Yellow) 1/1 plates.
+
+AUTOGRAPH SUBSETS
+- All-Time Legends (20 cards): retired legends. Per-card print run in notes
+  (varies #/24-#/99). Parallels: Silver, Gold #/10, Platinum 1/1.
+- Canvas Creations (13 cards): per-card print run in notes. Parallels: Silver,
+  Gold, Emerald, Platinum 1/1.
+- Dual Material Autographs (18 cards, single-player despite the "Dual" name —
+  refers to a dual-swatch relic, not two signers): per-card print run in notes.
+  Parallels: Silver, Gold (varies #/5-#/10 by player), Platinum 1/1.
+- Elegance Jersey Autographs (25 cards, jersey-swatch autographs): per-card
+  print run in notes. Parallels: Silver, Gold (varies by player), Platinum 1/1.
+- Elegance Rookie Patch Autographs (5 cards): per-card print run in notes.
+  Parallels: Silver, Gold, Emerald, Platinum 1/1.
+- Extravagance Patch Autographs (14 cards): per-card print run in notes.
+  Parallels: Silver (varies by player), Gold, Emerald, Platinum 1/1.
+- Illustrious Ink (25 cards): per-card print run in notes. Parallels: Silver
+  (varies by player), Gold (varies by player), Platinum 1/1.
+- Immortal Ink (21 cards): per-card print run in notes. Parallels: Silver,
+  Gold, Emerald, Platinum 1/1.
+- Indelible Ink (35 cards): per-card print run in notes. Parallels: Silver,
+  Gold (varies by player), Emerald (varies by player), Platinum 1/1.
+- Impeccable Champion Signatures (14 cards, serial #/10 as a set, no parallels).
+- Impeccable Club History Autographs (19 cards): per-card print run in notes,
+  no parallels listed on the source.
+- Impeccable Jersey Number Autographs (16 cards, numbered to the player's own
+  shirt number): per-card print run in notes, no parallels listed.
+- Impeccable Stats Autographs (10 cards, numbered to a career statistic): per-
+  card print run in notes, no parallels listed.
+- Impeccable Trio Signatures (10 cards, three players per card, ";"-joined,
+  serial #/10 as a set, no per-card parallels).
+- Masterstrokes (11 cards): on-card autograph insert, no parallels listed on
+  the source; print run is per card (in notes).
+- Rookie Autographs (10 cards, serial #/99): Parallels Silver, Gold, Emerald,
+  Platinum 1/1.
+- Rookie Metal Signatures (13 cards, serial #/25, no further parallels).
+- Stainless Stars Signatures (14 cards, serial #/25, no further parallels).
+- Victory Signatures (14 cards — CardboardConnection's text lists one extra
+  card the official spreadsheet does not carry; the spreadsheet is used as
+  authoritative since it's the exact per-card data source): per-card print run
+  in notes (varies #/15-#/99 by player). Parallels: Silver, Gold (both vary by
+  player), Emerald, Platinum 1/1.
+
+MEMORABILIA (RELIC) SUBSETS
+- Impeccable Dual Materials (23 cards, single-player dual-swatch relic, not
+  two-player): per-card print run in notes. Parallels: Silver, Gold, Emerald
+  (all vary by player), Platinum 1/1.
+- Impeccable Materials (29 cards, single large jersey patch): per-card print
+  run in notes. Parallels: Silver (varies by player), Gold (varies by player),
+  Emerald (varies by player), Platinum 1/1.
+- Premier League Logo - Gold (20 cards, serial #/3) and Premier League Logo -
+  Silver (80 cards, serial #/25): team-crest memorabilia cards, no further
+  parallels.
+
+DATA NOTES
+- Autograph vs. relic flags: subsets whose name includes "Patch", "Jersey",
+  "Materials/Material", or "Premier League Logo" are flagged is_relic; everything
+  with "Signature(s)"/"Autograph(s)" in its name is flagged is_autograph (several
+  subsets are both, e.g. the jersey-swatch autograph sets). Masterstrokes has
+  neither keyword in its name but is a signature insert per the source images
+  and checklist structure, so it is flagged is_autograph as a documented
+  judgment call.
+- Several named parallel tiers (Silver/Gold/Emerald) carry a print run that
+  varies by individual player rather than being uniform across the whole tier —
+  left blank at the tier level rather than stating a single number that
+  wouldn't hold for every card; the base card's own (uniform #/65) and each
+  autograph/relic card's own print run are still recorded, in the Base parallel
+  row or each card's notes field respectively.
+- Several subsets (Impeccable Club History Autographs, Impeccable Jersey
+  Number Autographs, Impeccable Stats Autographs, Masterstrokes) have gaps in
+  their printed card numbers (e.g. Masterstrokes runs 1-15 but only 11 numbers
+  are actually used) — these gaps are preserved as printed on the source rather
+  than renumbered.
