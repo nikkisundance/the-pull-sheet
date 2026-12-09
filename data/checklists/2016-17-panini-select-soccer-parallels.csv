@@ -1,0 +1,91 @@
+subset,name,print_run,is_autograph,is_relic
+Terrace,Multi-Color Prizms,,False,False
+Terrace,Silver Prizms,,False,False
+Terrace,Blue,299,False,False
+Terrace,Red,199,False,False
+Terrace,Neon Yellow,125,False,False
+Terrace,Orange,75,False,False
+Terrace,Tie-Dye,30,False,False
+Terrace,Camo,20,False,False
+Terrace,Gold,10,False,False
+Terrace,Green,5,False,False
+Terrace,Black,1,False,False
+Mezzanine,Multi-Color Prizms,,False,False
+Mezzanine,Silver Prizms,,False,False
+Mezzanine,Light Blue,249,False,False
+Mezzanine,Purple,149,False,False
+Mezzanine,Neon Green,60,False,False
+Mezzanine,Tie-Dye,30,False,False
+Mezzanine,Camo,20,False,False
+Mezzanine,Gold,10,False,False
+Mezzanine,Green,5,False,False
+Mezzanine,Black,1,False,False
+Field Level,Silver Prizms,,False,False
+Field Level,Multi-Color Prizms,,False,False
+Field Level,White,99,False,False
+Field Level,Copper,49,False,False
+Field Level,Tie-Dye Prizms,30,False,False
+Field Level,Camo Prizms,20,False,False
+Field Level,Gold,10,False,False
+Field Level,Green,5,False,False
+Field Level,Black,1,False,False
+Signatures,Orange,75,True,False
+Signatures,Neon Green Die-Cuts,60,True,False
+Signatures,Copper,49,True,False
+Signatures,Tie-Dye,30,True,False
+Signatures,Gold,10,True,False
+Signatures,Green,5,True,False
+Signatures,Black,1,True,False
+Emerging Star Signatures,Orange,75,True,False
+Emerging Star Signatures,Neon Green Die-Cuts,60,True,False
+Emerging Star Signatures,Copper,49,True,False
+Emerging Star Signatures,Tie-Dye,30,True,False
+Emerging Star Signatures,Gold,10,True,False
+Emerging Star Signatures,Green,5,True,False
+Emerging Star Signatures,Black,1,True,False
+Equalizers,Camo,20,False,False
+Equalizers,Gold,10,False,False
+Equalizers,Green,5,False,False
+Equalizers,Black,1,False,False
+Historic Signatures,Orange,75,True,False
+Historic Signatures,Neon Green Die-Cuts,60,True,False
+Historic Signatures,Copper,49,True,False
+Historic Signatures,Tie-Dye,30,True,False
+Historic Signatures,Gold,10,True,False
+Historic Signatures,Green,5,True,False
+Historic Signatures,Black,1,True,False
+Jersey Autographs,White,99,True,True
+Jersey Autographs,Neon Green,60,True,True
+Jersey Autographs,Tie-Dye,30,True,True
+Jersey Autographs,Gold,10,True,True
+Jersey Autographs,Green,5,True,True
+Jersey Autographs,Black,1,True,True
+Memorabilia,Orange,75,False,True
+Memorabilia,Tie-Dye,30,False,True
+Memorabilia,Gold,10,False,True
+Memorabilia,Green,5,False,True
+Memorabilia,Black,1,False,True
+Double Team Memorabilia,Orange,75,False,True
+Double Team Memorabilia,Tie-Dye,30,False,True
+Double Team Memorabilia,Gold,10,False,True
+Double Team Memorabilia,Green,5,False,True
+Double Team Memorabilia,Black,1,False,True
+National Pride,Camo,20,False,False
+National Pride,Gold,10,False,False
+National Pride,Green,5,False,False
+National Pride,Black,1,False,False
+Select Few,Camo,20,False,False
+Select Few,Gold,10,False,False
+Select Few,Green,5,False,False
+Select Few,Black,1,False,False
+Select Swatches,Base,199,False,True
+Select Swatches,White,99,False,True
+Select Swatches,Neon Green,60,False,True
+Select Swatches,Tie-Dye,30,False,True
+Select Swatches,Gold,10,False,True
+Select Swatches,Green,5,False,True
+Select Swatches,Black,1,False,True
+Sky's the Limit,Camo,20,False,False
+Sky's the Limit,Gold,10,False,False
+Sky's the Limit,Green,5,False,False
+Sky's the Limit,Black,1,False,False

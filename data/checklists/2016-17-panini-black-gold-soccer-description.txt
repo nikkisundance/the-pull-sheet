@@ -1,0 +1,15 @@
+2016-17 Panini Black Gold Soccer
+
+The Black Gold brand's debut on the pitch, released January 5, 2017. A premium, low-print-run release built around a 162-card base set with a deep signature checklist and embedded-metal medallion inserts.
+
+Structure (405 cards total across 7 subsets):
+- Base (162 cards): unnumbered base card, parallels Bronze #/99, Uncommon #/75, Rare #/35, Black Gold 1/1.
+- Autographs (55 cards): on-card autograph, unnumbered base, parallels Bronze #/99 or less, Holo Gold #/25 or less, Black Gold 1/1.
+- Memorabilia Autographs (15 cards): on-card autograph plus jersey swatch, same parallel scheme as Autographs.
+- Gilded Signatures (81 cards): on-card autograph insert. Each individual card carries its own print run (e.g. "James Rodriguez #/35", "Ignazio Abate #/199") rather than a single run applying across the whole subset -- this per-card run is recorded in that card's notes field. The Holo Gold and Black Gold 1/1 parallels listed for this subset are recorded in parallels.csv, though (as with 2016-17 Panini Select Soccer's per-card-numbered autograph subsets) the actual run of a parallel card is capped by that player's own base-tier run.
+- Man of the Match Medallions (40 cards) and Stars Medallions (41 cards): insert subsets built around an embedded metal medallion rather than a photo or jersey swatch; modeled here as relic cards since the medallion is a physical object embedded in the card. Parallels: Holo Gold #/50, Black Gold 1/1 for both.
+- Vintage Gold Autographs (11 cards): legends-driven on-card autograph insert (Maradona, Pele, Van Basten, Ballack, etc.), same parallel scheme as Autographs.
+
+Card-level data (player/card-number/subset/team assignments, Gilded Signatures print runs) sourced from CardboardConnection.com's fully-enumerated checklist. Cardsmiths Breaks does not cover this product (no structured checklist data available for 2016-17-era soccer releases), so no second structured-data source was available for cross-validation; card counts per subset were verified to match the subset totals stated on the source page.
+
+No rookie designations are called out in the source checklist, so none are flagged here.

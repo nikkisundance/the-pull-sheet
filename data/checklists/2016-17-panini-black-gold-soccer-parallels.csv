@@ -1,0 +1,20 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Bronze,99,False,False
+Base,Uncommon,75,False,False
+Base,Rare,35,False,False
+Base,Black Gold,1,False,False
+Autographs,Bronze,99,True,False
+Autographs,Holo Gold,25,True,False
+Autographs,Black Gold,1,True,False
+Memorabilia Autographs,Bronze,99,True,True
+Memorabilia Autographs,Holo Gold,25,True,True
+Memorabilia Autographs,Black Gold,1,True,True
+Gilded Signatures,Holo Gold,25,True,False
+Gilded Signatures,Black Gold,1,True,False
+Man of the Match Medallions,Holo Gold,50,False,True
+Man of the Match Medallions,Black Gold,1,False,True
+Stars Medallions,Holo Gold,50,False,True
+Stars Medallions,Black Gold,1,False,True
+Vintage Gold Autographs,Bronze,99,True,False
+Vintage Gold Autographs,Holo Gold,25,True,False
+Vintage Gold Autographs,Black Gold,1,True,False
