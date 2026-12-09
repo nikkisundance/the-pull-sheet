@@ -1,0 +1,54 @@
+2020-21 Topps Museum Collection UEFA Champions League Soccer (release date: April 21, 2021) follows
+the same structure as the 2019-20 edition: a 75-card base set plus a run of serial-numbered
+autograph, autograph-relic, and relic insert subsets. 14 subsets, 321 cards total.
+
+DATA SOURCE: the official Topps/CardboardConnection checklist spreadsheet (a legacy .xls file,
+read with xlrd), cross-checked against CardboardConnection's own written checklist page. Every
+subset's card count matches exactly between the two sources. The spreadsheet's own Rookie column
+flags 33 of the 75 base cards, plus 57 more cards across several insert/autograph/relic subsets
+(90 rookie-flagged cards total out of 321), and those flags are preserved here.
+
+TWO ROWS WERE DELIBERATELY EXCLUDED, both because CardboardConnection's own page explicitly flags
+them as probable data-entry mistakes in the manufacturer's checklist, not real additional cards:
+- An "LL-RC Roberto Carlos" row appears appended to the Framed Autographs section in the
+  spreadsheet, but Roberto Carlos's real Framed Autographs card does not exist - this LL- code
+  belongs to the separate Lore of the League Autographs subset (where Roberto Carlos's genuine
+  card already appears). CardboardConnection's page footnotes this exact row: "Roberto Carlos could
+  be a mistake as it has the same card number as Lore of the League." Framed Autographs therefore
+  ships here with its real 21 cards, not the spreadsheet's raw 22-row count.
+- An "MMR-KA Karim Adeyemi" row appears appended to the Momentous Material Jumbo Relics section,
+  but that MMR- code prefix belongs to the separate Meaningful Material Single Relics subset (where
+  Karim Adeyemi's genuine card already appears as MMR-KAD). CardboardConnection's page footnotes
+  this row too: "Karim Adeyemi could be a mistake as it has the same card number as Meaningful
+  Material." Momentous Material Jumbo Relics therefore ships here with its real 14 cards, not 15.
+
+NAMING NOTE: the spreadsheet's own section header for the 12-card Lore of the League Autographs
+insert is typo'd as "LOVE OF THE LEAGUE" - the correct name, "Lore of the League Autographs," is
+used here, taken from CardboardConnection's page title for that subset.
+
+PRINT RUNS: most autograph and autograph-relic subsets are individually serial-numbered per card
+(the spreadsheet gives no uniform number, and CardboardConnection's page lists their base tier only
+as "#'d" with the real per-card number left to the card itself), so Archival Autographs, Lore of
+the League Autographs, Framed Autographs, Museum Autograph Relics, Museum Autograph Jumbo Relics,
+and Meaningful Material Single Relics / Momentous Material Jumbo Relics all ship with a blank base
+print run and no per-card number (unavailable from either source). Where a subset IS uniformly
+numbered (Archival Dual Autographs #/25, Museum Framed Autograph Patch Cards true 1/1s,
+Single-Player Triple Relics Autograph #/35, Momentous Material Prime Patch Relics #/10,
+Single-Player Triple Relics #/75), that constant number is recorded directly on each card as a
+"Numbered to N" note rather than as a parallels.csv row, consistent with house convention for
+per-card-numbered (rather than colored-parallel) print runs.
+
+Triple-Player Team Crest Relics (6 cards) has no stated parallels or print run on either source and
+ships as true base-only relics; its card number codes each gang-cut a 3-player trio sharing one
+physical card, with players and teams joined by ";" per house convention.
+
+Archival Dual Autographs (4 cards, 2 players each) and Triple-Player Team Crest Relics (6 cards, 3
+players each) are both stored in the spreadsheet as one row per player sharing a common code;
+these were grouped into single multi-player card rows here rather than left as separate rows.
+
+IMAGE NOTE: CardboardConnection's page carries an image captioned "Momentous Material Jumbo Relic
+Joao Felix," but Joao Felix does not have a Momentous Material Jumbo Relics card on either the
+official spreadsheet or the page's own enumerated 14-card checklist for that subset - this appears
+to be a mislabeled or recycled stock photo on the source page. It was not used here. In its place,
+a verified eBay listing of Joao Felix's real Meaningful Material Single Relics card (MMR-JF, Sapphire
+parallel 04/99, alt text matching the checklist code) was sourced instead.

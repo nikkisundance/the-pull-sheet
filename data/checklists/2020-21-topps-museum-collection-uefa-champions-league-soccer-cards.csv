@@ -1,0 +1,322 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Cristiano Ronaldo,Juventus,False,False,False,,Soccer
+2,Base,Donny Van de Beek,Manchester United,False,False,False,,Soccer
+3,Base,Gianluca Vialli,Juventus,False,False,False,,Soccer
+4,Base,Ansu Fati,FC Barcelona,False,False,False,,Soccer
+5,Base,Lassina Traoré,AFC Ajax,True,False,False,,Soccer
+6,Base,Phil Foden,Manchester City FC,False,False,False,,Soccer
+7,Base,Raheem Sterling,Manchester City FC,False,False,False,,Soccer
+8,Base,Kai Havertz,Chelsea FC,False,False,False,,Soccer
+9,Base,Vinicius Jr.,Real Madrid C.F.,False,False,False,,Soccer
+10,Base,Jamal Musiala,FC Bayern München,True,False,False,,Soccer
+11,Base,Achraf Hakimi,FC Internazionale Milano,False,False,False,,Soccer
+12,Base,Paulo Dybala,Juventus,False,False,False,,Soccer
+13,Base,Marley Aké,Olympique de Marseille,True,False,False,,Soccer
+14,Base,Tino Anjorin,Chelsea FC,True,False,False,,Soccer
+15,Base,Curtis Jones,Liverpool FC,True,False,False,,Soccer
+16,Base,Teden Mengi,Manchester United,True,False,False,,Soccer
+17,Base,Konrad de la Fuente,FC Barcelona,True,False,False,,Soccer
+18,Base,Neco Williams,Liverpool FC,True,False,False,,Soccer
+19,Base,Karim Adeyemi,FC Salzburg,True,False,False,,Soccer
+20,Base,Marcus Rashford,Manchester United,False,False,False,,Soccer
+21,Base,Luis Alberto,SS Lazio,False,False,False,,Soccer
+22,Base,Neymar Jr,Paris Saint-Germain,False,False,False,,Soccer
+23,Base,David Neres,AFC Ajax,False,False,False,,Soccer
+24,Base,Noa Lang,Club Brugge,False,False,False,,Soccer
+25,Base,Robert Lewandowski,FC Bayern München,False,False,False,,Soccer
+26,Base,Sadio Mané,Liverpool FC,False,False,False,,Soccer
+27,Base,Ryan Gravenberch,AFC Ajax,True,False,False,,Soccer
+28,Base,Dennis Borkowski,RB Leipzig,True,False,False,,Soccer
+29,Base,Malang Sarr,FC Porto,True,False,False,,Soccer
+30,Base,Dani Carvajal,Real Madrid C.F.,False,False,False,,Soccer
+31,Base,Alphonso Davies,FC Bayern München,False,False,False,,Soccer
+32,Base,Joshua Kimmich,FC Bayern München,False,False,False,,Soccer
+33,Base,Chris Richards,FC Bayern München,False,False,False,,Soccer
+34,Base,André Onana,AFC Ajax,False,False,False,,Soccer
+35,Base,Charles De Ketelaere,Club Brugge,True,False,False,,Soccer
+36,Base,Timo Werner,Chelsea FC,False,False,False,,Soccer
+37,Base,Pedri,FC Barcelona,True,False,False,,Soccer
+38,Base,Francisco Trincão,FC Barcelona,True,False,False,,Soccer
+39,Base,Alessandro Del Piero,Juventus,False,False,False,,Soccer
+40,Base,Christian Pulisic,Chelsea FC,False,False,False,,Soccer
+41,Base,Marcos Antonio,FC Shakhtar Donetsk,True,False,False,,Soccer
+42,Base,Giovanni Reyna,Borussia Dortmund,False,False,False,,Soccer
+43,Base,João Félix,Atlético de Madrid,False,False,False,,Soccer
+44,Base,Erling Haaland,Borussia Dortmund,False,False,False,,Soccer
+45,Base,Sergio Camello,Atlético de Madrid,True,False,False,,Soccer
+46,Base,Yasser Larouci,Liverpool FC,True,False,False,,Soccer
+47,Base,Eduardo Camavinga,Stade Rennais F.C.,True,False,False,,Soccer
+48,Base,Sergiño Dest,FC Barcelona,False,False,False,,Soccer
+49,Base,Weston McKennie,Juventus,False,False,False,,Soccer
+50,Base,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+51,Base,Edouard Mendy,Chelsea FC,True,False,False,,Soccer
+52,Base,Juan Bernat,Paris Saint-Germain,False,False,False,,Soccer
+53,Base,Amadou Haidara,RB Leipzig,True,False,False,,Soccer
+54,Base,Jude Bellingham,Borussia Dortmund,True,False,False,,Soccer
+55,Base,Eric García,Manchester City FC,False,False,False,,Soccer
+56,Base,Kenneth Taylor,AFC Ajax,True,False,False,,Soccer
+57,Base,Evanilson,FC Porto,True,False,False,,Soccer
+58,Base,Malik Tillman,FC Bayern München,True,False,False,,Soccer
+59,Base,Jérémy Doku,Stade Rennais F.C.,True,False,False,,Soccer
+60,Base,Duje Caleta-Car,Olympique de Marseille,True,False,False,,Soccer
+61,Base,Lucas Perrin,Olympique de Marseille,True,False,False,,Soccer
+62,Base,Julio Cesar,FC Internazionale Milano,False,False,False,,Soccer
+63,Base,Virgil van Dijk,Liverpool FC,False,False,False,,Soccer
+64,Base,Romário Baró,FC Porto,True,False,False,,Soccer
+65,Base,Reinier Jesus,Borussia Dortmund,True,False,False,,Soccer
+66,Base,Sergej Milinkovic-Savic,SS Lazio,False,False,False,,Soccer
+67,Base,Roberto Firmino,Liverpool FC,False,False,False,,Soccer
+68,Base,Youssoufa Moukoko,Borussia Dortmund,True,False,False,,Soccer
+69,Base,Billy Gilmour,Chelsea FC,True,False,False,,Soccer
+70,Base,Aaron Ramsey,Juventus,False,False,False,,Soccer
+71,Base,Tyler Adams,RB Leipzig,False,False,False,,Soccer
+72,Base,Brandon Williams,Manchester United,True,False,False,,Soccer
+73,Base,Wesley Sneijder,FC Internazionale Milano,False,False,False,,Soccer
+74,Base,Serge Gnabry,FC Bayern München,False,False,False,,Soccer
+75,Base,Kylian Mbappé,Paris Saint-Germain,False,False,False,,Soccer
+AA-AH,Archival Autographs,Achraf Hakimi,FC Internazionale Milano,False,True,False,,Soccer
+AA-AO,Archival Autographs,André Onana,AFC Ajax,False,True,False,,Soccer
+AA-AP,Archival Autographs,Andreas Pereira,SS Lazio,False,True,False,,Soccer
+AA-AT,Archival Autographs,Axel Tuanzebe,Manchester United,False,True,False,,Soccer
+AA-AWB,Archival Autographs,Aaron Wan-Bissaka,Manchester United,False,True,False,,Soccer
+AA-BC,Archival Autographs,Ben Chilwell,Chelsea FC,False,True,False,,Soccer
+AA-BG,Archival Autographs,Billy Gilmour,Chelsea FC,True,True,False,,Soccer
+AA-DB,Archival Autographs,Dennis Borkowski,RB Leipzig,False,True,False,,Soccer
+AA-DJ,Archival Autographs,Daniel James,Manchester United,False,True,False,,Soccer
+AA-DT,Archival Autographs,Dušan Tadic,AFC Ajax,False,True,False,,Soccer
+AA-EV,Archival Autographs,Evanilson,FC Porto,True,True,False,,Soccer
+AA-FA,Archival Autographs,Felipe Anderson,FC Porto,False,True,False,,Soccer
+AA-FT,Archival Autographs,Ferran Torres,Manchester City FC,False,True,False,,Soccer
+AA-GR,Archival Autographs,Giovanni Reyna,Borussia Dortmund,False,True,False,,Soccer
+AA-HV,Archival Autographs,Hans Vanaken,Club Brugge,False,True,False,,Soccer
+AA-JC,Archival Autographs,Julio Cesar,FC Internazionale Milano,False,True,False,,Soccer
+AA-M,Archival Autographs,Marlos,FC Shakhtar Donetsk,False,True,False,,Soccer
+AA-MA,Archival Autographs,Marley Aké,Olympique de Marseille,True,True,False,,Soccer
+AA-MF,Archival Autographs,Matheus Fernandes,FC Barcelona,True,True,False,,Soccer
+AA-MT,Archival Autographs,Malik Tillman,FC Bayern München,True,True,False,,Soccer
+AA-MV,Archival Autographs,Marco Verratti,Paris Saint-Germain,False,True,False,,Soccer
+AA-NL,Archival Autographs,Noa Lang,Club Brugge,False,True,False,,Soccer
+AA-NU,Archival Autographs,Naci Unuvar,AFC Ajax,False,True,False,,Soccer
+AA-P,Archival Autographs,Pedri,FC Barcelona,True,True,False,,Soccer
+AA-PE,Archival Autographs,Pepe,FC Porto,False,True,False,,Soccer
+AA-R,Archival Autographs,Rafinha,Paris Saint-Germain,False,True,False,,Soccer
+AA-RC,Archival Autographs,Roberto Carlos,Real Madrid C.F.,False,True,False,,Soccer
+AA-RG,Archival Autographs,Ryan Gravenberch,AFC Ajax,True,True,False,,Soccer
+AA-RJ,Archival Autographs,Reece James,Chelsea FC,False,True,False,,Soccer
+AA-SD,Archival Autographs,Sergiño Dest,FC Barcelona,False,True,False,,Soccer
+AA-SS,Archival Autographs,Stefano Sensi,FC Internazionale Milano,False,True,False,,Soccer
+AA-TA,Archival Autographs,Tino Anjorin,Chelsea FC,True,True,False,,Soccer
+AA-TAD,Archival Autographs,Tyler Adams,RB Leipzig,False,True,False,,Soccer
+AA-TS,Archival Autographs,Taras Stepanenko,FC Shakhtar Donetsk,False,True,False,,Soccer
+AA-TW,Archival Autographs,Timo Werner,Chelsea FC,False,True,False,,Soccer
+AA-WM,Archival Autographs,Weston McKennie,Juventus,False,True,False,,Soccer
+AA-WS,Archival Autographs,Wesley Sneijder,FC Internazionale Milano,False,True,False,,Soccer
+ADA-DK,Archival Dual Autographs,Joshua Kimmich;Alphonso Davies,FC Bayern München;FC Bayern München,False,True,False,Numbered to 25,Soccer
+ADA-GA,Archival Dual Autographs,Billy Gilmour;Tino Anjorin,Chelsea FC;Chelsea FC,False,True,False,Numbered to 25,Soccer
+ADA-GT,Archival Dual Autographs,Kenneth Taylor;Ryan Gravenberch,AFC Ajax;AFC Ajax,False,True,False,Numbered to 25,Soccer
+ADA-MW,Archival Dual Autographs,Aaron Wan-Bissaka;Harry Maguire,Manchester United;Manchester United,False,True,False,Numbered to 25,Soccer
+LL-AF,Lore of the League Autographs,Ansu Fati,FC Barcelona,False,True,False,,Soccer
+LL-DA,Lore of the League Autographs,David Alaba,FC Bayern München,False,True,False,,Soccer
+LL-GR,Lore of the League Autographs,Giovanni Reyna,Borussia Dortmund,False,True,False,,Soccer
+LL-JC,Lore of the League Autographs,Julio Cesar,FC Internazionale Milano,False,True,False,,Soccer
+LL-JF,Lore of the League Autographs,João Félix,Atlético de Madrid,False,True,False,,Soccer
+LL-KH,Lore of the League Autographs,Kai Havertz,Chelsea FC,False,True,False,,Soccer
+LL-LM,Lore of the League Autographs,Lionel Messi,FC Barcelona,False,True,False,,Soccer
+LL-RC,Lore of the League Autographs,Roberto Carlos,Real Madrid C.F.,False,True,False,,Soccer
+LL-RF,Lore of the League Autographs,Roberto Firmino,Liverpool FC,False,True,False,,Soccer
+LL-SG,Lore of the League Autographs,Serge Gnabry,FC Bayern München,False,True,False,,Soccer
+LL-VJ,Lore of the League Autographs,Vinicius Jr.,Real Madrid C.F.,False,True,False,,Soccer
+LL-WS,Lore of the League Autographs,Wesley Sneijder,FC Internazionale Milano,False,True,False,,Soccer
+FA-AD,Framed Autographs,Alphonso Davies,FC Bayern München,False,True,False,,Soccer
+FA-ADP,Framed Autographs,Alessandro Del Piero,Juventus,False,True,False,,Soccer
+FA-AF,Framed Autographs,Ansu Fati,FC Barcelona,False,True,False,,Soccer
+FA-AH,Framed Autographs,Achraf Hakimi,FC Internazionale Milano,False,True,False,,Soccer
+FA-AWB,Framed Autographs,Aaron Wan-Bissaka,Manchester United,False,True,False,,Soccer
+FA-BG,Framed Autographs,Billy Gilmour,Chelsea FC,True,True,False,,Soccer
+FA-DA,Framed Autographs,David Alaba,FC Bayern München,False,True,False,,Soccer
+FA-DB,Framed Autographs,Dennis Borkowski,RB Leipzig,True,True,False,,Soccer
+FA-DJ,Framed Autographs,Daniel James,Manchester United,False,True,False,,Soccer
+FA-DVDB,Framed Autographs,Donny Van de Beek,Manchester United,False,True,False,,Soccer
+FA-EC,Framed Autographs,Eduardo Camavinga,Stade Rennais F.C.,True,True,False,,Soccer
+FA-FT,Framed Autographs,Ferran Torres,Manchester City FC,False,True,False,,Soccer
+FA-GV,Framed Autographs,Gianluca Vialli,Juventus,False,True,False,,Soccer
+FA-HS,Framed Autographs,Hiroki Sakai,Olympique de Marseille,False,True,False,,Soccer
+FA-JF,Framed Autographs,João Félix,Atlético de Madrid,False,True,False,,Soccer
+FA-JH,Framed Autographs,Jordan Henderson,Liverpool FC,False,True,False,,Soccer
+FA-JZ,Framed Autographs,Joshua Zirkzee,FC Bayern München,False,True,False,,Soccer
+FA-MM,Framed Autographs,Mason Mount,Chelsea FC,False,True,False,,Soccer
+FA-TA,Framed Autographs,Tyler Adams,RB Leipzig,False,True,False,,Soccer
+FA-VJ,Framed Autographs,Vinicius Jr.,Real Madrid C.F.,False,True,False,,Soccer
+FA-WS,Framed Autographs,Wesley Sneijder,FC Internazionale Milano,False,True,False,,Soccer
+MAR-AF,Museum Autograph Relics,Ansu Fati,FC Barcelona,False,True,True,,Soccer
+MAR-AH,Museum Autograph Relics,Achraf Hakimi,FC Internazionale Milano,False,True,True,,Soccer
+MAR-AM,Museum Autograph Relics,Alejandro Marques,Juventus,True,True,True,,Soccer
+MAR-AWB,Museum Autograph Relics,Aaron Wan-Bissaka,Manchester United,False,True,True,,Soccer
+MAR-BG,Museum Autograph Relics,Billy Gilmour,Chelsea FC,True,True,True,,Soccer
+MAR-DB,Museum Autograph Relics,Dennis Borkowski,RB Leipzig,True,True,True,,Soccer
+MAR-DJ,Museum Autograph Relics,Daniel James,Manchester United,False,True,True,,Soccer
+MAR-DJO,Museum Autograph Relics,Diogo Jota,Liverpool FC,False,True,True,,Soccer
+MAR-DK,Museum Autograph Relics,Dejan Kulusevski,Juventus,False,True,True,,Soccer
+MAR-E,Museum Autograph Relics,Ederson,Manchester City FC,False,True,True,,Soccer
+MAR-EC,Museum Autograph Relics,Eduardo Camavinga,Stade Rennais F.C.,True,True,True,,Soccer
+MAR-EM,Museum Autograph Relics,Edouard Mendy,Chelsea FC,True,True,True,,Soccer
+MAR-FTR,Museum Autograph Relics,Francisco Trincão,FC Barcelona,True,True,True,,Soccer
+MAR-HS,Museum Autograph Relics,Hiroki Sakai,Olympique de Marseille,False,True,True,,Soccer
+MAR-JB,Museum Autograph Relics,Juan Bernat,Paris Saint-Germain,False,True,True,,Soccer
+MAR-JC,Museum Autograph Relics,João Cancelo,Manchester City FC,False,True,True,,Soccer
+MAR-JF,Museum Autograph Relics,João Félix,Atlético de Madrid,False,True,True,,Soccer
+MAR-JK,Museum Autograph Relics,Joshua Kimmich,FC Bayern München,False,True,True,,Soccer
+MAR-JMO,Museum Autograph Relics,Junior Moraes,FC Shakhtar Donetsk,False,True,True,,Soccer
+MAR-JZ,Museum Autograph Relics,Joshua Zirkzee,FC Bayern München,False,True,True,,Soccer
+MAR-KA,Museum Autograph Relics,Karim Adeyemi,FC Salzburg,True,True,True,,Soccer
+MAR-KH,Museum Autograph Relics,Kai Havertz,Chelsea FC,False,True,True,,Soccer
+MAR-KT,Museum Autograph Relics,Kenneth Taylor,AFC Ajax,True,True,True,,Soccer
+MAR-LA,Museum Autograph Relics,Luis Alberto,SS Lazio,False,True,True,,Soccer
+MAR-LT,Museum Autograph Relics,Lassina Traoré,AFC Ajax,True,True,True,,Soccer
+MAR-MA,Museum Autograph Relics,Marley Aké,Olympique de Marseille,True,True,True,,Soccer
+MAR-MT,Museum Autograph Relics,Malik Tillman,FC Bayern München,True,True,True,,Soccer
+MAR-NL,Museum Autograph Relics,Noa Lang,Club Brugge,True,True,True,,Soccer
+MAR-NU,Museum Autograph Relics,Naci Unuvar,AFC Ajax,False,True,True,,Soccer
+MAR-OZ,Museum Autograph Relics,Oleksandr Zinchenko,Manchester City FC,False,True,True,,Soccer
+MAR-PS,Museum Autograph Relics,Pablo Sarabia,Paris Saint-Germain,False,True,True,,Soccer
+MAR-RD,Museum Autograph Relics,Rúben Dias,Manchester City FC,False,True,True,,Soccer
+MAR-RG,Museum Autograph Relics,Ryan Gravenberch,AFC Ajax,True,True,True,,Soccer
+MAR-SMS,Museum Autograph Relics,Sergej Milinkovic-Savic,SS Lazio,False,True,True,,Soccer
+MAR-SS,Museum Autograph Relics,Stefano Sensi,FC Internazionale Milano,False,True,True,,Soccer
+MAR-TA,Museum Autograph Relics,Tyler Adams,RB Leipzig,False,True,True,,Soccer
+MAR-TAN,Museum Autograph Relics,Tino Anjorin,Chelsea FC,True,True,True,,Soccer
+MAR-THA,Museum Autograph Relics,Thiago Alcântara,Liverpool FC,False,True,True,,Soccer
+MAR-VJ,Museum Autograph Relics,Vinicius Jr.,Real Madrid C.F.,False,True,True,,Soccer
+AJR-AD,Museum Autograph Jumbo Relics,Alphonso Davies,FC Bayern München,False,True,True,,Soccer
+AJR-AH,Museum Autograph Jumbo Relics,Achraf Hakimi,FC Internazionale Milano,False,True,True,,Soccer
+AJR-AM,Museum Autograph Jumbo Relics,Alejandro Marques,Juventus,True,True,True,,Soccer
+AJR-AO,Museum Autograph Jumbo Relics,André Onana,AFC Ajax,False,True,True,,Soccer
+AJR-AWB,Museum Autograph Jumbo Relics,Aaron Wan-Bissaka,Manchester United,False,True,True,,Soccer
+AJR-BG,Museum Autograph Jumbo Relics,Billy Gilmour,Chelsea FC,True,True,True,,Soccer
+AJR-D,Museum Autograph Jumbo Relics,Danilo,Paris Saint-Germain,False,True,True,,Soccer
+AJR-DA,Museum Autograph Jumbo Relics,David Alaba,FC Bayern München,False,True,True,,Soccer
+AJR-DC,Museum Autograph Jumbo Relics,Dani Carvajal,Real Madrid C.F.,False,True,True,,Soccer
+AJR-DK,Museum Autograph Jumbo Relics,Dejan Kulusevski,Juventus,False,True,True,,Soccer
+AJR-E,Museum Autograph Jumbo Relics,Ederson,Manchester City FC,False,True,True,,Soccer
+AJR-EC,Museum Autograph Jumbo Relics,Eduardo Camavinga,Stade Rennais F.C.,True,True,True,,Soccer
+AJR-EV,Museum Autograph Jumbo Relics,Evanilson,FC Porto,True,True,True,,Soccer
+AJR-FT,Museum Autograph Jumbo Relics,Ferran Torres,Manchester City FC,False,True,True,,Soccer
+AJR-FTR,Museum Autograph Jumbo Relics,Francisco Trincão,FC Barcelona,True,True,True,,Soccer
+AJR-HV,Museum Autograph Jumbo Relics,Hans Vanaken,Club Brugge,False,True,True,,Soccer
+AJR-IG,Museum Autograph Jumbo Relics,?lkay Gündogan,Manchester City FC,False,True,True,,Soccer
+AJR-JB,Museum Autograph Jumbo Relics,Jude Bellingham,Borussia Dortmund,True,True,True,,Soccer
+AJR-JBE,Museum Autograph Jumbo Relics,Juan Bernat,Paris Saint-Germain,False,True,True,,Soccer
+AJR-JC,Museum Autograph Jumbo Relics,João Cancelo,Manchester City FC,False,True,True,,Soccer
+AJR-JF,Museum Autograph Jumbo Relics,João Félix,Atlético de Madrid,False,True,True,,Soccer
+AJR-JK,Museum Autograph Jumbo Relics,Joshua Kimmich,FC Bayern München,False,True,True,,Soccer
+AJR-JMO,Museum Autograph Jumbo Relics,Junior Moraes,FC Shakhtar Donetsk,False,True,True,,Soccer
+AJR-KA,Museum Autograph Jumbo Relics,Karim Adeyemi,FC Salzburg,True,True,True,,Soccer
+AJR-KH,Museum Autograph Jumbo Relics,Kai Havertz,Chelsea FC,False,True,True,,Soccer
+AJR-LA,Museum Autograph Jumbo Relics,Luis Alberto,SS Lazio,False,True,True,,Soccer
+AJR-LS,Museum Autograph Jumbo Relics,Luke Shaw,Manchester United,False,True,True,,Soccer
+AJR-MA,Museum Autograph Jumbo Relics,Marley Aké,Olympique de Marseille,True,True,True,,Soccer
+AJR-MT,Museum Autograph Jumbo Relics,Malik Tillman,FC Bayern München,True,True,True,,Soccer
+AJR-NL,Museum Autograph Jumbo Relics,Noa Lang,Club Brugge,True,True,True,,Soccer
+AJR-OZ,Museum Autograph Jumbo Relics,Oleksandr Zinchenko,Manchester City FC,False,True,True,,Soccer
+AJR-RJ,Museum Autograph Jumbo Relics,Reece James,Chelsea FC,False,True,True,,Soccer
+AJR-SS,Museum Autograph Jumbo Relics,Stefano Sensi,FC Internazionale Milano,False,True,True,,Soccer
+AJR-TA,Museum Autograph Jumbo Relics,Tyler Adams,RB Leipzig,False,True,True,,Soccer
+AJR-TW,Museum Autograph Jumbo Relics,Timo Werner,Chelsea FC,False,True,True,,Soccer
+AJR-VJ,Museum Autograph Jumbo Relics,Vinicius Jr.,Real Madrid C.F.,False,True,True,,Soccer
+FAPC-AD,Museum Framed Autograph Patch Cards,Alphonso Davies,FC Bayern München,False,True,True,Numbered to 1,Soccer
+FAPC-AF,Museum Framed Autograph Patch Cards,Ansu Fati,FC Barcelona,False,True,True,Numbered to 1,Soccer
+FAPC-BG,Museum Framed Autograph Patch Cards,Billy Gilmour,Chelsea FC,True,True,True,Numbered to 1,Soccer
+FAPC-CR,Museum Framed Autograph Patch Cards,Cristiano Ronaldo,Juventus,False,True,True,Numbered to 1,Soccer
+FAPC-EC,Museum Framed Autograph Patch Cards,Eduardo Camavinga,Stade Rennais F.C.,True,True,True,Numbered to 1,Soccer
+FAPC-JF,Museum Framed Autograph Patch Cards,João Félix,Atlético de Madrid,False,True,True,Numbered to 1,Soccer
+FAPC-LM,Museum Framed Autograph Patch Cards,Lionel Messi,FC Barcelona,False,True,True,Numbered to 1,Soccer
+FAPC-VJ,Museum Framed Autograph Patch Cards,Vinicius Jr.,Real Madrid C.F.,False,True,True,Numbered to 1,Soccer
+SPTA-AF,Single-Player Triple Relics Autograph,Ansu Fati,FC Barcelona,False,True,True,Numbered to 35,Soccer
+SPTA-AO,Single-Player Triple Relics Autograph,André Onana,AFC Ajax,False,True,True,Numbered to 35,Soccer
+SPTA-BG,Single-Player Triple Relics Autograph,Billy Gilmour,Chelsea FC,True,True,True,Numbered to 35,Soccer
+SPTA-CRO,Single-Player Triple Relics Autograph,Cristiano Ronaldo,Juventus,False,True,True,Numbered to 35,Soccer
+SPTA-DK,Single-Player Triple Relics Autograph,Dejan Kulusevski,Juventus,False,True,True,Numbered to 35,Soccer
+SPTA-FT,Single-Player Triple Relics Autograph,Ferran Torres,Manchester City FC,False,True,True,Numbered to 35,Soccer
+SPTA-JOF,Single-Player Triple Relics Autograph,João Félix,Atlético de Madrid,False,True,True,Numbered to 35,Soccer
+SPTA-KH,Single-Player Triple Relics Autograph,Kai Havertz,Chelsea FC,False,True,True,Numbered to 35,Soccer
+SPTA-LM,Single-Player Triple Relics Autograph,Lionel Messi,FC Barcelona,False,True,True,Numbered to 35,Soccer
+SPTA-MA,Single-Player Triple Relics Autograph,Marley Aké,Olympique de Marseille,True,True,True,Numbered to 35,Soccer
+SPTA-MM,Single-Player Triple Relics Autograph,Mason Mount,Chelsea FC,False,True,True,Numbered to 35,Soccer
+SPTA-MT,Single-Player Triple Relics Autograph,Malik Tillman,FC Bayern München,True,True,True,Numbered to 35,Soccer
+SPTA-RF,Single-Player Triple Relics Autograph,Roberto Firmino,Liverpool FC,False,True,True,Numbered to 35,Soccer
+SPTA-SG,Single-Player Triple Relics Autograph,Serge Gnabry,FC Bayern München,False,True,True,Numbered to 35,Soccer
+SPTA-TA,Single-Player Triple Relics Autograph,Tyler Adams,RB Leipzig,False,True,True,Numbered to 35,Soccer
+MMR-AH,Meaningful Material Single Relics,Achraf Hakimi,FC Internazionale Milano,False,False,True,,Soccer
+MMR-AO,Meaningful Material Single Relics,André Onana,AFC Ajax,False,False,True,,Soccer
+MMR-AT,Meaningful Material Single Relics,Axel Tuanzebe,Manchester United,False,False,True,,Soccer
+MMR-AWB,Meaningful Material Single Relics,Aaron Wan-Bissaka,Manchester United,False,False,True,,Soccer
+MMR-BG,Meaningful Material Single Relics,Billy Gilmour,Chelsea FC,True,False,True,,Soccer
+MMR-DB,Meaningful Material Single Relics,Dennis Borkowski,RB Leipzig,True,False,True,,Soccer
+MMR-DC,Meaningful Material Single Relics,Dani Carvajal,Real Madrid C.F.,False,False,True,,Soccer
+MMR-DJO,Meaningful Material Single Relics,Diogo Jota,Liverpool FC,False,False,True,,Soccer
+MMR-EC,Meaningful Material Single Relics,Eduardo Camavinga,Stade Rennais F.C.,True,False,True,,Soccer
+MMR-EV,Meaningful Material Single Relics,Evanilson,FC Porto,True,False,True,,Soccer
+MMR-HS,Meaningful Material Single Relics,Hiroki Sakai,Olympique de Marseille,False,False,True,,Soccer
+MMR-JBR,Meaningful Material Single Relics,Juan Bernat,Paris Saint-Germain,False,False,True,,Soccer
+MMR-JF,Meaningful Material Single Relics,João Félix,Atlético de Madrid,False,False,True,,Soccer
+MMR-JMO,Meaningful Material Single Relics,Junior Moraes,FC Shakhtar Donetsk,False,False,True,,Soccer
+MMR-JZ,Meaningful Material Single Relics,Joshua Zirkzee,FC Bayern München,False,False,True,,Soccer
+MMR-KAD,Meaningful Material Single Relics,Karim Adeyemi,FC Salzburg,True,False,True,,Soccer
+MMR-KT,Meaningful Material Single Relics,Kenneth Taylor,AFC Ajax,False,False,True,,Soccer
+MMR-LTR,Meaningful Material Single Relics,Lassina Traoré,AFC Ajax,True,False,True,,Soccer
+MMR-MA,Meaningful Material Single Relics,Marley Aké,Olympique de Marseille,True,False,True,,Soccer
+MMR-MTF,Meaningful Material Single Relics,Matheus Fernandes,FC Barcelona,True,False,True,,Soccer
+MMR-P,Meaningful Material Single Relics,Pedri,FC Barcelona,True,False,True,,Soccer
+MMR-RAF,Meaningful Material Single Relics,Rafinha,Paris Saint-Germain,False,False,True,,Soccer
+MMR-RF,Meaningful Material Single Relics,Roberto Firmino,Liverpool FC,False,False,True,,Soccer
+MMR-SD,Meaningful Material Single Relics,Sergino Dest,FC Barcelona,False,False,True,,Soccer
+MMR-SG,Meaningful Material Single Relics,Serge Gnabry,FC Bayern München,False,False,True,,Soccer
+MMR-SMS,Meaningful Material Single Relics,Sergej Milinkovic-Savic,SS Lazio,False,False,True,,Soccer
+MMR-SS,Meaningful Material Single Relics,Stefano Sensi,FC Internazionale Milano,False,False,True,,Soccer
+MMR-TA,Meaningful Material Single Relics,Tyler Adams,RB Leipzig,False,False,True,,Soccer
+MMR-TAN,Meaningful Material Single Relics,Tino Anjorin,Chelsea FC,True,False,True,,Soccer
+MMR-THA,Meaningful Material Single Relics,Thiago Alcântara,Liverpool FC,False,False,True,,Soccer
+MMR-TK,Meaningful Material Single Relics,Thilo Kehrer,Paris Saint-Germain,False,False,True,,Soccer
+MMR-TS,Meaningful Material Single Relics,Taras Stepanenko,FC Shakhtar Donetsk,False,False,True,,Soccer
+MMR-VJ,Meaningful Material Single Relics,Vinicius Jr.,Real Madrid C.F.,False,False,True,,Soccer
+MMJR-AD,Momentous Material Jumbo Relics,Alphonso Davies,FC Bayern München,False,False,True,,Soccer
+MMJR-AT,Momentous Material Jumbo Relics,Axel Tuanzebe,Manchester United,False,False,True,,Soccer
+MMJR-BG,Momentous Material Jumbo Relics,Billy Gilmour,Chelsea FC,True,False,True,,Soccer
+MMJR-CR,Momentous Material Jumbo Relics,Cristiano Ronaldo,Juventus,False,False,True,,Soccer
+MMJR-HS,Momentous Material Jumbo Relics,Hiroki Sakai,Olympique de Marseille,False,False,True,,Soccer
+MMJR-JM,Momentous Material Jumbo Relics,Junior Moraes,FC Shakhtar Donetsk,False,False,True,,Soccer
+MMJR-LA,Momentous Material Jumbo Relics,Luis Alberto,SS Lazio,False,False,True,,Soccer
+MMJR-LT,Momentous Material Jumbo Relics,Lassina Traoré,AFC Ajax,True,False,True,,Soccer
+MMJR-MA,Momentous Material Jumbo Relics,Marley Aké,Olympique de Marseille,True,False,True,,Soccer
+MMJR-RF,Momentous Material Jumbo Relics,Roberto Firmino,Liverpool FC,False,False,True,,Soccer
+MMJR-SD,Momentous Material Jumbo Relics,Sergiño Dest,FC Barcelona,False,False,True,,Soccer
+MMJR-SMS,Momentous Material Jumbo Relics,Sergej Milinkovic-Savic,SS Lazio,False,False,True,,Soccer
+MMJR-SS,Momentous Material Jumbo Relics,Stefano Sensi,FC Internazionale Milano,False,False,True,,Soccer
+MMJR-TW,Momentous Material Jumbo Relics,Timo Werner,Chelsea FC,False,False,True,,Soccer
+MPR-DA,Momentous Material Prime Patch Relics,David Alaba,FC Bayern München,False,False,True,Numbered to 10,Soccer
+MPR-ECV,Momentous Material Prime Patch Relics,Eduardo Camavinga,Stade Rennais F.C.,True,False,True,Numbered to 10,Soccer
+MPR-FT,Momentous Material Prime Patch Relics,Ferran Torres,Manchester City FC,False,False,True,Numbered to 10,Soccer
+MPR-KH,Momentous Material Prime Patch Relics,Kai Havertz,Chelsea FC,False,False,True,Numbered to 10,Soccer
+MPR-SG,Momentous Material Prime Patch Relics,Serge Gnabry,FC Bayern München,False,False,True,Numbered to 10,Soccer
+MPR-TA,Momentous Material Prime Patch Relics,Tyler Adams,RB Leipzig,False,False,True,Numbered to 10,Soccer
+SPTR-AF,Single-Player Triple Relics,Ansu Fati,FC Barcelona,False,False,True,Numbered to 75,Soccer
+SPTR-AO,Single-Player Triple Relics,André Onana,AFC Ajax,False,False,True,Numbered to 75,Soccer
+SPTR-BG,Single-Player Triple Relics,Billy Gilmour,Chelsea FC,True,False,True,Numbered to 75,Soccer
+SPTR-CRO,Single-Player Triple Relics,Cristiano Ronaldo,Juventus,False,False,True,Numbered to 75,Soccer
+SPTR-DK,Single-Player Triple Relics,Dejan Kulusevski,Juventus,False,False,True,Numbered to 75,Soccer
+SPTR-FT,Single-Player Triple Relics,Ferran Torres,Manchester City FC,False,False,True,Numbered to 75,Soccer
+SPTR-JOF,Single-Player Triple Relics,João Félix,Atlético de Madrid,False,False,True,Numbered to 75,Soccer
+SPTR-KH,Single-Player Triple Relics,Kai Havertz,Chelsea FC,False,False,True,Numbered to 75,Soccer
+SPTR-LM,Single-Player Triple Relics,Lionel Messi,FC Barcelona,False,False,True,Numbered to 75,Soccer
+SPTR-MA,Single-Player Triple Relics,Marley Aké,Olympique de Marseille,True,False,True,Numbered to 75,Soccer
+SPTR-MM,Single-Player Triple Relics,Mason Mount,Chelsea FC,False,False,True,Numbered to 75,Soccer
+SPTR-MT,Single-Player Triple Relics,Malik Tillman,FC Bayern München,True,False,True,Numbered to 75,Soccer
+SPTR-RF,Single-Player Triple Relics,Roberto Firmino,Liverpool FC,False,False,True,Numbered to 75,Soccer
+SPTR-SG,Single-Player Triple Relics,Serge Gnabry,FC Bayern München,False,False,True,Numbered to 75,Soccer
+SPTR-TA,Single-Player Triple Relics,Tyler Adams,RB Leipzig,False,False,True,Numbered to 75,Soccer
+DMMP-CEZ,Triple-Player Team Crest Relics,João Cancelo;Oleksandr Zinchenko;Ederson,Manchester City FC;Manchester City FC;Manchester City FC,False,False,True,,Soccer
+DMMP-DKG,Triple-Player Team Crest Relics,Joshua Kimmich;Alphonso Davies;Serge Gnabry,FC Bayern München;FC Bayern München;FC Bayern München,False,False,True,,Soccer
+DMMP-FMF,Triple-Player Team Crest Relics,Junior Firpo;Ansu Fati;Lionel Messi,FC Barcelona;FC Barcelona;FC Barcelona,False,False,True,,Soccer
+DMMP-GMA,Triple-Player Team Crest Relics,Edouard Mendy;Tino Anjorin;Billy Gilmour,Chelsea FC;Chelsea FC;Chelsea FC,False,False,True,,Soccer
+DMMP-TPD,Triple-Player Team Crest Relics,Sergiño Dest;Pedri;Francisco Trincão,FC Barcelona;FC Barcelona;FC Barcelona,False,False,True,,Soccer
+DMMP-TTG,Triple-Player Team Crest Relics,Ryan Gravenberch;Lassina Traoré;Kenneth Taylor,AFC Ajax;AFC Ajax;AFC Ajax,False,False,True,,Soccer

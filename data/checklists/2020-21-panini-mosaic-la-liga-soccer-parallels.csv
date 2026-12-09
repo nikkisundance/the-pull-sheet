@@ -1,0 +1,47 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Mosaic,,False,False
+Base,Mosaic Black,1,False,False
+Base,Mosaic Blue,99,False,False
+Base,Mosaic Choice Black Gold,8,False,False
+Base,Mosaic Choice Nebula,1,False,False
+Base,Mosaic Choice Peacock,,False,False
+Base,Mosaic Choice Red and Gold,88,False,False
+Base,Mosaic Choice Red and Green,,False,False
+Base,Mosaic Genesis,,False,False
+Base,Mosaic Gold,10,False,False
+Base,Mosaic Green,,False,False
+Base,Mosaic Orange Fluorescent,25,False,False
+Base,Mosaic Pink,25,False,False
+Base,Mosaic Purple,49,False,False
+Base,Mosaic Red,,False,False
+Base,Silver,,False,False
+Autographs,Black,1,True,False
+Autographs,Choice Black Gold,,True,False
+Autographs,Choice Fusion Red,,True,False
+Autographs,Gold,,True,False
+Autographs,Green,,True,False
+Autographs,Orange Fluorescent,,True,False
+Montage,Mosaic,,False,False
+Montage,Mosaic Black,1,False,False
+Montage,Mosaic Gold,10,False,False
+Montage,Mosaic Green,,False,False
+Montage,Mosaic Orange Fluorescent,25,False,False
+Montage,Mosaic White,25,False,False
+Pitch Masters,Mosaic,,False,False
+Pitch Masters,Mosaic Black,1,False,False
+Pitch Masters,Mosaic Gold,10,False,False
+Pitch Masters,Mosaic Green,,False,False
+Pitch Masters,Mosaic Orange Fluorescent,25,False,False
+Pitch Masters,Mosaic White,25,False,False
+Scripts,Black,1,True,False
+Scripts,Choice Black Gold,,True,False
+Scripts,Choice Fusion Red,,True,False
+Scripts,Gold,,True,False
+Scripts,Green,,True,False
+Scripts,Orange Fluorescent,,True,False
+Will to Win,Mosaic,,False,False
+Will to Win,Mosaic Black,1,False,False
+Will to Win,Mosaic Gold,10,False,False
+Will to Win,Mosaic Green,,False,False
+Will to Win,Mosaic Orange Fluorescent,25,False,False
+Will to Win,Mosaic White,25,False,False

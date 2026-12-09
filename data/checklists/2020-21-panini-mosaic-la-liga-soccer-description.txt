@@ -1,0 +1,36 @@
+2020-21 Panini Mosaic La Liga Soccer (release date: May 12, 2021) is the La Liga-licensed edition of
+Panini's Mosaic chromium brand. 7 subsets, 277 cards total: Base (100), Autographs (28), Montage
+(30), Pitch Masters (30), Scripts (29), Stained Glass (20), and Will to Win (40).
+
+DATA SOURCE: the official Panini/CardboardConnection checklist Excel spreadsheet (treated as
+authoritative per house convention), cross-checked against CardboardConnection's own written
+checklist page; every subset's card count and every enumerated card matched exactly between the
+two sources.
+
+CARD-NUMBER GAPS: Autographs skips card numbers 20 and 23 (28 cards numbered 1-19, 21-22, 24-30);
+Scripts skips card number 28 (29 cards numbered 1-27, 29-30). Both gaps are present identically in
+the official spreadsheet and in CardboardConnection's own enumerated checklist, so they're a
+genuine feature of the official numbering (e.g. a planned signer who never signed) rather than a
+data error, and the numbering is preserved as-is rather than renumbered to close the gaps.
+
+PARALLEL LADDERS: colors and print runs are taken directly from the spreadsheet's Seq. column.
+Base carries its full 15-color Mosaic rainbow (Blue #/99, Choice Red and Gold #/88, Purple #/49,
+Orange Fluorescent #/25, Pink #/25, Gold #/10, Choice Black Gold #/8, Black 1/1, Choice Nebula 1/1,
+plus six unnumbered colors) alongside a separate unnumbered Silver parallel. Montage, Pitch Masters,
+and Will to Win share one parallel ladder (Orange Fluorescent #/25, White #/25, Gold #/10, Black
+1/1, plus two unnumbered colors).
+
+"OR LESS" AMBIGUITY: Autographs and Scripts share one parallel ladder, but CardboardConnection's
+page states several of those parallels' print runs as a range rather than a fixed number - Gold
+"#/10 or #/5", Choice Black Gold "#/8 or less", Orange Fluorescent "#/5 or 1/1" - because the actual
+print run varies by how many copies of each specific player's autograph were produced. This matches
+what the spreadsheet itself shows (the Seq. column has multiple distinct values across each of
+those parallel sheets rather than one constant number), so those three parallels ship with a blank
+print_run here rather than an averaged or guessed figure; Black is uniformly 1/1 and Choice Fusion
+Red and Green are unnumbered, so those three ship with their real values.
+
+NAMING NOTE: the spreadsheet inconsistently prefixes two of the Scripts parallel sheet names with
+"Mosaic " (e.g. "Mosaic Green") while its other parallels (Black, Gold, Choice Fusion Red, Choice
+Black Gold) and the Autographs insert's identical color lineup omit it. Both colors are the same
+Mosaic-brand parallel treatment across both inserts, so the stray "Mosaic " prefix was dropped for
+consistency.
