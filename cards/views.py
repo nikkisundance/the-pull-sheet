@@ -82,15 +82,41 @@ CATEGORY_ORDER = ['Base', 'Inserts', 'Autographs']
 # (e.g. "Base Variation Autographs") still route to Autographs below.
 BASE_PREFIXES = ('Base', 'Rookie')
 
-# Panini Select brands split their base checklist into several "venue
-# level" tiers (an arena-seating metaphor) instead of one "Base" subset —
-# e.g. Terrace/Mezzanine/Field Level for soccer, Concourse/Premier
-# Level/Ringside for WWE. Matched by exact name, not prefix, since a name
-# like "Ringside" (WWE Select's base tier) must not also catch a real
-# insert/autograph subset that happens to share the word, such as
-# "Ringside Relics" or "Ringside Action Signatures".
+# Some brands split their base checklist into several named chapters
+# instead of one "Base" subset, rather than naming each piece with a
+# "Base"/"Rookie" prefix:
+#   - Panini Select's "venue level" tiers (an arena-seating metaphor) —
+#     Terrace/Mezzanine/Field Level (soccer), Concourse/Premier
+#     Level/Ringside (WWE).
+#   - Topps Bowman Chrome Sapphire's "Chrome NFL Base"/"Chrome Rookie Base"
+#     (the word "Base" is a suffix here, not a prefix BASE_PREFIXES would
+#     catch).
+#   - Topps Chrome Formula 1's theme chapters (F1 Drivers, F1 Cars, Grand
+#     Prix Winners, ...), which chain into one continuously-numbered base
+#     checklist across every year of the product.
+#   - Topps Decades WWE's era/theme chapters (In Your House, Pioneers, ...),
+#     same continuously-numbered pattern.
+# Matched by exact name, not prefix, since a name like "Ringside" (WWE
+# Select's base tier) must not also catch a real insert/autograph subset
+# that happens to share the word, such as "Ringside Relics" or "Ringside
+# Action Signatures". Verified against every existing set before adding —
+# none of these names are reused elsewhere for an unrelated subset.
 BASE_TIER_NAMES = {
+    # Panini Select
     'Concourse', 'Mezzanine', 'Field Level', 'Terrace', 'Premier Level', 'Ringside',
+    # Topps Bowman Chrome Sapphire Football
+    'Chrome NFL Base', 'Chrome Rookie Base',
+    # Topps Chrome Formula 1 (all years)
+    'F1 Drivers', 'F2 Drivers', 'F3 Drivers', 'F1 Academy Drivers', 'F1 Cars',
+    'Grand Prix Winners', 'Grand Prix Driver of the Day', 'F1 Award Winners',
+    'F1 Legends', 'F1 Duo', 'F1 Team Logo', 'F1 Team Principals', 'F1 Freshest',
+    'F2 Cars', 'F3 Cars', 'Sprint Winners', 'Pole Position', 'F1 Racers',
+    'F2 Racers Future Stars', 'F1 Crew', 'F1 Freshest True Rookies',
+    # Topps Decades WWE 90's Edition
+    'Enter the Warzone', 'In Your House', 'Pioneers', 'Mercurial Talents',
+    'The Competition', 'Undisputed Champions', 'Greatest Gimmicks',
+    'Moments in History', 'Superstars', 'Tag Team Dual', 'Champion v Champion',
+    'Triple Threat', 'Stables', 'Behind The Curtain',
 }
 
 
