@@ -1,0 +1,228 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Charlie Daniels,AFC Bournemouth,False,False,False,,Soccer
+2,Base,Steve Cook,AFC Bournemouth,False,False,False,,Soccer
+3,Base,Harry Arter,AFC Bournemouth,False,False,False,,Soccer
+4,Base,Ryan Fraser,AFC Bournemouth,False,False,False,,Soccer
+5,Base,Junior Stanislas,AFC Bournemouth,False,False,False,,Soccer
+6,Base,Petr Cech,Arsenal,False,False,False,,Soccer
+7,Base,Nacho Monreal,Arsenal,False,False,False,,Soccer
+8,Base,Sead Kolasinac,Arsenal,False,False,False,,Soccer
+9,Base,Granit Xhaka,Arsenal,False,False,False,,Soccer
+10,Base,Aaron Ramsey,Arsenal,False,False,False,,Soccer
+11,Base,Bruno,Brighton & Hove Albion,False,False,False,,Soccer
+12,Base,Lewis Dunk,Brighton & Hove Albion,False,False,False,,Soccer
+13,Base,Shane Duffy,Brighton & Hove Albion,False,False,False,,Soccer
+14,Base,Solly March,Brighton & Hove Albion,False,False,False,,Soccer
+15,Base,Tomer Hemed,Brighton & Hove Albion,False,False,False,,Soccer
+16,Base,Tom Heaton,Burnley,False,False,False,,Soccer
+17,Base,Ben Mee,Burnley,False,False,False,,Soccer
+18,Base,Jeff Hendrick,Burnley,False,False,False,,Soccer
+19,Base,Jack Cork,Burnley,False,False,False,,Soccer
+20,Base,Sam Vokes,Burnley,False,False,False,,Soccer
+21,Base,Cesar Azpilicueta,Chelsea,False,False,False,,Soccer
+22,Base,Marcos Alonso,Chelsea,False,False,False,,Soccer
+23,Base,Cesc Fabregas,Chelsea,False,False,False,,Soccer
+24,Base,N'Golo Kante,Chelsea,False,False,False,,Soccer
+25,Base,Pedro,Chelsea,False,False,False,,Soccer
+26,Base,Scott Dann,Crystal Palace,False,False,False,,Soccer
+27,Base,Joel Ward,Crystal Palace,False,False,False,,Soccer
+28,Base,James Tomkins,Crystal Palace,False,False,False,,Soccer
+29,Base,Luka Milivojevic,Crystal Palace,False,False,False,,Soccer
+30,Base,Andros Townsend,Crystal Palace,False,False,False,,Soccer
+31,Base,Jordan Pickford,Everton,False,False,False,,Soccer
+32,Base,Leighton Baines,Everton,False,False,False,,Soccer
+33,Base,Idrissa Gueye,Everton,False,False,False,,Soccer
+34,Base,Tom Davies,Everton,False,False,False,,Soccer
+35,Base,Dominic Calvert-Lewin,Everton,False,False,False,,Soccer
+36,Base,Jonas Lossl,Huddersfield Town,False,False,False,,Soccer
+37,Base,Christopher Schindler,Huddersfield Town,False,False,False,,Soccer
+38,Base,Tom Ince,Huddersfield Town,False,False,False,,Soccer
+39,Base,Rajiv van La Parra,Huddersfield Town,False,False,False,,Soccer
+40,Base,Elias Kachunga,Huddersfield Town,False,False,False,,Soccer
+41,Base,Wes Morgan,Leicester City,False,False,False,,Soccer
+42,Base,Wilfred Ndidi,Leicester City,False,False,False,,Soccer
+43,Base,Marc Albrighton,Leicester City,False,False,False,,Soccer
+44,Base,Kelechi Iheanacho,Leicester City,False,False,False,,Soccer
+45,Base,Shinji Okazaki,Leicester City,False,False,False,,Soccer
+46,Base,Simon Mignolet,Liverpool FC,False,False,False,,Soccer
+47,Base,Joel Matip,Liverpool FC,False,False,False,,Soccer
+48,Base,Alex Oxlade-Chamberlain,Liverpool FC,False,False,False,,Soccer
+49,Base,Emre Can,Liverpool FC,False,False,False,,Soccer
+50,Base,Jordan Henderson,Liverpool FC,False,False,False,,Soccer
+51,Base,Nicolas Otamendi,Manchester City,False,False,False,,Soccer
+52,Base,Kyle Walker,Manchester City,False,False,False,,Soccer
+53,Base,Leroy Sane,Manchester City,False,False,False,,Soccer
+54,Base,Raheem Sterling,Manchester City,False,False,False,,Soccer
+55,Base,David Silva,Manchester City,False,False,False,,Soccer
+56,Base,Phil Jones,Manchester United,False,False,False,,Soccer
+57,Base,Antonio Valencia,Manchester United,False,False,False,,Soccer
+58,Base,Nemanja Matic,Manchester United,False,False,False,,Soccer
+59,Base,Anthony Martial,Manchester United,False,False,False,,Soccer
+60,Base,Marcus Rashford,Manchester United,False,False,False,,Soccer
+61,Base,Rob Elliot,Newcastle United,False,False,False,,Soccer
+62,Base,Ciaran Clark,Newcastle United,False,False,False,,Soccer
+63,Base,Jamaal Lascelles,Newcastle United,False,False,False,,Soccer
+64,Base,Jonjo Shelvey,Newcastle United,False,False,False,,Soccer
+65,Base,Ayoze Perez,Newcastle United,False,False,False,,Soccer
+66,Base,Fraser Forster,Southampton,False,False,False,,Soccer
+67,Base,Ryan Bertrand,Southampton,False,False,False,,Soccer
+68,Base,Nathan Redmond,Southampton,False,False,False,,Soccer
+69,Base,Oriol Romeu,Southampton,False,False,False,,Soccer
+70,Base,Manolo Gabbiadini,Southampton,False,False,False,,Soccer
+71,Base,Jack Butland,Stoke City,False,False,False,,Soccer
+72,Base,Kurt Zouma,Stoke City,False,False,False,,Soccer
+73,Base,Geoff Cameron,Stoke City,False,False,False,,Soccer
+74,Base,Darren Fletcher,Stoke City,False,False,False,,Soccer
+75,Base,Peter Crouch,Stoke City,False,False,False,,Soccer
+76,Base,Alfie Mawson,Swansea City,False,False,False,,Soccer
+77,Base,Kyle Naughton,Swansea City,False,False,False,,Soccer
+78,Base,Leroy Fer,Swansea City,False,False,False,,Soccer
+79,Base,Tom Carroll,Swansea City,False,False,False,,Soccer
+80,Base,Jordan Ayew,Swansea City,False,False,False,,Soccer
+81,Base,Toby Alderweireld,Tottenham Hotspur,False,False,False,,Soccer
+82,Base,Jan Vertonghen,Tottenham Hotspur,False,False,False,,Soccer
+83,Base,Eric Dier,Tottenham Hotspur,False,False,False,,Soccer
+84,Base,Dele Alli,Tottenham Hotspur,False,False,False,,Soccer
+85,Base,Heung-Min Son,Tottenham Hotspur,False,False,False,,Soccer
+86,Base,Heurelho Gomes,Watford,False,False,False,,Soccer
+87,Base,Kiko Femenia,Watford,False,False,False,,Soccer
+88,Base,Tom Cleverley,Watford,False,False,False,,Soccer
+89,Base,Andre Gray,Watford,False,False,False,,Soccer
+90,Base,Troy Deeney,Watford,False,False,False,,Soccer
+91,Base,Ben Foster,West Bromwich Albion,False,False,False,,Soccer
+92,Base,Craig Dawson,West Bromwich Albion,False,False,False,,Soccer
+93,Base,Jake Livermore,West Bromwich Albion,False,False,False,,Soccer
+94,Base,Gareth Barry,West Bromwich Albion,False,False,False,,Soccer
+95,Base,Jay Rodriguez,West Bromwich Albion,False,False,False,,Soccer
+96,Base,Aaron Cresswell,West Ham United,False,False,False,,Soccer
+97,Base,Jose Fonte,West Ham United,False,False,False,,Soccer
+98,Base,Mark Noble,West Ham United,False,False,False,,Soccer
+99,Base,Michail Antonio,West Ham United,False,False,False,,Soccer
+100,Base,Andy Carroll,West Ham United,False,False,False,,Soccer
+101,Global Star,Asmir Begovic,AFC Bournemouth,False,False,False,,Soccer
+102,Global Star,Joshua King,AFC Bournemouth,False,False,False,,Soccer
+103,Global Star,Hector Bellerin,Arsenal,False,False,False,,Soccer
+104,Global Star,Mesut Ozil,Arsenal,False,False,False,,Soccer
+105,Global Star,Anthony Knockaert,Brighton & Hove Albion,False,False,False,,Soccer
+106,Global Star,Davy Propper,Brighton & Hove Albion,False,False,False,,Soccer
+107,Global Star,Steven Defour,Burnley,False,False,False,,Soccer
+108,Global Star,Chris Wood,Burnley,False,False,False,,Soccer
+109,Global Star,Thibaut Courtois,Chelsea,False,False,False,,Soccer
+110,Global Star,David Luiz,Chelsea,False,False,False,,Soccer
+111,Global Star,Yohan Cabaye,Crystal Palace,False,False,False,,Soccer
+112,Global Star,Christian Benteke,Crystal Palace,False,False,False,,Soccer
+113,Global Star,Morgan Schneiderlin,Everton,False,False,False,,Soccer
+114,Global Star,Gylfi Sigurdsson,Everton,False,False,False,,Soccer
+115,Global Star,Chris Lowe,Huddersfield Town,False,False,False,,Soccer
+116,Global Star,Laurent Depoitre,Huddersfield Town,False,False,False,,Soccer
+117,Global Star,Kasper Schmeichel,Leicester City,False,False,False,,Soccer
+118,Global Star,Riyad Mahrez,Leicester City,False,False,False,,Soccer
+119,Global Star,Sadio Mane,Liverpool FC,False,False,False,,Soccer
+120,Global Star,Roberto Firmino,Liverpool FC,False,False,False,,Soccer
+121,Global Star,Kevin De Bruyne,Manchester City,False,False,False,,Soccer
+122,Global Star,Gabriel Jesus,Manchester City,False,False,False,,Soccer
+123,Global Star,David de Gea,Manchester United,False,False,False,,Soccer
+124,Global Star,Paul Pogba,Manchester United,False,False,False,,Soccer
+125,Global Star,DeAndre Yedlin,Newcastle United,False,False,False,,Soccer
+126,Global Star,Christian Atsu,Newcastle United,False,False,False,,Soccer
+127,Global Star,Cedric,Southampton,False,False,False,,Soccer
+128,Global Star,Dusan Tadic,Southampton,False,False,False,,Soccer
+129,Global Star,Jese,Stoke City,False,False,False,,Soccer
+130,Global Star,Eric Maxim Choupo-Moting,Stoke City,False,False,False,,Soccer
+131,Global Star,Lukasz Fabianski,Swansea City,False,False,False,,Soccer
+132,Global Star,Wilfried Bony,Swansea City,False,False,False,,Soccer
+133,Global Star,Hugo Lloris,Tottenham Hotspur,False,False,False,,Soccer
+134,Global Star,Christian Eriksen,Tottenham Hotspur,False,False,False,,Soccer
+135,Global Star,Daryl Janmaat,Watford,False,False,False,,Soccer
+136,Global Star,Abdoulaye Doucoure,Watford,False,False,False,,Soccer
+137,Global Star,Ahmed Hegazi,West Bromwich Albion,False,False,False,,Soccer
+138,Global Star,Salomon Rondon,West Bromwich Albion,False,False,False,,Soccer
+139,Global Star,Pablo Zabaleta,West Ham United,False,False,False,,Soccer
+140,Global Star,Marko Arnautovic,West Ham United,False,False,False,,Soccer
+141,New Signing,Nathan Ake,AFC Bournemouth,False,False,False,,Soccer
+142,New Signing,Alexandre Lacazette,Arsenal,False,False,False,,Soccer
+143,New Signing,Jose Izquierdo,Brighton & Hove Albion,False,False,False,,Soccer
+144,New Signing,Jon Walters,Burnley,False,False,False,,Soccer
+145,New Signing,Alvaro Morata,Chelsea,False,False,False,,Soccer
+146,New Signing,Mamadou Sakho,Crystal Palace,False,False,False,,Soccer
+147,New Signing,Michael Keane,Everton,False,False,False,,Soccer
+148,New Signing,Steve Mounie,Huddersfield Town,False,False,False,,Soccer
+149,New Signing,Harry Maguire,Leicester City,False,False,False,,Soccer
+150,New Signing,Mohamed Salah,Liverpool FC,False,False,False,,Soccer
+151,New Signing,Bernardo Silva,Manchester City,False,False,False,,Soccer
+152,New Signing,Romelu Lukaku,Manchester United,False,False,False,,Soccer
+153,New Signing,Mikel Merino,Newcastle United,False,False,False,,Soccer
+154,New Signing,Wesley Hoedt,Southampton,False,False,False,,Soccer
+155,New Signing,Kevin Wimmer,Stoke City,False,False,False,,Soccer
+156,New Signing,Sam Clucas,Swansea City,False,False,False,,Soccer
+157,New Signing,Serge Aurier,Tottenham Hotspur,False,False,False,,Soccer
+158,New Signing,Nathaniel Chalobah,Watford,False,False,False,,Soccer
+159,New Signing,Kieran Gibbs,West Bromwich Albion,False,False,False,,Soccer
+160,New Signing,Joe Hart,West Ham United,False,False,False,,Soccer
+161,Icon,Jermain Defoe,AFC Bournemouth,False,False,False,,Soccer
+162,Icon,Laurent Koscielny,Arsenal,False,False,False,,Soccer
+163,Icon,Pascal Gross,Brighton & Hove Albion,False,False,False,,Soccer
+164,Icon,Robbie Brady,Burnley,False,False,False,,Soccer
+165,Icon,Eden Hazard,Chelsea,False,False,False,,Soccer
+166,Icon,Wilfried Zaha,Crystal Palace,False,False,False,,Soccer
+167,Icon,Wayne Rooney,Everton,False,False,False,,Soccer
+168,Icon,Aaron Mooy,Huddersfield Town,False,False,False,,Soccer
+169,Icon,Jamie Vardy,Leicester City,False,False,False,,Soccer
+170,Icon,Virgil van Dijk,Liverpool FC,False,False,False,,Soccer
+171,Icon,Sergio Aguero,Manchester City,False,False,False,,Soccer
+172,Icon,Zlatan Ibrahimovic,Manchester United,False,False,False,,Soccer
+173,Icon,Matt Ritchie,Newcastle United,False,False,False,,Soccer
+174,Icon,Mario Lemina,Southampton,False,False,False,,Soccer
+175,Icon,Xherdan Shaqiri,Stoke City,False,False,False,,Soccer
+176,Icon,Tammy Abraham,Swansea City,False,False,False,,Soccer
+177,Icon,Harry Kane,Tottenham Hotspur,False,False,False,,Soccer
+178,Icon,Richarlison,Watford,False,False,False,,Soccer
+179,Icon,Matt Phillips,West Bromwich Albion,False,False,False,,Soccer
+180,Icon,Javier Hernandez,West Ham United,False,False,False,,Soccer
+1,Autographs,Aaron Lennon,Burnley,False,True,False,,Soccer
+2,Autographs,Aaron Ramsey,Arsenal,False,True,False,,Soccer
+3,Autographs,Alvaro Morata,Chelsea,False,True,False,,Soccer
+4,Autographs,Ashley Barnes,Burnley,False,True,False,,Soccer
+5,Autographs,Ben Chilwell,Leicester City,False,True,False,,Soccer
+6,Autographs,Cesar Azpilicueta,Chelsea,False,True,False,,Soccer
+7,Autographs,Christian Atsu,Newcastle United,False,True,False,,Soccer
+8,Autographs,Eric Cantona,Manchester United,False,True,False,,Soccer
+9,Autographs,Eric Dier,Tottenham Hotspur,False,True,False,,Soccer
+10,Autographs,Grzegorz Krychowiak,West Bromwich Albion,False,True,False,,Soccer
+11,Autographs,Gylfi Sigurdsson,Everton,False,True,False,,Soccer
+12,Autographs,Jack Butland,Stoke City,False,True,False,,Soccer
+13,Autographs,Jan Vertonghen,Tottenham Hotspur,False,True,False,,Soccer
+14,Autographs,John Stones,Manchester City,False,True,False,,Soccer
+15,Autographs,Jordan Ayew,Swansea City,False,True,False,,Soccer
+16,Autographs,Juan Mata,Manchester United,False,True,False,,Soccer
+17,Autographs,Kyle Naughton,Swansea City,False,True,False,,Soccer
+18,Autographs,Leighton Baines,Everton,False,True,False,,Soccer
+19,Autographs,Lewis Cook,AFC Bournemouth,False,True,False,,Soccer
+20,Autographs,Matt Philips,West Bromwich Albion,False,True,False,,Soccer
+21,Autographs,Michail Antonio,West Ham United,False,True,False,,Soccer
+22,Autographs,Mohamed Elneny,Arsenal,False,True,False,,Soccer
+23,Autographs,Olivier Giroud,Chelsea,False,True,False,,Soccer
+24,Autographs,Riyad Mahrez,Leicester City,False,True,False,,Soccer
+25,Autographs,Tomer Hemed,Brighton & Hove Albion,False,True,False,,Soccer
+1,Shirt Relics,Aaron Ramsey,Arsenal,False,False,True,,Soccer
+2,Shirt Relics,Adam Federici,AFC Bournemouth,False,False,True,,Soccer
+3,Shirt Relics,Ben Woodburn,Liverpool FC,False,False,True,,Soccer
+4,Shirt Relics,Brad Smith,AFC Bournemouth,False,False,True,,Soccer
+5,Shirt Relics,César Azpilicueta,Chelsea,False,False,True,,Soccer
+6,Shirt Relics,Christian Atsu,Newcastle United,False,False,True,,Soccer
+7,Shirt Relics,Eden Hazard,Chelsea,False,False,True,,Soccer
+8,Shirt Relics,Gary Cahill,Chelsea,False,False,True,,Soccer
+9,Shirt Relics,Grzegorz Krychowiak,West Bromwich Albion,False,False,True,,Soccer
+10,Shirt Relics,Gylfi Sigurdsson,Everton,False,False,True,,Soccer
+11,Shirt Relics,Harry Kane,Tottenham Hotspur,False,False,True,,Soccer
+12,Shirt Relics,Joe Hart,West Ham United,False,False,True,,Soccer
+13,Shirt Relics,John Stones,Manchester City,False,False,True,,Soccer
+14,Shirt Relics,Juan Mata,Manchester United,False,False,True,,Soccer
+15,Shirt Relics,Kevin De Bruyne,Manchester City,False,False,True,,Soccer
+16,Shirt Relics,Lewis Cook,AFC Bournemouth,False,False,True,,Soccer
+17,Shirt Relics,Luke Shaw,Manchester United,False,False,True,,Soccer
+18,Shirt Relics,Maya Yoshida,Southampton,False,False,True,,Soccer
+19,Shirt Relics,Michail Antonio,West Ham United,False,False,True,,Soccer
+20,Shirt Relics,Mohammed Elneny,Arsenal,False,False,True,,Soccer
+21,Shirt Relics,N'Golo Kanté,Chelsea,False,False,True,,Soccer
+22,Shirt Relics,Olivier Giroud,Arsenal,False,False,True,,Soccer

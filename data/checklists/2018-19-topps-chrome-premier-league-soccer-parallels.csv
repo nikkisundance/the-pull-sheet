@@ -1,0 +1,35 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Refractor,,False,False
+Base,Purple,250,False,False
+Base,Blue,150,False,False
+Base,Green,99,False,False
+Base,Blue Wave,75,False,False
+Base,Gold,50,False,False
+Base,Orange,25,False,False
+Base,Red,10,False,False
+Base,Red Wave,10,False,False
+Base,SuperFractor,1,False,False
+Base Image Variations,SuperFractor,1,False,False
+Base Chrome Autographs,Blue,150,True,False
+Base Chrome Autographs,Green,99,True,False
+Base Chrome Autographs,Blue Wave,75,True,False
+Base Chrome Autographs,Gold,50,True,False
+Base Chrome Autographs,Orange,25,True,False
+Base Chrome Autographs,Red,10,True,False
+Base Chrome Autographs,Red Wave,10,True,False
+Base Chrome Autographs,SuperFractor,1,True,False
+New Signings Autographs,SuperFractor,1,True,False
+Premier League Debuts Autographs,SuperFractor,1,True,False
+Superstar Sensations Autographs,SuperFractor,1,True,False
+New Signings,Gold,50,False,False
+New Signings,Orange,25,False,False
+New Signings,Red,10,False,False
+New Signings,SuperFractor,1,False,False
+Premier League Debuts,Gold,50,False,False
+Premier League Debuts,Orange,25,False,False
+Premier League Debuts,Red,10,False,False
+Premier League Debuts,SuperFractor,1,False,False
+Superstar Sensations,Gold,50,False,False
+Superstar Sensations,Orange,25,False,False
+Superstar Sensations,Red,10,False,False
+Superstar Sensations,SuperFractor,1,False,False

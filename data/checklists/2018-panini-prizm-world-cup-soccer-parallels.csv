@@ -1,0 +1,73 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Cyrillic Text,,False,False
+Base,Silver,,False,False
+Base,Hyper,,False,False
+Base,Lazer,,False,False
+Base,Mojo,,False,False
+Base,Red Mosaic,,False,False
+Base,Black/Gold Wave,,False,False
+Base,Green/Orange Wave,,False,False
+Base,Red/Blue Wave,,False,False
+Base,Blue,199,False,False
+Base,Red,149,False,False
+Base,Light Blue Lazer,125,False,False
+Base,Purple,99,False,False
+Base,Orange,65,False,False
+Base,Pink Lazer,40,False,False
+Base,Green Crystals,25,False,False
+Base,Camo,20,False,False
+Base,Gold Lazer,15,False,False
+Base,Gold,10,False,False
+Base,Pink,8,False,False
+Base,Gold Power,5,False,False
+Base,Blue Shimmer,5,False,False
+Base,Black,1,False,False
+Signatures,Prizms,25,True,False
+Signatures,Gold,10,True,False
+Signatures,Black,1,True,False
+Road to Russia Signatures,Prizms,25,True,False
+Road to Russia Signatures,Gold,10,True,False
+Road to Russia Signatures,Black,1,True,False
+Road to the World Cup Autographs,Base,99,True,False
+Signature Moments,Prizms,25,True,False
+Signature Moments,Gold,10,True,False
+Signature Moments,Black,1,True,False
+Dual Signatures,Gold,10,True,False
+Dual Signatures,Black,1,True,False
+Dual Signatures Prizms,Gold,10,True,False
+Dual Signatures Prizms,Black,1,True,False
+Trio Signatures,Base,30,True,False
+Trio Signatures,Prizms,20,True,False
+Trio Signatures,Gold,10,True,False
+Trio Signatures,Black,1,True,False
+Quad Signatures,Base,25,True,False
+Quad Signatures,Prizms,15,True,False
+Quad Signatures,Gold,10,True,False
+Quad Signatures,Black,1,True,False
+Connections,Silver,,False,False
+Connections,Gold,10,False,False
+Connections,Black,1,False,False
+Fundamentals,Silver,,False,False
+Fundamentals,Gold,10,False,False
+Fundamentals,Black,1,False,False
+New Era,Silver,,False,False
+New Era,Gold,10,False,False
+New Era,Black,1,False,False
+Scorers Club,Silver,,False,False
+Scorers Club,Gold,10,False,False
+Scorers Club,Black,1,False,False
+Group Stage,Mojo,25,False,False
+Group Stage,Gold Power,5,False,False
+Group Stage,Scope,1,False,False
+Host City,Mojo,25,False,False
+Host City,Gold Power,5,False,False
+Host City,Scope,1,False,False
+National Landmarks,Mojo,25,False,False
+National Landmarks,Gold Power,5,False,False
+National Landmarks,Scope,1,False,False
+World Cup Champions,Mojo,25,False,False
+World Cup Champions,Gold Power,5,False,False
+World Cup Champions,Scope,1,False,False
+Zabivaka Mascot,Mojo,25,False,False
+Zabivaka Mascot,Gold Power,5,False,False
+Zabivaka Mascot,Scope,1,False,False

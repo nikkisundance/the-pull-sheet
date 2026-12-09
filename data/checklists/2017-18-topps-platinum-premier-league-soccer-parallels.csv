@@ -1,0 +1,16 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Green,100,False,False
+Base,Purple,50,False,False
+Base,Orange,25,False,False
+Base,Red,10,False,False
+Base,Holo Foil,1,False,False
+Global Star,Purple,50,False,False
+Global Star,FoilFractor,1,False,False
+New Signing,Purple,50,False,False
+New Signing,FoilFractor,1,False,False
+Icon,Purple,50,False,False
+Icon,FoilFractor,1,False,False
+Autographs,Green,100,True,False
+Autographs,Orange,25,True,False
+Autographs,Red,10,True,False
+Autographs,FoilFractor,1,True,False
