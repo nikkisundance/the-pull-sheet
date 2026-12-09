@@ -1,0 +1,33 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Refractor,,False,False
+Base,Purple,250,False,False
+Base,Blue,150,False,False
+Base,Green,99,False,False
+Base,Gold,50,False,False
+Base,Orange,25,False,False
+Base,Red,5,False,False
+Base,SuperFractor,1,False,False
+Extended Base Set,Gold,50,False,False
+Extended Base Set,Red,5,False,False
+Extended Base Set,SuperFractor,1,False,False
+Finest Autographs,Blue,150,True,False
+Finest Autographs,Green,99,True,False
+Finest Autographs,Green Wave,99,True,False
+Finest Autographs,Gold,50,True,False
+Finest Autographs,Orange,25,True,False
+Finest Autographs,Orange Wave,25,True,False
+Finest Autographs,Red,5,True,False
+Finest Autographs,Red Wave,5,True,False
+Finest Autographs,SuperFractor,1,True,False
+Extended Base Autographs,SuperFractor,1,True,False
+Finest Careers Die-Cut,Gold,50,True,False
+Finest Careers Die-Cut,Red,5,True,False
+Finest Careers Die-Cut,SuperFractor,1,True,False
+Finest Cornerstones Autographs,SuperFractor,1,True,False
+Standout Strikers Autographs,SuperFractor,1,True,False
+Finest Cornerstones,Gold,50,False,False
+Finest Cornerstones,Red,5,False,False
+Finest Cornerstones,SuperFractor,1,False,False
+Standout Strikers,Gold,50,False,False
+Standout Strikers,Red,5,False,False
+Standout Strikers,SuperFractor,1,False,False

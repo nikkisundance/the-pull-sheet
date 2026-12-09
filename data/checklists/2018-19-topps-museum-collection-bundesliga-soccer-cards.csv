@@ -1,0 +1,266 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Christian Pulisic,Borussia Dortmund,False,False,False,,Soccer
+2,Base,Ihlas Bebou,Hannover 96,False,False,False,,Soccer
+3,Base,Julian Brandt,Bayer 04 Leverkusen,False,False,False,,Soccer
+4,Base,Michael Gregoritsch,FC Augsburg,False,False,False,,Soccer
+5,Base,Kevin Volland,Bayer 04 Leverkusen,False,False,False,,Soccer
+6,Base,Janik Haberer,SC Freiburg,False,False,False,,Soccer
+7,Base,Matthias Ginter,Borussia Mönchengladbach,False,False,False,,Soccer
+8,Base,Andrej Kramarić,TSG 1899 Hoffenheim,False,False,False,,Soccer
+9,Base,Iver Fossum,Hannover 96,False,False,False,,Soccer
+10,Base,Dominique Heintz,SC Freiburg,False,False,False,,Soccer
+11,Base,Alfredo Morales,Fortuna Düsseldorf,False,False,False,,Soccer
+12,Base,Moussa Niakhaté,1. FSV Mainz 05,False,False,False,,Soccer
+13,Base,Jean-Philippe Mateta,1. FSV Mainz 05,False,False,False,,Soccer
+14,Base,Weston McKennie,FC Schalke 04,False,False,False,,Soccer
+15,Base,Davie Selke,Hertha BSC,False,False,False,,Soccer
+16,Base,Waldemar Anton,Hannover 96,False,False,False,,Soccer
+17,Base,James Rodríguez,FC Bayern München,False,False,False,,Soccer
+18,Base,Luca Waldschmidt,SC Freiburg,False,False,False,,Soccer
+19,Base,Pavel Kadeřábek,TSG 1899 Hoffenheim,False,False,False,,Soccer
+20,Base,Alexander Schwolow,SC Freiburg,False,False,False,,Soccer
+21,Base,Thorgan Hazard,Borussia Mönchengladbach,False,False,False,,Soccer
+22,Base,Salif Sané,FC Schalke 04,False,False,False,,Soccer
+23,Base,Ante Rebić,Eintracht Frankfurt,False,False,False,,Soccer
+24,Base,Kai Havertz,Bayer 04 Leverkusen,False,False,False,,Soccer
+25,Base,Bobby Wood,Hannover 96,False,False,False,,Soccer
+26,Base,Timothy Chandler,Eintracht Frankfurt,False,False,False,,Soccer
+27,Base,Davy Klaassen,SV Werder Bremen,False,False,False,,Soccer
+28,Base,Julian Weigl,Borussia Dortmund,False,False,False,,Soccer
+29,Base,Emil Forsberg,RB Leipzig,False,False,False,,Soccer
+30,Base,Oliver Baumann,TSG 1899 Hoffenheim,False,False,False,,Soccer
+31,Base,Niclas Füllkrug,Hannover 96,False,False,False,,Soccer
+32,Base,Ralf Fährmann,FC Schalke 04,False,False,False,,Soccer
+33,Base,Mark Uth,FC Schalke 04,False,False,False,,Soccer
+34,Base,Yunus Malli,VfL Wolfsburg,False,False,False,,Soccer
+35,Base,Benito Raman,Fortuna Düsseldorf,False,False,False,,Soccer
+36,Base,Ja-Cheol Koo,FC Augsburg,False,False,False,,Soccer
+37,Base,Jean-Kévin Augustin,RB Leipzig,False,False,False,,Soccer
+38,Base,Timo Baumgartl,VfB Stuttgart,False,False,False,,Soccer
+39,Base,Koen Casteels,VfL Wolfsburg,False,False,False,,Soccer
+40,Base,Salomon Kalou,Hertha BSC,False,False,False,,Soccer
+41,Base,Ron-Robert Zieler,VfB Stuttgart,False,False,False,,Soccer
+42,Base,Milos Veljkovic,SV Werder Bremen,False,False,False,,Soccer
+43,Base,Sébastien Haller,Eintracht Frankfurt,False,False,False,,Soccer
+44,Base,Yuya Kubo,1. FC Nürnberg,False,False,False,,Soccer
+45,Base,Kevin Vogt,TSG 1899 Hoffenheim,False,False,False,,Soccer
+46,Base,Mario Götze,Borussia Dortmund,False,False,False,,Soccer
+47,Base,Jonathan Tah,Bayer 04 Leverkusen,False,False,False,,Soccer
+48,Base,Vedad Ibišević,Hertha BSC,False,False,False,,Soccer
+49,Base,Philipp Max,FC Augsburg,False,False,False,,Soccer
+50,Base,Marco Reus,Borussia Dortmund,False,False,False,,Soccer
+51,Base,Levin Öztunali,1. FSV Mainz 05,False,False,False,,Soccer
+52,Base,Joshua Kimmich,FC Bayern München,False,False,False,,Soccer
+53,Base,Makoto Hasebe,Eintracht Frankfurt,False,False,False,,Soccer
+54,Base,Péter Gulácsi,RB Leipzig,False,False,False,,Soccer
+55,Base,John Brooks,VfL Wolfsburg,False,False,False,,Soccer
+56,Base,Kevin Trapp,Eintracht Frankfurt,False,False,False,,Soccer
+57,Base,Enrico Valentini,1. FC Nürnberg,False,False,False,,Soccer
+58,Base,Thomas Müller,FC Bayern München,False,False,False,,Soccer
+59,Base,Alassane Plea,Borussia Mönchengladbach,False,False,False,,Soccer
+60,Base,Maximilian Arnold,VfL Wolfsburg,False,False,False,,Soccer
+61,Base,Takashi Usami,Fortuna Düsseldorf,False,False,False,,Soccer
+62,Base,Rouwen Hennings,Fortuna Düsseldorf,False,False,False,,Soccer
+63,Base,Max Kruse,SV Werder Bremen,False,False,False,,Soccer
+64,Base,Kaan Ayhan,Fortuna Düsseldorf,False,False,False,,Soccer
+65,Base,Eduard Löwen,1. FC Nürnberg,False,False,False,,Soccer
+66,Base,Mario Gómez,VfB Stuttgart,False,False,False,,Soccer
+67,Base,Timo Werner,RB Leipzig,False,False,False,,Soccer
+68,Base,Guido Burgstaller,FC Schalke 04,False,False,False,,Soccer
+69,Base,Roman Bürki,Borussia Dortmund,False,False,False,,Soccer
+70,Base,Daniel Baier,FC Augsburg,False,False,False,,Soccer
+71,Base,Florian Müller,1. FSV Mainz 05,False,False,False,,Soccer
+72,Base,Jiří Pavlenka,SV Werder Bremen,False,False,False,,Soccer
+73,Base,Jean-Philippe Gbamin,1. FSV Mainz 05,False,False,False,,Soccer
+74,Base,Alfred Finnbogason,FC Augsburg,False,False,False,,Soccer
+75,Base,Nadiem Amiri,TSG 1899 Hoffenheim,False,False,False,,Soccer
+76,Base,Leon Bailey,Bayer 04 Leverkusen,False,False,False,,Soccer
+77,Base,Hanno Behrens,1. FC Nürnberg,False,False,False,,Soccer
+78,Base,Yann Sommer,Borussia Mönchengladbach,False,False,False,,Soccer
+79,Base,Valentino Lazaro,Hertha BSC,False,False,False,,Soccer
+80,Base,Dayot Upamecano,RB Leipzig,False,False,False,,Soccer
+81,Base,Benjamin Pavard,VfB Stuttgart,False,False,False,,Soccer
+82,Base,Rune Almenning Jarstein,Hertha BSC,False,False,False,,Soccer
+83,Base,Maximilian Eggestein,SV Werder Bremen,False,False,False,,Soccer
+84,Base,Nils Petersen,SC Freiburg,False,False,False,,Soccer
+85,Base,Lars Stindl,Borussia Mönchengladbach,False,False,False,,Soccer
+86,Base,Ignacio Camacho,VfL Wolfsburg,False,False,False,,Soccer
+87,Base,Manuel Neuer,FC Bayern München,False,False,False,,Soccer
+88,Base,Mikael Ishak,1. FC Nürnberg,False,False,False,,Soccer
+89,Base,Santiago Ascacibar,VfB Stuttgart,False,False,False,,Soccer
+90,Base,Robert Lewandowski,FC Bayern München,False,False,False,,Soccer
+AA-AM,Archival Autographs,Alfredo Morales,Fortuna Düsseldorf,False,True,False,,Soccer
+AA-BP,Archival Autographs,Benjamin Pavard,VfB Stuttgart,False,True,False,,Soccer
+AA-BW,Archival Autographs,Bobby Wood,Hannover 96,False,True,False,,Soccer
+AA-DH,Archival Autographs,Dominique Heintz,SC Freiburg,False,True,False,,Soccer
+AA-HB,Archival Autographs,Hanno Behrens,1. FC Nürnberg,False,True,False,,Soccer
+AA-JB,Archival Autographs,John Brooks,VfL Wolfsburg,False,True,False,,Soccer
+AA-JBR,Archival Autographs,Julian Brandt,Bayer 04 Leverkusen,False,True,False,,Soccer
+AA-JP,Archival Autographs,Jiří Pavlenka,SV Werder Bremen,False,True,False,,Soccer
+AA-JPG,Archival Autographs,Jean-Philippe Gbamin,1. FSV Mainz 05,False,True,False,,Soccer
+AA-JPM,Archival Autographs,Jean-Philippe Mateta,1. FSV Mainz 05,False,True,False,,Soccer
+AA-JT,Archival Autographs,Jonathan Tah,Bayer 04 Leverkusen,False,True,False,,Soccer
+AA-KH,Archival Autographs,Kai Havertz,Bayer 04 Leverkusen,False,True,False,,Soccer
+AA-KK,Archival Autographs,Kevin Kampl,RB Leipzig,False,True,False,,Soccer
+AA-KT,Archival Autographs,Kevin Trapp,Eintracht Frankfurt,False,True,False,,Soccer
+AA-LB,Archival Autographs,Leon Bailey,Bayer 04 Leverkusen,False,True,False,,Soccer
+AA-LS,Archival Autographs,Lars Stindl,Borussia Mönchengladbach,False,True,False,,Soccer
+AA-MA,Archival Autographs,Maximilian Arnold,VfL Wolfsburg,False,True,False,,Soccer
+AA-MGR,Archival Autographs,Michael Gregoritsch,FC Augsburg,False,True,False,,Soccer
+AA-MH,Archival Autographs,Makoto Hasebe,Eintracht Frankfurt,False,True,False,,Soccer
+AA-MI,Archival Autographs,Mikhai Ishak,1. FC Nürnberg,False,True,False,,Soccer
+AA-MV,Archival Autographs,Milos Veljkovic,SV Werder Bremen,False,True,False,,Soccer
+AA-NF,Archival Autographs,Niclas Füllkrug,Hannover 96,False,True,False,,Soccer
+AA-NP,Archival Autographs,Nils Petersen,SC Freiburg,False,True,False,,Soccer
+AA-SK,Archival Autographs,Salomon Kalou,Hertha BSC,False,True,False,,Soccer
+AA-T,Archival Autographs,Thiago,FC Bayern München,False,True,False,,Soccer
+AA-TB,Archival Autographs,Timo Baumgartl,VfB Stuttgart,False,True,False,,Soccer
+AA-TM,Archival Autographs,Thomas Müller,FC Bayern München,False,True,False,,Soccer
+AA-TU,Archival Autographs,Takashi Usami,Fortuna Düsseldorf,False,True,False,,Soccer
+AA-VI,Archival Autographs,Vedad Ibišević,Hertha BSC,False,True,False,,Soccer
+AA-YS,Archival Autographs,Yann Sommer,Borussia Mönchengladbach,False,True,False,,Soccer
+FA-BP,Framed Autographs,Benjamin Pavard,VfB Stuttgart,False,True,False,,Soccer
+FA-BW,Framed Autographs,Bobby Wood,Hannover 96,False,True,False,,Soccer
+FA-JB,Framed Autographs,John Brooks,VfL Wolfsburg,False,True,False,,Soccer
+FA-JBR,Framed Autographs,Julian Brandt,Bayer 04 Leverkusen,False,True,False,,Soccer
+FA-MR,Framed Autographs,Marco Reus,Borussia Dortmund,False,True,False,,Soccer
+FA-NF,Framed Autographs,Niclas Füllkrug,Hannover 96,False,True,False,,Soccer
+FA-VI,Framed Autographs,Vedad Ibišević,Hertha BSC,False,True,False,,Soccer
+FA-WM,Framed Autographs,Weston McKennie,FC Schalke 04,False,True,False,,Soccer
+MFP-BP,Museum Framed Autographed Patch,Benjamin Pavard,VfB Stuttgart,False,True,True,,Soccer
+MFP-BW,Museum Framed Autographed Patch,Bobby Wood,Hannover 96,False,True,True,,Soccer
+MFP-JB,Museum Framed Autographed Patch,John Brooks,VfL Wolfsburg,False,True,True,,Soccer
+MFP-JBR,Museum Framed Autographed Patch,Julian Brandt,Bayer 04 Leverkusen,False,True,True,,Soccer
+MFP-MR,Museum Framed Autographed Patch,Marco Reus,Borussia Dortmund,False,True,True,,Soccer
+MFP-NF,Museum Framed Autographed Patch,Niclas Füllkrug,Hannover 96,False,True,True,,Soccer
+MFP-VI,Museum Framed Autographed Patch,Vedad Ibišević,Hertha BSC,False,True,True,,Soccer
+MFP-WM,Museum Framed Autographed Patch,Weston McKennie,FC Schalke 04,False,True,True,,Soccer
+MAR-AM,Museum Autograph Relics,Alfredo Morales,Fortuna Düsseldorf,False,True,True,,Soccer
+MAR-BP,Museum Autograph Relics,Benjamin Pavard,VfB Stuttgart,False,True,True,,Soccer
+MAR-BW,Museum Autograph Relics,Bobby Wood,Hannover 96,False,True,True,,Soccer
+MAR-DH,Museum Autograph Relics,Dominique Heintz,SC Freiburg,False,True,True,,Soccer
+MAR-HB,Museum Autograph Relics,Hanno Behrens,1. FC Nürnberg,False,True,True,,Soccer
+MAR-JB,Museum Autograph Relics,John Brooks,VfL Wolfsburg,False,True,True,,Soccer
+MAR-JCK,Museum Autograph Relics,Ja-Cheol Koo,FC Augsburg,False,True,True,,Soccer
+MAR-JPG,Museum Autograph Relics,Jean-Philippe Gbamin,1. FSV Mainz 05,False,True,True,,Soccer
+MAR-JPM,Museum Autograph Relics,Jean-Philippe Mateta,1. FSV Mainz 05,False,True,True,,Soccer
+MAR-KK,Museum Autograph Relics,Kevin Kampl,RB Leipzig,False,True,True,,Soccer
+MAR-KT,Museum Autograph Relics,Kevin Trapp,Eintracht Frankfurt,False,True,True,,Soccer
+MAR-MA,Museum Autograph Relics,Maximilian Arnold,VfL Wolfsburg,False,True,True,,Soccer
+MAR-MGR,Museum Autograph Relics,Michael Gregoritsch,FC Augsburg,False,True,True,,Soccer
+MAR-MH,Museum Autograph Relics,Makoto Hasebe,Eintracht Frankfurt,False,True,True,,Soccer
+MAR-MI,Museum Autograph Relics,Mikael Ishak,1. FC Nürnberg,False,True,True,,Soccer
+MAR-MR,Museum Autograph Relics,Marco Reus,Borussia Dortmund,False,True,True,,Soccer
+MAR-MV,Museum Autograph Relics,Milos Veljkovic,SV Werder Bremen,False,True,True,,Soccer
+MAR-NF,Museum Autograph Relics,Niclas Füllkrug,Hannover 96,False,True,True,,Soccer
+MAR-NP,Museum Autograph Relics,Nils Petersen,SC Freiburg,False,True,True,,Soccer
+MAR-SK,Museum Autograph Relics,Salomon Kalou,Hertha BSC,False,True,True,,Soccer
+MAR-T,Museum Autograph Relics,Thiago,FC Bayern München,False,True,True,,Soccer
+MAR-TB,Museum Autograph Relics,Timo Baumgartl,VfB Stuttgart,False,True,True,,Soccer
+MAR-TM,Museum Autograph Relics,Thomas Müller,FC Bayern München,False,True,True,,Soccer
+MAR-TU,Museum Autograph Relics,Takashi Usami,Fortuna Düsseldorf,False,True,True,,Soccer
+MAR-TW,Museum Autograph Relics,Timo Werner,RB Leipzig,False,True,True,,Soccer
+MAR-VI,Museum Autograph Relics,Vedad Ibišević,Hertha BSC,False,True,True,,Soccer
+MAR-YS,Museum Autograph Relics,Yann Sommer,Borussia Mönchengladbach,False,True,True,,Soccer
+AJR-BP,Autograph Jumbo Relics,Benjamin Pavard,VfB Stuttgart,False,True,True,,Soccer
+AJR-BW,Autograph Jumbo Relics,Bobby Wood,Hannover 96,False,True,True,,Soccer
+AJR-JCK,Autograph Jumbo Relics,Ja-Cheol Koo,FC Augsburg,False,True,True,,Soccer
+AJR-KK,Autograph Jumbo Relics,Kevin Kampl,RB Leipzig,False,True,True,,Soccer
+AJR-KT,Autograph Jumbo Relics,Kevin Trapp,Eintracht Frankfurt,False,True,True,,Soccer
+AJR-MGR,Autograph Jumbo Relics,Michael Gregoritsch,FC Augsburg,False,True,True,,Soccer
+AJR-MH,Autograph Jumbo Relics,Makoto Hasebe,Eintracht Frankfurt,False,True,True,,Soccer
+AJR-MV,Autograph Jumbo Relics,Milos Veljkovic,SV Werder Bremen,False,True,True,,Soccer
+AJR-NP,Autograph Jumbo Relics,Nils Petersen,SC Freiburg,False,True,True,,Soccer
+AJR-SK,Autograph Jumbo Relics,Salomon Kalou,Hertha BSC,False,True,True,,Soccer
+AJR-T,Autograph Jumbo Relics,Thiago,FC Bayern München,False,True,True,,Soccer
+AJR-TU,Autograph Jumbo Relics,Takashi Usami,Fortuna Düsseldorf,False,True,True,,Soccer
+AJR-TW,Autograph Jumbo Relics,Timo Werner,RB Leipzig,False,True,True,,Soccer
+AJR-YS,Autograph Jumbo Relics,Yann Sommer,Borussia Mönchengladbach,False,True,True,,Soccer
+STR-BP,Single Player Triple Relic Autographs,Benjamin Pavard,VfB Stuttgart,False,True,True,,Soccer
+STR-JB,Single Player Triple Relic Autographs,John Brooks,VfL Wolfsburg,False,True,True,,Soccer
+STR-JPG,Single Player Triple Relic Autographs,Jean-Philippe Gbamin,1. FSV Mainz 05,False,True,True,,Soccer
+STR-KT,Single Player Triple Relic Autographs,Kevin Trapp,Eintracht Frankfurt,False,True,True,,Soccer
+STR-MGR,Single Player Triple Relic Autographs,Michael Gregoritsch,FC Augsburg,False,True,True,,Soccer
+STR-VI,Single Player Triple Relic Autographs,Vedad Ibišević,Hertha BSC,False,True,True,,Soccer
+STR-YS,Single Player Triple Relic Autographs,Yann Sommer,Borussia Mönchengladbach,False,True,True,,Soccer
+MMSR-AM,Meaningful Material Single Relics,Alfredo Morales,Fortuna Düsseldorf,False,False,True,,Soccer
+MMSR-BP,Meaningful Material Single Relics,Benjamin Pavard,VfB Stuttgart,False,False,True,,Soccer
+MMSR-BW,Meaningful Material Single Relics,Bobby Wood,Hannover 96,False,False,True,,Soccer
+MMSR-DH,Meaningful Material Single Relics,Dominique Heintz,SC Freiburg,False,False,True,,Soccer
+MMSR-HB,Meaningful Material Single Relics,Hanno Behrens,1. FC Nürnberg,False,False,True,,Soccer
+MMSR-JB,Meaningful Material Single Relics,John Brooks,VfL Wolfsburg,False,False,True,,Soccer
+MMSR-JBR,Meaningful Material Single Relics,Julian Brandt,Bayer 04 Leverkusen,False,False,True,,Soccer
+MMSR-JP,Meaningful Material Single Relics,Jiří Pavlenka,SV Werder Bremen,False,False,True,,Soccer
+MMSR-JPG,Meaningful Material Single Relics,Jean-Philippe Gbamin,1. FSV Mainz 05,False,False,True,,Soccer
+MMSR-JPM,Meaningful Material Single Relics,Jean-Philippe Mateta,1. FSV Mainz 05,False,False,True,,Soccer
+MMSR-KH,Meaningful Material Single Relics,Kai Havertz,Bayer 04 Leverkusen,False,False,True,,Soccer
+MMSR-KT,Meaningful Material Single Relics,Kevin Trapp,Eintracht Frankfurt,False,False,True,,Soccer
+MMSR-MA,Meaningful Material Single Relics,Maximilian Arnold,VfL Wolfsburg,False,False,True,,Soccer
+MMSR-MGR,Meaningful Material Single Relics,Michael Gregoritsch,FC Augsburg,False,False,True,,Soccer
+MMSR-MH,Meaningful Material Single Relics,Makoto Hasebe,Eintracht Frankfurt,False,False,True,,Soccer
+MMSR-MV,Meaningful Material Single Relics,Milos Veljkovic,SV Werder Bremen,False,False,True,,Soccer
+MMSR-NA,Meaningful Material Single Relics,Nadiem Amiri,TSG 1899 Hoffenheim,False,False,True,,Soccer
+MMSR-NF,Meaningful Material Single Relics,Niclas Füllkrug,Hannover 96,False,False,True,,Soccer
+MMSR-NP,Meaningful Material Single Relics,Nils Petersen,SC Freiburg,False,False,True,,Soccer
+MMSR-OB,Meaningful Material Single Relics,Oliver Baumann,TSG 1899 Hoffenheim,False,False,True,,Soccer
+MMSR-RF,Meaningful Material Single Relics,Ralf Fährmann,FC Schalke 04,False,False,True,,Soccer
+MMSR-SK,Meaningful Material Single Relics,Salomon Kalou,Hertha BSC,False,False,True,,Soccer
+MMSR-TM,Meaningful Material Single Relics,Thomas Müller,FC Bayern München,False,False,True,,Soccer
+MMSR-TU,Meaningful Material Single Relics,Takashi Usami,Fortuna Düsseldorf,False,False,True,,Soccer
+MMSR-VI,Meaningful Material Single Relics,Vedad Ibišević,Hertha BSC,False,False,True,,Soccer
+MMSR-WM,Meaningful Material Single Relics,Weston McKinnie,FC Schalke 04,False,False,True,,Soccer
+MMSR-YS,Meaningful Material Single Relics,Yann Sommer,Borussia Mönchengladbach,False,False,True,,Soccer
+MMJR-AM,Momentous Material Jumbo Relics,Alfredo Morales,Fortuna Düsseldorf,False,False,True,,Soccer
+MMJR-BP,Momentous Material Jumbo Relics,Benjamin Pavard,VfB Stuttgart,False,False,True,,Soccer
+MMJR-BW,Momentous Material Jumbo Relics,Bobby Wood,Hannover 96,False,False,True,,Soccer
+MMJR-HB,Momentous Material Jumbo Relics,Hanno Behrens,1. FC Nürnberg,False,False,True,,Soccer
+MMJR-JB,Momentous Material Jumbo Relics,John Brooks,VfL Wolfsburg,False,False,True,,Soccer
+MMJR-JBR,Momentous Material Jumbo Relics,Julian Brandt,Bayer 04 Leverkusen,False,False,True,,Soccer
+MMJR-MGR,Momentous Material Jumbo Relics,Michael Gregoritsch,FC Augsburg,False,False,True,,Soccer
+MMJR-NF,Momentous Material Jumbo Relics,Niclas Füllkrug,Hannover 96,False,False,True,,Soccer
+MMJR-RF,Momentous Material Jumbo Relics,Ralf Fährmann,FC Schalke 04,False,False,True,,Soccer
+MMJR-TM,Momentous Material Jumbo Relics,Thomas Müller,FC Bayern München,False,False,True,,Soccer
+MMJR-VI,Momentous Material Jumbo Relics,Vedad Ibišević,Hertha BSC,False,False,True,,Soccer
+MMJR-WM,Momentous Material Jumbo Relics,Weston McKennie,FC Schalke 04,False,False,True,,Soccer
+MMJR-YS,Momentous Material Jumbo Relics,Yann Sommer,Borussia Mönchengladbach,False,False,True,,Soccer
+MMPP-BP,Momentous Material Prime Patch Relics,Benjamin Pavard,VfB Stuttgart,False,False,True,,Soccer
+MMPP-BW,Momentous Material Prime Patch Relics,Bobby Wood,Hannover 96,False,False,True,,Soccer
+MMPP-JB,Momentous Material Prime Patch Relics,John Brooks,VfL Wolfsburg,False,False,True,,Soccer
+MMPP-NF,Momentous Material Prime Patch Relics,Niclas Füllkrug,Hannover 96,False,False,True,,Soccer
+MMPP-TM,Momentous Material Prime Patch Relics,Thomas Müller,FC Bayern München,False,False,True,,Soccer
+MMPP-YS,Momentous Material Prime Patch Relics,Yann Sommer,Borussia Mönchengladbach,False,False,True,,Soccer
+STR-BP,Single Player Triple Relics,Benjamin Pavard,VfB Stuttgart,False,False,True,,Soccer
+STR-BW,Single Player Triple Relics,Bobby Wood,Hannover 96,False,False,True,,Soccer
+STR-JB,Single Player Triple Relics,John Brooks,VfL Wolfsburg,False,False,True,,Soccer
+STR-JBR,Single Player Triple Relics,Julian Brandt,Bayer 04 Leverkusen,False,False,True,,Soccer
+STR-JP,Single Player Triple Relics,Jiří Pavlenka,SV Werder Bremen,False,False,True,,Soccer
+STR-JPG,Single Player Triple Relics,Jean-Philippe Gbamin,1. FSV Mainz 05,False,False,True,,Soccer
+STR-KT,Single Player Triple Relics,Kevin Trapp,Eintracht Frankfurt,False,False,True,,Soccer
+STR-MGR,Single Player Triple Relics,Michael Gregoritsch,FC Augsburg,False,False,True,,Soccer
+STR-NF,Single Player Triple Relics,Niclas Füllkrug,Hannover 96,False,False,True,,Soccer
+STR-NP,Single Player Triple Relics,Nils Petersen,SC Freiburg,False,False,True,,Soccer
+STR-TM,Single Player Triple Relics,Thomas Müller,FC Bayern München,False,False,True,,Soccer
+STR-VI,Single Player Triple Relics,Vedad Ibišević,Hertha BSC,False,False,True,,Soccer
+STR-WM,Single Player Triple Relics,Weston McKennie,FC Schalke 04,False,False,True,,Soccer
+STR-YS,Single Player Triple Relics,Yann Sommer,Borussia Mönchengladbach,False,False,True,,Soccer
+ADA-BA,Archival Dual Autographs,John Brooks;Maximilian Arnold,VfL Wolfsburg;VfL Wolfsburg,False,True,False,,Soccer
+ADA-BH,Archival Dual Autographs,Julian Brandt;Kai Havertz,Bayer 04 Leverkusen;Bayer 04 Leverkusen,False,True,False,,Soccer
+ADA-FK,Archival Dual Autographs,Salomon Kalou;Vedad Ibišević,Hertha BSC;Hertha BSC,False,True,False,,Soccer
+ADA-FM,Archival Dual Autographs,Weston McKennie;Ralf Fährmann,FC Schalke 04;FC Schalke 04,False,True,False,,Soccer
+ADA-GM,Archival Dual Autographs,Jean-Philippe Gbamin;Jean-Philippe Mateta,1. FSV Mainz 05;1. FSV Mainz 05,False,True,False,,Soccer
+ADA-HP,Archival Dual Autographs,Dominique Heintz;Nils Petersen,SC Freiburg;SC Freiburg,False,True,False,,Soccer
+ADA-MU,Archival Dual Autographs,Alfredo Morales;Takashi Usami,Fortuna Düsseldorf;Fortuna Düsseldorf,False,True,False,,Soccer
+ADA-PV,Archival Dual Autographs,Jiří Pavlenka;Milos Veljkovic,SV Werder Bremen;SV Werder Bremen,False,True,False,,Soccer
+ADA-TH,Archival Dual Autographs,Kevin Trapp;Makoto Hasebe,Eintracht Frankfurt;Eintracht Frankfurt,False,True,False,,Soccer
+ADA-WF,Archival Dual Autographs,Niclas Füllkrug;Bobby Wood,Hannover 96;Hannover 96,False,True,False,,Soccer
+DMPR-AB,Dual Meaningful Material Patch Relics,Nadiem Amiri;Oliver Baumann,TSG 1899 Hoffenheim;TSG 1899 Hoffenheim,False,False,True,,Soccer
+DMPR-BA,Dual Meaningful Material Patch Relics,John Brooks;Maximilian Arnold,VfL Wolfsburg;VfL Wolfsburg,False,False,True,,Soccer
+DMPR-BH,Dual Meaningful Material Patch Relics,Julian Brandt;Kai Havertz,Bayer 04 Leverkusen;Bayer 04 Leverkusen,False,False,True,,Soccer
+DMPR-FM,Dual Meaningful Material Patch Relics,Ralf Fährmann;Weston McKennie,FC Schalke 04;FC Schalke 04,False,False,True,,Soccer
+DMPR-GM,Dual Meaningful Material Patch Relics,Jean-Philippe Mateta;Jean-Philippe Gbamin,1. FSV Mainz 05;1. FSV Mainz 05,False,False,True,,Soccer
+DMPR-HP,Dual Meaningful Material Patch Relics,Nils Petersen;Dominique Heintz,SC Freiburg;SC Freiburg,False,False,True,,Soccer
+DMPR-MU,Dual Meaningful Material Patch Relics,Alfredo Morales;Takashi Usami,Fortuna Düsseldorf;Fortuna Düsseldorf,False,False,True,,Soccer
+DMPR-PV,Dual Meaningful Material Patch Relics,Jiří Pavlenka;Milos Veljkovic,SV Werder Bremen;SV Werder Bremen,False,False,True,,Soccer
+DMPR-SK,Dual Meaningful Material Patch Relics,Salomon Kalou;Vedad Ibišević,Hertha BSC;Hertha BSC,False,False,True,,Soccer
+DMPR-TH,Dual Meaningful Material Patch Relics,Kevin Trapp;Makoto Hasebe,Eintracht Frankfurt;Eintracht Frankfurt,False,False,True,,Soccer
+DMPR-WF,Dual Meaningful Material Patch Relics,Niclas Füllkrug;Bobby Wood,Hannover 96;Hannover 96,False,False,True,,Soccer

@@ -1,0 +1,31 @@
+2018-19 Topps Museum Collection Bundesliga Soccer
+
+Topps' high-end Bundesliga release built around on-card autographs and game-worn memorabilia relics, released May 15, 2019. A 90-card base checklist covers all 18 Bundesliga clubs, backed by a deep autograph/relic program (archival autos, dual autos, framed autos, autograph relics, jumbo relics, triple relics, and a 1/1 "Museum Framed Autographed Patch" chase) rather than any base-set inserts.
+
+Structure (265 cards total across 13 subsets):
+- Base (#1-90): the only numbered, non-memorabilia subset. Parallels: Gold #/50, Ruby #/25, Emerald 1/1.
+- Archival Autographs (30 cards): on-card autograph subset. Parallels: Sapphire #/75, Gold #/50, Ruby #/25, Emerald 1/1.
+- Archival Dual Autographs (10 cards): two-player on-card autograph cards pairing teammates from the same club; players/teams ";"-joined (e.g. "John Brooks;Maximilian Arnold" / "VfL Wolfsburg;VfL Wolfsburg"), same convention used for multi-player cards elsewhere on this site. Emerald 1/1 only.
+- Framed Autographs (8 cards): on-card autograph subset with a framed card design (not a memorabilia relic, despite the name similarity to Museum Framed Autographed Patch below). Parallels: Ruby #/25, Emerald 1/1.
+- Museum Framed Autographed Patch (8 cards): the set's premier chase, a framed on-card autograph with a jersey patch -- every copy is serial numbered 1/1, so it is recorded as a "Base" row in parallels.csv at print run 1 rather than as a separate parallel tier (same convention used for other uniformly-numbered subsets on this site).
+- Museum Autograph Relics (27 cards): on-card autograph with a jersey relic. Parallels: Sapphire #/75, Gold #/50, Ruby #/25, Emerald Patch 1/1.
+- Autograph Jumbo Relics (14 cards): on-card autograph with a jumbo jersey relic. Parallels: Gold #/50, Ruby Patch #/25, Emerald Team Logo Patch 1/1.
+- Single Player Triple Relic Autographs (7 cards) and Single Player Triple Relics (14 cards): two distinct subsets that happen to reuse the same "STR-" code prefix for different players (e.g. STR-BP is Benjamin Pavard in both) -- the first subset is autographed, the second is relic-only with no autograph; both share the full source checklist's numbering scheme but are kept as separate subsets since the source lists them separately with different card counts, parallel ladders, and autograph status. Autograph version: Emerald 1/1 only. Relic-only version: Ruby #/25, Emerald Patch 1/1.
+- Meaningful Material Single Relics (27 cards): relic-only (no autograph) single-swatch subset. Parallels: Sapphire #/75, Gold #/50, Ruby #/25, Emerald Patch 1/1.
+- Dual Meaningful Material Patch Relics (11 cards): relic-only two-player patch cards pairing teammates; players/teams ";"-joined, same convention as Archival Dual Autographs. No base print run stated on the source (just "numbered"); Ruby #/25 and Emerald 1/1 parallels sit above that unstated base run.
+- Momentous Material Jumbo Relics (13 cards): relic-only jumbo-swatch subset. Parallels: Sapphire #/75, Gold #/50, Ruby #/25, Emerald Patch 1/1.
+- Momentous Material Prime Patch Relics (6 cards): relic-only prime-patch subset. Emerald 1/1 only.
+
+Name discrepancies preserved as printed (same player, different spelling in different subsets):
+- Mikael Ishak (Nürnberg): "Mikhai Ishak" on Archival Autographs (AA-MI) vs "Mikael Ishak" on the Base checklist (#88) and Museum Autograph Relics (MAR-MI).
+- Weston McKennie (Schalke 04): "Weston McKinnie" on Meaningful Material Single Relics (MMSR-WM) vs "Weston McKennie" everywhere else (Base #14, Framed Autographs, Museum Framed Autographed Patch, Dual Meaningful Material Patch Relics, Momentous Material Jumbo Relics, Single Player Triple Relics).
+
+One encoding correction: the Base checklist's card #72 (Jiří Pavlenka, SV Werder Bremen) rendered with a mangled character in the source due to a site encoding bug ("Ji?í"); corrected to "Jiří" here to match the correctly-rendered spelling used for the same player elsewhere in the same checklist (Archival Autographs AA-JP, Meaningful Material Single Relics MMSR-JP, Dual Meaningful Material Patch Relics ADA-PV/DMPR-PV, Single Player Triple Relics STR-JP).
+
+Team names normalized for display consistency: the source printed three club names in all caps ("TSG 1899 HOFFENHEIM", "SV WERDER BREMEN", "1. FSV MAINZ 05") while every other club name used standard title case; normalized here to "TSG 1899 Hoffenheim", "SV Werder Bremen", and "1. FSV Mainz 05" so these clubs aren't split into differently-cased duplicate entries on the set page's team index.
+
+Two autograph/relic subjects (Kevin Kampl of RB Leipzig and Thiago of FC Bayern München) appear only in autograph/relic subsets with no corresponding Base card -- preserved as printed rather than treated as an omission.
+
+No rookie designations are called out in the source checklist, so none are flagged here.
+
+Card-level data sourced from CardboardConnection.com's fully-enumerated checklist page.
