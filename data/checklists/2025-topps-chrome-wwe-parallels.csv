@@ -1,0 +1,37 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Refractor,,False,False
+Base,Prism,,False,False
+Base,Pink Shimmer,,False,False
+Base,Red,,False,False
+Base,Blue,,False,False
+Base,Sepia,,False,False
+Base,Neon Green,,False,False
+Base,Black,,False,False
+Base,Purple,,False,False
+Base,X-Fractor,,False,False
+Base,Geometric,,False,False
+Base,Red White and Blue,85,False,False
+Base,Black and Gold,13,False,False
+Base,Speckle,249,False,False
+Base,Aqua Shimmer,199,False,False
+Base,Teal Lazer,175,False,False
+Base,Blue (numbered),150,False,False
+Base,Blue Geometric,99,False,False
+Base,Green,99,False,False
+Base,Neon Green Geometric,75,False,False
+Base,Gold,50,False,False
+Base,Gold Geometric,50,False,False
+Base,Steel Cage,37,False,False
+Base,Orange,25,False,False
+Base,Orange Geometric,25,False,False
+Base,Black (numbered),10,False,False
+Base,Purple Geometric,10,False,False
+Base,Red (numbered),5,False,False
+Base,Red Geometric,5,False,False
+Base,Black Geometric,2,False,False
+Base,SuperFractor,1,False,False
+Base Chrome Autographs,Base (unnumbered auto),50,True,False
+Base Chrome Autographs,Orange,25,True,False
+Base Chrome Autographs,Black,10,True,False
+Base Chrome Autographs,Red,5,True,False
+Base Chrome Autographs,SuperFractor,1,True,False

@@ -1,0 +1,21 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Green Sapphire,75,False,False
+Base,Gold Sapphire,50,False,False
+Base,Orange Sapphire,25,False,False
+Base,Purple Sapphire,10,False,False
+Base,Red Sapphire,5,False,False
+Base,Padparadscha Sapphire,1,False,False
+Base Variation Autographs Sapphire,Red Sapphire,5,True,False
+Base Variation Autographs Sapphire,Padparadscha Sapphire,1,True,False
+Blue Brand Autographs Sapphire,Orange Sapphire,25,True,False
+Blue Brand Autographs Sapphire,Red Sapphire,5,True,False
+Blue Brand Autographs Sapphire,Padparadscha Sapphire,1,True,False
+NXT Chrome Autographs Sapphire,Orange Sapphire,25,True,False
+NXT Chrome Autographs Sapphire,Red Sapphire,5,True,False
+NXT Chrome Autographs Sapphire,Padparadscha Sapphire,1,True,False
+Red Brand Autographs Sapphire,Orange Sapphire,25,True,False
+Red Brand Autographs Sapphire,Red Sapphire,5,True,False
+Red Brand Autographs Sapphire,Padparadscha Sapphire,1,True,False
+Legendary Chrome Autographs Sapphire,Orange Sapphire,25,True,False
+Legendary Chrome Autographs Sapphire,Red Sapphire,5,True,False
+Legendary Chrome Autographs Sapphire,Padparadscha Sapphire,1,True,False
