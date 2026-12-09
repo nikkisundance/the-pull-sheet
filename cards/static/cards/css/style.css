@@ -171,6 +171,22 @@ header.site-header .brand-wordmark {
     color: var(--text-muted);
 }
 
+.back-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: baseline;
+}
+
+.back-links .back-link {
+    margin-bottom: 1rem;
+}
+
+.back-links .back-link + .back-link {
+    padding-left: 0.75rem;
+    border-left: 1px solid var(--border, #ddd);
+}
+
 h1, h2, h3 { letter-spacing: -0.01em; color: var(--text); }
 
 h2.page-title {
