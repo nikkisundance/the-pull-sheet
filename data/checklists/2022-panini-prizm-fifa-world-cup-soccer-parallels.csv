@@ -1,0 +1,100 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Breakaway,,False,False
+Base,Breakaway Black,1,False,False
+Base,Breakaway Blue,49,False,False
+Base,Breakaway Gold,10,False,False
+Base,Breakaway Green,5,False,False
+Base,Breakaway Purple,35,False,False
+Base,Breakaway Red,99,False,False
+Base,Choice Blue,135,False,False
+Base,Choice Elephant,,False,False
+Base,Choice Nebula,1,False,False
+Base,Choice Red,,False,False
+Base,Choice Tiger Stripe,,False,False
+Base,Choice Zebra,,False,False
+Base,Black,1,False,False
+Base,Blue,299,False,False
+Base,Blue Mojo,75,False,False
+Base,Blue Shimmer,5,False,False
+Base,Blue Wave,199,False,False
+Base,Gold,10,False,False
+Base,Gold Power,1,False,False
+Base,Green,5,False,False
+Base,Green Ice,,False,False
+Base,Green Wave,,False,False
+Base,Hyper,,False,False
+Base,Ice,,False,False
+Base,Maroon,22,False,False
+Base,Orange,25,False,False
+Base,Pink,,False,False
+Base,Pink Mojo,11,False,False
+Base,Purple,199,False,False
+Base,Purple Mojo,49,False,False
+Base,Purple Wave,99,False,False
+Base,Red,399,False,False
+Base,Red Mojo,99,False,False
+Base,Silver,,False,False
+Base,White Sparkle,,False,False
+Connections,Black,1,False,False
+Connections,Gold,10,False,False
+Connections,Green,5,False,False
+Connections,Orange,25,False,False
+Connections,Silver,,False,False
+Dual Signatures,Black,1,True,False
+Dual Signatures,Blue Shimmer,,True,False
+Dual Signatures,Breakaway,,True,False
+Dual Signatures,Breakaway Black,1,True,False
+Dual Signatures,Breakaway Gold,,True,False
+Dual Signatures,Choice,,True,False
+Dual Signatures,Choice Black,1,True,False
+Dual Signatures,Choice Gold,,True,False
+Dual Signatures,Gold,,True,False
+Dual Signatures,Green Wave,,True,False
+Dual Signatures,Silver,,True,False
+Global Reach,Black,1,False,False
+Global Reach,Gold,10,False,False
+Global Reach,Green,5,False,False
+Global Reach,Orange,25,False,False
+Global Reach,Silver,,False,False
+International Ink,Black,1,True,False
+International Ink,Blue Shimmer,,True,False
+International Ink,Breakaway,,True,False
+International Ink,Breakaway Black,1,True,False
+International Ink,Breakaway Gold,,True,False
+International Ink,Choice,,True,False
+International Ink,Choice Black,1,True,False
+International Ink,Choice Gold,,True,False
+International Ink,Gold,,True,False
+International Ink,Green Wave,,True,False
+International Ink,Silver,,True,False
+New Era,Black,1,False,False
+New Era,Gold,10,False,False
+New Era,Green,5,False,False
+New Era,Orange,25,False,False
+New Era,Silver,,False,False
+Phenomenon,Black,1,False,False
+Phenomenon,Gold,10,False,False
+Phenomenon,Green,5,False,False
+Phenomenon,Orange,25,False,False
+Phenomenon,Silver,,False,False
+Scorers Club,Black,1,False,False
+Scorers Club,Gold,10,False,False
+Scorers Club,Green,5,False,False
+Scorers Club,Orange,25,False,False
+Scorers Club,Silver,,False,False
+Signatures,Black,1,True,False
+Signatures,Blue Shimmer,,True,False
+Signatures,Breakaway,,True,False
+Signatures,Breakaway Black,1,True,False
+Signatures,Breakaway Gold,,True,False
+Signatures,Choice,,True,False
+Signatures,Choice Black,1,True,False
+Signatures,Choice Gold,,True,False
+Signatures,Gold,,True,False
+Signatures,Green Wave,,True,False
+Signatures,Silver,,True,False
+Team Badges,Black,1,False,False
+Team Badges,Gold,10,False,False
+Team Badges,Green,5,False,False
+Team Badges,Orange,25,False,False
+Team Badges,Silver,,False,False

@@ -1,0 +1,46 @@
+2022 Panini Prizm FIFA World Cup Qatar is Panini's flagship World Cup release, covering all 32
+qualified national teams. 14 subsets, 798 cards total: Base (300), Color Wheel (10), Connections
+(30), Dual Signatures (10), Global Reach (34), International Ink (90), Manga (25), National
+Landmarks (31), National Pride (32), New Era (40), Phenomenon (34), Scorers Club (30), Signatures
+(100), and Team Badges (32).
+
+DATA SOURCE: the official Panini/CardboardConnection checklist spreadsheet, cross-checked against
+CardboardConnection's own written checklist page; every subset's card count matched exactly between
+the two sources.
+
+PRIZM FINISH FAMILIES: Base, Signatures, Dual Signatures, and International Ink are each issued in
+three independent finishes, every one with its own full color-parallel ladder: standard Prizms,
+Choice Prizms (its own hobby-exclusive box format), and Breakaway Prizms (a separate die-cut
+parallel format). All three finishes of a given subset share the same card numbers and player
+pool, so they're modeled here as one subset in cards.csv with every finish's colors folded into that
+subset's own parallels.csv ladder (e.g. "Breakaway Gold", "Choice Black") rather than three
+duplicate subsets. The six non-autographed inserts (Connections, Global Reach, New Era, Phenomenon,
+Scorers Club, Team Badges) only come in the standard Prizms finish, with one shared five-color
+ladder (Silver, Orange #/25, Gold #/10, Green #/5, Black 1/1). Color Wheel, Manga, National
+Landmarks, and National Pride are short-print inserts with no parallel structure at all.
+
+PRINT RUNS: for the three signature subsets (Signatures, Dual Signatures, International Ink), the
+"hit" colors - Gold, Silver, Choice Gold, and Breakaway Gold - are stated by CardboardConnection only
+as a range ("#/10 or less", "#/199 or less", etc.) because the real print run varies card-to-card
+depending on how many were actually produced for that specific player; the spreadsheet confirms this
+directly (the same color tier shows different exact numbers from card to card). Per house
+convention, those four ambiguous colors ship with a blank print_run in parallels.csv rather than a
+guessed number. Black, Choice Black, and Breakaway Black are true 1-of-1s on every subject and are
+recorded as such; Blue Shimmer, Green Wave, the bare (uncolored) Breakaway tier, and the bare Choice
+tier are genuinely unnumbered on every source and ship with a blank print_run for that reason instead.
+None of the three signature subsets has a stated print run for its own unparalleled/non-colored
+printing either, so no per-card note was added for the base signature tier.
+
+DUAL SIGNATURES: the spreadsheet's own Player column runs each pair's two names together with no
+separator (e.g. "Carlos TevezLautaro Martinez"); all 10 pairs were instead hand-transcribed directly
+from CardboardConnection's clearly delimited prose checklist ("Carlos Tevez/Lautaro Martinez -
+Argentina") to avoid guessing at the split point.
+
+KNOWN SHORT-WITHIN-SHORT-PRINT GAPS: CardboardConnection's own text flags that a small number of
+specific players are missing from specific parallel tiers of the three signature subsets - Roberto
+Firmino is absent from the Breakaway finish entirely, and Matthew Hoppe is absent from the Silver,
+Choice, and Gold tiers. This isn't a data error; Panini simply didn't produce those particular
+parallel versions for those two players. Since the parallels.csv schema has no per-card granularity,
+this is documented here rather than modeled structurally - those two players' base/Breakaway/Choice/
+Signatures cards themselves are included normally, just without implying every listed parallel color
+necessarily exists for them specifically.
