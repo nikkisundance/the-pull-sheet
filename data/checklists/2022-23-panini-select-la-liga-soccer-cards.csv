@@ -1,0 +1,647 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Artistic Impressions,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+2,Artistic Impressions,Cristiano Ronaldo,Real Madrid,False,False,False,,Soccer
+3,Artistic Impressions,Unai Simon,Athletic Club,False,False,False,,Soccer
+4,Artistic Impressions,Antoine Griezmann,Atletico de Madrid,False,False,False,,Soccer
+5,Artistic Impressions,Jan Oblak,Atletico de Madrid,False,False,False,,Soccer
+6,Artistic Impressions,Joao Felix,Atletico de Madrid,False,False,False,,Soccer
+7,Artistic Impressions,Ansu Fati,FC Barcelona,False,False,False,,Soccer
+8,Artistic Impressions,Frenkie de Jong,FC Barcelona,False,False,False,,Soccer
+9,Artistic Impressions,Gavi,FC Barcelona,False,False,False,,Soccer
+10,Artistic Impressions,Ousmane Dembele,FC Barcelona,False,False,False,,Soccer
+11,Artistic Impressions,Pedri,FC Barcelona,False,False,False,,Soccer
+12,Artistic Impressions,Raphinha,FC Barcelona,False,False,False,,Soccer
+13,Artistic Impressions,Robert Lewandowski,FC Barcelona,False,False,False,,Soccer
+14,Artistic Impressions,Eduardo Camavinga,Real Madrid,False,False,False,,Soccer
+15,Artistic Impressions,Federico Valverde,Real Madrid,False,False,False,,Soccer
+16,Artistic Impressions,Karim Benzema,Real Madrid,False,False,False,,Soccer
+17,Artistic Impressions,Luka Modric,Real Madrid,False,False,False,,Soccer
+18,Artistic Impressions,Rodrygo,Real Madrid,False,False,False,,Soccer
+19,Artistic Impressions,Thibaut Courtois,Real Madrid,False,False,False,,Soccer
+20,Artistic Impressions,Toni Kroos,Real Madrid,False,False,False,,Soccer
+21,Artistic Impressions,Vinicius Jr.,Real Madrid,False,False,False,,Soccer
+22,Artistic Impressions,Takefusa Kubo,Real Sociedad,False,False,False,,Soccer
+23,Artistic Impressions,Giorgi Mamardashvili,Valencia CF,False,False,False,,Soccer
+24,Artistic Impressions,Arnaut Danjuma,Villarreal CF,False,False,False,,Soccer
+25,Artistic Impressions,Yeremy Pino,Villarreal CF,False,False,False,,Soccer
+1,Autographed Memorabilia,Iker Muniain,Athletic Club,False,True,True,,Soccer
+2,Autographed Memorabilia,Mikel Oyarzabal,Real Sociedad,False,True,True,,Soccer
+3,Autographed Memorabilia,Javier Mascherano,FC Barcelona,False,True,True,,Soccer
+4,Autographed Memorabilia,Lionel Messi,FC Barcelona,False,True,True,,Soccer
+5,Autographed Memorabilia,Radamel Falcao,Rayo Vallecano,False,True,True,,Soccer
+6,Autographed Memorabilia,Renato Tapia,RC Celta,False,True,True,,Soccer
+7,Autographed Memorabilia,Antonio Rudiger,Real Madrid,False,True,True,,Soccer
+8,Autographed Memorabilia,Mikel Merino,Real Sociedad,False,True,True,,Soccer
+9,Autographed Memorabilia,Luciano Vietto,Villarreal CF,False,True,True,,Soccer
+10,Autographed Memorabilia,Pau Torres,Villarreal CF,False,True,True,,Soccer
+201,Field Level,Iker Muniain,Athletic Club,False,False,False,,Soccer
+202,Field Level,Inaki Williams,Athletic Club,False,False,False,,Soccer
+203,Field Level,Nico Williams,Athletic Club,False,False,False,,Soccer
+204,Field Level,Unai Simon,Athletic Club,False,False,False,,Soccer
+205,Field Level,Alvaro Morata,Atletico de Madrid,False,False,False,,Soccer
+206,Field Level,Antoine Griezmann,Atletico de Madrid,False,False,False,,Soccer
+207,Field Level,Jan Oblak,Atletico de Madrid,False,False,False,,Soccer
+208,Field Level,Joao Felix,Atletico de Madrid,False,False,False,,Soccer
+209,Field Level,Jose Maria Gimenez,Atletico de Madrid,False,False,False,,Soccer
+210,Field Level,Chimy Avila,CA Osasuna,False,False,False,,Soccer
+211,Field Level,Lucas Boye,Elche CF,False,False,False,,Soccer
+212,Field Level,Ansu Fati,FC Barcelona,False,False,False,,Soccer
+213,Field Level,Gavi,FC Barcelona,False,False,False,,Soccer
+214,Field Level,Jules Kounde,FC Barcelona,False,False,False,,Soccer
+215,Field Level,Marc-Andre ter Stegen,FC Barcelona,False,False,False,,Soccer
+216,Field Level,Ousmane Dembele,FC Barcelona,False,False,False,,Soccer
+217,Field Level,Pedri,FC Barcelona,False,False,False,,Soccer
+218,Field Level,Raphinha,FC Barcelona,False,False,False,,Soccer
+219,Field Level,Robert Lewandowski,FC Barcelona,False,False,False,,Soccer
+220,Field Level,Ronald Araujo,FC Barcelona,False,False,False,,Soccer
+221,Field Level,Iago Aspas,RC Celta,False,False,False,,Soccer
+222,Field Level,Lazaro Vinicius,UD Almeria,False,False,False,,Soccer
+223,Field Level,Kang-in Lee,RCD Mallorca,False,False,False,,Soccer
+224,Field Level,Nabil Fekir,Real Betis,False,False,False,,Soccer
+225,Field Level,Aurelien Tchouameni,Real Madrid,False,False,False,,Soccer
+226,Field Level,Eder Militao,Real Madrid,False,False,False,,Soccer
+227,Field Level,Eduardo Camavinga,Real Madrid,False,False,False,,Soccer
+228,Field Level,Federico Valverde,Real Madrid,False,False,False,,Soccer
+229,Field Level,Karim Benzema,Real Madrid,False,False,False,,Soccer
+230,Field Level,Luka Modric,Real Madrid,False,False,False,,Soccer
+231,Field Level,Rodrygo,Real Madrid,False,False,False,,Soccer
+232,Field Level,Thibaut Courtois,Real Madrid,False,False,False,,Soccer
+233,Field Level,Toni Kroos,Real Madrid,False,False,False,,Soccer
+234,Field Level,Vinicius Jr.,Real Madrid,False,False,False,,Soccer
+235,Field Level,Alex Remiro,Real Sociedad,False,False,False,,Soccer
+236,Field Level,David Silva,Real Sociedad,False,False,False,,Soccer
+237,Field Level,Martin Zubimendi,Real Sociedad,False,False,False,,Soccer
+238,Field Level,Mikel Merino,Real Sociedad,False,False,False,,Soccer
+239,Field Level,Jon Karrikaburu,Real Sociedad,False,False,False,,Soccer
+240,Field Level,Mohamed-Ali Cho,Real Sociedad,False,False,False,,Soccer
+241,Field Level,Yassine Bounou,Sevilla FC,False,False,False,,Soccer
+242,Field Level,Joan Jordan,Sevilla FC,False,False,False,,Soccer
+243,Field Level,Rafa Mir,Sevilla FC,False,False,False,,Soccer
+244,Field Level,Youssef En-Nesyri,Sevilla FC,False,False,False,,Soccer
+245,Field Level,Nico Gonzalez,Valencia CF,False,False,False,,Soccer
+246,Field Level,Yunus Musah,Valencia CF,False,False,False,,Soccer
+247,Field Level,Arnaut Danjuma,Villarreal CF,False,False,False,,Soccer
+248,Field Level,Gerard Moreno,Villarreal CF,False,False,False,,Soccer
+249,Field Level,Pau Torres,Villarreal CF,False,False,False,,Soccer
+250,Field Level,Yeremy Pino,Villarreal CF,False,False,False,,Soccer
+101,Mezzanine,El Bilal Toure,UD Almeria,False,False,False,,Soccer
+102,Mezzanine,Lazaro Vinicius,UD Almeria,False,False,False,,Soccer
+103,Mezzanine,Samu Costa,UD Almeria,False,False,False,,Soccer
+104,Mezzanine,Alex Berenguer,Athletic Club,False,False,False,,Soccer
+105,Mezzanine,Iker Muniain,Athletic Club,False,False,False,,Soccer
+106,Mezzanine,Inigo Martinez,Athletic Club,False,False,False,,Soccer
+107,Mezzanine,Mikel Vesga,Athletic Club,False,False,False,,Soccer
+108,Mezzanine,Nico Williams,Athletic Club,False,False,False,,Soccer
+109,Mezzanine,Yeray Alvarez,Athletic Club,False,False,False,,Soccer
+110,Mezzanine,Angel Correa,Atletico de Madrid,False,False,False,,Soccer
+111,Mezzanine,Antoine Griezmann,Atletico de Madrid,False,False,False,,Soccer
+112,Mezzanine,Axel Witsel,Atletico de Madrid,False,False,False,,Soccer
+113,Mezzanine,Jose Maria Gimenez,Atletico de Madrid,False,False,False,,Soccer
+114,Mezzanine,Marcos Llorente,Atletico de Madrid,False,False,False,,Soccer
+115,Mezzanine,Nahuel Molina,Atletico de Madrid,False,False,False,,Soccer
+116,Mezzanine,Reinildo Mandava,Atletico de Madrid,False,False,False,,Soccer
+117,Mezzanine,Thomas Lemar,Atletico de Madrid,False,False,False,,Soccer
+118,Mezzanine,Yannick Carrasco,Atletico de Madrid,False,False,False,,Soccer
+119,Mezzanine,Jon Moncayola,CA Osasuna,False,False,False,,Soccer
+120,Mezzanine,Moi Gomez,CA Osasuna,False,False,False,,Soccer
+121,Mezzanine,Sergio Herrera,CA Osasuna,False,False,False,,Soccer
+122,Mezzanine,Alex Fernandez,Cadiz CF,False,False,False,,Soccer
+123,Mezzanine,Alvaro Negredo,Cadiz CF,False,False,False,,Soccer
+124,Mezzanine,Antonio Blanco,Cadiz CF,False,False,False,,Soccer
+125,Mezzanine,Ezequiel Ponce,Elche CF,False,False,False,,Soccer
+126,Mezzanine,Omar Mascarell,Elche CF,False,False,False,,Soccer
+127,Mezzanine,Roger Marti,Elche CF,False,False,False,,Soccer
+128,Mezzanine,Ansu Fati,FC Barcelona,False,False,False,,Soccer
+129,Mezzanine,Eric Garcia,FC Barcelona,False,False,False,,Soccer
+130,Mezzanine,Ferran Torres,FC Barcelona,False,False,False,,Soccer
+131,Mezzanine,Franck Kessie,FC Barcelona,False,False,False,,Soccer
+132,Mezzanine,Frenkie de Jong,FC Barcelona,False,False,False,,Soccer
+133,Mezzanine,Gavi,FC Barcelona,False,False,False,,Soccer
+134,Mezzanine,Marc-Andre ter Stegen,FC Barcelona,False,False,False,,Soccer
+135,Mezzanine,Raphinha,FC Barcelona,False,False,False,,Soccer
+136,Mezzanine,Borja Mayoral,Getafe CF,False,False,False,,Soccer
+137,Mezzanine,Carles Alena,Getafe CF,False,False,False,,Soccer
+138,Mezzanine,Mauro Arambarri,Getafe CF,False,False,False,,Soccer
+139,Mezzanine,Arnau Martinez,Girona FC,False,False,False,,Soccer
+140,Mezzanine,Rodrigo Riquelme,Girona FC,False,False,False,,Soccer
+141,Mezzanine,Taty Castellanos,Girona FC,False,False,False,,Soccer
+142,Mezzanine,Alejandro Catena,Rayo Vallecano,False,False,False,,Soccer
+143,Mezzanine,Stole Dimitrievski,Rayo Vallecano,False,False,False,,Soccer
+144,Mezzanine,Unai Lopez,Rayo Vallecano,False,False,False,,Soccer
+145,Mezzanine,Javi Galan,RC Celta,False,False,False,,Soccer
+146,Mezzanine,Gabri Veiga,RC Celta,False,False,False,,Soccer
+147,Mezzanine,Martin Braithwaite,RCD Espanyol,False,False,False,,Soccer
+148,Mezzanine,Joselu,RCD Espanyol,False,False,False,,Soccer
+149,Mezzanine,Sergi Darder,RCD Espanyol,False,False,False,,Soccer
+150,Mezzanine,Martin Valjent,RCD Mallorca,False,False,False,,Soccer
+151,Mezzanine,Pablo Maffeo,RCD Mallorca,False,False,False,,Soccer
+152,Mezzanine,Vedat Muriqi,RCD Mallorca,False,False,False,,Soccer
+153,Mezzanine,Alex Moreno,Real Betis,False,False,False,,Soccer
+154,Mezzanine,Borja Iglesias,Real Betis,False,False,False,,Soccer
+155,Mezzanine,Guido Rodriguez,Real Betis,False,False,False,,Soccer
+156,Mezzanine,Rodri Sanchez,Real Betis,False,False,False,,Soccer
+157,Mezzanine,Sergio Canales,Real Betis,False,False,False,,Soccer
+158,Mezzanine,Willian Jose,Real Betis,False,False,False,,Soccer
+159,Mezzanine,Antonio Rudiger,Real Madrid,False,False,False,,Soccer
+160,Mezzanine,Eder Militao,Real Madrid,False,False,False,,Soccer
+161,Mezzanine,Eduardo Camavinga,Real Madrid,False,False,False,,Soccer
+162,Mezzanine,Federico Valverde,Real Madrid,False,False,False,,Soccer
+163,Mezzanine,Karim Benzema,Real Madrid,False,False,False,,Soccer
+164,Mezzanine,Rodrygo,Real Madrid,False,False,False,,Soccer
+165,Mezzanine,Toni Kroos,Real Madrid,False,False,False,,Soccer
+166,Mezzanine,Alex Remiro,Real Sociedad,False,False,False,,Soccer
+167,Mezzanine,Ander Barrenetxea,Real Sociedad,False,False,False,,Soccer
+168,Mezzanine,Benat Turrientes,Real Sociedad,False,False,False,,Soccer
+169,Mezzanine,David Silva,Real Sociedad,False,False,False,,Soccer
+170,Mezzanine,Martin Zubimendi,Real Sociedad,False,False,False,,Soccer
+171,Mezzanine,Mikel Merino,Real Sociedad,False,False,False,,Soccer
+172,Mezzanine,Mohamed-Ali Cho,Real Sociedad,False,False,False,,Soccer
+173,Mezzanine,Robin Le Normand,Real Sociedad,False,False,False,,Soccer
+174,Mezzanine,Kenedy,R. Valladolid CF,False,False,False,,Soccer
+175,Mezzanine,Roque Mesa,R. Valladolid CF,False,False,False,,Soccer
+176,Mezzanine,Sergi Guardiola,R. Valladolid CF,False,False,False,,Soccer
+177,Mezzanine,Alex Telles,Sevilla FC,False,False,False,,Soccer
+178,Mezzanine,Yassine Bounou,Sevilla FC,False,False,False,,Soccer
+179,Mezzanine,Gonzalo Montiel,Sevilla FC,False,False,False,,Soccer
+180,Mezzanine,Tecatito Corona,Sevilla FC,False,False,False,,Soccer
+181,Mezzanine,Joan Jordan,Sevilla FC,False,False,False,,Soccer
+182,Mezzanine,Kasper Dolberg,Sevilla FC,False,False,False,,Soccer
+183,Mezzanine,Marcao,Sevilla FC,False,False,False,,Soccer
+184,Mezzanine,Marcos Acuna,Sevilla FC,False,False,False,,Soccer
+185,Mezzanine,Rafa Mir,Sevilla FC,False,False,False,,Soccer
+186,Mezzanine,Edinson Cavani,Valencia CF,False,False,False,,Soccer
+187,Mezzanine,Gabriel Paulista,Valencia CF,False,False,False,,Soccer
+188,Mezzanine,Hugo Duro,Valencia CF,False,False,False,,Soccer
+189,Mezzanine,Ilaix Moriba,Valencia CF,False,False,False,,Soccer
+190,Mezzanine,Nico Gonzalez,Valencia CF,False,False,False,,Soccer
+191,Mezzanine,Samu Castillejo,Valencia CF,False,False,False,,Soccer
+192,Mezzanine,Samuel Lino,Valencia CF,False,False,False,,Soccer
+193,Mezzanine,Thierry Correia,Valencia CF,False,False,False,,Soccer
+194,Mezzanine,Alex Baena,Villarreal CF,False,False,False,,Soccer
+195,Mezzanine,Alfonso Pedraza,Villarreal CF,False,False,False,,Soccer
+196,Mezzanine,Arnaut Danjuma,Villarreal CF,False,False,False,,Soccer
+197,Mezzanine,Gerard Moreno,Villarreal CF,False,False,False,,Soccer
+198,Mezzanine,Giovani Lo Celso,Villarreal CF,False,False,False,,Soccer
+199,Mezzanine,Juan Foyth,Villarreal CF,False,False,False,,Soccer
+200,Mezzanine,Samuel Chukwueze,Villarreal CF,False,False,False,,Soccer
+1,Terrace,Srdan Babic,UD Almeria,False,False,False,,Soccer
+2,Terrace,Kaiky Fernandes,UD Almeria,False,False,False,,Soccer
+3,Terrace,Largie Ramazani,UD Almeria,False,False,False,,Soccer
+4,Terrace,Lucas Robertone,UD Almeria,False,False,False,,Soccer
+5,Terrace,Sergio Akieme,UD Almeria,False,False,False,,Soccer
+6,Terrace,Dani Vivian,Athletic Club,False,False,False,,Soccer
+7,Terrace,Inaki Williams,Athletic Club,False,False,False,,Soccer
+8,Terrace,Oihan Sancet,Athletic Club,False,False,False,,Soccer
+9,Terrace,Unai Simon,Athletic Club,False,False,False,,Soccer
+10,Terrace,Unai Vencedor,Athletic Club,False,False,False,,Soccer
+11,Terrace,Alvaro Morata,Atletico de Madrid,False,False,False,,Soccer
+12,Terrace,Jan Oblak,Atletico de Madrid,False,False,False,,Soccer
+13,Terrace,Joao Felix,Atletico de Madrid,False,False,False,,Soccer
+14,Terrace,Koke,Atletico de Madrid,False,False,False,,Soccer
+15,Terrace,Rodrigo de Paul,Atletico de Madrid,False,False,False,,Soccer
+16,Terrace,Aimar Oroz,CA Osasuna,False,False,False,,Soccer
+17,Terrace,Chimy Avila,CA Osasuna,False,False,False,,Soccer
+18,Terrace,David Garcia,CA Osasuna,False,False,False,,Soccer
+19,Terrace,Manu Sanchez,CA Osasuna,False,False,False,,Soccer
+20,Terrace,Ruben Garcia,CA Osasuna,False,False,False,,Soccer
+21,Terrace,Pacha Espino,Cadiz CF,False,False,False,,Soccer
+22,Terrace,Choco Lozano,Cadiz CF,False,False,False,,Soccer
+23,Terrace,Jeremias Ledesma,Cadiz CF,False,False,False,,Soccer
+24,Terrace,Brian Ocampo,Cadiz CF,False,False,False,,Soccer
+25,Terrace,Theo Bongonda,Cadiz CF,False,False,False,,Soccer
+26,Terrace,Alex Collado,Elche CF,False,False,False,,Soccer
+27,Terrace,Edgar Badia,Elche CF,False,False,False,,Soccer
+28,Terrace,Lucas Boye,Elche CF,False,False,False,,Soccer
+29,Terrace,Pol Lirola,Elche CF,False,False,False,,Soccer
+30,Terrace,Raul Guti,Elche CF,False,False,False,,Soccer
+31,Terrace,Jules Kounde,FC Barcelona,False,False,False,,Soccer
+32,Terrace,Ousmane Dembele,FC Barcelona,False,False,False,,Soccer
+33,Terrace,Pedri,FC Barcelona,False,False,False,,Soccer
+34,Terrace,Robert Lewandowski,FC Barcelona,False,False,False,,Soccer
+35,Terrace,Ronald Araujo,FC Barcelona,False,False,False,,Soccer
+36,Terrace,David Soria,Getafe CF,False,False,False,,Soccer
+37,Terrace,Djene,Getafe CF,False,False,False,,Soccer
+38,Terrace,Enes Unal,Getafe CF,False,False,False,,Soccer
+39,Terrace,Nemanja Maksimovic,Getafe CF,False,False,False,,Soccer
+40,Terrace,Portu,Getafe CF,False,False,False,,Soccer
+41,Terrace,Miguel Gutierrez,Girona FC,False,False,False,,Soccer
+42,Terrace,Oriol Romeu,Girona FC,False,False,False,,Soccer
+43,Terrace,Rodrigo Riquelme,Girona FC,False,False,False,,Soccer
+44,Terrace,Yan Couto,Girona FC,False,False,False,,Soccer
+45,Terrace,Yangel Herrera,Girona FC,False,False,False,,Soccer
+46,Terrace,Alvaro Garcia,Rayo Vallecano,False,False,False,,Soccer
+47,Terrace,Fran Garcia,Rayo Vallecano,False,False,False,,Soccer
+48,Terrace,Oscar Trejo,Rayo Vallecano,False,False,False,,Soccer
+49,Terrace,Radamel Falcao,Rayo Vallecano,False,False,False,,Soccer
+50,Terrace,Sergio Camello,Rayo Vallecano,False,False,False,,Soccer
+51,Terrace,Agustin Marchesin,RC Celta,False,False,False,,Soccer
+52,Terrace,Fran Beltran,RC Celta,False,False,False,,Soccer
+53,Terrace,Franco Cervi,RC Celta,False,False,False,,Soccer
+54,Terrace,Iago Aspas,RC Celta,False,False,False,,Soccer
+55,Terrace,Oscar Rodriguez,RC Celta,False,False,False,,Soccer
+56,Terrace,Edu Exposito,RCD Espanyol,False,False,False,,Soccer
+57,Terrace,Javi Puado,RCD Espanyol,False,False,False,,Soccer
+58,Terrace,Nico Melamed,RCD Espanyol,False,False,False,,Soccer
+59,Terrace,Alvaro Fernandez,RCD Espanyol,False,False,False,,Soccer
+60,Terrace,Vinicius Souza,RCD Espanyol,False,False,False,,Soccer
+61,Terrace,Antonio Raillo,RCD Mallorca,False,False,False,,Soccer
+62,Terrace,Iddrisu Baba,RCD Mallorca,False,False,False,,Soccer
+63,Terrace,Kang-in Lee,RCD Mallorca,False,False,False,,Soccer
+64,Terrace,Predrag Rajkovic,RCD Mallorca,False,False,False,,Soccer
+65,Terrace,Rodrigo Battaglia,RCD Mallorca,False,False,False,,Soccer
+66,Terrace,Juanmi,Real Betis,False,False,False,,Soccer
+67,Terrace,Luiz Felipe,Real Betis,False,False,False,,Soccer
+68,Terrace,Luiz Henrique,Real Betis,False,False,False,,Soccer
+69,Terrace,Nabil Fekir,Real Betis,False,False,False,,Soccer
+70,Terrace,Rui Silva,Real Betis,False,False,False,,Soccer
+71,Terrace,Aurelien Tchouameni,Real Madrid,False,False,False,,Soccer
+72,Terrace,David Alaba,Real Madrid,False,False,False,,Soccer
+73,Terrace,Luka Modric,Real Madrid,False,False,False,,Soccer
+74,Terrace,Thibaut Courtois,Real Madrid,False,False,False,,Soccer
+75,Terrace,Vinicius Jr.,Real Madrid,False,False,False,,Soccer
+76,Terrace,Aihen Munoz,Real Sociedad,False,False,False,,Soccer
+77,Terrace,Brais Mendez,Real Sociedad,False,False,False,,Soccer
+78,Terrace,Jon Karrikaburu,Real Sociedad,False,False,False,,Soccer
+79,Terrace,Takefusa Kubo,Real Sociedad,False,False,False,,Soccer
+80,Terrace,Umar Sadiq,Real Sociedad,False,False,False,,Soccer
+81,Terrace,Gonzalo Plata,R. Valladolid CF,False,False,False,,Soccer
+82,Terrace,Joaquin Fernandez,R. Valladolid CF,False,False,False,,Soccer
+83,Terrace,Monchu,R. Valladolid CF,False,False,False,,Soccer
+84,Terrace,Sergio Asenjo,R. Valladolid CF,False,False,False,,Soccer
+85,Terrace,Shon Weissman,R. Valladolid CF,False,False,False,,Soccer
+86,Terrace,Erik Lamela,Sevilla FC,False,False,False,,Soccer
+87,Terrace,Ivan Rakitic,Sevilla FC,False,False,False,,Soccer
+88,Terrace,Papu Gomez,Sevilla FC,False,False,False,,Soccer
+89,Terrace,Tanguy Nianzou,Sevilla FC,False,False,False,,Soccer
+90,Terrace,Youssef En-Nesyri,Sevilla FC,False,False,False,,Soccer
+91,Terrace,Giorgi Mamardashvili,Valencia CF,False,False,False,,Soccer
+92,Terrace,Hugo Guillamon,Valencia CF,False,False,False,,Soccer
+93,Terrace,Jesus Vazquez,Valencia CF,False,False,False,,Soccer
+94,Terrace,Jose Luis Gaya,Valencia CF,False,False,False,,Soccer
+95,Terrace,Yunus Musah,Valencia CF,False,False,False,,Soccer
+96,Terrace,Dani Parejo,Villarreal CF,False,False,False,,Soccer
+97,Terrace,Raul Albiol,Villarreal CF,False,False,False,,Soccer
+98,Terrace,Nicolas Jackson,Villarreal CF,False,False,False,,Soccer
+99,Terrace,Pau Torres,Villarreal CF,False,False,False,,Soccer
+100,Terrace,Yeremy Pino,Villarreal CF,False,False,False,,Soccer
+1,Dual Swatches,Antoine Griezmann/Joao Felix,Atletico de Madrid/Atletico de Madrid,False,False,True,,Soccer
+2,Dual Swatches,Koke/Marcos Llorente,Atletico de Madrid/Atletico de Madrid,False,False,True,,Soccer
+3,Dual Swatches,Andres Iniesta/Xavi Hernandez,FC Barcelona/FC Barcelona,False,False,True,,Soccer
+4,Dual Swatches,Jules Kounde/Ronald Araujo,FC Barcelona/FC Barcelona,False,False,True,,Soccer
+5,Dual Swatches,Gavi/Pedri,FC Barcelona/FC Barcelona,False,False,True,,Soccer
+6,Dual Swatches,Lionel Messi/Luis Suarez,FC Barcelona/FC Barcelona,False,False,True,,Soccer
+7,Dual Swatches,Rodrygo/Vinicius Jr.,Real Madrid/Real Madrid,False,False,True,,Soccer
+8,Dual Swatches,Aurelien Tchouameni/Eduardo Camavinga,Real Madrid/Real Madrid,False,False,True,,Soccer
+9,Dual Swatches,Federico Valverde/Luka Modric,Real Madrid/Real Madrid,False,False,True,,Soccer
+1,Equalizers,Inaki Williams,Athletic Club,False,False,False,,Soccer
+2,Equalizers,Angel Correa,Atletico de Madrid,False,False,False,,Soccer
+3,Equalizers,Antoine Griezmann,Atletico de Madrid,False,False,False,,Soccer
+4,Equalizers,Joao Felix,Atletico de Madrid,False,False,False,,Soccer
+5,Equalizers,Chimy Avila,CA Osasuna,False,False,False,,Soccer
+6,Equalizers,Alex Fernandez,Cadiz CF,False,False,False,,Soccer
+7,Equalizers,Lucas Boye,Elche CF,False,False,False,,Soccer
+8,Equalizers,Ansu Fati,FC Barcelona,False,False,False,,Soccer
+9,Equalizers,Raphinha,FC Barcelona,False,False,False,,Soccer
+10,Equalizers,Robert Lewandowski,FC Barcelona,False,False,False,,Soccer
+11,Equalizers,Borja Mayoral,Getafe CF,False,False,False,,Soccer
+12,Equalizers,Taty Castellanos,Girona FC,False,False,False,,Soccer
+13,Equalizers,Radamel Falcao,Rayo Vallecano,False,False,False,,Soccer
+14,Equalizers,Iago Aspas,RC Celta,False,False,False,,Soccer
+15,Equalizers,Joselu,RCD Espanyol,False,False,False,,Soccer
+16,Equalizers,Kang-in Lee,RCD Mallorca,False,False,False,,Soccer
+17,Equalizers,Nabil Fekir,Real Betis,False,False,False,,Soccer
+18,Equalizers,Karim Benzema,Real Madrid,False,False,False,,Soccer
+19,Equalizers,Rodrygo,Real Madrid,False,False,False,,Soccer
+20,Equalizers,Vinicius Jr.,Real Madrid,False,False,False,,Soccer
+21,Equalizers,Takefusa Kubo,Real Sociedad,False,False,False,,Soccer
+22,Equalizers,Shon Weissman,R. Valladolid CF,False,False,False,,Soccer
+23,Equalizers,Youssef En-Nesyri,Sevilla FC,False,False,False,,Soccer
+24,Equalizers,Edinson Cavani,Valencia CF,False,False,False,,Soccer
+25,Equalizers,Gerard Moreno,Villarreal CF,False,False,False,,Soccer
+1,Jumbo Swatches,Alvaro Morata,Atletico de Madrid,False,False,True,,Soccer
+2,Jumbo Swatches,Diego Costa,Atletico de Madrid,False,False,True,,Soccer
+3,Jumbo Swatches,Andres Iniesta,FC Barcelona,False,False,True,,Soccer
+4,Jumbo Swatches,Ansu Fati,FC Barcelona,False,False,True,,Soccer
+5,Jumbo Swatches,Cesc Fabregas,FC Barcelona,False,False,True,,Soccer
+6,Jumbo Swatches,Ferran Torres,FC Barcelona,False,False,True,,Soccer
+7,Jumbo Swatches,Frenkie de Jong,FC Barcelona,False,False,True,,Soccer
+8,Jumbo Swatches,Gerard Pique,FC Barcelona,False,False,True,,Soccer
+9,Jumbo Swatches,Jules Kounde,FC Barcelona,False,False,True,,Soccer
+10,Jumbo Swatches,Lionel Messi,FC Barcelona,False,False,True,,Soccer
+11,Jumbo Swatches,Marc-Andre ter Stegen,FC Barcelona,False,False,True,,Soccer
+12,Jumbo Swatches,Neymar Jr,FC Barcelona,False,False,True,,Soccer
+13,Jumbo Swatches,Ronald Araujo,FC Barcelona,False,False,True,,Soccer
+14,Jumbo Swatches,Iago Aspas,RC Celta,False,False,True,,Soccer
+15,Jumbo Swatches,Andres Guardado,Real Betis,False,False,True,,Soccer
+16,Jumbo Swatches,Arjen Robben,Real Madrid,False,False,True,,Soccer
+17,Jumbo Swatches,Aurelien Tchouameni,Real Madrid,False,False,True,,Soccer
+18,Jumbo Swatches,Eder Militao,Real Madrid,False,False,True,,Soccer
+19,Jumbo Swatches,Eduardo Camavinga,Real Madrid,False,False,True,,Soccer
+20,Jumbo Swatches,Iker Casillas,Real Madrid,False,False,True,,Soccer
+21,Jumbo Swatches,Karim Benzema,Real Madrid,False,False,True,,Soccer
+22,Jumbo Swatches,Luka Modric,Real Madrid,False,False,True,,Soccer
+23,Jumbo Swatches,Rodrygo,Real Madrid,False,False,True,,Soccer
+24,Jumbo Swatches,Toni Kroos,Real Madrid,False,False,True,,Soccer
+25,Jumbo Swatches,Vinicius Jr.,Real Madrid,False,False,True,,Soccer
+26,Jumbo Swatches,Isco,Sevilla FC,False,False,True,,Soccer
+27,Jumbo Swatches,Ivan Rakitic,Sevilla FC,False,False,True,,Soccer
+28,Jumbo Swatches,David Villa,Valencia CF,False,False,True,,Soccer
+29,Jumbo Swatches,Juan Mata,Valencia CF,False,False,True,,Soccer
+30,Jumbo Swatches,Santi Cazorla,Villarreal CF,False,False,True,,Soccer
+1,Pitchside Signatures,Iker Muniain,Athletic Club,False,True,False,,Soccer
+2,Pitchside Signatures,Unai Simon,Athletic Club,False,True,False,,Soccer
+3,Pitchside Signatures,Angel Correa,Atletico de Madrid,False,True,False,,Soccer
+4,Pitchside Signatures,Bernd Schuster,Real Madrid,False,True,False,,Soccer
+5,Pitchside Signatures,Rodrigo de Paul,Atletico de Madrid,False,True,False,,Soccer
+6,Pitchside Signatures,Tiago,Atletico de Madrid,False,True,False,,Soccer
+7,Pitchside Signatures,Yannick Carrasco,Atletico de Madrid,False,True,False,,Soccer
+8,Pitchside Signatures,Sergio Herrera,CA Osasuna,False,True,False,,Soccer
+9,Pitchside Signatures,Arturo Vidal,FC Barcelona,False,True,False,,Soccer
+11,Pitchside Signatures,Marc Overmars,FC Barcelona,False,True,False,,Soccer
+12,Pitchside Signatures,Pierre-Emerick Aubameyang,FC Barcelona,False,True,False,,Soccer
+13,Pitchside Signatures,Rafael Marquez,FC Barcelona,False,True,False,,Soccer
+14,Pitchside Signatures,Thiago Motta,FC Barcelona,False,True,False,,Soccer
+15,Pitchside Signatures,Xavi Hernandez,FC Barcelona,False,True,False,,Soccer
+16,Pitchside Signatures,Ansu Fati,FC Barcelona,False,True,False,,Soccer
+17,Pitchside Signatures,Stole Dimitrievski,Rayo Vallecano,False,True,False,,Soccer
+18,Pitchside Signatures,Javi Galan,RC Celta,False,True,False,,Soccer
+19,Pitchside Signatures,Ronaldo,FC Barcelona,False,True,False,,Soccer
+20,Pitchside Signatures,Luiz Felipe,Real Betis,False,True,False,,Soccer
+21,Pitchside Signatures,Cristiano Ronaldo,Real Madrid,False,True,False,,Soccer
+22,Pitchside Signatures,Danilo,Real Madrid,False,True,False,,Soccer
+23,Pitchside Signatures,David Beckham,Real Madrid,False,True,False,,Soccer
+24,Pitchside Signatures,David Silva,Real Sociedad,False,True,False,,Soccer
+25,Pitchside Signatures,Rodrygo,Real Madrid,False,True,False,,Soccer
+26,Pitchside Signatures,Vinicius Jr.,Real Madrid,False,True,False,,Soccer
+27,Pitchside Signatures,Fernando Torres,Atletico de Madrid,False,True,False,,Soccer
+28,Pitchside Signatures,Pedri,FC Barcelona,False,True,False,,Soccer
+29,Pitchside Signatures,Jorge Cuenca,Villarreal CF,False,True,False,,Soccer
+30,Pitchside Signatures,Eduardo Camavinga,Real Madrid,False,True,False,,Soccer
+1,Select Future,Kaiky Fernandes,UD Almeria,False,False,False,,Soccer
+2,Select Future,Largie Ramazani,UD Almeria,False,False,False,,Soccer
+3,Select Future,Nico Williams,Athletic Club,False,False,False,,Soccer
+4,Select Future,Unai Vencedor,Athletic Club,False,False,False,,Soccer
+5,Select Future,Matheus Cunha,Atletico de Madrid,False,False,False,,Soccer
+6,Select Future,Abde Ezzalzouli,CA Osasuna,False,False,False,,Soccer
+7,Select Future,Victor Chust,Cadiz CF,False,False,False,,Soccer
+8,Select Future,Alejandro Balde,FC Barcelona,False,False,False,,Soccer
+9,Select Future,Gavi,FC Barcelona,False,False,False,,Soccer
+10,Select Future,Pablo Torre,FC Barcelona,False,False,False,,Soccer
+11,Select Future,Arnau Martinez,Girona FC,False,False,False,,Soccer
+12,Select Future,Reinier,Girona FC,False,False,False,,Soccer
+13,Select Future,Sergio Camello,Rayo Vallecano,False,False,False,,Soccer
+14,Select Future,Jorgen Strand Larsen,RC Celta,False,False,False,,Soccer
+15,Select Future,Gabri Veiga,RC Celta,False,False,False,,Soccer
+16,Select Future,Nico Melamed,RCD Espanyol,False,False,False,,Soccer
+17,Select Future,Luiz Henrique,Real Betis,False,False,False,,Soccer
+18,Select Future,Eduardo Camavinga,Real Madrid,False,False,False,,Soccer
+19,Select Future,Mohamed-Ali Cho,Real Sociedad,False,False,False,,Soccer
+20,Select Future,Robert Navarro,Real Sociedad,False,False,False,,Soccer
+21,Select Future,Gonzalo Plata,R. Valladolid CF,False,False,False,,Soccer
+22,Select Future,Giorgi Mamardashvili,Valencia CF,False,False,False,,Soccer
+23,Select Future,Nico Gonzalez,Valencia CF,False,False,False,,Soccer
+24,Select Future,Samuel Lino,Valencia CF,False,False,False,,Soccer
+25,Select Future,Alex Baena,Villarreal CF,False,False,False,,Soccer
+1,Select Memorabilia,Alvaro Morata,Atletico de Madrid,False,False,True,,Soccer
+2,Select Memorabilia,Diego Costa,Atletico de Madrid,False,False,True,,Soccer
+3,Select Memorabilia,Andres Iniesta,FC Barcelona,False,False,True,,Soccer
+4,Select Memorabilia,Ansu Fati,FC Barcelona,False,False,True,,Soccer
+5,Select Memorabilia,Cesc Fabregas,FC Barcelona,False,False,True,,Soccer
+6,Select Memorabilia,Ferran Torres,FC Barcelona,False,False,True,,Soccer
+7,Select Memorabilia,Frenkie de Jong,FC Barcelona,False,False,True,,Soccer
+8,Select Memorabilia,Gerard Pique,FC Barcelona,False,False,True,,Soccer
+9,Select Memorabilia,Jules Kounde,FC Barcelona,False,False,True,,Soccer
+10,Select Memorabilia,Lionel Messi,FC Barcelona,False,False,True,,Soccer
+11,Select Memorabilia,Marc-Andre ter Stegen,FC Barcelona,False,False,True,,Soccer
+12,Select Memorabilia,Neymar Jr,FC Barcelona,False,False,True,,Soccer
+13,Select Memorabilia,Ronald Araujo,FC Barcelona,False,False,True,,Soccer
+14,Select Memorabilia,Iago Aspas,RC Celta,False,False,True,,Soccer
+15,Select Memorabilia,Andres Guardado,Real Betis,False,False,True,,Soccer
+16,Select Memorabilia,Arjen Robben,Real Madrid,False,False,True,,Soccer
+17,Select Memorabilia,Aurelien Tchouameni,Real Madrid,False,False,True,,Soccer
+18,Select Memorabilia,Eder Militao,Real Madrid,False,False,True,,Soccer
+19,Select Memorabilia,Eduardo Camavinga,Real Madrid,False,False,True,,Soccer
+20,Select Memorabilia,Iker Casillas,Real Madrid,False,False,True,,Soccer
+21,Select Memorabilia,Karim Benzema,Real Madrid,False,False,True,,Soccer
+22,Select Memorabilia,Luka Modric,Real Madrid,False,False,True,,Soccer
+23,Select Memorabilia,Rodrygo,Real Madrid,False,False,True,,Soccer
+24,Select Memorabilia,Toni Kroos,Real Madrid,False,False,True,,Soccer
+25,Select Memorabilia,Vinicius Jr.,Real Madrid,False,False,True,,Soccer
+26,Select Memorabilia,Isco,Sevilla FC,False,False,True,,Soccer
+27,Select Memorabilia,Ivan Rakitic,Sevilla FC,False,False,True,,Soccer
+28,Select Memorabilia,David Villa,Valencia CF,False,False,True,,Soccer
+29,Select Memorabilia,Juan Mata,Valencia CF,False,False,True,,Soccer
+30,Select Memorabilia,Santi Cazorla,Villarreal CF,False,False,True,,Soccer
+1,Select Signatures,Iker Muniain,Athletic Club,False,True,False,,Soccer
+2,Select Signatures,Unai Simon,Athletic Club,False,True,False,,Soccer
+3,Select Signatures,Gareth Bale,Real Madrid,False,True,False,,Soccer
+4,Select Signatures,Gerard Pique,FC Barcelona,False,True,False,,Soccer
+5,Select Signatures,Rodrigo de Paul,Atletico de Madrid,False,True,False,,Soccer
+6,Select Signatures,Tiago,Atletico de Madrid,False,True,False,,Soccer
+7,Select Signatures,Yannick Carrasco,Atletico de Madrid,False,True,False,,Soccer
+8,Select Signatures,Sergio Herrera,CA Osasuna,False,True,False,,Soccer
+9,Select Signatures,Roberto Ayala,Valencia CF,False,True,False,,Soccer
+11,Select Signatures,Rodrigo Riquelme,Girona FC,False,True,False,,Soccer
+12,Select Signatures,Pierre-Emerick Aubameyang,FC Barcelona,False,True,False,,Soccer
+13,Select Signatures,Philippe Coutinho,FC Barcelona,False,True,False,,Soccer
+14,Select Signatures,Thiago Motta,FC Barcelona,False,True,False,,Soccer
+15,Select Signatures,Xavi Hernandez,FC Barcelona,False,True,False,,Soccer
+16,Select Signatures,Diego Forlan,Atletico de Madrid,False,True,False,,Soccer
+17,Select Signatures,Stole Dimitrievski,Rayo Vallecano,False,True,False,,Soccer
+18,Select Signatures,Javi Galan,RC Celta,False,True,False,,Soccer
+19,Select Signatures,Cesar Azpilicueta,CA Osasuna,False,True,False,,Soccer
+20,Select Signatures,Giorgi Mamardashvili,Valencia CF,False,True,False,,Soccer
+21,Select Signatures,Cristiano Ronaldo,Real Madrid,False,True,False,,Soccer
+22,Select Signatures,David de Gea,Atletico de Madrid,False,True,False,,Soccer
+23,Select Signatures,David Beckham,Real Madrid,False,True,False,,Soccer
+24,Select Signatures,Eduardo Camavinga,Real Madrid,False,True,False,,Soccer
+25,Select Signatures,Rodrygo,Real Madrid,False,True,False,,Soccer
+26,Select Signatures,Vinicius Jr.,Real Madrid,False,True,False,,Soccer
+27,Select Signatures,Mohamed-Ali Cho,Real Sociedad,False,True,False,,Soccer
+28,Select Signatures,Michael Laudrup,Real Madrid,False,True,False,,Soccer
+29,Select Signatures,Jorge Cuenca,Villarreal CF,False,True,False,,Soccer
+30,Select Signatures,Ricardo Carvalho,Real Madrid,False,True,False,,Soccer
+1,Select Stars,Iker Muniain,Athletic Club,False,False,False,,Soccer
+2,Select Stars,Unai Simon,Athletic Club,False,False,False,,Soccer
+3,Select Stars,Jan Oblak,Atletico de Madrid,False,False,False,,Soccer
+4,Select Stars,Koke,Atletico de Madrid,False,False,False,,Soccer
+5,Select Stars,Rodrigo de Paul,Atletico de Madrid,False,False,False,,Soccer
+6,Select Stars,Jon Moncayola,CA Osasuna,False,False,False,,Soccer
+7,Select Stars,Ferran Torres,FC Barcelona,False,False,False,,Soccer
+8,Select Stars,Frenkie de Jong,FC Barcelona,False,False,False,,Soccer
+9,Select Stars,Marc-Andre ter Stegen,FC Barcelona,False,False,False,,Soccer
+10,Select Stars,Pedri,FC Barcelona,False,False,False,,Soccer
+11,Select Stars,Enes Unal,Getafe CF,False,False,False,,Soccer
+12,Select Stars,Juanmi,Real Betis,False,False,False,,Soccer
+13,Select Stars,David Alaba,Real Madrid,False,False,False,,Soccer
+14,Select Stars,Federico Valverde,Real Madrid,False,False,False,,Soccer
+15,Select Stars,Marco Asensio,Real Madrid,False,False,False,,Soccer
+16,Select Stars,Thibaut Courtois,Real Madrid,False,False,False,,Soccer
+17,Select Stars,Toni Kroos,Real Madrid,False,False,False,,Soccer
+18,Select Stars,Alex Remiro,Real Sociedad,False,False,False,,Soccer
+19,Select Stars,Aritz Elustondo,Real Sociedad,False,False,False,,Soccer
+20,Select Stars,David Silva,Real Sociedad,False,False,False,,Soccer
+21,Select Stars,Yassine Bounou,Sevilla FC,False,False,False,,Soccer
+22,Select Stars,Ivan Rakitic,Sevilla FC,False,False,False,,Soccer
+23,Select Stars,Hugo Duro,Valencia CF,False,False,False,,Soccer
+24,Select Stars,Arnaut Danjuma,Villarreal CF,False,False,False,,Soccer
+25,Select Stars,Pau Torres,Villarreal CF,False,False,False,,Soccer
+1,Select Swatches,Alvaro Morata,Atletico de Madrid,False,False,True,,Soccer
+2,Select Swatches,Diego Costa,Atletico de Madrid,False,False,True,,Soccer
+3,Select Swatches,Andres Iniesta,FC Barcelona,False,False,True,,Soccer
+4,Select Swatches,Ansu Fati,FC Barcelona,False,False,True,,Soccer
+5,Select Swatches,Cesc Fabregas,FC Barcelona,False,False,True,,Soccer
+6,Select Swatches,Ferran Torres,FC Barcelona,False,False,True,,Soccer
+7,Select Swatches,Frenkie de Jong,FC Barcelona,False,False,True,,Soccer
+8,Select Swatches,Gerard Pique,FC Barcelona,False,False,True,,Soccer
+9,Select Swatches,Jules Kounde,FC Barcelona,False,False,True,,Soccer
+10,Select Swatches,Lionel Messi,FC Barcelona,False,False,True,,Soccer
+11,Select Swatches,Marc-Andre ter Stegen,FC Barcelona,False,False,True,,Soccer
+12,Select Swatches,Neymar Jr,FC Barcelona,False,False,True,,Soccer
+13,Select Swatches,Ronald Araujo,FC Barcelona,False,False,True,,Soccer
+14,Select Swatches,Iago Aspas,RC Celta,False,False,True,,Soccer
+15,Select Swatches,Andres Guardado,Real Betis,False,False,True,,Soccer
+16,Select Swatches,Arjen Robben,Real Madrid,False,False,True,,Soccer
+17,Select Swatches,Aurelien Tchouameni,Real Madrid,False,False,True,,Soccer
+18,Select Swatches,Eder Militao,Real Madrid,False,False,True,,Soccer
+19,Select Swatches,Eduardo Camavinga,Real Madrid,False,False,True,,Soccer
+20,Select Swatches,Iker Casillas,Real Madrid,False,False,True,,Soccer
+21,Select Swatches,Karim Benzema,Real Madrid,False,False,True,,Soccer
+22,Select Swatches,Luka Modric,Real Madrid,False,False,True,,Soccer
+23,Select Swatches,Rodrygo,Real Madrid,False,False,True,,Soccer
+24,Select Swatches,Toni Kroos,Real Madrid,False,False,True,,Soccer
+25,Select Swatches,Vinicius Jr.,Real Madrid,False,False,True,,Soccer
+26,Select Swatches,Isco,Sevilla FC,False,False,True,,Soccer
+27,Select Swatches,Ivan Rakitic,Sevilla FC,False,False,True,,Soccer
+28,Select Swatches,David Villa,Valencia CF,False,False,True,,Soccer
+29,Select Swatches,Juan Mata,Valencia CF,False,False,True,,Soccer
+30,Select Swatches,Santi Cazorla,Villarreal CF,False,False,True,,Soccer
+1,Signatures,Iker Muniain,Athletic Club,False,True,False,,Soccer
+2,Signatures,Unai Simon,Athletic Club,False,True,False,,Soccer
+3,Signatures,Zinedine Zidane,Real Madrid,False,True,False,,Soccer
+4,Signatures,Rivaldo,FC Barcelona,False,True,False,,Soccer
+5,Signatures,Rodrigo de Paul,Atletico de Madrid,False,True,False,,Soccer
+6,Signatures,Tiago,Atletico de Madrid,False,True,False,,Soccer
+7,Signatures,Yannick Carrasco,Atletico de Madrid,False,True,False,,Soccer
+8,Signatures,Sergio Herrera,CA Osasuna,False,True,False,,Soccer
+9,Signatures,Gonzalo Plata,R. Valladolid CF,False,True,False,,Soccer
+11,Signatures,Ronald Koeman,FC Barcelona,False,True,False,,Soccer
+12,Signatures,Pierre-Emerick Aubameyang,FC Barcelona,False,True,False,,Soccer
+13,Signatures,Diego Carlos,Sevilla FC,False,True,False,,Soccer
+14,Signatures,Thiago Motta,FC Barcelona,False,True,False,,Soccer
+15,Signatures,Xavi Hernandez,FC Barcelona,False,True,False,,Soccer
+16,Signatures,Hector Bellerin,FC Barcelona,False,True,False,,Soccer
+17,Signatures,Stole Dimitrievski,Rayo Vallecano,False,True,False,,Soccer
+18,Signatures,Javi Galan,RC Celta,False,True,False,,Soccer
+19,Signatures,Yaya Toure,FC Barcelona,False,True,False,,Soccer
+20,Signatures,Pablo Aimar,Valencia CF,False,True,False,,Soccer
+21,Signatures,Cristiano Ronaldo,Real Madrid,False,True,False,,Soccer
+22,Signatures,Gavi,FC Barcelona,False,True,False,,Soccer
+23,Signatures,David Beckham,Real Madrid,False,True,False,,Soccer
+24,Signatures,Eduardo Camavinga,Real Madrid,False,True,False,,Soccer
+25,Signatures,Rodrygo,Real Madrid,False,True,False,,Soccer
+26,Signatures,Vinicius Jr.,Real Madrid,False,True,False,,Soccer
+27,Signatures,Yeremy Pino,Villarreal CF,False,True,False,,Soccer
+28,Signatures,Hristo Stoichkov,FC Barcelona,False,True,False,,Soccer
+29,Signatures,Jorge Cuenca,Villarreal CF,False,True,False,,Soccer
+30,Signatures,Luis Figo,FC Barcelona,False,True,False,,Soccer
+1,Stained Glass,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+2,Stained Glass,Cristiano Ronaldo,Real Madrid,False,False,False,,Soccer
+3,Stained Glass,Lazaro Vinicius,UD Almeria,False,False,False,,Soccer
+4,Stained Glass,Unai Simon,Athletic Club,False,False,False,,Soccer
+5,Stained Glass,Alvaro Morata,Atletico de Madrid,False,False,False,,Soccer
+6,Stained Glass,Antoine Griezmann,Atletico de Madrid,False,False,False,,Soccer
+7,Stained Glass,Jan Oblak,Atletico de Madrid,False,False,False,,Soccer
+8,Stained Glass,Jose Maria Gimenez,Atletico de Madrid,False,False,False,,Soccer
+9,Stained Glass,Marcos Llorente,Atletico de Madrid,False,False,False,,Soccer
+10,Stained Glass,Ansu Fati,FC Barcelona,False,False,False,,Soccer
+11,Stained Glass,Ferran Torres,FC Barcelona,False,False,False,,Soccer
+12,Stained Glass,Gavi,FC Barcelona,False,False,False,,Soccer
+13,Stained Glass,Jules Kounde,FC Barcelona,False,False,False,,Soccer
+14,Stained Glass,Marc-Andre ter Stegen,FC Barcelona,False,False,False,,Soccer
+15,Stained Glass,Pedri,FC Barcelona,False,False,False,,Soccer
+16,Stained Glass,Raphinha,FC Barcelona,False,False,False,,Soccer
+17,Stained Glass,Robert Lewandowski,FC Barcelona,False,False,False,,Soccer
+18,Stained Glass,Aurelien Tchouameni,Real Madrid,False,False,False,,Soccer
+19,Stained Glass,David Alaba,Real Madrid,False,False,False,,Soccer
+20,Stained Glass,Karim Benzema,Real Madrid,False,False,False,,Soccer
+21,Stained Glass,Luka Modric,Real Madrid,False,False,False,,Soccer
+22,Stained Glass,Rodrygo,Real Madrid,False,False,False,,Soccer
+23,Stained Glass,Toni Kroos,Real Madrid,False,False,False,,Soccer
+24,Stained Glass,Vinicius Jr.,Real Madrid,False,False,False,,Soccer
+25,Stained Glass,Alex Baena,Villarreal CF,False,False,False,,Soccer
+26,Stained Glass,Mohamed-Ali Cho,Real Sociedad,False,False,False,,Soccer
+27,Stained Glass,Yunus Musah,Valencia CF,False,False,False,,Soccer
+28,Stained Glass,Arnaut Danjuma,Villarreal CF,False,False,False,,Soccer
+29,Stained Glass,Gerard Moreno,Villarreal CF,False,False,False,,Soccer
+30,Stained Glass,Yeremy Pino,Villarreal CF,False,False,False,,Soccer
+1,Team Badges,UD Almeria,UD Almeria,False,False,False,,Soccer
+2,Team Badges,Athletic Club,Athletic Club,False,False,False,,Soccer
+3,Team Badges,Atletico de Madrid,Atletico de Madrid,False,False,False,,Soccer
+4,Team Badges,CA Osasuna,CA Osasuna,False,False,False,,Soccer
+5,Team Badges,Cadiz CF,Cadiz CF,False,False,False,,Soccer
+6,Team Badges,Elche CF,Elche CF,False,False,False,,Soccer
+7,Team Badges,FC Barcelona,FC Barcelona,False,False,False,,Soccer
+8,Team Badges,Getafe CF,Getafe CF,False,False,False,,Soccer
+9,Team Badges,Girona FC,Girona FC,False,False,False,,Soccer
+10,Team Badges,Rayo Vallecano,Rayo Vallecano,False,False,False,,Soccer
+11,Team Badges,RC Celta,RC Celta,False,False,False,,Soccer
+12,Team Badges,RCD Espanyol,RCD Espanyol,False,False,False,,Soccer
+13,Team Badges,RCD Mallorca,RCD Mallorca,False,False,False,,Soccer
+14,Team Badges,Real Betis,Real Betis,False,False,False,,Soccer
+15,Team Badges,Real Madrid,Real Madrid,False,False,False,,Soccer
+16,Team Badges,Real Sociedad,Real Sociedad,False,False,False,,Soccer
+17,Team Badges,R. Valladolid CF,R. Valladolid CF,False,False,False,,Soccer
+18,Team Badges,Sevilla FC,Sevilla FC,False,False,False,,Soccer
+19,Team Badges,Valencia CF,Valencia CF,False,False,False,,Soccer
+20,Team Badges,Villarreal CF,Villarreal CF,False,False,False,,Soccer
+1,Unstoppable,Alex Berenguer,Athletic Club,False,False,False,,Soccer
+2,Unstoppable,Oihan Sancet,Athletic Club,False,False,False,,Soccer
+3,Unstoppable,Jose Maria Gimenez,Atletico de Madrid,False,False,False,,Soccer
+4,Unstoppable,Nahuel Molina,Atletico de Madrid,False,False,False,,Soccer
+5,Unstoppable,Thomas Lemar,Atletico de Madrid,False,False,False,,Soccer
+6,Unstoppable,Eric Garcia,FC Barcelona,False,False,False,,Soccer
+7,Unstoppable,Jules Kounde,FC Barcelona,False,False,False,,Soccer
+8,Unstoppable,Ousmane Dembele,FC Barcelona,False,False,False,,Soccer
+9,Unstoppable,Sergio Busquets,FC Barcelona,False,False,False,,Soccer
+10,Unstoppable,Mauro Arambarri,Getafe CF,False,False,False,,Soccer
+11,Unstoppable,Cristhian Stuani,Girona FC,False,False,False,,Soccer
+12,Unstoppable,Fran Garcia,Rayo Vallecano,False,False,False,,Soccer
+13,Unstoppable,Fran Beltran,RC Celta,False,False,False,,Soccer
+14,Unstoppable,Vedat Muriqi,RCD Mallorca,False,False,False,,Soccer
+15,Unstoppable,Sergio Canales,Real Betis,False,False,False,,Soccer
+16,Unstoppable,Aurelien Tchouameni,Real Madrid,False,False,False,,Soccer
+17,Unstoppable,Eder Militao,Real Madrid,False,False,False,,Soccer
+18,Unstoppable,Luka Modric,Real Madrid,False,False,False,,Soccer
+19,Unstoppable,Mikel Merino,Real Sociedad,False,False,False,,Soccer
+20,Unstoppable,Joan Jordan,Sevilla FC,False,False,False,,Soccer
+21,Unstoppable,Papu Gomez,Sevilla FC,False,False,False,,Soccer
+22,Unstoppable,Thierry Correia,Valencia CF,False,False,False,,Soccer
+23,Unstoppable,Yunus Musah,Valencia CF,False,False,False,,Soccer
+24,Unstoppable,Samuel Chukwueze,Villarreal CF,False,False,False,,Soccer
+25,Unstoppable,Yeremy Pino,Villarreal CF,False,False,False,,Soccer
+1,Visionary,Lionel Messi,FC Barcelona,False,False,False,,Soccer
+2,Visionary,Cristiano Ronaldo,Real Madrid,False,False,False,,Soccer
+3,Visionary,Angel Correa,Atletico de Madrid,False,False,False,,Soccer
+4,Visionary,Joao Felix,Atletico de Madrid,False,False,False,,Soccer
+5,Visionary,Ansu Fati,FC Barcelona,False,False,False,,Soccer
+6,Visionary,Frenkie de Jong,FC Barcelona,False,False,False,,Soccer
+7,Visionary,Gavi,FC Barcelona,False,False,False,,Soccer
+8,Visionary,Marc-Andre ter Stegen,FC Barcelona,False,False,False,,Soccer
+9,Visionary,Ousmane Dembele,FC Barcelona,False,False,False,,Soccer
+10,Visionary,Pedri,FC Barcelona,False,False,False,,Soccer
+11,Visionary,Robert Lewandowski,FC Barcelona,False,False,False,,Soccer
+12,Visionary,Ronald Araujo,FC Barcelona,False,False,False,,Soccer
+13,Visionary,Nicolas Jackson,Villarreal CF,False,False,False,,Soccer
+14,Visionary,Aurelien Tchouameni,Real Madrid,False,False,False,,Soccer
+15,Visionary,Eder Militao,Real Madrid,False,False,False,,Soccer
+16,Visionary,Eduardo Camavinga,Real Madrid,False,False,False,,Soccer
+17,Visionary,Federico Valverde,Real Madrid,False,False,False,,Soccer
+18,Visionary,Karim Benzema,Real Madrid,False,False,False,,Soccer
+19,Visionary,Thibaut Courtois,Real Madrid,False,False,False,,Soccer
+20,Visionary,Vinicius Jr.,Real Madrid,False,False,False,,Soccer
+21,Visionary,Alex Baena,Villarreal CF,False,False,False,,Soccer
+22,Visionary,Nico Gonzalez,Valencia CF,False,False,False,,Soccer
+23,Visionary,Gerard Moreno,Villarreal CF,False,False,False,,Soccer
+24,Visionary,Pau Torres,Villarreal CF,False,False,False,,Soccer
+25,Visionary,Yeremy Pino,Villarreal CF,False,False,False,,Soccer
