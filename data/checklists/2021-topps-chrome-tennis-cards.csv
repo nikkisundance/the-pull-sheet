@@ -1,0 +1,241 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Pablo Andújar,,False,False,False,,Tennis
+2,Base,Tracy Austin,,False,False,False,,Tennis
+3,Base,Peaches Bartkowicz,,False,False,False,,Tennis
+4,Base,Nikoloz Basilashvili,,False,False,False,,Tennis
+5,Base,Aljaž Bedene,,False,False,False,,Tennis
+6,Base,Jonas Björkman,,False,False,False,,Tennis
+7,Base,Nick Bollettieri,,False,False,False,,Tennis
+8,Base,Jennifer Brady,,False,False,False,,Tennis
+9,Base,Bob Bryan,,False,False,False,,Tennis
+10,Base,Alexander Bublik,,False,False,False,,Tennis
+11,Base,Rosie Casals,,False,False,False,,Tennis
+12,Base,Michael Chang,,False,False,False,,Tennis
+13,Base,Jim Courier,,False,False,False,,Tennis
+14,Base,Judy Dalton AM,,False,False,False,,Tennis
+15,Base,Alejandro Davidovich Fokina,,False,False,False,,Tennis
+16,Base,Alex de Minaur,,False,False,False,,Tennis
+17,Base,Laslo Đere,,False,False,False,,Tennis
+18,Base,Grigor Dimitrov,,False,False,False,,Tennis
+19,Base,Misaki Doi,,False,False,False,,Tennis
+20,Base,Cliff Drysdale,,False,False,False,,Tennis
+21,Base,Françoise Dürr,,False,False,False,,Tennis
+22,Base,Stefan Edberg,,False,False,False,,Tennis
+23,Base,Ken Rosewall,,False,False,False,,Tennis
+24,Base,Gigi Fernández,,False,False,False,,Tennis
+25,Base,Richard Gasquet,,False,False,False,,Tennis
+26,Base,David Goffin,,False,False,False,,Tennis
+27,Base,David Hall,,False,False,False,,Tennis
+28,Base,Daniela Hantuchová,,False,False,False,,Tennis
+29,Base,Martina Hingis,,False,False,False,,Tennis
+30,Base,Su-Wei Hsieh,,False,False,False,,Tennis
+31,Base,Ana Ivanović,,False,False,False,,Tennis
+32,Base,Yevgeny Kafelnikov,,False,False,False,,Tennis
+33,Base,Monique Kalkman-Van den Bosch,,False,False,False,,Tennis
+34,Base,Madison Keys,,False,False,False,,Tennis
+35,Base,Billie Jean King,,False,False,False,,Tennis
+36,Base,Jan Kodeš,,False,False,False,,Tennis
+37,Base,Anett Kontaveit,,False,False,False,,Tennis
+38,Base,Rod Laver,,False,False,False,,Tennis
+39,Base,Jan-Lennard Struff,,False,False,False,,Tennis
+40,Base,Ann Li,,False,False,False,,Tennis
+41,Base,Hana Mandlíková,,False,False,False,,Tennis
+42,Base,Conchita Martínez,,False,False,False,,Tennis
+43,Base,Amélie Mauresmo,,False,False,False,,Tennis
+44,Base,Mackie McDonald,,False,False,False,,Tennis
+45,Base,Christina McHale,,False,False,False,,Tennis
+46,Base,Caty McNally,,False,False,False,,Tennis
+47,Base,Elise Mertens,,False,False,False,,Tennis
+48,Base,Corentin Moutet,,False,False,False,,Tennis
+49,Base,John Newcombe,,False,False,False,,Tennis
+50,Base,Yannick Noah,,False,False,False,,Tennis
+51,Base,Charles Pasarell,,False,False,False,,Tennis
+52,Base,Guido Pella,,False,False,False,,Tennis
+53,Base,Bernarda Pera,,False,False,False,,Tennis
+54,Base,Kristy Pigeon,,False,False,False,,Tennis
+55,Base,Karolína Plíšková,,False,False,False,,Tennis
+56,Base,Nadia Podoroska,,False,False,False,,Tennis
+57,Base,Pat Rafter,,False,False,False,,Tennis
+58,Base,Kerry Melville Reid,,False,False,False,,Tennis
+59,Base,Nancy Richey,,False,False,False,,Tennis
+60,Base,Pete Sampras,,False,False,False,,Tennis
+61,Base,Pam Shriver,,False,False,False,,Tennis
+62,Base,Stan Smith,,False,False,False,,Tennis
+63,Base,Lorenzo Sonego,,False,False,False,,Tennis
+64,Base,Michael Stich,,False,False,False,,Tennis
+65,Base,Helena Suková,,False,False,False,,Tennis
+66,Base,Frances Tiafoe,,False,False,False,,Tennis
+67,Base,Martina Trevisan,,False,False,False,,Tennis
+68,Base,Jiří Veselý,,False,False,False,,Tennis
+69,Base,Thiago Seyboth Wild,,False,False,False,,Tennis
+70,Base,Lin Zhu,,False,False,False,,Tennis
+71,Base,Valerie Ziegenfuss,,False,False,False,,Tennis
+72,Base,Taylah Preston,,False,False,False,,Tennis
+73,Base,Mike Bryan,,False,False,False,,Tennis
+74,Base,Simona Halep,,False,False,False,,Tennis
+75,Base,Harold Mayot,,False,False,False,,Tennis
+76,Base,Mitchell Krueger,,False,False,False,,Tennis
+77,Base,Juan Manuel Cerúndolo,,False,False,False,,Tennis
+78,Base,Max Purcell,,False,False,False,,Tennis
+79,Base,Mark Woodforde,,False,False,False,,Tennis
+80,Base,Margaret Smith Court,,False,False,False,,Tennis
+81,Base,Arthur Fils,,False,False,False,,Tennis
+82,Base,Leandro Riedi,,False,False,False,,Tennis
+83,Base,Katie Volynets,,False,False,False,,Tennis
+84,Base,Frew McMillan,,False,False,False,,Tennis
+85,Base,Juan Ignacio Londero,,False,False,False,,Tennis
+86,Base,Brad Parks,,False,False,False,,Tennis
+87,Base,Donald Dell,,False,False,False,,Tennis
+88,Base,Butch Buchholz,,False,False,False,,Tennis
+89,Base,Gustavo Kuerten,,False,False,False,,Tennis
+90,Base,Sabine Lisicki,,False,False,False,,Tennis
+91,Base,Lucie Šafářová,,False,False,False,,Tennis
+92,Base,Guillermo Cañas,,False,False,False,,Tennis
+93,Base,Julie Heldman,,False,False,False,,Tennis
+94,Base,Roy Emerson,,False,False,False,,Tennis
+95,Base,Francesca Jones,,False,False,False,,Tennis
+96,Base,Rajeev Ram,,False,False,False,,Tennis
+97,Base,Virginia Wade,,False,False,False,,Tennis
+98,Base,Martina Navratilova,,False,False,False,,Tennis
+99,Base,Chris Evert,,False,False,False,,Tennis
+100,Base,Coco Gauff,,False,False,False,,Tennis
+ACE-1,Aces,Pete Sampras,,False,False,False,,Tennis
+ACE-2,Aces,Rajeev Ram,,False,False,False,,Tennis
+ACE-3,Aces,Billie Jean King,,False,False,False,,Tennis
+ACE-4,Aces,Rod Laver,,False,False,False,,Tennis
+ACE-5,Aces,Coco Gauff,,False,False,False,,Tennis
+ACE-6,Aces,John Newcombe,,False,False,False,,Tennis
+ACE-7,Aces,Stefan Edberg,,False,False,False,,Tennis
+ACE-8,Aces,Jim Courier,,False,False,False,,Tennis
+ACE-9,Aces,Michael Chang,,False,False,False,,Tennis
+ACE-10,Aces,Margaret Smith Court,,False,False,False,,Tennis
+ACE-11,Aces,Martina Hingis,,False,False,False,,Tennis
+ACE-12,Aces,Simona Halep,,False,False,False,,Tennis
+ACE-13,Aces,Amélie Mauresmo,,False,False,False,,Tennis
+ACE-14,Aces,Tracy Austin,,False,False,False,,Tennis
+ACE-15,Aces,Chris Evert,,False,False,False,,Tennis
+ACE-16,Aces,Yannick Noah,,False,False,False,,Tennis
+ACE-17,Aces,Pat Rafter,,False,False,False,,Tennis
+ACE-18,Aces,Alex de Minaur,,False,False,False,,Tennis
+ACE-19,Aces,Gustavo Kuerten,,False,False,False,,Tennis
+ACE-20,Aces,Ana Ivanović,,False,False,False,,Tennis
+BB-1,Battle Of The Baselines,Rod Laver;Ken Rosewall,,False,False,False,,Tennis
+BB-2,Battle Of The Baselines,Pete Sampras;Jim Courier,,False,False,False,,Tennis
+BB-3,Battle Of The Baselines,Rod Laver;Roy Emerson,,False,False,False,,Tennis
+BB-4,Battle Of The Baselines,Margaret Smith Court;Billie Jean King,,False,False,False,,Tennis
+BB-5,Battle Of The Baselines,Margaret Smith Court;Rosie Casals,,False,False,False,,Tennis
+BB-6,Battle Of The Baselines,Martina Hingis;Conchita Martínez,,False,False,False,,Tennis
+BB-7,Battle Of The Baselines,Billie Jean King;Virginia Wade,,False,False,False,,Tennis
+BB-8,Battle Of The Baselines,Pete Sampras;Michael Chang,,False,False,False,,Tennis
+BB-9,Battle Of The Baselines,Margaret Smith Court;Chris Evert,,False,False,False,,Tennis
+BB-10,Battle Of The Baselines,Chris Evert;Martina Navratilova,,False,False,False,,Tennis
+ROH-1,Rings Of Honor,Billie Jean King,,False,False,False,,Tennis
+ROH-2,Rings Of Honor,Pete Sampras,,False,False,False,,Tennis
+ROH-3,Rings Of Honor,Valerie Ziegenfuss,,False,False,False,,Tennis
+ROH-4,Rings Of Honor,Rod Laver,,False,False,False,,Tennis
+ROH-5,Rings Of Honor,Peaches Bartkowicz,,False,False,False,,Tennis
+ROH-6,Rings Of Honor,Rosie Casals,,False,False,False,,Tennis
+ROH-7,Rings Of Honor,Kristy Pigeon,,False,False,False,,Tennis
+ROH-8,Rings Of Honor,Kerry Melville Reid,,False,False,False,"source lists as ""Kerry Reid"" in this subset vs ""Kerry Melville Reid"" elsewhere; same person",Tennis
+ROH-9,Rings Of Honor,Nick Bollettieri,,False,False,False,,Tennis
+ROH-10,Rings Of Honor,Stan Smith,,False,False,False,,Tennis
+ROH-11,Rings Of Honor,Margaret Smith Court,,False,False,False,,Tennis
+ROH-12,Rings Of Honor,John Newcombe,,False,False,False,,Tennis
+ROH-13,Rings Of Honor,Brad Parks,,False,False,False,,Tennis
+ROH-14,Rings Of Honor,Butch Buchholz,,False,False,False,,Tennis
+ROH-15,Rings Of Honor,Nancy Richey,,False,False,False,,Tennis
+ROH-16,Rings Of Honor,Roy Emerson,,False,False,False,,Tennis
+ROH-17,Rings Of Honor,Julie Heldman,,False,False,False,,Tennis
+ROH-18,Rings Of Honor,Yannick Noah,,False,False,False,,Tennis
+ROH-19,Rings Of Honor,Judy Dalton AM,,False,False,False,,Tennis
+ROH-20,Rings Of Honor,Martina Navratilova,,False,False,False,,Tennis
+CA-AB,Autograph Card,Aljaž Bedene,,False,True,False,,Tennis
+CA-ABB,Autograph Card,Alexander Bublik,,False,True,False,,Tennis
+CA-ADF,Autograph Card,Alejandro Davidovich Fokina,,False,True,False,,Tennis
+CA-ADM,Autograph Card,Alex de Minaur,,False,True,False,,Tennis
+CA-AF,Autograph Card,Arthur Fils,,False,True,False,,Tennis
+CA-AIV,Autograph Card,Ana Ivanović,,False,True,False,,Tennis
+CA-AKO,Autograph Card,Anett Kontaveit,,False,True,False,,Tennis
+CA-AL,Autograph Card,Ann Li,,False,True,False,,Tennis
+CA-BBR,Autograph Card,Bob Bryan,,False,True,False,,Tennis
+CA-BBU,Autograph Card,Butch Buchholz,,False,True,False,,Tennis
+CA-BK,Autograph Card,Billie Jean King,,False,True,False,,Tennis
+CA-BP,Autograph Card,Bernarda Pera,,False,True,False,,Tennis
+CA-BPK,Autograph Card,Brad Parks,,False,True,False,,Tennis
+CA-CD,Autograph Card,Cliff Drysdale,,False,True,False,,Tennis
+CA-CE,Autograph Card,Chris Evert,,False,True,False,,Tennis
+CA-CG,Autograph Card,Coco Gauff,,False,True,False,,Tennis
+CA-CM,Autograph Card,Christina McHale,,False,True,False,,Tennis
+CA-CMC,Autograph Card,Caty McNally,,False,True,False,,Tennis
+CA-CMR,Autograph Card,Conchita Martínez,,False,True,False,,Tennis
+CA-COM,Autograph Card,Corentin Moutet,,False,True,False,,Tennis
+CA-CP,Autograph Card,Charles Pasarell,,False,True,False,,Tennis
+CA-DD,Autograph Card,Donald Dell,,False,True,False,,Tennis
+CA-DG,Autograph Card,David Goffin,,False,True,False,,Tennis
+CA-DH,Autograph Card,David Hall,,False,True,False,,Tennis
+CA-DHA,Autograph Card,Daniela Hantuchová,,False,True,False,,Tennis
+CA-ER,Autograph Card,Emma Raducanu,,False,True,False,,Tennis
+CA-FD,Autograph Card,Françoise Dürr,,False,True,False,,Tennis
+CA-FJ,Autograph Card,Francesca Jones,,False,True,False,,Tennis
+CA-FM,Autograph Card,Frew McMillan,,False,True,False,,Tennis
+CA-GD,Autograph Card,Grigor Dimitrov,,False,True,False,,Tennis
+CA-GF,Autograph Card,Gigi Fernández,,False,True,False,,Tennis
+CA-GK,Autograph Card,Gustavo Kuerten,,False,True,False,,Tennis
+CA-GP,Autograph Card,Guido Pella,,False,True,False,,Tennis
+CA-HAM,Autograph Card,Harold Mayot,,False,True,False,,Tennis
+CA-HMA,Autograph Card,Hana Mandlíková,,False,True,False,,Tennis
+CA-HS,Autograph Card,Helena Suková,,False,True,False,,Tennis
+CA-JB,Autograph Card,Jennifer Brady,,False,True,False,,Tennis
+CA-JCO,Autograph Card,Jim Courier,,False,True,False,,Tennis
+CA-JD,Autograph Card,Judy Dalton AM,,False,True,False,,Tennis
+CA-JHE,Autograph Card,Julie Heldman,,False,True,False,,Tennis
+CA-JIL,Autograph Card,Juan Ignacio Londero,,False,True,False,,Tennis
+CA-JK,Autograph Card,Jan Kodeš,,False,True,False,,Tennis
+CA-JLS,Autograph Card,Jan-Lennard Struff,,False,True,False,,Tennis
+CA-JMC,Autograph Card,Juan Manuel Cerúndolo,,False,True,False,,Tennis
+CA-JN,Autograph Card,John Newcombe,,False,True,False,,Tennis
+CA-JOB,Autograph Card,Jonas Björkman,,False,True,False,,Tennis
+CA-KP,Autograph Card,Kristy Pigeon,,False,True,False,,Tennis
+CA-KPL,Autograph Card,Karolína Plíšková,,False,True,False,,Tennis
+CA-KR,Autograph Card,Kerry Melville Reid,,False,True,False,,Tennis
+CA-KV,Autograph Card,Katie Volynets,,False,True,False,,Tennis
+CA-LDJ,Autograph Card,Laslo Đere,,False,True,False,,Tennis
+CA-LSF,Autograph Card,Lucie Šafářová,,False,True,False,,Tennis
+CA-LSO,Autograph Card,Lorenzo Sonego,,False,True,False,,Tennis
+CA-LZ,Autograph Card,Lin Zhu,,False,True,False,,Tennis
+CA-MB,Autograph Card,Mike Bryan,,False,True,False,,Tennis
+CA-MC,Autograph Card,Michael Chang,,False,True,False,,Tennis
+CA-MD,Autograph Card,Misaki Doi,,False,True,False,,Tennis
+CA-MH,Autograph Card,Martina Hingis,,False,True,False,,Tennis
+CA-MK,Autograph Card,Madison Keys,,False,True,False,,Tennis
+CA-MKR,Autograph Card,Mitchell Krueger,,False,True,False,,Tennis
+CA-MKV,Autograph Card,Monique Kalkman-Van den Bosch,,False,True,False,,Tennis
+CA-MMC,Autograph Card,Mackie McDonald,,False,True,False,,Tennis
+CA-MN,Autograph Card,Martina Navratilova,,False,True,False,,Tennis
+CA-MS,Autograph Card,Michael Stich,,False,True,False,,Tennis
+CA-MSC,Autograph Card,Margaret Smith Court,,False,True,False,,Tennis
+CA-MTR,Autograph Card,Martina Trevisan,,False,True,False,,Tennis
+CA-MW,Autograph Card,Mark Woodforde,,False,True,False,,Tennis
+CA-MXP,Autograph Card,Max Purcell,,False,True,False,,Tennis
+CA-NB,Autograph Card,Nick Bollettieri,,False,True,False,,Tennis
+CA-NBA,Autograph Card,Nikoloz Basilashvili,,False,True,False,,Tennis
+CA-NR,Autograph Card,Nancy Richey,,False,True,False,,Tennis
+CA-PA,Autograph Card,Pablo Andújar,,False,True,False,,Tennis
+CA-PB,Autograph Card,Peaches Bartkowicz,,False,True,False,,Tennis
+CA-PR,Autograph Card,Pat Rafter,,False,True,False,,Tennis
+CA-PS,Autograph Card,Pam Shriver,,False,True,False,,Tennis
+CA-PSA,Autograph Card,Pete Sampras,,False,True,False,,Tennis
+CA-RC,Autograph Card,Rosie Casals,,False,True,False,,Tennis
+CA-RE,Autograph Card,Roy Emerson,,False,True,False,,Tennis
+CA-RG,Autograph Card,Richard Gasquet,,False,True,False,,Tennis
+CA-RL,Autograph Card,Rod Laver,,False,True,False,,Tennis
+CA-RR,Autograph Card,Rajeev Ram,,False,True,False,,Tennis
+CA-SE,Autograph Card,Stefan Edberg,,False,True,False,,Tennis
+CA-SH,Autograph Card,Simona Halep,,False,True,False,,Tennis
+CA-SL,Autograph Card,Sabine Lisicki,,False,True,False,,Tennis
+CA-SS,Autograph Card,Stan Smith,,False,True,False,,Tennis
+CA-SWH,Autograph Card,Su-Wei Hsieh,,False,True,False,,Tennis
+CA-TA,Autograph Card,Tracy Austin,,False,True,False,,Tennis
+CA-TP,Autograph Card,Taylah Preston,,False,True,False,,Tennis
+CA-VW,Autograph Card,Virginia Wade,,False,True,False,,Tennis
+CA-VZ,Autograph Card,Valerie Ziegenfuss,,False,True,False,,Tennis

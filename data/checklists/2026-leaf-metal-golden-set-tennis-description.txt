@@ -1,0 +1,28 @@
+2026 Leaf Metal Golden Set Tennis
+
+Released 2026 by Leaf Trading Cards. An all-autograph release ("2 Autos Per Box") built on Leaf's classic "Ace Authentic"-era tennis designs, spanning legends from the 1980s-2000s plus current/recent stars, with a Hall of Fame subset, cut-signature relics of early-1900s greats, and a Famous Fans insert featuring celebrity tennis fans.
+
+Source: official manufacturer checklist, downloaded directly from Leaf Trading Cards' own published Google Sheets export linked from the product page (leaftradingcards.com/products/2026-leaf-metal-golden-set-tennis -> "Download Checklist"). This is a primary source, not a third-party aggregator, so card numbers, names, and parallel print runs are taken as authoritative.
+
+Structure (607 cards across 18 subsets, every card autographed):
+- 2007 Ace Head to Head (5): dual-signer cards, HH-1 to HH-5 (e.g. Andre Agassi/Ivan Lendl, Pete Sampras/Andre Agassi, Steffi Graf/Martina Hingis)
+- 2006 Ace (41), 2007 Ace Straight Sets (41), 2008 Ace Match Point (41), 2010 Ace (41), Base Acetate (41), Dada (41), Dada Die Cut (41), Perennial (41), Post-Tension (41), Quiet, Please (41), Terre Battue (41), Un Haut-Lieu (41), Vantage Point (41): the same 41-player signer pool (Agassi, Sampras, Graf, Lendl, Becker, Hingis, Edberg, Wozniacki, Thiem, del Potro, etc.) reissued across 13 distinct retro-design "themes" (one design per subset), each subset's own card-number prefix
+- Base Metal (44): similar pool plus a few extras (e.g. Anna Frey), richest parallel ladder of the product
+- Famous Fans (10): celebrity signers (Will Smith, Tom Holland, Paul Rudd, Peyton Manning, Jeff Goldblum, Chris Hemsworth, Adam Driver, Cristiano Ronaldo, Dave Portnoy, Luke Littler)
+- Hall of Fame (9): Agassi, Becker, Bob Bryan, Mike Bryan, Lendl, Hingis, Edberg, Graf, Tracy Austin
+- Historic Cut Autographs (6): cut-signature + relic combo cards of early tennis greats (Bill Tilden, Helen Wills, Henri Cochet, Jean Borotra, Rene Lacoste, Suzanne Lenglen) - the only is_relic=True subset
+
+Parallels: named ladders vary by subset (all sourced from the same official spreadsheet):
+- Most 41-card design subsets: Prismatic (/5 Silver, some also /10 Green or /25 Blue) and a 1/1 Super Prismatic Gold; a few (Post-Tension, Terre Battue) have only a single Prismatic tier and no Super Prismatic Gold; Perennial has only the 1/1 Super Prismatic Gold.
+- Base Acetate: single PETG parallel /24 (no Prismatic ladder).
+- Base Metal: richest ladder - Crystal (Red/8, Purple/12, Gold/4, Blue/16, Green/20), Shimmer (Red/3, Purple/5, Gold/2, Blue/7, Green/11, Silver/13), Prismatic (Silver/15, Green/10), and 1/1 Super Prismatic Gold.
+- Un Haut-Lieu: four Grand Slam city-named parallels (London/Melbourne/Paris/New York), each a Prismatic /5 and a Super Prismatic Gold 1/1.
+- Famous Fans: 7 of 10 cards (the non-celebrity-adjacent core) get Prismatic /5, Green Prismatic /10, and Super Prismatic Gold 1/1; 3 cards (Adam Driver, Chris Hemsworth, Cristiano Ronaldo) instead get an unnumbered Super Prismatic Gold only - both the numbered and unnumbered Super Prismatic Gold rows are included in parallels.csv since the source spreadsheet lists both for this subset, but note this split is per-card, not uniform across the whole subset.
+- Dada Die Cut: Super Prismatic Gold only, unnumbered (no print run stated by Leaf).
+- Historic Cut Autographs: Super Prismatic Gold 1/1 (the only parallel; this subset is also the only one flagged is_relic=True, matching the source's MEM=Yes marking for its cut-signature + relic construction).
+
+Known source quirk: one row in Leaf's own spreadsheet lists the player name as a single stray letter "c" for card 06A-BB1 (2006 Ace subset); the correct name, Boris Becker, is recoverable from the second parallel-tier row for the same card number in the same subset, and was used here instead of the corrupted value.
+
+Images: 5 real card scans sourced directly from Leaf's own product page (one official "sample card" image per subset design, visually confirmed by this importer before use): Andre Agassi/Pete Sampras dual autograph (Head to Head), Andre Agassi (Base Metal), Stefan Edberg (Un Haut-Lieu, London design), Helen Wills (Historic Cut Autograph), Will Smith (Famous Fans).
+
+Not included / flagged: no plain non-autographed base cards exist in this product per the official checklist (every card is autographed); "team" is left blank throughout since tennis is scored as an individual sport in this product's checklist.

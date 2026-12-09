@@ -1,0 +1,13 @@
+subset,name,print_run,is_autograph,is_relic
+Aces,Orange,25,False,False
+Aces,Red,5,False,False
+Aces,SuperFractor,1,False,False
+Battle Of The Baselines,Orange,25,False,False
+Battle Of The Baselines,Red,5,False,False
+Battle Of The Baselines,SuperFractor,1,False,False
+Rings Of Honor,Orange,25,False,False
+Rings Of Honor,Red,5,False,False
+Rings Of Honor,SuperFractor,1,False,False
+Autograph Card,Orange,25,True,False
+Autograph Card,Red,5,True,False
+Autograph Card,SuperFractor,1,True,False

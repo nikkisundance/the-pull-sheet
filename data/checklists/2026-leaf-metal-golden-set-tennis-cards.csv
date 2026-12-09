@@ -1,0 +1,608 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+HH-1,2007 Ace Head to Head,Andre Agassi / Ivan Lendl,,False,True,False,,Tennis
+HH-2,2007 Ace Head to Head,Boris Becker / Andre Agassi,,False,True,False,,Tennis
+HH-3,2007 Ace Head to Head,Ivan Lendl / Boris Becker,,False,True,False,,Tennis
+HH-4,2007 Ace Head to Head,Pete Sampras / Andre Agassi,,False,True,False,,Tennis
+HH-5,2007 Ace Head to Head,Steffi Graf / Martina Hingis,,False,True,False,,Tennis
+06A-AA1,2006 Ace,Andre Agassi,,False,True,False,,Tennis
+06A-AI1,2006 Ace,Ana Ivanovic,,False,True,False,,Tennis
+06A-AK1,2006 Ace,Anett Kontaveit,,False,True,False,,Tennis
+06A-BB1,2006 Ace,Boris Becker,,False,True,False,,Tennis
+06A-BB2,2006 Ace,Bob Bryan,,False,True,False,,Tennis
+06A-BG1,2006 Ace,Brad Gilbert,,False,True,False,,Tennis
+06A-CV1,2006 Ace,Coco Vandeweghe,,False,True,False,,Tennis
+06A-CW1,2006 Ace,Caroline Wozniacki,,False,True,False,,Tennis
+06A-DH1,2006 Ace,Dominik Hrbatý,,False,True,False,,Tennis
+06A-DT1,2006 Ace,Dominic Thiem,,False,True,False,,Tennis
+06A-EB1,2006 Ace,Eugenie Bouchard,,False,True,False,,Tennis
+06A-HM1,2006 Ace,Hana Mandlíková,,False,True,False,,Tennis
+06A-IL1,2006 Ace,Ivan Lendl,,False,True,False,,Tennis
+06A-JB1,2006 Ace,James Blake,,False,True,False,,Tennis
+06A-JC1,2006 Ace,Jennifer Capriati,,False,True,False,,Tennis
+06A-JMG,2006 Ace,Jan-Michael Gambill,,False,True,False,,Tennis
+06A-JMP,2006 Ace,Juan Martín del Potro,,False,True,False,,Tennis
+06A-JS1,2006 Ace,Jack Sock,,False,True,False,,Tennis
+06A-KM1,2006 Ace,Katerina Maleeva,,False,True,False,,Tennis
+06A-KR1,2006 Ace,Kathy Rinaldi,,False,True,False,,Tennis
+06A-LD1,2006 Ace,Lindsay Davenport,,False,True,False,,Tennis
+06A-MB1,2006 Ace,Mike Bryan,,False,True,False,,Tennis
+06A-MF1,2006 Ace,Mardy Fish,,False,True,False,,Tennis
+06A-MH1,2006 Ace,Martina Hingis,,False,True,False,,Tennis
+06A-MP1,2006 Ace,Mark Philippoussis,,False,True,False,,Tennis
+06A-MP2,2006 Ace,Mary Pierce,,False,True,False,,Tennis
+06A-MR1,2006 Ace,Milos Raonic,,False,True,False,,Tennis
+06A-PC1,2006 Ace,Pat Cash,,False,True,False,,Tennis
+06A-PS1,2006 Ace,Pete Sampras,,False,True,False,,Tennis
+06A-RG1,2006 Ace,Robby Ginepri,,False,True,False,,Tennis
+06A-RK1,2006 Ace,Richard Krajicek,,False,True,False,,Tennis
+06A-SE1,2006 Ace,Stefan Edberg,,False,True,False,,Tennis
+06A-SG1,2006 Ace,Steffi Graf,,False,True,False,,Tennis
+06A-SJ1,2006 Ace,Steve Johnson,,False,True,False,,Tennis
+06A-SQ1,2006 Ace,Sam Querrey,,False,True,False,,Tennis
+06A-SR1,2006 Ace,Shelby Rogers,,False,True,False,,Tennis
+06A-TA1,2006 Ace,Tracy Austin,,False,True,False,,Tennis
+06A-TB1,2006 Ace,Tomas Berdych,,False,True,False,,Tennis
+06A-TH1,2006 Ace,Tommy Haas,,False,True,False,,Tennis
+06A-TM1,2006 Ace,Todd Martin,,False,True,False,,Tennis
+06A-ZG1,2006 Ace,Zina Garrison,,False,True,False,,Tennis
+SS-AA1,2007 Ace Straight Sets,Andre Agassi,,False,True,False,,Tennis
+SS-AI1,2007 Ace Straight Sets,Ana Ivanovic,,False,True,False,,Tennis
+SS-AK1,2007 Ace Straight Sets,Anett Kontaveit,,False,True,False,,Tennis
+SS-BB1,2007 Ace Straight Sets,Boris Becker,,False,True,False,,Tennis
+SS-BB2,2007 Ace Straight Sets,Bob Bryan,,False,True,False,,Tennis
+SS-BG1,2007 Ace Straight Sets,Brad Gilbert,,False,True,False,,Tennis
+SS-CV1,2007 Ace Straight Sets,Coco Vandeweghe,,False,True,False,,Tennis
+SS-CW1,2007 Ace Straight Sets,Caroline Wozniacki,,False,True,False,,Tennis
+SS-DH1,2007 Ace Straight Sets,Dominik Hrbatý,,False,True,False,,Tennis
+SS-DT1,2007 Ace Straight Sets,Dominic Thiem,,False,True,False,,Tennis
+SS-EB1,2007 Ace Straight Sets,Eugenie Bouchard,,False,True,False,,Tennis
+SS-HM1,2007 Ace Straight Sets,Hana Mandlíková,,False,True,False,,Tennis
+SS-IL1,2007 Ace Straight Sets,Ivan Lendl,,False,True,False,,Tennis
+SS-JB1,2007 Ace Straight Sets,James Blake,,False,True,False,,Tennis
+SS-JC1,2007 Ace Straight Sets,Jennifer Capriati,,False,True,False,,Tennis
+SS-JMG,2007 Ace Straight Sets,Jan-Michael Gambill,,False,True,False,,Tennis
+SS-JMP,2007 Ace Straight Sets,Juan Martín del Potro,,False,True,False,,Tennis
+SS-JS1,2007 Ace Straight Sets,Jack Sock,,False,True,False,,Tennis
+SS-KM1,2007 Ace Straight Sets,Katerina Maleeva,,False,True,False,,Tennis
+SS-KR1,2007 Ace Straight Sets,Kathy Rinaldi,,False,True,False,,Tennis
+SS-LD1,2007 Ace Straight Sets,Lindsay Davenport,,False,True,False,,Tennis
+SS-MB1,2007 Ace Straight Sets,Mike Bryan,,False,True,False,,Tennis
+SS-MF1,2007 Ace Straight Sets,Mardy Fish,,False,True,False,,Tennis
+SS-MH1,2007 Ace Straight Sets,Martina Hingis,,False,True,False,,Tennis
+SS-MP1,2007 Ace Straight Sets,Mark Philippoussis,,False,True,False,,Tennis
+SS-MP2,2007 Ace Straight Sets,Mary Pierce,,False,True,False,,Tennis
+SS-MR1,2007 Ace Straight Sets,Milos Raonic,,False,True,False,,Tennis
+SS-PC1,2007 Ace Straight Sets,Pat Cash,,False,True,False,,Tennis
+SS-PS1,2007 Ace Straight Sets,Pete Sampras,,False,True,False,,Tennis
+SS-RG1,2007 Ace Straight Sets,Robby Ginepri,,False,True,False,,Tennis
+SS-RK1,2007 Ace Straight Sets,Richard Krajicek,,False,True,False,,Tennis
+SS-SE1,2007 Ace Straight Sets,Stefan Edberg,,False,True,False,,Tennis
+SS-SG1,2007 Ace Straight Sets,Steffi Graf,,False,True,False,,Tennis
+SS-SJ1,2007 Ace Straight Sets,Steve Johnson,,False,True,False,,Tennis
+SS-SQ1,2007 Ace Straight Sets,Sam Querrey,,False,True,False,,Tennis
+SS-SR1,2007 Ace Straight Sets,Shelby Rogers,,False,True,False,,Tennis
+SS-TA1,2007 Ace Straight Sets,Tracy Austin,,False,True,False,,Tennis
+SS-TB1,2007 Ace Straight Sets,Tomas Berdych,,False,True,False,,Tennis
+SS-TH1,2007 Ace Straight Sets,Tommy Haas,,False,True,False,,Tennis
+SS-TM1,2007 Ace Straight Sets,Todd Martin,,False,True,False,,Tennis
+SS-ZG1,2007 Ace Straight Sets,Zina Garrison,,False,True,False,,Tennis
+MP-AA1,2008 Ace Match Point,Andre Agassi,,False,True,False,,Tennis
+MP-AI1,2008 Ace Match Point,Ana Ivanovic,,False,True,False,,Tennis
+MP-AK1,2008 Ace Match Point,Anett Kontaveit,,False,True,False,,Tennis
+MP-BB1,2008 Ace Match Point,Boris Becker,,False,True,False,,Tennis
+MP-BB2,2008 Ace Match Point,Bob Bryan,,False,True,False,,Tennis
+MP-BG1,2008 Ace Match Point,Brad Gilbert,,False,True,False,,Tennis
+MP-CV1,2008 Ace Match Point,Coco Vandeweghe,,False,True,False,,Tennis
+MP-CW1,2008 Ace Match Point,Caroline Wozniacki,,False,True,False,,Tennis
+MP-DH1,2008 Ace Match Point,Dominik Hrbatý,,False,True,False,,Tennis
+MP-DT1,2008 Ace Match Point,Dominic Thiem,,False,True,False,,Tennis
+MP-EB1,2008 Ace Match Point,Eugenie Bouchard,,False,True,False,,Tennis
+MP-HM1,2008 Ace Match Point,Hana Mandlíková,,False,True,False,,Tennis
+MP-IL1,2008 Ace Match Point,Ivan Lendl,,False,True,False,,Tennis
+MP-JB1,2008 Ace Match Point,James Blake,,False,True,False,,Tennis
+MP-JC1,2008 Ace Match Point,Jennifer Capriati,,False,True,False,,Tennis
+MP-JMG,2008 Ace Match Point,Jan-Michael Gambill,,False,True,False,,Tennis
+MP-JMP,2008 Ace Match Point,Juan Martín del Potro,,False,True,False,,Tennis
+MP-JS1,2008 Ace Match Point,Jack Sock,,False,True,False,,Tennis
+MP-KM1,2008 Ace Match Point,Katerina Maleeva,,False,True,False,,Tennis
+MP-KR1,2008 Ace Match Point,Kathy Rinaldi,,False,True,False,,Tennis
+MP-LD1,2008 Ace Match Point,Lindsay Davenport,,False,True,False,,Tennis
+MP-MB1,2008 Ace Match Point,Mike Bryan,,False,True,False,,Tennis
+MP-MF1,2008 Ace Match Point,Mardy Fish,,False,True,False,,Tennis
+MP-MH1,2008 Ace Match Point,Martina Hingis,,False,True,False,,Tennis
+MP-MP1,2008 Ace Match Point,Mark Philippoussis,,False,True,False,,Tennis
+MP-MP2,2008 Ace Match Point,Mary Pierce,,False,True,False,,Tennis
+MP-MR1,2008 Ace Match Point,Milos Raonic,,False,True,False,,Tennis
+MP-PC1,2008 Ace Match Point,Pat Cash,,False,True,False,,Tennis
+MP-PS1,2008 Ace Match Point,Pete Sampras,,False,True,False,,Tennis
+MP-RG1,2008 Ace Match Point,Robby Ginepri,,False,True,False,,Tennis
+MP-RK1,2008 Ace Match Point,Richard Krajicek,,False,True,False,,Tennis
+MP-SE1,2008 Ace Match Point,Stefan Edberg,,False,True,False,,Tennis
+MP-SG1,2008 Ace Match Point,Steffi Graf,,False,True,False,,Tennis
+MP-SJ1,2008 Ace Match Point,Steve Johnson,,False,True,False,,Tennis
+MP-SQ1,2008 Ace Match Point,Sam Querrey,,False,True,False,,Tennis
+MP-SR1,2008 Ace Match Point,Shelby Rogers,,False,True,False,,Tennis
+MP-TA1,2008 Ace Match Point,Tracy Austin,,False,True,False,,Tennis
+MP-TB1,2008 Ace Match Point,Tomas Berdych,,False,True,False,,Tennis
+MP-TH1,2008 Ace Match Point,Tommy Haas,,False,True,False,,Tennis
+MP-TM1,2008 Ace Match Point,Todd Martin,,False,True,False,,Tennis
+MP-ZG1,2008 Ace Match Point,Zina Garrison,,False,True,False,,Tennis
+10A-AA1,2010 Ace,Andre Agassi,,False,True,False,,Tennis
+10A-AI1,2010 Ace,Ana Ivanovic,,False,True,False,,Tennis
+10A-AK1,2010 Ace,Anett Kontaveit,,False,True,False,,Tennis
+10A-BB1,2010 Ace,Boris Becker,,False,True,False,,Tennis
+10A-BB2,2010 Ace,Bob Bryan,,False,True,False,,Tennis
+10A-BG1,2010 Ace,Brad Gilbert,,False,True,False,,Tennis
+10A-CV1,2010 Ace,Coco Vandeweghe,,False,True,False,,Tennis
+10A-CW1,2010 Ace,Caroline Wozniacki,,False,True,False,,Tennis
+10A-DH1,2010 Ace,Dominik Hrbatý,,False,True,False,,Tennis
+10A-DT1,2010 Ace,Dominic Thiem,,False,True,False,,Tennis
+10A-EB1,2010 Ace,Eugenie Bouchard,,False,True,False,,Tennis
+10A-HM1,2010 Ace,Hana Mandlíková,,False,True,False,,Tennis
+10A-IL1,2010 Ace,Ivan Lendl,,False,True,False,,Tennis
+10A-JB1,2010 Ace,James Blake,,False,True,False,,Tennis
+10A-JC1,2010 Ace,Jennifer Capriati,,False,True,False,,Tennis
+10A-JMG,2010 Ace,Jan-Michael Gambill,,False,True,False,,Tennis
+10A-JMP,2010 Ace,Juan Martín del Potro,,False,True,False,,Tennis
+10A-JS1,2010 Ace,Jack Sock,,False,True,False,,Tennis
+10A-KM1,2010 Ace,Katerina Maleeva,,False,True,False,,Tennis
+10A-KR1,2010 Ace,Kathy Rinaldi,,False,True,False,,Tennis
+10A-LD1,2010 Ace,Lindsay Davenport,,False,True,False,,Tennis
+10A-MB1,2010 Ace,Mike Bryan,,False,True,False,,Tennis
+10A-MF1,2010 Ace,Mardy Fish,,False,True,False,,Tennis
+10A-MH1,2010 Ace,Martina Hingis,,False,True,False,,Tennis
+10A-MP1,2010 Ace,Mark Philippoussis,,False,True,False,,Tennis
+10A-MP2,2010 Ace,Mary Pierce,,False,True,False,,Tennis
+10A-MR1,2010 Ace,Milos Raonic,,False,True,False,,Tennis
+10A-PC1,2010 Ace,Pat Cash,,False,True,False,,Tennis
+10A-PS1,2010 Ace,Pete Sampras,,False,True,False,,Tennis
+10A-RG1,2010 Ace,Robby Ginepri,,False,True,False,,Tennis
+10A-RK1,2010 Ace,Richard Krajicek,,False,True,False,,Tennis
+10A-SE1,2010 Ace,Stefan Edberg,,False,True,False,,Tennis
+10A-SG1,2010 Ace,Steffi Graf,,False,True,False,,Tennis
+10A-SJ1,2010 Ace,Steve Johnson,,False,True,False,,Tennis
+10A-SQ1,2010 Ace,Sam Querrey,,False,True,False,,Tennis
+10A-SR1,2010 Ace,Shelby Rogers,,False,True,False,,Tennis
+10A-TA1,2010 Ace,Tracy Austin,,False,True,False,,Tennis
+10A-TB1,2010 Ace,Tomas Berdych,,False,True,False,,Tennis
+10A-TH1,2010 Ace,Tommy Haas,,False,True,False,,Tennis
+10A-TM1,2010 Ace,Todd Martin,,False,True,False,,Tennis
+10A-ZG1,2010 Ace,Zina Garrison,,False,True,False,,Tennis
+BA-AA1,Base Acetate,Andre Agassi,,False,True,False,,Tennis
+BA-AI1,Base Acetate,Ana Ivanovic,,False,True,False,,Tennis
+BA-AK1,Base Acetate,Anett Kontaveit,,False,True,False,,Tennis
+BA-BB1,Base Acetate,Boris Becker,,False,True,False,,Tennis
+BA-BB2,Base Acetate,Bob Bryan,,False,True,False,,Tennis
+BA-BG1,Base Acetate,Brad Gilbert,,False,True,False,,Tennis
+BA-CV1,Base Acetate,Coco Vandeweghe,,False,True,False,,Tennis
+BA-CW1,Base Acetate,Caroline Wozniacki,,False,True,False,,Tennis
+BA-DH1,Base Acetate,Dominik Hrbatý,,False,True,False,,Tennis
+BA-DT1,Base Acetate,Dominic Thiem,,False,True,False,,Tennis
+BA-EB1,Base Acetate,Eugenie Bouchard,,False,True,False,,Tennis
+BA-HM1,Base Acetate,Hana Mandlíková,,False,True,False,,Tennis
+BA-IL1,Base Acetate,Ivan Lendl,,False,True,False,,Tennis
+BA-JB1,Base Acetate,James Blake,,False,True,False,,Tennis
+BA-JC1,Base Acetate,Jennifer Capriati,,False,True,False,,Tennis
+BA-JMG,Base Acetate,Jan-Michael Gambill,,False,True,False,,Tennis
+BA-JMP,Base Acetate,Juan Martín del Potro,,False,True,False,,Tennis
+BA-JS1,Base Acetate,Jack Sock,,False,True,False,,Tennis
+BA-KM1,Base Acetate,Katerina Maleeva,,False,True,False,,Tennis
+BA-KR1,Base Acetate,Kathy Rinaldi,,False,True,False,,Tennis
+BA-LD1,Base Acetate,Lindsay Davenport,,False,True,False,,Tennis
+BA-MB1,Base Acetate,Mike Bryan,,False,True,False,,Tennis
+BA-MF1,Base Acetate,Mardy Fish,,False,True,False,,Tennis
+BA-MH1,Base Acetate,Martina Hingis,,False,True,False,,Tennis
+BA-MP1,Base Acetate,Mark Philippoussis,,False,True,False,,Tennis
+BA-MP2,Base Acetate,Mary Pierce,,False,True,False,,Tennis
+BA-MR1,Base Acetate,Milos Raonic,,False,True,False,,Tennis
+BA-PC1,Base Acetate,Pat Cash,,False,True,False,,Tennis
+BA-PS1,Base Acetate,Pete Sampras,,False,True,False,,Tennis
+BA-RG1,Base Acetate,Robby Ginepri,,False,True,False,,Tennis
+BA-RK1,Base Acetate,Richard Krajicek,,False,True,False,,Tennis
+BA-SE1,Base Acetate,Stefan Edberg,,False,True,False,,Tennis
+BA-SG1,Base Acetate,Steffi Graf,,False,True,False,,Tennis
+BA-SJ1,Base Acetate,Steve Johnson,,False,True,False,,Tennis
+BA-SQ1,Base Acetate,Sam Querrey,,False,True,False,,Tennis
+BA-SR1,Base Acetate,Shelby Rogers,,False,True,False,,Tennis
+BA-TA1,Base Acetate,Tracy Austin,,False,True,False,,Tennis
+BA-TB1,Base Acetate,Tomas Berdych,,False,True,False,,Tennis
+BA-TH1,Base Acetate,Tommy Haas,,False,True,False,,Tennis
+BA-TM1,Base Acetate,Todd Martin,,False,True,False,,Tennis
+BA-ZG1,Base Acetate,Zina Garrison,,False,True,False,,Tennis
+BM-AA1,Base Metal,Andre Agassi,,False,True,False,,Tennis
+BM-AF1,Base Metal,Anna Frey,,False,True,False,,Tennis
+BM-AI1,Base Metal,Ana Ivanovic,,False,True,False,,Tennis
+BM-AK1,Base Metal,Anett Kontaveit,,False,True,False,,Tennis
+BM-BB1,Base Metal,Boris Becker,,False,True,False,,Tennis
+BM-BB2,Base Metal,Bob Bryan,,False,True,False,,Tennis
+BM-BG1,Base Metal,Brad Gilbert,,False,True,False,,Tennis
+BM-CV1,Base Metal,Coco Vandeweghe,,False,True,False,,Tennis
+BM-CW1,Base Metal,Caroline Wozniacki,,False,True,False,,Tennis
+BM-DH1,Base Metal,Dominik Hrbatý,,False,True,False,,Tennis
+BM-DT1,Base Metal,Dominic Thiem,,False,True,False,,Tennis
+BM-EB1,Base Metal,Eugenie Bouchard,,False,True,False,,Tennis
+BM-GD1,Base Metal,Grigor Dimitrov,,False,True,False,,Tennis
+BM-HM1,Base Metal,Hana Mandlíková,,False,True,False,,Tennis
+BM-IL1,Base Metal,Ivan Lendl,,False,True,False,,Tennis
+BM-JB1,Base Metal,James Blake,,False,True,False,,Tennis
+BM-JC1,Base Metal,Jennifer Capriati,,False,True,False,,Tennis
+BM-JMG,Base Metal,Jan-Michael Gambill,,False,True,False,,Tennis
+BM-JMP,Base Metal,Juan Martín del Potro,,False,True,False,,Tennis
+BM-JS1,Base Metal,Jack Sock,,False,True,False,,Tennis
+BM-KM1,Base Metal,Katerina Maleeva,,False,True,False,,Tennis
+BM-KR1,Base Metal,Kathy Rinaldi,,False,True,False,,Tennis
+BM-LD1,Base Metal,Lindsay Davenport,,False,True,False,,Tennis
+BM-LF1,Base Metal,Leylah Fernandez,,False,True,False,,Tennis
+BM-MB1,Base Metal,Mike Bryan,,False,True,False,,Tennis
+BM-MF1,Base Metal,Mardy Fish,,False,True,False,,Tennis
+BM-MH1,Base Metal,Martina Hingis,,False,True,False,,Tennis
+BM-MP1,Base Metal,Mark Philippoussis,,False,True,False,,Tennis
+BM-MP2,Base Metal,Mary Pierce,,False,True,False,,Tennis
+BM-MR1,Base Metal,Milos Raonic,,False,True,False,,Tennis
+BM-PC1,Base Metal,Pat Cash,,False,True,False,,Tennis
+BM-PS1,Base Metal,Pete Sampras,,False,True,False,,Tennis
+BM-RG1,Base Metal,Robby Ginepri,,False,True,False,,Tennis
+BM-RK1,Base Metal,Richard Krajicek,,False,True,False,,Tennis
+BM-SE1,Base Metal,Stefan Edberg,,False,True,False,,Tennis
+BM-SG1,Base Metal,Steffi Graf,,False,True,False,,Tennis
+BM-SJ1,Base Metal,Steve Johnson,,False,True,False,,Tennis
+BM-SQ1,Base Metal,Sam Querrey,,False,True,False,,Tennis
+BM-SR1,Base Metal,Shelby Rogers,,False,True,False,,Tennis
+BM-TA1,Base Metal,Tracy Austin,,False,True,False,,Tennis
+BM-TB1,Base Metal,Tomas Berdych,,False,True,False,,Tennis
+BM-TH1,Base Metal,Tommy Haas,,False,True,False,,Tennis
+BM-TM1,Base Metal,Todd Martin,,False,True,False,,Tennis
+BM-ZG1,Base Metal,Zina Garrison,,False,True,False,,Tennis
+D-AA1,Dada,Andre Agassi,,False,True,False,,Tennis
+D-AI1,Dada,Ana Ivanovic,,False,True,False,,Tennis
+D-AK1,Dada,Anett Kontaveit,,False,True,False,,Tennis
+D-BB1,Dada,Boris Becker,,False,True,False,,Tennis
+D-BB2,Dada,Bob Bryan,,False,True,False,,Tennis
+D-BG1,Dada,Brad Gilbert,,False,True,False,,Tennis
+D-CV1,Dada,Coco Vandeweghe,,False,True,False,,Tennis
+D-CW1,Dada,Caroline Wozniacki,,False,True,False,,Tennis
+D-DH1,Dada,Dominik Hrbatý,,False,True,False,,Tennis
+D-DT1,Dada,Dominic Thiem,,False,True,False,,Tennis
+D-EB1,Dada,Eugenie Bouchard,,False,True,False,,Tennis
+D-HM1,Dada,Hana Mandlíková,,False,True,False,,Tennis
+D-IL1,Dada,Ivan Lendl,,False,True,False,,Tennis
+D-JB1,Dada,James Blake,,False,True,False,,Tennis
+D-JC1,Dada,Jennifer Capriati,,False,True,False,,Tennis
+D-JMG,Dada,Jan-Michael Gambill,,False,True,False,,Tennis
+D-JMP,Dada,Juan Martín del Potro,,False,True,False,,Tennis
+D-JS1,Dada,Jack Sock,,False,True,False,,Tennis
+D-KM1,Dada,Katerina Maleeva,,False,True,False,,Tennis
+D-KR1,Dada,Kathy Rinaldi,,False,True,False,,Tennis
+D-LD1,Dada,Lindsay Davenport,,False,True,False,,Tennis
+D-MB1,Dada,Mike Bryan,,False,True,False,,Tennis
+D-MF1,Dada,Mardy Fish,,False,True,False,,Tennis
+D-MH1,Dada,Martina Hingis,,False,True,False,,Tennis
+D-MP1,Dada,Mark Philippoussis,,False,True,False,,Tennis
+D-MP2,Dada,Mary Pierce,,False,True,False,,Tennis
+D-MR1,Dada,Milos Raonic,,False,True,False,,Tennis
+D-PC1,Dada,Pat Cash,,False,True,False,,Tennis
+D-PS1,Dada,Pete Sampras,,False,True,False,,Tennis
+D-RG1,Dada,Robby Ginepri,,False,True,False,,Tennis
+D-RK1,Dada,Richard Krajicek,,False,True,False,,Tennis
+D-SE1,Dada,Stefan Edberg,,False,True,False,,Tennis
+D-SG1,Dada,Steffi Graf,,False,True,False,,Tennis
+D-SJ1,Dada,Steve Johnson,,False,True,False,,Tennis
+D-SQ1,Dada,Sam Querrey,,False,True,False,,Tennis
+D-SR1,Dada,Shelby Rogers,,False,True,False,,Tennis
+D-TA1,Dada,Tracy Austin,,False,True,False,,Tennis
+D-TB1,Dada,Tomas Berdych,,False,True,False,,Tennis
+D-TH1,Dada,Tommy Haas,,False,True,False,,Tennis
+D-TM1,Dada,Todd Martin,,False,True,False,,Tennis
+D-ZG1,Dada,Zina Garrison,,False,True,False,,Tennis
+DC-AA1,Dada Die Cut,Andre Agassi,,False,True,False,,Tennis
+DC-AI1,Dada Die Cut,Ana Ivanovic,,False,True,False,,Tennis
+DC-AK1,Dada Die Cut,Anett Kontaveit,,False,True,False,,Tennis
+DC-BB1,Dada Die Cut,Boris Becker,,False,True,False,,Tennis
+DC-BB2,Dada Die Cut,Bob Bryan,,False,True,False,,Tennis
+DC-BG1,Dada Die Cut,Brad Gilbert,,False,True,False,,Tennis
+DC-CV1,Dada Die Cut,Coco Vandeweghe,,False,True,False,,Tennis
+DC-CW1,Dada Die Cut,Caroline Wozniacki,,False,True,False,,Tennis
+DC-DH1,Dada Die Cut,Dominik Hrbatý,,False,True,False,,Tennis
+DC-DT1,Dada Die Cut,Dominic Thiem,,False,True,False,,Tennis
+DC-EB1,Dada Die Cut,Eugenie Bouchard,,False,True,False,,Tennis
+DC-HM1,Dada Die Cut,Hana Mandlíková,,False,True,False,,Tennis
+DC-IL1,Dada Die Cut,Ivan Lendl,,False,True,False,,Tennis
+DC-JB1,Dada Die Cut,James Blake,,False,True,False,,Tennis
+DC-JC1,Dada Die Cut,Jennifer Capriati,,False,True,False,,Tennis
+DC-JMG,Dada Die Cut,Jan-Michael Gambill,,False,True,False,,Tennis
+DC-JMP,Dada Die Cut,Juan Martín del Potro,,False,True,False,,Tennis
+DC-JS1,Dada Die Cut,Jack Sock,,False,True,False,,Tennis
+DC-KM1,Dada Die Cut,Katerina Maleeva,,False,True,False,,Tennis
+DC-KR1,Dada Die Cut,Kathy Rinaldi,,False,True,False,,Tennis
+DC-LD1,Dada Die Cut,Lindsay Davenport,,False,True,False,,Tennis
+DC-MB1,Dada Die Cut,Mike Bryan,,False,True,False,,Tennis
+DC-MF1,Dada Die Cut,Mardy Fish,,False,True,False,,Tennis
+DC-MH1,Dada Die Cut,Martina Hingis,,False,True,False,,Tennis
+DC-MP1,Dada Die Cut,Mark Philippoussis,,False,True,False,,Tennis
+DC-MP2,Dada Die Cut,Mary Pierce,,False,True,False,,Tennis
+DC-MR1,Dada Die Cut,Milos Raonic,,False,True,False,,Tennis
+DC-PC1,Dada Die Cut,Pat Cash,,False,True,False,,Tennis
+DC-PS1,Dada Die Cut,Pete Sampras,,False,True,False,,Tennis
+DC-RG1,Dada Die Cut,Robby Ginepri,,False,True,False,,Tennis
+DC-RK1,Dada Die Cut,Richard Krajicek,,False,True,False,,Tennis
+DC-SE1,Dada Die Cut,Stefan Edberg,,False,True,False,,Tennis
+DC-SG1,Dada Die Cut,Steffi Graf,,False,True,False,,Tennis
+DC-SJ1,Dada Die Cut,Steve Johnson,,False,True,False,,Tennis
+DC-SQ1,Dada Die Cut,Sam Querrey,,False,True,False,,Tennis
+DC-SR1,Dada Die Cut,Shelby Rogers,,False,True,False,,Tennis
+DC-TA1,Dada Die Cut,Tracy Austin,,False,True,False,,Tennis
+DC-TB1,Dada Die Cut,Tomas Berdych,,False,True,False,,Tennis
+DC-TH1,Dada Die Cut,Tommy Haas,,False,True,False,,Tennis
+DC-TM1,Dada Die Cut,Todd Martin,,False,True,False,,Tennis
+DC-ZG1,Dada Die Cut,Zina Garrison,,False,True,False,,Tennis
+FF-AD1,Famous Fans,Adam Driver,,False,True,False,,Tennis
+FF-CH1,Famous Fans,Chris Hemsworth,,False,True,False,,Tennis
+FF-CR1,Famous Fans,Cristiano Ronaldo,,False,True,False,,Tennis
+FF-DP1,Famous Fans,Dave Portnoy,,False,True,False,,Tennis
+FF-JG1,Famous Fans,Jeff Goldblum,,False,True,False,,Tennis
+FF-LL1,Famous Fans,Luke Littler,,False,True,False,,Tennis
+FF-PM1,Famous Fans,Peyton Manning,,False,True,False,,Tennis
+FF-PR1,Famous Fans,Paul Rudd,,False,True,False,,Tennis
+FF-TH1,Famous Fans,Tom Holland,,False,True,False,,Tennis
+FF-WS1,Famous Fans,Will Smith,,False,True,False,,Tennis
+HF-AA1,Hall of Fame,Andre Agassi,,False,True,False,,Tennis
+HF-BB1,Hall of Fame,Boris Becker,,False,True,False,,Tennis
+HF-BB2,Hall of Fame,Bob Bryan,,False,True,False,,Tennis
+HF-IL1,Hall of Fame,Ivan Lendl,,False,True,False,,Tennis
+HF-MB1,Hall of Fame,Mike Bryan,,False,True,False,,Tennis
+HF-MH1,Hall of Fame,Martina Hingis,,False,True,False,,Tennis
+HF-SE1,Hall of Fame,Stefan Edberg,,False,True,False,,Tennis
+HF-SG1,Hall of Fame,Steffi Graf,,False,True,False,,Tennis
+HF-TA1,Hall of Fame,Tracy Austin,,False,True,False,,Tennis
+HC-BT1,Historic Cut Autographs,Bill Tilden,,False,True,True,,Tennis
+HC-HC1,Historic Cut Autographs,Henri Cochet,,False,True,True,,Tennis
+HC-HW1,Historic Cut Autographs,Helen Wills,,False,True,True,,Tennis
+HC-JB1,Historic Cut Autographs,Jean Borotra,,False,True,True,,Tennis
+HC-RL1,Historic Cut Autographs,René Lacoste,,False,True,True,,Tennis
+HC-SL1,Historic Cut Autographs,Suzanne Lenglen,,False,True,True,,Tennis
+P-AA1,Perennial,Andre Agassi,,False,True,False,,Tennis
+P-AI1,Perennial,Ana Ivanovic,,False,True,False,,Tennis
+P-AK1,Perennial,Anett Kontaveit,,False,True,False,,Tennis
+P-BB1,Perennial,Boris Becker,,False,True,False,,Tennis
+P-BB2,Perennial,Bob Bryan,,False,True,False,,Tennis
+P-BG1,Perennial,Brad Gilbert,,False,True,False,,Tennis
+P-CV1,Perennial,Coco Vandeweghe,,False,True,False,,Tennis
+P-CW1,Perennial,Caroline Wozniacki,,False,True,False,,Tennis
+P-DH1,Perennial,Dominik Hrbatý,,False,True,False,,Tennis
+P-DT1,Perennial,Dominic Thiem,,False,True,False,,Tennis
+P-EB1,Perennial,Eugenie Bouchard,,False,True,False,,Tennis
+P-HM1,Perennial,Hana Mandlíková,,False,True,False,,Tennis
+P-IL1,Perennial,Ivan Lendl,,False,True,False,,Tennis
+P-JB1,Perennial,James Blake,,False,True,False,,Tennis
+P-JC1,Perennial,Jennifer Capriati,,False,True,False,,Tennis
+P-JMG,Perennial,Jan-Michael Gambill,,False,True,False,,Tennis
+P-JMP,Perennial,Juan Martín del Potro,,False,True,False,,Tennis
+P-JS1,Perennial,Jack Sock,,False,True,False,,Tennis
+P-KM1,Perennial,Katerina Maleeva,,False,True,False,,Tennis
+P-KR1,Perennial,Kathy Rinaldi,,False,True,False,,Tennis
+P-LD1,Perennial,Lindsay Davenport,,False,True,False,,Tennis
+P-MB1,Perennial,Mike Bryan,,False,True,False,,Tennis
+P-MF1,Perennial,Mardy Fish,,False,True,False,,Tennis
+P-MH1,Perennial,Martina Hingis,,False,True,False,,Tennis
+P-MP1,Perennial,Mark Philippoussis,,False,True,False,,Tennis
+P-MP2,Perennial,Mary Pierce,,False,True,False,,Tennis
+P-MR1,Perennial,Milos Raonic,,False,True,False,,Tennis
+P-PC1,Perennial,Pat Cash,,False,True,False,,Tennis
+P-PS1,Perennial,Pete Sampras,,False,True,False,,Tennis
+P-RG1,Perennial,Robby Ginepri,,False,True,False,,Tennis
+P-RK1,Perennial,Richard Krajicek,,False,True,False,,Tennis
+P-SE1,Perennial,Stefan Edberg,,False,True,False,,Tennis
+P-SG1,Perennial,Steffi Graf,,False,True,False,,Tennis
+P-SJ1,Perennial,Steve Johnson,,False,True,False,,Tennis
+P-SQ1,Perennial,Sam Querrey,,False,True,False,,Tennis
+P-SR1,Perennial,Shelby Rogers,,False,True,False,,Tennis
+P-TA1,Perennial,Tracy Austin,,False,True,False,,Tennis
+P-TB1,Perennial,Tomas Berdych,,False,True,False,,Tennis
+P-TH1,Perennial,Tommy Haas,,False,True,False,,Tennis
+P-TM1,Perennial,Todd Martin,,False,True,False,,Tennis
+P-ZG1,Perennial,Zina Garrison,,False,True,False,,Tennis
+PT-AA1,Post-Tension,Andre Agassi,,False,True,False,,Tennis
+PT-AI1,Post-Tension,Ana Ivanovic,,False,True,False,,Tennis
+PT-AK1,Post-Tension,Anett Kontaveit,,False,True,False,,Tennis
+PT-BB1,Post-Tension,Boris Becker,,False,True,False,,Tennis
+PT-BB2,Post-Tension,Bob Bryan,,False,True,False,,Tennis
+PT-BG1,Post-Tension,Brad Gilbert,,False,True,False,,Tennis
+PT-CV1,Post-Tension,Coco Vandeweghe,,False,True,False,,Tennis
+PT-CW1,Post-Tension,Caroline Wozniacki,,False,True,False,,Tennis
+PT-DH1,Post-Tension,Dominik Hrbatý,,False,True,False,,Tennis
+PT-DT1,Post-Tension,Dominic Thiem,,False,True,False,,Tennis
+PT-EB1,Post-Tension,Eugenie Bouchard,,False,True,False,,Tennis
+PT-HM1,Post-Tension,Hana Mandlíková,,False,True,False,,Tennis
+PT-IL1,Post-Tension,Ivan Lendl,,False,True,False,,Tennis
+PT-JB1,Post-Tension,James Blake,,False,True,False,,Tennis
+PT-JC1,Post-Tension,Jennifer Capriati,,False,True,False,,Tennis
+PT-JMG,Post-Tension,Jan-Michael Gambill,,False,True,False,,Tennis
+PT-JMP,Post-Tension,Juan Martín del Potro,,False,True,False,,Tennis
+PT-JS1,Post-Tension,Jack Sock,,False,True,False,,Tennis
+PT-KM1,Post-Tension,Katerina Maleeva,,False,True,False,,Tennis
+PT-KR1,Post-Tension,Kathy Rinaldi,,False,True,False,,Tennis
+PT-LD1,Post-Tension,Lindsay Davenport,,False,True,False,,Tennis
+PT-MB1,Post-Tension,Mike Bryan,,False,True,False,,Tennis
+PT-MF1,Post-Tension,Mardy Fish,,False,True,False,,Tennis
+PT-MH1,Post-Tension,Martina Hingis,,False,True,False,,Tennis
+PT-MP1,Post-Tension,Mark Philippoussis,,False,True,False,,Tennis
+PT-MP2,Post-Tension,Mary Pierce,,False,True,False,,Tennis
+PT-MR1,Post-Tension,Milos Raonic,,False,True,False,,Tennis
+PT-PC1,Post-Tension,Pat Cash,,False,True,False,,Tennis
+PT-PS1,Post-Tension,Pete Sampras,,False,True,False,,Tennis
+PT-RG1,Post-Tension,Robby Ginepri,,False,True,False,,Tennis
+PT-RK1,Post-Tension,Richard Krajicek,,False,True,False,,Tennis
+PT-SE1,Post-Tension,Stefan Edberg,,False,True,False,,Tennis
+PT-SG1,Post-Tension,Steffi Graf,,False,True,False,,Tennis
+PT-SJ1,Post-Tension,Steve Johnson,,False,True,False,,Tennis
+PT-SQ1,Post-Tension,Sam Querrey,,False,True,False,,Tennis
+PT-SR1,Post-Tension,Shelby Rogers,,False,True,False,,Tennis
+PT-TA1,Post-Tension,Tracy Austin,,False,True,False,,Tennis
+PT-TB1,Post-Tension,Tomas Berdych,,False,True,False,,Tennis
+PT-TH1,Post-Tension,Tommy Haas,,False,True,False,,Tennis
+PT-TM1,Post-Tension,Todd Martin,,False,True,False,,Tennis
+PT-ZG1,Post-Tension,Zina Garrison,,False,True,False,,Tennis
+QP-AA1,"Quiet, Please",Andre Agassi,,False,True,False,,Tennis
+QP-AI1,"Quiet, Please",Ana Ivanovic,,False,True,False,,Tennis
+QP-AK1,"Quiet, Please",Anett Kontaveit,,False,True,False,,Tennis
+QP-BB1,"Quiet, Please",Boris Becker,,False,True,False,,Tennis
+QP-BB2,"Quiet, Please",Bob Bryan,,False,True,False,,Tennis
+QP-BG1,"Quiet, Please",Brad Gilbert,,False,True,False,,Tennis
+QP-CV1,"Quiet, Please",Coco Vandeweghe,,False,True,False,,Tennis
+QP-CW1,"Quiet, Please",Caroline Wozniacki,,False,True,False,,Tennis
+QP-DH1,"Quiet, Please",Dominik Hrbatý,,False,True,False,,Tennis
+QP-DT1,"Quiet, Please",Dominic Thiem,,False,True,False,,Tennis
+QP-EB1,"Quiet, Please",Eugenie Bouchard,,False,True,False,,Tennis
+QP-HM1,"Quiet, Please",Hana Mandlíková,,False,True,False,,Tennis
+QP-IL1,"Quiet, Please",Ivan Lendl,,False,True,False,,Tennis
+QP-JB1,"Quiet, Please",James Blake,,False,True,False,,Tennis
+QP-JC1,"Quiet, Please",Jennifer Capriati,,False,True,False,,Tennis
+QP-JMG,"Quiet, Please",Jan-Michael Gambill,,False,True,False,,Tennis
+QP-JMP,"Quiet, Please",Juan Martín del Potro,,False,True,False,,Tennis
+QP-JS1,"Quiet, Please",Jack Sock,,False,True,False,,Tennis
+QP-KM1,"Quiet, Please",Katerina Maleeva,,False,True,False,,Tennis
+QP-KR1,"Quiet, Please",Kathy Rinaldi,,False,True,False,,Tennis
+QP-LD1,"Quiet, Please",Lindsay Davenport,,False,True,False,,Tennis
+QP-MB1,"Quiet, Please",Mike Bryan,,False,True,False,,Tennis
+QP-MF1,"Quiet, Please",Mardy Fish,,False,True,False,,Tennis
+QP-MH1,"Quiet, Please",Martina Hingis,,False,True,False,,Tennis
+QP-MP1,"Quiet, Please",Mark Philippoussis,,False,True,False,,Tennis
+QP-MP2,"Quiet, Please",Mary Pierce,,False,True,False,,Tennis
+QP-MR1,"Quiet, Please",Milos Raonic,,False,True,False,,Tennis
+QP-PC1,"Quiet, Please",Pat Cash,,False,True,False,,Tennis
+QP-PS1,"Quiet, Please",Pete Sampras,,False,True,False,,Tennis
+QP-RG1,"Quiet, Please",Robby Ginepri,,False,True,False,,Tennis
+QP-RK1,"Quiet, Please",Richard Krajicek,,False,True,False,,Tennis
+QP-SE1,"Quiet, Please",Stefan Edberg,,False,True,False,,Tennis
+QP-SG1,"Quiet, Please",Steffi Graf,,False,True,False,,Tennis
+QP-SJ1,"Quiet, Please",Steve Johnson,,False,True,False,,Tennis
+QP-SQ1,"Quiet, Please",Sam Querrey,,False,True,False,,Tennis
+QP-SR1,"Quiet, Please",Shelby Rogers,,False,True,False,,Tennis
+QP-TA1,"Quiet, Please",Tracy Austin,,False,True,False,,Tennis
+QP-TB1,"Quiet, Please",Tomas Berdych,,False,True,False,,Tennis
+QP-TH1,"Quiet, Please",Tommy Haas,,False,True,False,,Tennis
+QP-TM1,"Quiet, Please",Todd Martin,,False,True,False,,Tennis
+QP-ZG1,"Quiet, Please",Zina Garrison,,False,True,False,,Tennis
+TB-AA1,Terre Battue,Andre Agassi,,False,True,False,,Tennis
+TB-AI1,Terre Battue,Ana Ivanovic,,False,True,False,,Tennis
+TB-AK1,Terre Battue,Anett Kontaveit,,False,True,False,,Tennis
+TB-BB1,Terre Battue,Boris Becker,,False,True,False,,Tennis
+TB-BB2,Terre Battue,Bob Bryan,,False,True,False,,Tennis
+TB-BG1,Terre Battue,Brad Gilbert,,False,True,False,,Tennis
+TB-CV1,Terre Battue,Coco Vandeweghe,,False,True,False,,Tennis
+TB-CW1,Terre Battue,Caroline Wozniacki,,False,True,False,,Tennis
+TB-DH1,Terre Battue,Dominik Hrbatý,,False,True,False,,Tennis
+TB-DT1,Terre Battue,Dominic Thiem,,False,True,False,,Tennis
+TB-EB1,Terre Battue,Eugenie Bouchard,,False,True,False,,Tennis
+TB-HM1,Terre Battue,Hana Mandlíková,,False,True,False,,Tennis
+TB-IL1,Terre Battue,Ivan Lendl,,False,True,False,,Tennis
+TB-JB1,Terre Battue,James Blake,,False,True,False,,Tennis
+TB-JC1,Terre Battue,Jennifer Capriati,,False,True,False,,Tennis
+TB-JMG,Terre Battue,Jan-Michael Gambill,,False,True,False,,Tennis
+TB-JMP,Terre Battue,Juan Martín del Potro,,False,True,False,,Tennis
+TB-JS1,Terre Battue,Jack Sock,,False,True,False,,Tennis
+TB-KM1,Terre Battue,Katerina Maleeva,,False,True,False,,Tennis
+TB-KR1,Terre Battue,Kathy Rinaldi,,False,True,False,,Tennis
+TB-LD1,Terre Battue,Lindsay Davenport,,False,True,False,,Tennis
+TB-MB1,Terre Battue,Mike Bryan,,False,True,False,,Tennis
+TB-MF1,Terre Battue,Mardy Fish,,False,True,False,,Tennis
+TB-MH1,Terre Battue,Martina Hingis,,False,True,False,,Tennis
+TB-MP1,Terre Battue,Mark Philippoussis,,False,True,False,,Tennis
+TB-MP2,Terre Battue,Mary Pierce,,False,True,False,,Tennis
+TB-MR1,Terre Battue,Milos Raonic,,False,True,False,,Tennis
+TB-PC1,Terre Battue,Pat Cash,,False,True,False,,Tennis
+TB-PS1,Terre Battue,Pete Sampras,,False,True,False,,Tennis
+TB-RG1,Terre Battue,Robby Ginepri,,False,True,False,,Tennis
+TB-RK1,Terre Battue,Richard Krajicek,,False,True,False,,Tennis
+TB-SE1,Terre Battue,Stefan Edberg,,False,True,False,,Tennis
+TB-SG1,Terre Battue,Steffi Graf,,False,True,False,,Tennis
+TB-SJ1,Terre Battue,Steve Johnson,,False,True,False,,Tennis
+TB-SQ1,Terre Battue,Sam Querrey,,False,True,False,,Tennis
+TB-SR1,Terre Battue,Shelby Rogers,,False,True,False,,Tennis
+TB-TA1,Terre Battue,Tracy Austin,,False,True,False,,Tennis
+TB-TB1,Terre Battue,Tomas Berdych,,False,True,False,,Tennis
+TB-TH1,Terre Battue,Tommy Haas,,False,True,False,,Tennis
+TB-TM1,Terre Battue,Todd Martin,,False,True,False,,Tennis
+TB-ZG1,Terre Battue,Zina Garrison,,False,True,False,,Tennis
+UH-AA1,Un Haut-Lieu,Andre Agassi,,False,True,False,,Tennis
+UH-AI1,Un Haut-Lieu,Ana Ivanovic,,False,True,False,,Tennis
+UH-AK1,Un Haut-Lieu,Anett Kontaveit,,False,True,False,,Tennis
+UH-BB1,Un Haut-Lieu,Boris Becker,,False,True,False,,Tennis
+UH-BB2,Un Haut-Lieu,Bob Bryan,,False,True,False,,Tennis
+UH-BG1,Un Haut-Lieu,Brad Gilbert,,False,True,False,,Tennis
+UH-CV1,Un Haut-Lieu,Coco Vandeweghe,,False,True,False,,Tennis
+UH-CW1,Un Haut-Lieu,Caroline Wozniacki,,False,True,False,,Tennis
+UH-DH1,Un Haut-Lieu,Dominik Hrbatý,,False,True,False,,Tennis
+UH-DT1,Un Haut-Lieu,Dominic Thiem,,False,True,False,,Tennis
+UH-EB1,Un Haut-Lieu,Eugenie Bouchard,,False,True,False,,Tennis
+UH-HM1,Un Haut-Lieu,Hana Mandlíková,,False,True,False,,Tennis
+UH-IL1,Un Haut-Lieu,Ivan Lendl,,False,True,False,,Tennis
+UH-JB1,Un Haut-Lieu,James Blake,,False,True,False,,Tennis
+UH-JC1,Un Haut-Lieu,Jennifer Capriati,,False,True,False,,Tennis
+UH-JMG,Un Haut-Lieu,Jan-Michael Gambill,,False,True,False,,Tennis
+UH-JMP,Un Haut-Lieu,Juan Martín del Potro,,False,True,False,,Tennis
+UH-JS1,Un Haut-Lieu,Jack Sock,,False,True,False,,Tennis
+UH-KM1,Un Haut-Lieu,Katerina Maleeva,,False,True,False,,Tennis
+UH-KR1,Un Haut-Lieu,Kathy Rinaldi,,False,True,False,,Tennis
+UH-LD1,Un Haut-Lieu,Lindsay Davenport,,False,True,False,,Tennis
+UH-MB1,Un Haut-Lieu,Mike Bryan,,False,True,False,,Tennis
+UH-MF1,Un Haut-Lieu,Mardy Fish,,False,True,False,,Tennis
+UH-MH1,Un Haut-Lieu,Martina Hingis,,False,True,False,,Tennis
+UH-MP1,Un Haut-Lieu,Mark Philippoussis,,False,True,False,,Tennis
+UH-MP2,Un Haut-Lieu,Mary Pierce,,False,True,False,,Tennis
+UH-MR1,Un Haut-Lieu,Milos Raonic,,False,True,False,,Tennis
+UH-PC1,Un Haut-Lieu,Pat Cash,,False,True,False,,Tennis
+UH-PS1,Un Haut-Lieu,Pete Sampras,,False,True,False,,Tennis
+UH-RG1,Un Haut-Lieu,Robby Ginepri,,False,True,False,,Tennis
+UH-RK1,Un Haut-Lieu,Richard Krajicek,,False,True,False,,Tennis
+UH-SE1,Un Haut-Lieu,Stefan Edberg,,False,True,False,,Tennis
+UH-SG1,Un Haut-Lieu,Steffi Graf,,False,True,False,,Tennis
+UH-SJ1,Un Haut-Lieu,Steve Johnson,,False,True,False,,Tennis
+UH-SQ1,Un Haut-Lieu,Sam Querrey,,False,True,False,,Tennis
+UH-SR1,Un Haut-Lieu,Shelby Rogers,,False,True,False,,Tennis
+UH-TA1,Un Haut-Lieu,Tracy Austin,,False,True,False,,Tennis
+UH-TB1,Un Haut-Lieu,Tomas Berdych,,False,True,False,,Tennis
+UH-TH1,Un Haut-Lieu,Tommy Haas,,False,True,False,,Tennis
+UH-TM1,Un Haut-Lieu,Todd Martin,,False,True,False,,Tennis
+UH-ZG1,Un Haut-Lieu,Zina Garrison,,False,True,False,,Tennis
+VP-AA1,Vantage Point,Andre Agassi,,False,True,False,,Tennis
+VP-AI1,Vantage Point,Ana Ivanovic,,False,True,False,,Tennis
+VP-AK1,Vantage Point,Anett Kontaveit,,False,True,False,,Tennis
+VP-BB1,Vantage Point,Boris Becker,,False,True,False,,Tennis
+VP-BB2,Vantage Point,Bob Bryan,,False,True,False,,Tennis
+VP-BG1,Vantage Point,Brad Gilbert,,False,True,False,,Tennis
+VP-CV1,Vantage Point,Coco Vandeweghe,,False,True,False,,Tennis
+VP-CW1,Vantage Point,Caroline Wozniacki,,False,True,False,,Tennis
+VP-DH1,Vantage Point,Dominik Hrbatý,,False,True,False,,Tennis
+VP-DT1,Vantage Point,Dominic Thiem,,False,True,False,,Tennis
+VP-EB1,Vantage Point,Eugenie Bouchard,,False,True,False,,Tennis
+VP-HM1,Vantage Point,Hana Mandlíková,,False,True,False,,Tennis
+VP-IL1,Vantage Point,Ivan Lendl,,False,True,False,,Tennis
+VP-JB1,Vantage Point,James Blake,,False,True,False,,Tennis
+VP-JC1,Vantage Point,Jennifer Capriati,,False,True,False,,Tennis
+VP-JMG,Vantage Point,Jan-Michael Gambill,,False,True,False,,Tennis
+VP-JMP,Vantage Point,Juan Martín del Potro,,False,True,False,,Tennis
+VP-JS1,Vantage Point,Jack Sock,,False,True,False,,Tennis
+VP-KM1,Vantage Point,Katerina Maleeva,,False,True,False,,Tennis
+VP-KR1,Vantage Point,Kathy Rinaldi,,False,True,False,,Tennis
+VP-LD1,Vantage Point,Lindsay Davenport,,False,True,False,,Tennis
+VP-MB1,Vantage Point,Mike Bryan,,False,True,False,,Tennis
+VP-MF1,Vantage Point,Mardy Fish,,False,True,False,,Tennis
+VP-MH1,Vantage Point,Martina Hingis,,False,True,False,,Tennis
+VP-MP1,Vantage Point,Mark Philippoussis,,False,True,False,,Tennis
+VP-MP2,Vantage Point,Mary Pierce,,False,True,False,,Tennis
+VP-MR1,Vantage Point,Milos Raonic,,False,True,False,,Tennis
+VP-PC1,Vantage Point,Pat Cash,,False,True,False,,Tennis
+VP-PS1,Vantage Point,Pete Sampras,,False,True,False,,Tennis
+VP-RG1,Vantage Point,Robby Ginepri,,False,True,False,,Tennis
+VP-RK1,Vantage Point,Richard Krajicek,,False,True,False,,Tennis
+VP-SE1,Vantage Point,Stefan Edberg,,False,True,False,,Tennis
+VP-SG1,Vantage Point,Steffi Graf,,False,True,False,,Tennis
+VP-SJ1,Vantage Point,Steve Johnson,,False,True,False,,Tennis
+VP-SQ1,Vantage Point,Sam Querrey,,False,True,False,,Tennis
+VP-SR1,Vantage Point,Shelby Rogers,,False,True,False,,Tennis
+VP-TA1,Vantage Point,Tracy Austin,,False,True,False,,Tennis
+VP-TB1,Vantage Point,Tomas Berdych,,False,True,False,,Tennis
+VP-TH1,Vantage Point,Tommy Haas,,False,True,False,,Tennis
+VP-TM1,Vantage Point,Todd Martin,,False,True,False,,Tennis
+VP-ZG1,Vantage Point,Zina Garrison,,False,True,False,,Tennis
