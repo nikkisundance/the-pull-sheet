@@ -1,0 +1,107 @@
+subset,name,print_run,is_autograph,is_relic
+Base Cards,Base,99,False,False
+Base Cards,Red,75,False,False
+Base Cards,Purple,50,False,False
+Base Cards,Blue,25,False,False
+Base Cards,Gold,10,False,False
+Base Cards,Green,5,False,False
+Base Cards,Platinum,1,False,False
+Dual Autographs,Base,25,True,False
+Dual Autographs,Platinum,1,True,False
+Pursuit of Greatness,Base,99,True,False
+Pursuit of Greatness,Purple,50,True,False
+Pursuit of Greatness,Blue,25,True,False
+Pursuit of Greatness,Gold,10,True,False
+Pursuit of Greatness,Green,5,True,False
+Pursuit of Greatness,Platinum,1,True,False
+Quad Player Autograph Booklets,Base,25,True,False
+Quad Player Autograph Booklets,Green,5,True,False
+Quad Player Autograph Booklets,Platinum,1,True,False
+Racket Knob Autographs,Platinum,1,True,True
+Superior Relic Signatures,Base,99,True,True
+Superior Relic Signatures,Purple,50,True,True
+Superior Relic Signatures,Blue,25,True,True
+Superior Relic Signatures,Gold,10,True,True
+Superior Relic Signatures,Green,5,True,True
+Superior Relic Signatures,Platinum,1,True,True
+Superior Signatures,Base,99,True,False
+Superior Signatures,Purple,50,True,False
+Superior Signatures,Blue,25,True,False
+Superior Signatures,Gold,10,True,False
+Superior Signatures,Green,5,True,False
+Superior Signatures,Platinum,1,True,False
+The Time Is Now,Base,25,True,False
+The Time Is Now,Platinum,1,True,False
+Triple Autographs,Base,10,True,False
+Triple Autographs,Platinum,1,True,False
+On Court Shoe Relics,Brand Logo Platinum,1,False,True
+On Court Shoe Relics,Tongue Logo Platinum,1,False,True
+Prodigious Pairings,Base,50,False,True
+Prodigious Pairings,Blue,25,False,True
+Prodigious Pairings,Gold,10,False,True
+Prodigious Pairings,Green,5,False,True
+Prodigious Pairings,Platinum,1,False,True
+Relic Jewels,Base,75,False,True
+Relic Jewels,Purple,50,False,True
+Relic Jewels,Blue,25,False,True
+Relic Jewels,Gold,10,False,True
+Relic Jewels,Green,5,False,True
+Relic Jewels,Platinum,1,False,True
+The Grip,Platinum,1,False,True
+Triumph Relic Signatures,Base,99,True,True
+Triumph Relic Signatures,Purple,50,True,True
+Triumph Relic Signatures,Blue,25,True,True
+Triumph Relic Signatures,Gold,10,True,True
+Triumph Relic Signatures,Green,5,True,True
+Triumph Relic Signatures,Platinum,1,True,True
+Star Relics,Base,75,False,True
+Star Relics,Purple,50,False,True
+Star Relics,Blue,25,False,True
+Star Relics,Gold,10,False,True
+Star Relics,Green,5,False,True
+Star Relics,Platinum,1,False,True
+Autograph Jumbo Relic Booklets,Base,25,True,True
+Autograph Jumbo Relic Booklets,Green,5,True,True
+Autograph Jumbo Relic Booklets,Platinum,1,True,True
+The Coronation,Base,25,True,False
+The Coronation,Platinum,1,True,False
+Liquid Silver,Liquid Gold,1,False,False
+Royal Decree,Base,25,True,False
+Royal Decree,Platinum,1,True,False
+Regalia Relic Signatures,Base,99,True,True
+Regalia Relic Signatures,Purple,50,True,True
+Regalia Relic Signatures,Blue,25,True,True
+Regalia Relic Signatures,Gold,10,True,True
+Regalia Relic Signatures,Green,5,True,True
+Regalia Relic Signatures,Platinum,1,True,True
+Regalia Relics,Base,50,False,True
+Regalia Relics,Blue,25,False,True
+Regalia Relics,Gold,10,False,True
+Regalia Relics,Green,5,False,True
+Regalia Relics,Platinum,1,False,True
+Rookie Autographs,Base,99,True,False
+Rookie Autographs,Red,75,True,False
+Rookie Autographs,Purple,50,True,False
+Rookie Autographs,Blue,25,True,False
+Rookie Autographs,Gold,10,True,False
+Rookie Autographs,Green,5,True,False
+Rookie Autographs,Platinum,1,True,False
+Rookie Relic Autographs,Base,99,True,True
+Rookie Relic Autographs,Purple,50,True,True
+Rookie Relic Autographs,Blue,25,True,True
+Rookie Relic Autographs,Gold,10,True,True
+Rookie Relic Autographs,Green,5,True,True
+Rookie Relic Autographs,Platinum,1,True,True
+Rookie Jumbo Relics,Base,50,False,True
+Rookie Jumbo Relics,Blue,25,False,True
+Rookie Jumbo Relics,Gold,10,False,True
+Rookie Jumbo Relics,Green,5,False,True
+Rookie Jumbo Relics,Platinum,1,False,True
+Imperial Ink,Base,99,True,False
+Imperial Ink,Red,75,True,False
+Imperial Ink,Purple,50,True,False
+Imperial Ink,Blue,25,True,False
+Imperial Ink,Gold,10,True,False
+Imperial Ink,Green,5,True,False
+Imperial Ink,Platinum,1,True,False
+Racket Knob Relics,Platinum,1,False,True

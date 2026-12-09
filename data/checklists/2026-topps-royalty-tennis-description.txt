@@ -1,0 +1,14 @@
+2026 Topps Royalty Tennis
+Release date: November 13, 2026.
+
+A premium, fully serial-numbered release: 1,047 cards across 27 subsets, all sourced from Cardsmiths Breaks' structured checklist data (odds and print runs are published by the product itself, unlike the 2024/2025 Topps Chrome Tennis releases).
+
+Unlike Topps Chrome Tennis, this product has no unlimited/unnumbered base tier for most subsets -- the plainest version of most cards (named "Base" in the parallel ladder) is itself serial-numbered (e.g. Base Cards: Base /99, up through Red /75, Purple /50, Blue /25, Gold /10, Green /5, to Platinum 1/1). A handful of subsets (On Court Shoe Relics, The Grip, Liquid Silver, Welcome to the Club Dual Autographs) do have a genuinely unnumbered base tier beneath their numbered upgrades, and are modeled accordingly (no "Base" row in parallels for those where it's unnumbered).
+
+Multi-signer subsets (joined with ";" in the players field): Dual Autographs (50 cards), Triple Autographs (10 cards), Quad Player Autograph Booklets (10 cards), Prodigious Pairings (20 cards, relic-only, not autographed), and Welcome to the Club Dual Autographs (3 cards). One Quad Player Autograph Booklets card (QA-PRAC) listed "Giovanni Mpetshi Perricard" and "Mpetshi Perricard" as two separate signers in the source data; these were merged as the same person (Giovanni Mpetshi Perricard), since a "Quad" booklet by definition has exactly four signers and the four other named signers (Valentin Royer, Arthur Cazaux, Terence Atmane) already account for the rest.
+
+Relic + autograph combination subsets: Superior Relic Signatures, Triumph Relic Signatures, Regalia Relic Signatures, Rookie Relic Autographs, and Autograph Jumbo Relic Booklets are flagged as both is_autograph and is_relic, since their own names describe a signed relic card even though the source data tags each with only one type. Racket Knob Autographs is likewise flagged as both, since a "racket knob" card by definition includes a physical racket-knob relic swatch in addition to the signature (distinguishing it from the unsigned "Racket Knob Relics" subset).
+
+Racket Knob Autographs and Racket Knob Relics are both printed entirely to 1/1 (Platinum) -- there is no lesser-numbered tier for either subset.
+
+No sample images were available from Cardsmiths Breaks' main checklist page for this product (box image only); the images used here are the actual card photos published alongside this product's full-checklist breakdown.

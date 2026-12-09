@@ -1,0 +1,20 @@
+2025 Topps Chrome Tennis
+Estimated release date: February 6, 2026 (presales began January 6, 2026).
+
+The second installment of the flagship Chrome Tennis brand. The set is built around a continuously-numbered 300-card base checklist (Base Cards I/II/III, 100 cards each), led by rookies, first appearances and first-time signers, plus returning legends.
+
+Structure (1,020 cards total across 22 subsets):
+- Base Cards I/II/III: 300 base cards (#1-300), each with a FrozenFractor parallel modeled here as its own 100-card "Frozenfractor Variation" subset (mirroring the card numbers of its parent base subset), consistent with how the 2024 Topps Chrome Tennis FrozenFractor tier is handled in this app.
+- Autographs I (96 cards) and Autographs II (60 cards): the primary signature lines.
+- Aces Autographs (19 cards): legends-driven autograph insert (Agassi, Murray, Graf, Sharapova, Hingis, Billie Jean King, etc.) alongside current stars.
+- Youthquake Signatures (10 cards, Hobby exclusive): rising-star autograph debut.
+- Dual Autographs (10 cards, Hobby exclusive): dual-signer cards pairing current and legacy players. Checklist Insider lists the base Dual Autographs card itself as serial-numbered to /25 (on top of the Black Refractor /10, Red Refractor /5, and SuperFractor 1/1 parallels captured here); that base-tier /25 number isn't represented as a separate parallels.csv row since the base card is otherwise treated as unnumbered throughout this app's schema.
+- Aces, Captured, From All Angles, YouthQuake (insert lines, 30/25/25/20 cards): "dynamic photography and storytelling" inserts per Topps, sharing a common Geometric-Refractor-driven parallel ladder.
+- Bon Voyage (30 cards, Breaker Delight exclusive case hit), Game. Set. Match. (20 cards, Hobby-exclusive case hit die-cuts), Helix (20 cards, case hit), Hidden Gems (5 cards), International Postage (20 cards, Hobby-exclusive case hit), Let's Go (5 cards, Hobby-exclusive case hit): no parallels published for these.
+- Sapphire Selections (25 cards): structure and player checklist sourced from Cardsmiths Breaks' own checklist data; not covered by Checklist Insider's write-up, so no parallel/exclusivity info is available and none is claimed here.
+
+Parallels: sourced from Checklist Insider's published "Base & Parallel Details" and per-subset parallel lists (Cardsmiths Breaks had not yet published odds/print-run data for this product at the time of research). The base Refractor rainbow runs Refractor (unnumbered) through Aqua/199, Blue/150, Purple-Green/125, Green/99, Gold/50, Orange/25, Black/10, Red/5, down to SuperFractor 1/1, with a parallel "Geometric Refractor" rainbow exclusive to Breaker Delight boxes at the same print runs (plus Black Geometric Refractor /2 and Prism/Shimmer/Lime Green/Pink/Base Geometric unnumbered tiers). FrozenFractor is also part of the base rainbow per Checklist Insider, but is modeled here as the "Frozenfractor Variation" subset rather than a parallels.csv row (see above); its own print run was shown on the source page as "/-5", which reads as a rendering artifact rather than a real serial number, so no print run is claimed for it.
+
+Card-level data (player/card-number/subset assignments, rookie flags) sourced from Cardsmiths Breaks' structured checklist data and cross-validated against Checklist Insider's independently-enumerated 300-card base checklist and full autograph/insert code lists -- all subset counts and the overall 1,020-card total matched exactly between both sources (Sapphire Selections excepted, see above).
+
+No relic cards exist in this product.
