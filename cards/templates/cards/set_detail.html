@@ -10,12 +10,9 @@
 {% block og_image %}{% if set_images %}{{ set_images.0.image_url }}{% else %}https://mypullsheet.com{% static 'cards/img/icon-512.png' %}{% endif %}{% endblock %}
 
 {% block content %}
-<div class="back-links">
-    <a class="back-link" href="{% url 'cards:set_list' %}">&larr; All checklists</a>
-    <a class="back-link" href="{% url 'cards:set_list' %}?sport={{ set.sport_id }}">All {{ set.sport.name }} checklists</a>
-</div>
+<a class="back-link" href="{% url 'cards:set_list' %}">&larr; All checklists</a>
 <h2 class="page-title">{{ set.display_title }}</h2>
-<p class="subtitle">{{ set.sport }}</p>
+<p class="subtitle"><a class="sport-subtitle-link" href="{% url 'cards:set_list' %}?sport={{ set.sport_id }}">{{ set.sport }}</a></p>
 
 {% if set_images or set.description %}
 <div class="set-overview">
