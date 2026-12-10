@@ -1,0 +1,76 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Blue,5,False,False
+Base,Gold,10,False,False
+Base,Platinum,1,False,False
+Base,Red,25,False,False
+Center Stage Signatures,Blue,,True,False
+Center Stage Signatures,Gold,10,True,False
+Center Stage Signatures,Holo Gold,5,True,False
+Center Stage Signatures,Holo Silver,,True,False
+Center Stage Signatures,Platinum,1,True,False
+Center Stage Signatures,Purple,,True,False
+Center Stage Signatures,Red,15,True,False
+Get a Grip Signatures,Blue,,True,False
+Get a Grip Signatures,Gold,5,True,False
+Get a Grip Signatures,Platinum,1,True,False
+Get a Grip Signatures,Red,10,True,False
+Guarded Graphs,Gold,5,True,False
+Guarded Graphs,Platinum,1,True,False
+Guarded Graphs,Red,10,True,False
+Hat Dance,Blue,20,False,True
+Hat Dance,Gold,10,False,True
+Hat Dance,Platinum,1,False,True
+Hat Dance,Red,15,False,True
+Hat Dance Signatures,Blue,20,True,False
+Hat Dance Signatures,Gold,,True,False
+Hat Dance Signatures,Platinum,1,True,False
+Hat Dance Signatures,Red,15,True,False
+Jumbo Patches,Blue,7,False,True
+Jumbo Patches,Gold,3,False,True
+Jumbo Patches,Platinum,1,False,True
+Jumbo Patches,Red,5,False,True
+Memorabilia Autographs,Blue,,True,True
+Memorabilia Autographs,Gold,10,True,True
+Memorabilia Autographs,Holo Gold,5,True,True
+Memorabilia Autographs,Holo Silver,,True,True
+Memorabilia Autographs,Platinum,1,True,True
+Memorabilia Autographs,Purple,,True,True
+Memorabilia Autographs,Red,15,True,True
+NASCAR 75th Anniversary Signatures,Holo,75,True,False
+NASCAR 75th Anniversary Signatures,Holo Platinum Blue,1,True,False
+Pit Wall Jumbo Swatches,Blue,49,False,True
+Pit Wall Jumbo Swatches,Gold,10,False,True
+Pit Wall Jumbo Swatches,Platinum,1,False,True
+Pit Wall Jumbo Swatches,Red,25,False,True
+Sheet Metal Swatches,Blue,35,False,True
+Sheet Metal Swatches,Gold,10,False,True
+Sheet Metal Swatches,Platinum,1,False,True
+Sheet Metal Swatches,Red,25,False,True
+Shoe Soles,Blue,25,False,True
+Shoe Soles,Gold,10,False,True
+Shoe Soles,Platinum,1,False,True
+Shoe Soles,Red,15,False,True
+Shoes,Blue,15,False,True
+Shoes,Gold,5,False,True
+Shoes,Platinum,1,False,True
+Shoes,Red,10,False,True
+Timeless Moments,Blue,,True,False
+Timeless Moments,Gold,10,True,False
+Timeless Moments,Holo Gold,5,True,False
+Timeless Moments,Holo Silver,,True,False
+Timeless Moments,Platinum,1,True,False
+Timeless Moments,Purple,,True,False
+Timeless Moments,Red,15,True,False
+Tire Swatches,Blue,49,False,True
+Tire Swatches,Gold,10,False,True
+Tire Swatches,Platinum,1,False,True
+Tire Swatches,Red,25,False,True
+Get a Grip Jumbo Patches,Gold,,False,True
+Get a Grip Jumbo Patches,Platinum,1,False,True
+Get a Grip Jumbo Patches,Red,,False,True
+Jumbo Shoes,Gold,5,False,True
+Jumbo Shoes,Platinum,1,False,True
+Jumbo Shoes,Red,,False,True
+Jumbo Tire Swatches,Gold,,False,True
+Jumbo Tire Swatches,Platinum,1,False,True
+Jumbo Tire Swatches,Red,,False,True
