@@ -1,0 +1,630 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,All-Access Memorabilia,Dustin Johnson,4Aces GC,False,False,True,,Golf
+2,All-Access Memorabilia,Martin Kaymer,Cleeks GC,False,False,True,,Golf
+3,All-Access Memorabilia,Bryson DeChambeau,Crushers GC,False,False,True,,Golf
+4,All-Access Memorabilia,Sergio Garcia,Fireballs GC,False,False,True,,Golf
+5,All-Access Memorabilia,Phil Mickelson,HyFlyers GC,False,False,True,,Golf
+6,All-Access Memorabilia,Byeong Hun An,Korean Golf Club,False,False,True,,Golf
+7,All-Access Memorabilia,Jon Rahm,Legion XIII,False,False,True,,Golf
+8,All-Access Memorabilia,Ian Poulter,Majesticks GC,False,False,True,,Golf
+9,All-Access Memorabilia,Bubba Watson,RangeGoats GC,False,False,True,,Golf
+10,All-Access Memorabilia,Cameron Smith,Ripper GC,False,False,True,,Golf
+11,All-Access Memorabilia,Talor Gooch,OKGC,False,False,True,,Golf
+12,All-Access Memorabilia,Louis Oosthuizen,Southern Guards GC,False,False,True,,Golf
+13,All-Access Memorabilia,Joaquin Niemann,Torque GC,False,False,True,,Golf
+14,All-Access Memorabilia,Thomas Detry,4Aces GC,False,False,True,,Golf
+15,All-Access Memorabilia,Richard Bland,Cleeks GC,False,False,True,,Golf
+16,All-Access Memorabilia,Paul Casey,Crushers GC,False,False,True,,Golf
+17,All-Access Memorabilia,Josele Ballester,Fireballs GC,False,False,True,,Golf
+18,All-Access Memorabilia,Michael La Sasso,HyFlyers GC,False,False,True,,Golf
+19,All-Access Memorabilia,Minkyu Kim,Korean Golf Club,False,False,True,,Golf
+20,All-Access Memorabilia,Tyrrell Hatton,Legion XIII,False,False,True,,Golf
+21,All-Access Memorabilia,Lee Westwood,Majesticks GC,False,False,True,,Golf
+22,All-Access Memorabilia,Ben Campbell,RangeGoats GC,False,False,True,,Golf
+23,All-Access Memorabilia,Lucas Herbert,Ripper GC,False,False,True,,Golf
+24,All-Access Memorabilia,Jason Kokrak,OKGC,False,False,True,,Golf
+25,All-Access Memorabilia,Dean Burmester,Southern Guards GC,False,False,True,,Golf
+26,All-Access Memorabilia,Abraham Ancer,Torque GC,False,False,True,,Golf
+27,All-Access Memorabilia,Thomas Pieters,4Aces GC,False,False,True,,Golf
+28,All-Access Memorabilia,Adrian Meronk,Cleeks GC,False,False,True,,Golf
+29,All-Access Memorabilia,Caleb Surratt,Legion XIII,False,False,True,,Golf
+30,All-Access Memorabilia,Tom McKibbin,Legion XIII,False,False,True,,Golf
+31,All-Access Memorabilia,Marc Leishman,Ripper GC,False,False,True,,Golf
+32,All-Access Memorabilia,Elvis Smylie,Ripper GC,False,False,True,,Golf
+33,All-Access Memorabilia,Sebastian Munoz,Torque GC,False,False,True,,Golf
+34,All-Access Memorabilia,David Puig,Fireballs GC,False,False,True,,Golf
+1,Amplitude,Ian Poulter,Majesticks GC,False,False,False,,Golf
+2,Amplitude,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+3,Amplitude,Cameron Smith,Ripper GC,False,False,False,,Golf
+4,Amplitude,Talor Gooch,OKGC,False,False,False,,Golf
+5,Amplitude,Joaquin Niemann,Torque GC,False,False,False,,Golf
+6,Amplitude,Richard Bland,Cleeks GC,False,False,False,,Golf
+7,Amplitude,Michael La Sasso,HyFlyers GC,False,False,False,,Golf
+8,Amplitude,David Puig,Fireballs GC,False,False,False,,Golf
+9,Amplitude,Cameron Tringale,HyFlyers GC,False,False,False,,Golf
+10,Amplitude,Younghan Song,Korean Golf Club,False,False,False,,Golf
+11,Amplitude,Caleb Surratt,Legion XIII,False,False,False,,Golf
+12,Amplitude,Yosuke Asaji,Wild Card,False,False,False,,Golf
+13,Amplitude,Richard T. Lee,Wild Card,False,False,False,,Golf
+14,Amplitude,Jon Rahm,Legion XIII,False,False,False,,Golf
+15,Amplitude,Paul Casey,Crushers GC,False,False,False,,Golf
+16,Amplitude,Josele Ballester,Fireballs GC,False,False,False,,Golf
+17,Amplitude,Ben Campbell,RangeGoats GC,False,False,False,,Golf
+18,Amplitude,Sebastian Munoz,Torque GC,False,False,False,,Golf
+19,Amplitude,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+20,Amplitude,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+21,Amplitude,Tyrrell Hatton,Legion XIII,False,False,False,,Golf
+22,Amplitude,Laurie Canter,Majesticks GC,False,False,False,,Golf
+23,Amplitude,Peter Uihlein,RangeGoats GC,False,False,False,,Golf
+24,Amplitude,Marc Leishman,Ripper GC,False,False,False,,Golf
+25,Amplitude,Anthony Kim,4Aces GC,False,False,False,,Golf
+1,Birdie Train,Dustin Johnson,4Aces GC,False,False,False,,Golf
+2,Birdie Train,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+3,Birdie Train,Sergio Garcia,Fireballs GC,False,False,False,,Golf
+4,Birdie Train,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+5,Birdie Train,Jason Kokrak,OKGC,False,False,False,,Golf
+6,Birdie Train,Dean Burmester,Southern Guards GC,False,False,False,,Golf
+7,Birdie Train,Abraham Ancer,Torque GC,False,False,False,,Golf
+8,Birdie Train,Thomas Pieters,4Aces GC,False,False,False,,Golf
+9,Birdie Train,Charles Howell III,Crushers GC,False,False,False,,Golf
+10,Birdie Train,Brendan Steele,HyFlyers GC,False,False,False,,Golf
+11,Birdie Train,Danny Lee,Korean Golf Club,False,False,False,,Golf
+12,Birdie Train,Matthew Wolff,RangeGoats GC,False,False,False,,Golf
+13,Birdie Train,Elvis Smylie,Ripper GC,False,False,False,,Golf
+14,Birdie Train,Harold Varner III,OKGC,False,False,False,,Golf
+15,Birdie Train,Charl Schwartzel,Southern Guards GC,False,False,False,,Golf
+16,Birdie Train,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+17,Birdie Train,Miguel Tabuena,Wild Card,False,False,False,,Golf
+18,Birdie Train,Scott Vincent,Wild Card,False,False,False,,Golf
+19,Birdie Train,Cameron Smith,Ripper GC,False,False,False,,Golf
+20,Birdie Train,Byeong Hun An,Korean Golf Club,False,False,False,,Golf
+21,Birdie Train,Louis Oosthuizen,Southern Guards GC,False,False,False,,Golf
+22,Birdie Train,Lucas Herbert,Ripper GC,False,False,False,,Golf
+23,Birdie Train,Tom McKibbin,Legion XIII,False,False,False,,Golf
+24,Birdie Train,Richard T. Lee,Wild Card,False,False,False,,Golf
+25,Birdie Train,Joaquin Niemann,Torque GC,False,False,False,,Golf
+4,Broadcast Autos Signatures,Jason Zone Fisher,No Team,False,True,False,,Golf
+5,Broadcast Autos Signatures,Jerry Foltz,No Team,False,True,False,,Golf
+1,Captains,Dustin Johnson,4Aces GC,False,False,False,,Golf
+2,Captains,Martin Kaymer,Cleeks GC,False,False,False,,Golf
+3,Captains,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+4,Captains,Sergio Garcia,Fireballs GC,False,False,False,,Golf
+5,Captains,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+6,Captains,Byeong Hun An,Korean Golf Club,False,False,False,,Golf
+7,Captains,Jon Rahm,Legion XIII,False,False,False,,Golf
+8,Captains,Ian Poulter,Majesticks GC,False,False,False,,Golf
+9,Captains,Lee Westwood,Majesticks GC,False,False,False,,Golf
+10,Captains,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+11,Captains,Cameron Smith,Ripper GC,False,False,False,,Golf
+12,Captains,Talor Gooch,OKGC,False,False,False,,Golf
+13,Captains,Louis Oosthuizen,Southern Guards GC,False,False,False,,Golf
+14,Captains,Joaquin Niemann,Torque GC,False,False,False,,Golf
+1,Championship Contenders,Jon Rahm,Legion XIII,False,False,False,,Golf
+2,Championship Contenders,Joaquin Niemann,Torque GC,False,False,False,,Golf
+3,Championship Contenders,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+4,Championship Contenders,David Puig,Fireballs GC,False,False,False,,Golf
+5,Championship Contenders,Tyrrell Hatton,Legion XIII,False,False,False,,Golf
+6,Championship Contenders,Cameron Smith,Ripper GC,False,False,False,,Golf
+7,Championship Contenders,Abraham Ancer,Torque GC,False,False,False,,Golf
+8,Championship Contenders,Elvis Smylie,Ripper GC,False,False,False,,Golf
+9,Championship Contenders,Dean Burmester,Southern Guards GC,False,False,False,,Golf
+10,Championship Contenders,Thomas Detry,4Aces GC,False,False,False,,Golf
+11,Championship Contenders,Talor Gooch,OKGC,False,False,False,,Golf
+12,Championship Contenders,Dustin Johnson,4Aces GC,False,False,False,,Golf
+13,Championship Contenders,Anthony Kim,4Aces GC,False,False,False,,Golf
+14,Championship Contenders,Thomas Pieters,4Aces GC,False,False,False,,Golf
+15,Championship Contenders,Peter Uihlein,RangeGoats GC,False,False,False,,Golf
+1,Clutch Gene,Jon Rahm,Legion XIII,False,False,False,,Golf
+2,Clutch Gene,Thomas Detry,4Aces GC,False,False,False,,Golf
+3,Clutch Gene,Joaquin Niemann,Torque GC,False,False,False,,Golf
+4,Clutch Gene,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+5,Clutch Gene,Lee Westwood,Majesticks GC,False,False,False,,Golf
+6,Clutch Gene,Tyrrell Hatton,Legion XIII,False,False,False,,Golf
+7,Clutch Gene,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+8,Clutch Gene,Cameron Smith,Ripper GC,False,False,False,,Golf
+9,Clutch Gene,Dustin Johnson,4Aces GC,False,False,False,,Golf
+10,Clutch Gene,Abraham Ancer,Torque GC,False,False,False,,Golf
+1,Course Kings,Dustin Johnson,4Aces GC,False,False,False,,Golf
+2,Course Kings,Martin Kaymer,Cleeks GC,False,False,False,,Golf
+3,Course Kings,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+4,Course Kings,Sergio Garcia,Fireballs GC,False,False,False,,Golf
+5,Course Kings,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+6,Course Kings,Byeong Hun An,Korean Golf Club,False,False,False,,Golf
+7,Course Kings,Jon Rahm,Legion XIII,False,False,False,,Golf
+8,Course Kings,Ian Poulter,Majesticks GC,False,False,False,,Golf
+9,Course Kings,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+10,Course Kings,Cameron Smith,Ripper GC,False,False,False,,Golf
+11,Course Kings,Talor Gooch,OKGC,False,False,False,,Golf
+12,Course Kings,Louis Oosthuizen,Southern Guards GC,False,False,False,,Golf
+13,Course Kings,Joaquin Niemann,Torque GC,False,False,False,,Golf
+14,Course Kings,Thomas Detry,4Aces GC,False,False,False,,Golf
+15,Course Kings,Paul Casey,Crushers GC,False,False,False,,Golf
+16,Course Kings,Michael La Sasso,HyFlyers GC,False,False,False,,Golf
+17,Course Kings,Tyrrell Hatton,Legion XIII,False,False,False,,Golf
+18,Course Kings,Jason Kokrak,OKGC,False,False,False,,Golf
+19,Course Kings,David Puig,Fireballs GC,False,False,False,,Golf
+20,Course Kings,Abraham Ancer,Torque GC,False,False,False,,Golf
+21,Course Kings,Adrian Meronk,Cleeks GC,False,False,False,,Golf
+22,Course Kings,Tom McKibbin,Legion XIII,False,False,False,,Golf
+23,Course Kings,Marc Leishman,Ripper GC,False,False,False,,Golf
+24,Course Kings,Anthony Kim,4Aces GC,False,False,False,,Golf
+25,Course Kings,Elvis Smylie,Ripper GC,False,False,False,,Golf
+1,Dialed In,Cameron Smith,Ripper GC,False,False,False,,Golf
+2,Dialed In,Dustin Johnson,4Aces GC,False,False,False,,Golf
+3,Dialed In,Martin Kaymer,Cleeks GC,False,False,False,,Golf
+4,Dialed In,Ian Poulter,Majesticks GC,False,False,False,,Golf
+5,Dialed In,Matthew Wolff,RangeGoats GC,False,False,False,,Golf
+6,Dialed In,Thomas Pieters,4Aces GC,False,False,False,,Golf
+7,Dialed In,Talor Gooch,OKGC,False,False,False,,Golf
+8,Dialed In,Peter Uihlein,RangeGoats GC,False,False,False,,Golf
+9,Dialed In,Abraham Ancer,Torque GC,False,False,False,,Golf
+10,Dialed In,Richard T. Lee,Wild Card,False,False,False,,Golf
+1,Fairway Finders,Lee Westwood,Majesticks GC,False,False,False,,Golf
+2,Fairway Finders,Abraham Ancer,Torque GC,False,False,False,,Golf
+3,Fairway Finders,Ben Campbell,RangeGoats GC,False,False,False,,Golf
+4,Fairway Finders,Harold Varner III,OKGC,False,False,False,,Golf
+5,Fairway Finders,Elvis Smylie,Ripper GC,False,False,False,,Golf
+6,Fairway Finders,Sebastian Munoz,Torque GC,False,False,False,,Golf
+7,Fairway Finders,Tom McKibbin,Legion XIII,False,False,False,,Golf
+8,Fairway Finders,Louis Oosthuizen,Southern Guards GC,False,False,False,,Golf
+9,Fairway Finders,Brendan Steele,HyFlyers GC,False,False,False,,Golf
+10,Fairway Finders,Talor Gooch,OKGC,False,False,False,,Golf
+1,In the Hunt,Jon Rahm,Legion XIII,False,False,False,,Golf
+2,In the Hunt,Joaquin Niemann,Torque GC,False,False,False,,Golf
+3,In the Hunt,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+4,In the Hunt,Sebastian Munoz,Torque GC,False,False,False,,Golf
+5,In the Hunt,Cameron Smith,Ripper GC,False,False,False,,Golf
+6,In the Hunt,Talor Gooch,OKGC,False,False,False,,Golf
+7,In the Hunt,Carlos Ortiz,Torque GC,False,False,False,,Golf
+8,In the Hunt,Sergio Garcia,Fireballs GC,False,False,False,,Golf
+9,In the Hunt,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+10,In the Hunt,Dustin Johnson,4Aces GC,False,False,False,,Golf
+1,Kaboom!,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+2,Kaboom!,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+3,Kaboom!,Jon Rahm,Legion XIII,False,False,False,,Golf
+4,Kaboom!,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+5,Kaboom!,Cameron Smith,Ripper GC,False,False,False,,Golf
+6,Kaboom!,Talor Gooch,OKGC,False,False,False,,Golf
+7,Kaboom!,Joaquin Niemann,Torque GC,False,False,False,,Golf
+8,Kaboom!,Sergio Garcia,Fireballs GC,False,False,False,,Golf
+9,Kaboom!,Dustin Johnson,4Aces GC,False,False,False,,Golf
+10,Kaboom!,Elvis Smylie,Ripper GC,False,False,False,,Golf
+1,Kaboom! Horizontal,Byeong Hun An,Korean Golf Club,False,False,False,,Golf
+2,Kaboom! Horizontal,Dustin Johnson,4Aces GC,False,False,False,,Golf
+3,Kaboom! Horizontal,Michael La Sasso,HyFlyers GC,False,False,False,,Golf
+4,Kaboom! Horizontal,Tyrrell Hatton,Legion XIII,False,False,False,,Golf
+5,Kaboom! Horizontal,Ian Poulter,Majesticks GC,False,False,False,,Golf
+6,Kaboom! Horizontal,Cameron Smith,Ripper GC,False,False,False,,Golf
+7,Kaboom! Horizontal,Joaquin Niemann,Torque GC,False,False,False,,Golf
+8,Kaboom! Horizontal,Jon Rahm,Legion XIII,False,False,False,,Golf
+9,Kaboom! Horizontal,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+10,Kaboom! Horizontal,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+1,LIV Golf Ink,Victor Perez,Cleeks GC,False,True,False,,Golf
+2,LIV Golf Ink,Anirban Lahiri,Crushers GC,False,True,False,,Golf
+3,LIV Golf Ink,David Puig,Fireballs GC,False,True,False,,Golf
+4,LIV Golf Ink,Cameron Tringale,HyFlyers GC,False,True,False,,Golf
+5,LIV Golf Ink,Younghan Song,Korean Golf Club,False,True,False,,Golf
+6,LIV Golf Ink,Caleb Surratt,Legion XIII,False,True,False,,Golf
+7,LIV Golf Ink,Sam Horsfield,Majesticks GC,False,True,False,,Golf
+8,LIV Golf Ink,Matthew Wolff,RangeGoats GC,False,True,False,,Golf
+9,LIV Golf Ink,Elvis Smylie,Ripper GC,False,True,False,,Golf
+10,LIV Golf Ink,Harold Varner III,OKGC,False,True,False,,Golf
+11,LIV Golf Ink,Charl Schwartzel,Southern Guards GC,False,True,False,,Golf
+12,LIV Golf Ink,Carlos Ortiz,Torque GC,False,True,False,,Golf
+13,LIV Golf Ink,Thomas Pieters,4Aces GC,False,True,False,,Golf
+14,LIV Golf Ink,Adrian Meronk,Cleeks GC,False,True,False,,Golf
+15,LIV Golf Ink,Charles Howell III,Crushers GC,False,True,False,,Golf
+16,LIV Golf Ink,Luis Masaveu,Fireballs GC,False,True,False,,Golf
+17,LIV Golf Ink,Brendan Steele,HyFlyers GC,False,True,False,,Golf
+18,LIV Golf Ink,Danny Lee,Korean Golf Club,False,True,False,,Golf
+19,LIV Golf Ink,Tom McKibbin,Legion XIII,False,True,False,,Golf
+20,LIV Golf Ink,Laurie Canter,Majesticks GC,False,True,False,,Golf
+21,LIV Golf Ink,Peter Uihlein,RangeGoats GC,False,True,False,,Golf
+22,LIV Golf Ink,Marc Leishman,Ripper GC,False,True,False,,Golf
+23,LIV Golf Ink,Graeme McDowell,OKGC,False,True,False,,Golf
+24,LIV Golf Ink,Branden Grace,Southern Guards GC,False,True,False,,Golf
+25,LIV Golf Ink,Sebastian Munoz,Torque GC,False,True,False,,Golf
+26,LIV Golf Ink,Thomas Detry,4Aces GC,False,True,False,,Golf
+27,LIV Golf Ink,Richard Bland,Cleeks GC,False,True,False,,Golf
+28,LIV Golf Ink,Paul Casey,Crushers GC,False,True,False,,Golf
+29,LIV Golf Ink,Josele Ballester,Fireballs GC,False,True,False,,Golf
+30,LIV Golf Ink,Michael La Sasso,HyFlyers GC,False,True,False,,Golf
+31,LIV Golf Ink,Minkyu Kim,Korean Golf Club,False,True,False,,Golf
+32,LIV Golf Ink,Tyrrell Hatton,Legion XIII,False,True,False,,Golf
+33,LIV Golf Ink,Lee Westwood,Majesticks GC,False,True,False,,Golf
+34,LIV Golf Ink,Ben Campbell,RangeGoats GC,False,True,False,,Golf
+35,LIV Golf Ink,Lucas Herbert,Ripper GC,False,True,False,,Golf
+36,LIV Golf Ink,Jason Kokrak,OKGC,False,True,False,,Golf
+37,LIV Golf Ink,Dean Burmester,Southern Guards GC,False,True,False,,Golf
+38,LIV Golf Ink,Abraham Ancer,Torque GC,False,True,False,,Golf
+39,LIV Golf Ink,Dustin Johnson,4Aces GC,False,True,False,,Golf
+40,LIV Golf Ink,Martin Kaymer,Cleeks GC,False,True,False,,Golf
+41,LIV Golf Ink,Ian Poulter,Majesticks GC,False,True,False,,Golf
+42,LIV Golf Ink,Sergio Garcia,Fireballs GC,False,True,False,,Golf
+43,LIV Golf Ink,Talor Gooch,OKGC,False,True,False,,Golf
+44,LIV Golf Ink,Byeong Hun An,Korean Golf Club,False,True,False,,Golf
+45,LIV Golf Ink,Louis Oosthuizen,Southern Guards GC,False,True,False,,Golf
+1,LIVing Large Swatches,Dustin Johnson,4Aces GC,False,False,True,,Golf
+2,LIVing Large Swatches,Martin Kaymer,Cleeks GC,False,False,True,,Golf
+3,LIVing Large Swatches,Bryson DeChambeau,Crushers GC,False,False,True,,Golf
+4,LIVing Large Swatches,Sergio Garcia,Fireballs GC,False,False,True,,Golf
+5,LIVing Large Swatches,Phil Mickelson,HyFlyers GC,False,False,True,,Golf
+6,LIVing Large Swatches,Byeong Hun An,Korean Golf Club,False,False,True,,Golf
+7,LIVing Large Swatches,Jon Rahm,Legion XIII,False,False,True,,Golf
+8,LIVing Large Swatches,Ian Poulter,Majesticks GC,False,False,True,,Golf
+9,LIVing Large Swatches,Bubba Watson,RangeGoats GC,False,False,True,,Golf
+10,LIVing Large Swatches,Cameron Smith,Ripper GC,False,False,True,,Golf
+11,LIVing Large Swatches,Talor Gooch,OKGC,False,False,True,,Golf
+12,LIVing Large Swatches,Louis Oosthuizen,Southern Guards GC,False,False,True,,Golf
+13,LIVing Large Swatches,Joaquin Niemann,Torque GC,False,False,True,,Golf
+14,LIVing Large Swatches,Thomas Pieters,4Aces GC,False,False,True,,Golf
+15,LIVing Large Swatches,Adrian Meronk,Cleeks GC,False,False,True,,Golf
+16,LIVing Large Swatches,Charles Howell III,Crushers GC,False,False,True,,Golf
+17,LIVing Large Swatches,Luis Masaveu,Fireballs GC,False,False,True,,Golf
+18,LIVing Large Swatches,Brendan Steele,HyFlyers GC,False,False,True,,Golf
+19,LIVing Large Swatches,Danny Lee,Korean Golf Club,False,False,True,,Golf
+20,LIVing Large Swatches,Tom McKibbin,Legion XIII,False,False,True,,Golf
+21,LIVing Large Swatches,Laurie Canter,Majesticks GC,False,False,True,,Golf
+22,LIVing Large Swatches,Peter Uihlein,RangeGoats GC,False,False,True,,Golf
+23,LIVing Large Swatches,Marc Leishman,Ripper GC,False,False,True,,Golf
+24,LIVing Large Swatches,Graeme McDowell,OKGC,False,False,True,,Golf
+25,LIVing Large Swatches,Branden Grace,Southern Guards GC,False,False,True,,Golf
+26,LIVing Large Swatches,Sebastian Munoz,Torque GC,False,False,True,,Golf
+27,LIVing Large Swatches,Yosuke Asaji,Wild Card,False,False,True,,Golf
+28,LIVing Large Swatches,Bjorn Hellgren,Wild Card,False,False,True,,Golf
+29,LIVing Large Swatches,Anthony Kim,4Aces GC,False,False,True,,Golf
+30,LIVing Large Swatches,Richard T. Lee,Wild Card,False,False,True,,Golf
+31,LIVing Large Swatches,Victor Perez,Cleeks GC,False,False,True,,Golf
+32,LIVing Large Swatches,Anirban Lahiri,Crushers GC,False,False,True,,Golf
+33,LIVing Large Swatches,David Puig,Fireballs GC,False,False,True,,Golf
+34,LIVing Large Swatches,Cameron Tringale,HyFlyers GC,False,False,True,,Golf
+35,LIVing Large Swatches,Younghan Song,Korean Golf Club,False,False,True,,Golf
+36,LIVing Large Swatches,Caleb Surratt,Legion XIII,False,False,True,,Golf
+37,LIVing Large Swatches,Sam Horsfield,Majesticks GC,False,False,True,,Golf
+38,LIVing Large Swatches,Matthew Wolff,RangeGoats GC,False,False,True,,Golf
+39,LIVing Large Swatches,Elvis Smylie,Ripper GC,False,False,True,,Golf
+40,LIVing Large Swatches,Harold Varner III,OKGC,False,False,True,,Golf
+41,LIVing Large Swatches,Charl Schwartzel,Southern Guards GC,False,False,True,,Golf
+42,LIVing Large Swatches,Carlos Ortiz,Torque GC,False,False,True,,Golf
+43,LIVing Large Swatches,Scott Vincent,Wild Card,False,False,True,,Golf
+44,LIVing Large Swatches,Thomas Detry,4Aces GC,False,False,True,,Golf
+45,LIVing Large Swatches,Richard Bland,Cleeks GC,False,False,True,,Golf
+46,LIVing Large Swatches,Paul Casey,Crushers GC,False,False,True,,Golf
+47,LIVing Large Swatches,Josele Ballester,Fireballs GC,False,False,True,,Golf
+48,LIVing Large Swatches,Michael La Sasso,HyFlyers GC,False,False,True,,Golf
+49,LIVing Large Swatches,Minkyu Kim,Korean Golf Club,False,False,True,,Golf
+50,LIVing Large Swatches,Tyrrell Hatton,Legion XIII,False,False,True,,Golf
+51,LIVing Large Swatches,Lee Westwood,Majesticks GC,False,False,True,,Golf
+52,LIVing Large Swatches,Ben Campbell,RangeGoats GC,False,False,True,,Golf
+53,LIVing Large Swatches,Lucas Herbert,Ripper GC,False,False,True,,Golf
+54,LIVing Large Swatches,Jason Kokrak,OKGC,False,False,True,,Golf
+55,LIVing Large Swatches,Dean Burmester,Southern Guards GC,False,False,True,,Golf
+56,LIVing Large Swatches,Abraham Ancer,Torque GC,False,False,True,,Golf
+1,Long Bombers,Josele Ballester,Fireballs GC,False,False,False,,Golf
+2,Long Bombers,David Puig,Fireballs GC,False,False,False,,Golf
+3,Long Bombers,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+4,Long Bombers,Jon Rahm,Legion XIII,False,False,False,,Golf
+5,Long Bombers,Lucas Herbert,Ripper GC,False,False,False,,Golf
+6,Long Bombers,Byeong Hun An,Korean Golf Club,False,False,False,,Golf
+7,Long Bombers,Dean Burmester,Southern Guards GC,False,False,False,,Golf
+8,Long Bombers,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+9,Long Bombers,Joaquin Niemann,Torque GC,False,False,False,,Golf
+1,Night Moves,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+2,Night Moves,Cameron Smith,Ripper GC,False,False,False,,Golf
+3,Night Moves,Joaquin Niemann,Torque GC,False,False,False,,Golf
+4,Night Moves,Jon Rahm,Legion XIII,False,False,False,,Golf
+5,Night Moves,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+6,Night Moves,Dustin Johnson,4Aces GC,False,False,False,,Golf
+7,Night Moves,Elvis Smylie,Ripper GC,False,False,False,,Golf
+8,Night Moves,Byeong Hun An,Korean Golf Club,False,False,False,,Golf
+9,Night Moves,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+10,Night Moves,Anthony Kim,4Aces GC,False,False,False,,Golf
+1,Passports,Thomas Detry,4Aces GC,False,False,False,,Golf
+2,Passports,Martin Kaymer,Cleeks GC,False,False,False,,Golf
+3,Passports,Byeong Hun An,Korean Golf Club,False,False,False,,Golf
+4,Passports,Jon Rahm,Legion XIII,False,False,False,,Golf
+5,Passports,Louis Oosthuizen,Southern Guards GC,False,False,False,,Golf
+6,Passports,Yosuke Asaji,Wild Card,False,False,False,,Golf
+7,Passports,Paul Casey,Crushers GC,False,False,False,,Golf
+8,Passports,Josele Ballester,Fireballs GC,False,False,False,,Golf
+9,Passports,Minkyu Kim,Korean Golf Club,False,False,False,,Golf
+10,Passports,Lee Westwood,Majesticks GC,False,False,False,,Golf
+11,Passports,Ben Campbell,RangeGoats GC,False,False,False,,Golf
+12,Passports,Lucas Herbert,Ripper GC,False,False,False,,Golf
+13,Passports,Bjorn Hellgren,Wild Card,False,False,False,,Golf
+14,Passports,Adrian Meronk,Cleeks GC,False,False,False,,Golf
+15,Passports,Luis Masaveu,Fireballs GC,False,False,False,,Golf
+16,Passports,Tom McKibbin,Legion XIII,False,False,False,,Golf
+17,Passports,Graeme McDowell,OKGC,False,False,False,,Golf
+18,Passports,Branden Grace,Southern Guards GC,False,False,False,,Golf
+19,Passports,Sebastian Munoz,Torque GC,False,False,False,,Golf
+20,Passports,Victor Perez,Cleeks GC,False,False,False,,Golf
+21,Passports,Anirban Lahiri,Crushers GC,False,False,False,,Golf
+22,Passports,Sam Horsfield,Majesticks GC,False,False,False,,Golf
+23,Passports,Carlos Ortiz,Torque GC,False,False,False,,Golf
+24,Passports,Richard T. Lee,Wild Card,False,False,False,,Golf
+25,Passports,Elvis Smylie,Ripper GC,False,False,False,,Golf
+1,Pin Seekers,Jon Rahm,Legion XIII,False,False,False,,Golf
+2,Pin Seekers,Sergio Garcia,Fireballs GC,False,False,False,,Golf
+3,Pin Seekers,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+4,Pin Seekers,Sebastian Munoz,Torque GC,False,False,False,,Golf
+5,Pin Seekers,Laurie Canter,Majesticks GC,False,False,False,,Golf
+6,Pin Seekers,Branden Grace,Southern Guards GC,False,False,False,,Golf
+7,Pin Seekers,Thomas Detry,4Aces GC,False,False,False,,Golf
+8,Pin Seekers,Charl Schwartzel,Southern Guards GC,False,False,False,,Golf
+9,Pin Seekers,Anthony Kim,4Aces GC,False,False,False,,Golf
+10,Pin Seekers,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+1,Wild Cards,Yosuke Asaji,Wild Card,False,False,False,,Golf
+2,Wild Cards,Bjorn Hellgren,Wild Card,False,False,False,,Golf
+3,Wild Cards,Miguel Tabuena,Wild Card,False,False,False,,Golf
+4,Wild Cards,Richard T. Lee,Wild Card,False,False,False,,Golf
+1,Winning Ticket,Elvis Smylie,Ripper GC,False,False,False,,Golf
+2,Winning Ticket,Anthony Kim,4Aces GC,False,False,False,,Golf
+3,Winning Ticket,Jon Rahm,Legion XIII,False,False,False,,Golf
+4,Winning Ticket,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+5,Winning Ticket,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+6,Winning Ticket,Jon Rahm,Legion XIII,False,False,False,,Golf
+7,Winning Ticket,Lucas Herbert,Ripper GC,False,False,False,,Golf
+8,Winning Ticket,Joaquin Niemann,Torque GC,False,False,False,,Golf
+1,Season Ticket,Dustin Johnson,4Aces GC,False,False,False,,Golf
+2,Season Ticket,Thomas Detry,4Aces GC,False,False,False,,Golf
+3,Season Ticket,Anthony Kim,4Aces GC,False,False,False,,Golf
+4,Season Ticket,Thomas Pieters,4Aces GC,False,False,False,,Golf
+5,Season Ticket,Martin Kaymer,Cleeks GC,False,False,False,,Golf
+6,Season Ticket,Richard Bland,Cleeks GC,False,False,False,,Golf
+7,Season Ticket,Adrian Meronk,Cleeks GC,False,False,False,,Golf
+8,Season Ticket,Victor Perez,Cleeks GC,False,False,False,,Golf
+9,Season Ticket,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+10,Season Ticket,Paul Casey,Crushers GC,False,False,False,,Golf
+11,Season Ticket,Charles Howell III,Crushers GC,False,False,False,,Golf
+12,Season Ticket,Anirban Lahiri,Crushers GC,False,False,False,,Golf
+13,Season Ticket,Sergio Garcia,Fireballs GC,False,False,False,,Golf
+14,Season Ticket,Josele Ballester,Fireballs GC,False,False,False,,Golf
+15,Season Ticket,David Puig,Fireballs GC,False,False,False,,Golf
+16,Season Ticket,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+17,Season Ticket,Michael La Sasso,HyFlyers GC,False,False,False,,Golf
+18,Season Ticket,Brendan Steele,HyFlyers GC,False,False,False,,Golf
+19,Season Ticket,Cameron Tringale,HyFlyers GC,False,False,False,,Golf
+20,Season Ticket,Byeong Hun An,Korean Golf Club,False,False,False,,Golf
+21,Season Ticket,Minkyu Kim,Korean Golf Club,False,False,False,,Golf
+22,Season Ticket,Danny Lee,Korean Golf Club,False,False,False,,Golf
+23,Season Ticket,Younghan Song,Korean Golf Club,False,False,False,,Golf
+24,Season Ticket,Jon Rahm,Legion XIII,False,False,False,,Golf
+25,Season Ticket,Tyrrell Hatton,Legion XIII,False,False,False,,Golf
+26,Season Ticket,Tom McKibbin,Legion XIII,False,False,False,,Golf
+27,Season Ticket,Caleb Surratt,Legion XIII,False,False,False,,Golf
+28,Season Ticket,Ian Poulter,Majesticks GC,False,False,False,,Golf
+29,Season Ticket,Lee Westwood,Majesticks GC,False,False,False,,Golf
+30,Season Ticket,Laurie Canter,Majesticks GC,False,False,False,,Golf
+31,Season Ticket,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+32,Season Ticket,Ben Campbell,RangeGoats GC,False,False,False,,Golf
+33,Season Ticket,Peter Uihlein,RangeGoats GC,False,False,False,,Golf
+34,Season Ticket,Matthew Wolff,RangeGoats GC,False,False,False,,Golf
+35,Season Ticket,Cameron Smith,Ripper GC,False,False,False,,Golf
+36,Season Ticket,Lucas Herbert,Ripper GC,False,False,False,,Golf
+37,Season Ticket,Marc Leishman,Ripper GC,False,False,False,,Golf
+38,Season Ticket,Elvis Smylie,Ripper GC,False,False,False,,Golf
+39,Season Ticket,Talor Gooch,OKGC,False,False,False,,Golf
+40,Season Ticket,Jason Kokrak,OKGC,False,False,False,,Golf
+41,Season Ticket,Graeme McDowell,OKGC,False,False,False,,Golf
+42,Season Ticket,Harold Varner III,OKGC,False,False,False,,Golf
+43,Season Ticket,Louis Oosthuizen,Southern Guards GC,False,False,False,,Golf
+44,Season Ticket,Dean Burmester,Southern Guards GC,False,False,False,,Golf
+45,Season Ticket,Branden Grace,Southern Guards GC,False,False,False,,Golf
+46,Season Ticket,Charl Schwartzel,Southern Guards GC,False,False,False,,Golf
+47,Season Ticket,Joaquin Niemann,Torque GC,False,False,False,,Golf
+48,Season Ticket,Abraham Ancer,Torque GC,False,False,False,,Golf
+49,Season Ticket,Sebastian Munoz,Torque GC,False,False,False,,Golf
+50,Season Ticket,Carlos Ortiz,Torque GC,False,False,False,,Golf
+1,Season Ticket Signatures,Dustin Johnson,4Aces GC,False,True,False,,Golf
+2,Season Ticket Signatures,Thomas Detry,4Aces GC,False,True,False,,Golf
+3,Season Ticket Signatures,Anthony Kim,4Aces GC,False,True,False,,Golf
+4,Season Ticket Signatures,Thomas Pieters,4Aces GC,False,True,False,,Golf
+5,Season Ticket Signatures,Martin Kaymer,Cleeks GC,False,True,False,,Golf
+6,Season Ticket Signatures,Richard Bland,Cleeks GC,False,True,False,,Golf
+7,Season Ticket Signatures,Adrian Meronk,Cleeks GC,False,True,False,,Golf
+8,Season Ticket Signatures,Victor Perez,Cleeks GC,False,True,False,,Golf
+9,Season Ticket Signatures,Bryson DeChambeau,Crushers GC,False,True,False,,Golf
+10,Season Ticket Signatures,Paul Casey,Crushers GC,False,True,False,,Golf
+11,Season Ticket Signatures,Charles Howell III,Crushers GC,False,True,False,,Golf
+12,Season Ticket Signatures,Anirban Lahiri,Crushers GC,False,True,False,,Golf
+13,Season Ticket Signatures,Sergio Garcia,Fireballs GC,False,True,False,,Golf
+14,Season Ticket Signatures,Josele Ballester,Fireballs GC,False,True,False,,Golf
+15,Season Ticket Signatures,David Puig,Fireballs GC,False,True,False,,Golf
+16,Season Ticket Signatures,Phil Mickelson,HyFlyers GC,False,True,False,,Golf
+17,Season Ticket Signatures,Michael La Sasso,HyFlyers GC,False,True,False,,Golf
+18,Season Ticket Signatures,Brendan Steele,HyFlyers GC,False,True,False,,Golf
+19,Season Ticket Signatures,Cameron Tringale,HyFlyers GC,False,True,False,,Golf
+20,Season Ticket Signatures,Byeong Hun An,Korean Golf Club,False,True,False,,Golf
+21,Season Ticket Signatures,Minkyu Kim,Korean Golf Club,False,True,False,,Golf
+22,Season Ticket Signatures,Danny Lee,Korean Golf Club,False,True,False,,Golf
+23,Season Ticket Signatures,Younghan Song,Korean Golf Club,False,True,False,,Golf
+24,Season Ticket Signatures,Jon Rahm,Legion XIII,False,True,False,,Golf
+25,Season Ticket Signatures,Tyrrell Hatton,Legion XIII,False,True,False,,Golf
+26,Season Ticket Signatures,Tom McKibbin,Legion XIII,False,True,False,,Golf
+27,Season Ticket Signatures,Caleb Surratt,Legion XIII,False,True,False,,Golf
+28,Season Ticket Signatures,Ian Poulter,Majesticks GC,False,True,False,,Golf
+29,Season Ticket Signatures,Lee Westwood,Majesticks GC,False,True,False,,Golf
+30,Season Ticket Signatures,Laurie Canter,Majesticks GC,False,True,False,,Golf
+31,Season Ticket Signatures,Bubba Watson,RangeGoats GC,False,True,False,,Golf
+32,Season Ticket Signatures,Ben Campbell,RangeGoats GC,False,True,False,,Golf
+33,Season Ticket Signatures,Peter Uihlein,RangeGoats GC,False,True,False,,Golf
+34,Season Ticket Signatures,Matthew Wolff,RangeGoats GC,False,True,False,,Golf
+35,Season Ticket Signatures,Cameron Smith,Ripper GC,False,True,False,,Golf
+36,Season Ticket Signatures,Lucas Herbert,Ripper GC,False,True,False,,Golf
+37,Season Ticket Signatures,Marc Leishman,Ripper GC,False,True,False,,Golf
+38,Season Ticket Signatures,Elvis Smylie,Ripper GC,False,True,False,,Golf
+39,Season Ticket Signatures,Talor Gooch,OKGC,False,True,False,,Golf
+40,Season Ticket Signatures,Jason Kokrak,OKGC,False,True,False,,Golf
+41,Season Ticket Signatures,Graeme McDowell,OKGC,False,True,False,,Golf
+42,Season Ticket Signatures,Harold Varner III,OKGC,False,True,False,,Golf
+43,Season Ticket Signatures,Louis Oosthuizen,Southern Guards GC,False,True,False,,Golf
+44,Season Ticket Signatures,Dean Burmester,Southern Guards GC,False,True,False,,Golf
+45,Season Ticket Signatures,Branden Grace,Southern Guards GC,False,True,False,,Golf
+46,Season Ticket Signatures,Charl Schwartzel,Southern Guards GC,False,True,False,,Golf
+47,Season Ticket Signatures,Joaquin Niemann,Torque GC,False,True,False,,Golf
+48,Season Ticket Signatures,Abraham Ancer,Torque GC,False,True,False,,Golf
+49,Season Ticket Signatures,Sebastian Munoz,Torque GC,False,True,False,,Golf
+50,Season Ticket Signatures,Carlos Ortiz,Torque GC,False,True,False,,Golf
+1,Season Ticket Variation,Dustin Johnson,4Aces GC,False,False,False,,Golf
+2,Season Ticket Variation,Thomas Detry,4Aces GC,False,False,False,,Golf
+3,Season Ticket Variation,Anthony Kim,4Aces GC,False,False,False,,Golf
+4,Season Ticket Variation,Thomas Pieters,4Aces GC,False,False,False,,Golf
+5,Season Ticket Variation,Martin Kaymer,Cleeks GC,False,False,False,,Golf
+6,Season Ticket Variation,Richard Bland,Cleeks GC,False,False,False,,Golf
+7,Season Ticket Variation,Sam Horsfield,Majesticks GC,False,False,False,,Golf
+8,Season Ticket Variation,Yosuke Asaji,Wild Card,False,False,False,,Golf
+9,Season Ticket Variation,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+10,Season Ticket Variation,Paul Casey,Crushers GC,False,False,False,,Golf
+11,Season Ticket Variation,Charles Howell III,Crushers GC,False,False,False,,Golf
+12,Season Ticket Variation,Anirban Lahiri,Crushers GC,False,False,False,,Golf
+13,Season Ticket Variation,Sergio Garcia,Fireballs GC,False,False,False,,Golf
+14,Season Ticket Variation,Josele Ballester,Fireballs GC,False,False,False,,Golf
+15,Season Ticket Variation,David Puig,Fireballs GC,False,False,False,,Golf
+16,Season Ticket Variation,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+17,Season Ticket Variation,Michael La Sasso,HyFlyers GC,False,False,False,,Golf
+18,Season Ticket Variation,Brendan Steele,HyFlyers GC,False,False,False,,Golf
+19,Season Ticket Variation,Bjorn Hellgren,Wild Card,False,False,False,,Golf
+20,Season Ticket Variation,Byeong Hun An,Korean Golf Club,False,False,False,,Golf
+21,Season Ticket Variation,Miguel Tabuena,Wild Card,False,False,False,,Golf
+22,Season Ticket Variation,Danny Lee,Korean Golf Club,False,False,False,,Golf
+23,Season Ticket Variation,Younghan Song,Korean Golf Club,False,False,False,,Golf
+24,Season Ticket Variation,Jon Rahm,Legion XIII,False,False,False,,Golf
+25,Season Ticket Variation,Tyrrell Hatton,Legion XIII,False,False,False,,Golf
+26,Season Ticket Variation,Tom McKibbin,Legion XIII,False,False,False,,Golf
+27,Season Ticket Variation,Caleb Surratt,Legion XIII,False,False,False,,Golf
+28,Season Ticket Variation,Ian Poulter,Majesticks GC,False,False,False,,Golf
+29,Season Ticket Variation,Lee Westwood,Majesticks GC,False,False,False,,Golf
+30,Season Ticket Variation,Luis Masaveu,Fireballs GC,False,False,False,,Golf
+31,Season Ticket Variation,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+32,Season Ticket Variation,Scott Vincent,Wild Card,False,False,False,,Golf
+33,Season Ticket Variation,Peter Uihlein,RangeGoats GC,False,False,False,,Golf
+34,Season Ticket Variation,Matthew Wolff,RangeGoats GC,False,False,False,,Golf
+35,Season Ticket Variation,Cameron Smith,Ripper GC,False,False,False,,Golf
+36,Season Ticket Variation,Lucas Herbert,Ripper GC,False,False,False,,Golf
+37,Season Ticket Variation,Marc Leishman,Ripper GC,False,False,False,,Golf
+38,Season Ticket Variation,Elvis Smylie,Ripper GC,False,False,False,,Golf
+39,Season Ticket Variation,Talor Gooch,OKGC,False,False,False,,Golf
+40,Season Ticket Variation,Jason Kokrak,OKGC,False,False,False,,Golf
+41,Season Ticket Variation,Graeme McDowell,OKGC,False,False,False,,Golf
+42,Season Ticket Variation,Harold Varner III,OKGC,False,False,False,,Golf
+43,Season Ticket Variation,Louis Oosthuizen,Southern Guards GC,False,False,False,,Golf
+44,Season Ticket Variation,Dean Burmester,Southern Guards GC,False,False,False,,Golf
+45,Season Ticket Variation,Branden Grace,Southern Guards GC,False,False,False,,Golf
+46,Season Ticket Variation,Richard T. Lee,Wild Card,False,False,False,,Golf
+47,Season Ticket Variation,Joaquin Niemann,Torque GC,False,False,False,,Golf
+48,Season Ticket Variation,Abraham Ancer,Torque GC,False,False,False,,Golf
+49,Season Ticket Variation,Sebastian Munoz,Torque GC,False,False,False,,Golf
+50,Season Ticket Variation,Carlos Ortiz,Torque GC,False,False,False,,Golf
+1,Season Ticket Variation Signatures,Dustin Johnson,4Aces GC,False,True,False,,Golf
+2,Season Ticket Variation Signatures,Thomas Detry,4Aces GC,False,True,False,,Golf
+3,Season Ticket Variation Signatures,Anthony Kim,4Aces GC,False,True,False,,Golf
+4,Season Ticket Variation Signatures,Thomas Pieters,4Aces GC,False,True,False,,Golf
+5,Season Ticket Variation Signatures,Martin Kaymer,Cleeks GC,False,True,False,,Golf
+6,Season Ticket Variation Signatures,Richard Bland,Cleeks GC,False,True,False,,Golf
+7,Season Ticket Variation Signatures,Sam Horsfield,Majesticks GC,False,True,False,,Golf
+9,Season Ticket Variation Signatures,Bryson DeChambeau,Crushers GC,False,True,False,,Golf
+10,Season Ticket Variation Signatures,Paul Casey,Crushers GC,False,True,False,,Golf
+11,Season Ticket Variation Signatures,Charles Howell III,Crushers GC,False,True,False,,Golf
+12,Season Ticket Variation Signatures,Anirban Lahiri,Crushers GC,False,True,False,,Golf
+13,Season Ticket Variation Signatures,Sergio Garcia,Fireballs GC,False,True,False,,Golf
+14,Season Ticket Variation Signatures,Josele Ballester,Fireballs GC,False,True,False,,Golf
+15,Season Ticket Variation Signatures,David Puig,Fireballs GC,False,True,False,,Golf
+16,Season Ticket Variation Signatures,Phil Mickelson,HyFlyers GC,False,True,False,,Golf
+17,Season Ticket Variation Signatures,Michael La Sasso,HyFlyers GC,False,True,False,,Golf
+18,Season Ticket Variation Signatures,Brendan Steele,HyFlyers GC,False,True,False,,Golf
+20,Season Ticket Variation Signatures,Byeong Hun An,Korean Golf Club,False,True,False,,Golf
+22,Season Ticket Variation Signatures,Danny Lee,Korean Golf Club,False,True,False,,Golf
+23,Season Ticket Variation Signatures,Younghan Song,Korean Golf Club,False,True,False,,Golf
+24,Season Ticket Variation Signatures,Jon Rahm,Legion XIII,False,True,False,,Golf
+25,Season Ticket Variation Signatures,Tyrrell Hatton,Legion XIII,False,True,False,,Golf
+26,Season Ticket Variation Signatures,Tom McKibbin,Legion XIII,False,True,False,,Golf
+27,Season Ticket Variation Signatures,Caleb Surratt,Legion XIII,False,True,False,,Golf
+28,Season Ticket Variation Signatures,Ian Poulter,Majesticks GC,False,True,False,,Golf
+29,Season Ticket Variation Signatures,Lee Westwood,Majesticks GC,False,True,False,,Golf
+30,Season Ticket Variation Signatures,Luis Masaveu,Fireballs GC,False,True,False,,Golf
+31,Season Ticket Variation Signatures,Bubba Watson,RangeGoats GC,False,True,False,,Golf
+33,Season Ticket Variation Signatures,Peter Uihlein,RangeGoats GC,False,True,False,,Golf
+34,Season Ticket Variation Signatures,Matthew Wolff,RangeGoats GC,False,True,False,,Golf
+35,Season Ticket Variation Signatures,Cameron Smith,Ripper GC,False,True,False,,Golf
+36,Season Ticket Variation Signatures,Lucas Herbert,Ripper GC,False,True,False,,Golf
+37,Season Ticket Variation Signatures,Marc Leishman,Ripper GC,False,True,False,,Golf
+38,Season Ticket Variation Signatures,Elvis Smylie,Ripper GC,False,True,False,,Golf
+39,Season Ticket Variation Signatures,Talor Gooch,OKGC,False,True,False,,Golf
+40,Season Ticket Variation Signatures,Jason Kokrak,OKGC,False,True,False,,Golf
+41,Season Ticket Variation Signatures,Graeme McDowell,OKGC,False,True,False,,Golf
+42,Season Ticket Variation Signatures,Harold Varner III,OKGC,False,True,False,,Golf
+43,Season Ticket Variation Signatures,Louis Oosthuizen,Southern Guards GC,False,True,False,,Golf
+44,Season Ticket Variation Signatures,Dean Burmester,Southern Guards GC,False,True,False,,Golf
+45,Season Ticket Variation Signatures,Branden Grace,Southern Guards GC,False,True,False,,Golf
+47,Season Ticket Variation Signatures,Joaquin Niemann,Torque GC,False,True,False,,Golf
+48,Season Ticket Variation Signatures,Abraham Ancer,Torque GC,False,True,False,,Golf
+49,Season Ticket Variation Signatures,Sebastian Munoz,Torque GC,False,True,False,,Golf
+50,Season Ticket Variation Signatures,Carlos Ortiz,Torque GC,False,True,False,,Golf
+3,Season Ticket Retail Signatures,Anthony Kim,4Aces GC,False,True,False,,Golf
+4,Season Ticket Retail Signatures,Thomas Pieters,4Aces GC,False,True,False,,Golf
+5,Season Ticket Retail Signatures,Martin Kaymer,Cleeks GC,False,True,False,,Golf
+7,Season Ticket Retail Signatures,Adrian Meronk,Cleeks GC,False,True,False,,Golf
+10,Season Ticket Retail Signatures,Paul Casey,Crushers GC,False,True,False,,Golf
+13,Season Ticket Retail Signatures,Sergio Garcia,Fireballs GC,False,True,False,,Golf
+14,Season Ticket Retail Signatures,Josele Ballester,Fireballs GC,False,True,False,,Golf
+15,Season Ticket Retail Signatures,David Puig,Fireballs GC,False,True,False,,Golf
+18,Season Ticket Retail Signatures,Brendan Steele,HyFlyers GC,False,True,False,,Golf
+19,Season Ticket Retail Signatures,Cameron Tringale,HyFlyers GC,False,True,False,,Golf
+20,Season Ticket Retail Signatures,Byeong Hun An,Korean Golf Club,False,True,False,,Golf
+21,Season Ticket Retail Signatures,Minkyu Kim,Korean Golf Club,False,True,False,,Golf
+22,Season Ticket Retail Signatures,Danny Lee,Korean Golf Club,False,True,False,,Golf
+23,Season Ticket Retail Signatures,Younghan Song,Korean Golf Club,False,True,False,,Golf
+24,Season Ticket Retail Signatures,Jon Rahm,Legion XIII,False,True,False,,Golf
+25,Season Ticket Retail Signatures,Tyrrell Hatton,Legion XIII,False,True,False,,Golf
+27,Season Ticket Retail Signatures,Caleb Surratt,Legion XIII,False,True,False,,Golf
+28,Season Ticket Retail Signatures,Ian Poulter,Majesticks GC,False,True,False,,Golf
+29,Season Ticket Retail Signatures,Lee Westwood,Majesticks GC,False,True,False,,Golf
+30,Season Ticket Retail Signatures,Laurie Canter,Majesticks GC,False,True,False,,Golf
+31,Season Ticket Retail Signatures,Bubba Watson,RangeGoats GC,False,True,False,,Golf
+33,Season Ticket Retail Signatures,Peter Uihlein,RangeGoats GC,False,True,False,,Golf
+34,Season Ticket Retail Signatures,Matthew Wolff,RangeGoats GC,False,True,False,,Golf
+37,Season Ticket Retail Signatures,Marc Leishman,Ripper GC,False,True,False,,Golf
+38,Season Ticket Retail Signatures,Elvis Smylie,Ripper GC,False,True,False,,Golf
+40,Season Ticket Retail Signatures,Jason Kokrak,OKGC,False,True,False,,Golf
+42,Season Ticket Retail Signatures,Harold Varner III,OKGC,False,True,False,,Golf
+43,Season Ticket Retail Signatures,Louis Oosthuizen,Southern Guards GC,False,True,False,,Golf
+44,Season Ticket Retail Signatures,Dean Burmester,Southern Guards GC,False,True,False,,Golf
+45,Season Ticket Retail Signatures,Branden Grace,Southern Guards GC,False,True,False,,Golf
+46,Season Ticket Retail Signatures,Charl Schwartzel,Southern Guards GC,False,True,False,,Golf
+47,Season Ticket Retail Signatures,Joaquin Niemann,Torque GC,False,True,False,,Golf
+48,Season Ticket Retail Signatures,Abraham Ancer,Torque GC,False,True,False,,Golf
+49,Season Ticket Retail Signatures,Sebastian Munoz,Torque GC,False,True,False,,Golf
+50,Season Ticket Retail Signatures,Carlos Ortiz,Torque GC,False,True,False,,Golf
+3,Season Ticket Variation Retail Signatures,Anthony Kim,4Aces GC,False,True,False,,Golf
+4,Season Ticket Variation Retail Signatures,Thomas Pieters,4Aces GC,False,True,False,,Golf
+5,Season Ticket Variation Retail Signatures,Martin Kaymer,Cleeks GC,False,True,False,,Golf
+7,Season Ticket Variation Retail Signatures,Sam Horsfield,Majesticks GC,False,True,False,,Golf
+10,Season Ticket Variation Retail Signatures,Paul Casey,Crushers GC,False,True,False,,Golf
+13,Season Ticket Variation Retail Signatures,Sergio Garcia,Fireballs GC,False,True,False,,Golf
+14,Season Ticket Variation Retail Signatures,Josele Ballester,Fireballs GC,False,True,False,,Golf
+15,Season Ticket Variation Retail Signatures,David Puig,Fireballs GC,False,True,False,,Golf
+18,Season Ticket Variation Retail Signatures,Brendan Steele,HyFlyers GC,False,True,False,,Golf
+20,Season Ticket Variation Retail Signatures,Byeong Hun An,Korean Golf Club,False,True,False,,Golf
+22,Season Ticket Variation Retail Signatures,Danny Lee,Korean Golf Club,False,True,False,,Golf
+23,Season Ticket Variation Retail Signatures,Younghan Song,Korean Golf Club,False,True,False,,Golf
+24,Season Ticket Variation Retail Signatures,Jon Rahm,Legion XIII,False,True,False,,Golf
+25,Season Ticket Variation Retail Signatures,Tyrrell Hatton,Legion XIII,False,True,False,,Golf
+27,Season Ticket Variation Retail Signatures,Caleb Surratt,Legion XIII,False,True,False,,Golf
+28,Season Ticket Variation Retail Signatures,Ian Poulter,Majesticks GC,False,True,False,,Golf
+29,Season Ticket Variation Retail Signatures,Lee Westwood,Majesticks GC,False,True,False,,Golf
+30,Season Ticket Variation Retail Signatures,Luis Masaveu,Fireballs GC,False,True,False,,Golf
+31,Season Ticket Variation Retail Signatures,Bubba Watson,RangeGoats GC,False,True,False,,Golf
+33,Season Ticket Variation Retail Signatures,Peter Uihlein,RangeGoats GC,False,True,False,,Golf
+34,Season Ticket Variation Retail Signatures,Matthew Wolff,RangeGoats GC,False,True,False,,Golf
+37,Season Ticket Variation Retail Signatures,Marc Leishman,Ripper GC,False,True,False,,Golf
+38,Season Ticket Variation Retail Signatures,Elvis Smylie,Ripper GC,False,True,False,,Golf
+40,Season Ticket Variation Retail Signatures,Jason Kokrak,OKGC,False,True,False,,Golf
+42,Season Ticket Variation Retail Signatures,Harold Varner III,OKGC,False,True,False,,Golf
+43,Season Ticket Variation Retail Signatures,Louis Oosthuizen,Southern Guards GC,False,True,False,,Golf
+44,Season Ticket Variation Retail Signatures,Dean Burmester,Southern Guards GC,False,True,False,,Golf
+45,Season Ticket Variation Retail Signatures,Branden Grace,Southern Guards GC,False,True,False,,Golf
+47,Season Ticket Variation Retail Signatures,Joaquin Niemann,Torque GC,False,True,False,,Golf
+48,Season Ticket Variation Retail Signatures,Abraham Ancer,Torque GC,False,True,False,,Golf
+49,Season Ticket Variation Retail Signatures,Sebastian Munoz,Torque GC,False,True,False,,Golf
+50,Season Ticket Variation Retail Signatures,Carlos Ortiz,Torque GC,False,True,False,,Golf

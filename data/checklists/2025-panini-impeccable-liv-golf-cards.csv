@@ -1,0 +1,494 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Brooks Koepka,Smash GC,False,False,False,,Golf
+2,Base,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+3,Base,Mito Pereira,Torque GC,False,False,False,,Golf
+4,Base,Jon Rahm,Legion XIII,False,False,False,,Golf
+5,Base,Charles Howell III,Crushers GC,False,False,False,,Golf
+6,Base,Thomas Pieters,4Aces GC,False,False,False,,Golf
+7,Base,Ian Poulter,Majesticks GC,False,False,False,,Golf
+8,Base,Martin Kaymer,Cleeks GC,False,False,False,,Golf
+9,Base,Joaquin Niemann,Torque GC,False,False,False,,Golf
+10,Base,Lee Westwood,Majesticks GC,False,False,False,,Golf
+11,Base,Tom McKibbin,Legion XIII,False,False,False,,Golf
+12,Base,Marc Leishman,Ripper GC,False,False,False,,Golf
+13,Base,Anthony Kim,Wild Card,False,False,False,,Golf
+14,Base,Dustin Johnson,4Aces GC,False,False,False,,Golf
+15,Base,Lucas Herbert,Ripper GC,False,False,False,,Golf
+16,Base,Kevin Na,Korean GC,False,False,False,,Golf
+17,Base,Frederik Kjettrup,Cleeks GC,False,False,False,,Golf
+18,Base,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+19,Base,David Puig,Fireballs GC,False,False,False,,Golf
+20,Base,Caleb Surratt,Legion XIII,False,False,False,,Golf
+21,Base,Harold Varner III,4Aces GC,False,False,False,,Golf
+22,Base,Dean Burmester,Southern Guards GC,False,False,False,,Golf
+23,Base,Abraham Ancer,Fireballs GC,False,False,False,,Golf
+24,Base,Carlos Ortiz,Torque GC,False,False,False,,Golf
+25,Base,Paul Casey,Crushers GC,False,False,False,,Golf
+26,Base,Tyrrell Hatton,Legion XIII,False,False,False,,Golf
+27,Base,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+28,Base,Sergio Garcia,Fireballs GC,False,False,False,,Golf
+29,Base,Branden Grace,Southern Guards GC,False,False,False,,Golf
+30,Base,Andy Ogletree,HyFlyers GC,False,False,False,,Golf
+31,Base,Ben Campbell,RangeGoats GC,False,False,False,,Golf
+32,Base,Chieh-Po Lee,Wild Card,False,False,False,,Golf
+33,Base,Josele Ballester,Fireballs GC,False,False,False,,Golf
+34,Base,Jason Kokrak,Smash GC,False,False,False,,Golf
+35,Base,Matthew Wolff,RangeGoats GC,False,False,False,,Golf
+36,Base,Henrik Stenson,Majesticks GC,False,False,False,,Golf
+37,Base,Sebastian Munoz,Torque GC,False,False,False,,Golf
+38,Base,Talor Gooch,Smash GC,False,False,False,,Golf
+39,Base,Jinichiro Kozuma,Korean GC,False,False,False,,Golf
+40,Base,Adrian Meronk,Cleeks GC,False,False,False,,Golf
+41,Base,Louis Oosthuizen,Southern Guards GC,False,False,False,,Golf
+42,Base,Sam Horsfield,Majesticks GC,False,False,False,,Golf
+43,Base,Cameron Tringale,HyFlyers GC,False,False,False,,Golf
+44,Base,Anirban Lahiri,Crushers GC,False,False,False,,Golf
+45,Base,Charl Schwartzel,Southern Guards GC,False,False,False,,Golf
+46,Base,Yubin Jang,Korean GC,False,False,False,,Golf
+47,Base,Cameron Smith,Ripper GC,False,False,False,,Golf
+48,Base,Patrick Reed,4Aces GC,False,False,False,,Golf
+49,Base,Peter Uihlein,RangeGoats GC,False,False,False,,Golf
+50,Base,Brendan Steele,HyFlyers GC,False,False,False,,Golf
+51,Base Photo Variations,Dustin Johnson,4Aces GC,False,False,False,,Golf
+52,Base Photo Variations,Sebastian Munoz,Torque GC,False,False,False,,Golf
+53,Base Photo Variations,Jason Kokrak,Smash GC,False,False,False,,Golf
+54,Base Photo Variations,Brendan Steele,HyFlyers GC,False,False,False,,Golf
+55,Base Photo Variations,Charl Schwartzel,Southern Guards GC,False,False,False,,Golf
+56,Base Photo Variations,Lee Westwood,Majesticks GC,False,False,False,,Golf
+57,Base Photo Variations,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+58,Base Photo Variations,Yubin Jang,Korean GC,False,False,False,,Golf
+59,Base Photo Variations,Richard Bland,Cleeks GC,False,False,False,,Golf
+60,Base Photo Variations,Paul Casey,Crushers GC,False,False,False,,Golf
+61,Base Photo Variations,Sam Horsfield,Majesticks GC,False,False,False,,Golf
+62,Base Photo Variations,Andy Ogletree,HyFlyers GC,False,False,False,,Golf
+63,Base Photo Variations,Graeme McDowell,Smash GC,False,False,False,,Golf
+64,Base Photo Variations,Cameron Smith,Ripper GC,False,False,False,,Golf
+65,Base Photo Variations,Lucas Herbert,Ripper GC,False,False,False,,Golf
+66,Base Photo Variations,Talor Gooch,Smash GC,False,False,False,,Golf
+67,Base Photo Variations,Mito Pereira,Torque GC,False,False,False,,Golf
+68,Base Photo Variations,Dean Burmester,Southern Guards GC,False,False,False,,Golf
+69,Base Photo Variations,Carlos Ortiz,Torque GC,False,False,False,,Golf
+70,Base Photo Variations,Henrik Stenson,Majesticks GC,False,False,False,,Golf
+71,Base Photo Variations,Adrian Meronk,Cleeks GC,False,False,False,,Golf
+72,Base Photo Variations,Branden Grace,Southern Guards GC,False,False,False,,Golf
+73,Base Photo Variations,Caleb Surratt,Legion XIII,False,False,False,,Golf
+74,Base Photo Variations,Louis Oosthuizen,Southern Guards GC,False,False,False,,Golf
+75,Base Photo Variations,Danny Lee,Korean GC,False,False,False,,Golf
+76,Base Photo Variations,Abraham Ancer,Fireballs GC,False,False,False,,Golf
+77,Base Photo Variations,Josele Ballester,Fireballs GC,False,False,False,,Golf
+78,Base Photo Variations,Ian Poulter,Majesticks GC,False,False,False,,Golf
+79,Base Photo Variations,Tom McKibbin,Legion XIII,False,False,False,,Golf
+80,Base Photo Variations,Frederik Kjettrup,Cleeks GC,False,False,False,,Golf
+81,Base Photo Variations,Sergio Garcia,Fireballs GC,False,False,False,,Golf
+82,Base Photo Variations,David Puig,Fireballs GC,False,False,False,,Golf
+83,Base Photo Variations,Martin Kaymer,Cleeks GC,False,False,False,,Golf
+84,Base Photo Variations,Ben Campbell,RangeGoats GC,False,False,False,,Golf
+85,Base Photo Variations,Charles Howell III,Crushers GC,False,False,False,,Golf
+86,Base Photo Variations,Harold Varner III,4Aces GC,False,False,False,,Golf
+87,Base Photo Variations,Anirban Lahiri,Crushers GC,False,False,False,,Golf
+88,Base Photo Variations,Matthew Wolff,RangeGoats GC,False,False,False,,Golf
+89,Base Photo Variations,Jon Rahm,Legion XIII,False,False,False,,Golf
+90,Base Photo Variations,Brooks Koepka,Smash GC,False,False,False,,Golf
+91,Base Photo Variations,Peter Uihlein,RangeGoats GC,False,False,False,,Golf
+92,Base Photo Variations,Tyrrell Hatton,Legion XIII,False,False,False,,Golf
+93,Base Photo Variations,Joaquin Niemann,Torque GC,False,False,False,,Golf
+94,Base Photo Variations,Patrick Reed,4Aces GC,False,False,False,,Golf
+95,Base Photo Variations,Cameron Tringale,HyFlyers GC,False,False,False,,Golf
+96,Base Photo Variations,Kevin Na,Korean GC,False,False,False,,Golf
+97,Base Photo Variations,Thomas Pieters,4Aces GC,False,False,False,,Golf
+98,Base Photo Variations,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+99,Base Photo Variations,Matt Jones,Ripper GC,False,False,False,,Golf
+100,Base Photo Variations,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+1,Canvas Creations Signatures,Matt Jones,Ripper GC,False,True,False,,Golf
+3,Canvas Creations Signatures,Marc Leishman,Ripper GC,False,True,False,,Golf
+4,Canvas Creations Signatures,Andy Ogletree,HyFlyers GC,False,True,False,,Golf
+5,Canvas Creations Signatures,Cameron Tringale,HyFlyers GC,False,True,False,,Golf
+6,Canvas Creations Signatures,Frederik Kjettrup,Cleeks GC,False,True,False,,Golf
+7,Canvas Creations Signatures,Henrik Stenson,Majesticks GC,False,True,False,,Golf
+8,Canvas Creations Signatures,Jason Kokrak,Smash GC,False,True,False,,Golf
+9,Canvas Creations Signatures,Sergio Garcia,Fireballs GC,False,True,False,,Golf
+10,Canvas Creations Signatures,Paul Casey,Crushers GC,False,True,False,,Golf
+11,Canvas Creations Signatures,Dean Burmester,Southern Guards GC,False,True,False,,Golf
+13,Canvas Creations Signatures,Adrian Meronk,Cleeks GC,False,True,False,,Golf
+14,Canvas Creations Signatures,Carlos Ortiz,Torque GC,False,True,False,,Golf
+15,Canvas Creations Signatures,Tyrrell Hatton,Legion XIII,False,True,False,,Golf
+17,Canvas Creations Signatures,Branden Grace,Southern Guards GC,False,True,False,,Golf
+20,Canvas Creations Signatures,Brendan Steele,HyFlyers GC,False,True,False,,Golf
+21,Canvas Creations Signatures,Brooks Koepka,Smash GC,False,True,False,,Golf
+22,Canvas Creations Signatures,Lucas Herbert,Ripper GC,False,True,False,,Golf
+23,Canvas Creations Signatures,Joaquin Niemann,Torque GC,False,True,False,,Golf
+24,Canvas Creations Signatures,Sam Horsfield,Majesticks GC,False,True,False,,Golf
+25,Canvas Creations Signatures,Tom McKibbin,Legion XIII,False,True,False,,Golf
+26,Canvas Creations Signatures,Peter Uihlein,RangeGoats GC,False,True,False,,Golf
+27,Canvas Creations Signatures,Caleb Surratt,Legion XIII,False,True,False,,Golf
+28,Canvas Creations Signatures,Graeme McDowell,Smash GC,False,True,False,,Golf
+30,Canvas Creations Signatures,Sebastian Munoz,Torque GC,False,True,False,,Golf
+1,Elegance Jumbo Memorabilia Autographs,Henrik Stenson,Majesticks GC,False,True,True,,Golf
+2,Elegance Jumbo Memorabilia Autographs,Charl Schwartzel,Southern Guards GC,False,True,True,,Golf
+4,Elegance Jumbo Memorabilia Autographs,Branden Grace,Southern Guards GC,False,True,True,,Golf
+5,Elegance Jumbo Memorabilia Autographs,Sergio Garcia,Fireballs GC,False,True,True,,Golf
+6,Elegance Jumbo Memorabilia Autographs,Jinichiro Kozuma,Korean GC,False,True,True,,Golf
+8,Elegance Jumbo Memorabilia Autographs,Dean Burmester,Southern Guards GC,False,True,True,,Golf
+9,Elegance Jumbo Memorabilia Autographs,Lucas Herbert,Ripper GC,False,True,True,,Golf
+10,Elegance Jumbo Memorabilia Autographs,Ben Campbell,RangeGoats GC,False,True,True,,Golf
+11,Elegance Jumbo Memorabilia Autographs,Louis Oosthuizen,Southern Guards GC,False,True,True,,Golf
+12,Elegance Jumbo Memorabilia Autographs,Lee Westwood,Majesticks GC,False,True,True,,Golf
+13,Elegance Jumbo Memorabilia Autographs,Mito Pereira,Torque GC,False,True,True,,Golf
+14,Elegance Jumbo Memorabilia Autographs,Sebastian Munoz,Torque GC,False,True,True,,Golf
+16,Elegance Jumbo Memorabilia Autographs,Marc Leishman,Ripper GC,False,True,True,,Golf
+17,Elegance Jumbo Memorabilia Autographs,Andy Ogletree,HyFlyers GC,False,True,True,,Golf
+18,Elegance Jumbo Memorabilia Autographs,Abraham Ancer,Fireballs GC,False,True,True,,Golf
+20,Elegance Jumbo Memorabilia Autographs,Graeme McDowell,Smash GC,False,True,True,,Golf
+21,Elegance Jumbo Memorabilia Autographs,Patrick Reed,4Aces GC,False,True,True,,Golf
+22,Elegance Jumbo Memorabilia Autographs,Danny Lee,Korean GC,False,True,True,,Golf
+23,Elegance Jumbo Memorabilia Autographs,Ian Poulter,Majesticks GC,False,True,True,,Golf
+26,Elegance Jumbo Memorabilia Autographs,Martin Kaymer,Cleeks GC,False,True,True,,Golf
+28,Elegance Jumbo Memorabilia Autographs,Peter Uihlein,RangeGoats GC,False,True,True,,Golf
+29,Elegance Jumbo Memorabilia Autographs,Anirban Lahiri,Crushers GC,False,True,True,,Golf
+30,Elegance Jumbo Memorabilia Autographs,Talor Gooch,Smash GC,False,True,True,,Golf
+31,Elegance Jumbo Memorabilia Autographs,Kevin Na,Korean GC,False,True,True,,Golf
+32,Elegance Jumbo Memorabilia Autographs,Phil Mickelson,HyFlyers GC,False,True,True,,Golf
+33,Elegance Jumbo Memorabilia Autographs,Bubba Watson,RangeGoats GC,False,True,True,,Golf
+34,Elegance Jumbo Memorabilia Autographs,Carlos Ortiz,Torque GC,False,True,True,,Golf
+36,Elegance Jumbo Memorabilia Autographs,Matt Jones,Ripper GC,False,True,True,,Golf
+37,Elegance Jumbo Memorabilia Autographs,David Puig,Fireballs GC,False,True,True,,Golf
+1,Elegance Memorabilia Autographs,Sergio Garcia,Fireballs GC,False,True,True,,Golf
+2,Elegance Memorabilia Autographs,Lucas Herbert,Ripper GC,False,True,True,,Golf
+3,Elegance Memorabilia Autographs,Cameron Tringale,HyFlyers GC,False,True,True,,Golf
+4,Elegance Memorabilia Autographs,Thomas Pieters,4Aces GC,False,True,True,,Golf
+5,Elegance Memorabilia Autographs,Yubin Jang,Korean GC,False,True,True,,Golf
+6,Elegance Memorabilia Autographs,Peter Uihlein,RangeGoats GC,False,True,True,,Golf
+7,Elegance Memorabilia Autographs,Anirban Lahiri,Crushers GC,False,True,True,,Golf
+8,Elegance Memorabilia Autographs,Frederik Kjettrup,Cleeks GC,False,True,True,,Golf
+9,Elegance Memorabilia Autographs,Caleb Surratt,Legion XIII,False,True,True,,Golf
+11,Elegance Memorabilia Autographs,Brendan Steele,HyFlyers GC,False,True,True,,Golf
+12,Elegance Memorabilia Autographs,Martin Kaymer,Cleeks GC,False,True,True,,Golf
+14,Elegance Memorabilia Autographs,Jason Kokrak,Smash GC,False,True,True,,Golf
+15,Elegance Memorabilia Autographs,Ian Poulter,Majesticks GC,False,True,True,,Golf
+16,Elegance Memorabilia Autographs,Lee Westwood,Majesticks GC,False,True,True,,Golf
+17,Elegance Memorabilia Autographs,Jon Rahm,Legion XIII,False,True,True,,Golf
+18,Elegance Memorabilia Autographs,Sam Horsfield,Majesticks GC,False,True,True,,Golf
+20,Elegance Memorabilia Autographs,Paul Casey,Crushers GC,False,True,True,,Golf
+22,Elegance Memorabilia Autographs,Charl Schwartzel,Southern Guards GC,False,True,True,,Golf
+24,Elegance Memorabilia Autographs,Charles Howell III,Crushers GC,False,True,True,,Golf
+25,Elegance Memorabilia Autographs,Henrik Stenson,Majesticks GC,False,True,True,,Golf
+26,Elegance Memorabilia Autographs,Richard Bland,Cleeks GC,False,True,True,,Golf
+27,Elegance Memorabilia Autographs,Talor Gooch,Smash GC,False,True,True,,Golf
+28,Elegance Memorabilia Autographs,Matthew Wolff,RangeGoats GC,False,True,True,,Golf
+29,Elegance Memorabilia Autographs,Tom McKibbin,Legion XIII,False,True,True,,Golf
+30,Elegance Memorabilia Autographs,Abraham Ancer,Fireballs GC,False,True,True,,Golf
+31,Elegance Memorabilia Autographs,Graeme McDowell,Smash GC,False,True,True,,Golf
+32,Elegance Memorabilia Autographs,Phil Mickelson,HyFlyers GC,False,True,True,,Golf
+33,Elegance Memorabilia Autographs,Kevin Na,Korean GC,False,True,True,,Golf
+34,Elegance Memorabilia Autographs,Patrick Reed,4Aces GC,False,True,True,,Golf
+36,Elegance Memorabilia Autographs,Joaquin Niemann,Torque GC,False,True,True,,Golf
+37,Elegance Memorabilia Autographs,Bubba Watson,RangeGoats GC,False,True,True,,Golf
+38,Elegance Memorabilia Autographs,Sebastian Munoz,Torque GC,False,True,True,,Golf
+39,Elegance Memorabilia Autographs,Andy Ogletree,HyFlyers GC,False,True,True,,Golf
+40,Elegance Memorabilia Autographs,Carlos Ortiz,Torque GC,False,True,True,,Golf
+2,Extravagance Autographs,Lee Westwood,Majesticks GC,False,True,False,,Golf
+3,Extravagance Autographs,Martin Kaymer,Cleeks GC,False,True,False,,Golf
+4,Extravagance Autographs,Yubin Jang,Korean GC,False,True,False,,Golf
+6,Extravagance Autographs,Josele Ballester,Fireballs GC,False,True,False,,Golf
+8,Extravagance Autographs,Tom McKibbin,Legion XIII,False,True,False,,Golf
+9,Extravagance Autographs,Kevin Na,Korean GC,False,True,False,,Golf
+12,Extravagance Autographs,Sebastian Munoz,Torque GC,False,True,False,,Golf
+13,Extravagance Autographs,Richard Bland,Cleeks GC,False,True,False,,Golf
+14,Extravagance Autographs,Joaquin Niemann,Torque GC,False,True,False,,Golf
+15,Extravagance Autographs,Caleb Surratt,Legion XIII,False,True,False,,Golf
+16,Extravagance Autographs,Sam Horsfield,Majesticks GC,False,True,False,,Golf
+17,Extravagance Autographs,Sergio Garcia,Fireballs GC,False,True,False,,Golf
+18,Extravagance Autographs,Brooks Koepka,Smash GC,False,True,False,,Golf
+19,Extravagance Autographs,Thomas Pieters,4Aces GC,False,True,False,,Golf
+20,Extravagance Autographs,Marc Leishman,Ripper GC,False,True,False,,Golf
+22,Extravagance Autographs,Brendan Steele,HyFlyers GC,False,True,False,,Golf
+24,Extravagance Autographs,Cameron Tringale,HyFlyers GC,False,True,False,,Golf
+25,Extravagance Autographs,Mito Pereira,Torque GC,False,True,False,,Golf
+27,Extravagance Autographs,Matthew Wolff,RangeGoats GC,False,True,False,,Golf
+28,Extravagance Autographs,David Puig,Fireballs GC,False,True,False,,Golf
+29,Extravagance Autographs,Frederik Kjettrup,Cleeks GC,False,True,False,,Golf
+1,Impeccable Birdies Signatures,Sebastian Munoz,Torque GC,False,True,False,,Golf
+2,Impeccable Birdies Signatures,Jon Rahm,Legion XIII,False,True,False,,Golf
+3,Impeccable Birdies Signatures,Ben Campbell,RangeGoats GC,False,True,False,,Golf
+4,Impeccable Birdies Signatures,Anirban Lahiri,Crushers GC,False,True,False,,Golf
+5,Impeccable Birdies Signatures,Marc Leishman,Ripper GC,False,True,False,,Golf
+6,Impeccable Birdies Signatures,Lucas Herbert,Ripper GC,False,True,False,,Golf
+7,Impeccable Birdies Signatures,Cameron Tringale,HyFlyers GC,False,True,False,,Golf
+8,Impeccable Birdies Signatures,Adrian Meronk,Cleeks GC,False,True,False,,Golf
+9,Impeccable Birdies Signatures,Joaquin Niemann,Torque GC,False,True,False,,Golf
+10,Impeccable Birdies Signatures,David Puig,Fireballs GC,False,True,False,,Golf
+11,Impeccable Birdies Signatures,Sergio Garcia,Fireballs GC,False,True,False,,Golf
+12,Impeccable Birdies Signatures,Carlos Ortiz,Torque GC,False,True,False,,Golf
+13,Impeccable Birdies Signatures,Brooks Koepka,Smash GC,False,True,False,,Golf
+14,Impeccable Birdies Signatures,Charles Howell III,Crushers GC,False,True,False,,Golf
+15,Impeccable Birdies Signatures,Charl Schwartzel,Southern Guards GC,False,True,False,,Golf
+16,Impeccable Birdies Signatures,Abraham Ancer,Fireballs GC,False,True,False,,Golf
+17,Impeccable Birdies Signatures,Phil Mickelson,HyFlyers GC,False,True,False,,Golf
+19,Impeccable Birdies Signatures,Dustin Johnson,4Aces GC,False,True,False,,Golf
+20,Impeccable Birdies Signatures,Talor Gooch,Smash GC,False,True,False,,Golf
+1,Impeccable Fairways Signatures,Talor Gooch,Smash GC,False,True,False,,Golf
+2,Impeccable Fairways Signatures,Kevin Na,Korean GC,False,True,False,,Golf
+3,Impeccable Fairways Signatures,Phil Mickelson,HyFlyers GC,False,True,False,,Golf
+4,Impeccable Fairways Signatures,Danny Lee,Korean GC,False,True,False,,Golf
+5,Impeccable Fairways Signatures,Charl Schwartzel,Southern Guards GC,False,True,False,,Golf
+6,Impeccable Fairways Signatures,Abraham Ancer,Fireballs GC,False,True,False,,Golf
+7,Impeccable Fairways Signatures,Sergio Garcia,Fireballs GC,False,True,False,,Golf
+8,Impeccable Fairways Signatures,Jon Rahm,Legion XIII,False,True,False,,Golf
+9,Impeccable Fairways Signatures,Sebastian Munoz,Torque GC,False,True,False,,Golf
+10,Impeccable Fairways Signatures,Graeme McDowell,Smash GC,False,True,False,,Golf
+11,Impeccable Fairways Signatures,Bubba Watson,RangeGoats GC,False,True,False,,Golf
+12,Impeccable Fairways Signatures,Henrik Stenson,Majesticks GC,False,True,False,,Golf
+13,Impeccable Fairways Signatures,Ben Campbell,RangeGoats GC,False,True,False,,Golf
+14,Impeccable Fairways Signatures,Branden Grace,Southern Guards GC,False,True,False,,Golf
+15,Impeccable Fairways Signatures,Patrick Reed,4Aces GC,False,True,False,,Golf
+16,Impeccable Fairways Signatures,Joaquin Niemann,Torque GC,False,True,False,,Golf
+18,Impeccable Fairways Signatures,Ian Poulter,Majesticks GC,False,True,False,,Golf
+19,Impeccable Fairways Signatures,Carlos Ortiz,Torque GC,False,True,False,,Golf
+20,Impeccable Fairways Signatures,Harold Varner III,4Aces GC,False,True,False,,Golf
+1,Impeccable Greens Signatures,Jon Rahm,Legion XIII,False,True,False,,Golf
+2,Impeccable Greens Signatures,Sebastian Munoz,Torque GC,False,True,False,,Golf
+3,Impeccable Greens Signatures,Talor Gooch,Smash GC,False,True,False,,Golf
+4,Impeccable Greens Signatures,Joaquin Niemann,Torque GC,False,True,False,,Golf
+5,Impeccable Greens Signatures,Patrick Reed,4Aces GC,False,True,False,,Golf
+7,Impeccable Greens Signatures,Brendan Steele,HyFlyers GC,False,True,False,,Golf
+8,Impeccable Greens Signatures,Harold Varner III,4Aces GC,False,True,False,,Golf
+9,Impeccable Greens Signatures,Matthew Wolff,RangeGoats GC,False,True,False,,Golf
+10,Impeccable Greens Signatures,Tom McKibbin,Legion XIII,False,True,False,,Golf
+11,Impeccable Greens Signatures,Louis Oosthuizen,Southern Guards GC,False,True,False,,Golf
+12,Impeccable Greens Signatures,Dean Burmester,Southern Guards GC,False,True,False,,Golf
+13,Impeccable Greens Signatures,Carlos Ortiz,Torque GC,False,True,False,,Golf
+14,Impeccable Greens Signatures,Sam Horsfield,Majesticks GC,False,True,False,,Golf
+15,Impeccable Greens Signatures,Sergio Garcia,Fireballs GC,False,True,False,,Golf
+16,Impeccable Greens Signatures,Dustin Johnson,4Aces GC,False,True,False,,Golf
+17,Impeccable Greens Signatures,Tyrrell Hatton,Legion XIII,False,True,False,,Golf
+18,Impeccable Greens Signatures,Abraham Ancer,Fireballs GC,False,True,False,,Golf
+20,Impeccable Greens Signatures,Graeme McDowell,Smash GC,False,True,False,,Golf
+1,Impeccable Jumbo Memorabilia,Phil Mickelson,HyFlyers GC,False,False,True,,Golf
+2,Impeccable Jumbo Memorabilia,Andy Ogletree,HyFlyers GC,False,False,True,,Golf
+4,Impeccable Jumbo Memorabilia,Bryson DeChambeau,Crushers GC,False,False,True,,Golf
+5,Impeccable Jumbo Memorabilia,Charl Schwartzel,Southern Guards GC,False,False,True,,Golf
+6,Impeccable Jumbo Memorabilia,David Puig,Fireballs GC,False,False,True,,Golf
+8,Impeccable Jumbo Memorabilia,Dustin Johnson,4Aces GC,False,False,True,,Golf
+10,Impeccable Jumbo Memorabilia,Brendan Steele,HyFlyers GC,False,False,True,,Golf
+11,Impeccable Jumbo Memorabilia,Abraham Ancer,Fireballs GC,False,False,True,,Golf
+12,Impeccable Jumbo Memorabilia,Mito Pereira,Torque GC,False,False,True,,Golf
+13,Impeccable Jumbo Memorabilia,Bubba Watson,RangeGoats GC,False,False,True,,Golf
+14,Impeccable Jumbo Memorabilia,Sergio Garcia,Fireballs GC,False,False,True,,Golf
+15,Impeccable Jumbo Memorabilia,Patrick Reed,4Aces GC,False,False,True,,Golf
+1,Impeccable LIV Signatures,Brooks Koepka,Smash GC,False,True,False,,Golf
+2,Impeccable LIV Signatures,Yubin Jang,Korean GC,False,True,False,,Golf
+3,Impeccable LIV Signatures,Ian Poulter,Majesticks GC,False,True,False,,Golf
+4,Impeccable LIV Signatures,Sergio Garcia,Fireballs GC,False,True,False,,Golf
+5,Impeccable LIV Signatures,Louis Oosthuizen,Southern Guards GC,False,True,False,,Golf
+6,Impeccable LIV Signatures,Dustin Johnson,4Aces GC,False,True,False,,Golf
+7,Impeccable LIV Signatures,Lee Westwood,Majesticks GC,False,True,False,,Golf
+8,Impeccable LIV Signatures,Matthew Wolff,RangeGoats GC,False,True,False,,Golf
+9,Impeccable LIV Signatures,Phil Mickelson,HyFlyers GC,False,True,False,,Golf
+10,Impeccable LIV Signatures,Patrick Reed,4Aces GC,False,True,False,,Golf
+11,Impeccable LIV Signatures,Charl Schwartzel,Southern Guards GC,False,True,False,,Golf
+12,Impeccable LIV Signatures,Martin Kaymer,Cleeks GC,False,True,False,,Golf
+13,Impeccable LIV Signatures,Bubba Watson,RangeGoats GC,False,True,False,,Golf
+15,Impeccable LIV Signatures,Talor Gooch,Smash GC,False,True,False,,Golf
+17,Impeccable LIV Signatures,Tyrrell Hatton,Legion XIII,False,True,False,,Golf
+18,Impeccable LIV Signatures,Joaquin Niemann,Torque GC,False,True,False,,Golf
+19,Impeccable LIV Signatures,Kevin Na,Korean GC,False,True,False,,Golf
+20,Impeccable LIV Signatures,Jon Rahm,Legion XIII,False,True,False,,Golf
+1,Impeccable Team Logos Signatures,Tom McKibbin,Legion XIII,False,True,False,,Golf
+2,Impeccable Team Logos Signatures,Thomas Pieters,4Aces GC,False,True,False,,Golf
+3,Impeccable Team Logos Signatures,Talor Gooch,Smash GC,False,True,False,,Golf
+4,Impeccable Team Logos Signatures,Jon Rahm,Legion XIII,False,True,False,,Golf
+5,Impeccable Team Logos Signatures,Josele Ballester,Fireballs GC,False,True,False,,Golf
+6,Impeccable Team Logos Signatures,Matthew Wolff,RangeGoats GC,False,True,False,,Golf
+7,Impeccable Team Logos Signatures,Bryson DeChambeau,Crushers GC,False,True,False,,Golf
+8,Impeccable Team Logos Signatures,Lucas Herbert,Ripper GC,False,True,False,,Golf
+9,Impeccable Team Logos Signatures,Sebastian Munoz,Torque GC,False,True,False,,Golf
+10,Impeccable Team Logos Signatures,Abraham Ancer,Fireballs GC,False,True,False,,Golf
+11,Impeccable Team Logos Signatures,Adrian Meronk,Cleeks GC,False,True,False,,Golf
+12,Impeccable Team Logos Signatures,Graeme McDowell,Smash GC,False,True,False,,Golf
+13,Impeccable Team Logos Signatures,Patrick Reed,4Aces GC,False,True,False,,Golf
+14,Impeccable Team Logos Signatures,Harold Varner III,4Aces GC,False,True,False,,Golf
+15,Impeccable Team Logos Signatures,Yubin Jang,Korean GC,False,True,False,,Golf
+16,Impeccable Team Logos Signatures,Ben Campbell,RangeGoats GC,False,True,False,,Golf
+17,Impeccable Team Logos Signatures,Charl Schwartzel,Southern Guards GC,False,True,False,,Golf
+18,Impeccable Team Logos Signatures,Tyrrell Hatton,Legion XIII,False,True,False,,Golf
+19,Impeccable Team Logos Signatures,Carlos Ortiz,Torque GC,False,True,False,,Golf
+20,Impeccable Team Logos Signatures,Frederik Kjettrup,Cleeks GC,False,True,False,,Golf
+1,LIV Luminaries Autographs,Joaquin Niemann,Torque GC,False,True,False,,Golf
+2,LIV Luminaries Autographs,Ian Poulter,Majesticks GC,False,True,False,,Golf
+3,LIV Luminaries Autographs,Lee Westwood,Majesticks GC,False,True,False,,Golf
+4,LIV Luminaries Autographs,Martin Kaymer,Cleeks GC,False,True,False,,Golf
+5,LIV Luminaries Autographs,Talor Gooch,Smash GC,False,True,False,,Golf
+6,LIV Luminaries Autographs,Louis Oosthuizen,Southern Guards GC,False,True,False,,Golf
+7,LIV Luminaries Autographs,Yubin Jang,Korean GC,False,True,False,,Golf
+8,LIV Luminaries Autographs,Abraham Ancer,Fireballs GC,False,True,False,,Golf
+9,LIV Luminaries Autographs,Tyrrell Hatton,Legion XIII,False,True,False,,Golf
+10,LIV Luminaries Autographs,Kevin Na,Korean GC,False,True,False,,Golf
+2,Scorecard Swatches,Brendan Steele,HyFlyers GC,False,False,True,,Golf
+3,Scorecard Swatches,Talor Gooch,Smash GC,False,False,True,,Golf
+4,Scorecard Swatches,Joaquin Niemann,Torque GC,False,False,True,,Golf
+5,Scorecard Swatches,Bryson DeChambeau,Crushers GC,False,False,True,,Golf
+6,Scorecard Swatches,Andy Ogletree,HyFlyers GC,False,False,True,,Golf
+7,Scorecard Swatches,Bubba Watson,RangeGoats GC,False,False,True,,Golf
+10,Scorecard Swatches,Cameron Smith,Ripper GC,False,False,True,,Golf
+11,Scorecard Swatches,Sergio Garcia,Fireballs GC,False,False,True,,Golf
+12,Scorecard Swatches,Adrian Meronk,Cleeks GC,False,False,True,,Golf
+14,Scorecard Swatches,Phil Mickelson,HyFlyers GC,False,False,True,,Golf
+15,Scorecard Swatches,Louis Oosthuizen,Southern Guards GC,False,False,True,,Golf
+1,Stainless Stars,Charl Schwartzel,Southern Guards GC,False,False,False,,Golf
+2,Stainless Stars,Sergio Garcia,Fireballs GC,False,False,False,,Golf
+3,Stainless Stars,Kevin Na,Korean GC,False,False,False,,Golf
+4,Stainless Stars,Tyrrell Hatton,Legion XIII,False,False,False,,Golf
+5,Stainless Stars,Ian Poulter,Majesticks GC,False,False,False,,Golf
+6,Stainless Stars,Louis Oosthuizen,Southern Guards GC,False,False,False,,Golf
+7,Stainless Stars,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+8,Stainless Stars,Brooks Koepka,Smash GC,False,False,False,,Golf
+9,Stainless Stars,Josele Ballester,Fireballs GC,False,False,False,,Golf
+10,Stainless Stars,Joaquin Niemann,Torque GC,False,False,False,,Golf
+11,Stainless Stars,Dustin Johnson,4Aces GC,False,False,False,,Golf
+12,Stainless Stars,Martin Kaymer,Cleeks GC,False,False,False,,Golf
+13,Stainless Stars,Jon Rahm,Legion XIII,False,False,False,,Golf
+14,Stainless Stars,Cameron Smith,Ripper GC,False,False,False,,Golf
+15,Stainless Stars,Ben Campbell,RangeGoats GC,False,False,False,,Golf
+16,Stainless Stars,Yubin Jang,Korean GC,False,False,False,,Golf
+17,Stainless Stars,Henrik Stenson,Majesticks GC,False,False,False,,Golf
+18,Stainless Stars,Talor Gooch,Smash GC,False,False,False,,Golf
+19,Stainless Stars,Abraham Ancer,Fireballs GC,False,False,False,,Golf
+20,Stainless Stars,Patrick Reed,4Aces GC,False,False,False,,Golf
+21,Stainless Stars,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+22,Stainless Stars,Carlos Ortiz,Torque GC,False,False,False,,Golf
+23,Stainless Stars,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+24,Stainless Stars,Marc Leishman,Ripper GC,False,False,False,,Golf
+25,Stainless Stars,Frederik Kjettrup,Cleeks GC,False,False,False,,Golf
+2,Stainless Stars Autographs,Louis Oosthuizen,Southern Guards GC,False,True,False,,Golf
+3,Stainless Stars Autographs,Jinichiro Kozuma,Korean GC,False,True,False,,Golf
+5,Stainless Stars Autographs,Brooks Koepka,Smash GC,False,True,False,,Golf
+6,Stainless Stars Autographs,Danny Lee,Korean GC,False,True,False,,Golf
+9,Stainless Stars Autographs,Charles Howell III,Crushers GC,False,True,False,,Golf
+10,Stainless Stars Autographs,Dustin Johnson,4Aces GC,False,True,False,,Golf
+12,Stainless Stars Autographs,Lucas Herbert,Ripper GC,False,True,False,,Golf
+13,Stainless Stars Autographs,Henrik Stenson,Majesticks GC,False,True,False,,Golf
+14,Stainless Stars Autographs,Thomas Pieters,4Aces GC,False,True,False,,Golf
+15,Stainless Stars Autographs,Ian Poulter,Majesticks GC,False,True,False,,Golf
+17,Stainless Stars Autographs,Joaquin Niemann,Torque GC,False,True,False,,Golf
+18,Stainless Stars Autographs,Caleb Surratt,Legion XIII,False,True,False,,Golf
+19,Stainless Stars Autographs,Marc Leishman,Ripper GC,False,True,False,,Golf
+21,Stainless Stars Autographs,Carlos Ortiz,Torque GC,False,True,False,,Golf
+22,Stainless Stars Autographs,Brendan Steele,HyFlyers GC,False,True,False,,Golf
+25,Stainless Stars Autographs,Richard Bland,Cleeks GC,False,True,False,,Golf
+1,Team Quad Autographs,Patrick Reed/Dustin Johnson/Thomas Pieters/Harold Varner III,4Aces GC/4Aces GC/4Aces GC/4Aces GC,False,True,False,,Golf
+2,Team Quad Autographs,Frederik Kjettrup/Martin Kaymer/Richard Bland/Adrian Meronk,Cleeks GC/Cleeks GC/Cleeks GC/Cleeks GC,False,True,False,,Golf
+3,Team Quad Autographs,Paul Casey/Anirban Lahiri/Charles Howell III/Bryson DeChambeau,Crushers GC/Crushers GC/Crushers GC/Crushers GC,False,True,False,,Golf
+4,Team Quad Autographs,Abraham Ancer/David Puig/Sergio Garcia/Josele Ballester,Fireballs GC/Fireballs GC/Fireballs GC/Fireballs GC,False,True,False,,Golf
+5,Team Quad Autographs,Brendan Steele/Phil Mickelson/Cameron Tringale/Andy Ogletree,HyFlyers GC/HyFlyers GC/HyFlyers GC/HyFlyers GC,False,True,False,,Golf
+6,Team Quad Autographs,Kevin Na/Jinichiro Kozuma/Danny Lee/Yubin Jang,Korean GC/Korean GC/Korean GC/Korean GC,False,True,False,,Golf
+7,Team Quad Autographs,Jon Rahm/Tyrrell Hatton/Caleb Surratt/Tom McKibbin,Legion XIII/Legion XIII/Legion XIII/Legion XIII,False,True,False,,Golf
+8,Team Quad Autographs,Sam Horsfield/Henrik Stenson/Lee Westwood/Ian Poulter,Majesticks GC/Majesticks GC/Majesticks GC/Majesticks GC,False,True,False,,Golf
+9,Team Quad Autographs,Ben Campbell/Matthew Wolff/Bubba Watson/Peter Uihlein,RangeGoats GC/RangeGoats GC/RangeGoats GC/RangeGoats GC,False,True,False,,Golf
+10,Team Quad Autographs,Marc Leishman/Cameron Smith/Matt Jones/Lucas Herbert,Ripper GC/Ripper GC/Ripper GC/Ripper GC,False,True,False,,Golf
+11,Team Quad Autographs,Brooks Koepka/Talor Gooch/Graeme McDowell/Jason Kokrak,Smash GC/Smash GC/Smash GC/Smash GC,False,True,False,,Golf
+12,Team Quad Autographs,Dean Burmester/Branden Grace/Charl Schwartzel/Louis Oosthuizen,Southern Guards GC/Southern Guards GC/Southern Guards GC/Southern Guards GC,False,True,False,,Golf
+13,Team Quad Autographs,Carlos Ortiz/Mito Pereira/Joaquin Niemann/Sebastian Munoz,Torque GC/Torque GC/Torque GC/Torque GC,False,True,False,,Golf
+1,Watercolor Signatures,Kevin Na,Korean GC,False,True,False,,Golf
+2,Watercolor Signatures,Charl Schwartzel,Southern Guards GC,False,True,False,,Golf
+3,Watercolor Signatures,Brendan Steele,HyFlyers GC,False,True,False,,Golf
+4,Watercolor Signatures,Danny Lee,Korean GC,False,True,False,,Golf
+5,Watercolor Signatures,Thomas Pieters,4Aces GC,False,True,False,,Golf
+6,Watercolor Signatures,Anirban Lahiri,Crushers GC,False,True,False,,Golf
+7,Watercolor Signatures,Matthew Wolff,RangeGoats GC,False,True,False,,Golf
+8,Watercolor Signatures,Sergio Garcia,Fireballs GC,False,True,False,,Golf
+9,Watercolor Signatures,Marc Leishman,Ripper GC,False,True,False,,Golf
+10,Watercolor Signatures,Sebastian Munoz,Torque GC,False,True,False,,Golf
+11,Watercolor Signatures,Ben Campbell,RangeGoats GC,False,True,False,,Golf
+12,Watercolor Signatures,David Puig,Fireballs GC,False,True,False,,Golf
+13,Watercolor Signatures,Jason Kokrak,Smash GC,False,True,False,,Golf
+14,Watercolor Signatures,Joaquin Niemann,Torque GC,False,True,False,,Golf
+15,Watercolor Signatures,Richard Bland,Cleeks GC,False,True,False,,Golf
+16,Watercolor Signatures,Caleb Surratt,Legion XIII,False,True,False,,Golf
+17,Watercolor Signatures,Paul Casey,Crushers GC,False,True,False,,Golf
+18,Watercolor Signatures,Frederik Kjettrup,Cleeks GC,False,True,False,,Golf
+19,Watercolor Signatures,Matt Jones,Ripper GC,False,True,False,,Golf
+21,Watercolor Signatures,Brooks Koepka,Smash GC,False,True,False,,Golf
+25,Watercolor Signatures,Andy Ogletree,HyFlyers GC,False,True,False,,Golf
+26,Watercolor Signatures,Peter Uihlein,RangeGoats GC,False,True,False,,Golf
+27,Watercolor Signatures,Charles Howell III,Crushers GC,False,True,False,,Golf
+28,Watercolor Signatures,Dean Burmester,Southern Guards GC,False,True,False,,Golf
+29,Watercolor Signatures,Jinichiro Kozuma,Korean GC,False,True,False,,Golf
+32,Watercolor Signatures,Tyrrell Hatton,Legion XIII,False,True,False,,Golf
+33,Watercolor Signatures,Lee Westwood,Majesticks GC,False,True,False,,Golf
+34,Watercolor Signatures,Tom McKibbin,Legion XIII,False,True,False,,Golf
+35,Watercolor Signatures,Adrian Meronk,Cleeks GC,False,True,False,,Golf
+36,Watercolor Signatures,Branden Grace,Southern Guards GC,False,True,False,,Golf
+37,Watercolor Signatures,Martin Kaymer,Cleeks GC,False,True,False,,Golf
+38,Watercolor Signatures,Harold Varner III,4Aces GC,False,True,False,,Golf
+39,Watercolor Signatures,Patrick Reed,4Aces GC,False,True,False,,Golf
+40,Watercolor Signatures,Dustin Johnson,4Aces GC,False,True,False,,Golf
+1,LIV Logo Metal Bar,Talor Gooch,Smash GC,False,False,False,,Golf
+2,LIV Logo Metal Bar,Cameron Smith,Ripper GC,False,False,False,,Golf
+3,LIV Logo Metal Bar,Matthew Wolff,RangeGoats GC,False,False,False,,Golf
+4,LIV Logo Metal Bar,David Puig,Fireballs GC,False,False,False,,Golf
+5,LIV Logo Metal Bar,Sergio Garcia,Fireballs GC,False,False,False,,Golf
+6,LIV Logo Metal Bar,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+7,LIV Logo Metal Bar,Tom McKibbin,Legion XIII,False,False,False,,Golf
+8,LIV Logo Metal Bar,Henrik Stenson,Majesticks GC,False,False,False,,Golf
+9,LIV Logo Metal Bar,Brendan Steele,HyFlyers GC,False,False,False,,Golf
+10,LIV Logo Metal Bar,Josele Ballester,Fireballs GC,False,False,False,,Golf
+11,LIV Logo Metal Bar,Jon Rahm,Legion XIII,False,False,False,,Golf
+12,LIV Logo Metal Bar,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+13,LIV Logo Metal Bar,Lee Westwood,Majesticks GC,False,False,False,,Golf
+14,LIV Logo Metal Bar,Patrick Reed,4Aces GC,False,False,False,,Golf
+15,LIV Logo Metal Bar,Dustin Johnson,4Aces GC,False,False,False,,Golf
+16,LIV Logo Metal Bar,Ian Poulter,Majesticks GC,False,False,False,,Golf
+17,LIV Logo Metal Bar,Harold Varner III,4Aces GC,False,False,False,,Golf
+18,LIV Logo Metal Bar,Yubin Jang,Korean GC,False,False,False,,Golf
+19,LIV Logo Metal Bar,Martin Kaymer,Cleeks GC,False,False,False,,Golf
+20,LIV Logo Metal Bar,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+21,LIV Logo Metal Bar,Cameron Tringale,HyFlyers GC,False,False,False,,Golf
+22,LIV Logo Metal Bar,Anirban Lahiri,Crushers GC,False,False,False,,Golf
+23,LIV Logo Metal Bar,Thomas Pieters,4Aces GC,False,False,False,,Golf
+24,LIV Logo Metal Bar,Carlos Ortiz,Torque GC,False,False,False,,Golf
+25,LIV Logo Metal Bar,Adrian Meronk,Cleeks GC,False,False,False,,Golf
+26,LIV Logo Metal Bar,Kevin Na,Korean GC,False,False,False,,Golf
+27,LIV Logo Metal Bar,Brooks Koepka,Smash GC,False,False,False,,Golf
+28,LIV Logo Metal Bar,Mito Pereira,Torque GC,False,False,False,,Golf
+29,LIV Logo Metal Bar,Tyrrell Hatton,Legion XIII,False,False,False,,Golf
+30,LIV Logo Metal Bar,Charl Schwartzel,Southern Guards GC,False,False,False,,Golf
+31,LIV Logo Metal Bar,Lucas Herbert,Ripper GC,False,False,False,,Golf
+32,LIV Logo Metal Bar,Charles Howell III,Crushers GC,False,False,False,,Golf
+33,LIV Logo Metal Bar,Frederik Kjettrup,Cleeks GC,False,False,False,,Golf
+34,LIV Logo Metal Bar,Abraham Ancer,Fireballs GC,False,False,False,,Golf
+35,LIV Logo Metal Bar,Joaquin Niemann,Torque GC,False,False,False,,Golf
+1,Team Logos Metal Bar,Talor Gooch,Smash GC,False,False,False,,Golf
+2,Team Logos Metal Bar,Cameron Smith,Ripper GC,False,False,False,,Golf
+3,Team Logos Metal Bar,Matthew Wolff,RangeGoats GC,False,False,False,,Golf
+4,Team Logos Metal Bar,David Puig,Fireballs GC,False,False,False,,Golf
+5,Team Logos Metal Bar,Sergio Garcia,Fireballs GC,False,False,False,,Golf
+6,Team Logos Metal Bar,Bubba Watson,RangeGoats GC,False,False,False,,Golf
+7,Team Logos Metal Bar,Tom McKibbin,Legion XIII,False,False,False,,Golf
+8,Team Logos Metal Bar,Henrik Stenson,Majesticks GC,False,False,False,,Golf
+9,Team Logos Metal Bar,Brendan Steele,HyFlyers GC,False,False,False,,Golf
+10,Team Logos Metal Bar,Josele Ballester,Fireballs GC,False,False,False,,Golf
+11,Team Logos Metal Bar,Jon Rahm,Legion XIII,False,False,False,,Golf
+12,Team Logos Metal Bar,Bryson DeChambeau,Crushers GC,False,False,False,,Golf
+13,Team Logos Metal Bar,Lee Westwood,Majesticks GC,False,False,False,,Golf
+14,Team Logos Metal Bar,Patrick Reed,4Aces GC,False,False,False,,Golf
+15,Team Logos Metal Bar,Dustin Johnson,4Aces GC,False,False,False,,Golf
+16,Team Logos Metal Bar,Ian Poulter,Majesticks GC,False,False,False,,Golf
+17,Team Logos Metal Bar,Harold Varner III,4Aces GC,False,False,False,,Golf
+18,Team Logos Metal Bar,Yubin Jang,Korean GC,False,False,False,,Golf
+19,Team Logos Metal Bar,Martin Kaymer,Cleeks GC,False,False,False,,Golf
+20,Team Logos Metal Bar,Phil Mickelson,HyFlyers GC,False,False,False,,Golf
+21,Team Logos Metal Bar,Cameron Tringale,HyFlyers GC,False,False,False,,Golf
+22,Team Logos Metal Bar,Anirban Lahiri,Crushers GC,False,False,False,,Golf
+23,Team Logos Metal Bar,Thomas Pieters,4Aces GC,False,False,False,,Golf
+24,Team Logos Metal Bar,Carlos Ortiz,Torque GC,False,False,False,,Golf
+25,Team Logos Metal Bar,Adrian Meronk,Cleeks GC,False,False,False,,Golf
+26,Team Logos Metal Bar,Kevin Na,Korean GC,False,False,False,,Golf
+27,Team Logos Metal Bar,Brooks Koepka,Smash GC,False,False,False,,Golf
+28,Team Logos Metal Bar,Mito Pereira,Torque GC,False,False,False,,Golf
+29,Team Logos Metal Bar,Tyrrell Hatton,Legion XIII,False,False,False,,Golf
+30,Team Logos Metal Bar,Charl Schwartzel,Southern Guards GC,False,False,False,,Golf
+31,Team Logos Metal Bar,Lucas Herbert,Ripper GC,False,False,False,,Golf
+32,Team Logos Metal Bar,Charles Howell III,Crushers GC,False,False,False,,Golf
+33,Team Logos Metal Bar,Frederik Kjettrup,Cleeks GC,False,False,False,,Golf
+34,Team Logos Metal Bar,Abraham Ancer,Fireballs GC,False,False,False,,Golf
+35,Team Logos Metal Bar,Joaquin Niemann,Torque GC,False,False,False,,Golf

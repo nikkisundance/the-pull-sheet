@@ -1,0 +1,61 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Base,99,False,False
+Base,Blue,18,False,False
+Base,Holo Gold,10,False,False
+Base,Holo Silver,20,False,False
+Base,LIV Logo,9,False,False
+Base,Platinum,1,False,False
+Base,Purple,5,False,False
+Base,Red,54,False,False
+Base,Silver,25,False,False
+Base Photo Variations,Base,99,False,False
+Base Photo Variations,Blue,18,False,False
+Base Photo Variations,Holo Gold,10,False,False
+Base Photo Variations,Holo Silver,20,False,False
+Base Photo Variations,LIV Logo,9,False,False
+Base Photo Variations,Platinum,1,False,False
+Base Photo Variations,Purple,5,False,False
+Base Photo Variations,Red,54,False,False
+Base Photo Variations,Silver,25,False,False
+Canvas Creations Signatures,Gold,10,True,False
+Canvas Creations Signatures,Platinum,1,True,False
+Canvas Creations Signatures,Silver,,True,False
+Elegance Jumbo Memorabilia Autographs,Gold,,True,True
+Elegance Jumbo Memorabilia Autographs,Green FOTL,4,True,True
+Elegance Jumbo Memorabilia Autographs,Platinum,1,True,True
+Elegance Jumbo Memorabilia Autographs,Purple,15,True,True
+Elegance Jumbo Memorabilia Autographs,Silver,25,True,True
+Elegance Memorabilia Autographs,Gold,,True,True
+Elegance Memorabilia Autographs,Green FOTL,4,True,True
+Elegance Memorabilia Autographs,Platinum,1,True,True
+Elegance Memorabilia Autographs,Purple,15,True,True
+Elegance Memorabilia Autographs,Silver,25,True,True
+Extravagance Autographs,Gold,,True,False
+Extravagance Autographs,Platinum,1,True,False
+Extravagance Autographs,Silver,,True,False
+Impeccable Jumbo Memorabilia,Prime,,False,True
+Impeccable Team Logos Signatures,Base,25,True,False
+LIV Luminaries Autographs,Base,25,True,False
+LIV Luminaries Autographs,Gold,10,True,False
+LIV Luminaries Autographs,Green FOTL,4,True,False
+LIV Luminaries Autographs,Platinum,1,True,False
+Stainless Stars,Base,35,False,False
+Stainless Stars,Blue,25,False,False
+Stainless Stars,Gold,10,False,False
+Stainless Stars,Platinum,1,False,False
+Stainless Stars,Red,15,False,False
+Stainless Stars Autographs,Base,54,True,False
+Stainless Stars Autographs,Blue,25,True,False
+Stainless Stars Autographs,Gold,10,True,False
+Stainless Stars Autographs,Platinum,1,True,False
+Team Quad Autographs,Base,25,True,False
+Team Quad Autographs,Gold,10,True,False
+Team Quad Autographs,Green FOTL,4,True,False
+Team Quad Autographs,Platinum,1,True,False
+Watercolor Signatures,Gold,,True,False
+Watercolor Signatures,Platinum,1,True,False
+Watercolor Signatures,Silver,,True,False
+LIV Logo Metal Bar,Silver,30,False,False
+LIV Logo Metal Bar,Gold,1,False,False
+Team Logos Metal Bar,Silver,30,False,False
+Team Logos Metal Bar,Gold,1,False,False
