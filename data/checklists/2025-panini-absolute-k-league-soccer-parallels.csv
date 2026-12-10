@@ -1,0 +1,58 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Printing Plates Black,1,False,False
+Base,Printing Plates Cyan,1,False,False
+Base,Printing Plates Magenta,1,False,False
+Base,Printing Plates Yellow,1,False,False
+Base,Spectrum Black,1,False,False
+Base,Spectrum Blue,49,False,False
+Base,Spectrum Gold,10,False,False
+Base,Spectrum Green,5,False,False
+Base,Spectrum Orange,75,False,False
+Base,Spectrum Purple,25,False,False
+Rookies,Printing Plates Black,1,False,False
+Rookies,Printing Plates Cyan,1,False,False
+Rookies,Printing Plates Magenta,1,False,False
+Rookies,Printing Plates Yellow,1,False,False
+Rookies,Spectrum Black,1,False,False
+Rookies,Spectrum Blue,49,False,False
+Rookies,Spectrum Gold,10,False,False
+Rookies,Spectrum Green,5,False,False
+Rookies,Spectrum Orange,75,False,False
+Rookies,Spectrum Purple,25,False,False
+Absolute Heroes Memorabilia,Gold,10,False,True
+Absolute Heroes Memorabilia,Platinum,1,False,True
+Absolute Heroes Memorabilia,Silver,49,False,True
+Absolute Legends Signatures,Black,1,True,False
+Absolute Legends Signatures,Blue,,True,False
+Absolute Legends Signatures,Gold,,True,False
+Absolute Legends Signatures,Green,,True,False
+Absolute Legends Signatures,Orange,,True,False
+Absolute Materials Match Ball,Gold,10,False,True
+Absolute Materials Match Ball,Platinum,1,False,True
+All Star Souvenirs,Gold,10,False,False
+All Star Souvenirs,Platinum,1,False,False
+All Star Souvenirs,Silver,49,False,False
+By Storm,Spectrum Black,1,False,False
+By Storm,Spectrum Gold,10,False,False
+Iconic Ink,Black,1,True,False
+Iconic Ink,Blue,,True,False
+Iconic Ink,Gold,,True,False
+Iconic Ink,Green,,True,False
+Iconic Ink,Orange,,True,False
+Rock Out,Spectrum Black,1,False,False
+Rock Out,Spectrum Gold,10,False,False
+Signature Standouts,Black,1,True,False
+Signature Standouts,Blue,,True,False
+Signature Standouts,Gold,,True,False
+Signature Standouts,Green,,True,False
+Signature Standouts,Orange,,True,False
+Spectrum Signatures,Black,1,True,False
+Spectrum Signatures,Blue,,True,False
+Spectrum Signatures,Gold,,True,False
+Spectrum Signatures,Green,,True,False
+Spectrum Signatures,Orange,,True,False
+Star Gazing,Spectrum Black,1,False,False
+Star Gazing,Spectrum Gold,10,False,False
+Tools of the Trade,Gold,10,False,True
+Tools of the Trade,Platinum,1,False,True
+Tools of the Trade,Silver,49,False,True

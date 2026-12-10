@@ -1,0 +1,400 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Min-Seo Park,Ulsan HD FC,False,False,False,,Soccer
+2,Base,Jae-Ik Lee,Ulsan HD FC,False,False,False,,Soccer
+3,Base,Erick Samuel,Ulsan HD FC,False,False,False,,Soccer
+4,Base,Jung-In Moon,Ulsan HD FC,False,False,False,,Soccer
+5,Base,Min-Hyeok Kim,Ulsan HD FC,False,False,False,,Soccer
+6,Base,Jin-Hyun Lee,Ulsan HD FC,False,False,False,,Soccer
+7,Base,Kang-Guk Kim,Gangwon FC,False,False,False,,Soccer
+8,Base,Dae-Woo Kim,Gangwon FC,False,False,False,,Soccer
+9,Base,Bon-Cheol Goo,Gangwon FC,False,False,False,,Soccer
+10,Base,Han-Sol Choi,Gangwon FC,False,False,False,,Soccer
+11,Base,Min-Jun Kim,Gangwon FC,False,False,False,,Soccer
+12,Base,Chul Hong,Gangwon FC,False,False,False,,Soccer
+13,Base,Kang-Hyun Yu,Gimcheon Sangmu FC,False,False,False,,Soccer
+14,Base,Min-Woo Seo,Gimcheon Sangmu FC,False,False,False,,Soccer
+15,Base,Dong-Heon Kim,Gimcheon Sangmu FC,False,False,False,,Soccer
+16,Base,Seung-Sub Kim,Gimcheon Sangmu FC,False,False,False,,Soccer
+17,Base,Jae-Hyeon Mo,Gimcheon Sangmu FC,False,False,False,,Soccer
+18,Base,Min-Duk Kim,Gimcheon Sangmu FC,False,False,False,,Soccer
+19,Base,Willyan,FC Seoul,False,False,False,,Soccer
+20,Base,Han-Do Lee,FC Seoul,False,False,False,,Soccer
+21,Base,Seong-jin Kang,FC Seoul,False,False,False,,Soccer
+22,Base,Seon-Min Moon,FC Seoul,False,False,False,,Soccer
+23,Base,Young-Wook Cho,FC Seoul,False,False,False,,Soccer
+24,Base,Han-Min Jung,FC Seoul,False,False,False,,Soccer
+25,Base,Jae-Moon Ryu,FC Seoul,False,False,False,,Soccer
+26,Base,Sabbag,Suwon FC,False,False,False,,Soccer
+27,Base,Jae-Won Lee,Suwon FC,False,False,False,,Soccer
+28,Base,Jae-Sung Kim,Suwon FC,False,False,False,,Soccer
+29,Base,Mohamed Ofkir,Suwon FC,False,False,False,,Soccer
+30,Base,Yong-Hui Park,Suwon FC,False,False,False,,Soccer
+31,Base,Taek-Geun Lee,Suwon FC,False,False,False,,Soccer
+32,Base,In-Jae Hwang,FC Pohang Steelers,False,False,False,,Soccer
+33,Base,Jong-Woo Kim,FC Pohang Steelers,False,False,False,,Soccer
+34,Base,Jorge,FC Pohang Steelers,False,False,False,,Soccer
+35,Base,Sung-Dong Baek,FC Pohang Steelers,False,False,False,,Soccer
+36,Base,Dong-Jin Kim (M),FC Pohang Steelers,False,False,False,,Soccer
+37,Base,Hyun-Je Kang,FC Pohang Steelers,False,False,False,,Soccer
+38,Base,Dong-Hee Lee,FC Pohang Steelers,False,False,False,,Soccer
+39,Base,Valdenilson Da Paz Araujo,Jeju SK FC,False,False,False,,Soccer
+40,Base,Jae-Woo Kim,Jeju SK FC,False,False,False,,Soccer
+41,Base,Jae-Hyeok Oh,Jeju SK FC,False,False,False,,Soccer
+42,Base,Dong-Jin Park,Jeju SK FC,False,False,False,,Soccer
+43,Base,Chang-Woo Rim,Jeju SK FC,False,False,False,,Soccer
+44,Base,Yuri Jonathan,Jeju SK FC,False,False,False,,Soccer
+45,Base,Vladislavs Gutkovskis,Daejeon HanaCitizen,False,False,False,,Soccer
+46,Base,Hyeon-Ug Kim,Daejeon HanaCitizen,False,False,False,,Soccer
+47,Base,Jae-Suk Oh,Daejeon HanaCitizen,False,False,False,,Soccer
+48,Base,Hyun-Woo Kim,Daejeon HanaCitizen,False,False,False,,Soccer
+49,Base,Jong-Eun Lim,Daejeon HanaCitizen,False,False,False,,Soccer
+50,Base,Sang-Eun Shin,Daejeon HanaCitizen,False,False,False,,Soccer
+51,Base,In-Gyun Kim,Daejeon HanaCitizen,False,False,False,,Soccer
+52,Base,Tae-Jun Park,Gwangju FC,False,False,False,,Soccer
+53,Base,Hu-Seong Oh,Gwangju FC,False,False,False,,Soccer
+54,Base,Reis,Gwangju FC,False,False,False,,Soccer
+55,Base,Sang-Gi Min,Gwangju FC,False,False,False,,Soccer
+56,Base,Bruno De Oliveira,Gwangju FC,False,False,False,,Soccer
+57,Base,Kyoung-Rok Choi,Gwangju FC,False,False,False,,Soccer
+58,Base,Jeong-Ho Hong,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+59,Base,Tae-Hyun Kim,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+60,Base,Young-Bin Kim,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+61,Base,Jae-Yong Bak,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+62,Base,Jae-Woon Yeon,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+63,Base,Yeong-Jae Lee,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+64,Base,Chan-Dong Lee,Daegu FC,False,False,False,,Soccer
+65,Base,Jin-Hyuk Kim,Daegu FC,False,False,False,,Soccer
+66,Base,Woo-Jae Jeong,Daegu FC,False,False,False,,Soccer
+67,Base,Jae-Hyeon Park,Daegu FC,False,False,False,,Soccer
+68,Base,Tae-Hee Han,Daegu FC,False,False,False,,Soccer
+69,Base,Jin-Young Park,Daegu FC,False,False,False,,Soccer
+70,Base,Young-Chan Kim,FC Anyang,False,False,False,,Soccer
+71,Base,Jong-Hyueon Park,FC Anyang,False,False,False,,Soccer
+72,Base,Gyu-Hyeon Choi,FC Anyang,False,False,False,,Soccer
+73,Base,Bo-Kyung Kim,FC Anyang,False,False,False,,Soccer
+74,Base,Sung-Bum Choi,FC Anyang,False,False,False,,Soccer
+75,Base,Yago Cesar,FC Anyang,False,False,False,,Soccer
+76,Rookies,Seok-Hyun Choi,Ulsan HD FC,False,False,False,Numbered to 99,Soccer
+77,Rookies,Si-Young Jang,Ulsan HD FC,False,False,False,Numbered to 99,Soccer
+78,Rookies,Min-ha Shin,Gangwon FC,False,False,False,Numbered to 99,Soccer
+79,Rookies,Jun-Seo Jin,Gangwon FC,False,False,False,Numbered to 99,Soccer
+80,Rookies,Ye-Hoon Choi,Gimcheon Sangmu FC,False,False,False,Numbered to 99,Soccer
+81,Rookies,Wook-Hyun Hong,Gimcheon Sangmu FC,False,False,False,Numbered to 99,Soccer
+82,Rookies,Ju-hyeok Kang,FC Seoul,False,False,False,Numbered to 99,Soccer
+83,Rookies,Do-Yun Hwang,FC Seoul,False,False,False,Numbered to 99,Soccer
+84,Rookies,In-Taek Hwang,Suwon FC,False,False,False,Numbered to 99,Soccer
+85,Rookies,Do-Yeong Kwon,Suwon FC,False,False,False,Numbered to 99,Soccer
+86,Rookies,Hyeon-Seo Han,FC Pohang Steelers,False,False,False,Numbered to 99,Soccer
+87,Rookies,Sang-Hyeok Cho,FC Pohang Steelers,False,False,False,Numbered to 99,Soccer
+88,Rookies,Min-Jun Kang,FC Pohang Steelers,False,False,False,Numbered to 99,Soccer
+89,Rookies,Byeong-Wook Choi,Jeju SK FC,False,False,False,Numbered to 99,Soccer
+90,Rookies,Jin-Ho Kim (M),Jeju SK FC,False,False,False,Numbered to 99,Soccer
+91,Rookies,Hyeon-Oh Kim,Daejeon HanaCitizen,False,False,False,Numbered to 99,Soccer
+92,Rookies,Do-Young Yoon,Daejeon HanaCitizen,False,False,False,Numbered to 99,Soccer
+93,Rookies,Hui-su Kang,Gwangju FC,False,False,False,Numbered to 99,Soccer
+94,Rookies,Min-Seo Moon,Gwangju FC,False,False,False,Numbered to 99,Soccer
+95,Rookies,Sang-Yoon Kang,Jeonbuk Hyundai Motors,False,False,False,Numbered to 99,Soccer
+96,Rookies,Woo-Jin Choi,Jeonbuk Hyundai Motors,False,False,False,Numbered to 99,Soccer
+97,Rookies,Tae-Young Kwon,Daegu FC,False,False,False,Numbered to 99,Soccer
+98,Rookies,Jae-Sang Jeong,Daegu FC,False,False,False,Numbered to 99,Soccer
+99,Rookies,Jeong-Hun Park,FC Anyang,False,False,False,Numbered to 99,Soccer
+100,Rookies,Hyun-woo Chae,FC Anyang,False,False,False,Numbered to 99,Soccer
+1,Absolute Heroes Memorabilia,Seung-Beom Ko,Ulsan HD FC,False,False,True,Numbered to 99,Soccer
+2,Absolute Heroes Memorabilia,Young-Gwon Kim,Ulsan HD FC,False,False,True,Numbered to 99,Soccer
+3,Absolute Heroes Memorabilia,Mun-Ki Hwang,Gangwon FC,False,False,True,Numbered to 99,Soccer
+4,Absolute Heroes Memorabilia,Ji-Ho Lee,Gangwon FC,False,False,True,Numbered to 99,Soccer
+5,Absolute Heroes Memorabilia,Dong-Gyeong Lee,Gimcheon Sangmu FC,False,False,True,Numbered to 99,Soccer
+6,Absolute Heroes Memorabilia,Seung-Wook Park,Gimcheon Sangmu FC,False,False,True,Numbered to 99,Soccer
+7,Absolute Heroes Memorabilia,Ju-sung Kim,FC Seoul,False,False,True,Numbered to 99,Soccer
+8,Absolute Heroes Memorabilia,Seung-Won Jeong,FC Seoul,False,False,True,Numbered to 99,Soccer
+9,Absolute Heroes Memorabilia,Anderson Oliveira,Suwon FC,False,False,True,Numbered to 99,Soccer
+10,Absolute Heroes Memorabilia,Bit-Garam Yoon,Suwon FC,False,False,True,Numbered to 99,Soccer
+11,Absolute Heroes Memorabilia,Oberdan,FC Pohang Steelers,False,False,True,Numbered to 99,Soccer
+12,Absolute Heroes Memorabilia,Kwang-Hoon Shin,FC Pohang Steelers,False,False,True,Numbered to 99,Soccer
+13,Absolute Heroes Memorabilia,Tae-hee Nam,Jeju SK FC,False,False,True,Numbered to 99,Soccer
+14,Absolute Heroes Memorabilia,Yuri Jonathan,Jeju SK FC,False,False,True,Numbered to 99,Soccer
+15,Absolute Heroes Memorabilia,Victor Bobsin,Daejeon HanaCitizen,False,False,True,Numbered to 99,Soccer
+16,Absolute Heroes Memorabilia,Min-Kyu Joo,Daejeon HanaCitizen,False,False,True,Numbered to 99,Soccer
+17,Absolute Heroes Memorabilia,Jun-Soo Byeon,Gwangju FC,False,False,True,Numbered to 99,Soccer
+18,Absolute Heroes Memorabilia,Jasir Asani,Gwangju FC,False,False,True,Numbered to 99,Soccer
+19,Absolute Heroes Memorabilia,Jin-Kyu Kim,Jeonbuk Hyundai Motors,False,False,True,Numbered to 99,Soccer
+20,Absolute Heroes Memorabilia,Chul-Soon Choi,Jeonbuk Hyundai Motors,False,False,True,Numbered to 99,Soccer
+21,Absolute Heroes Memorabilia,Caio Marcelo Pinheiro,Daegu FC,False,False,True,Numbered to 99,Soccer
+22,Absolute Heroes Memorabilia,Cesinha,Daegu FC,False,False,True,Numbered to 99,Soccer
+23,Absolute Heroes Memorabilia,Chang-Yong Lee,FC Anyang,False,False,True,Numbered to 99,Soccer
+24,Absolute Heroes Memorabilia,Matheus Oliveira,FC Anyang,False,False,True,Numbered to 99,Soccer
+25,Absolute Heroes Memorabilia,Stefan Mugosa,Incheon United FC,False,False,True,Numbered to 99,Soccer
+26,Absolute Heroes Memorabilia,Dong-Jin Kim,FC Anyang,False,False,True,Numbered to 99,Soccer
+1,Absolute Legends Signatures,Kwan-Woo Lee,Daejeon Citizen,False,True,False,Numbered to 16,Soccer
+2,Absolute Legends Signatures,Du-Ri Cha,FC Seoul,False,True,False,Numbered to 16,Soccer
+3,Absolute Legends Signatures,Young-Kwang Kim,Ulsan Hyundai FC,False,True,False,Numbered to 16,Soccer
+4,Absolute Legends Signatures,Lee Ho,Ulsan Hyundai FC,False,True,False,Numbered to 16,Soccer
+5,Absolute Legends Signatures,Yo-Han Go,FC Seoul,False,True,False,Numbered to 16,Soccer
+6,Absolute Legends Signatures,Eul-Yong Lee,Bucheon SK,False,True,False,Numbered to 16,Soccer
+7,Absolute Legends Signatures,Kyung-Ho Chung,Gangwon FC,False,True,False,Numbered to 30,Soccer
+8,Absolute Legends Signatures,Dong-Hyun Yang,FC Pohang Steelers,False,True,False,Numbered to 16,Soccer
+9,Absolute Legends Signatures,Hyun-Seok Kim,Ulsan Hyundai Horang-i,False,True,False,Numbered to 16,Soccer
+10,Absolute Legends Signatures,Tae-Hwi Kwak,Ulsan Hyundai FC,False,True,False,Numbered to 16,Soccer
+11,Absolute Legends Signatures,Sang-Yoon Lee,Seongnam Ilhwa Chunma,False,True,False,Numbered to 25,Soccer
+12,Absolute Legends Signatures,Kun-Ha Park,Suwon Samsung Bluewings,False,True,False,Numbered to 16,Soccer
+13,Absolute Legends Signatures,Gi-Dong Kim,FC Pohang Steelers,False,True,False,Numbered to 16,Soccer
+14,Absolute Legends Signatures,Woon-Jae Lee,Suwon Samsung Bluewings,False,True,False,Numbered to 16,Soccer
+15,Absolute Legends Signatures,Jung-Hyo Lee,Busan IPARK,False,True,False,Numbered to 16,Soccer
+16,Absolute Legends Signatures,Doo-Hyun Kim,Seongnam Ilhwa Chunma,False,True,False,Numbered to 25,Soccer
+17,Absolute Legends Signatures,Joong-Yong Lim,Incheon United FC,False,True,False,Numbered to 16,Soccer
+18,Absolute Legends Signatures,Eun-Jung Kim,Daejeon Citizen,False,True,False,Numbered to 16,Soccer
+19,Absolute Legends Signatures,Won-Hee Cho,Suwon Samsung Bluewings,False,True,False,Numbered to 16,Soccer
+20,Absolute Legends Signatures,Jo-Gook Jung,FC Seoul,False,True,False,Numbered to 16,Soccer
+21,Absolute Legends Signatures,Tae-Ha Park,FC Pohang Steelers,False,True,False,Numbered to 10,Soccer
+22,Absolute Legends Signatures,Jong-Hwan Yoon,Bucheon SK,False,True,False,Numbered to 10,Soccer
+23,Absolute Legends Signatures,Sun-Hong Hwang,FC Pohang Steelers,False,True,False,Numbered to 10,Soccer
+24,Absolute Legends Signatures,Tae-Yong Shin,Seongnam Ilhwa Chunma,False,True,False,Numbered to 10,Soccer
+25,Absolute Legends Signatures,Jeong-Woon Ko,FC Pohang Steelers,False,True,False,Numbered to 10,Soccer
+1,Absolute Materials Match Ball,Darijan Bojanic,Ulsan HD FC,False,False,True,Numbered to 20,Soccer
+2,Absolute Materials Match Ball,Hui-Gyun Lee,Ulsan HD FC,False,False,True,Numbered to 20,Soccer
+3,Absolute Materials Match Ball,Gwang-Yeon Lee,Gangwon FC,False,False,True,Numbered to 20,Soccer
+4,Absolute Materials Match Ball,Vitor Gabriel,Gangwon FC,False,False,True,Numbered to 20,Soccer
+5,Absolute Materials Match Ball,Bong-Soo Kim,Gimcheon Sangmu FC,False,False,True,Numbered to 20,Soccer
+6,Absolute Materials Match Ball,Sang-Hyeok Park,Gimcheon Sangmu FC,False,False,True,Numbered to 20,Soccer
+7,Absolute Materials Match Ball,Jesse Lingard,FC Seoul,False,False,True,Numbered to 20,Soccer
+8,Absolute Materials Match Ball,Young-Wook Cho,FC Seoul,False,False,True,Numbered to 20,Soccer
+9,Absolute Materials Match Ball,Hyeon-Mu Kang,FC Seoul,False,False,True,Numbered to 20,Soccer
+10,Absolute Materials Match Ball,Ji-Sol Lee,Suwon FC,False,False,True,Numbered to 20,Soccer
+11,Absolute Materials Match Ball,Jae-Min Seo,Suwon FC,False,False,True,Numbered to 20,Soccer
+12,Absolute Materials Match Ball,Yun-Sang Hong,FC Pohang Steelers,False,False,True,Numbered to 20,Soccer
+13,Absolute Materials Match Ball,Jong-Woo Kim,FC Pohang Steelers,False,False,True,Numbered to 20,Soccer
+14,Absolute Materials Match Ball,Dong-Jun Kim,Jeju SK FC,False,False,True,Numbered to 20,Soccer
+15,Absolute Materials Match Ball,Min-Gyu Jang,Jeju SK FC,False,False,True,Numbered to 20,Soccer
+16,Absolute Materials Match Ball,Jae-Hee Jeong,Daejeon HanaCitizen,False,False,True,Numbered to 20,Soccer
+17,Absolute Materials Match Ball,Ishida Masatoshi,Daejeon HanaCitizen,False,False,True,Numbered to 20,Soccer
+18,Absolute Materials Match Ball,Se-Jong Ju,Gwangju FC,False,False,True,Numbered to 20,Soccer
+19,Absolute Materials Match Ball,Tae-Jun Park,Gwangju FC,False,False,True,Numbered to 20,Soccer
+20,Absolute Materials Match Ball,Bum-Keun Song,Jeonbuk Hyundai Motors,False,False,True,Numbered to 20,Soccer
+21,Absolute Materials Match Ball,Jin-Seob Park,Jeonbuk Hyundai Motors,False,False,True,Numbered to 20,Soccer
+22,Absolute Materials Match Ball,Pavan Lamas,Daegu FC,False,False,True,Numbered to 20,Soccer
+23,Absolute Materials Match Ball,Se-Jin Park,Daegu FC,False,False,True,Numbered to 20,Soccer
+24,Absolute Materials Match Ball,Tae-Hee Lee,FC Anyang,False,False,True,Numbered to 20,Soccer
+25,Absolute Materials Match Ball,Da-Sol Kim,FC Anyang,False,False,True,Numbered to 20,Soccer
+1,All Star Souvenirs,Dong-Gyeong Lee,Team K League,False,False,False,Numbered to 99,Soccer
+2,All Star Souvenirs,Jun Choi,Team K League,False,False,False,Numbered to 99,Soccer
+3,All Star Souvenirs,Min-Kyu Joo,Team K League,False,False,False,Numbered to 99,Soccer
+4,All Star Souvenirs,Cesinha,Team K League,False,False,False,Numbered to 99,Soccer
+5,All Star Souvenirs,Italo,Team K League,False,False,False,Numbered to 99,Soccer
+6,All Star Souvenirs,Seung-Woo Lee,Team K League,False,False,False,Numbered to 99,Soccer
+7,All Star Souvenirs,Jin-Seob Park,Team K League,False,False,False,Numbered to 99,Soccer
+8,All Star Souvenirs,Marko Tuci,Team K League,False,False,False,Numbered to 99,Soccer
+9,All Star Souvenirs,Anderson Oliveira,Team K League,False,False,False,Numbered to 99,Soccer
+10,All Star Souvenirs,Iljutcenko,Team K League,False,False,False,Numbered to 99,Soccer
+11,All Star Souvenirs,Wanderson,Team K League,False,False,False,Numbered to 99,Soccer
+12,All Star Souvenirs,Jae-Hee Jeong,Team K League,False,False,False,Numbered to 99,Soccer
+13,All Star Souvenirs,Seung-Wook Park,Team K League,False,False,False,Numbered to 99,Soccer
+14,All Star Souvenirs,Reis,Team K League,False,False,False,Numbered to 99,Soccer
+15,All Star Souvenirs,Oberdan,Team K League,False,False,False,Numbered to 99,Soccer
+16,All Star Souvenirs,Do-Young Yoon,Team K League,False,False,False,Numbered to 99,Soccer
+17,All Star Souvenirs,Mun-Ki Hwang,Team K League,False,False,False,Numbered to 99,Soccer
+18,All Star Souvenirs,Jae-Won Hwang,Team K League,False,False,False,Numbered to 99,Soccer
+19,All Star Souvenirs,Kook-Young Han,Team K League,False,False,False,Numbered to 99,Soccer
+20,All Star Souvenirs,Chang-Geun Lee,Team K League,False,False,False,Numbered to 99,Soccer
+21,All Star Souvenirs,Young-Gwon Kim,Team K League,False,False,False,Numbered to 99,Soccer
+22,All Star Souvenirs,Ki-Je Lee,Team K League,False,False,False,Numbered to 99,Soccer
+23,All Star Souvenirs,Gerso,Team K League,False,False,False,Numbered to 99,Soccer
+1,By Storm,Woo-young Jung,Ulsan HD FC,False,False,False,,Soccer
+2,By Storm,You-Hyeon Lee,Gangwon FC,False,False,False,,Soccer
+3,By Storm,Dong-Jun Lee,Gimcheon Sangmu FC,False,False,False,,Soccer
+4,By Storm,Jun Choi,FC Seoul,False,False,False,,Soccer
+5,By Storm,Yun-Ho Jang,Suwon FC,False,False,False,,Soccer
+6,By Storm,Chan-Hee Han,FC Pohang Steelers,False,False,False,,Soccer
+7,By Storm,Gun-Hee Lee,Jeju SK FC,False,False,False,,Soccer
+8,By Storm,Ishida Masatoshi,Daejeon HanaCitizen,False,False,False,,Soccer
+9,By Storm,Kyeong-Min Kim,Gwangju FC,False,False,False,,Soccer
+10,By Storm,Kook-Young Han,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+11,By Storm,Woo-Jae Jeong,Daegu FC,False,False,False,,Soccer
+12,By Storm,Dong-Jin Kim,FC Anyang,False,False,False,,Soccer
+13,By Storm,Hui-Gyun Lee,Ulsan HD FC,False,False,False,,Soccer
+14,By Storm,Seon-Min Moon,FC Seoul,False,False,False,,Soccer
+15,By Storm,In-Sung Kim,FC Pohang Steelers,False,False,False,,Soccer
+16,By Storm,Chul-Soon Choi,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+17,By Storm,Da-Sol Kim,FC Anyang,False,False,False,,Soccer
+1,Explosive,Darijan Bojanic,Ulsan HD FC,False,False,False,,Soccer
+2,Explosive,Dong-Hyun Kim,Gangwon FC,False,False,False,,Soccer
+3,Explosive,Dae-Won Kim,Gimcheon Sangmu FC,False,False,False,,Soccer
+4,Explosive,Jin-Su Kim,FC Seoul,False,False,False,,Soccer
+5,Explosive,Sabbag,Suwon FC,False,False,False,,Soccer
+6,Explosive,Tae-Seok Lee,FC Pohang Steelers,False,False,False,,Soccer
+7,Explosive,Italo,Jeju SK FC,False,False,False,,Soccer
+8,Explosive,Min-Kyu Joo,Daejeon HanaCitizen,False,False,False,,Soccer
+9,Explosive,Min-Ki Lee,Gwangju FC,False,False,False,,Soccer
+10,Explosive,Seung-Woo Lee,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+11,Explosive,Edgar,Daegu FC,False,False,False,,Soccer
+12,Explosive,Hyun-woo Chae,FC Anyang,False,False,False,,Soccer
+13,Explosive,Young-Gwon Kim,Ulsan HD FC,False,False,False,,Soccer
+14,Explosive,Gi-Hyuk Lee,Gangwon FC,False,False,False,,Soccer
+15,Explosive,Seung-Won Jeong,FC Seoul,False,False,False,,Soccer
+16,Explosive,In-Jae Hwang,FC Pohang Steelers,False,False,False,,Soccer
+17,Explosive,Do-Young Yoon,Daejeon HanaCitizen,False,False,False,,Soccer
+18,Explosive,Sang-Yoon Kang,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+19,Explosive,Caio Marcelo Pinheiro,Daegu FC,False,False,False,,Soccer
+20,Explosive,Matheus Oliveira,FC Anyang,False,False,False,,Soccer
+1,Iconic Ink,Min-Woo Kang,Ulsan HD FC,False,True,False,Numbered to 35,Soccer
+2,Iconic Ink,Hyeon-Woo Jo,Ulsan HD FC,False,True,False,Numbered to 35,Soccer
+3,Iconic Ink,Sang-Heon Lee,Gangwon FC,False,True,False,Numbered to 35,Soccer
+4,Iconic Ink,Ji-Ho Lee,Gangwon FC,False,True,False,Numbered to 35,Soccer
+5,Iconic Ink,Dong-Gyeong Lee,Gimcheon Sangmu FC,False,True,False,Numbered to 35,Soccer
+6,Iconic Ink,Dae-Won Kim,Gimcheon Sangmu FC,False,True,False,Numbered to 35,Soccer
+7,Iconic Ink,Do-Yun Hwang,FC Seoul,False,True,False,Numbered to 15,Soccer
+8,Iconic Ink,Ju-sung Kim,FC Seoul,False,True,False,Numbered to 30,Soccer
+9,Iconic Ink,Kyu-Baek Choi,Suwon FC,False,True,False,Numbered to 30,Soccer
+10,Iconic Ink,Dong-Won Ji,Suwon FC,False,True,False,Numbered to 35,Soccer
+11,Iconic Ink,Sang-Hyeok Cho,FC Pohang Steelers,False,True,False,Numbered to 35,Soccer
+12,Iconic Ink,Oberdan,FC Pohang Steelers,False,True,False,Numbered to 30,Soccer
+13,Iconic Ink,Dong-Jun Kim,Jeju SK FC,False,True,False,Numbered to 35,Soccer
+14,Iconic Ink,Chang-Min Lee,Jeju SK FC,False,True,False,Numbered to 35,Soccer
+15,Iconic Ink,Chang-Geun Lee,Daejeon HanaCitizen,False,True,False,Numbered to 35,Soccer
+16,Iconic Ink,Do-Young Yoon,Daejeon HanaCitizen,False,True,False,Numbered to 20,Soccer
+17,Iconic Ink,Hyeon-Ug Kim,Daejeon HanaCitizen,False,True,False,Numbered to 10,Soccer
+18,Iconic Ink,Kyeong-Min Kim,Gwangju FC,False,True,False,Numbered to 35,Soccer
+19,Iconic Ink,Jasir Asani,Gwangju FC,False,True,False,Numbered to 10,Soccer
+20,Iconic Ink,Jin-Seob Park,Jeonbuk Hyundai Motors,False,True,False,Numbered to 10,Soccer
+21,Iconic Ink,Seung-Woo Lee,Jeonbuk Hyundai Motors,False,True,False,Numbered to 30,Soccer
+22,Iconic Ink,Jae-Won Hwang,Daegu FC,False,True,False,Numbered to 35,Soccer
+23,Iconic Ink,Cesinha,Daegu FC,False,True,False,Numbered to 35,Soccer
+24,Iconic Ink,Rodrigues Mota,FC Anyang,False,True,False,Numbered to 25,Soccer
+25,Iconic Ink,Matheus Oliveira,FC Anyang,False,True,False,Numbered to 25,Soccer
+16,Kaboom - Horizontal,Hyeon-Woo Jo,Ulsan HD FC,False,False,False,,Soccer
+17,Kaboom - Horizontal,Gwang-Yeon Lee,Gangwon FC,False,False,False,,Soccer
+18,Kaboom - Horizontal,Dong-Heon Kim,Gimcheon Sangmu FC,False,False,False,,Soccer
+19,Kaboom - Horizontal,Sung-Yueng Ki,FC Seoul,False,False,False,,Soccer
+20,Kaboom - Horizontal,Yong Lee,Suwon FC,False,False,False,,Soccer
+21,Kaboom - Horizontal,Ho-Jae Lee,FC Pohang Steelers,False,False,False,,Soccer
+22,Kaboom - Horizontal,Tae-hee Nam,Jeju SK FC,False,False,False,,Soccer
+23,Kaboom - Horizontal,Victor Bobsin,Daejeon HanaCitizen,False,False,False,,Soccer
+24,Kaboom - Horizontal,Jin-Ho Kim,Gwangju FC,False,False,False,,Soccer
+25,Kaboom - Horizontal,Jin-Woo Jeon,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+26,Kaboom - Horizontal,Cesinha,Daegu FC,False,False,False,,Soccer
+27,Kaboom - Horizontal,Rodrigues Mota,FC Anyang,False,False,False,,Soccer
+28,Kaboom - Horizontal,Sun-Hong Hwang,POSCO Atoms,False,False,False,,Soccer
+29,Kaboom - Horizontal,Yo-Han Go,FC Seoul,False,False,False,,Soccer
+30,Kaboom - Horizontal,Eun-Jung Kim,Daejeon HanaCitizen,False,False,False,,Soccer
+1,Kaboom - Vertical,Chung-Yong Lee,Ulsan HD FC,False,False,False,,Soccer
+2,Kaboom - Vertical,Sang-Heon Lee,Gangwon FC,False,False,False,,Soccer
+3,Kaboom - Vertical,Dong-Gyeong Lee,Gimcheon Sangmu FC,False,False,False,,Soccer
+4,Kaboom - Vertical,Ju-sung Kim,FC Seoul,False,False,False,,Soccer
+5,Kaboom - Vertical,Anderson Oliveira,Suwon FC,False,False,False,,Soccer
+6,Kaboom - Vertical,Oberdan,FC Pohang Steelers,False,False,False,,Soccer
+7,Kaboom - Vertical,Chang-Min Lee,Jeju SK FC,False,False,False,,Soccer
+8,Kaboom - Vertical,Soon-Min Lee,Daejeon HanaCitizen,False,False,False,,Soccer
+9,Kaboom - Vertical,Jasir Asani,Gwangju FC,False,False,False,,Soccer
+10,Kaboom - Vertical,Andrea Compagno,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+11,Kaboom - Vertical,Jae-Won Hwang,Daegu FC,False,False,False,,Soccer
+12,Kaboom - Vertical,Chang-Yong Lee,FC Anyang,False,False,False,,Soccer
+13,Kaboom - Vertical,Tae-Yong Shin,Seongnam Ilhwa Chunma,False,False,False,,Soccer
+14,Kaboom - Vertical,Joong-Yong Lim,Incheon United FC,False,False,False,,Soccer
+15,Kaboom - Vertical,Kun-Ha Park,Suwon Samsung Bluewings,False,False,False,,Soccer
+1,Rock Out,Matias Lacava,Ulsan HD FC,False,False,False,,Soccer
+2,Rock Out,Ji-Ho Lee,Gangwon FC,False,False,False,,Soccer
+3,Rock Out,Seung-Won Lee,Gimcheon Sangmu FC,False,False,False,,Soccer
+4,Rock Out,Seung-Mo Lee,FC Seoul,False,False,False,,Soccer
+5,Rock Out,Bit-Garam Yoon,Suwon FC,False,False,False,,Soccer
+6,Rock Out,Min-Gwang Jeon,FC Pohang Steelers,False,False,False,,Soccer
+7,Rock Out,Dong-Jun Kim,Jeju SK FC,False,False,False,,Soccer
+8,Rock Out,Kyu-Hyun Park,Daejeon HanaCitizen,False,False,False,,Soccer
+9,Rock Out,Hu-Seong Oh,Gwangju FC,False,False,False,,Soccer
+10,Rock Out,Tae-Ho Jin,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+11,Rock Out,Chi-In Jeong,Daegu FC,False,False,False,,Soccer
+12,Rock Out,Thomas Oude Kotte,FC Anyang,False,False,False,,Soccer
+13,Rock Out,Jin-Woo Jeon,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+14,Rock Out,Anton Kryvotsiuk,Daejeon HanaCitizen,False,False,False,,Soccer
+15,Rock Out,Jun-Soo Byeon,Gwangju FC,False,False,False,,Soccer
+16,Rock Out,Bum-Keun Song,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+1,Signature Standouts,Matias Lacava,Ulsan HD FC,False,True,False,Numbered to 25,Soccer
+3,Signature Standouts,Dong-Hyun Kim,Gangwon FC,False,True,False,Numbered to 30,Soccer
+4,Signature Standouts,Gi-Hyuk Lee,Gangwon FC,False,True,False,Numbered to 35,Soccer
+5,Signature Standouts,Dong-Jun Lee,Gimcheon Sangmu FC,False,True,False,Numbered to 35,Soccer
+6,Signature Standouts,Bong-Soo Kim,Gimcheon Sangmu FC,False,True,False,Numbered to 35,Soccer
+7,Signature Standouts,Jun Choi,FC Seoul,False,True,False,Numbered to 30,Soccer
+8,Signature Standouts,Yazan Mousa,FC Seoul,False,True,False,Numbered to 30,Soccer
+9,Signature Standouts,Anderson Oliveira,Suwon FC,False,True,False,Numbered to 30,Soccer
+10,Signature Standouts,Yong Lee,Suwon FC,False,True,False,Numbered to 35,Soccer
+11,Signature Standouts,Tae-Seok Lee,FC Pohang Steelers,False,True,False,Numbered to 35,Soccer
+12,Signature Standouts,Kwang-Hoon Shin,FC Pohang Steelers,False,True,False,Numbered to 35,Soccer
+13,Signature Standouts,Tae-hee Nam,Jeju SK FC,False,True,False,Numbered to 30,Soccer
+14,Signature Standouts,Chai-Min Lim,Jeju SK FC,False,True,False,Numbered to 35,Soccer
+15,Signature Standouts,Min-Kyu Joo,Daejeon HanaCitizen,False,True,False,Numbered to 35,Soccer
+16,Signature Standouts,Victor Bobsin,Daejeon HanaCitizen,False,True,False,Numbered to 35,Soccer
+17,Signature Standouts,Kyoung-Rok Choi,Gwangju FC,False,True,False,Numbered to 14,Soccer
+18,Signature Standouts,Jin-Ho Kim,Gwangju FC,False,True,False,Numbered to 35,Soccer
+19,Signature Standouts,Andrea Compagno,Jeonbuk Hyundai Motors,False,True,False,Numbered to 35,Soccer
+20,Signature Standouts,Tae-Ho Jin,Jeonbuk Hyundai Motors,False,True,False,Numbered to 35,Soccer
+21,Signature Standouts,Sang-Yoon Kang,Jeonbuk Hyundai Motors,False,True,False,Numbered to 10,Soccer
+22,Signature Standouts,Yong-Rae Lee,Daegu FC,False,True,False,Numbered to 35,Soccer
+23,Signature Standouts,Edgar,Daegu FC,False,True,False,Numbered to 35,Soccer
+24,Signature Standouts,Jung-Hyun Kim,FC Anyang,False,True,False,Numbered to 25,Soccer
+25,Signature Standouts,Chang-Yong Lee,FC Anyang,False,True,False,Numbered to 25,Soccer
+1,Spectrum Signatures,Darijan Bojanic,Ulsan HD FC,False,True,False,Numbered to 30,Soccer
+2,Spectrum Signatures,Myung-Gwan Seo,Ulsan HD FC,False,True,False,Numbered to 35,Soccer
+3,Spectrum Signatures,Min-ha Shin,Gangwon FC,False,True,False,Numbered to 35,Soccer
+4,Spectrum Signatures,Marko Tuci,Gangwon FC,False,True,False,Numbered to 35,Soccer
+5,Spectrum Signatures,Seung-Wook Park,Gimcheon Sangmu FC,False,True,False,Numbered to 35,Soccer
+6,Spectrum Signatures,Sang-Hyeok Park,Gimcheon Sangmu FC,False,True,False,Numbered to 35,Soccer
+7,Spectrum Signatures,Seon-Min Moon,FC Seoul,False,True,False,Numbered to 14,Soccer
+8,Spectrum Signatures,Young-Wook Cho,FC Seoul,False,True,False,Numbered to 11,Soccer
+9,Spectrum Signatures,Bit-Garam Yoon,Suwon FC,False,True,False,Numbered to 35,Soccer
+10,Spectrum Signatures,Luan Dias Da Silva,Suwon FC,False,True,False,Numbered to 35,Soccer
+11,Spectrum Signatures,Ho-Jae Lee,FC Pohang Steelers,False,True,False,Numbered to 35,Soccer
+12,Spectrum Signatures,Wanderson,FC Pohang Steelers,False,True,False,Numbered to 35,Soccer
+13,Spectrum Signatures,Jun-Ha Kim,Jeju SK FC,False,True,False,Numbered to 35,Soccer
+14,Spectrum Signatures,Jin-Su Seo,Jeju SK FC,False,True,False,Numbered to 14,Soccer
+15,Spectrum Signatures,Ishida Masatoshi,Daejeon HanaCitizen,False,True,False,Numbered to 10,Soccer
+16,Spectrum Signatures,Chang-Rae Ha,Daejeon HanaCitizen,False,True,False,Numbered to 35,Soccer
+17,Spectrum Signatures,Soon-Min Lee,Daejeon HanaCitizen,False,True,False,Numbered to 15,Soccer
+18,Spectrum Signatures,Min-Ki Lee,Gwangju FC,False,True,False,Numbered to 35,Soccer
+19,Spectrum Signatures,Min-Seo Moon,Gwangju FC,False,True,False,Numbered to 35,Soccer
+20,Spectrum Signatures,Chul-Soon Choi,Jeonbuk Hyundai Motors,False,True,False,Numbered to 10,Soccer
+21,Spectrum Signatures,Min-kyu Song,Jeonbuk Hyundai Motors,False,True,False,Numbered to 35,Soccer
+22,Spectrum Signatures,Caio Marcelo Pinheiro,Daegu FC,False,True,False,Numbered to 35,Soccer
+23,Spectrum Signatures,Jae-Sang Jeong,Daegu FC,False,True,False,Numbered to 35,Soccer
+24,Spectrum Signatures,Thomas Oude Kotte,FC Anyang,False,True,False,Numbered to 25,Soccer
+25,Spectrum Signatures,Hyun-woo Chae,FC Anyang,False,True,False,Numbered to 25,Soccer
+1,Star Gazing,Min-Woo Kang,Ulsan HD FC,False,False,False,,Soccer
+2,Star Gazing,Marko Tuci,Gangwon FC,False,False,False,,Soccer
+3,Star Gazing,Kang-Hyun Yu,Gimcheon Sangmu FC,False,False,False,,Soccer
+4,Star Gazing,Yazan Mousa,FC Seoul,False,False,False,,Soccer
+5,Star Gazing,Kyu-Baek Choi,Suwon FC,False,False,False,,Soccer
+6,Star Gazing,Wanderson,FC Pohang Steelers,False,False,False,,Soccer
+7,Star Gazing,Tae-Hyun An,Jeju SK FC,False,False,False,,Soccer
+8,Star Gazing,Jun-Bum Kim,Daejeon HanaCitizen,False,False,False,,Soccer
+9,Star Gazing,Kang-Hyun Lee,Gwangju FC,False,False,False,,Soccer
+10,Star Gazing,Min-kyu Song,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+11,Star Gazing,Yong-Rae Lee,Daegu FC,False,False,False,,Soccer
+12,Star Gazing,Jung-Hyun Kim,FC Anyang,False,False,False,,Soccer
+13,Star Gazing,Seok-Hyun Choi,Ulsan HD FC,False,False,False,,Soccer
+14,Star Gazing,Kang-Guk Kim,Gangwon FC,False,False,False,,Soccer
+15,Star Gazing,Moon-hwan Kim,Daejeon HanaCitizen,False,False,False,,Soccer
+16,Star Gazing,Tae-hwan Kim,Jeonbuk Hyundai Motors,False,False,False,,Soccer
+17,Star Gazing,Pavan Lamas,Daegu FC,False,False,False,,Soccer
+1,Tools of the Trade,Min-Woo Kang,Ulsan HD FC,False,False,True,Numbered to 99,Soccer
+2,Tools of the Trade,Darijan Bojanic,Ulsan HD FC,False,False,True,Numbered to 99,Soccer
+3,Tools of the Trade,Min-ha Shin,Gangwon FC,False,False,True,Numbered to 99,Soccer
+4,Tools of the Trade,Sang-Heon Lee,Gangwon FC,False,False,True,Numbered to 99,Soccer
+5,Tools of the Trade,Soo-il Park,Gimcheon Sangmu FC,False,False,True,Numbered to 99,Soccer
+6,Tools of the Trade,Seung-Won Lee,Gimcheon Sangmu FC,False,False,True,Numbered to 99,Soccer
+7,Tools of the Trade,Do-Yun Hwang,FC Seoul,False,False,True,Numbered to 99,Soccer
+8,Tools of the Trade,Jun Choi,FC Seoul,False,False,True,Numbered to 99,Soccer
+9,Tools of the Trade,Yong Lee,Suwon FC,False,False,True,Numbered to 99,Soccer
+10,Tools of the Trade,Dong-Won Ji,Suwon FC,False,False,True,Numbered to 99,Soccer
+11,Tools of the Trade,Jae-Jun An,FC Pohang Steelers,False,False,True,Numbered to 99,Soccer
+12,Tools of the Trade,Wanderson,FC Pohang Steelers,False,False,True,Numbered to 99,Soccer
+13,Tools of the Trade,Jun-Ha Kim,Jeju SK FC,False,False,True,Numbered to 99,Soccer
+14,Tools of the Trade,Chai-Min Lim,Jeju SK FC,False,False,True,Numbered to 99,Soccer
+15,Tools of the Trade,Do-Young Yoon,Daejeon HanaCitizen,False,False,True,Numbered to 99,Soccer
+16,Tools of the Trade,Moon-hwan Kim,Daejeon HanaCitizen,False,False,True,Numbered to 99,Soccer
+17,Tools of the Trade,Jin-Ho Kim,Gwangju FC,False,False,True,Numbered to 99,Soccer
+18,Tools of the Trade,Ji-Hoon Jeong,Gwangju FC,False,False,True,Numbered to 99,Soccer
+19,Tools of the Trade,Tae-Ho Jin,Jeonbuk Hyundai Motors,False,False,True,Numbered to 99,Soccer
+20,Tools of the Trade,Seung-Woo Lee,Jeonbuk Hyundai Motors,False,False,True,Numbered to 99,Soccer
+21,Tools of the Trade,Yong-Rae Lee,Daegu FC,False,False,True,Numbered to 99,Soccer
+22,Tools of the Trade,Jae-Won Hwang,Daegu FC,False,False,True,Numbered to 99,Soccer
+23,Tools of the Trade,Hyun-woo Chae,FC Anyang,False,False,True,Numbered to 99,Soccer
+24,Tools of the Trade,Rodrigues Mota,FC Anyang,False,False,True,Numbered to 99,Soccer
+25,Tools of the Trade,Myung-Joo Lee,Incheon United FC,False,False,True,Numbered to 99,Soccer
+26,Tools of the Trade,Ju-hyeok Kang,FC Seoul,False,False,True,Numbered to 99,Soccer
