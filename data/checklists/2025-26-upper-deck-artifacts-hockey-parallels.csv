@@ -1,0 +1,155 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Copper,75,False,False
+Base,Pink,35,False,False
+Base,Sky Blue,,False,False
+Base,Lime Green,125,False,False
+Base,Yellow,50,False,False
+Base,Rose Gold,15,False,False
+Base,Emerald's Glow,10,False,False
+Base,Ruby,599,False,False
+Base,Metallic Blue,40,False,False
+Base,Jade Green,100,False,False
+Base,Platinum Sparkle,99,False,False
+Base,Masterful Artifacts,1,False,False
+Base,Purple,25,False,False
+Base,Black,5,False,False
+Base,Black Auto,5,True,False
+Base,Material Black,5,False,True
+Base,Material Emerald,65,False,True
+Base,Material Gold,299,False,True
+Base,Material Purple,25,False,True
+Base - Goalies,Copper,75,False,False
+Base - Goalies,Pink,35,False,False
+Base - Goalies,Sky Blue,,False,False
+Base - Goalies,Lime Green,125,False,False
+Base - Goalies,Yellow,50,False,False
+Base - Goalies,Rose Gold,15,False,False
+Base - Goalies,Emerald's Glow,10,False,False
+Base - Goalies,Ruby,599,False,False
+Base - Goalies,Metallic Blue,40,False,False
+Base - Goalies,Jade Green,100,False,False
+Base - Goalies,Platinum Sparkle,99,False,False
+Base - Goalies,Masterful Artifacts,1,False,False
+Base - Goalies,Purple,25,False,False
+Base - Goalies,Black,5,False,False
+Base - Goalies,Black Auto,5,True,False
+Base - Goalies,Material Black,3,False,True
+Base - Goalies,Material Emerald,35,False,True
+Base - Goalies,Material Gold,199,False,True
+Base - Goalies,Material Purple,15,False,True
+Base - Goalies,Auto Material Black,1,True,True
+Base - Goalies,Auto Material Purple,10,True,True
+Base - Goalies,Base,699,False,False
+Base - Greats,Copper,75,False,False
+Base - Greats,Pink,35,False,False
+Base - Greats,Sky Blue,,False,False
+Base - Greats,Lime Green,125,False,False
+Base - Greats,Yellow,50,False,False
+Base - Greats,Rose Gold,15,False,False
+Base - Greats,Emerald's Glow,10,False,False
+Base - Greats,Ruby,599,False,False
+Base - Greats,Metallic Blue,40,False,False
+Base - Greats,Jade Green,100,False,False
+Base - Greats,Platinum Sparkle,99,False,False
+Base - Greats,Masterful Artifacts,1,False,False
+Base - Greats,Purple,25,False,False
+Base - Greats,Black,5,False,False
+Base - Greats,Black Auto,5,True,False
+Base - Greats,Material Black,2,False,True
+Base - Greats,Material Emerald,25,False,True
+Base - Greats,Material Gold,99,False,True
+Base - Greats,Material Purple,15,False,True
+Base - Greats,Auto Material Black,1,True,True
+Base - Greats,Auto Material Purple,10,True,True
+Base - Greats,Base,699,False,False
+Base - Rookies,Copper,75,False,False
+Base - Rookies,Pink,35,False,False
+Base - Rookies,Sky Blue,,False,False
+Base - Rookies,Lime Green,125,False,False
+Base - Rookies,Yellow,50,False,False
+Base - Rookies,Rose Gold,15,False,False
+Base - Rookies,Emerald's Glow,10,False,False
+Base - Rookies,Ruby,599,False,False
+Base - Rookies,Metallic Blue,40,False,False
+Base - Rookies,Jade Green,100,False,False
+Base - Rookies,Platinum Sparkle,99,False,False
+Base - Rookies,Masterful Artifacts,1,False,False
+Base - Rookies,Purple,25,False,False
+Base - Rookies,Black,5,False,False
+Base - Rookies,Black Auto,5,True,False
+Base - Rookies,Material Black,5,False,True
+Base - Rookies,Material Emerald,99,False,True
+Base - Rookies,Material Gold,499,False,True
+Base - Rookies,Material Purple,15,False,True
+Base - Rookies,Auto Material Black,1,True,True
+Base - Rookies,Auto Material Purple,15,True,True
+Base - Rookies,Base,999,False,False
+Base - Stars,Copper,75,False,False
+Base - Stars,Pink,35,False,False
+Base - Stars,Sky Blue,,False,False
+Base - Stars,Lime Green,125,False,False
+Base - Stars,Yellow,50,False,False
+Base - Stars,Rose Gold,15,False,False
+Base - Stars,Emerald's Glow,10,False,False
+Base - Stars,Ruby,599,False,False
+Base - Stars,Metallic Blue,40,False,False
+Base - Stars,Jade Green,100,False,False
+Base - Stars,Platinum Sparkle,99,False,False
+Base - Stars,Masterful Artifacts,1,False,False
+Base - Stars,Purple,25,False,False
+Base - Stars,Black,5,False,False
+Base - Stars,Black Auto,5,True,False
+Base - Stars,Material Black,3,False,True
+Base - Stars,Material Emerald,35,False,True
+Base - Stars,Material Gold,199,False,True
+Base - Stars,Material Purple,15,False,True
+Base - Stars,Auto Material Black,1,True,True
+Base - Stars,Auto Material Purple,10,True,True
+Base - Stars,Base,699,False,False
+Base - Goalies,Auto Material Gold,,True,True
+Base - Greats,Auto Material Gold,,True,True
+Base - Rookies,Auto Material Gold,,True,True
+Base - Stars,Auto Material Gold,,True,True
+Base Rookie Redemptions,Emerald,50,False,False
+Redeemed Rookies,Base,999,False,False
+Redeemed Rookies,Emerald,99,False,False
+Redeemed Rookie Relics,Material Gold,399,False,True
+Redeemed Rookie Relics,Material Black,5,False,True
+Redeemed Rookie Relics,Material Emerald,99,False,True
+Redeemed Rookie Relics,Material Purple,49,False,True
+Redeemed Rookie Relics,Auto Material Black,1,True,True
+Redeemed Rookie Relics,Auto Material Emerald,15,True,True
+Redeemed Rookie Relics,Auto Material Gold,35,True,True
+Redeemed Rookie Relics,Auto Material Purple,5,True,True
+Horizontal Photo Variation Rookie Redemptions,Base,399,False,False
+Horizontal Photo Variation Rookie Redemptions,Emerald,,False,False
+2024-25 Artifacts Clear Cut Rookies Update,Clear Cut,,False,False
+Aurum,Dark Gray,25,False,False
+Aurum - All-Star Greats,Dark Gray,,False,False
+Aurum - Greats,Dark Gray,,False,False
+Aurum - Rookies,Dark Gray,,False,False
+Aurum - Bounty Rookies,Dark Gray,,False,False
+Aurum Bounty,Base,25,False,False
+Aurum Bounty,Dark Gray,10,False,False
+Aurum Signatures,Base,25,True,False
+Aurum Signatures,Dark Gray,1,True,False
+Aurum Signatures - Greats,Base,25,True,False
+Aurum Signatures - Greats,Dark Gray,,True,False
+Aurum Signatures - Rookies,Base,25,True,False
+Aurum Signatures - Rookies,Dark Gray,,True,False
+Aurum Signatures Duals,Base,5,True,False
+Aurum Signatures Duals,Dark Gray,1,True,False
+Admirable Impressions,Base,24,True,False
+Esteemed Endorsements,Base,28,True,False
+Arena Artifacts Colisee Quebec,Base,67,False,True
+Bleuprints,Base,24,False,True
+Desert Dogs Relics,Base,96,False,True
+Desert Dogs Relics,Premium,25,False,True
+Jersey Retirement Night Ticket Relics,Base,10,False,True
+NHL Remnants,Premium,25,False,True
+Puck Luck,Base,4,False,False
+Threads of Time,Premium,25,False,True
+Tundra Teammates Duos,Base,99,False,True
+Tundra Teammates Duos,Premium,25,False,True
+Tundra Teammates Quads,Base,49,False,True
+Tundra Teammates Quads,Premium,10,False,True

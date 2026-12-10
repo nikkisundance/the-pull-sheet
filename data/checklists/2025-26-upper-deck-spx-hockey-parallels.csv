@@ -1,0 +1,72 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Silver,,False,False
+Base,Gold,,False,False
+Base,Resonance,150,False,False
+Base,Radiance,100,False,False
+Base,Grand Finale,50,False,False
+Base,Silver Spectrum,25,False,False
+Base,Gold Spectrum,1,False,False
+Base - Rookies,Silver,,False,False
+Base - Rookies,Gold,,False,False
+Base - Rookies,Resonance,150,False,False
+Base - Rookies,Radiance,100,False,False
+Base - Rookies,Grand Finale,50,False,False
+Base - Rookies,Silver Spectrum,25,False,False
+Base - Rookies,Gold Spectrum,1,False,False
+Base Hologram Rookies,Blue Hologram,25,False,False
+Base Hologram Rookies,Red Hologram,10,False,False
+Base Hologram Rookies,Gold Hologram,1,False,False
+Base Rookies Auto,Blue,,True,False
+Base Rookies Auto,Red,25,True,False
+Base Rookies Auto,Gold,10,True,False
+Base Rookies Auto,Black,1,True,False
+34.5 LBs,Blue,49,False,False
+34.5 LBs,Gold,10,False,False
+All-Time Holoview Auto,Autograph,10,True,False
+Bound for Glory Auto,Autograph,,True,False
+Break the Mold Auto,Autograph,,True,False
+Cold Steel Signatures,Gold,10,True,False
+Debut Game Film,Blue,99,False,False
+Debut Game Film,Gold,10,False,False
+Excellence Redefined,Blue,49,False,False
+Excellence Redefined,Gold,10,False,False
+Finite,Bronze,599,False,False
+Finite,Silver,399,False,False
+Finite,Gold,299,False,False
+Finite,Emerald Green,199,False,False
+Finite,Purple,99,False,False
+Finite,Amber,49,False,False
+Finite,Tuxedo,25,False,False
+Finite,Magenta,15,False,False
+Finite,Silver Spectrum,10,False,False
+Finite,Platinum Blue,5,False,False
+Finite,Gold Spectrum,1,False,False
+Finite - Rookies,Bronze,599,False,False
+Finite - Rookies,Silver,399,False,False
+Finite - Rookies,Gold,299,False,False
+Finite - Rookies,Emerald Green,199,False,False
+Finite - Rookies,Purple,99,False,False
+Finite - Rookies,Amber,49,False,False
+Finite - Rookies,Tuxedo,25,False,False
+Finite - Rookies,Magenta,15,False,False
+Finite - Rookies,Silver Spectrum,10,False,False
+Finite - Rookies,Platinum Blue,5,False,False
+Finite - Rookies,Gold Spectrum,1,False,False
+Finite Auto,Spectrum,1,True,False
+Finite Auto - Rookies,Spectrum,1,True,False
+Force Auto,Autograph,,True,False
+Game Film,Blue,99,False,False
+Game Film,Gold,10,False,False
+High Efficiency Auto,Autograph,,True,False
+Holo'd Hardware Auto,Autograph,,True,False
+Holoview F/X,Blue,399,False,False
+Holoview F/X,Gold,25,False,False
+Holoview F/X - Rookies,Blue,399,False,False
+Holoview F/X - Rookies,Gold,25,False,False
+Rookie Force Auto,Autograph,99,True,False
+Salute Auto,Autograph,25,True,False
+SuperScripts,Gold,,True,False
+Rookie SuperScripts,Gold,99,True,False
+Typography,Gold,,True,False
+Finite,Base,999,False,False
+Finite - Rookies,Base,999,False,False

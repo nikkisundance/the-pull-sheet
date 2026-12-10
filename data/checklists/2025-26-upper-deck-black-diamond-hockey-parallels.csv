@@ -1,0 +1,126 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Base,349,False,False
+Base,Green,,False,False
+Base,Gold,,False,False
+Base,Premium Relics,,False,True
+Base,Diamond Relics,5,False,True
+Base,Pure Black Diamond Relics,1,False,True
+Base - Legends,Base,349,False,False
+Base - Legends,Green,,False,False
+Base - Legends,Gold,,False,False
+Base - Legends,Premium Relics,10,False,True
+Base - Legends,Diamond Relics,5,False,True
+Base - Legends,Pure Black Diamond Relics,1,False,True
+Base - Rookies,Base,349,False,False
+Base - Rookies,Green,,False,False
+Base - Rookies,Gold,,False,False
+Base - Rookies,Auto,,True,False
+Base - Rookies,Premium Relics,,False,True
+Base - Rookies,Diamond Relics,5,False,True
+Base - Rookies,Pure Black Diamond Relics,1,False,True
+Base Diamond Relic Rookies,Diamond,99,False,True
+Base Diamond Relic Rookies,Emerald,10,False,True
+Base Diamond Relic Rookies,Pure Black Diamond,1,False,True
+2015 Retro Diamond Relic Rookie - Quad,Base,49,False,True
+Band of Color,Base,25,False,False
+Band of Color,Pure Black,1,False,False
+Band of Color - Rookies,Base,26,False,False
+Band of Color - Rookies,Pure Black,1,False,False
+Captains Patches,Base,99,False,True
+Captains Patches,Gold,,False,True
+Captains Patches,Gold Auto,,True,True
+Diamonation,Base,99,False,False
+Diamond Futures,Base,249,False,False
+Diamond Futures Auto,Premium Relic,25,True,True
+Diamond Futures Auto,Purple Diamond Relic,10,True,True
+Diamond Futures Auto,Pure Black Diamond Relic,1,True,True
+Diamond Legends,Base,249,False,False
+Diamond Legends Auto,Premium Relic,,True,True
+Diamond Legends Auto,Purple Diamond Relic,10,True,True
+Diamond Legends Auto,Pure Black Diamond Relic,1,True,True
+Diamond Debut Relics,Auto Patch,,True,True
+Diamond Might,Base,99,False,False
+Diamond Mine Relics,Premium,25,False,True
+Diamond Mine Dual Relics,Premium,15,False,True
+Diamond Mine Triple Relics,Premium,10,False,True
+Diamond Plate Rookie Auto,Spectrum,,True,False
+Diamond Stars,Base,249,False,False
+Diamond Stars Auto,Premium Relic,,True,True
+Diamond Stars Auto,Purple Diamond Relic,10,True,True
+Diamond Stars Auto,Pure Black Diamond Relic,1,True,True
+Gemography,Base,25,True,False
+Gemography,Emerald,5,True,False
+Gemography,Pure Black,1,True,False
+Hockey History Patches,Gold,25,False,True
+Hockey History Patches,Gold Auto,,True,True
+Jewels of the Draft,Pure Black,1,True,False
+Jewels of the Draft - Rookies,Pure Black,1,True,False
+Rookie Gems,Base,399,False,False
+Rookie Gems,Green,10,False,False
+Rookie Gems,Red,100,False,False
+Rookie Gems Signatures,Red,10,True,False
+Rookie Gems Signatures,Green,5,True,False
+Rookie Diamond Cutters,Base,99,False,False
+Rookie Team Logo Jumbo Puzzle Patch,Retro,,False,True
+Rookie Team Logo Jumbo Puzzle Patch,Auto Full Logo 1,99,True,True
+Rookie Team Logo Jumbo Puzzle Patch,Auto Full Logo 2,49,True,True
+Rookie Team Logo Jumbo Puzzle Patch,Auto Full Logo 3,25,True,True
+Rookie Team Logo Jumbo Puzzle Patch,Auto Full Logo 4,10,True,True
+Rookie Team Logo Jumbo Puzzle Patch,Auto Shield Logo,1,True,True
+Signature Clarity,Spectrum,,True,False
+Sparkling Scripts,Spectrum,25,True,False
+Sparkling Rookie Scripts,Spectrum,10,True,False
+Team Logo Jumbo Patch Puzzle - NHL Legends,Retro,,False,True
+Team Logo Jumbo Patch Puzzle - NHL Legends,Gold Logo,15,False,True
+Team Logo Jumbo Patch Puzzle - NHL Legends,Gold Alternate Logo,5,False,True
+Team Logo Jumbo Patch Puzzle - NHL Legends,Gold Shield Logo,1,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Canada,Retro,,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Canada,Gold Logo,15,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Canada,Gold Alternate Logo,5,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Canada,Gold Shield Logo,1,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Finland,Retro,,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Finland,Gold Logo,15,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Finland,Gold Alternate Logo,5,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Finland,Gold Shield Logo,1,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Sweden,Retro,,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Sweden,Gold Logo,15,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Sweden,Gold Alternate Logo,5,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Sweden,Gold Shield Logo,1,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team USA,Retro,,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team USA,Gold Logo,15,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team USA,Gold Alternate Logo,5,False,True
+Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team USA,Gold Shield Logo,1,False,True
+Exquisite Collection,Base,399,False,False
+Exquisite Collection,Gold,,False,False
+Exquisite Collection,Gold Spectrum,,False,False
+Exquisite Collection - Rookies,Base,399,False,False
+Exquisite Collection - Rookies,Gold,,False,False
+Exquisite Collection - Rookies,Gold Spectrum,,False,False
+Exquisite Collection Dual Swatch Rookies,Base,75,False,True
+Exquisite Collection Dual Swatch Rookies,Gold,,False,True
+Exquisite Collection Dual Swatch Rookies,Gold Spectrum,,False,True
+Exquisite Collection Extra Exquisite,Patch Gold,,False,True
+Exquisite Collection Extra Exquisite,Patch Silver Spectrum,,False,True
+Exquisite Collection Extra Exquisite,Patch Gold Spectrum,,False,True
+Exquisite Collection Extra Exquisite - Rookies,Base,349,False,True
+Exquisite Collection Extra Exquisite - Rookies,Patch Gold,,False,True
+Exquisite Collection Extra Exquisite - Rookies,Patch Silver Spectrum,,False,True
+Exquisite Collection Extra Exquisite - Rookies,Patch Gold Spectrum,,False,True
+Exquisite Collection Materials,Gold,,False,True
+Exquisite Collection Materials,Gold Spectrum,,False,True
+Exquisite Collection Moments,Base,99,False,False
+Exquisite Collection Moments,Gold,,False,False
+Exquisite Collection Moments,Gold Spectrum,,False,False
+Exquisite Collection Rookie Draft Day,Base,349,False,False
+Exquisite Collection Rookie Draft Day,Gold,,False,False
+Exquisite Collection Rookie Draft Day,Gold Spectrum,,False,False
+Exquisite Collection Rookie Patch,Base,99,False,True
+Exquisite Collection Rookie Patch,Gold,,False,True
+Exquisite Collection Rookie Patch,Gold Spectrum,,False,True
+Exquisite Collection Rookie Jumbo Patch,Base,10,False,True
+Exquisite Collection Rookie Jumbo Patch,Gold,,False,True
+Exquisite Collection Rookie Jumbo Patch,Gold Spectrum,,False,True
+Exquisite Collection Stanley Cup Heroes,Base,299,False,False
+Exquisite Collection Stanley Cup Heroes,Gold,,False,False
+Exquisite Collection Stanley Cup Heroes,Silver Spectrum,,False,False
+Exquisite Collection Stanley Cup Heroes,Gold Spectrum,,False,False

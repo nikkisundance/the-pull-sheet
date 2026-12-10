@@ -1,0 +1,1025 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+BDB-AB,Base,Aleksander Barkov,Florida Panthers,False,False,False,,Hockey
+BDB-AC,Base,Anthony Cirelli,Tampa Bay Lightning,False,False,False,,Hockey
+BDB-AD,Base,Alex DeBrincat,Detroit Red Wings,False,False,False,,Hockey
+BDB-AK,Base,Adrian Kempe,Los Angeles Kings,False,False,False,,Hockey
+BDB-AL,Base,Anders Lee,New York Islanders,False,False,False,,Hockey
+BDB-AM,Base,Auston Matthews,Toronto Maple Leafs,False,False,False,,Hockey
+BDB-AO,Base,Alex Ovechkin,Washington Capitals,False,False,False,,Hockey
+BDB-AP,Base,Artemi Panarin,New York Rangers,False,False,False,,Hockey
+BDB-BT,Base,Brady Tkachuk,Ottawa Senators,False,False,False,,Hockey
+BDB-CB,Base,Connor Bedard,Chicago Blackhawks,False,False,False,,Hockey
+BDB-CC,Base,Cole Caufield,Montreal Canadiens,False,False,False,,Hockey
+BDB-CE,Base,Macklin Celebrini,San Jose Sharks,False,False,False,,Hockey
+BDB-CH,Base,Connor Hellebuyck,Winnipeg Jets,False,False,False,,Hockey
+BDB-CM,Base,Charlie McAvoy,Boston Bruins,False,False,False,,Hockey
+BDB-CO,Base,Logan Cooley,Utah Mammoth,False,False,False,,Hockey
+BDB-DB,Base,Drake Batherson,Ottawa Senators,False,False,False,,Hockey
+BDB-DG,Base,Dylan Guenther,Utah Mammoth,False,False,False,,Hockey
+BDB-DH,Base,Dylan Holloway,St. Louis Blues,False,False,False,,Hockey
+BDB-DP,Base,David Pastrnak,Boston Bruins,False,False,False,,Hockey
+BDB-DW,Base,Dustin Wolf,Calgary Flames,False,False,False,,Hockey
+BDB-EB,Base,Evan Bouchard,Edmonton Oilers,False,False,False,,Hockey
+BDB-EM,Base,Evgeni Malkin,Pittsburgh Penguins,False,False,False,,Hockey
+BDB-FG,Base,Filip Gustavsson,Minnesota Wild,False,False,False,,Hockey
+BDB-IS,Base,Ilya Sorokin,New York Islanders,False,False,False,,Hockey
+BDB-JD,Base,Jake DeBrusk,Vancouver Canucks,False,False,False,,Hockey
+BDB-JE,Base,Jack Eichel,Vegas Golden Knights,False,False,False,,Hockey
+BDB-JH,Base,Jack Hughes,New Jersey Devils,False,False,False,,Hockey
+BDB-JK,Base,Jordan Kyrou,St. Louis Blues,False,False,False,,Hockey
+BDB-JM,Base,Jacob Markstrom,New Jersey Devils,False,False,False,,Hockey
+BDB-JR,Base,Jason Robertson,Dallas Stars,False,False,False,,Hockey
+BDB-JS,Base,Jaccob Slavin,Carolina Hurricanes,False,False,False,,Hockey
+BDB-KC,Base,Kyle Connor,Winnipeg Jets,False,False,False,,Hockey
+BDB-KK,Base,Kirill Kaprizov,Minnesota Wild,False,False,False,,Hockey
+BDB-KM,Base,Kirill Marchenko,Columbus Blue Jackets,False,False,False,,Hockey
+BDB-KO,Base,Anze Kopitar,Los Angeles Kings,False,False,False,,Hockey
+BDB-LC,Base,Leo Carlsson,Anaheim Ducks,False,False,False,,Hockey
+BDB-LD,Base,Leon Draisaitl,Edmonton Oilers,False,False,False,,Hockey
+BDB-LH,Base,Lane Hutson,Montreal Canadiens,False,False,False,,Hockey
+BDB-MA,Base,Cale Makar,Colorado Avalanche,False,False,False,,Hockey
+BDB-MB,Base,Matty Beniers,Seattle Kraken,False,False,False,,Hockey
+BDB-MC,Base,Connor McDavid,Edmonton Oilers,False,False,False,,Hockey
+BDB-MK,Base,Matthew Knies,Toronto Maple Leafs,False,False,False,,Hockey
+BDB-MM,Base,Matvei Michkov,Philadelphia Flyers,False,False,False,,Hockey
+BDB-MR,Base,Mikko Rantanen,Dallas Stars,False,False,False,,Hockey
+BDB-MW,Base,MacKenzie Weegar,Calgary Flames,False,False,False,,Hockey
+BDB-NK,Base,Nikita Kucherov,Tampa Bay Lightning,False,False,False,,Hockey
+BDB-NM,Base,Nathan MacKinnon,Colorado Avalanche,False,False,False,,Hockey
+BDB-OP,Base,Owen Power,Buffalo Sabres,False,False,False,,Hockey
+BDB-PR,Base,Aliaksei Protas,Washington Capitals,False,False,False,,Hockey
+BDB-QH,Base,Quinn Hughes,Vancouver Canucks,False,False,False,,Hockey
+BDB-RJ,Base,Roman Josi,Nashville Predators,False,False,False,,Hockey
+BDB-SB,Base,Sergei Bobrovsky,Florida Panthers,False,False,False,,Hockey
+BDB-SC,Base,Sidney Crosby,Pittsburgh Penguins,False,False,False,,Hockey
+BDB-SH,Base,Igor Shesterkin,New York Rangers,False,False,False,,Hockey
+BDB-SJ,Base,Seth Jarvis,Carolina Hurricanes,False,False,False,,Hockey
+BDB-SR,Base,Sam Reinhart,Florida Panthers,False,False,False,,Hockey
+BDB-SS,Base,Steven Stamkos,Nashville Predators,False,False,False,,Hockey
+BDB-ST,Base,Shea Theodore,Vegas Golden Knights,False,False,False,,Hockey
+BDB-SW,Base,Shane Wright,Seattle Kraken,False,False,False,,Hockey
+BDB-TH,Base,Tage Thompson,Buffalo Sabres,False,False,False,,Hockey
+BDB-TK,Base,Travis Konecny,Philadelphia Flyers,False,False,False,,Hockey
+BDB-TT,Base,Troy Terry,Anaheim Ducks,False,False,False,,Hockey
+BDB-WE,Base,William Eklund,San Jose Sharks,False,False,False,,Hockey
+BDB-WN,Base,William Nylander,Toronto Maple Leafs,False,False,False,,Hockey
+BDB-ZW,Base,Zach Werenski,Columbus Blue Jackets,False,False,False,,Hockey
+BDB-BG,Base - Legends,Bernie Geoffrion,Montreal Canadiens,False,False,False,,Hockey
+BDB-FM,Base - Legends,Frank Mahovlich,Toronto Maple Leafs,False,False,False,,Hockey
+BDB-GH,Base - Legends,Gordie Howe,Detroit Red Wings,False,False,False,,Hockey
+BDB-HL,Base - Legends,Henrik Lundqvist,New York Rangers,False,False,False,,Hockey
+BDB-JT,Base - Legends,Jose Theodore,Montreal Canadiens,False,False,False,,Hockey
+BDB-PB,Base - Legends,Pavel Bure,Vancouver Canucks,False,False,False,,Hockey
+BDB-PC,Base - Legends,Paul Coffey,Detroit Red Wings,False,False,False,,Hockey
+BDB-PE,Base - Legends,Phil Esposito,Boston Bruins,False,False,False,,Hockey
+BDB-TF,Base - Legends,Theoren Fleury,Calgary Flames,False,False,False,,Hockey
+BDB-WG,Base - Legends,Wayne Gretzky,Los Angeles Kings,False,False,False,,Hockey
+BDB-AN,Base - Rookies,Alexander Nikishin,Carolina Hurricanes,True,False,False,,Hockey
+BDB-CL,Base - Rookies,Cam Lund,San Jose Sharks,True,False,False,,Hockey
+BDB-DD,Base - Rookies,Dalibor Dvorsky,St. Louis Blues,True,False,False,,Hockey
+BDB-GP,Base - Rookies,Gabe Perreault,New York Rangers,True,False,False,,Hockey
+BDB-ID,Base - Rookies,Ivan Demidov,Montreal Canadiens,True,False,False,,Hockey
+BDB-JN,Base - Rookies,Jani Nyman,Seattle Kraken,True,False,False,,Hockey
+BDB-KE,Base - Rookies,Joakim Kemell,Nashville Predators,True,False,False,,Hockey
+BDB-LE,Base - Rookies,Artyom Levshunov,Chicago Blackhawks,True,False,False,,Hockey
+BDB-MI,Base - Rookies,Michael Misa,San Jose Sharks,True,False,False,,Hockey
+BDB-MS,Base - Rookies,Matthew Schaefer,New York Islanders,True,False,False,,Hockey
+BDB-NO,Base - Rookies,Noah Ostlund,Buffalo Sabres,True,False,False,,Hockey
+BDB-OM,Base - Rookies,Oliver Moore,Chicago Blackhawks,True,False,False,,Hockey
+BDB-RL,Base - Rookies,Ryan Leonard,Washington Capitals,True,False,False,,Hockey
+BDB-RS,Base - Rookies,Ryan Suzuki,Carolina Hurricanes,True,False,False,,Hockey
+BDB-SN,Base - Rookies,Jimmy Snuggerud,St. Louis Blues,True,False,False,,Hockey
+BDB-WO,Base - Rookies,Matthew Wood,Nashville Predators,True,False,False,,Hockey
+BDB-ZB,Base - Rookies,Zeev Buium,Minnesota Wild,True,False,False,,Hockey
+BDB-ZP,Base - Rookies,Zayne Parekh,Calgary Flames,True,False,False,,Hockey
+BDB-AB,Base Auto,Aleksander Barkov,Florida Panthers,False,True,False,,Hockey
+BDB-AC,Base Auto,Anthony Cirelli,Tampa Bay Lightning,False,True,False,,Hockey
+BDB-AD,Base Auto,Alex DeBrincat,Detroit Red Wings,False,True,False,,Hockey
+BDB-AL,Base Auto,Anders Lee,New York Islanders,False,True,False,,Hockey
+BDB-AM,Base Auto,Auston Matthews,Toronto Maple Leafs,False,True,False,,Hockey
+BDB-AO,Base Auto,Alex Ovechkin,Washington Capitals,False,True,False,,Hockey
+BDB-AP,Base Auto,Artemi Panarin,New York Rangers,False,True,False,,Hockey
+BDB-BT,Base Auto,Brady Tkachuk,Ottawa Senators,False,True,False,,Hockey
+BDB-CB,Base Auto,Connor Bedard,Chicago Blackhawks,False,True,False,,Hockey
+BDB-CC,Base Auto,Cole Caufield,Montreal Canadiens,False,True,False,,Hockey
+BDB-CE,Base Auto,Macklin Celebrini,San Jose Sharks,False,True,False,,Hockey
+BDB-CH,Base Auto,Connor Hellebuyck,Winnipeg Jets,False,True,False,,Hockey
+BDB-CO,Base Auto,Logan Cooley,Utah Mammoth,False,True,False,,Hockey
+BDB-DB,Base Auto,Drake Batherson,Ottawa Senators,False,True,False,,Hockey
+BDB-DG,Base Auto,Dylan Guenther,Utah Mammoth,False,True,False,,Hockey
+BDB-DW,Base Auto,Dustin Wolf,Calgary Flames,False,True,False,,Hockey
+BDB-EB,Base Auto,Evan Bouchard,Edmonton Oilers,False,True,False,,Hockey
+BDB-FG,Base Auto,Filip Gustavsson,Minnesota Wild,False,True,False,,Hockey
+BDB-IS,Base Auto,Ilya Sorokin,New York Islanders,False,True,False,,Hockey
+BDB-JD,Base Auto,Jake DeBrusk,Vancouver Canucks,False,True,False,,Hockey
+BDB-JE,Base Auto,Jack Eichel,Vegas Golden Knights,False,True,False,,Hockey
+BDB-JH,Base Auto,Jack Hughes,New Jersey Devils,False,True,False,,Hockey
+BDB-JK,Base Auto,Jordan Kyrou,St. Louis Blues,False,True,False,,Hockey
+BDB-JR,Base Auto,Jason Robertson,Dallas Stars,False,True,False,,Hockey
+BDB-JS,Base Auto,Jaccob Slavin,Carolina Hurricanes,False,True,False,,Hockey
+BDB-KC,Base Auto,Kyle Connor,Winnipeg Jets,False,True,False,,Hockey
+BDB-KK,Base Auto,Kirill Kaprizov,Minnesota Wild,False,True,False,,Hockey
+BDB-KM,Base Auto,Kirill Marchenko,Columbus Blue Jackets,False,True,False,,Hockey
+BDB-KO,Base Auto,Anze Kopitar,Los Angeles Kings,False,True,False,,Hockey
+BDB-LC,Base Auto,Leo Carlsson,Anaheim Ducks,False,True,False,,Hockey
+BDB-LD,Base Auto,Leon Draisaitl,Edmonton Oilers,False,True,False,,Hockey
+BDB-MA,Base Auto,Cale Makar,Colorado Avalanche,False,True,False,,Hockey
+BDB-MB,Base Auto,Matty Beniers,Seattle Kraken,False,True,False,,Hockey
+BDB-MC,Base Auto,Connor McDavid,Edmonton Oilers,False,True,False,,Hockey
+BDB-MK,Base Auto,Matthew Knies,Toronto Maple Leafs,False,True,False,,Hockey
+BDB-MM,Base Auto,Matvei Michkov,Philadelphia Flyers,False,True,False,,Hockey
+BDB-MR,Base Auto,Mikko Rantanen,Dallas Stars,False,True,False,,Hockey
+BDB-MW,Base Auto,MacKenzie Weegar,Calgary Flames,False,True,False,,Hockey
+BDB-NK,Base Auto,Nikita Kucherov,Tampa Bay Lightning,False,True,False,,Hockey
+BDB-OP,Base Auto,Owen Power,Buffalo Sabres,False,True,False,,Hockey
+BDB-QH,Base Auto,Quinn Hughes,Vancouver Canucks,False,True,False,,Hockey
+BDB-RJ,Base Auto,Roman Josi,Nashville Predators,False,True,False,,Hockey
+BDB-SB,Base Auto,Sergei Bobrovsky,Florida Panthers,False,True,False,,Hockey
+BDB-SC,Base Auto,Sidney Crosby,Pittsburgh Penguins,False,True,False,,Hockey
+BDB-SH,Base Auto,Igor Shesterkin,New York Rangers,False,True,False,,Hockey
+BDB-SJ,Base Auto,Seth Jarvis,Carolina Hurricanes,False,True,False,,Hockey
+BDB-SR,Base Auto,Sam Reinhart,Florida Panthers,False,True,False,,Hockey
+BDB-ST,Base Auto,Shea Theodore,Vegas Golden Knights,False,True,False,,Hockey
+BDB-SW,Base Auto,Shane Wright,Seattle Kraken,False,True,False,,Hockey
+BDB-TH,Base Auto,Tage Thompson,Buffalo Sabres,False,True,False,,Hockey
+BDB-TK,Base Auto,Travis Konecny,Philadelphia Flyers,False,True,False,,Hockey
+BDB-TT,Base Auto,Troy Terry,Anaheim Ducks,False,True,False,,Hockey
+BDB-WE,Base Auto,William Eklund,San Jose Sharks,False,True,False,,Hockey
+BDB-ZW,Base Auto,Zach Werenski,Columbus Blue Jackets,False,True,False,,Hockey
+BDB-FM,Base Auto - Legends,Frank Mahovlich,Toronto Maple Leafs,False,True,False,,Hockey
+BDB-GH,Base Auto - Legends,Gordie Howe,Detroit Red Wings,False,True,False,,Hockey
+BDB-HL,Base Auto - Legends,Henrik Lundqvist,New York Rangers,False,True,False,,Hockey
+BDB-JT,Base Auto - Legends,Jose Theodore,Montreal Canadiens,False,True,False,,Hockey
+BDB-PB,Base Auto - Legends,Pavel Bure,Vancouver Canucks,False,True,False,,Hockey
+BDB-PC,Base Auto - Legends,Paul Coffey,Detroit Red Wings,False,True,False,,Hockey
+BDB-PE,Base Auto - Legends,Phil Esposito,Boston Bruins,False,True,False,,Hockey
+BDB-TF,Base Auto - Legends,Theoren Fleury,Calgary Flames,False,True,False,,Hockey
+BDB-WG,Base Auto - Legends,Wayne Gretzky,Los Angeles Kings,False,True,False,,Hockey
+BDR-AS,Base Diamond Relic Rookies,Aydar Suniev,Calgary Flames,True,False,True,,Hockey
+BDR-CD,Base Diamond Relic Rookies,Colton Dach,Chicago Blackhawks,True,False,True,,Hockey
+BDR-CL,Base Diamond Relic Rookies,Cam Lund,San Jose Sharks,True,False,True,,Hockey
+BDR-DD,Base Diamond Relic Rookies,Dylan Duke,Tampa Bay Lightning,True,False,True,,Hockey
+BDR-DF,Base Diamond Relic Rookies,Domenick Fensore,Carolina Hurricanes,True,False,True,,Hockey
+BDR-DK,Base Diamond Relic Rookies,Devin Kaplan,Philadelphia Flyers,True,False,True,,Hockey
+BDR-DS,Base Diamond Relic Rookies,Donovan Sebrango,Ottawa Senators,True,False,True,,Hockey
+BDR-HB,Base Diamond Relic Rookies,Hunter Brzustewicz,Calgary Flames,True,False,True,,Hockey
+BDR-IM,Base Diamond Relic Rookies,Ian Moore,Anaheim Ducks,True,False,True,,Hockey
+BDR-JF,Base Diamond Relic Rookies,John Farinacci,Boston Bruins,True,False,True,,Hockey
+BDR-JG,Base Diamond Relic Rookies,Jacob Gaucher,Philadelphia Flyers,True,False,True,,Hockey
+BDR-JK,Base Diamond Relic Rookies,Joakim Kemell,Nashville Predators,True,False,True,,Hockey
+BDR-JM,Base Diamond Relic Rookies,Jacob Melanson,Seattle Kraken,True,False,True,,Hockey
+BDR-JN,Base Diamond Relic Rookies,Jani Nyman,Seattle Kraken,True,False,True,,Hockey
+BDR-JR,Base Diamond Relic Rookies,Justin Robidas,Carolina Hurricanes,True,False,True,,Hockey
+BDR-JS,Base Diamond Relic Rookies,Jakub Skarek,New York Islanders,True,False,True,,Hockey
+BDR-MR,Base Diamond Relic Rookies,Matthew Robertson,New York Rangers,True,False,True,,Hockey
+BDR-MW,Base Diamond Relic Rookies,Matthew Wood,Nashville Predators,True,False,True,,Hockey
+BDR-NK,Base Diamond Relic Rookies,Niklas Kokko,Seattle Kraken,True,False,True,,Hockey
+BDR-OM,Base Diamond Relic Rookies,Oliver Moore,Chicago Blackhawks,True,False,True,,Hockey
+BDR-OR,Base Diamond Relic Rookies,Olivier Rodrigue,Edmonton Oilers,True,False,True,,Hockey
+BDR-OW,Base Diamond Relic Rookies,Ozzy Wiesblatt,Nashville Predators,True,False,True,,Hockey
+BDR-RG,Base Diamond Relic Rookies,Ryan Greene,Chicago Blackhawks,True,False,True,,Hockey
+BDR-RS,Base Diamond Relic Rookies,Ryan Suzuki,Carolina Hurricanes,True,False,True,,Hockey
+BDR-RU,Base Diamond Relic Rookies,Ryan Ufko,Nashville Predators,True,False,True,,Hockey
+BDR-SB,Base Diamond Relic Rookies,Skyler Brind'Amour,Carolina Hurricanes,True,False,True,,Hockey
+BDR-TL,Base Diamond Relic Rookies,Tristan Lennox,New York Islanders,True,False,True,,Hockey
+BDR-TM,Base Diamond Relic Rookies,Ty Mueller,Vancouver Canucks,True,False,True,,Hockey
+BDR-VK,Base Diamond Relic Rookies,Ville Koivunen,Pittsburgh Penguins,True,False,True,,Hockey
+BDR-AN,Base Diamond Relic Rookies,Alexander Nikishin,Carolina Hurricanes,True,False,True,,Hockey
+BDR-CM,Base Diamond Relic Rookies,Carter Mazur,Detroit Red Wings,True,False,True,,Hockey
+BDR-DV,Base Diamond Relic Rookies,Dalibor Dvorsky,St. Louis Blues,True,False,True,,Hockey
+BDR-DY,Base Diamond Relic Rookies,Danila Yurov,Minnesota Wild,True,False,True,,Hockey
+BDR-EC,Base Diamond Relic Rookies,Easton Cowan,Toronto Maple Leafs,True,False,True,,Hockey
+BDR-EP,Base Diamond Relic Rookies,Elias Pettersson (2025),Vancouver Canucks,True,False,True,,Hockey
+BDR-FI,Base Diamond Relic Rookies,Jack Finley,Tampa Bay Lightning,True,False,True,,Hockey
+BDR-GP,Base Diamond Relic Rookies,Gabe Perreault,New York Rangers,True,False,True,,Hockey
+BDR-LC,Base Diamond Relic Rookies,Luca Cagnoni,San Jose Sharks,True,False,True,,Hockey
+BDR-MB,Base Diamond Relic Rookies,Michael Brandsegg-Nygard,Detroit Red Wings,True,False,True,,Hockey
+BDR-NO,Base Diamond Relic Rookies,Noah Ostlund,Buffalo Sabres,True,False,True,,Hockey
+BDR-QH,Base Diamond Relic Rookies,Quinn Hutson,Edmonton Oilers,True,False,True,,Hockey
+BDR-SD,Base Diamond Relic Rookies,Sam Dickinson,San Jose Sharks,True,False,True,,Hockey
+BDR-SI,Base Diamond Relic Rookies,Dmitri Simashev,Utah Mammoth,True,False,True,,Hockey
+BDR-SP,Base Diamond Relic Rookies,Axel Sandin-Pellikka,Detroit Red Wings,True,False,True,,Hockey
+BDR-SR,Base Diamond Relic Rookies,Sam Rinzel,Chicago Blackhawks,True,False,True,,Hockey
+BDR-AL,Base Diamond Relic Rookies,Artyom Levshunov,Chicago Blackhawks,True,False,True,,Hockey
+BDR-MS,Base Diamond Relic Rookies,Matthew Schaefer,New York Islanders,True,False,True,,Hockey
+BDR-RL,Base Diamond Relic Rookies,Ryan Leonard,Washington Capitals,True,False,True,,Hockey
+BDR-SN,Base Diamond Relic Rookies,Jimmy Snuggerud,St. Louis Blues,True,False,True,,Hockey
+BDR-ZB,Base Diamond Relic Rookies,Zeev Buium,Minnesota Wild,True,False,True,,Hockey
+BDR-ZP,Base Diamond Relic Rookies,Zayne Parekh,Calgary Flames,True,False,True,,Hockey
+BDR-ID,Base Diamond Relic Rookies,Ivan Demidov,Montreal Canadiens,True,False,True,,Hockey
+BDR-MM,Base Diamond Relic Rookies,Michael Misa,San Jose Sharks,True,False,True,,Hockey
+BDRR-ID,2015 Retro Diamond Relic Rookie - Quad,Ivan Demidov,Montreal Canadiens,True,False,True,,Hockey
+BDRR-JS,2015 Retro Diamond Relic Rookie - Quad,Jimmy Snuggerud,St. Louis Blues,True,False,True,,Hockey
+BDRR-MM,2015 Retro Diamond Relic Rookie - Quad,Michael Misa,San Jose Sharks,True,False,True,,Hockey
+BDRR-RL,2015 Retro Diamond Relic Rookie - Quad,Ryan Leonard,Washington Capitals,True,False,True,,Hockey
+BDRR-ZB,2015 Retro Diamond Relic Rookie - Quad,Zeev Buium,Minnesota Wild,True,False,True,,Hockey
+BC-AK,Band of Color,Anze Kopitar,Los Angeles Kings,False,False,False,,Hockey
+BC-AM,Band of Color,Auston Matthews,Toronto Maple Leafs,False,False,False,,Hockey
+BC-AO,Band of Color,Alex Ovechkin,Washington Capitals,False,False,False,,Hockey
+BC-BS,Band of Color,Brendan Shanahan,Detroit Red Wings,False,False,False,,Hockey
+BC-CM,Band of Color,Connor McDavid,Edmonton Oilers,False,False,False,,Hockey
+BC-DH,Band of Color,Dominik Hasek,Buffalo Sabres,False,False,False,,Hockey
+BC-DL,Band of Color,Dylan Larkin,Detroit Red Wings,False,False,False,,Hockey
+BC-JN,Band of Color,Joe Nieuwendyk,Calgary Flames,False,False,False,,Hockey
+BC-KM,Band of Color,Kirill Marchenko,Columbus Blue Jackets,False,False,False,,Hockey
+BC-LD,Band of Color,Leon Draisaitl,Edmonton Oilers,False,False,False,,Hockey
+BC-LR,Band of Color,Luc Robitaille,Los Angeles Kings,False,False,False,,Hockey
+BC-MD,Band of Color,Marcel Dionne,Los Angeles Kings,False,False,False,,Hockey
+BC-ML,Band of Color,Mario Lemieux,Pittsburgh Penguins,False,False,False,,Hockey
+BC-MM,Band of Color,Mike Modano,Dallas Stars,False,False,False,,Hockey
+BC-MS,Band of Color,Mark Scheifele,Winnipeg Jets,False,False,False,,Hockey
+BC-NK,Band of Color,Nikita Kucherov,Tampa Bay Lightning,False,False,False,,Hockey
+BC-NM,Band of Color,Nathan MacKinnon,Colorado Avalanche,False,False,False,,Hockey
+BC-NS,Band of Color,Nick Suzuki,Montreal Canadiens,False,False,False,,Hockey
+BC-PB,Band of Color,Pavel Bure,Vancouver Canucks,False,False,False,,Hockey
+BC-PR,Band of Color,Patrick Roy,Montreal Canadiens,False,False,False,,Hockey
+BC-RD,Band of Color,Rasmus Dahlin,Buffalo Sabres,False,False,False,,Hockey
+BC-SC,Band of Color,Sidney Crosby,Pittsburgh Penguins,False,False,False,,Hockey
+BC-SN,Band of Color,Scott Niedermayer,New Jersey Devils,False,False,False,,Hockey
+BC-WJ,Band of Color,Wyatt Johnston,Dallas Stars,False,False,False,,Hockey
+BC-WN,Band of Color,William Nylander,Toronto Maple Leafs,False,False,False,,Hockey
+BCR-AL,Band of Color - Rookies,Artyom Levshunov,Chicago Blackhawks,True,False,False,,Hockey
+BCR-AN,Band of Color - Rookies,Alexander Nikishin,Carolina Hurricanes,True,False,False,,Hockey
+BCR-DD,Band of Color - Rookies,Dalibor Dvorsky,St. Louis Blues,True,False,False,,Hockey
+BCR-GP,Band of Color - Rookies,Gabe Perreault,New York Rangers,True,False,False,,Hockey
+BCR-ID,Band of Color - Rookies,Ivan Demidov,Montreal Canadiens,True,False,False,,Hockey
+BCR-JS,Band of Color - Rookies,Jimmy Snuggerud,St. Louis Blues,True,False,False,,Hockey
+BCR-MM,Band of Color - Rookies,Michael Misa,San Jose Sharks,True,False,False,,Hockey
+BCR-MS,Band of Color - Rookies,Matthew Schaefer,New York Islanders,True,False,False,,Hockey
+BCR-NO,Band of Color - Rookies,Noah Ostlund,Buffalo Sabres,True,False,False,,Hockey
+BCR-OM,Band of Color - Rookies,Oliver Moore,Chicago Blackhawks,True,False,False,,Hockey
+BCR-RL,Band of Color - Rookies,Ryan Leonard,Washington Capitals,True,False,False,,Hockey
+BCR-ZB,Band of Color - Rookies,Zeev Buium,Minnesota Wild,True,False,False,,Hockey
+BCR-ZP,Band of Color - Rookies,Zayne Parekh,Calgary Flames,True,False,False,,Hockey
+CP-AK,Captains Patches,Anze Kopitar,Los Angeles Kings,False,False,True,,Hockey
+CP-AL,Captains Patches,Adam Lowry,Winnipeg Jets,False,False,True,,Hockey
+CP-AM,Captains Patches,Auston Matthews,Toronto Maple Leafs,False,False,True,,Hockey
+CP-AO,Captains Patches,Alex Ovechkin,Washington Capitals,False,False,True,,Hockey
+CP-BJ,Captains Patches,Boone Jenner,Columbus Blue Jackets,False,False,True,,Hockey
+CP-BT,Captains Patches,Brady Tkachuk,Ottawa Senators,False,False,True,,Hockey
+CP-CM,Captains Patches,Connor McDavid,Edmonton Oilers,False,False,True,,Hockey
+CP-JS,Captains Patches,Jared Spurgeon,Minnesota Wild,False,False,True,,Hockey
+CP-LE,Captains Patches,Anders Lee,New York Islanders,False,False,True,,Hockey
+CP-MB,Captains Patches,Mikael Backlund,Calgary Flames,False,False,True,,Hockey
+CP-MS,Captains Patches,Mark Stone,Vegas Golden Knights,False,False,True,,Hockey
+CP-NH,Captains Patches,Nico Hischier,New Jersey Devils,False,False,True,,Hockey
+CP-RD,Captains Patches,Rasmus Dahlin,Buffalo Sabres,False,False,True,,Hockey
+CP-RG,Captains Patches,Radko Gudas,Anaheim Ducks,False,False,True,,Hockey
+CP-RJ,Captains Patches,Roman Josi,Nashville Predators,False,False,True,,Hockey
+DN-AL,Diamonation,Artyom Levshunov,Chicago Blackhawks,True,False,False,,Hockey
+DN-AM,Diamonation,Auston Matthews,Toronto Maple Leafs,False,False,False,,Hockey
+DN-AO,Diamonation,Alex Ovechkin,Washington Capitals,False,False,False,,Hockey
+DN-BT,Diamonation,Brady Tkachuk,Ottawa Senators,False,False,False,,Hockey
+DN-CM,Diamonation,Connor McDavid,Edmonton Oilers,False,False,False,,Hockey
+DN-DD,Diamonation,Dalibor Dvorsky,St. Louis Blues,True,False,False,,Hockey
+DN-ID,Diamonation,Ivan Demidov,Montreal Canadiens,True,False,False,,Hockey
+DN-JH,Diamonation,Jack Hughes,New Jersey Devils,False,False,False,,Hockey
+DN-JK,Diamonation,Joakim Kemell,Nashville Predators,True,False,False,,Hockey
+DN-KC,Diamonation,Kyle Connor,Winnipeg Jets,False,False,False,,Hockey
+DN-KK,Diamonation,Kirill Kaprizov,Minnesota Wild,False,False,False,,Hockey
+DN-NK,Diamonation,Nikita Kucherov,Tampa Bay Lightning,False,False,False,,Hockey
+DN-OM,Diamonation,Oliver Moore,Chicago Blackhawks,True,False,False,,Hockey
+DN-RL,Diamonation,Ryan Leonard,Washington Capitals,True,False,False,,Hockey
+DN-ZB,Diamonation,Zeev Buium,Minnesota Wild,True,False,False,,Hockey
+DN-ZP,Diamonation,Zayne Parekh,Calgary Flames,True,False,False,,Hockey
+DF-AK,Diamond Facet,Adrian Kempe,Los Angeles Kings,False,False,False,,Hockey
+DF-AL,Diamond Facet,Artyom Levshunov,Chicago Blackhawks,True,False,False,,Hockey
+DF-AN,Diamond Facet,Alexander Nikishin,Carolina Hurricanes,True,False,False,,Hockey
+DF-BH,Diamond Facet,Brandon Hagel,Tampa Bay Lightning,False,False,False,,Hockey
+DF-CH,Diamond Facet,Connor Hellebuyck,Winnipeg Jets,False,False,False,,Hockey
+DF-CM,Diamond Facet,Connor McDavid,Edmonton Oilers,False,False,False,,Hockey
+DF-GP,Diamond Facet,Gabe Perreault,New York Rangers,True,False,False,,Hockey
+DF-ID,Diamond Facet,Ivan Demidov,Montreal Canadiens,True,False,False,,Hockey
+DF-JB,Diamond Facet,Jesper Bratt,New Jersey Devils,False,False,False,,Hockey
+DF-JS,Diamond Facet,Jimmy Snuggerud,St. Louis Blues,True,False,False,,Hockey
+DF-MA,Diamond Facet,Cale Makar,Colorado Avalanche,False,False,False,,Hockey
+DF-MM,Diamond Facet,Mason McTavish,Anaheim Ducks,False,False,False,,Hockey
+DF-NO,Diamond Facet,Noah Ostlund,Buffalo Sabres,True,False,False,,Hockey
+DF-NS,Diamond Facet,Nick Suzuki,Montreal Canadiens,False,False,False,,Hockey
+DF-RL,Diamond Facet,Ryan Leonard,Washington Capitals,True,False,False,,Hockey
+DF-SC,Diamond Facet,Sidney Crosby,Pittsburgh Penguins,False,False,False,,Hockey
+DF-SM,Diamond Facet,Sean Monahan,Columbus Blue Jackets,False,False,False,,Hockey
+DF-SS,Diamond Facet,Steven Stamkos,Nashville Predators,False,False,False,,Hockey
+DF-WN,Diamond Facet,William Nylander,Toronto Maple Leafs,False,False,False,,Hockey
+DF-ZP,Diamond Facet,Zayne Parekh,Calgary Flames,True,False,False,,Hockey
+BDF-AL,Diamond Futures,Artyom Levshunov,Chicago Blackhawks,True,False,False,,Hockey
+BDF-AN,Diamond Futures,Alexander Nikishin,Carolina Hurricanes,True,False,False,,Hockey
+BDF-CD,Diamond Futures,Colton Dach,Chicago Blackhawks,True,False,False,,Hockey
+BDF-CL,Diamond Futures,Cam Lund,San Jose Sharks,True,False,False,,Hockey
+BDF-CM,Diamond Futures,Carter Mazur,Detroit Red Wings,True,False,False,,Hockey
+BDF-DD,Diamond Futures,Dalibor Dvorsky,St. Louis Blues,True,False,False,,Hockey
+BDF-DY,Diamond Futures,Danila Yurov,Minnesota Wild,True,False,False,,Hockey
+BDF-EC,Diamond Futures,Easton Cowan,Toronto Maple Leafs,True,False,False,,Hockey
+BDF-GP,Diamond Futures,Gabe Perreault,New York Rangers,True,False,False,,Hockey
+BDF-ID,Diamond Futures,Ivan Demidov,Montreal Canadiens,True,False,False,,Hockey
+BDF-JF,Diamond Futures,John Farinacci,Boston Bruins,True,False,False,,Hockey
+BDF-JK,Diamond Futures,Joakim Kemell,Nashville Predators,True,False,False,,Hockey
+BDF-JN,Diamond Futures,Jani Nyman,Seattle Kraken,True,False,False,,Hockey
+BDF-JS,Diamond Futures,Jimmy Snuggerud,St. Louis Blues,True,False,False,,Hockey
+BDF-LC,Diamond Futures,Luca Cagnoni,San Jose Sharks,True,False,False,,Hockey
+BDF-MM,Diamond Futures,Michael Misa,San Jose Sharks,True,False,False,,Hockey
+BDF-MW,Diamond Futures,Matthew Wood,Nashville Predators,True,False,False,,Hockey
+BDF-NK,Diamond Futures,Niklas Kokko,Seattle Kraken,True,False,False,,Hockey
+BDF-NO,Diamond Futures,Noah Ostlund,Buffalo Sabres,True,False,False,,Hockey
+BDF-OM,Diamond Futures,Oliver Moore,Chicago Blackhawks,True,False,False,,Hockey
+BDF-OR,Diamond Futures,Olivier Rodrigue,Edmonton Oilers,True,False,False,,Hockey
+BDF-OW,Diamond Futures,Ozzy Wiesblatt,Nashville Predators,True,False,False,,Hockey
+BDF-RL,Diamond Futures,Ryan Leonard,Washington Capitals,True,False,False,,Hockey
+BDF-RS,Diamond Futures,Ryan Suzuki,Carolina Hurricanes,True,False,False,,Hockey
+BDF-SD,Diamond Futures,Sam Dickinson,San Jose Sharks,True,False,False,,Hockey
+BDF-SR,Diamond Futures,Sam Rinzel,Chicago Blackhawks,True,False,False,,Hockey
+BDF-VK,Diamond Futures,Ville Koivunen,Pittsburgh Penguins,True,False,False,,Hockey
+BDF-ZB,Diamond Futures,Zeev Buium,Minnesota Wild,True,False,False,,Hockey
+BDF-ZP,Diamond Futures,Zayne Parekh,Calgary Flames,True,False,False,,Hockey
+BDF-AL,Diamond Futures Auto,Artyom Levshunov,Chicago Blackhawks,True,True,False,,Hockey
+BDF-AN,Diamond Futures Auto,Alexander Nikishin,Carolina Hurricanes,True,True,False,,Hockey
+BDF-CD,Diamond Futures Auto,Colton Dach,Chicago Blackhawks,True,True,False,,Hockey
+BDF-CL,Diamond Futures Auto,Cam Lund,San Jose Sharks,True,True,False,,Hockey
+BDF-CM,Diamond Futures Auto,Carter Mazur,Detroit Red Wings,True,True,False,,Hockey
+BDF-DD,Diamond Futures Auto,Dalibor Dvorsky,St. Louis Blues,True,True,False,,Hockey
+BDF-DY,Diamond Futures Auto,Danila Yurov,Minnesota Wild,True,True,False,,Hockey
+BDF-EC,Diamond Futures Auto,Easton Cowan,Toronto Maple Leafs,True,True,False,,Hockey
+BDF-GP,Diamond Futures Auto,Gabe Perreault,New York Rangers,True,True,False,,Hockey
+BDF-ID,Diamond Futures Auto,Ivan Demidov,Montreal Canadiens,True,True,False,,Hockey
+BDF-JF,Diamond Futures Auto,John Farinacci,Boston Bruins,True,True,False,,Hockey
+BDF-JK,Diamond Futures Auto,Joakim Kemell,Nashville Predators,True,True,False,,Hockey
+BDF-JN,Diamond Futures Auto,Jani Nyman,Seattle Kraken,True,True,False,,Hockey
+BDF-JS,Diamond Futures Auto,Jimmy Snuggerud,St. Louis Blues,True,True,False,,Hockey
+BDF-LC,Diamond Futures Auto,Luca Cagnoni,San Jose Sharks,True,True,False,,Hockey
+BDF-MM,Diamond Futures Auto,Michael Misa,San Jose Sharks,True,True,False,,Hockey
+BDF-MW,Diamond Futures Auto,Matthew Wood,Nashville Predators,True,True,False,,Hockey
+BDF-NK,Diamond Futures Auto,Niklas Kokko,Seattle Kraken,True,True,False,,Hockey
+BDF-NO,Diamond Futures Auto,Noah Ostlund,Buffalo Sabres,True,True,False,,Hockey
+BDF-OM,Diamond Futures Auto,Oliver Moore,Chicago Blackhawks,True,True,False,,Hockey
+BDF-OR,Diamond Futures Auto,Olivier Rodrigue,Edmonton Oilers,True,True,False,,Hockey
+BDF-OW,Diamond Futures Auto,Ozzy Wiesblatt,Nashville Predators,True,True,False,,Hockey
+BDF-RL,Diamond Futures Auto,Ryan Leonard,Washington Capitals,True,True,False,,Hockey
+BDF-RS,Diamond Futures Auto,Ryan Suzuki,Carolina Hurricanes,True,True,False,,Hockey
+BDF-SD,Diamond Futures Auto,Sam Dickinson,San Jose Sharks,True,True,False,,Hockey
+BDF-VK,Diamond Futures Auto,Ville Koivunen,Pittsburgh Penguins,True,True,False,,Hockey
+BDF-ZB,Diamond Futures Auto,Zeev Buium,Minnesota Wild,True,True,False,,Hockey
+BDF-ZP,Diamond Futures Auto,Zayne Parekh,Calgary Flames,True,True,False,,Hockey
+DG-AL,Diamond Gallery,Artyom Levshunov,Chicago Blackhawks,True,False,False,,Hockey
+DG-DP,Diamond Gallery,David Pastrnak,Boston Bruins,False,False,False,,Hockey
+DG-DS,Diamond Gallery,Dylan Strome,Washington Capitals,False,False,False,,Hockey
+DG-EM,Diamond Gallery,Evgeni Malkin,Pittsburgh Penguins,False,False,False,,Hockey
+DG-GP,Diamond Gallery,Gabe Perreault,New York Rangers,True,False,False,,Hockey
+DG-ID,Diamond Gallery,Ivan Demidov,Montreal Canadiens,True,False,False,,Hockey
+DG-IS,Diamond Gallery,Igor Shesterkin,New York Rangers,False,False,False,,Hockey
+DG-JS,Diamond Gallery,Jimmy Snuggerud,St. Louis Blues,True,False,False,,Hockey
+DG-LD,Diamond Gallery,Leon Draisaitl,Edmonton Oilers,False,False,False,,Hockey
+DG-MB,Diamond Gallery,Matt Boldy,Minnesota Wild,False,False,False,,Hockey
+DG-MS,Diamond Gallery,Mark Scheifele,Winnipeg Jets,False,False,False,,Hockey
+DG-NH,Diamond Gallery,Noah Hanifin,Vegas Golden Knights,False,False,False,,Hockey
+DG-NM,Diamond Gallery,Nathan MacKinnon,Colorado Avalanche,False,False,False,,Hockey
+DG-NO,Diamond Gallery,Noah Ostlund,Buffalo Sabres,True,False,False,,Hockey
+DG-QH,Diamond Gallery,Quinn Hughes,Vancouver Canucks,False,False,False,,Hockey
+DG-RL,Diamond Gallery,Ryan Leonard,Washington Capitals,True,False,False,,Hockey
+DG-TT,Diamond Gallery,Tage Thompson,Buffalo Sabres,False,False,False,,Hockey
+DG-VH,Diamond Gallery,Victor Hedman,Tampa Bay Lightning,False,False,False,,Hockey
+DG-ZB,Diamond Gallery,Zeev Buium,Minnesota Wild,True,False,False,,Hockey
+DG-ZP,Diamond Gallery,Zayne Parekh,Calgary Flames,True,False,False,,Hockey
+BDL-BH,Diamond Legends,Bobby Hull,Chicago Blackhawks,False,False,False,,Hockey
+BDL-CC,Diamond Legends,Charlie Conacher,Toronto Maple Leafs,False,False,False,,Hockey
+BDL-DC,Diamond Legends,Dino Ciccarelli,Minnesota North Stars,False,False,False,,Hockey
+BDL-DD,Diamond Legends,Dick Duff,Toronto Maple Leafs,False,False,False,,Hockey
+BDL-DS,Diamond Legends,Daniel Sedin,Vancouver Canucks,False,False,False,,Hockey
+BDL-GA,Diamond Legends,Glenn Anderson,Edmonton Oilers,False,False,False,,Hockey
+BDL-GH,Diamond Legends,Glenn Hall,Chicago Blackhawks,False,False,False,,Hockey
+BDL-HM,Diamond Legends,Howie Morenz,Montreal Canadiens,False,False,False,,Hockey
+BDL-HS,Diamond Legends,Henrik Sedin,Vancouver Canucks,False,False,False,,Hockey
+BDL-JL,Diamond Legends,John LeClair,Montreal Canadiens,False,False,False,,Hockey
+BDL-JR,Diamond Legends,Jean Ratelle,New York Rangers,False,False,False,,Hockey
+BDL-JS,Diamond Legends,Joe Sakic,Colorado Avalanche,False,False,False,,Hockey
+BDL-MG,Diamond Legends,Michel Goulet,Quebec Nordiques,False,False,False,,Hockey
+BDL-MH,Diamond Legends,Marian Hossa,Chicago Blackhawks,False,False,False,,Hockey
+BDL-ML,Diamond Legends,Mario Lemieux,Pittsburgh Penguins,False,False,False,,Hockey
+BDL-MN,Diamond Legends,Markus Naslund,Vancouver Canucks,False,False,False,,Hockey
+BDL-PD,Diamond Legends,Pavel Datsyuk,Detroit Red Wings,False,False,False,,Hockey
+BDL-PM,Diamond Legends,Patrick Marleau,San Jose Sharks,False,False,False,,Hockey
+BDL-PR,Diamond Legends,Patrick Roy,Colorado Avalanche,False,False,False,,Hockey
+BDL-TB,Diamond Legends,Tom Barrasso,Pittsburgh Penguins,False,False,False,,Hockey
+BDL-TS,Diamond Legends,Teemu Selanne,Anaheim Ducks,False,False,False,,Hockey
+BDL-VD,Diamond Legends,Vincent Damphousse,Montreal Canadiens,False,False,False,,Hockey
+BDL-VL,Diamond Legends,Vincent Lecavalier,Tampa Bay Lightning,False,False,False,,Hockey
+BDL-WG,Diamond Legends,Wayne Gretzky,Edmonton Oilers,False,False,False,,Hockey
+BDL-YC,Diamond Legends,Yvan Cournoyer,Montreal Canadiens,False,False,False,,Hockey
+BDL-BH,Diamond Legends Auto,Bobby Hull,Chicago Blackhawks,False,True,False,,Hockey
+BDL-DD,Diamond Legends Auto,Dick Duff,Toronto Maple Leafs,False,True,False,,Hockey
+BDL-DS,Diamond Legends Auto,Daniel Sedin,Vancouver Canucks,False,True,False,,Hockey
+BDL-GA,Diamond Legends Auto,Glenn Anderson,Edmonton Oilers,False,True,False,,Hockey
+BDL-GH,Diamond Legends Auto,Glenn Hall,Chicago Blackhawks,False,True,False,,Hockey
+BDL-HS,Diamond Legends Auto,Henrik Sedin,Vancouver Canucks,False,True,False,,Hockey
+BDL-JL,Diamond Legends Auto,John LeClair,Montreal Canadiens,False,True,False,,Hockey
+BDL-JR,Diamond Legends Auto,Jean Ratelle,New York Rangers,False,True,False,,Hockey
+BDL-JS,Diamond Legends Auto,Joe Sakic,Colorado Avalanche,False,True,False,,Hockey
+BDL-MG,Diamond Legends Auto,Michel Goulet,Quebec Nordiques,False,True,False,,Hockey
+BDL-MH,Diamond Legends Auto,Marian Hossa,Chicago Blackhawks,False,True,False,,Hockey
+BDL-ML,Diamond Legends Auto,Mario Lemieux,Pittsburgh Penguins,False,True,False,,Hockey
+BDL-MN,Diamond Legends Auto,Markus Naslund,Vancouver Canucks,False,True,False,,Hockey
+BDL-PD,Diamond Legends Auto,Pavel Datsyuk,Detroit Red Wings,False,True,False,,Hockey
+BDL-PM,Diamond Legends Auto,Patrick Marleau,San Jose Sharks,False,True,False,,Hockey
+BDL-PR,Diamond Legends Auto,Patrick Roy,Colorado Avalanche,False,True,False,,Hockey
+BDL-TB,Diamond Legends Auto,Tom Barrasso,Pittsburgh Penguins,False,True,False,,Hockey
+BDL-VD,Diamond Legends Auto,Vincent Damphousse,Montreal Canadiens,False,True,False,,Hockey
+BDL-VL,Diamond Legends Auto,Vincent Lecavalier,Tampa Bay Lightning,False,True,False,,Hockey
+BDL-WG,Diamond Legends Auto,Wayne Gretzky,Edmonton Oilers,False,True,False,,Hockey
+BDL-YC,Diamond Legends Auto,Yvan Cournoyer,Montreal Canadiens,False,True,False,,Hockey
+DD-AL,Diamond Debut Relics,Artyom Levshunov,Chicago Blackhawks,True,False,True,,Hockey
+DD-CL,Diamond Debut Relics,Cam Lund,San Jose Sharks,True,False,True,,Hockey
+DD-CM,Diamond Debut Relics,Carter Mazur,Detroit Red Wings,True,False,True,,Hockey
+DD-DD,Diamond Debut Relics,Dalibor Dvorsky,St. Louis Blues,True,False,True,,Hockey
+DD-GP,Diamond Debut Relics,Gabe Perreault,New York Rangers,True,False,True,,Hockey
+DD-ID,Diamond Debut Relics,Ivan Demidov,Montreal Canadiens,True,False,True,,Hockey
+DD-JK,Diamond Debut Relics,Joakim Kemell,Nashville Predators,True,False,True,,Hockey
+DD-JN,Diamond Debut Relics,Jani Nyman,Seattle Kraken,True,False,True,,Hockey
+DD-JS,Diamond Debut Relics,Jimmy Snuggerud,St. Louis Blues,True,False,True,,Hockey
+DD-NO,Diamond Debut Relics,Noah Ostlund,Buffalo Sabres,True,False,True,,Hockey
+DD-OM,Diamond Debut Relics,Oliver Moore,Chicago Blackhawks,True,False,True,,Hockey
+DD-OW,Diamond Debut Relics,Ozzy Wiesblatt,Nashville Predators,True,False,True,,Hockey
+DD-RG,Diamond Debut Relics,Ryan Greene,Chicago Blackhawks,True,False,True,,Hockey
+DD-RL,Diamond Debut Relics,Ryan Leonard,Washington Capitals,True,False,True,,Hockey
+DD-ZB,Diamond Debut Relics,Zeev Buium,Minnesota Wild,True,False,True,,Hockey
+DD-ZP,Diamond Debut Relics,Zayne Parekh,Calgary Flames,True,False,True,,Hockey
+DM-AL,Diamond Might,Artyom Levshunov,Chicago Blackhawks,True,False,False,,Hockey
+DM-AN,Diamond Might,Alexander Nikishin,Carolina Hurricanes,True,False,False,,Hockey
+DM-CB,Diamond Might,Connor Bedard,Chicago Blackhawks,False,False,False,,Hockey
+DM-CC,Diamond Might,Cole Caufield,Montreal Canadiens,False,False,False,,Hockey
+DM-DP,Diamond Might,David Pastrnak,Boston Bruins,False,False,False,,Hockey
+DM-EP,Diamond Might,Elias Pettersson,Vancouver Canucks,False,False,False,,Hockey
+DM-GL,Diamond Might,Guy Lapointe,Montreal Canadiens,False,False,False,,Hockey
+DM-GP,Diamond Might,Gabe Perreault,New York Rangers,True,False,False,,Hockey
+DM-ID,Diamond Might,Ivan Demidov,Montreal Canadiens,True,False,False,,Hockey
+DM-JE,Diamond Might,Jack Eichel,Vegas Golden Knights,False,False,False,,Hockey
+DM-JS,Diamond Might,Jimmy Snuggerud,St. Louis Blues,True,False,False,,Hockey
+DM-LD,Diamond Might,Leon Draisaitl,Edmonton Oilers,False,False,False,,Hockey
+DM-MC,Diamond Might,Macklin Celebrini,San Jose Sharks,False,False,False,,Hockey
+DM-MR,Diamond Might,Mikko Rantanen,Dallas Stars,False,False,False,,Hockey
+DM-MT,Diamond Might,Matthew Tkachuk,Florida Panthers,False,False,False,,Hockey
+DM-NM,Diamond Might,Nathan MacKinnon,Colorado Avalanche,False,False,False,,Hockey
+DM-PB,Diamond Might,Pavel Bure,Vancouver Canucks,False,False,False,,Hockey
+DM-RL,Diamond Might,Ryan Leonard,Washington Capitals,True,False,False,,Hockey
+DM-RT,Diamond Might,Robert Thomas,St. Louis Blues,False,False,False,,Hockey
+DM-SA,Diamond Might,Sebastian Aho,Carolina Hurricanes,False,False,False,,Hockey
+DM-SC,Diamond Might,Sidney Crosby,Pittsburgh Penguins,False,False,False,,Hockey
+DM-WG,Diamond Might,Wayne Gretzky,Edmonton Oilers,False,False,False,,Hockey
+DM-ZB,Diamond Might,Zeev Buium,Minnesota Wild,True,False,False,,Hockey
+DM-ZP,Diamond Might,Zayne Parekh,Calgary Flames,True,False,False,,Hockey
+DMR-BN,Diamond Mine Relics,Bernie Nicholls,Los Angeles Kings,False,False,True,,Hockey
+DMR-CK,Diamond Mine Relics,Clayton Keller,Utah Mammoth,False,False,True,,Hockey
+DMR-CM,Diamond Mine Relics,Charlie McAvoy,Boston Bruins,False,False,True,,Hockey
+DMR-EK,Diamond Mine Relics,Erik Karlsson,Pittsburgh Penguins,False,False,True,,Hockey
+DMR-KP,Diamond Mine Relics,Keith Primeau,Philadelphia Flyers,False,False,True,,Hockey
+DMR-MB,Diamond Mine Relics,Matt Boldy,Minnesota Wild,False,False,True,,Hockey
+DMR-MC,Diamond Mine Relics,Connor McDavid,Edmonton Oilers,False,False,True,,Hockey
+DMR-MS,Diamond Mine Relics,Moritz Seider,Detroit Red Wings,False,False,True,,Hockey
+DMR-NK,Diamond Mine Relics,Nazem Kadri,Calgary Flames,False,False,True,,Hockey
+DMR-PL,Diamond Mine Relics,Patrik Laine,Montreal Canadiens,False,False,True,,Hockey
+DMR-PM,Diamond Mine Relics,Patrick Marleau,Toronto Maple Leafs,False,False,True,,Hockey
+DMR-QB,Diamond Mine Relics,Quinton Byfield,Los Angeles Kings,False,False,True,,Hockey
+DMR-RN,Diamond Mine Relics,Ryan Nugent-Hopkins,Edmonton Oilers,False,False,True,,Hockey
+DMR-TS,Diamond Mine Relics,Tyler Seguin,Dallas Stars,False,False,True,,Hockey
+DMR-VT,Diamond Mine Relics,Vincent Trocheck,New York Rangers,False,False,True,,Hockey
+DPR-AL,Diamond Plate Rookie Auto,Artyom Levshunov,Chicago Blackhawks,True,True,False,,Hockey
+DPR-AN,Diamond Plate Rookie Auto,Alexander Nikishin,Carolina Hurricanes,True,True,False,,Hockey
+DPR-CD,Diamond Plate Rookie Auto,Colton Dach,Chicago Blackhawks,True,True,False,,Hockey
+DPR-CM,Diamond Plate Rookie Auto,Carter Mazur,Detroit Red Wings,True,True,False,,Hockey
+DPR-DD,Diamond Plate Rookie Auto,Dalibor Dvorsky,St. Louis Blues,True,True,False,,Hockey
+DPR-GP,Diamond Plate Rookie Auto,Gabe Perreault,New York Rangers,True,True,False,,Hockey
+DPR-ID,Diamond Plate Rookie Auto,Ivan Demidov,Montreal Canadiens,True,True,False,,Hockey
+DPR-JK,Diamond Plate Rookie Auto,Joakim Kemell,Nashville Predators,True,True,False,,Hockey
+DPR-JM,Diamond Plate Rookie Auto,Jacob Melanson,Seattle Kraken,True,True,False,,Hockey
+DPR-JN,Diamond Plate Rookie Auto,Jani Nyman,Seattle Kraken,True,True,False,,Hockey
+DPR-JQ,Diamond Plate Rookie Auto,Jacob Quillan,Toronto Maple Leafs,True,True,False,,Hockey
+DPR-JS,Diamond Plate Rookie Auto,Jimmy Snuggerud,St. Louis Blues,True,True,False,,Hockey
+DPR-LC,Diamond Plate Rookie Auto,Luca Cagnoni,San Jose Sharks,True,True,False,,Hockey
+DPR-NO,Diamond Plate Rookie Auto,Noah Ostlund,Buffalo Sabres,True,True,False,,Hockey
+DPR-OM,Diamond Plate Rookie Auto,Oliver Moore,Chicago Blackhawks,True,True,False,,Hockey
+DPR-RG,Diamond Plate Rookie Auto,Ryan Greene,Chicago Blackhawks,True,True,False,,Hockey
+DPR-RL,Diamond Plate Rookie Auto,Ryan Leonard,Washington Capitals,True,True,False,,Hockey
+DPR-RS,Diamond Plate Rookie Auto,Ryan Suzuki,Carolina Hurricanes,True,True,False,,Hockey
+DPR-ZB,Diamond Plate Rookie Auto,Zeev Buium,Minnesota Wild,True,True,False,,Hockey
+DPR-ZP,Diamond Plate Rookie Auto,Zayne Parekh,Calgary Flames,True,True,False,,Hockey
+BDS-AF,Diamond Stars,Adam Fox,New York Rangers,False,False,False,,Hockey
+BDS-AK,Diamond Stars,Adrian Kempe,Los Angeles Kings,False,False,False,,Hockey
+BDS-AM,Diamond Stars,Auston Matthews,Toronto Maple Leafs,False,False,False,,Hockey
+BDS-AO,Diamond Stars,Alex Ovechkin,Washington Capitals,False,False,False,,Hockey
+BDS-AP,Diamond Stars,Artemi Panarin,New York Rangers,False,False,False,,Hockey
+BDS-BM,Diamond Stars,Brandon Montour,Seattle Kraken,False,False,False,,Hockey
+BDS-CB,Diamond Stars,Connor Bedard,Chicago Blackhawks,False,False,False,,Hockey
+BDS-CC,Diamond Stars,Cole Caufield,Montreal Canadiens,False,False,False,,Hockey
+BDS-CE,Diamond Stars,Macklin Celebrini,San Jose Sharks,False,False,False,,Hockey
+BDS-CK,Diamond Stars,Clayton Keller,Utah Mammoth,False,False,False,,Hockey
+BDS-CM,Diamond Stars,Charlie McAvoy,Boston Bruins,False,False,False,,Hockey
+BDS-DG,Diamond Stars,Dylan Guenther,Utah Mammoth,False,False,False,,Hockey
+BDS-DP,Diamond Stars,David Pastrnak,Boston Bruins,False,False,False,,Hockey
+BDS-DS,Diamond Stars,Dylan Strome,Washington Capitals,False,False,False,,Hockey
+BDS-DW,Diamond Stars,Dustin Wolf,Calgary Flames,False,False,False,,Hockey
+BDS-HU,Diamond Stars,Jack Hughes,New Jersey Devils,False,False,False,,Hockey
+BDS-IS,Diamond Stars,Igor Shesterkin,New York Rangers,False,False,False,,Hockey
+BDS-JB,Diamond Stars,Jesper Bratt,New Jersey Devils,False,False,False,,Hockey
+BDS-JE,Diamond Stars,Jack Eichel,Vegas Golden Knights,False,False,False,,Hockey
+BDS-JH,Diamond Stars,Jonathan Huberdeau,Calgary Flames,False,False,False,,Hockey
+BDS-JK,Diamond Stars,Jordan Kyrou,St. Louis Blues,False,False,False,,Hockey
+BDS-JS,Diamond Stars,Juraj Slafkovsky,Montreal Canadiens,False,False,False,,Hockey
+BDS-KJ,Diamond Stars,Kent Johnson,Columbus Blue Jackets,False,False,False,,Hockey
+BDS-KK,Diamond Stars,Kirill Kaprizov,Minnesota Wild,False,False,False,,Hockey
+BDS-KM,Diamond Stars,Kirill Marchenko,Columbus Blue Jackets,False,False,False,,Hockey
+BDS-KP,Diamond Stars,Kyle Palmieri,New York Islanders,False,False,False,,Hockey
+BDS-LD,Diamond Stars,Leon Draisaitl,Edmonton Oilers,False,False,False,,Hockey
+BDS-LR,Diamond Stars,Lucas Raymond,Detroit Red Wings,False,False,False,,Hockey
+BDS-MA,Diamond Stars,Cale Makar,Colorado Avalanche,False,False,False,,Hockey
+BDS-MC,Diamond Stars,Connor McDavid,Edmonton Oilers,False,False,False,,Hockey
+BDS-MI,Diamond Stars,Matvei Michkov,Philadelphia Flyers,False,False,False,,Hockey
+BDS-MM,Diamond Stars,Mason McTavish,Anaheim Ducks,False,False,False,,Hockey
+BDS-MN,Diamond Stars,Martin Necas,Colorado Avalanche,False,False,False,,Hockey
+BDS-MR,Diamond Stars,Mikko Rantanen,Dallas Stars,False,False,False,,Hockey
+BDS-NK,Diamond Stars,Nikita Kucherov,Tampa Bay Lightning,False,False,False,,Hockey
+BDS-NM,Diamond Stars,Nathan MacKinnon,Colorado Avalanche,False,False,False,,Hockey
+BDS-OP,Diamond Stars,Owen Power,Buffalo Sabres,False,False,False,,Hockey
+BDS-QH,Diamond Stars,Quinn Hughes,Vancouver Canucks,False,False,False,,Hockey
+BDS-RT,Diamond Stars,Robert Thomas,St. Louis Blues,False,False,False,,Hockey
+BDS-SB,Diamond Stars,Sergei Bobrovsky,Florida Panthers,False,False,False,,Hockey
+BDS-SC,Diamond Stars,Sidney Crosby,Pittsburgh Penguins,False,False,False,,Hockey
+BDS-SJ,Diamond Stars,Seth Jarvis,Carolina Hurricanes,False,False,False,,Hockey
+BDS-SL,Diamond Stars,Jaccob Slavin,Carolina Hurricanes,False,False,False,,Hockey
+BDS-SS,Diamond Stars,Steven Stamkos,Nashville Predators,False,False,False,,Hockey
+BDS-TK,Diamond Stars,Travis Konecny,Philadelphia Flyers,False,False,False,,Hockey
+BDS-TS,Diamond Stars,Tim Stutzle,Ottawa Senators,False,False,False,,Hockey
+BDS-VH,Diamond Stars,Victor Hedman,Tampa Bay Lightning,False,False,False,,Hockey
+BDS-WJ,Diamond Stars,Wyatt Johnston,Dallas Stars,False,False,False,,Hockey
+BDS-WN,Diamond Stars,William Nylander,Toronto Maple Leafs,False,False,False,,Hockey
+BDS-ZW,Diamond Stars,Zach Werenski,Columbus Blue Jackets,False,False,False,,Hockey
+BDS-AF,Diamond Stars Auto,Adam Fox,New York Rangers,False,True,False,,Hockey
+BDS-AM,Diamond Stars Auto,Auston Matthews,Toronto Maple Leafs,False,True,False,,Hockey
+BDS-AO,Diamond Stars Auto,Alex Ovechkin,Washington Capitals,False,True,False,,Hockey
+BDS-AP,Diamond Stars Auto,Artemi Panarin,New York Rangers,False,True,False,,Hockey
+BDS-BM,Diamond Stars Auto,Brandon Montour,Seattle Kraken,False,True,False,,Hockey
+BDS-CB,Diamond Stars Auto,Connor Bedard,Chicago Blackhawks,False,True,False,,Hockey
+BDS-CC,Diamond Stars Auto,Cole Caufield,Montreal Canadiens,False,True,False,,Hockey
+BDS-CE,Diamond Stars Auto,Macklin Celebrini,San Jose Sharks,False,True,False,,Hockey
+BDS-CK,Diamond Stars Auto,Clayton Keller,Utah Mammoth,False,True,False,,Hockey
+BDS-DG,Diamond Stars Auto,Dylan Guenther,Utah Mammoth,False,True,False,,Hockey
+BDS-DS,Diamond Stars Auto,Dylan Strome,Washington Capitals,False,True,False,,Hockey
+BDS-DW,Diamond Stars Auto,Dustin Wolf,Calgary Flames,False,True,False,,Hockey
+BDS-HU,Diamond Stars Auto,Jack Hughes,New Jersey Devils,False,True,False,,Hockey
+BDS-IS,Diamond Stars Auto,Igor Shesterkin,New York Rangers,False,True,False,,Hockey
+BDS-JE,Diamond Stars Auto,Jack Eichel,Vegas Golden Knights,False,True,False,,Hockey
+BDS-JH,Diamond Stars Auto,Jonathan Huberdeau,Calgary Flames,False,True,False,,Hockey
+BDS-JK,Diamond Stars Auto,Jordan Kyrou,St. Louis Blues,False,True,False,,Hockey
+BDS-JS,Diamond Stars Auto,Juraj Slafkovsky,Montreal Canadiens,False,True,False,,Hockey
+BDS-KJ,Diamond Stars Auto,Kent Johnson,Columbus Blue Jackets,False,True,False,,Hockey
+BDS-KK,Diamond Stars Auto,Kirill Kaprizov,Minnesota Wild,False,True,False,,Hockey
+BDS-KM,Diamond Stars Auto,Kirill Marchenko,Columbus Blue Jackets,False,True,False,,Hockey
+BDS-LD,Diamond Stars Auto,Leon Draisaitl,Edmonton Oilers,False,True,False,,Hockey
+BDS-LR,Diamond Stars Auto,Lucas Raymond,Detroit Red Wings,False,True,False,,Hockey
+BDS-MA,Diamond Stars Auto,Cale Makar,Colorado Avalanche,False,True,False,,Hockey
+BDS-MC,Diamond Stars Auto,Connor McDavid,Edmonton Oilers,False,True,False,,Hockey
+BDS-MI,Diamond Stars Auto,Matvei Michkov,Philadelphia Flyers,False,True,False,,Hockey
+BDS-MM,Diamond Stars Auto,Mason McTavish,Anaheim Ducks,False,True,False,,Hockey
+BDS-MN,Diamond Stars Auto,Martin Necas,Colorado Avalanche,False,True,False,,Hockey
+BDS-MR,Diamond Stars Auto,Mikko Rantanen,Dallas Stars,False,True,False,,Hockey
+BDS-NK,Diamond Stars Auto,Nikita Kucherov,Tampa Bay Lightning,False,True,False,,Hockey
+BDS-OP,Diamond Stars Auto,Owen Power,Buffalo Sabres,False,True,False,,Hockey
+BDS-QH,Diamond Stars Auto,Quinn Hughes,Vancouver Canucks,False,True,False,,Hockey
+BDS-RT,Diamond Stars Auto,Robert Thomas,St. Louis Blues,False,True,False,,Hockey
+BDS-SB,Diamond Stars Auto,Sergei Bobrovsky,Florida Panthers,False,True,False,,Hockey
+BDS-SC,Diamond Stars Auto,Sidney Crosby,Pittsburgh Penguins,False,True,False,,Hockey
+BDS-SJ,Diamond Stars Auto,Seth Jarvis,Carolina Hurricanes,False,True,False,,Hockey
+BDS-SL,Diamond Stars Auto,Jaccob Slavin,Carolina Hurricanes,False,True,False,,Hockey
+BDS-TK,Diamond Stars Auto,Travis Konecny,Philadelphia Flyers,False,True,False,,Hockey
+BDS-WJ,Diamond Stars Auto,Wyatt Johnston,Dallas Stars,False,True,False,,Hockey
+BDS-ZW,Diamond Stars Auto,Zach Werenski,Columbus Blue Jackets,False,True,False,,Hockey
+G-AL,Gemography,Artyom Levshunov,Chicago Blackhawks,True,True,False,,Hockey
+G-AO,Gemography,Alex Ovechkin,Washington Capitals,False,True,False,,Hockey
+G-AP,Gemography,Artemi Panarin,New York Rangers,False,True,False,,Hockey
+G-BL,Gemography,Brian Leetch,New York Rangers,False,True,False,,Hockey
+G-BO,Gemography,Bobby Orr,Boston Bruins,False,True,False,,Hockey
+G-BT,Gemography,Brady Tkachuk,Ottawa Senators,False,True,False,,Hockey
+G-ID,Gemography,Ivan Demidov,Montreal Canadiens,True,True,False,,Hockey
+G-JE,Gemography,Jack Eichel,Vegas Golden Knights,False,True,False,,Hockey
+G-LT,Gemography,Logan Thompson,Washington Capitals,False,True,False,,Hockey
+G-MB,Gemography,Matty Beniers,Seattle Kraken,False,True,False,,Hockey
+G-MM,Gemography,Mark Messier,Edmonton Oilers,False,True,False,,Hockey
+G-MO,Gemography,Josh Morrissey,Winnipeg Jets,False,True,False,,Hockey
+G-NS,Gemography,Nick Suzuki,Montreal Canadiens,False,True,False,,Hockey
+G-RJ,Gemography,Roman Josi,Nashville Predators,False,True,False,,Hockey
+G-RL,Gemography,Ryan Leonard,Washington Capitals,True,True,False,,Hockey
+G-RV,Gemography,Rogie Vachon,Los Angeles Kings,False,True,False,,Hockey
+G-SC,Gemography,Sidney Crosby,Pittsburgh Penguins,False,True,False,,Hockey
+G-TF,Gemography,Theoren Fleury,Calgary Flames,False,True,False,,Hockey
+G-WE,Gemography,William Eklund,San Jose Sharks,False,True,False,,Hockey
+G-WJ,Gemography,Wyatt Johnston,Dallas Stars,False,True,False,,Hockey
+G-ZB,Gemography,Zeev Buium,Minnesota Wild,True,True,False,,Hockey
+G-ZP,Gemography,Zayne Parekh,Calgary Flames,True,True,False,,Hockey
+HHP-AM,Hockey History Patches,Auston Matthews,Toronto Maple Leafs,False,False,True,,Hockey
+HHP-EB,Hockey History Patches,Ed Belfour,Chicago Blackhawks,False,False,True,,Hockey
+HHP-EM,Hockey History Patches,Evgeni Malkin,Pittsburgh Penguins,False,False,True,,Hockey
+HHP-GH,Hockey History Patches,Gordie Howe,Detroit Red Wings,False,False,True,,Hockey
+HHP-HR,Hockey History Patches,Henri Richard,Montreal Canadiens,False,False,True,,Hockey
+HHP-JP,Hockey History Patches,Jacques Plante,Montreal Canadiens,False,False,True,,Hockey
+HHP-NM,Hockey History Patches,Nathan MacKinnon,Colorado Avalanche,False,False,True,,Hockey
+HHP-PL,Hockey History Patches,Pat LaFontaine,New York Islanders,False,False,True,,Hockey
+HHP-RB,Hockey History Patches,Ray Bourque,Colorado Avalanche,False,False,True,,Hockey
+HHP-WG,Hockey History Patches,Wayne Gretzky,New York Rangers,False,False,True,,Hockey
+VJD-AP,Jewels of the Draft,Aliaksei Protas,Washington Capitals,False,True,False,,Hockey
+VJD-CM,Jewels of the Draft,Connor McMichael,Washington Capitals,False,True,False,,Hockey
+VJD-EM,Jewels of the Draft,Elvis Merzlikins,Columbus Blue Jackets,False,True,False,,Hockey
+VJD-JG,Jewels of the Draft,Jake Guentzel,Pittsburgh Penguins,False,True,False,,Hockey
+VJD-KK,Jewels of the Draft,Kirill Kaprizov,Minnesota Wild,False,True,False,,Hockey
+VJD-MD,Jewels of the Draft,Matt Duchene,Colorado Avalanche,False,True,False,,Hockey
+VJD-MG,Jewels of the Draft,Morgan Geekie,Carolina Hurricanes,False,True,False,,Hockey
+VJD-OT,Jewels of the Draft,Owen Tippett,Florida Panthers,False,True,False,,Hockey
+VJD-SB,Jewels of the Draft,Sam Bennett,Calgary Flames,False,True,False,,Hockey
+VJD-SJ,Jewels of the Draft,Seth Jarvis,Carolina Hurricanes,False,True,False,,Hockey
+VJD-SR,Jewels of the Draft,Sam Reinhart,Buffalo Sabres,False,True,False,,Hockey
+VJD-TC,Jewels of the Draft,Thomas Chabot,Ottawa Senators,False,True,False,,Hockey
+VJD-TK,Jewels of the Draft,Travis Konecny,Philadelphia Flyers,False,True,False,,Hockey
+VJD-ZW,Jewels of the Draft,Zach Werenski,Columbus Blue Jackets,False,True,False,,Hockey
+JD-AL,Jewels of the Draft - Rookies,Artyom Levshunov,Chicago Blackhawks,True,True,False,,Hockey
+JD-CD,Jewels of the Draft - Rookies,Colton Dach,Chicago Blackhawks,True,True,False,,Hockey
+JD-CL,Jewels of the Draft - Rookies,Cam Lund,San Jose Sharks,True,True,False,,Hockey
+JD-CM,Jewels of the Draft - Rookies,Carter Mazur,Detroit Red Wings,True,True,False,,Hockey
+JD-DD,Jewels of the Draft - Rookies,Dalibor Dvorsky,St. Louis Blues,True,True,False,,Hockey
+JD-DS,Jewels of the Draft - Rookies,Donovan Sebrango,Ottawa Senators,True,True,False,,Hockey
+JD-EC,Jewels of the Draft - Rookies,Easton Cowan,Toronto Maple Leafs,True,True,False,,Hockey
+JD-FI,Jewels of the Draft - Rookies,Jack Finley,Tampa Bay Lightning,True,True,False,,Hockey
+JD-GP,Jewels of the Draft - Rookies,Gabe Perreault,New York Rangers,True,True,False,,Hockey
+JD-ID,Jewels of the Draft - Rookies,Ivan Demidov,Montreal Canadiens,True,True,False,,Hockey
+JD-IM,Jewels of the Draft - Rookies,Ian Moore,Anaheim Ducks,True,True,False,,Hockey
+JD-JK,Jewels of the Draft - Rookies,Joakim Kemell,Nashville Predators,True,True,False,,Hockey
+JD-JM,Jewels of the Draft - Rookies,Jacob Melanson,Seattle Kraken,True,True,False,,Hockey
+JD-JN,Jewels of the Draft - Rookies,Jani Nyman,Seattle Kraken,True,True,False,,Hockey
+JD-JR,Jewels of the Draft - Rookies,Justin Robidas,Carolina Hurricanes,True,True,False,,Hockey
+JD-JS,Jewels of the Draft - Rookies,Jimmy Snuggerud,St. Louis Blues,True,True,False,,Hockey
+JD-LC,Jewels of the Draft - Rookies,Luca Cagnoni,San Jose Sharks,True,True,False,,Hockey
+JD-MW,Jewels of the Draft - Rookies,Matthew Wood,Nashville Predators,True,True,False,,Hockey
+JD-NO,Jewels of the Draft - Rookies,Noah Ostlund,Buffalo Sabres,True,True,False,,Hockey
+JD-OM,Jewels of the Draft - Rookies,Oliver Moore,Chicago Blackhawks,True,True,False,,Hockey
+JD-OR,Jewels of the Draft - Rookies,Olivier Rodrigue,Edmonton Oilers,True,True,False,,Hockey
+JD-OW,Jewels of the Draft - Rookies,Ozzy Wiesblatt,Nashville Predators,True,True,False,,Hockey
+JD-RG,Jewels of the Draft - Rookies,Ryan Greene,Chicago Blackhawks,True,True,False,,Hockey
+JD-RK,Jewels of the Draft - Rookies,Rory Kerins,Calgary Flames,True,True,False,,Hockey
+JD-RL,Jewels of the Draft - Rookies,Ryan Leonard,Washington Capitals,True,True,False,,Hockey
+JD-RS,Jewels of the Draft - Rookies,Ryan Suzuki,Carolina Hurricanes,True,True,False,,Hockey
+JD-SK,Jewels of the Draft - Rookies,Jakub Skarek,New York Islanders,True,True,False,,Hockey
+JD-ZB,Jewels of the Draft - Rookies,Zeev Buium,Minnesota Wild,True,True,False,,Hockey
+JD-ZP,Jewels of the Draft - Rookies,Zayne Parekh,Calgary Flames,True,True,False,,Hockey
+RG-AL,Rookie Gems,Artyom Levshunov,Chicago Blackhawks,True,False,False,,Hockey
+RG-AN,Rookie Gems,Alexander Nikishin,Carolina Hurricanes,True,False,False,,Hockey
+RG-AS,Rookie Gems,Aydar Suniev,Calgary Flames,True,False,False,,Hockey
+RG-BN,Rookie Gems,Michael Brandsegg-Nygard,Detroit Red Wings,True,False,False,,Hockey
+RG-CD,Rookie Gems,Colton Dach,Chicago Blackhawks,True,False,False,,Hockey
+RG-CL,Rookie Gems,Cam Lund,San Jose Sharks,True,False,False,,Hockey
+RG-CM,Rookie Gems,Carter Mazur,Detroit Red Wings,True,False,False,,Hockey
+RG-DD,Rookie Gems,Dalibor Dvorsky,St. Louis Blues,True,False,False,,Hockey
+RG-DF,Rookie Gems,Domenick Fensore,Carolina Hurricanes,True,False,False,,Hockey
+RG-DK,Rookie Gems,Devin Kaplan,Philadelphia Flyers,True,False,False,,Hockey
+RG-DS,Rookie Gems,Donovan Sebrango,Ottawa Senators,True,False,False,,Hockey
+RG-DY,Rookie Gems,Danila Yurov,Minnesota Wild,True,False,False,,Hockey
+RG-EP,Rookie Gems,Elias Pettersson (2025),Vancouver Canucks,True,False,False,,Hockey
+RG-GP,Rookie Gems,Gabe Perreault,New York Rangers,True,False,False,,Hockey
+RG-ID,Rookie Gems,Ivan Demidov,Montreal Canadiens,True,False,False,,Hockey
+RG-JF,Rookie Gems,Jack Finley,Tampa Bay Lightning,True,False,False,,Hockey
+RG-JK,Rookie Gems,Joakim Kemell,Nashville Predators,True,False,False,,Hockey
+RG-JN,Rookie Gems,Jani Nyman,Seattle Kraken,True,False,False,,Hockey
+RG-JS,Rookie Gems,Jimmy Snuggerud,St. Louis Blues,True,False,False,,Hockey
+RG-MM,Rookie Gems,Michael Misa,San Jose Sharks,True,False,False,,Hockey
+RG-MS,Rookie Gems,Matthew Schaefer,New York Islanders,True,False,False,,Hockey
+RG-MW,Rookie Gems,Matthew Wood,Nashville Predators,True,False,False,,Hockey
+RG-NO,Rookie Gems,Noah Ostlund,Buffalo Sabres,True,False,False,,Hockey
+RG-OM,Rookie Gems,Oliver Moore,Chicago Blackhawks,True,False,False,,Hockey
+RG-OR,Rookie Gems,Olivier Rodrigue,Edmonton Oilers,True,False,False,,Hockey
+RG-OW,Rookie Gems,Ozzy Wiesblatt,Nashville Predators,True,False,False,,Hockey
+RG-QH,Rookie Gems,Quinn Hutson,Edmonton Oilers,True,False,False,,Hockey
+RG-RL,Rookie Gems,Ryan Leonard,Washington Capitals,True,False,False,,Hockey
+RG-RS,Rookie Gems,Ryan Suzuki,Carolina Hurricanes,True,False,False,,Hockey
+RG-SB,Rookie Gems,Skyler Brind'Amour,Carolina Hurricanes,True,False,False,,Hockey
+RG-SK,Rookie Gems,Jakub Skarek,New York Islanders,True,False,False,,Hockey
+RG-SP,Rookie Gems,Axel Sandin-Pellikka,Detroit Red Wings,True,False,False,,Hockey
+RG-TL,Rookie Gems,Tristan Lennox,New York Islanders,True,False,False,,Hockey
+RG-TM,Rookie Gems,Ty Mueller,Vancouver Canucks,True,False,False,,Hockey
+RG-ZB,Rookie Gems,Zeev Buium,Minnesota Wild,True,False,False,,Hockey
+RG-ZP,Rookie Gems,Zayne Parekh,Calgary Flames,True,False,False,,Hockey
+RGS-AL,Rookie Gems Signatures,Artyom Levshunov,Chicago Blackhawks,True,True,False,,Hockey
+RGS-AN,Rookie Gems Signatures,Alexander Nikishin,Carolina Hurricanes,True,True,False,,Hockey
+RGS-CD,Rookie Gems Signatures,Colton Dach,Chicago Blackhawks,True,True,False,,Hockey
+RGS-CL,Rookie Gems Signatures,Cam Lund,San Jose Sharks,True,True,False,,Hockey
+RGS-CM,Rookie Gems Signatures,Carter Mazur,Detroit Red Wings,True,True,False,,Hockey
+RGS-DD,Rookie Gems Signatures,Dylan Duke,Tampa Bay Lightning,True,True,False,,Hockey
+RGS-DS,Rookie Gems Signatures,Dmitri Simashev,Utah Mammoth,True,True,False,,Hockey
+RGS-DV,Rookie Gems Signatures,Dalibor Dvorsky,St. Louis Blues,True,True,False,,Hockey
+RGS-EF,Rookie Gems Signatures,Ethen Frank,Washington Capitals,True,True,False,,Hockey
+RGS-FA,Rookie Gems Signatures,John Farinacci,Boston Bruins,True,True,False,,Hockey
+RGS-GP,Rookie Gems Signatures,Gabe Perreault,New York Rangers,True,True,False,,Hockey
+RGS-ID,Rookie Gems Signatures,Ivan Demidov,Montreal Canadiens,True,True,False,,Hockey
+RGS-JF,Rookie Gems Signatures,Jack Finley,Tampa Bay Lightning,True,True,False,,Hockey
+RGS-JK,Rookie Gems Signatures,Joakim Kemell,Nashville Predators,True,True,False,,Hockey
+RGS-JN,Rookie Gems Signatures,Jani Nyman,Seattle Kraken,True,True,False,,Hockey
+RGS-JQ,Rookie Gems Signatures,Jacob Quillan,Toronto Maple Leafs,True,True,False,,Hockey
+RGS-JS,Rookie Gems Signatures,Jimmy Snuggerud,St. Louis Blues,True,True,False,,Hockey
+RGS-LC,Rookie Gems Signatures,Luca Cagnoni,San Jose Sharks,True,True,False,,Hockey
+RGS-MC,Rookie Gems Signatures,Michael Callahan,Boston Bruins,True,True,False,,Hockey
+RGS-MM,Rookie Gems Signatures,Michael Misa,San Jose Sharks,True,True,False,,Hockey
+RGS-MR,Rookie Gems Signatures,Matthew Robertson,New York Rangers,True,True,False,,Hockey
+RGS-MS,Rookie Gems Signatures,Matthew Schaefer,New York Islanders,True,True,False,,Hockey
+RGS-MW,Rookie Gems Signatures,Matthew Wood,Nashville Predators,True,True,False,,Hockey
+RGS-NK,Rookie Gems Signatures,Niklas Kokko,Seattle Kraken,True,True,False,,Hockey
+RGS-NO,Rookie Gems Signatures,Noah Ostlund,Buffalo Sabres,True,True,False,,Hockey
+RGS-OM,Rookie Gems Signatures,Oliver Moore,Chicago Blackhawks,True,True,False,,Hockey
+RGS-OW,Rookie Gems Signatures,Ozzy Wiesblatt,Nashville Predators,True,True,False,,Hockey
+RGS-PF,Rookie Gems Signatures,Parker Ford,Winnipeg Jets,True,True,False,,Hockey
+RGS-RG,Rookie Gems Signatures,Ryan Greene,Chicago Blackhawks,True,True,False,,Hockey
+RGS-RK,Rookie Gems Signatures,Rory Kerins,Calgary Flames,True,True,False,,Hockey
+RGS-RL,Rookie Gems Signatures,Ryan Leonard,Washington Capitals,True,True,False,,Hockey
+RGS-ZB,Rookie Gems Signatures,Zeev Buium,Minnesota Wild,True,True,False,,Hockey
+RGS-ZP,Rookie Gems Signatures,Zayne Parekh,Calgary Flames,True,True,False,,Hockey
+RDC-AL,Rookie Diamond Cutters,Artyom Levshunov,Chicago Blackhawks,True,False,False,,Hockey
+RDC-AN,Rookie Diamond Cutters,Alexander Nikishin,Carolina Hurricanes,True,False,False,,Hockey
+RDC-CL,Rookie Diamond Cutters,Cam Lund,San Jose Sharks,True,False,False,,Hockey
+RDC-DD,Rookie Diamond Cutters,Dalibor Dvorsky,St. Louis Blues,True,False,False,,Hockey
+RDC-EP,Rookie Diamond Cutters,Elias Pettersson (2025),Vancouver Canucks,True,False,False,,Hockey
+RDC-GP,Rookie Diamond Cutters,Gabe Perreault,New York Rangers,True,False,False,,Hockey
+RDC-HB,Rookie Diamond Cutters,Hunter Brzustewicz,Calgary Flames,True,False,False,,Hockey
+RDC-ID,Rookie Diamond Cutters,Ivan Demidov,Montreal Canadiens,True,False,False,,Hockey
+RDC-JK,Rookie Diamond Cutters,Joakim Kemell,Nashville Predators,True,False,False,,Hockey
+RDC-JN,Rookie Diamond Cutters,Jani Nyman,Seattle Kraken,True,False,False,,Hockey
+RDC-JS,Rookie Diamond Cutters,Jimmy Snuggerud,St. Louis Blues,True,False,False,,Hockey
+RDC-MW,Rookie Diamond Cutters,Matthew Wood,Nashville Predators,True,False,False,,Hockey
+RDC-NO,Rookie Diamond Cutters,Noah Ostlund,Buffalo Sabres,True,False,False,,Hockey
+RDC-OM,Rookie Diamond Cutters,Oliver Moore,Chicago Blackhawks,True,False,False,,Hockey
+RDC-OW,Rookie Diamond Cutters,Ozzy Wiesblatt,Nashville Predators,True,False,False,,Hockey
+RDC-RG,Rookie Diamond Cutters,Ryan Greene,Chicago Blackhawks,True,False,False,,Hockey
+RDC-RL,Rookie Diamond Cutters,Ryan Leonard,Washington Capitals,True,False,False,,Hockey
+RDC-SR,Rookie Diamond Cutters,Sam Rinzel,Chicago Blackhawks,True,False,False,,Hockey
+RDC-ZB,Rookie Diamond Cutters,Zeev Buium,Minnesota Wild,True,False,False,,Hockey
+RDC-ZP,Rookie Diamond Cutters,Zayne Parekh,Calgary Flames,True,False,False,,Hockey
+RTL-AL,Rookie Team Logo Jumbo Puzzle Patch,Artyom Levshunov,Chicago Blackhawks,True,False,True,,Hockey
+RTL-AN,Rookie Team Logo Jumbo Puzzle Patch,Alexander Nikishin,Carolina Hurricanes,True,False,True,,Hockey
+RTL-AS,Rookie Team Logo Jumbo Puzzle Patch,Axel Sandin-Pellikka,Detroit Red Wings,True,False,True,,Hockey
+RTL-DD,Rookie Team Logo Jumbo Puzzle Patch,Dalibor Dvorsky,St. Louis Blues,True,False,True,,Hockey
+RTL-GP,Rookie Team Logo Jumbo Puzzle Patch,Gabe Perreault,New York Rangers,True,False,True,,Hockey
+RTL-ID,Rookie Team Logo Jumbo Puzzle Patch,Ivan Demidov,Montreal Canadiens,True,False,True,,Hockey
+RTL-JS,Rookie Team Logo Jumbo Puzzle Patch,Jimmy Snuggerud,St. Louis Blues,True,False,True,,Hockey
+RTL-MM,Rookie Team Logo Jumbo Puzzle Patch,Michael Misa,San Jose Sharks,True,False,True,,Hockey
+RTL-MS,Rookie Team Logo Jumbo Puzzle Patch,Matthew Schaefer,New York Islanders,True,False,True,,Hockey
+RTL-NO,Rookie Team Logo Jumbo Puzzle Patch,Noah Ostlund,Buffalo Sabres,True,False,True,,Hockey
+RTL-RL,Rookie Team Logo Jumbo Puzzle Patch,Ryan Leonard,Washington Capitals,True,False,True,,Hockey
+RTL-ZB,Rookie Team Logo Jumbo Puzzle Patch,Zeev Buium,Minnesota Wild,True,False,True,,Hockey
+RTL-ZP,Rookie Team Logo Jumbo Puzzle Patch,Zayne Parekh,Calgary Flames,True,False,True,,Hockey
+SC-AK,Signature Clarity,Anze Kopitar,Los Angeles Kings,False,True,False,,Hockey
+SC-AO,Signature Clarity,Alex Ovechkin,Washington Capitals,False,True,False,,Hockey
+SC-CC,Signature Clarity,Cole Caufield,Montreal Canadiens,False,True,False,,Hockey
+SC-CM,Signature Clarity,Connor McDavid,Edmonton Oilers,False,True,False,,Hockey
+SC-FF,Signature Clarity,Filip Forsberg,Nashville Predators,False,True,False,,Hockey
+SC-KC,Signature Clarity,Kyle Connor,Winnipeg Jets,False,True,False,,Hockey
+SC-MC,Signature Clarity,Macklin Celebrini,San Jose Sharks,False,True,False,,Hockey
+SC-ML,Signature Clarity,Mario Lemieux,Pittsburgh Penguins,False,True,False,,Hockey
+SC-MT,Signature Clarity,Matthew Tkachuk,Florida Panthers,False,True,False,,Hockey
+SC-NK,Signature Clarity,Nikita Kucherov,Tampa Bay Lightning,False,True,False,,Hockey
+SC-SY,Signature Clarity,Steve Yzerman,Detroit Red Wings,False,True,False,,Hockey
+SC-TT,Signature Clarity,Tage Thompson,Buffalo Sabres,False,True,False,,Hockey
+SS-AL,Sparkling Scripts,Anders Lee,New York Islanders,False,True,False,,Hockey
+SS-AM,Sparkling Scripts,Andy Moog,Edmonton Oilers,False,True,False,,Hockey
+SS-AS,Sparkling Scripts,Andrei Svechnikov,Carolina Hurricanes,False,True,False,,Hockey
+SS-BL,Sparkling Scripts,Brian Leetch,New York Rangers,False,True,False,,Hockey
+SS-CG,Sparkling Scripts,Conor Garland,Vancouver Canucks,False,True,False,,Hockey
+SS-CH,Sparkling Scripts,Connor Hellebuyck,Winnipeg Jets,False,True,False,,Hockey
+SS-CT,Sparkling Scripts,Christopher Tanev,Toronto Maple Leafs,False,True,False,,Hockey
+SS-DH,Sparkling Scripts,Dougie Hamilton,New Jersey Devils,False,True,False,,Hockey
+SS-DR,Sparkling Scripts,Leon Draisaitl,Edmonton Oilers,False,True,False,,Hockey
+SS-ER,Sparkling Scripts,Evan Rodrigues,Florida Panthers,False,True,False,,Hockey
+SS-GL,Sparkling Scripts,Guy Lapointe,Montreal Canadiens,False,True,False,,Hockey
+SS-HL,Sparkling Scripts,Hampus Lindholm,Boston Bruins,False,True,False,,Hockey
+SS-JB,Sparkling Scripts,Johnny Bucyk,Boston Bruins,False,True,False,,Hockey
+SS-JG,Sparkling Scripts,Jake Guentzel,Tampa Bay Lightning,False,True,False,,Hockey
+SS-JK,Sparkling Scripts,Jari Kurri,Edmonton Oilers,False,True,False,,Hockey
+SS-JQ,Sparkling Scripts,Jack Quinn,Buffalo Sabres,False,True,False,,Hockey
+SS-JR,Sparkling Scripts,Jeremy Roenick,Chicago Blackhawks,False,True,False,,Hockey
+SS-JS,Sparkling Scripts,Juraj Slafkovsky,Montreal Canadiens,False,True,False,,Hockey
+SS-KA,Sparkling Scripts,Marco Kasper,Detroit Red Wings,False,True,False,,Hockey
+SS-KK,Sparkling Scripts,Kevin Korchinski,Chicago Blackhawks,False,True,False,,Hockey
+SS-LD,Sparkling Scripts,Lukas Dostal,Anaheim Ducks,False,True,False,,Hockey
+SS-LT,Sparkling Scripts,Logan Thompson,Washington Capitals,False,True,False,,Hockey
+SS-MG,Sparkling Scripts,Marian Gaborik,New York Rangers,False,True,False,,Hockey
+SS-ML,Sparkling Scripts,Mike Liut,St. Louis Blues,False,True,False,,Hockey
+SS-MM,Sparkling Scripts,Matvei Michkov,Philadelphia Flyers,False,True,False,,Hockey
+SS-MN,Sparkling Scripts,Markus Naslund,Vancouver Canucks,False,True,False,,Hockey
+SS-NE,Sparkling Scripts,Martin Necas,Colorado Avalanche,False,True,False,,Hockey
+SS-PS,Sparkling Scripts,Patrick Sharp,Chicago Blackhawks,False,True,False,,Hockey
+SS-RL,Sparkling Scripts,Rod Langway,Washington Capitals,False,True,False,,Hockey
+SS-SJ,Sparkling Scripts,Seth Jones,Florida Panthers,False,True,False,,Hockey
+SS-SW,Sparkling Scripts,Shane Wright,Seattle Kraken,False,True,False,,Hockey
+SS-VL,Sparkling Scripts,Vincent Lecavalier,Tampa Bay Lightning,False,True,False,,Hockey
+SS-WF,Sparkling Scripts,Warren Foegele,Los Angeles Kings,False,True,False,,Hockey
+SRS-AL,Sparkling Rookie Scripts,Artyom Levshunov,Chicago Blackhawks,True,True,False,,Hockey
+SRS-AN,Sparkling Rookie Scripts,Alexander Nikishin,Carolina Hurricanes,True,True,False,,Hockey
+SRS-CL,Sparkling Rookie Scripts,Cam Lund,San Jose Sharks,True,True,False,,Hockey
+SRS-DD,Sparkling Rookie Scripts,Dalibor Dvorsky,St. Louis Blues,True,True,False,,Hockey
+SRS-DU,Sparkling Rookie Scripts,Dylan Duke,Tampa Bay Lightning,True,True,False,,Hockey
+SRS-GP,Sparkling Rookie Scripts,Gabe Perreault,New York Rangers,True,True,False,,Hockey
+SRS-ID,Sparkling Rookie Scripts,Ivan Demidov,Montreal Canadiens,True,True,False,,Hockey
+SRS-JF,Sparkling Rookie Scripts,Jack Finley,Tampa Bay Lightning,True,True,False,,Hockey
+SRS-JK,Sparkling Rookie Scripts,Joakim Kemell,Nashville Predators,True,True,False,,Hockey
+SRS-JN,Sparkling Rookie Scripts,Jani Nyman,Seattle Kraken,True,True,False,,Hockey
+SRS-JS,Sparkling Rookie Scripts,Jimmy Snuggerud,St. Louis Blues,True,True,False,,Hockey
+SRS-LC,Sparkling Rookie Scripts,Luca Cagnoni,San Jose Sharks,True,True,False,,Hockey
+SRS-MW,Sparkling Rookie Scripts,Matthew Wood,Nashville Predators,True,True,False,,Hockey
+SRS-NK,Sparkling Rookie Scripts,Niklas Kokko,Seattle Kraken,True,True,False,,Hockey
+SRS-NO,Sparkling Rookie Scripts,Noah Ostlund,Buffalo Sabres,True,True,False,,Hockey
+SRS-OM,Sparkling Rookie Scripts,Oliver Moore,Chicago Blackhawks,True,True,False,,Hockey
+SRS-RG,Sparkling Rookie Scripts,Ryan Greene,Chicago Blackhawks,True,True,False,,Hockey
+SRS-RL,Sparkling Rookie Scripts,Ryan Leonard,Washington Capitals,True,True,False,,Hockey
+SRS-RS,Sparkling Rookie Scripts,Ryan Suzuki,Carolina Hurricanes,True,True,False,,Hockey
+SRS-RU,Sparkling Rookie Scripts,Ryan Ufko,Nashville Predators,True,True,False,,Hockey
+SRS-TL,Sparkling Rookie Scripts,Tristan Lennox,New York Islanders,True,True,False,,Hockey
+SRS-VK,Sparkling Rookie Scripts,Ville Koivunen,Pittsburgh Penguins,True,True,False,,Hockey
+SRS-ZB,Sparkling Rookie Scripts,Zeev Buium,Minnesota Wild,True,True,False,,Hockey
+SRS-ZP,Sparkling Rookie Scripts,Zayne Parekh,Calgary Flames,True,True,False,,Hockey
+TL-AO,Team Logo Jumbo Patch Puzzle - NHL Legends,Alex Ovechkin,Washington Capitals,False,False,True,,Hockey
+TL-CR,Team Logo Jumbo Patch Puzzle - NHL Legends,Sidney Crosby,Pittsburgh Penguins,False,False,True,,Hockey
+TL-GH,Team Logo Jumbo Patch Puzzle - NHL Legends,Gordie Howe,Detroit Red Wings,False,False,True,,Hockey
+TL-JO,Team Logo Jumbo Patch Puzzle - NHL Legends,Joe Sakic,Colorado Avalanche,False,False,True,,Hockey
+TL-MD,Team Logo Jumbo Patch Puzzle - NHL Legends,Marcel Dionne,Los Angeles Kings,False,False,True,,Hockey
+TL-ME,Team Logo Jumbo Patch Puzzle - NHL Legends,Mark Messier,New York Rangers,False,False,True,,Hockey
+TL-ML,Team Logo Jumbo Patch Puzzle - NHL Legends,Mario Lemieux,Pittsburgh Penguins,False,False,True,,Hockey
+TL-SY,Team Logo Jumbo Patch Puzzle - NHL Legends,Steve Yzerman,Detroit Red Wings,False,False,True,,Hockey
+TL-WG,Team Logo Jumbo Patch Puzzle - NHL Legends,Wayne Gretzky,Edmonton Oilers,False,False,True,,Hockey
+TL-BM,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Canada,Brad Marchand,Team Canada,False,False,True,,Hockey
+TL-BP,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Canada,Brayden Point,Team Canada,False,False,True,,Hockey
+TL-CM,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Canada,Connor McDavid,Team Canada,False,False,True,,Hockey
+TL-MA,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Canada,Cale Makar,Team Canada,False,False,True,,Hockey
+TL-MM,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Canada,Mitch Marner,Team Canada,False,False,True,,Hockey
+TL-NM,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Canada,Nathan MacKinnon,Team Canada,False,False,True,,Hockey
+TL-SC,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Canada,Sidney Crosby,Team Canada,False,False,True,,Hockey
+TL-SJ,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Canada,Seth Jarvis,Team Canada,False,False,True,,Hockey
+TL-SR,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Canada,Sam Reinhart,Team Canada,False,False,True,,Hockey
+TL-AB,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Finland,Aleksander Barkov,Team Finland,False,False,True,,Hockey
+TL-AL,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Finland,Artturi Lehkonen,Team Finland,False,False,True,,Hockey
+TL-JU,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Finland,Juuse Saros,Team Finland,False,False,True,,Hockey
+TL-LU,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Finland,Anton Lundell,Team Finland,False,False,True,,Hockey
+TL-MR,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Finland,Mikko Rantanen,Team Finland,False,False,True,,Hockey
+TL-PL,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Finland,Patrik Laine,Team Finland,False,False,True,,Hockey
+TL-RH,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Finland,Roope Hintz,Team Finland,False,False,True,,Hockey
+TL-SA,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Finland,Sebastian Aho,Team Finland,False,False,True,,Hockey
+TL-UL,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Finland,Ukko-Pekka Luukkonen,Team Finland,False,False,True,,Hockey
+TL-AK,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Sweden,Adrian Kempe,Team Sweden,False,False,True,,Hockey
+TL-EP,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Sweden,Elias Pettersson,Team Sweden,False,False,True,,Hockey
+TL-FF,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Sweden,Filip Forsberg,Team Sweden,False,False,True,,Hockey
+TL-FG,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Sweden,Filip Gustavsson,Team Sweden,False,False,True,,Hockey
+TL-JB,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Sweden,Jesper Bratt,Team Sweden,False,False,True,,Hockey
+TL-LR,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Sweden,Lucas Raymond,Team Sweden,False,False,True,,Hockey
+TL-RD,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Sweden,Rasmus Dahlin,Team Sweden,False,False,True,,Hockey
+TL-VH,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Sweden,Victor Hedman,Team Sweden,False,False,True,,Hockey
+TL-WN,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team Sweden,William Nylander,Team Sweden,False,False,True,,Hockey
+TL-AM,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team USA,Auston Matthews,Team USA,False,False,True,,Hockey
+TL-BT,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team USA,Brady Tkachuk,Team USA,False,False,True,,Hockey
+TL-CH,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team USA,Connor Hellebuyck,Team USA,False,False,True,,Hockey
+TL-JE,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team USA,Jack Eichel,Team USA,False,False,True,,Hockey
+TL-JH,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team USA,Jack Hughes,Team USA,False,False,True,,Hockey
+TL-JS,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team USA,Jaccob Slavin,Team USA,False,False,True,,Hockey
+TL-MC,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team USA,Charlie McAvoy,Team USA,False,False,True,,Hockey
+TL-MT,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team USA,Matthew Tkachuk,Team USA,False,False,True,,Hockey
+TL-ZW,Team Logo Jumbo Patch Puzzle - 4 Nations Face-Off Team USA,Zach Werenski,Team USA,False,False,True,,Hockey
+V-AO,Exquisite Collection,Alex Ovechkin,Washington Capitals,False,False,False,,Hockey
+V-CC,Exquisite Collection,Cole Caufield,Montreal Canadiens,False,False,False,,Hockey
+V-CM,Exquisite Collection,Cale Makar,Colorado Avalanche,False,False,False,,Hockey
+V-JE,Exquisite Collection,Jack Eichel,Vegas Golden Knights,False,False,False,,Hockey
+V-MC,Exquisite Collection,Macklin Celebrini,San Jose Sharks,False,False,False,,Hockey
+V-QH,Exquisite Collection,Quinn Hughes,Vancouver Canucks,False,False,False,,Hockey
+R-AL,Exquisite Collection - Rookies,Artyom Levshunov,Chicago Blackhawks,True,False,False,,Hockey
+R-AN,Exquisite Collection - Rookies,Alexander Nikishin,Carolina Hurricanes,True,False,False,,Hockey
+R-CL,Exquisite Collection - Rookies,Cam Lund,San Jose Sharks,True,False,False,,Hockey
+R-CM,Exquisite Collection - Rookies,Carter Mazur,Detroit Red Wings,True,False,False,,Hockey
+R-DD,Exquisite Collection - Rookies,Dalibor Dvorsky,St. Louis Blues,True,False,False,,Hockey
+R-EC,Exquisite Collection - Rookies,Easton Cowan,Toronto Maple Leafs,True,False,False,,Hockey
+R-GP,Exquisite Collection - Rookies,Gabe Perreault,New York Rangers,True,False,False,,Hockey
+R-ID,Exquisite Collection - Rookies,Ivan Demidov,Montreal Canadiens,True,False,False,,Hockey
+R-JK,Exquisite Collection - Rookies,Joakim Kemell,Nashville Predators,True,False,False,,Hockey
+R-JN,Exquisite Collection - Rookies,Jani Nyman,Seattle Kraken,True,False,False,,Hockey
+R-JS,Exquisite Collection - Rookies,Jimmy Snuggerud,St. Louis Blues,True,False,False,,Hockey
+R-LC,Exquisite Collection - Rookies,Luca Cagnoni,San Jose Sharks,True,False,False,,Hockey
+R-MM,Exquisite Collection - Rookies,Michael Misa,San Jose Sharks,True,False,False,,Hockey
+R-MS,Exquisite Collection - Rookies,Matthew Schaefer,New York Islanders,True,False,False,,Hockey
+R-MW,Exquisite Collection - Rookies,Matthew Wood,Nashville Predators,True,False,False,,Hockey
+R-NO,Exquisite Collection - Rookies,Noah Ostlund,Buffalo Sabres,True,False,False,,Hockey
+R-OM,Exquisite Collection - Rookies,Oliver Moore,Chicago Blackhawks,True,False,False,,Hockey
+R-OW,Exquisite Collection - Rookies,Ozzy Wiesblatt,Nashville Predators,True,False,False,,Hockey
+R-RL,Exquisite Collection - Rookies,Ryan Leonard,Washington Capitals,True,False,False,,Hockey
+R-SD,Exquisite Collection - Rookies,Sam Dickinson,San Jose Sharks,True,False,False,,Hockey
+R-SR,Exquisite Collection - Rookies,Sam Rinzel,Chicago Blackhawks,True,False,False,,Hockey
+R-ZB,Exquisite Collection - Rookies,Zeev Buium,Minnesota Wild,True,False,False,,Hockey
+R-ZP,Exquisite Collection - Rookies,Zayne Parekh,Calgary Flames,True,False,False,,Hockey
+EDS-AL,Exquisite Collection Dual Swatch Rookies,Artyom Levshunov,Chicago Blackhawks,True,False,True,,Hockey
+EDS-EC,Exquisite Collection Dual Swatch Rookies,Easton Cowan,Toronto Maple Leafs,True,False,True,,Hockey
+EDS-GP,Exquisite Collection Dual Swatch Rookies,Gabe Perreault,New York Rangers,True,False,True,,Hockey
+EDS-ID,Exquisite Collection Dual Swatch Rookies,Ivan Demidov,Montreal Canadiens,True,False,True,,Hockey
+EDS-JS,Exquisite Collection Dual Swatch Rookies,Jimmy Snuggerud,St. Louis Blues,True,False,True,,Hockey
+EDS-NO,Exquisite Collection Dual Swatch Rookies,Noah Ostlund,Buffalo Sabres,True,False,True,,Hockey
+EDS-RL,Exquisite Collection Dual Swatch Rookies,Ryan Leonard,Washington Capitals,True,False,True,,Hockey
+EDS-ZB,Exquisite Collection Dual Swatch Rookies,Zeev Buium,Minnesota Wild,True,False,True,,Hockey
+EDS-ZP,Exquisite Collection Dual Swatch Rookies,Zayne Parekh,Calgary Flames,True,False,True,,Hockey
+ECE-AF,Exquisite Collection Extra Exquisite,Adam Fox,New York Rangers,False,False,True,,Hockey
+ECE-AS,Exquisite Collection Extra Exquisite,Andrei Svechnikov,Carolina Hurricanes,False,False,True,,Hockey
+ECE-BM,Exquisite Collection Extra Exquisite,Brayden McNabb,Vegas Golden Knights,False,False,True,,Hockey
+ECE-CC,Exquisite Collection Extra Exquisite,Chris Chelios,Detroit Red Wings,False,False,True,,Hockey
+ECE-CK,Exquisite Collection Extra Exquisite,Clayton Keller,Utah Mammoth,False,False,True,,Hockey
+ECE-CM,Exquisite Collection Extra Exquisite,Connor McDavid,Edmonton Oilers,False,False,True,,Hockey
+ECE-DD,Exquisite Collection Extra Exquisite,Drew Doughty,Los Angeles Kings,False,False,True,,Hockey
+ECE-DL,Exquisite Collection Extra Exquisite,Dylan Larkin,Detroit Red Wings,False,False,True,,Hockey
+ECE-DW,Exquisite Collection Extra Exquisite,Doug Weight,St. Louis Blues,False,False,True,,Hockey
+ECE-EP,Exquisite Collection Extra Exquisite,Elias Pettersson,Vancouver Canucks,False,False,True,,Hockey
+ECE-JS,Exquisite Collection Extra Exquisite,Juraj Slafkovsky,Montreal Canadiens,False,False,True,,Hockey
+ECE-KK,Exquisite Collection Extra Exquisite,Kirill Kaprizov,Minnesota Wild,False,False,True,,Hockey
+ECE-KP,Exquisite Collection Extra Exquisite,Keith Primeau,Hartford Whalers,False,False,True,,Hockey
+ECE-LU,Exquisite Collection Extra Exquisite,Linus Ullmark,Ottawa Senators,False,False,True,,Hockey
+ECE-MP,Exquisite Collection Extra Exquisite,Michael Peca,New York Islanders,False,False,True,,Hockey
+ECE-NK,Exquisite Collection Extra Exquisite,Nazem Kadri,Calgary Flames,False,False,True,,Hockey
+ECE-PD,Exquisite Collection Extra Exquisite,Pierre-Luc Dubois,Washington Capitals,False,False,True,,Hockey
+ECE-SA,Exquisite Collection Extra Exquisite,Sid Abel,All Star Team,False,False,True,,Hockey
+ECE-SB,Exquisite Collection Extra Exquisite,Sean Burke,Los Angeles Kings,False,False,True,,Hockey
+ECE-VH,Exquisite Collection Extra Exquisite,Victor Hedman,Tampa Bay Lightning,False,False,True,,Hockey
+ECER-AL,Exquisite Collection Extra Exquisite - Rookies,Artyom Levshunov,Chicago Blackhawks,True,False,True,,Hockey
+ECER-DD,Exquisite Collection Extra Exquisite - Rookies,Dalibor Dvorsky,St. Louis Blues,True,False,True,,Hockey
+ECER-GP,Exquisite Collection Extra Exquisite - Rookies,Gabe Perreault,New York Rangers,True,False,True,,Hockey
+ECER-ID,Exquisite Collection Extra Exquisite - Rookies,Ivan Demidov,Montreal Canadiens,True,False,True,,Hockey
+ECER-JS,Exquisite Collection Extra Exquisite - Rookies,Jimmy Snuggerud,St. Louis Blues,True,False,True,,Hockey
+ECER-NO,Exquisite Collection Extra Exquisite - Rookies,Noah Ostlund,Buffalo Sabres,True,False,True,,Hockey
+ECER-OM,Exquisite Collection Extra Exquisite - Rookies,Oliver Moore,Chicago Blackhawks,True,False,True,,Hockey
+ECER-RL,Exquisite Collection Extra Exquisite - Rookies,Ryan Leonard,Washington Capitals,True,False,True,,Hockey
+ECER-ZB,Exquisite Collection Extra Exquisite - Rookies,Zeev Buium,Minnesota Wild,True,False,True,,Hockey
+ECER-ZP,Exquisite Collection Extra Exquisite - Rookies,Zayne Parekh,Calgary Flames,True,False,True,,Hockey
+EM-AM,Exquisite Collection Materials,Auston Matthews,Toronto Maple Leafs,False,False,True,,Hockey
+EM-BP,Exquisite Collection Materials,Brayden Point,Tampa Bay Lightning,False,False,True,,Hockey
+EM-CC,Exquisite Collection Materials,Corey Crawford,Chicago Blackhawks,False,False,True,,Hockey
+EM-CM,Exquisite Collection Materials,Connor McDavid,Edmonton Oilers,False,False,True,,Hockey
+EM-DP,Exquisite Collection Materials,David Pastrnak,Boston Bruins,False,False,True,,Hockey
+EM-JH,Exquisite Collection Materials,Jack Hughes,New Jersey Devils,False,False,True,,Hockey
+EM-JM,Exquisite Collection Materials,J.T. Miller,New York Rangers,False,False,True,,Hockey
+EM-LR,Exquisite Collection Materials,Lucas Raymond,Detroit Red Wings,False,False,True,,Hockey
+EM-MS,Exquisite Collection Materials,Mark Scheifele,Winnipeg Jets,False,False,True,,Hockey
+EM-NH,Exquisite Collection Materials,Nico Hischier,New Jersey Devils,False,False,True,,Hockey
+EM-NK,Exquisite Collection Materials,Nikita Kucherov,Tampa Bay Lightning,False,False,True,,Hockey
+EM-RD,Exquisite Collection Materials,Rasmus Dahlin,Buffalo Sabres,False,False,True,,Hockey
+EM-TD,Exquisite Collection Materials,Thatcher Demko,Vancouver Canucks,False,False,True,,Hockey
+EM-WN,Exquisite Collection Materials,William Nylander,Toronto Maple Leafs,False,False,True,,Hockey
+EM-ZC,Exquisite Collection Materials,Zdeno Chara,Boston Bruins,False,False,True,,Hockey
+M-AO,Exquisite Collection Moments,Alex Ovechkin,Washington Capitals,False,False,False,,Hockey
+M-EM,Exquisite Collection Moments,Evgeni Malkin,Pittsburgh Penguins,False,False,False,,Hockey
+M-ID,Exquisite Collection Moments,Ivan Demidov,Montreal Canadiens,True,False,False,,Hockey
+M-JE,Exquisite Collection Moments,Joel Eriksson Ek,Minnesota Wild,False,False,False,,Hockey
+M-JQ,Exquisite Collection Moments,Jonathan Quick,New York Rangers,False,False,False,,Hockey
+M-NM,Exquisite Collection Moments,Nathan MacKinnon,Colorado Avalanche,False,False,False,,Hockey
+M-RL,Exquisite Collection Moments,Ryan Leonard,Washington Capitals,True,False,False,,Hockey
+M-SC,Exquisite Collection Moments,Sidney Crosby,Pittsburgh Penguins,False,False,False,,Hockey
+RDD-AL,Exquisite Collection Rookie Draft Day,Artyom Levshunov,Chicago Blackhawks,True,False,False,,Hockey
+RDD-AS,Exquisite Collection Rookie Draft Day,Axel Sandin-Pellikka,Detroit Red Wings,True,False,False,,Hockey
+RDD-DD,Exquisite Collection Rookie Draft Day,Dalibor Dvorsky,St. Louis Blues,True,False,False,,Hockey
+RDD-GP,Exquisite Collection Rookie Draft Day,Gabe Perreault,New York Rangers,True,False,False,,Hockey
+RDD-ID,Exquisite Collection Rookie Draft Day,Ivan Demidov,Montreal Canadiens,True,False,False,,Hockey
+RDD-JS,Exquisite Collection Rookie Draft Day,Jimmy Snuggerud,St. Louis Blues,True,False,False,,Hockey
+RDD-MM,Exquisite Collection Rookie Draft Day,Michael Misa,San Jose Sharks,True,False,False,,Hockey
+RDD-NO,Exquisite Collection Rookie Draft Day,Noah Ostlund,Buffalo Sabres,True,False,False,,Hockey
+RDD-RL,Exquisite Collection Rookie Draft Day,Ryan Leonard,Washington Capitals,True,False,False,,Hockey
+RDD-ZB,Exquisite Collection Rookie Draft Day,Zeev Buium,Minnesota Wild,True,False,False,,Hockey
+RDD-ZP,Exquisite Collection Rookie Draft Day,Zayne Parekh,Calgary Flames,True,False,False,,Hockey
+RP-AL,Exquisite Collection Rookie Patch,Artyom Levshunov,Chicago Blackhawks,True,False,True,,Hockey
+RP-CD,Exquisite Collection Rookie Patch,Colton Dach,Chicago Blackhawks,True,False,True,,Hockey
+RP-CM,Exquisite Collection Rookie Patch,Carter Mazur,Detroit Red Wings,True,False,True,,Hockey
+RP-DD,Exquisite Collection Rookie Patch,Dalibor Dvorsky,St. Louis Blues,True,False,True,,Hockey
+RP-GP,Exquisite Collection Rookie Patch,Gabe Perreault,New York Rangers,True,False,True,,Hockey
+RP-ID,Exquisite Collection Rookie Patch,Ivan Demidov,Montreal Canadiens,True,False,True,,Hockey
+RP-JK,Exquisite Collection Rookie Patch,Joakim Kemell,Nashville Predators,True,False,True,,Hockey
+RP-JS,Exquisite Collection Rookie Patch,Jimmy Snuggerud,St. Louis Blues,True,False,True,,Hockey
+RP-MM,Exquisite Collection Rookie Patch,Michael Misa,San Jose Sharks,True,False,True,,Hockey
+RP-OM,Exquisite Collection Rookie Patch,Oliver Moore,Chicago Blackhawks,True,False,True,,Hockey
+RP-OW,Exquisite Collection Rookie Patch,Ozzy Wiesblatt,Nashville Predators,True,False,True,,Hockey
+RP-RL,Exquisite Collection Rookie Patch,Ryan Leonard,Washington Capitals,True,False,True,,Hockey
+RP-RS,Exquisite Collection Rookie Patch,Ryan Suzuki,Carolina Hurricanes,True,False,True,,Hockey
+RP-ZB,Exquisite Collection Rookie Patch,Zeev Buium,Minnesota Wild,True,False,True,,Hockey
+RP-ZP,Exquisite Collection Rookie Patch,Zayne Parekh,Calgary Flames,True,False,True,,Hockey
+EJ-AL,Exquisite Collection Rookie Jumbo Patch,Artyom Levshunov,Chicago Blackhawks,True,False,True,,Hockey
+EJ-ID,Exquisite Collection Rookie Jumbo Patch,Ivan Demidov,Montreal Canadiens,True,False,True,,Hockey
+EJ-JS,Exquisite Collection Rookie Jumbo Patch,Jimmy Snuggerud,St. Louis Blues,True,False,True,,Hockey
+EJ-RL,Exquisite Collection Rookie Jumbo Patch,Ryan Leonard,Washington Capitals,True,False,True,,Hockey
+EJ-ZP,Exquisite Collection Rookie Jumbo Patch,Zayne Parekh,Calgary Flames,True,False,True,,Hockey
+ESC-AO,Exquisite Collection Stanley Cup Heroes,Alex Ovechkin,Washington Capitals,False,False,False,,Hockey
+ESC-BL,Exquisite Collection Stanley Cup Heroes,Brian Leetch,New York Rangers,False,False,False,,Hockey
+ESC-BM,Exquisite Collection Stanley Cup Heroes,Brad Marchand,Boston Bruins,False,False,False,,Hockey
+ESC-BO,Exquisite Collection Stanley Cup Heroes,Bobby Orr,Boston Bruins,False,False,False,,Hockey
+ESC-BP,Exquisite Collection Stanley Cup Heroes,Brayden Point,Tampa Bay Lightning,False,False,False,,Hockey
+ESC-EM,Exquisite Collection Stanley Cup Heroes,Evgeni Malkin,Pittsburgh Penguins,False,False,False,,Hockey
+ESC-FM,Exquisite Collection Stanley Cup Heroes,Frank Mahovlich,Toronto Maple Leafs,False,False,False,,Hockey
+ESC-JB,Exquisite Collection Stanley Cup Heroes,Jean Beliveau,Montreal Canadiens,False,False,False,,Hockey
+ESC-JS,Exquisite Collection Stanley Cup Heroes,Joe Sakic,Colorado Avalanche,False,False,False,,Hockey
+ESC-MB,Exquisite Collection Stanley Cup Heroes,Mike Bossy,New York Islanders,False,False,False,,Hockey
+ESC-ML,Exquisite Collection Stanley Cup Heroes,Mario Lemieux,Pittsburgh Penguins,False,False,False,,Hockey
+ESC-MS,Exquisite Collection Stanley Cup Heroes,Mark Stone,Vegas Golden Knights,False,False,False,,Hockey
+ESC-NK,Exquisite Collection Stanley Cup Heroes,Nikita Kucherov,Tampa Bay Lightning,False,False,False,,Hockey
+ESC-PC,Exquisite Collection Stanley Cup Heroes,Paul Coffey,Edmonton Oilers,False,False,False,,Hockey
+ESC-PK,Exquisite Collection Stanley Cup Heroes,Patrick Kane,Chicago Blackhawks,False,False,False,,Hockey
+ESC-PR,Exquisite Collection Stanley Cup Heroes,Patrick Roy,Montreal Canadiens,False,False,False,,Hockey
+ESC-SB,Exquisite Collection Stanley Cup Heroes,Sam Bennett,Florida Panthers,False,False,False,,Hockey
+ESC-SC,Exquisite Collection Stanley Cup Heroes,Sidney Crosby,Pittsburgh Penguins,False,False,False,,Hockey
+ESC-WG,Exquisite Collection Stanley Cup Heroes,Wayne Gretzky,Edmonton Oilers,False,False,False,,Hockey
+ESC-YC,Exquisite Collection Stanley Cup Heroes,Yvan Cournoyer,Montreal Canadiens,False,False,False,,Hockey
