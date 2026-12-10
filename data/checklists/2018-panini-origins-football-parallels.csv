@@ -1,0 +1,70 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Red,299,False,False
+Base,Orange,175,False,False
+Base,Blue,99,False,False
+Base,Turquoise,25,False,False
+Base,Purple,13,False,False
+Base,Gold,10,False,False
+Base,Green,5,False,False
+Base,Black,1,False,False
+Base,Printing Plates,1,False,False
+Rookie Jumbo Patch Autographs,Red,,True,True
+Rookie Jumbo Patch Autographs,Blue,49,True,True
+Rookie Jumbo Patch Autographs,Turquoise,25,True,True
+Rookie Jumbo Patch Autographs,Gold,10,True,True
+Rookie Jumbo Patch Autographs,Green,5,True,True
+Rookie Jumbo Patch Autographs,Nike Swoosh,1,True,True
+Origins Autographs Bronze Ink,Silver Ink,25,True,False
+Origins Autographs Bronze Ink,Gold Ink,1,True,False
+Rookie Autographs,Red,,True,False
+Rookie Autographs,Blue,,True,False
+Rookie Autographs,Purple,32,True,False
+Rookie Autographs,Turquoise,,True,False
+Rookie Autographs,Gold,,True,False
+Rookie Autographs,Green,,True,False
+Rookie Autographs,Black,1,True,False
+Quad Rookie Autographs,Black,1,True,False
+Passing Stars Signatures,Black,1,True,False
+Receiving Stars Signatures,Black,1,True,False
+Rushing Stars Signatures,Black,1,True,False
+Rookie Booklet Patch Auto,Gold,10,True,True
+Rookie Booklet Patch Auto,Gloves,2,True,True
+Rookie Booklet Patch Auto,NFL Shield,1,True,True
+Rookie Booklet Patch Auto,NFL Tag,1,True,True
+Rookie Stars Dual Signatures Booklet,Gold,5,True,False
+Rookie Stars Dual Signatures Booklet,Green,2,True,False
+Rookie Stars Dual Signatures Booklet,Black,1,True,False
+Six Star Signatures Booklet,Gold,5,True,False
+Six Star Signatures Booklet,Black,1,True,False
+Future Fabrics,Gold,10,False,True
+Future Fabrics,Green,5,False,True
+Future Fabrics,Black,1,False,True
+Hometown Roots Relics,Gold,10,False,True
+Hometown Roots Relics,Green,5,False,True
+Hometown Roots Relics,Black,1,False,True
+Origins of Greatness Dual Relics,Gold,10,False,True
+Origins of Greatness Dual Relics,Green,5,False,True
+Origins of Greatness Dual Relics,Black,1,False,True
+Rise to the Hall Relics,Gold,10,False,True
+Rise to the Hall Relics,Green,5,False,True
+Rise to the Hall Relics,Black,1,False,True
+Rookie Jumbo Jerseys,Red,99,False,True
+Rookie Jumbo Jerseys,Orange,75,False,True
+Rookie Jumbo Jerseys,Blue,49,False,True
+Rookie Jumbo Jerseys,Turquoise,25,False,True
+Rookie Jumbo Jerseys,Gold,10,False,True
+Rookie Jumbo Jerseys,Green,5,False,True
+Rookie Jumbo Jerseys,Black,1,False,True
+Rookie Jumbo Jerseys,Laundry Tag,1,False,True
+Rookie Jumbo Jerseys,NFL Shield,1,False,True
+Rookie Jumbo Jerseys,Nike Swoosh,1,False,True
+Rookie Patches,Red,99,False,True
+Rookie Patches,Orange,75,False,True
+Rookie Patches,Blue,49,False,True
+Rookie Patches,Turquoise,25,False,True
+Rookie Patches,Gold,10,False,True
+Rookie Patches,Green,5,False,True
+Rookie Patches,Black,1,False,True
+Rookie Patches,NFLPA Tag,1,False,True
+Rookie Patches,NFL Shield,1,False,True
+Rookie Patches,Nike Swoosh,1,False,True

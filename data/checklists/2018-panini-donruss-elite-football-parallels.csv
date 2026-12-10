@@ -1,0 +1,117 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Red,299,False,False
+Base Rookies,Red,199,False,False
+Base,Purple,99,False,False
+Base Rookies,Purple,99,False,False
+Base,Orange,49,False,False
+Base Rookies,Orange,25,False,False
+Base,Blue,10,False,False
+Base Rookies,Blue,10,False,False
+Base,Gold,5,False,False
+Base Rookies,Gold,5,False,False
+Base,Black,1,False,False
+Base Rookies,Black,1,False,False
+Base,Green,,False,False
+Base Rookies,Green,,False,False
+Base,Pink,,False,False
+Base Rookies,Pink,,False,False
+Base,Aspirations,99,False,False
+Base Rookies,Aspirations,99,False,False
+Base,Status,99,False,False
+Base Rookies,Status,99,False,False
+Base,Aspirations Die-Cut,24,False,False
+Base Rookies,Aspirations Die-Cut,24,False,False
+Base,Status Die-Cut,24,False,False
+Base Rookies,Status Die-Cut,24,False,False
+Dual Threats,Base,299,False,False
+Dual Threats,Green,,False,False
+Dual Threats,Pink,,False,False
+Dual Threats,Red,99,False,False
+Dual Threats,Purple,75,False,False
+Dual Threats,Orange,25,False,False
+Dual Threats,Blue,10,False,False
+Dual Threats,Gold,5,False,False
+Dual Threats,Black,1,False,False
+Field Vision,Base,299,False,False
+Field Vision,Green,,False,False
+Field Vision,Pink,,False,False
+Field Vision,Red,99,False,False
+Field Vision,Purple,75,False,False
+Field Vision,Orange,25,False,False
+Field Vision,Blue,10,False,False
+Field Vision,Gold,5,False,False
+Field Vision,Black,1,False,False
+Primary Colors,Base,299,False,False
+Primary Colors,Green,,False,False
+Primary Colors,Pink,,False,False
+Primary Colors,Red,99,False,False
+Primary Colors,Purple,75,False,False
+Primary Colors,Orange,25,False,False
+Primary Colors,Blue,10,False,False
+Primary Colors,Gold,5,False,False
+Primary Colors,Black,1,False,False
+Face to Face,Base,299,False,False
+Face to Face,Green,,False,False
+Face to Face,Pink,,False,False
+Face to Face,Red,99,False,False
+Face to Face,Purple,75,False,False
+Face to Face,Orange,25,False,False
+Face to Face,Blue,10,False,False
+Face to Face,Gold,5,False,False
+Face to Face,Black,1,False,False
+Spellbound,Base,299,False,False
+Spellbound,Green,,False,False
+Spellbound,Pink,,False,False
+Spellbound,Red,99,False,False
+Spellbound,Purple,75,False,False
+Spellbound,Orange,25,False,False
+Spellbound,Blue,10,False,False
+Spellbound,Gold,5,False,False
+Spellbound,Black,1,False,False
+Captain Clutch,Gold,10,False,False
+Captain Clutch,Black,1,False,False
+Elite Deck,Gold,10,False,False
+Elite Deck,Black,1,False,False
+Hard Hats,Gold,10,False,False
+Hard Hats,Black,1,False,False
+Rookie Elitist,Gold,10,False,False
+Rookie Elitist,Black,1,False,False
+Title Waves,Gold,10,False,False
+Title Waves,Black,1,False,False
+Pen Pals Autographs,Gold Ink,,True,False
+Pen Pals Autographs,Blue Ink,99,True,False
+Pen Pals Autographs,Green Ink,10,True,False
+Pen Pals Autographs,Red Ink,5,True,False
+Pen Pals Duals,Gold Ink,,True,False
+Pen Pals Duals,Blue Ink,49,True,False
+Pen Pals Duals,Green Ink,10,True,False
+Pen Pals Duals,Red Ink,5,True,False
+Turn of the Century Autographs,Red,,True,False
+Turn of the Century Autographs,Purple,,True,False
+Turn of the Century Autographs,Orange,,True,False
+Turn of the Century Autographs,Blue,,True,False
+Turn of the Century Autographs,Gold,,True,False
+Turn of the Century Autographs,Black,1,True,False
+Elite Rookie Autographs,Red,,True,False
+Elite Rookie Autographs,Purple,,True,False
+Elite Rookie Autographs,Orange,,True,False
+Elite Rookie Autographs,Blue,,True,False
+Elite Rookie Autographs,Gold,,True,False
+Elite Rookie Autographs,Black,1,True,False
+Elite Signatures,Black,1,True,False
+Impact Impressions Autographs,Black,1,True,False
+Passing the Torch Signatures,Black,1,True,False
+Passing the Torch Signatures Doubles,Black,1,True,False
+Family Ties Signatures,Black,1,True,False
+Team Lineage Signatures,Black,1,True,False
+Back to the Future Signatures,Black,1,True,False
+Craftsman Jerseys,Prime,49,False,True
+Elite Coverage Relics,Prime,49,False,True
+Epic Materials,Base,99,False,True
+Epic Materials,Prime,5,False,True
+Prime Targets Relics,Base,49,False,True
+Prime Targets Relics,Prime,5,False,True
+Throwback Threads Singles,Base,99,False,True
+Throwback Threads Singles,Prime,15,False,True
+Throwback Threads Doubles,Base,25,False,True
+Throwback Threads Doubles,Prime,5,False,True

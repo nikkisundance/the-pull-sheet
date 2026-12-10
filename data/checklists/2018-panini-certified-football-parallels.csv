@@ -1,0 +1,104 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Mirror,499,False,False
+Base,Orange,225,False,False
+Base,Red,99,False,False
+Base,Blue,50,False,False
+Base,Gold,25,False,False
+Base,Purple,10,False,False
+Base,Green,5,False,False
+Base,Black,1,False,False
+Immortals,Base,999,False,False
+Rookies,Base,999,False,False
+Certified Champions,Red,99,False,False
+Certified Champions,Blue,50,False,False
+Certified Champions,Gold,25,False,False
+Certified Champions,Purple,10,False,False
+Certified Champions,Green,5,False,False
+Certified Champions,Black,1,False,False
+Certified Diamonds,Red,99,False,False
+Certified Diamonds,Blue,50,False,False
+Certified Diamonds,Gold,25,False,False
+Certified Diamonds,Purple,10,False,False
+Certified Diamonds,Green,5,False,False
+Certified Diamonds,Black,1,False,False
+Certified Seal of Approval,Red,99,False,False
+Certified Seal of Approval,Blue,50,False,False
+Certified Seal of Approval,Gold,25,False,False
+Certified Seal of Approval,Purple,10,False,False
+Certified Seal of Approval,Green,5,False,False
+Certified Seal of Approval,Black,1,False,False
+Gold Team,Red,99,False,False
+Gold Team,Blue,50,False,False
+Gold Team,Gold,25,False,False
+Gold Team,Purple,10,False,False
+Gold Team,Green,5,False,False
+Gold Team,Black,1,False,False
+Gold Team Gold Etch,Base,25,False,False
+Gold Team Gold Etch,Etch Purple,10,False,False
+Gold Team Gold Etch,Etch Green,5,False,False
+Gold Team Gold Etch,Etch Black,1,False,False
+New Generation Jerseys Mirror,Orange,399,False,False
+New Generation Jerseys Mirror,Red,299,False,False
+New Generation Jerseys Mirror,Blue,50,False,False
+New Generation Jerseys Mirror,Gold,25,False,False
+New Generation Jerseys Mirror,Purple,10,False,False
+New Generation Jerseys Mirror,Green,5,False,False
+New Generation Jerseys Mirror,Black,1,False,False
+Freshman Fabric Mirror Signatures,Mirror Orange,399,True,True
+Freshman Fabric Mirror Signatures,Mirror Red,249,True,True
+Freshman Fabric Mirror Signatures,Mirror Blue,50,True,True
+Freshman Fabric Mirror Signatures,Mirror Gold,25,True,True
+Freshman Fabric Mirror Signatures,Mirror Green,5,True,True
+Freshman Fabric Mirror Signatures,Mirror Purple,10,True,True
+Freshman Fabric Mirror Signatures,Mirror Black,1,True,True
+Freshman Fabric Mirror Signatures,Etch Gold,25,True,True
+Freshman Fabric Mirror Signatures,Etch Purple,10,True,True
+Freshman Fabric Mirror Signatures,Etch Green,5,True,True
+Freshman Fabric Mirror Signatures,Etch Black,1,True,True
+Rookies Autograph Gold Etch,Base,25,True,False
+Rookies Autograph Gold Etch,Etch Purple,10,True,False
+Rookies Autograph Gold Etch,Etch Green,5,True,False
+Rookies Autograph Gold Etch,Etch Black,1,True,False
+Mirror Signatures Purple,Red,60,True,False
+Mirror Signatures Purple,Gold,25,True,False
+Mirror Signatures Purple,Blue,50,True,False
+Mirror Signatures Purple,Green,5,True,False
+Mirror Signatures Purple,Black,1,True,False
+Certified Potential Signatures,Base,99,True,False
+Certified Potential Signatures,Red,75,True,False
+Certified Potential Signatures,Blue,50,True,False
+Certified Potential Signatures,Gold,25,True,False
+Certified Potential Signatures,Purple,10,True,False
+Certified Potential Signatures,Green,5,True,False
+Certified Potential Signatures,Black,1,True,False
+Fabric of the Game Signatures,Prime,25,True,True
+Gold Team Signatures,Base,10,True,False
+Gold Team Signatures,Mirror Black,1,True,False
+Gold Team Signatures Etch,Base,10,True,False
+Gold Team Signatures Etch,Etch Black,1,True,False
+Gridiron Signatures,Base,99,True,False
+Gridiron Signatures,Red,75,True,False
+Gridiron Signatures,Blue,50,True,False
+Gridiron Signatures,Gold,25,True,False
+Gridiron Signatures,Purple,10,True,False
+Gridiron Signatures,Green,5,True,False
+Gridiron Signatures,Black,1,True,False
+Rookie Roll Call Signatures,Mirror Gold,25,True,False
+Rookie Roll Call Signatures,Mirror Purple,10,True,False
+Rookie Roll Call Signatures,Mirror Green,5,True,False
+Rookie Roll Call Signatures,Mirror Black,1,True,False
+Certified Gamers Relics,Mirror Orange,149,False,True
+Certified Gamers Relics,Mirror Red,99,False,True
+Certified Gamers Relics,Mirror Blue,50,False,True
+Certified Gamers Relics,Mirror Gold,25,False,True
+Certified Gamers Relics,Mirror Purple,10,False,True
+Certified Gamers Relics,Mirror Green,5,False,True
+Certified Gamers Relics,Mirror Black,1,False,True
+Clutch Performers Relics,Mirror Orange,199,False,True
+Clutch Performers Relics,Mirror Red,99,False,True
+Clutch Performers Relics,Mirror Blue,50,False,True
+Clutch Performers Relics,Mirror Gold,25,False,True
+Clutch Performers Relics,Mirror Purple,10,False,True
+Clutch Performers Relics,Mirror Green,5,False,True
+Clutch Performers Relics,Mirror Black,1,False,True
+Fabric of the Game,Prime,49,False,True
