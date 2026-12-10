@@ -832,9 +832,11 @@ h3.subset-heading .subset-count {
 /* Static prose pages (About, Privacy) */
 .prose { max-width: 720px; }
 .prose h3 { margin-top: 1.75rem; margin-bottom: 0.5rem; font-size: 1.1rem; }
-.prose p, .prose ul { line-height: 1.6; color: var(--text); }
+.prose p, .prose ul, .prose dl { line-height: 1.6; color: var(--text); }
 .prose ul { padding-left: 1.25rem; }
 .prose li { margin-bottom: 0.5rem; }
+.prose dt { font-weight: 600; margin-top: 1rem; }
+.prose dd { margin-left: 0; margin-top: 0.15rem; }
 
 /* Back to top */
 .back-to-top {

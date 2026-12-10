@@ -1,7 +1,7 @@
 from django.contrib.sitemaps import Sitemap
 from django.urls import reverse
 
-from .models import Card, Set
+from .models import Set
 
 
 class StaticViewSitemap(Sitemap):
@@ -21,15 +21,3 @@ class SetSitemap(Sitemap):
 
     def items(self):
         return Set.objects.only('pk', 'slug')
-
-
-class CardSitemap(Sitemap):
-    # Keeps each sitemap page (and Google's per-request crawl budget) small;
-    # django.contrib.sitemaps automatically splits this into multiple
-    # sitemap-cards.xml?p=N pages, indexed from sitemap.xml.
-    limit = 20000
-    changefreq = 'monthly'
-    priority = 0.5
-
-    def items(self):
-        return Card.objects.only('pk', 'slug')
