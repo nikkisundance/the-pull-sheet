@@ -3,6 +3,8 @@
 
 {% block title %}{{ card }} - My Pull Sheet{% endblock %}
 
+{% block canonical_url %}https://mypullsheet.com{{ card.get_absolute_url }}{% endblock %}
+
 {% block meta_description %}{% filter truncatechars:160 %}{{ card.set }} #{{ card.card_number }} {{ card.subset }}{% if card.players.all %} — {% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% endfor %}{% endif %}. Print runs, parallels, and variations on My Pull Sheet.{% endfilter %}{% endblock %}
 
 {% block og_title %}{{ card }}{% endblock %}
