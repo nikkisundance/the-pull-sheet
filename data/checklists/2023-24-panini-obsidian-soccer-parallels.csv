@@ -1,0 +1,154 @@
+subset,name,print_run,is_autograph,is_relic
+Atomic Material,Electric Etch Blue Finite,1,False,True
+Atomic Material,Electric Etch Green,,False,True
+Atomic Material,Electric Etch Orange,,False,True
+Atomic Material,Electric Etch Purple,,False,True
+Atomic Material,Electric Etch Red,,False,True
+Atomic Material,Electric Etch Red Flood,,False,True
+Atomic Material,Electric Etch Red Pulsar,49,False,True
+Atomic Material,Electric Etch Yellow,,False,True
+Aurora Autographs,Electric Etch Blue Finite,1,True,False
+Aurora Autographs,Electric Etch Green,,True,False
+Aurora Autographs,Electric Etch Orange,,True,False
+Aurora Autographs,Electric Etch Purple,,True,False
+Aurora Autographs,Electric Etch Red,,True,False
+Aurora Autographs,Electric Etch Red Flood,,True,False
+Aurora Autographs,Electric Etch Red Pulsar,,True,False
+Aurora Autographs,Electric Etch Yellow,,True,False
+Base,Electric Etch Blue,20,False,False
+Base,Electric Etch Blue Finite,1,False,False
+Base,Electric Etch Contra,9,False,False
+Base,Electric Etch Gold Flood,10,False,False
+Base,Electric Etch Green,5,False,False
+Base,Electric Etch Neon Blue Flood,15,False,False
+Base,Electric Etch Neon Green Flood,3,False,False
+Base,Electric Etch Orange,40,False,False
+Base,Electric Etch Purple Flood,25,False,False
+Base,Electric Etch Red Crystals,30,False,False
+Base,Electric Etch Red Flood,10,False,False
+Base,Electric Etch Red Pulsar,49,False,False
+Base,Electric Etch White Pulsar,11,False,False
+Cutting Edge,Electric Etch Blue Finite,1,False,True
+Cutting Edge,Electric Etch Green,,False,True
+Cutting Edge,Electric Etch Orange,,False,True
+Cutting Edge,Electric Etch Purple,,False,True
+Cutting Edge,Electric Etch Red,,False,True
+Cutting Edge,Electric Etch Red Flood,,False,True
+Cutting Edge,Electric Etch Red Pulsar,49,False,True
+Cutting Edge,Electric Etch Yellow,,False,True
+Dual Jersey Ink,Electric Etch Blue Finite,1,True,True
+Dual Jersey Ink,Electric Etch Green,,True,True
+Dual Jersey Ink,Electric Etch Orange,,True,True
+Dual Jersey Ink,Electric Etch Purple,,True,True
+Dual Jersey Ink,Electric Etch Red,,True,True
+Dual Jersey Ink,Electric Etch Red Flood,,True,True
+Dual Jersey Ink,Electric Etch Red Pulsar,,True,True
+Dual Jersey Ink,Electric Etch Yellow,,True,True
+Equinox,Electric Etch Blue,30,False,False
+Equinox,Electric Etch Blue Finite,1,False,False
+Equinox,Electric Etch Contra,9,False,False
+Equinox,Electric Etch Green,5,False,False
+Equinox,Electric Etch Orange,99,False,False
+Equinox,Electric Etch Purple,49,False,False
+Equinox,Electric Etch Red Crystals,30,False,False
+Equinox,Electric Etch Red Flood,10,False,False
+Equinox,Electric Etch Red Pulsar,75,False,False
+Equinox,Electric Etch White Pulsar,11,False,False
+Equinox,Electric Etch Yellow,10,False,False
+Eruption,Electric Etch Blue Finite,1,False,True
+Eruption,Electric Etch Green,,False,True
+Eruption,Electric Etch Orange,,False,True
+Eruption,Electric Etch Purple,,False,True
+Eruption,Electric Etch Red,,False,True
+Eruption,Electric Etch Red Flood,,False,True
+Eruption,Electric Etch Red Pulsar,49,False,True
+Eruption,Electric Etch Yellow,,False,True
+Galaxy Gear,Electric Etch Blue Finite,1,False,True
+Galaxy Gear,Electric Etch Green,,False,True
+Galaxy Gear,Electric Etch Orange,,False,True
+Galaxy Gear,Electric Etch Purple,,False,True
+Galaxy Gear,Electric Etch Red,,False,True
+Galaxy Gear,Electric Etch Red Flood,,False,True
+Galaxy Gear,Electric Etch Red Pulsar,,False,True
+Galaxy Gear,Electric Etch Yellow,,False,True
+Jersey Autographs,Electric Etch Blue Finite,1,True,True
+Jersey Autographs,Electric Etch Green,,True,True
+Jersey Autographs,Electric Etch Orange,,True,True
+Jersey Autographs,Electric Etch Purple,,True,True
+Jersey Autographs,Electric Etch Red,,True,True
+Jersey Autographs,Electric Etch Red Flood,,True,True
+Jersey Autographs,Electric Etch Red Pulsar,,True,True
+Jersey Autographs,Electric Etch Yellow,,True,True
+Lightning Strike,Electric Etch Blue Finite,1,True,False
+Lightning Strike,Electric Etch Green,,True,False
+Lightning Strike,Electric Etch Orange,,True,False
+Lightning Strike,Electric Etch Purple,,True,False
+Lightning Strike,Electric Etch Red,,True,False
+Lightning Strike,Electric Etch Red Flood,,True,False
+Lightning Strike,Electric Etch Red Pulsar,,True,False
+Lightning Strike,Electric Etch Yellow,,True,False
+Matrix Material Autographs,Electric Etch Blue Finite,1,True,True
+Matrix Material Autographs,Electric Etch Green,,True,True
+Matrix Material Autographs,Electric Etch Orange,,True,True
+Matrix Material Autographs,Electric Etch Purple,,True,True
+Matrix Material Autographs,Electric Etch Red,,True,True
+Matrix Material Autographs,Electric Etch Red Flood,,True,True
+Matrix Material Autographs,Electric Etch Red Pulsar,,True,True
+Matrix Material Autographs,Electric Etch Yellow,,True,True
+Supernova,Electric Etch Blue,30,False,False
+Supernova,Electric Etch Blue Finite,1,False,False
+Supernova,Electric Etch Contra,9,False,False
+Supernova,Electric Etch Green,5,False,False
+Supernova,Electric Etch Orange,99,False,False
+Supernova,Electric Etch Purple,49,False,False
+Supernova,Electric Etch Red Crystals,30,False,False
+Supernova,Electric Etch Red Flood,10,False,False
+Supernova,Electric Etch Red Pulsar,75,False,False
+Supernova,Electric Etch White Pulsar,11,False,False
+Supernova,Electric Etch Yellow,10,False,False
+Trifecta Material,Electric Etch Blue Finite,1,False,True
+Trifecta Material,Electric Etch Green,,False,True
+Trifecta Material,Electric Etch Orange,,False,True
+Trifecta Material,Electric Etch Purple,,False,True
+Trifecta Material,Electric Etch Red,,False,True
+Trifecta Material,Electric Etch Red Flood,,False,True
+Trifecta Material,Electric Etch Red Pulsar,,False,True
+Trifecta Material,Electric Etch Yellow,,False,True
+Tunnel Vision,Electric Etch Blue,30,False,False
+Tunnel Vision,Electric Etch Blue Finite,1,False,False
+Tunnel Vision,Electric Etch Contra,9,False,False
+Tunnel Vision,Electric Etch Green,5,False,False
+Tunnel Vision,Electric Etch Orange,99,False,False
+Tunnel Vision,Electric Etch Purple,49,False,False
+Tunnel Vision,Electric Etch Red Crystals,30,False,False
+Tunnel Vision,Electric Etch Red Flood,10,False,False
+Tunnel Vision,Electric Etch Red Pulsar,75,False,False
+Tunnel Vision,Electric Etch White Pulsar,11,False,False
+Tunnel Vision,Electric Etch Yellow,10,False,False
+Vitreous,Electric Etch Blue,30,False,False
+Vitreous,Electric Etch Blue Finite,1,False,False
+Vitreous,Electric Etch Contra,9,False,False
+Vitreous,Electric Etch Green,5,False,False
+Vitreous,Electric Etch Orange,99,False,False
+Vitreous,Electric Etch Purple,49,False,False
+Vitreous,Electric Etch Red Crystals,30,False,False
+Vitreous,Electric Etch Red Flood,10,False,False
+Vitreous,Electric Etch Red Pulsar,75,False,False
+Vitreous,Electric Etch White Pulsar,11,False,False
+Vitreous,Electric Etch Yellow,10,False,False
+Volcanic Material Signatures,Electric Etch Blue Finite,1,True,True
+Volcanic Material Signatures,Electric Etch Green,,True,True
+Volcanic Material Signatures,Electric Etch Orange,,True,True
+Volcanic Material Signatures,Electric Etch Purple,,True,True
+Volcanic Material Signatures,Electric Etch Red,,True,True
+Volcanic Material Signatures,Electric Etch Red Flood,,True,True
+Volcanic Material Signatures,Electric Etch Red Pulsar,,True,True
+Volcanic Material Signatures,Electric Etch Yellow,,True,True
+Volcanic Signatures,Electric Etch Blue Finite,1,True,False
+Volcanic Signatures,Electric Etch Green,,True,False
+Volcanic Signatures,Electric Etch Orange,,True,False
+Volcanic Signatures,Electric Etch Purple,,True,False
+Volcanic Signatures,Electric Etch Red,,True,False
+Volcanic Signatures,Electric Etch Red Flood,,True,False
+Volcanic Signatures,Electric Etch Red Pulsar,,True,False
+Volcanic Signatures,Electric Etch Yellow,,True,False

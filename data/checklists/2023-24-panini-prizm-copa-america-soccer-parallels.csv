@@ -1,0 +1,86 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Black,1,False,False
+Base,Black Pulsar,1,False,False
+Base,Blue,110,False,False
+Base,Blue Pulsar,75,False,False
+Base,Blue Shimmer,7,False,False
+Base,Blue Wave,199,False,False
+Base,Elephant,,False,False
+Base,Gold,10,False,False
+Base,Gold Pulsar,10,False,False
+Base,Gold Wave,1,False,False
+Base,Green,5,False,False
+Base,Green Ice,,False,False
+Base,Green Pulsar,5,False,False
+Base,Green Wave,,False,False
+Base,Hyper,,False,False
+Base,Ice,,False,False
+Base,Nebula,1,False,False
+Base,Orange,25,False,False
+Base,Pink,,False,False
+Base,Pink Mojo,11,False,False
+Base,Pulsar,,False,False
+Base,Purple,49,False,False
+Base,Purple Pulsar,49,False,False
+Base,Purple Wave,99,False,False
+Base,Red,199,False,False
+Base,Red Pulsar,125,False,False
+Base,Silver,,False,False
+Base,Stars and Stripes,24,False,False
+Base,Tiger Stripe,,False,False
+Base,White Sparkle,,False,False
+Base,Zebra,,False,False
+Connections,Black,1,False,False
+Connections,Gold,10,False,False
+Connections,Green,5,False,False
+Connections,Orange,25,False,False
+Connections,Silver,,False,False
+Contendientes a la Copa,Black,1,False,False
+Contendientes a la Copa,Gold,10,False,False
+Contendientes a la Copa,Green,5,False,False
+Contendientes a la Copa,Orange,25,False,False
+Contendientes a la Copa,Silver,,False,False
+Dual Signatures,Black,1,True,False
+Dual Signatures,Black Pulsar,1,True,False
+Dual Signatures,Blue Shimmer,,True,False
+Dual Signatures,Gold,,True,False
+Dual Signatures,Gold Pulsar,,True,False
+Dual Signatures,Green Wave,,True,False
+Dual Signatures,Pulsar,,True,False
+Dual Signatures,Silver,,True,False
+International Ink,Black,1,True,False
+International Ink,Black Pulsar,1,True,False
+International Ink,Blue Shimmer,,True,False
+International Ink,Gold,,True,False
+International Ink,Gold Pulsar,,True,False
+International Ink,Green Wave,,True,False
+International Ink,Pulsar,,True,False
+International Ink,Silver,,True,False
+New Era,Black,1,False,False
+New Era,Gold,10,False,False
+New Era,Green,5,False,False
+New Era,Orange,25,False,False
+New Era,Silver,,False,False
+Phenomenon,Black,1,False,False
+Phenomenon,Gold,10,False,False
+Phenomenon,Green,5,False,False
+Phenomenon,Orange,25,False,False
+Phenomenon,Silver,,False,False
+Scorers Club,Black,1,False,False
+Scorers Club,Gold,10,False,False
+Scorers Club,Green,5,False,False
+Scorers Club,Orange,25,False,False
+Scorers Club,Silver,,False,False
+Signatures,Black,1,True,False
+Signatures,Black Pulsar,1,True,False
+Signatures,Blue Shimmer,,True,False
+Signatures,Gold,,True,False
+Signatures,Gold Pulsar,,True,False
+Signatures,Green Wave,,True,False
+Signatures,Pulsar,,True,False
+Signatures,Silver,,True,False
+Team Badges,Black,1,False,False
+Team Badges,Gold,10,False,False
+Team Badges,Green,5,False,False
+Team Badges,Orange,25,False,False
+Team Badges,Silver,,False,False

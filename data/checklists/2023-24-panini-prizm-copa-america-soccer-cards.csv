@@ -1,0 +1,544 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Lionel Messi,Argentina,False,False,False,,Soccer
+2,Base,Lautaro Martinez,Argentina,False,False,False,,Soccer
+3,Base,Enzo Fernandez,Argentina,False,False,False,,Soccer
+4,Base,Alexis Mac Allister,Argentina,False,False,False,,Soccer
+5,Base,Nico Gonzalez,Argentina,False,False,False,,Soccer
+6,Base,Cristian Romero,Argentina,False,False,False,,Soccer
+7,Base,Paulo Dybala,Argentina,False,False,False,,Soccer
+8,Base,Emiliano Martinez,Argentina,False,False,False,,Soccer
+9,Base,Rodrigo de Paul,Argentina,False,False,False,,Soccer
+10,Base,Nahuel Molina,Argentina,False,False,False,,Soccer
+11,Base,Leandro Paredes,Argentina,False,False,False,,Soccer
+12,Base,Julian Alvarez,Argentina,False,False,False,,Soccer
+13,Base,Angel Di Maria,Argentina,False,False,False,,Soccer
+14,Base,Nicolas Otamendi,Argentina,False,False,False,,Soccer
+15,Base,Alejandro Garnacho,Argentina,False,False,False,,Soccer
+16,Base,Roberto Fernandez,Bolivia,False,False,False,,Soccer
+17,Base,Henry Vaca,Bolivia,False,False,False,,Soccer
+18,Base,Miguel Terceros,Bolivia,False,False,False,,Soccer
+19,Base,Jose Sagredo,Bolivia,False,False,False,,Soccer
+20,Base,Moises Villarroel,Bolivia,False,False,False,,Soccer
+21,Base,Gabriel Villamil,Bolivia,False,False,False,,Soccer
+22,Base,Ramiro Vaca,Bolivia,False,False,False,,Soccer
+23,Base,Guillermo Viscarra,Bolivia,False,False,False,,Soccer
+24,Base,Endrick,Brazil,False,False,False,,Soccer
+25,Base,Alisson Becker,Brazil,False,False,False,,Soccer
+26,Base,Raphinha,Brazil,False,False,False,,Soccer
+27,Base,Danilo,Brazil,False,False,False,,Soccer
+28,Base,Marquinhos (D),Brazil,False,False,False,,Soccer
+29,Base,Casemiro,Brazil,False,False,False,,Soccer
+30,Base,Gabriel Magalhaes,Brazil,False,False,False,,Soccer
+31,Base,Ederson,Brazil,False,False,False,,Soccer
+32,Base,Richarlison,Brazil,False,False,False,,Soccer
+33,Base,Bruno Guimaraes,Brazil,False,False,False,,Soccer
+34,Base,Vini Jr.,Brazil,False,False,False,,Soccer
+35,Base,Rodrygo,Brazil,False,False,False,,Soccer
+36,Base,Andre,Brazil,False,False,False,,Soccer
+37,Base,Gabriel Jesus,Brazil,False,False,False,,Soccer
+38,Base,Gabriel Martinelli,Brazil,False,False,False,,Soccer
+39,Base,Diego Valdes,Chile,False,False,False,,Soccer
+40,Base,Marcelino Nunez,Chile,False,False,False,,Soccer
+41,Base,Ben Brereton Diaz,Chile,False,False,False,,Soccer
+42,Base,Alexander Aravena,Chile,False,False,False,,Soccer
+43,Base,Brayan Cortes,Chile,False,False,False,,Soccer
+44,Base,Paulo Diaz,Chile,False,False,False,,Soccer
+45,Base,Dario Osorio,Chile,False,False,False,,Soccer
+46,Base,Alexis Sanchez,Chile,False,False,False,,Soccer
+47,Base,Guillermo Maripan,Chile,False,False,False,,Soccer
+48,Base,Erick Pulgar,Chile,False,False,False,,Soccer
+49,Base,James Rodriguez,Colombia,False,False,False,,Soccer
+50,Base,Jhon Arias,Colombia,False,False,False,,Soccer
+51,Base,Luis Diaz,Colombia,False,False,False,,Soccer
+52,Base,Rafael Santos Borre,Colombia,False,False,False,,Soccer
+53,Base,Jhon Duran,Colombia,False,False,False,,Soccer
+54,Base,Mateus Uribe,Colombia,False,False,False,,Soccer
+55,Base,Luis Sinisterra,Colombia,False,False,False,,Soccer
+56,Base,Kevin Castano,Colombia,False,False,False,,Soccer
+57,Base,Yerry Mina,Colombia,False,False,False,,Soccer
+58,Base,Davinson Sanchez,Colombia,False,False,False,,Soccer
+59,Base,Jorge Carrascal,Colombia,False,False,False,,Soccer
+60,Base,Jhon Lucumi,Colombia,False,False,False,,Soccer
+61,Base,Daniel Munoz,Colombia,False,False,False,,Soccer
+62,Base,Jefferson Lerma,Colombia,False,False,False,,Soccer
+63,Base,Yaser Asprilla,Colombia,False,False,False,,Soccer
+64,Base,Hernan Galindez,Ecuador,False,False,False,,Soccer
+65,Base,Moises Caicedo,Ecuador,False,False,False,,Soccer
+66,Base,Kevin Rodriguez,Ecuador,False,False,False,,Soccer
+67,Base,Carlos Gruezo,Ecuador,False,False,False,,Soccer
+68,Base,Willian Pacho,Ecuador,False,False,False,,Soccer
+69,Base,Kendry Paez,Ecuador,False,False,False,,Soccer
+70,Base,Angelo Preciado,Ecuador,False,False,False,,Soccer
+71,Base,Piero Hincapie,Ecuador,False,False,False,,Soccer
+72,Base,Leonardo Campana,Ecuador,False,False,False,,Soccer
+73,Base,Gonzalo Plata,Ecuador,False,False,False,,Soccer
+74,Base,Pervis Estupinan,Ecuador,False,False,False,,Soccer
+75,Base,Enner Valencia,Ecuador,False,False,False,,Soccer
+76,Base,Mathias Villasanti,Paraguay,False,False,False,,Soccer
+77,Base,Carlos Coronel,Paraguay,False,False,False,,Soccer
+78,Base,Ramon Sosa,Paraguay,False,False,False,,Soccer
+79,Base,Antonio Sanabria,Paraguay,False,False,False,,Soccer
+80,Base,Gustavo Gomez,Paraguay,False,False,False,,Soccer
+81,Base,Richard Sanchez,Paraguay,False,False,False,,Soccer
+82,Base,Miguel Almiron,Paraguay,False,False,False,,Soccer
+83,Base,Diego Gomez,Paraguay,False,False,False,,Soccer
+84,Base,Junior Alonso,Paraguay,False,False,False,,Soccer
+85,Base,Julio Enciso,Paraguay,False,False,False,,Soccer
+86,Base,Renato Tapia,Peru,False,False,False,,Soccer
+87,Base,Yoshimar Yotun,Peru,False,False,False,,Soccer
+88,Base,Joao Grimaldo,Peru,False,False,False,,Soccer
+89,Base,Gianluca Lapadula,Peru,False,False,False,,Soccer
+90,Base,Andre Carrillo,Peru,False,False,False,,Soccer
+91,Base,Pedro Gallese,Peru,False,False,False,,Soccer
+92,Base,Luis Abram,Peru,False,False,False,,Soccer
+93,Base,Marcos Lopez,Peru,False,False,False,,Soccer
+94,Base,Facundo Pellistri,Uruguay,False,False,False,,Soccer
+95,Base,Ronald Araujo,Uruguay,False,False,False,,Soccer
+96,Base,Nicolas de la Cruz,Uruguay,False,False,False,,Soccer
+97,Base,Federico Valverde,Uruguay,False,False,False,,Soccer
+98,Base,Sergio Rochet,Uruguay,False,False,False,,Soccer
+99,Base,Manuel Ugarte,Uruguay,False,False,False,,Soccer
+100,Base,Cristian Olivera,Uruguay,False,False,False,,Soccer
+101,Base,Matias Vina,Uruguay,False,False,False,,Soccer
+102,Base,Maximiliano Araujo,Uruguay,False,False,False,,Soccer
+103,Base,Luis Suarez,Uruguay,False,False,False,,Soccer
+104,Base,Jose Maria Gimenez,Uruguay,False,False,False,,Soccer
+105,Base,Rodrigo Bentancur,Uruguay,False,False,False,,Soccer
+106,Base,Mathias Olivera,Uruguay,False,False,False,,Soccer
+107,Base,Darwin Nunez,Uruguay,False,False,False,,Soccer
+108,Base,Sebastian Caceres,Uruguay,False,False,False,,Soccer
+109,Base,Salomon Rondon,Venezuela,False,False,False,,Soccer
+110,Base,Yordan Osorio,Venezuela,False,False,False,,Soccer
+111,Base,Jose Martinez,Venezuela,False,False,False,,Soccer
+112,Base,Jefferson Savarino,Venezuela,False,False,False,,Soccer
+113,Base,Yangel Herrera,Venezuela,False,False,False,,Soccer
+114,Base,Yeferson Soteldo,Venezuela,False,False,False,,Soccer
+115,Base,Darwin Machis,Venezuela,False,False,False,,Soccer
+116,Base,Rafael Romo,Venezuela,False,False,False,,Soccer
+117,Base,Shamar Nicholson,Jamaica,False,False,False,,Soccer
+118,Base,Bobby De Cordova-Reid,Jamaica,False,False,False,,Soccer
+119,Base,Leon Bailey,Jamaica,False,False,False,,Soccer
+120,Base,Ethan Pinnock,Jamaica,False,False,False,,Soccer
+121,Base,Joel Latibeaudiere,Jamaica,False,False,False,,Soccer
+122,Base,Andre Blake,Jamaica,False,False,False,,Soccer
+123,Base,Amari’i Bell,Jamaica,False,False,False,,Soccer
+124,Base,Michail Antonio,Jamaica,False,False,False,,Soccer
+125,Base,Demarai Gray,Jamaica,False,False,False,,Soccer
+126,Base,Dexter Lembikisa,Jamaica,False,False,False,,Soccer
+127,Base,Guillermo Ochoa,Mexico,False,False,False,,Soccer
+128,Base,Santiago Gimenez,Mexico,False,False,False,,Soccer
+129,Base,Uriel Antuna,Mexico,False,False,False,,Soccer
+130,Base,Jesus Gallardo,Mexico,False,False,False,,Soccer
+131,Base,Hirving Lozano,Mexico,False,False,False,,Soccer
+132,Base,Luis Chavez,Mexico,False,False,False,,Soccer
+133,Base,Orbelin Pineda,Mexico,False,False,False,,Soccer
+134,Base,Luis Romo,Mexico,False,False,False,,Soccer
+135,Base,Erick Sanchez,Mexico,False,False,False,,Soccer
+136,Base,Edson Alvarez,Mexico,False,False,False,,Soccer
+137,Base,Johan Vasquez,Mexico,False,False,False,,Soccer
+138,Base,Raul Jimenez,Mexico,False,False,False,,Soccer
+139,Base,Cesar Huerta,Mexico,False,False,False,,Soccer
+140,Base,Julian Quinones,Mexico,False,False,False,,Soccer
+141,Base,Jorge Sanchez,Mexico,False,False,False,,Soccer
+142,Base,Jose Fajardo,Panama,False,False,False,,Soccer
+143,Base,Andres Andrade,Panama,False,False,False,,Soccer
+144,Base,Yoel Barcenas,Panama,False,False,False,,Soccer
+145,Base,Adalberto Carrasquilla,Panama,False,False,False,,Soccer
+146,Base,Michael Murillo,Panama,False,False,False,,Soccer
+147,Base,Ismael Diaz,Panama,False,False,False,,Soccer
+148,Base,Anibal Godoy,Panama,False,False,False,,Soccer
+149,Base,Jose Cordoba,Panama,False,False,False,,Soccer
+150,Base,Christian Pulisic,United States,False,False,False,,Soccer
+151,Base,Kristoffer Lund,United States,False,False,False,,Soccer
+152,Base,Weston McKennie,United States,False,False,False,,Soccer
+153,Base,Yunus Musah,United States,False,False,False,,Soccer
+154,Base,Folarin Balogun,United States,False,False,False,,Soccer
+155,Base,Johnny Cardoso,United States,False,False,False,,Soccer
+156,Base,Gio Reyna,United States,False,False,False,,Soccer
+157,Base,Timothy Weah,United States,False,False,False,,Soccer
+158,Base,Ricardo Pepi,United States,False,False,False,,Soccer
+159,Base,Matt Turner,United States,False,False,False,,Soccer
+160,Base,Brenden Aaronson,United States,False,False,False,,Soccer
+161,Base,Sergino Dest,United States,False,False,False,,Soccer
+162,Base,Antonee Robinson,United States,False,False,False,,Soccer
+163,Base,Joe Scally,United States,False,False,False,,Soccer
+164,Base,Benjamin Cremaschi,United States,False,False,False,,Soccer
+165,Base,Milan Borjan,Canada,False,False,False,,Soccer
+166,Base,Jonathan David,Canada,False,False,False,,Soccer
+167,Base,Alphonso Davies,Canada,False,False,False,,Soccer
+168,Base,Cyle Larin,Canada,False,False,False,,Soccer
+169,Base,Stephen Eustaquio,Canada,False,False,False,,Soccer
+170,Base,Liam Millar,Canada,False,False,False,,Soccer
+171,Base,Kamal Miller,Canada,False,False,False,,Soccer
+172,Base,Tajon Buchanan,Canada,False,False,False,,Soccer
+173,Base,Ismael Kone,Canada,False,False,False,,Soccer
+174,Base,Alistair Johnston,Canada,False,False,False,,Soccer
+175,Base,Jacen Russell-Rowe,Canada,False,False,False,,Soccer
+176,Base,Richie Laryea,Canada,False,False,False,,Soccer
+177,Base,Manfred Ugalde,Costa Rica,False,False,False,,Soccer
+178,Base,Anthony Contreras,Costa Rica,False,False,False,,Soccer
+179,Base,Kevin Chamorro,Costa Rica,False,False,False,,Soccer
+180,Base,Joel Campbell,Costa Rica,False,False,False,,Soccer
+181,Base,Jewison Bennette,Costa Rica,False,False,False,,Soccer
+182,Base,Jefry Valverde,Costa Rica,False,False,False,,Soccer
+183,Base,Francisco Calvo,Costa Rica,False,False,False,,Soccer
+184,Base,Alejandro Bran,Costa Rica,False,False,False,,Soccer
+185,Base,Choco Lozano,Honduras,False,False,False,,Soccer
+186,Base,Edwin Rodriguez,Honduras,False,False,False,,Soccer
+187,Base,Luis Palma,Honduras,False,False,False,,Soccer
+188,Base,Denil Maldonado,Honduras,False,False,False,,Soccer
+189,Base,Deybi Flores,Honduras,False,False,False,,Soccer
+190,Base,Rigoberto Rivas,Honduras,False,False,False,,Soccer
+191,Base,Luis Vega,Honduras,False,False,False,,Soccer
+192,Base,Joseph Rosales,Honduras,False,False,False,,Soccer
+193,Base,Ryan Telfer,Trinidad and Tobago,False,False,False,,Soccer
+194,Base,Andre Rampersad,Trinidad and Tobago,False,False,False,,Soccer
+195,Base,Denzil Smith,Trinidad and Tobago,False,False,False,,Soccer
+196,Base,Levi Garcia,Trinidad and Tobago,False,False,False,,Soccer
+197,Base,Daniel Phillips,Trinidad and Tobago,False,False,False,,Soccer
+198,Base,Real Gill,Trinidad and Tobago,False,False,False,,Soccer
+199,Base,Neveal Hackshaw,Trinidad and Tobago,False,False,False,,Soccer
+200,Base,Aubrey David,Trinidad and Tobago,False,False,False,,Soccer
+1,Color Wheel,Lionel Messi,Argentina,False,False,False,,Soccer
+2,Color Wheel,Vini Jr.,Brazil,False,False,False,,Soccer
+3,Color Wheel,Luis Diaz,Colombia,False,False,False,,Soccer
+4,Color Wheel,Rodrygo,Brazil,False,False,False,,Soccer
+5,Color Wheel,Christian Pulisic,United States,False,False,False,,Soccer
+6,Color Wheel,Darwin Nunez,Uruguay,False,False,False,,Soccer
+7,Color Wheel,Julian Alvarez,Argentina,False,False,False,,Soccer
+8,Color Wheel,Federico Valverde,Uruguay,False,False,False,,Soccer
+9,Color Wheel,Endrick,Brazil,False,False,False,,Soccer
+10,Color Wheel,Kendry Paez,Ecuador,False,False,False,,Soccer
+11,Color Wheel,Vitor Roque,Brazil,False,False,False,,Soccer
+12,Color Wheel,Diego Maradona,Argentina,False,False,False,,Soccer
+13,Color Wheel,Pele,Brazil,False,False,False,,Soccer
+1,CONMEBOL Copa America Logo,Copa America 2024 Logo,Team Logo,False,False,False,,Soccer
+1,Connections,Angel Di Maria;Lionel Messi,Argentina,False,False,False,,Soccer
+2,Connections,Antonee Robinson;Tim Ream,United States,False,False,False,,Soccer
+3,Connections,Gabriel Jesus;Gabriel Martinelli,Brazil,False,False,False,,Soccer
+4,Connections,Alphonso Davies;Jonathan David,Canada,False,False,False,,Soccer
+5,Connections,Mathias Olivera;Matias Vina,Uruguay,False,False,False,,Soccer
+6,Connections,Jefferson Lerma;Luis Sinisterra,Colombia,False,False,False,,Soccer
+7,Connections,Angel Di Maria;Nicolas Otamendi,Argentina,False,False,False,,Soccer
+8,Connections,Piero Hincapie;Willian Pacho,Ecuador,False,False,False,,Soccer
+9,Connections,Joao Grimaldo;Yoshimar Yotun,Peru,False,False,False,,Soccer
+10,Connections,Andre Blake;Damion Lowe,Jamaica,False,False,False,,Soccer
+11,Connections,Hirving Lozano;Santiago Gimenez,Mexico,False,False,False,,Soccer
+12,Connections,Damian Pizarro;Vicente Pizarro,Chile,False,False,False,,Soccer
+13,Connections,Julio Enciso;Miguel Almiron,Paraguay,False,False,False,,Soccer
+14,Connections,Nahuel Molina;Rodrigo de Paul,Argentina,False,False,False,,Soccer
+15,Connections,Alisson Becker;Ederson,Brazil,False,False,False,,Soccer
+16,Connections,Ricardo Pepi;Sergino Dest,United States,False,False,False,,Soccer
+17,Connections,Federico Valverde;Jose Maria Gimenez,Uruguay,False,False,False,,Soccer
+18,Connections,Cesar Montes;Julian Araujo,Mexico,False,False,False,,Soccer
+19,Connections,Kendry Paez;Moises Caicedo,Ecuador,False,False,False,,Soccer
+20,Connections,Demarai Gray;Leon Bailey,Jamaica,False,False,False,,Soccer
+21,Connections,Alistair Johnston;Richie Laryea,Canada,False,False,False,,Soccer
+22,Connections,Chris Richards;Tyler Adams,United States,False,False,False,,Soccer
+23,Connections,Darwin Nunez;Luis Suarez,Uruguay,False,False,False,,Soccer
+24,Connections,Alexis Sanchez;Arturo Vidal,Chile,False,False,False,,Soccer
+25,Connections,Enzo Fernandez;Julian Alvarez,Argentina,False,False,False,,Soccer
+26,Connections,Bruno Guimaraes;Joelinton,Brazil,False,False,False,,Soccer
+27,Connections,David Ospina;Juan Cuadrado,Colombia,False,False,False,,Soccer
+28,Connections,Luis Abram;Pedro Gallese,Peru,False,False,False,,Soccer
+29,Connections,Raul Jimenez;Santiago Gimenez,Mexico,False,False,False,,Soccer
+30,Connections,Bobby De Cordova-Reid;Michail Antonio,Jamaica,False,False,False,,Soccer
+1,Contendientes a la Copa,Angel Di Maria,Argentina,False,False,False,,Soccer
+2,Contendientes a la Copa,Diego Medina,Bolivia,False,False,False,,Soccer
+3,Contendientes a la Copa,Bruno Guimaraes,Brazil,False,False,False,,Soccer
+4,Contendientes a la Copa,Jonathan David,Canada,False,False,False,,Soccer
+5,Contendientes a la Copa,Erick Pulgar,Chile,False,False,False,,Soccer
+6,Contendientes a la Copa,Jefferson Lerma,Colombia,False,False,False,,Soccer
+7,Contendientes a la Copa,Julio Cascante,Costa Rica,False,False,False,,Soccer
+8,Contendientes a la Copa,Felix Torres,Ecuador,False,False,False,,Soccer
+9,Contendientes a la Copa,Bryan Acosta,Honduras,False,False,False,,Soccer
+10,Contendientes a la Copa,Andre Blake,Jamaica,False,False,False,,Soccer
+11,Contendientes a la Copa,Edson Alvarez,Mexico,False,False,False,,Soccer
+12,Contendientes a la Copa,Puma,Panama,False,False,False,,Soccer
+13,Contendientes a la Copa,Miguel Almiron,Paraguay,False,False,False,,Soccer
+14,Contendientes a la Copa,Paolo Guerrero,Peru,False,False,False,,Soccer
+15,Contendientes a la Copa,Levi Garcia,Trinidad and Tobago,False,False,False,,Soccer
+16,Contendientes a la Copa,Weston McKennie,United States,False,False,False,,Soccer
+17,Contendientes a la Copa,Sergio Rochet,Uruguay,False,False,False,,Soccer
+18,Contendientes a la Copa,Yangel Herrera,Venezuela,False,False,False,,Soccer
+19,Contendientes a la Copa,Vini Jr.,Brazil,False,False,False,,Soccer
+20,Contendientes a la Copa,Enner Valencia,Ecuador,False,False,False,,Soccer
+21,Contendientes a la Copa,Gary Medel,Chile,False,False,False,,Soccer
+22,Contendientes a la Copa,Brenden Aaronson,United States,False,False,False,,Soccer
+23,Contendientes a la Copa,Ronald Araujo,Uruguay,False,False,False,,Soccer
+24,Contendientes a la Copa,Alexis Mac Allister,Argentina,False,False,False,,Soccer
+25,Contendientes a la Copa,David Ospina,Colombia,False,False,False,,Soccer
+26,Contendientes a la Copa,Raul Jimenez,Mexico,False,False,False,,Soccer
+27,Contendientes a la Copa,Gabriel Jesus,Brazil,False,False,False,,Soccer
+28,Contendientes a la Copa,Renato Tapia,Peru,False,False,False,,Soccer
+29,Contendientes a la Copa,Gio Reyna,United States,False,False,False,,Soccer
+30,Contendientes a la Copa,Michail Antonio,Jamaica,False,False,False,,Soccer
+31,Contendientes a la Copa,Rodrigo Bentancur,Uruguay,False,False,False,,Soccer
+32,Contendientes a la Copa,Pedro Gallese,Peru,False,False,False,,Soccer
+33,Contendientes a la Copa,Piero Hincapie,Ecuador,False,False,False,,Soccer
+34,Contendientes a la Copa,Julian Alvarez,Argentina,False,False,False,,Soccer
+35,Contendientes a la Copa,Stephen Eustaquio,Canada,False,False,False,,Soccer
+36,Contendientes a la Copa,Matt Turner,United States,False,False,False,,Soccer
+37,Contendientes a la Copa,Darwin Nunez,Uruguay,False,False,False,,Soccer
+38,Contendientes a la Copa,Marquinhos (D),Brazil,False,False,False,,Soccer
+39,Contendientes a la Copa,Bobby De Cordova-Reid,Jamaica,False,False,False,,Soccer
+40,Contendientes a la Copa,Camilo Vargas,Colombia,False,False,False,,Soccer
+41,Contendientes a la Copa,Nico Gonzalez,Argentina,False,False,False,,Soccer
+1,Dual Signatures,Brenden Aaronson;Paxten Aaronson,United States,False,True,False,,Soccer
+2,Dual Signatures,Rodrygo;Vini Jr.,Brazil,False,True,False,,Soccer
+3,Dual Signatures,Claudio Reyna;Gio Reyna,United States,False,True,False,,Soccer
+4,Dual Signatures,Timothy Weah;Weston McKennie,United States,False,True,False,,Soccer
+5,Dual Signatures,Christian Pulisic;Yunus Musah,United States,False,True,False,,Soccer
+6,Dual Signatures,Darwin Nunez;Diego Forlan,Uruguay,False,True,False,,Soccer
+7,Dual Signatures,Jesus Ferreira;Ricardo Pepi,United States,False,True,False,,Soccer
+8,Dual Signatures,Enzo Fernandez;Paulo Dybala,Argentina,False,True,False,,Soccer
+9,Dual Signatures,Diego Maradona;Lionel Messi,Argentina,False,True,False,,Soccer
+10,Dual Signatures,Cafu;Rivaldo,Brazil,False,True,False,,Soccer
+2,International Ink,Brenden Aaronson,United States,False,True,False,,Soccer
+3,International Ink,Darwin Nunez,Uruguay,False,True,False,,Soccer
+4,International Ink,Marquinhos (D),Brazil,False,True,False,,Soccer
+5,International Ink,Enzo Fernandez,Argentina,False,True,False,,Soccer
+6,International Ink,Richarlison,Brazil,False,True,False,,Soccer
+7,International Ink,Joe Scally,United States,False,True,False,,Soccer
+8,International Ink,Christian Pulisic,United States,False,True,False,,Soccer
+9,International Ink,Vini Jr.,Brazil,False,True,False,,Soccer
+10,International Ink,Lionel Messi,Argentina,False,True,False,,Soccer
+11,International Ink,Gio Reyna,United States,False,True,False,,Soccer
+12,International Ink,Timothy Weah,United States,False,True,False,,Soccer
+13,International Ink,Pervis Estupinan,Ecuador,False,True,False,,Soccer
+14,International Ink,Luis Sinisterra,Colombia,False,True,False,,Soccer
+15,International Ink,Chris Richards,United States,False,True,False,,Soccer
+16,International Ink,Raphinha,Brazil,False,True,False,,Soccer
+17,International Ink,Ricardo Pepi,United States,False,True,False,,Soccer
+18,International Ink,Federico Valverde,Uruguay,False,True,False,,Soccer
+19,International Ink,Rodrigo de Paul,Argentina,False,True,False,,Soccer
+22,International Ink,Bobby Wood,United States,False,True,False,,Soccer
+23,International Ink,Everton,Brazil,False,True,False,,Soccer
+24,International Ink,Nick Rimando,United States,False,True,False,,Soccer
+25,International Ink,Javier Zanetti,Argentina,False,True,False,,Soccer
+26,International Ink,Pavel Pardo,Mexico,False,True,False,,Soccer
+27,International Ink,Juan Sebastian Veron,Argentina,False,True,False,,Soccer
+28,International Ink,Carlos Vela,Mexico,False,True,False,,Soccer
+29,International Ink,Tim Howard,United States,False,True,False,,Soccer
+30,International Ink,Diego Forlan,Uruguay,False,True,False,,Soccer
+31,International Ink,Sergio Aguero,Argentina,False,True,False,,Soccer
+33,International Ink,Dida,Brazil,False,True,False,,Soccer
+34,International Ink,Gabriel Batistuta,Argentina,False,True,False,,Soccer
+35,International Ink,Ronaldo,Brazil,False,True,False,,Soccer
+36,International Ink,Diego Maradona,Argentina,False,True,False,,Soccer
+37,International Ink,Thiago Silva,Brazil,False,True,False,,Soccer
+38,International Ink,Rivaldo,Brazil,False,True,False,,Soccer
+39,International Ink,Javier Mascherano,Argentina,False,True,False,,Soccer
+40,International Ink,Leonardo,Brazil,False,True,False,,Soccer
+1,Manga,Lionel Messi,Argentina,False,False,False,,Soccer
+2,Manga,Julian Alvarez,Argentina,False,False,False,,Soccer
+3,Manga,Alejandro Garnacho,Argentina,False,False,False,,Soccer
+4,Manga,Enzo Fernandez,Argentina,False,False,False,,Soccer
+5,Manga,Vini Jr.,Brazil,False,False,False,,Soccer
+6,Manga,Rodrygo,Brazil,False,False,False,,Soccer
+7,Manga,Vitor Roque,Brazil,False,False,False,,Soccer
+8,Manga,Endrick,Brazil,False,False,False,,Soccer
+9,Manga,Alphonso Davies,Canada,False,False,False,,Soccer
+10,Manga,Luis Diaz,Colombia,False,False,False,,Soccer
+11,Manga,Moises Caicedo,Ecuador,False,False,False,,Soccer
+12,Manga,Kendry Paez,Ecuador,False,False,False,,Soccer
+13,Manga,Santiago Gimenez,Mexico,False,False,False,,Soccer
+14,Manga,Darwin Nunez,Uruguay,False,False,False,,Soccer
+15,Manga,Federico Valverde,Uruguay,False,False,False,,Soccer
+16,Manga,Christian Pulisic,United States,False,False,False,,Soccer
+17,Manga,Diego Maradona,Argentina,False,False,False,,Soccer
+18,Manga,Pele,Brazil,False,False,False,,Soccer
+1,National Landmarks,Lionel Messi,Argentina,False,False,False,,Soccer
+2,National Landmarks,Julian Alvarez,Argentina,False,False,False,,Soccer
+3,National Landmarks,Vini Jr.,Brazil,False,False,False,,Soccer
+4,National Landmarks,Neymar Jr,Brazil,False,False,False,,Soccer
+5,National Landmarks,Christian Pulisic,United States,False,False,False,,Soccer
+6,National Landmarks,Alphonso Davies,Canada,False,False,False,,Soccer
+7,National Landmarks,Darwin Nunez,Uruguay,False,False,False,,Soccer
+8,National Landmarks,Diego Maradona,Argentina,False,False,False,,Soccer
+9,National Landmarks,Pele,Brazil,False,False,False,,Soccer
+1,National Pride,Angel Di Maria,Argentina,False,False,False,,Soccer
+2,National Pride,Enzo Fernandez,Argentina,False,False,False,,Soccer
+3,National Pride,Gabriel Jesus,Brazil,False,False,False,,Soccer
+4,National Pride,Rodrygo,Brazil,False,False,False,,Soccer
+5,National Pride,Endrick,Brazil,False,False,False,,Soccer
+6,National Pride,Moises Caicedo,Ecuador,False,False,False,,Soccer
+7,National Pride,Federico Valverde,Uruguay,False,False,False,,Soccer
+8,National Pride,Pele,Brazil,False,False,False,,Soccer
+9,National Pride,Diego Maradona,Argentina,False,False,False,,Soccer
+1,New Era,Enzo Fernandez,Argentina,False,False,False,,Soccer
+2,New Era,Miguel Terceros,Bolivia,False,False,False,,Soccer
+3,New Era,Endrick,Brazil,False,False,False,,Soccer
+4,New Era,Ismael Kone,Canada,False,False,False,,Soccer
+5,New Era,Alexander Aravena,Chile,False,False,False,,Soccer
+6,New Era,Jhon Duran,Colombia,False,False,False,,Soccer
+7,New Era,Manfred Ugalde,Costa Rica,False,False,False,,Soccer
+8,New Era,Moises Caicedo,Ecuador,False,False,False,,Soccer
+9,New Era,Luis Palma,Honduras,False,False,False,,Soccer
+10,New Era,Dexter Lembikisa,Jamaica,False,False,False,,Soccer
+11,New Era,Santiago Gimenez,Mexico,False,False,False,,Soccer
+12,New Era,Jose Cordoba,Panama,False,False,False,,Soccer
+13,New Era,Diego Gomez,Paraguay,False,False,False,,Soccer
+14,New Era,Piero Quispe,Peru,False,False,False,,Soccer
+15,New Era,Kaile Auvray,Trinidad and Tobago,False,False,False,,Soccer
+16,New Era,Benjamin Cremaschi,United States,False,False,False,,Soccer
+17,New Era,Facundo Torres,Uruguay,False,False,False,,Soccer
+18,New Era,Cristian Casseres Jr.,Venezuela,False,False,False,,Soccer
+19,New Era,Kendry Paez,Ecuador,False,False,False,,Soccer
+20,New Era,Manuel Ugarte,Uruguay,False,False,False,,Soccer
+21,New Era,Kevin Paredes,United States,False,False,False,,Soccer
+22,New Era,Dario Osorio,Chile,False,False,False,,Soccer
+23,New Era,Ricardo Pepi,United States,False,False,False,,Soccer
+24,New Era,Jesus Orozco Chiquete,Mexico,False,False,False,,Soccer
+25,New Era,Facundo Buonanotte,Argentina,False,False,False,,Soccer
+26,New Era,Oscar Zambrano,Ecuador,False,False,False,,Soccer
+27,New Era,Julio Enciso,Paraguay,False,False,False,,Soccer
+28,New Era,Gabriel Martinelli,Brazil,False,False,False,,Soccer
+29,New Era,Malik Tillman,United States,False,False,False,,Soccer
+30,New Era,Thiago Almada,Argentina,False,False,False,,Soccer
+31,New Era,Willian Pacho,Ecuador,False,False,False,,Soccer
+32,New Era,Cristian Olivera,Uruguay,False,False,False,,Soccer
+33,New Era,Yaser Asprilla,Colombia,False,False,False,,Soccer
+34,New Era,Lucas Assadi,Chile,False,False,False,,Soccer
+35,New Era,Vitor Roque,Brazil,False,False,False,,Soccer
+36,New Era,Damian Pizarro,Chile,False,False,False,,Soccer
+37,New Era,Facundo Pellistri,Uruguay,False,False,False,,Soccer
+38,New Era,Andre,Brazil,False,False,False,,Soccer
+39,New Era,Julian Araujo,Mexico,False,False,False,,Soccer
+40,New Era,Alejandro Garnacho,Argentina,False,False,False,,Soccer
+1,Phenomenon,Alexis Sanchez,Chile,False,False,False,,Soccer
+2,Phenomenon,Lautaro Martinez,Argentina,False,False,False,,Soccer
+3,Phenomenon,Rodrygo,Brazil,False,False,False,,Soccer
+4,Phenomenon,Alphonso Davies,Canada,False,False,False,,Soccer
+5,Phenomenon,Manuel Ugarte,Uruguay,False,False,False,,Soccer
+6,Phenomenon,Luis Diaz,Colombia,False,False,False,,Soccer
+7,Phenomenon,Timothy Weah,United States,False,False,False,,Soccer
+8,Phenomenon,Darwin Machis,Venezuela,False,False,False,,Soccer
+9,Phenomenon,Kendry Paez,Ecuador,False,False,False,,Soccer
+10,Phenomenon,Enzo Fernandez,Argentina,False,False,False,,Soccer
+11,Phenomenon,Hirving Lozano,Mexico,False,False,False,,Soccer
+12,Phenomenon,Vitor Roque,Brazil,False,False,False,,Soccer
+13,Phenomenon,Leon Bailey,Jamaica,False,False,False,,Soccer
+14,Phenomenon,Marcos Lopez,Peru,False,False,False,,Soccer
+15,Phenomenon,Lionel Messi,Argentina,False,False,False,,Soccer
+16,Phenomenon,Christian Pulisic,United States,False,False,False,,Soccer
+17,Phenomenon,Federico Valverde,Uruguay,False,False,False,,Soccer
+18,Phenomenon,Guillermo Ochoa,Mexico,False,False,False,,Soccer
+19,Phenomenon,James Rodriguez,Colombia,False,False,False,,Soccer
+20,Phenomenon,Moises Caicedo,Ecuador,False,False,False,,Soccer
+21,Phenomenon,Tajon Buchanan,Canada,False,False,False,,Soccer
+22,Phenomenon,Willian Pacho,Ecuador,False,False,False,,Soccer
+23,Phenomenon,Yunus Musah,United States,False,False,False,,Soccer
+24,Phenomenon,Jhon Duran,Colombia,False,False,False,,Soccer
+25,Phenomenon,Endrick,Brazil,False,False,False,,Soccer
+26,Phenomenon,Facundo Pellistri,Uruguay,False,False,False,,Soccer
+27,Phenomenon,Santiago Gimenez,Mexico,False,False,False,,Soccer
+28,Phenomenon,Demarai Gray,Jamaica,False,False,False,,Soccer
+29,Phenomenon,Emiliano Martinez,Argentina,False,False,False,,Soccer
+30,Phenomenon,Antonio Sanabria,Paraguay,False,False,False,,Soccer
+31,Phenomenon,Jose Maria Gimenez,Uruguay,False,False,False,,Soccer
+32,Phenomenon,Ben Brereton Diaz,Chile,False,False,False,,Soccer
+33,Phenomenon,Folarin Balogun,United States,False,False,False,,Soccer
+34,Phenomenon,Pervis Estupinan,Ecuador,False,False,False,,Soccer
+35,Phenomenon,Joao Grimaldo,Peru,False,False,False,,Soccer
+36,Phenomenon,Neymar Jr,Brazil,False,False,False,,Soccer
+37,Phenomenon,Diego Maradona,Argentina,False,False,False,,Soccer
+38,Phenomenon,Ronaldo,Brazil,False,False,False,,Soccer
+39,Phenomenon,Ronaldinho,Brazil,False,False,False,,Soccer
+40,Phenomenon,Pele,Brazil,False,False,False,,Soccer
+41,Phenomenon,Kaka,Brazil,False,False,False,,Soccer
+1,Scorers Club,Lionel Messi,Argentina,False,False,False,,Soccer
+2,Scorers Club,Hirving Lozano,Mexico,False,False,False,,Soccer
+3,Scorers Club,Vini Jr.,Brazil,False,False,False,,Soccer
+4,Scorers Club,Jonathan David,Canada,False,False,False,,Soccer
+5,Scorers Club,Alexis Sanchez,Chile,False,False,False,,Soccer
+6,Scorers Club,Luis Diaz,Colombia,False,False,False,,Soccer
+7,Scorers Club,Joel Campbell,Costa Rica,False,False,False,,Soccer
+8,Scorers Club,Enner Valencia,Ecuador,False,False,False,,Soccer
+9,Scorers Club,Choco Lozano,Honduras,False,False,False,,Soccer
+10,Scorers Club,Christian Pulisic,United States,False,False,False,,Soccer
+11,Scorers Club,Luis Suarez,Uruguay,False,False,False,,Soccer
+12,Scorers Club,Salomon Rondon,Venezuela,False,False,False,,Soccer
+13,Scorers Club,Julian Alvarez,Argentina,False,False,False,,Soccer
+14,Scorers Club,Rodrygo,Brazil,False,False,False,,Soccer
+15,Scorers Club,Rafael Santos Borre,Colombia,False,False,False,,Soccer
+16,Scorers Club,Folarin Balogun,United States,False,False,False,,Soccer
+17,Scorers Club,Michail Antonio,Jamaica,False,False,False,,Soccer
+18,Scorers Club,Antonio Sanabria,Paraguay,False,False,False,,Soccer
+19,Scorers Club,Raul Jimenez,Mexico,False,False,False,,Soccer
+20,Scorers Club,Darwin Nunez,Uruguay,False,False,False,,Soccer
+21,Scorers Club,Cyle Larin,Canada,False,False,False,,Soccer
+22,Scorers Club,Neymar Jr,Brazil,False,False,False,,Soccer
+23,Scorers Club,Rivaldo,Brazil,False,False,False,,Soccer
+24,Scorers Club,Hernan Crespo,Argentina,False,False,False,,Soccer
+25,Scorers Club,Sergio Aguero,Argentina,False,False,False,,Soccer
+26,Scorers Club,Pele,Brazil,False,False,False,,Soccer
+27,Scorers Club,Diego Forlan,Uruguay,False,False,False,,Soccer
+28,Scorers Club,Gabriel Batistuta,Argentina,False,False,False,,Soccer
+29,Scorers Club,Diego Maradona,Argentina,False,False,False,,Soccer
+30,Scorers Club,Ronaldo,Brazil,False,False,False,,Soccer
+1,Signatures,Jesus Ferreira,United States,False,True,False,,Soccer
+2,Signatures,Paulo Dybala,Argentina,False,True,False,,Soccer
+3,Signatures,Paxten Aaronson,United States,False,True,False,,Soccer
+4,Signatures,Rodrygo,Brazil,False,True,False,,Soccer
+5,Signatures,Carlos Augusto,Brazil,False,True,False,,Soccer
+6,Signatures,Endrick,Brazil,False,True,False,,Soccer
+7,Signatures,Matt Turner,United States,False,True,False,,Soccer
+8,Signatures,Weston McKennie,United States,False,True,False,,Soccer
+9,Signatures,Luca de la Torre,United States,False,True,False,,Soccer
+10,Signatures,Bryan Reynolds,United States,False,True,False,,Soccer
+11,Signatures,Tyler Adams,United States,False,True,False,,Soccer
+12,Signatures,Neymar Jr,Brazil,False,True,False,,Soccer
+13,Signatures,Gonzalo Plata,Ecuador,False,True,False,,Soccer
+14,Signatures,Yunus Musah,United States,False,True,False,,Soccer
+15,Signatures,Lautaro Martinez,Argentina,False,True,False,,Soccer
+16,Signatures,Alexis Sanchez,Chile,False,True,False,,Soccer
+17,Signatures,Salomon Rondon,Venezuela,False,True,False,,Soccer
+18,Signatures,Demarai Gray,Jamaica,False,True,False,,Soccer
+19,Signatures,Jeremy Sarmiento,Ecuador,False,True,False,,Soccer
+20,Signatures,Joelinton,Brazil,False,True,False,,Soccer
+21,Signatures,Marcos Acuna,Argentina,False,True,False,,Soccer
+22,Signatures,Gabriel Magalhaes,Brazil,False,True,False,,Soccer
+23,Signatures,Gleison Bremer,Brazil,False,True,False,,Soccer
+24,Signatures,Kellyn Acosta,United States,False,True,False,,Soccer
+25,Signatures,Amari’i Bell,Jamaica,False,True,False,,Soccer
+27,Signatures,Jordan Morris,United States,False,True,False,,Soccer
+28,Signatures,Rafael Santos Borre,Colombia,False,True,False,,Soccer
+29,Signatures,Michail Antonio,Jamaica,False,True,False,,Soccer
+30,Signatures,Bobby De Cordova-Reid,Jamaica,False,True,False,,Soccer
+31,Signatures,Cristian Romero,Argentina,False,True,False,,Soccer
+32,Signatures,Nahitan Nandez,Uruguay,False,True,False,,Soccer
+34,Signatures,Douglas Costa,Brazil,False,True,False,,Soccer
+36,Signatures,Roberto Pereyra,Argentina,False,True,False,,Soccer
+37,Signatures,Philippe Coutinho,Brazil,False,True,False,,Soccer
+38,Signatures,Rafael Marquez,Mexico,False,True,False,,Soccer
+39,Signatures,Edu,Brazil,False,True,False,,Soccer
+40,Signatures,Ronaldinho,Brazil,False,True,False,,Soccer
+41,Signatures,Enzo Francescoli,Uruguay,False,True,False,,Soccer
+42,Signatures,Claudio Reyna,United States,False,True,False,,Soccer
+43,Signatures,Pele,Brazil,False,True,False,,Soccer
+44,Signatures,Cafu,Brazil,False,True,False,,Soccer
+45,Signatures,Diego Milito,Argentina,False,True,False,,Soccer
+46,Signatures,Walter Samuel,Argentina,False,True,False,,Soccer
+47,Signatures,Hernan Crespo,Argentina,False,True,False,,Soccer
+48,Signatures,Marcio Amoroso,Brazil,False,True,False,,Soccer
+49,Signatures,Careca,Brazil,False,True,False,,Soccer
+50,Signatures,Brad Friedel,United States,False,True,False,,Soccer
+1,Team Badges,Argentina,Argentina,False,False,False,,Soccer
+2,Team Badges,Bolvia,Bolivia,False,False,False,,Soccer
+3,Team Badges,Brazil,Brazil,False,False,False,,Soccer
+4,Team Badges,Chile,Chile,False,False,False,,Soccer
+5,Team Badges,Colombia,Colombia,False,False,False,,Soccer
+6,Team Badges,Ecuador,Ecuador,False,False,False,,Soccer
+7,Team Badges,Paraguay,Paraguay,False,False,False,,Soccer
+8,Team Badges,Peru,Peru,False,False,False,,Soccer
+9,Team Badges,Uruguay,Uruguay,False,False,False,,Soccer
+10,Team Badges,Venezuela,Venezuela,False,False,False,,Soccer
+11,Team Badges,Jamaica,Jamaica,False,False,False,,Soccer
+12,Team Badges,Mexico,Mexico,False,False,False,,Soccer
+13,Team Badges,Panama,Panama,False,False,False,,Soccer
+14,Team Badges,United States,United States,False,False,False,,Soccer
+15,Team Badges,Canada,Canada,False,False,False,,Soccer
+16,Team Badges,Costa Rica,Costa Rica,False,False,False,,Soccer
+17,Team Badges,Honduras,Honduras,False,False,False,,Soccer
+18,Team Badges,Trinidad and Tobago,Trinidad and Tobago,False,False,False,,Soccer
