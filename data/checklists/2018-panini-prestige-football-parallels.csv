@@ -1,0 +1,41 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Xtra Points Blue,,False,False
+Base,Xtra Points Green,,False,False
+Base,Xtra Points Purple,,False,False
+Base,Xtra Points Red,,False,False
+Base,Printing Plates,1,False,False
+Highlight Reel,Xtra Points Blue,,False,False
+Highlight Reel,Xtra Points Red,,False,False
+Highlight Reel,Xtra Points Platinum,25,False,False
+Highlight Reel,Xtra Points Bronze,10,False,False
+Highlight Reel,Xtra Points Black,1,False,False
+Rising Stars,Xtra Points Blue,,False,False
+Rising Stars,Xtra Points Red,,False,False
+Rising Stars,Xtra Points Platinum,25,False,False
+Rising Stars,Xtra Points Bronze,10,False,False
+Rising Stars,Xtra Points Black,1,False,False
+Stars of the NFL,Xtra Points Blue,,False,False
+Stars of the NFL,Xtra Points Red,,False,False
+Stars of the NFL,Xtra Points Platinum,25,False,False
+Stars of the NFL,Xtra Points Bronze,10,False,False
+Stars of the NFL,Xtra Points Black,1,False,False
+NFL Passport,Xtra Points Blue,,False,False
+NFL Passport,Xtra Points Red,,False,False
+NFL Passport,Xtra Points Platinum,25,False,False
+NFL Passport,Xtra Points Bronze,10,False,False
+NFL Passport,Xtra Points Black,1,False,False
+Power House,Xtra Points Blue,,False,False
+Power House,Xtra Points Red,,False,False
+Power House,Xtra Points Platinum,25,False,False
+Power House,Xtra Points Bronze,10,False,False
+Power House,Xtra Points Black,1,False,False
+Base Signatures,Xtra Points Blue,,True,False
+Base Signatures,Xtra Points Red,,True,False
+Rookie Signatures,Xtra Points Green,,True,False
+Rookie Signatures,Xtra Points Purple,,True,False
+Rookie Signatures,Printing Plates,1,True,False
+Highlight Reel Memorabilia,Prime Gold,25,False,True
+NFL Passport Memorabilia,Prime Gold,25,False,True
+Power House Jerseys,Prime Gold,25,False,True
+Rising Stars Materials,Prime Gold,25,False,True
+Stars of the NFL Jerseys,Prime Gold,25,False,True

@@ -1,0 +1,84 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Black,,False,False
+Base,Gold,,False,False
+Base,Green,,False,False
+Base,Purple,,False,False
+Base,Red,,False,False
+Base,Scorecard,,False,False
+Base,Showcase,99,False,False
+Base,Gold Zone,50,False,False
+Base,Artist's Proof,35,False,False
+Base,Red Zone,20,False,False
+Base,First Down,10,False,False
+Base,End Zone,6,False,False
+Base,Gem Masters,1,False,False
+Base,Printing Plates Black,1,False,False
+Base,Printing Plates Cyan,1,False,False
+Base,Printing Plates Magenta,1,False,False
+Base,Printing Plates Yellow,1,False,False
+Captains,Black,,False,False
+Captains,Gold,,False,False
+Captains,Green,,False,False
+Captains,Purple,,False,False
+Captains,Red,,False,False
+All Hands Team,Black,,False,False
+All Hands Team,Gold,,False,False
+All Hands Team,Green,,False,False
+All Hands Team,Purple,,False,False
+All Hands Team,Red,,False,False
+Celebration,Black,,False,False
+Celebration,Gold,,False,False
+Celebration,Green,,False,False
+Celebration,Purple,,False,False
+Celebration,Red,,False,False
+Fantasy Stars,Black,,False,False
+Fantasy Stars,Gold,,False,False
+Fantasy Stars,Green,,False,False
+Fantasy Stars,Purple,,False,False
+Fantasy Stars,Red,,False,False
+Color Rush,Black,,False,False
+Color Rush,Gold,,False,False
+Color Rush,Green,,False,False
+Color Rush,Purple,,False,False
+Color Rush,Red,,False,False
+NFL Draft,Black,,False,False
+NFL Draft,Gold,,False,False
+NFL Draft,Green,,False,False
+NFL Draft,Purple,,False,False
+NFL Draft,Red,,False,False
+Scoreboard,Black,,False,False
+Scoreboard,Gold,,False,False
+Scoreboard,Green,,False,False
+Scoreboard,Purple,,False,False
+Scoreboard,Red,,False,False
+Sidelines,Black,,False,False
+Sidelines,Gold,,False,False
+Sidelines,Green,,False,False
+Sidelines,Purple,,False,False
+Sidelines,Red,,False,False
+Signal Callers,Black,,False,False
+Signal Callers,Gold,,False,False
+Signal Callers,Green,,False,False
+Signal Callers,Purple,,False,False
+Signal Callers,Red,,False,False
+Huddle Up,Black,,False,False
+Huddle Up,Gold,,False,False
+Huddle Up,Green,,False,False
+Huddle Up,Purple,,False,False
+Huddle Up,Red,,False,False
+Rookie Signatures,Gold Zone,50,True,False
+Rookie Signatures,Artist's Proof,35,True,False
+Rookie Signatures,Red Zone,20,True,False
+Rookie Signatures,First Down,10,True,False
+Rookie Signatures,End Zone,6,True,False
+Rookie Signatures,Gem Masters,1,True,False
+Rookie Signatures,Printing Plates Black,1,True,False
+Rookie Signatures,Printing Plates Cyan,1,True,False
+Rookie Signatures,Printing Plates Magenta,1,True,False
+Rookie Signatures,Printing Plates Yellow,1,True,False
+Inscriptions,Base,25,True,False
+Draft Dual Signatures,Base,10,True,False
+Collegiate Jerseys,Prime,25,False,True
+Defenders Jerseys,Prime,25,False,True
+Home and Away Jerseys,Prime,25,False,True
+Pro Bowl Jerseys,Prime,25,False,True

@@ -1,0 +1,670 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Carlos Hyde,Cleveland Browns,False,False,False,,Football
+2,Base,Marquise Goodwin,San Francisco 49ers,False,False,False,,Football
+3,Base,Reuben Foster,San Francisco 49ers,False,False,False,,Football
+4,Base,Solomon Thomas,San Francisco 49ers,False,False,False,,Football
+5,Base,Matt Breida,San Francisco 49ers,False,False,False,,Football
+6,Base,Dontrelle Inman,Chicago Bears,False,False,False,,Football
+7,Base,Andy Dalton,Cincinnati Bengals,False,False,False,,Football
+8,Base,A.J. Green,Cincinnati Bengals,False,False,False,,Football
+9,Base,Geno Atkins,Cincinnati Bengals,False,False,False,,Football
+10,Base,Tyrod Taylor,Cleveland Browns,False,False,False,,Football
+11,Base,Darron Lee,New York Jets,False,False,False,,Football
+12,Base,Charles Clay,Buffalo Bills,False,False,False,,Football
+13,Base,AJ McCarron,Buffalo Bills,False,False,False,,Football
+14,Base,Brandon McManus,Denver Broncos,False,False,False,,Football
+15,Base,Chris Harris Jr.,Denver Broncos,False,False,False,,Football
+16,Base,Demaryius Thomas,Denver Broncos,False,False,False,,Football
+17,Base,Emmanuel Sanders,Denver Broncos,False,False,False,,Football
+18,Base,Von Miller,Denver Broncos,False,False,False,,Football
+19,Base,Brandon Marshall,Denver Broncos,False,False,False,,Football
+20,Base,DeShone Kizer,Green Bay Packers,False,False,False,,Football
+21,Base,Duke Johnson,Cleveland Browns,False,False,False,,Football
+22,Base,Patrick Mahomes II,Kansas City Chiefs,False,False,False,,Football
+23,Base,Cameron Brate,Tampa Bay Buccaneers,False,False,False,,Football
+24,Base,Kendell Beckwith,Tampa Bay Buccaneers,False,False,False,,Football
+25,Base,Lavonte David,Tampa Bay Buccaneers,False,False,False,,Football
+26,Base,Kwon Alexander,Tampa Bay Buccaneers,False,False,False,,Football
+27,Base,Sam Bradford,Arizona Cardinals,False,False,False,,Football
+28,Base,Larry Fitzgerald,Arizona Cardinals,False,False,False,,Football
+29,Base,Patrick Peterson,Arizona Cardinals,False,False,False,,Football
+30,Base,Melvin Gordon,Los Angeles Chargers,False,False,False,,Football
+31,Base,Keenan Allen,Los Angeles Chargers,False,False,False,,Football
+32,Base,Tyrell Williams,Los Angeles Chargers,False,False,False,,Football
+33,Base,Joey Bosa,Los Angeles Chargers,False,False,False,,Football
+34,Base,Alex Smith,Washington Redskins,False,False,False,,Football
+35,Base,Travis Kelce,Kansas City Chiefs,False,False,False,,Football
+36,Base,Eric Berry,Kansas City Chiefs,False,False,False,,Football
+37,Base,T.Y. Hilton,Indianapolis Colts,False,False,False,,Football
+38,Base,Quincy Wilson,Indianapolis Colts,False,False,False,,Football
+39,Base,Malik Hooker,Indianapolis Colts,False,False,False,,Football
+40,Base,Jason Witten,Dallas Cowboys,False,False,False,,Football
+41,Base,DeMarcus Lawrence,Dallas Cowboys,False,False,False,,Football
+42,Base,Sean Lee,Dallas Cowboys,False,False,False,,Football
+43,Base,Dez Bryant,Dallas Cowboys,False,False,False,,Football
+44,Base,Ryan Tannehill,Miami Dolphins,False,False,False,,Football
+45,Base,Kenyan Drake,Miami Dolphins,False,False,False,,Football
+46,Base,Danny Amendola,Miami Dolphins,False,False,False,,Football
+47,Base,DeVante Parker,Miami Dolphins,False,False,False,,Football
+48,Base,Reshad Jones,Miami Dolphins,False,False,False,,Football
+49,Base,Zach Ertz,Philadelphia Eagles,False,False,False,,Football
+50,Base,Nelson Agholor,Philadelphia Eagles,False,False,False,,Football
+51,Base,Malcolm Jenkins,Philadelphia Eagles,False,False,False,,Football
+52,Base,Julio Jones,Atlanta Falcons,False,False,False,,Football
+53,Base,Deion Jones,Atlanta Falcons,False,False,False,,Football
+54,Base,Keanu Neal,Atlanta Falcons,False,False,False,,Football
+55,Base,Landon Collins,New York Giants,False,False,False,,Football
+56,Base,Odell Beckham Jr.,New York Giants,False,False,False,,Football
+57,Base,Blake Bortles,Jacksonville Jaguars,False,False,False,,Football
+58,Base,Allen Robinson,Chicago Bears,False,False,False,,Football
+59,Base,Jalen Ramsey,Jacksonville Jaguars,False,False,False,,Football
+60,Base,A.J. Bouye,Jacksonville Jaguars,False,False,False,,Football
+61,Base,Josh McCown,New York Jets,False,False,False,,Football
+62,Base,Jermaine Kearse,New York Jets,False,False,False,,Football
+63,Base,Teddy Bridgewater,New York Jets,False,False,False,,Football
+64,Base,Jamal Adams,New York Jets,False,False,False,,Football
+65,Base,Marcus Maye,New York Jets,False,False,False,,Football
+66,Base,Marvin Jones Jr.,Detroit Lions,False,False,False,,Football
+67,Base,Golden Tate III,Detroit Lions,False,False,False,,Football
+68,Base,Tahir Whitehead,Detroit Lions,False,False,False,,Football
+69,Base,Ezekiel Ansah,Detroit Lions,False,False,False,,Football
+70,Base,Davante Adams,Green Bay Packers,False,False,False,,Football
+71,Base,Clay Matthews,Green Bay Packers,False,False,False,,Football
+72,Base,Cam Newton,Carolina Panthers,False,False,False,,Football
+73,Base,Devin Funchess,Carolina Panthers,False,False,False,,Football
+74,Base,Luke Kuechly,Carolina Panthers,False,False,False,,Football
+75,Base,Tom Brady,New England Patriots,False,False,False,,Football
+76,Base,Brandin Cooks,Los Angeles Rams,False,False,False,,Football
+77,Base,Julian Edelman,New England Patriots,False,False,False,,Football
+78,Base,Zach Cunningham,Houston Texans,False,False,False,,Football
+79,Base,Dion Lewis,Tennessee Titans,False,False,False,,Football
+80,Base,Marshawn Lynch,Oakland Raiders,False,False,False,,Football
+81,Base,Amari Cooper,Oakland Raiders,False,False,False,,Football
+82,Base,Khalil Mack,Oakland Raiders,False,False,False,,Football
+83,Base,Jared Goff,Los Angeles Rams,False,False,False,,Football
+84,Base,Le'Veon Bell,Pittsburgh Steelers,False,False,False,,Football
+85,Base,Robert Woods,Los Angeles Rams,False,False,False,,Football
+86,Base,Sammy Watkins,Kansas City Chiefs,False,False,False,,Football
+87,Base,Joe Flacco,Baltimore Ravens,False,False,False,,Football
+88,Base,Alex Collins,Baltimore Ravens,False,False,False,,Football
+89,Base,Terrell Suggs,Baltimore Ravens,False,False,False,,Football
+90,Base,Eric Weddle,Baltimore Ravens,False,False,False,,Football
+91,Base,Jamison Crowder,Washington Redskins,False,False,False,,Football
+92,Base,Josh Doctson,Washington Redskins,False,False,False,,Football
+93,Base,Ryan Kerrigan,Washington Redskins,False,False,False,,Football
+94,Base,Josh Norman,Washington Redskins,False,False,False,,Football
+95,Base,Mark Ingram,New Orleans Saints,False,False,False,,Football
+96,Base,Michael Thomas,New Orleans Saints,False,False,False,,Football
+97,Base,Marshon Lattimore,New Orleans Saints,False,False,False,,Football
+98,Base,Vonn Bell,New Orleans Saints,False,False,False,,Football
+99,Base,Doug Baldwin,Seattle Seahawks,False,False,False,,Football
+100,Base,Paul Richardson,Washington Redskins,False,False,False,,Football
+101,Base,Jerick McKinnon,San Francisco 49ers,False,False,False,,Football
+102,Base,Earl Thomas III,Seattle Seahawks,False,False,False,,Football
+103,Base,Ryan Hewitt,Cincinnati Bengals,False,False,False,,Football
+104,Base,Ryan Shazier,Pittsburgh Steelers,False,False,False,,Football
+105,Base,DeAndre Hopkins,Houston Texans,False,False,False,,Football
+106,Base,Will Fuller V,Houston Texans,False,False,False,,Football
+107,Base,Marcus Mariota,Tennessee Titans,False,False,False,,Football
+108,Base,Derrick Henry,Tennessee Titans,False,False,False,,Football
+109,Base,Delanie Walker,Tennessee Titans,False,False,False,,Football
+110,Base,Corey Davis,Tennessee Titans,False,False,False,,Football
+111,Base,Brian Orakpo,Tennessee Titans,False,False,False,,Football
+112,Base,Case Keenum,Denver Broncos,False,False,False,,Football
+113,Base,Dalvin Cook,Minnesota Vikings,False,False,False,,Football
+114,Base,Adam Thielen,Minnesota Vikings,False,False,False,,Football
+115,Base,Harrison Smith,Minnesota Vikings,False,False,False,,Football
+116,Base,Kyle Rudolph,Minnesota Vikings,False,False,False,,Football
+117,Base,Kelvin Benjamin,Buffalo Bills,False,False,False,,Football
+118,Base,Dan Vitale,Cleveland Browns,False,False,False,,Football
+119,Base,Corey Coleman,Cleveland Browns,False,False,False,,Football
+120,Base,Isaiah Crowell,New York Jets,False,False,False,,Football
+121,Base,Robert Nkemdiche,Arizona Cardinals,False,False,False,,Football
+122,Base,Budda Baker,Arizona Cardinals,False,False,False,,Football
+123,Base,Desmond King,Los Angeles Chargers,False,False,False,,Football
+124,Base,Spencer Ware,Kansas City Chiefs,False,False,False,,Football
+125,Base,Cameron Erving,Kansas City Chiefs,False,False,False,,Football
+126,Base,Jack Doyle,Indianapolis Colts,False,False,False,,Football
+127,Base,Antonio Morrison,Indianapolis Colts,False,False,False,,Football
+128,Base,Jacoby Brissett,Indianapolis Colts,False,False,False,,Football
+129,Base,Charles Tapper,Dallas Cowboys,False,False,False,,Football
+130,Base,La'el Collins,Dallas Cowboys,False,False,False,,Football
+131,Base,Jerrell Freeman,Chicago Bears,False,False,False,,Football
+132,Base,Mike Thomas,Los Angeles Rams,False,False,False,,Football
+133,Base,Nick Kwiatkoski,Chicago Bears,False,False,False,,Football
+134,Base,Taylor Gabriel,Chicago Bears,False,False,False,,Football
+135,Base,Sterling Shepard,New York Giants,False,False,False,,Football
+136,Base,Akeem Ayers,New York Giants,False,False,False,,Football
+137,Base,Chris Ivory,Buffalo Bills,False,False,False,,Football
+138,Base,Chad Williams,Arizona Cardinals,False,False,False,,Football
+139,Base,Miles Killebrew,Detroit Lions,False,False,False,,Football
+140,Base,Aaron Jones,Green Bay Packers,False,False,False,,Football
+141,Base,Aaron Ripkowski,Green Bay Packers,False,False,False,,Football
+142,Base,Kenny Clark,Green Bay Packers,False,False,False,,Football
+143,Base,Shaq Thompson,Carolina Panthers,False,False,False,,Football
+144,Base,Kyle Van Noy,New England Patriots,False,False,False,,Football
+145,Base,Karl Joseph,Oakland Raiders,False,False,False,,Football
+146,Base,Jordy Nelson,Oakland Raiders,False,False,False,,Football
+147,Base,Temarrick Hemingway,Los Angeles Rams,False,False,False,,Football
+148,Base,Brandon Williams,Baltimore Ravens,False,False,False,,Football
+149,Base,Tavon Young,Baltimore Ravens,False,False,False,,Football
+150,Base,Tyler Lockett,Seattle Seahawks,False,False,False,,Football
+151,Base,Arthur Moats,Pittsburgh Steelers,False,False,False,,Football
+152,Base,Nick Vigil,Cincinnati Bengals,False,False,False,,Football
+153,Base,Khalfani Muhammad,Tennessee Titans,False,False,False,,Football
+154,Base,Tajae Sharpe,Tennessee Titans,False,False,False,,Football
+155,Base,Eric Kendricks,Minnesota Vikings,False,False,False,,Football
+156,Base,Jameis Winston,Tampa Bay Buccaneers,False,False,False,,Football
+157,Base,Mike Evans,Tampa Bay Buccaneers,False,False,False,,Football
+158,Base,David Johnson,Arizona Cardinals,False,False,False,,Football
+159,Base,Philip Rivers,Los Angeles Chargers,False,False,False,,Football
+160,Base,Kareem Hunt,Kansas City Chiefs,False,False,False,,Football
+161,Base,Tyreek Hill,Kansas City Chiefs,False,False,False,,Football
+162,Base,Andrew Luck,Indianapolis Colts,False,False,False,,Football
+163,Base,Dak Prescott,Dallas Cowboys,False,False,False,,Football
+164,Base,Ezekiel Elliott,Dallas Cowboys,False,False,False,,Football
+165,Base,Carson Wentz,Philadelphia Eagles,False,False,False,,Football
+166,Base,Jay Ajayi,Philadelphia Eagles,False,False,False,,Football
+167,Base,Alshon Jeffery,Philadelphia Eagles,False,False,False,,Football
+168,Base,Matt Ryan,Atlanta Falcons,False,False,False,,Football
+169,Base,Devonta Freeman,Atlanta Falcons,False,False,False,,Football
+170,Base,Eli Manning,New York Giants,False,False,False,,Football
+171,Base,Evan Engram,New York Giants,False,False,False,,Football
+172,Base,Mitchell Trubisky,Chicago Bears,False,False,False,,Football
+173,Base,Leonard Fournette,Jacksonville Jaguars,False,False,False,,Football
+174,Base,Jordan Howard,Chicago Bears,False,False,False,,Football
+175,Base,Matthew Stafford,Detroit Lions,False,False,False,,Football
+176,Base,Aaron Rodgers,Green Bay Packers,False,False,False,,Football
+177,Base,Jimmy Graham,Green Bay Packers,False,False,False,,Football
+178,Base,Tarik Cohen,Chicago Bears,False,False,False,,Football
+179,Base,Christian McCaffrey,Carolina Panthers,False,False,False,,Football
+180,Base,Greg Olsen,Carolina Panthers,False,False,False,,Football
+181,Base,Rob Gronkowski,New England Patriots,False,False,False,,Football
+182,Base,Derek Carr,Oakland Raiders,False,False,False,,Football
+183,Base,Todd Gurley II,Los Angeles Rams,False,False,False,,Football
+184,Base,Cooper Kupp,Los Angeles Rams,False,False,False,,Football
+185,Base,Aaron Donald,Los Angeles Rams,False,False,False,,Football
+186,Base,Kirk Cousins,Minnesota Vikings,False,False,False,,Football
+187,Base,Chris Thompson,Washington Redskins,False,False,False,,Football
+188,Base,Joe Mixon,Cincinnati Bengals,False,False,False,,Football
+189,Base,Drew Brees,New Orleans Saints,False,False,False,,Football
+190,Base,Alvin Kamara,New Orleans Saints,False,False,False,,Football
+191,Base,Russell Wilson,Seattle Seahawks,False,False,False,,Football
+192,Base,Ben Roethlisberger,Pittsburgh Steelers,False,False,False,,Football
+193,Base,Antonio Brown,Pittsburgh Steelers,False,False,False,,Football
+194,Base,JuJu Smith-Schuster,Pittsburgh Steelers,False,False,False,,Football
+195,Base,Deshaun Watson,Houston Texans,False,False,False,,Football
+196,Base,D'Onta Foreman,Houston Texans,False,False,False,,Football
+197,Base,J.J. Watt,Houston Texans,False,False,False,,Football
+198,Base,LeSean McCoy,Buffalo Bills,False,False,False,,Football
+199,Base,Jimmy Garoppolo,San Francisco 49ers,False,False,False,,Football
+200,Base,Josh Gordon,Cleveland Browns,False,False,False,,Football
+201,Base,Akrum Wadley,Tennessee Titans,True,False,False,,Football
+202,Base,Arden Key,Oakland Raiders,True,False,False,,Football
+203,Base,Baker Mayfield,Cleveland Browns,True,False,False,,Football
+204,Base,Bradley Chubb,Denver Broncos,True,False,False,,Football
+205,Base,Cedrick Wilson Jr.,Dallas Cowboys,True,False,False,,Football
+206,Base,Courtland Sutton,Denver Broncos,True,False,False,,Football
+207,Base,DaeSean Hamilton,Denver Broncos,True,False,False,,Football
+208,Base,Vita Vea,Tampa Bay Buccaneers,True,False,False,,Football
+209,Base,Darren Carrington II,Utah Utes,True,False,False,"Team shown is the player's college, as printed on the card",Football
+210,Base,Deon Cain,Indianapolis Colts,True,False,False,Short print,Football
+211,Base,Duke Dawson,New England Patriots,True,False,False,,Football
+212,Base,James Washington,Pittsburgh Steelers,True,False,False,,Football
+213,Base,Jordan Lasley,Baltimore Ravens,True,False,False,,Football
+214,Base,Josh Rosen,Arizona Cardinals,True,False,False,Short print,Football
+215,Base,Kenny Hill,Oakland Raiders,True,False,False,,Football
+216,Base,Lavon Coleman,Houston Texans,True,False,False,,Football
+217,Base,Marcus Baugh,Oakland Raiders,True,False,False,,Football
+218,Base,Maurice Hurst,Oakland Raiders,True,False,False,,Football
+219,Base,Nick Chubb,Cleveland Browns,True,False,False,,Football
+220,Base,Tre'Quan Smith,New Orleans Saints,True,False,False,,Football
+221,Base,Robert Foster,Buffalo Bills,True,False,False,,Football
+222,Base,Royce Freeman,Denver Broncos,True,False,False,,Football
+223,Base,Sony Michel,New England Patriots,True,False,False,,Football
+224,Base,Trey Quinn,Washington Redskins,True,False,False,,Football
+225,Base,Allen Lazard,Jacksonville Jaguars,True,False,False,,Football
+226,Base,Austin Allen,Tampa Bay Buccaneers,True,False,False,,Football
+227,Base,Calvin Ridley,Atlanta Falcons,True,False,False,Short print,Football
+228,Base,Marcus Davenport,New Orleans Saints,True,False,False,Short print,Football
+229,Base,Dalton Schultz,Dallas Cowboys,True,False,False,,Football
+230,Base,DeAndre Goolsby,Detroit Lions,True,False,False,,Football
+231,Base,Derrius Guice,Washington Redskins,True,False,False,,Football
+232,Base,Harold Landry,Tennessee Titans,True,False,False,,Football
+233,Base,Jaylen Samuels,Pittsburgh Steelers,True,False,False,,Football
+234,Base,Josh Allen,Buffalo Bills,True,False,False,,Football
+235,Base,Kerryon Johnson,Detroit Lions,True,False,False,,Football
+236,Base,Mason Rudolph,Pittsburgh Steelers,True,False,False,,Football
+237,Base,Ogbonnia Okoronkwo,Los Angeles Rams,True,False,False,,Football
+238,Base,Ronnie Harrison,Jacksonville Jaguars,True,False,False,,Football
+239,Base,Sam Darnold,New York Jets,True,False,False,Short print,Football
+240,Base,Tanner Lee,Jacksonville Jaguars,True,False,False,,Football
+241,Base,Troy Fumagalli,Denver Broncos,True,False,False,,Football
+242,Base,Anthony Miller,Chicago Bears,True,False,False,,Football
+243,Base,Bo Scarbrough,Dallas Cowboys,True,False,False,,Football
+244,Base,DJ Moore,Carolina Panthers,True,False,False,,Football
+245,Base,Deontay Burnett,Tennessee Titans,True,False,False,,Football
+246,Base,Jerome Baker,Miami Dolphins,True,False,False,,Football
+247,Base,Justin Jackson,Los Angeles Chargers,True,False,False,,Football
+248,Base,Logan Woodside,Cincinnati Bengals,True,False,False,,Football
+249,Base,Marcell Ateman,Oakland Raiders,True,False,False,,Football
+250,Base,Mark Andrews,Baltimore Ravens,True,False,False,,Football
+251,Base,Max Browne,Pittsburgh Panthers,True,False,False,"Team shown is the player's college, as printed on the card",Football
+252,Base,Orlando Brown,Baltimore Ravens,True,False,False,,Football
+253,Base,Roquan Smith,Chicago Bears,True,False,False,Short print,Football
+254,Base,Tarvarus McFadden,San Francisco 49ers,True,False,False,,Football
+255,Base,Auden Tate,Cincinnati Bengals,True,False,False,,Football
+256,Base,Billy Price,Cincinnati Bengals,True,False,False,,Football
+257,Base,Dallas Goedert,Philadelphia Eagles,True,False,False,Short print,Football
+258,Base,Dorance Armstrong Jr.,Dallas Cowboys,True,False,False,,Football
+259,Base,Kamryn Pettway,Minnesota Vikings,True,False,False,,Football
+260,Base,Mike Gesicki,Miami Dolphins,True,False,False,,Football
+261,Base,Saquon Barkley,New York Giants,True,False,False,,Football
+262,Base,Sam Hubbard,Cincinnati Bengals,True,False,False,,Football
+263,Base,Marquis Haynes,Carolina Panthers,True,False,False,,Football
+264,Base,Daron Payne,Washington Redskins,True,False,False,,Football
+265,Base,J.T. Barrett,New Orleans Saints,True,False,False,,Football
+266,Base,Josh Adams,Philadelphia Eagles,True,False,False,,Football
+267,Base,Mark Walton,Cincinnati Bengals,True,False,False,,Football
+268,Base,Ray-Ray McCloud,Buffalo Bills,True,False,False,Short print,Football
+269,Base,Tremaine Edmunds,Buffalo Bills,True,False,False,,Football
+270,Base,Minkah Fitzpatrick,Miami Dolphins,True,False,False,Short print,Football
+271,Base,Kurt Benkert,Atlanta Falcons,True,False,False,,Football
+272,Base,Hayden Hurst,Baltimore Ravens,True,False,False,,Football
+273,Base,DJ Chark,Jacksonville Jaguars,True,False,False,,Football
+274,Base,Carlton Davis,Tampa Bay Buccaneers,True,False,False,,Football
+275,Base,Denzel Ward,Cleveland Browns,True,False,False,,Football
+276,Base,Dylan Cantrell,Los Angeles Chargers,True,False,False,,Football
+277,Base,Leighton Vander Esch,Dallas Cowboys,True,False,False,,Football
+278,Base,J'Mon Moore,Green Bay Packers,True,False,False,,Football
+279,Base,Lamar Jackson,Baltimore Ravens,True,False,False,,Football
+280,Base,Rashaad Penny,Seattle Seahawks,True,False,False,,Football
+281,Base,Simmie Cobbs Jr.,Washington Redskins,True,False,False,,Football
+282,Base,Christian Kirk,Arizona Cardinals,True,False,False,Short print,Football
+283,Base,Isaiah Oliver,Atlanta Falcons,True,False,False,,Football
+284,Base,Derwin James,Los Angeles Chargers,True,False,False,,Football
+285,Base,John Kelly,Los Angeles Rams,True,False,False,,Football
+286,Base,Luke Falk,Tennessee Titans,True,False,False,,Football
+287,Base,Michael Gallup,Dallas Cowboys,True,False,False,,Football
+288,Base,Riley Ferguson,Tampa Bay Buccaneers,True,False,False,,Football
+289,Base,Ronald Jones II,Tampa Bay Buccaneers,True,False,False,,Football
+290,Base,Ryan Izzo,New England Patriots,True,False,False,,Football
+291,Base,Dante Pettis,San Francisco 49ers,True,False,False,,Football
+292,Base,Equanimeous St. Brown,Green Bay Packers,True,False,False,,Football
+293,Base,Joshua Jackson,Green Bay Packers,True,False,False,,Football
+294,Base,Malik Jefferson,Cincinnati Bengals,True,False,False,,Football
+295,Base,Nyheim Hines,Indianapolis Colts,True,False,False,,Football
+296,Base,Kalen Ballage,Miami Dolphins,True,False,False,,Football
+297,Base,Kyle Lauletta,New York Giants,True,False,False,,Football
+298,Base,Marquez Valdes-Scantling,Green Bay Packers,True,False,False,,Football
+299,Base,Kyzir White,Los Angeles Chargers,True,False,False,,Football
+300,Base,Trey Marshall,Denver Broncos,True,False,False,,Football
+1,Highlight Reel,Cam Newton,Carolina Panthers,False,False,False,,Football
+2,Highlight Reel,Russell Wilson,Seattle Seahawks,False,False,False,,Football
+3,Highlight Reel,Kareem Hunt,Kansas City Chiefs,False,False,False,,Football
+4,Highlight Reel,Todd Gurley II,Los Angeles Rams,False,False,False,,Football
+5,Highlight Reel,Le'Veon Bell,Pittsburgh Steelers,False,False,False,,Football
+6,Highlight Reel,LeSean McCoy,Buffalo Bills,False,False,False,,Football
+7,Highlight Reel,Leonard Fournette,Jacksonville Jaguars,False,False,False,,Football
+8,Highlight Reel,Ezekiel Elliott,Dallas Cowboys,False,False,False,,Football
+9,Highlight Reel,Alvin Kamara,New Orleans Saints,False,False,False,,Football
+10,Highlight Reel,Tyreek Hill,Kansas City Chiefs,False,False,False,,Football
+11,Highlight Reel,Stefon Diggs,Minnesota Vikings,False,False,False,,Football
+12,Highlight Reel,DeAndre Hopkins,Houston Texans,False,False,False,,Football
+13,Highlight Reel,Keenan Allen,Los Angeles Chargers,False,False,False,,Football
+14,Highlight Reel,Antonio Brown,Pittsburgh Steelers,False,False,False,,Football
+15,Highlight Reel,Julio Jones,Atlanta Falcons,False,False,False,,Football
+1,Rising Stars,Alvin Kamara,New Orleans Saints,False,False,False,,Football
+2,Rising Stars,Christian McCaffrey,Carolina Panthers,False,False,False,,Football
+3,Rising Stars,Cooper Kupp,Los Angeles Rams,False,False,False,,Football
+4,Rising Stars,Dalvin Cook,Minnesota Vikings,False,False,False,,Football
+5,Rising Stars,Corey Davis,Tennessee Titans,False,False,False,,Football
+6,Rising Stars,Deshaun Watson,Houston Texans,False,False,False,,Football
+7,Rising Stars,Joe Mixon,Cincinnati Bengals,False,False,False,,Football
+8,Rising Stars,JuJu Smith-Schuster,Pittsburgh Steelers,False,False,False,,Football
+9,Rising Stars,Kareem Hunt,Kansas City Chiefs,False,False,False,,Football
+10,Rising Stars,Leonard Fournette,Jacksonville Jaguars,False,False,False,,Football
+11,Rising Stars,Jalen Ramsey,Jacksonville Jaguars,False,False,False,,Football
+12,Rising Stars,D'Onta Foreman,Houston Texans,False,False,False,,Football
+13,Rising Stars,T.J. Watt,Pittsburgh Steelers,False,False,False,,Football
+14,Rising Stars,Marshon Lattimore,New Orleans Saints,False,False,False,,Football
+15,Rising Stars,Jamal Adams,New York Jets,False,False,False,,Football
+16,Rising Stars,Carson Wentz,Philadelphia Eagles,False,False,False,,Football
+17,Rising Stars,Joey Bosa,Los Angeles Chargers,False,False,False,,Football
+18,Rising Stars,Ezekiel Elliott,Dallas Cowboys,False,False,False,,Football
+19,Rising Stars,Tyreek Hill,Kansas City Chiefs,False,False,False,,Football
+20,Rising Stars,Derek Barnett,Philadelphia Eagles,False,False,False,,Football
+1,Stars of the NFL,Dak Prescott,Dallas Cowboys,False,False,False,,Football
+2,Stars of the NFL,Doug Baldwin,Seattle Seahawks,False,False,False,,Football
+3,Stars of the NFL,Jadeveon Clowney,Houston Texans,False,False,False,,Football
+4,Stars of the NFL,Matthew Stafford,Detroit Lions,False,False,False,,Football
+5,Stars of the NFL,Matt Ryan,Atlanta Falcons,False,False,False,,Football
+6,Stars of the NFL,Sterling Shepard,New York Giants,False,False,False,,Football
+7,Stars of the NFL,DeVante Parker,Miami Dolphins,False,False,False,,Football
+8,Stars of the NFL,Russell Wilson,Seattle Seahawks,False,False,False,,Football
+9,Stars of the NFL,Stefon Diggs,Minnesota Vikings,False,False,False,,Football
+10,Stars of the NFL,Tom Brady,New England Patriots,False,False,False,,Football
+11,Stars of the NFL,Melvin Gordon,Los Angeles Chargers,False,False,False,,Football
+12,Stars of the NFL,Amari Cooper,Oakland Raiders,False,False,False,,Football
+13,Stars of the NFL,Ty Montgomery,Green Bay Packers,False,False,False,,Football
+14,Stars of the NFL,Jordan Howard,Chicago Bears,False,False,False,,Football
+15,Stars of the NFL,Joey Bosa,Los Angeles Chargers,False,False,False,,Football
+16,Stars of the NFL,David Johnson,Arizona Cardinals,False,False,False,,Football
+17,Stars of the NFL,Nelson Agholor,Philadelphia Eagles,False,False,False,,Football
+18,Stars of the NFL,Jared Goff,Los Angeles Rams,False,False,False,,Football
+19,Stars of the NFL,Devin Funchess,Carolina Panthers,False,False,False,,Football
+20,Stars of the NFL,Derrick Henry,Tennessee Titans,False,False,False,,Football
+21,Stars of the NFL,Alvin Kamara,New Orleans Saints,False,False,False,,Football
+22,Stars of the NFL,Leonard Fournette,Jacksonville Jaguars,False,False,False,,Football
+23,Stars of the NFL,JuJu Smith-Schuster,Pittsburgh Steelers,False,False,False,,Football
+24,Stars of the NFL,Aaron Rodgers,Green Bay Packers,False,False,False,,Football
+25,Stars of the NFL,Carson Wentz,Philadelphia Eagles,False,False,False,,Football
+1,NFL Passport,Sam Darnold,USC Trojans,False,False,False,"Team shown is the player's college, as printed on the card",Football
+2,NFL Passport,Josh Rosen,UCLA Bruins,False,False,False,"Team shown is the player's college, as printed on the card",Football
+3,NFL Passport,Sony Michel,Georgia Bulldogs,False,False,False,"Team shown is the player's college, as printed on the card",Football
+4,NFL Passport,J'Mon Moore,Missouri Tigers,False,False,False,"Team shown is the player's college, as printed on the card",Football
+5,NFL Passport,Josh Allen,Wyoming Cowboys,False,False,False,"Team shown is the player's college, as printed on the card",Football
+6,NFL Passport,Baker Mayfield,Oklahoma Sooners,False,False,False,"Team shown is the player's college, as printed on the card",Football
+7,NFL Passport,Auden Tate,Florida State Seminoles,False,False,False,"Team shown is the player's college, as printed on the card",Football
+8,NFL Passport,Christian Kirk,Texas A&M Aggies,False,False,False,"Team shown is the player's college, as printed on the card",Football
+9,NFL Passport,Saquon Barkley,Penn State Nittany Lions,False,False,False,"Team shown is the player's college, as printed on the card",Football
+10,NFL Passport,Deontay Burnett,USC Trojans,False,False,False,"Team shown is the player's college, as printed on the card",Football
+11,NFL Passport,Ronald Jones II,USC Trojans,False,False,False,"Team shown is the player's college, as printed on the card",Football
+12,NFL Passport,J.T. Barrett,Ohio State Buckeyes,False,False,False,"Team shown is the player's college, as printed on the card",Football
+13,NFL Passport,Calvin Ridley,Alabama Crimson Tide,False,False,False,"Team shown is the player's college, as printed on the card",Football
+14,NFL Passport,Derrius Guice,LSU Tigers,False,False,False,"Team shown is the player's college, as printed on the card",Football
+15,NFL Passport,Bo Scarbrough,Alabama Crimson Tide,False,False,False,"Team shown is the player's college, as printed on the card",Football
+16,NFL Passport,James Washington,Oklahoma State Cowboys,False,False,False,"Team shown is the player's college, as printed on the card",Football
+17,NFL Passport,DJ Chark,LSU Tigers,False,False,False,"Team shown is the player's college, as printed on the card",Football
+18,NFL Passport,Mason Rudolph,Oklahoma State Cowboys,False,False,False,"Team shown is the player's college, as printed on the card",Football
+19,NFL Passport,Courtland Sutton,SMU Mustangs,False,False,False,"Team shown is the player's college, as printed on the card",Football
+20,NFL Passport,John Kelly,Tennessee Volunteers,False,False,False,"Team shown is the player's college, as printed on the card",Football
+1,Power House,Derrick Henry,Alabama Crimson Tide,False,False,False,"Team shown is the player's college, as printed on the card",Football
+2,Power House,Jared Goff,Cal Golden Bears,False,False,False,"Team shown is the player's college, as printed on the card",Football
+3,Power House,Deshaun Watson,Clemson Tigers,False,False,False,"Team shown is the player's college, as printed on the card",Football
+4,Power House,Saquon Barkley,Penn State Nittany Lions,False,False,False,"Team shown is the player's college, as printed on the card",Football
+5,Power House,Dalvin Cook,Florida State Seminoles,False,False,False,"Team shown is the player's college, as printed on the card",Football
+6,Power House,Jameis Winston,Florida State Seminoles,False,False,False,"Team shown is the player's college, as printed on the card",Football
+7,Power House,Todd Gurley II,Georgia Bulldogs,False,False,False,"Team shown is the player's college, as printed on the card",Football
+8,Power House,Leonard Fournette,LSU Tigers,False,False,False,"Team shown is the player's college, as printed on the card",Football
+9,Power House,Jabrill Peppers,Michigan Wolverines,False,False,False,"Team shown is the player's college, as printed on the card",Football
+10,Power House,Devin Funchess,Michigan Wolverines,False,False,False,"Team shown is the player's college, as printed on the card",Football
+11,Power House,Dak Prescott,Mississippi State Bulldogs,False,False,False,"Team shown is the player's college, as printed on the card",Football
+12,Power House,Sam Darnold,USC Trojans,False,False,False,"Team shown is the player's college, as printed on the card",Football
+13,Power House,Ryan Switzer,North Carolina Tar Heels,False,False,False,"Team shown is the player's college, as printed on the card",Football
+14,Power House,Michael Thomas,Ohio State Buckeyes,False,False,False,"Team shown is the player's college, as printed on the card",Football
+15,Power House,Baker Mayfield,Oklahoma Sooners,False,False,False,"Team shown is the player's college, as printed on the card",Football
+16,Power House,Joe Mixon,Oklahoma Sooners,False,False,False,"Team shown is the player's college, as printed on the card",Football
+17,Power House,Calvin Ridley,Alabama Crimson Tide,False,False,False,"Team shown is the player's college, as printed on the card",Football
+18,Power House,James Conner,Pittsburgh Panthers,False,False,False,"Team shown is the player's college, as printed on the card",Football
+19,Power House,Christian McCaffrey,Stanford Cardinal,False,False,False,"Team shown is the player's college, as printed on the card",Football
+20,Power House,D'Onta Foreman,Texas Longhorns,False,False,False,"Team shown is the player's college, as printed on the card",Football
+101,Base Signatures,Jerick McKinnon,San Francisco 49ers,False,True,False,,Football
+102,Base Signatures,Earl Thomas III,Seattle Seahawks,False,True,False,,Football
+103,Base Signatures,Ryan Hewitt,Cincinnati Bengals,False,True,False,,Football
+104,Base Signatures,Ryan Shazier,Pittsburgh Steelers,False,True,False,,Football
+106,Base Signatures,Will Fuller V,Houston Texans,False,True,False,,Football
+108,Base Signatures,Derrick Henry,Tennessee Titans,False,True,False,,Football
+109,Base Signatures,Delanie Walker,Tennessee Titans,False,True,False,,Football
+111,Base Signatures,Brian Orakpo,Tennessee Titans,False,True,False,,Football
+112,Base Signatures,Case Keenum,Denver Broncos,False,True,False,,Football
+118,Base Signatures,Dan Vitale,Cleveland Browns,False,True,False,,Football
+119,Base Signatures,Corey Coleman,Cleveland Browns,False,True,False,,Football
+120,Base Signatures,Isaiah Crowell,New York Jets,False,True,False,,Football
+121,Base Signatures,Robert Nkemdiche,Arizona Cardinals,False,True,False,,Football
+122,Base Signatures,Budda Baker,Arizona Cardinals,False,True,False,,Football
+123,Base Signatures,Desmond King,Los Angeles Chargers,False,True,False,,Football
+124,Base Signatures,Spencer Ware,Kansas City Chiefs,False,True,False,,Football
+125,Base Signatures,Cameron Erving,Kansas City Chiefs,False,True,False,,Football
+126,Base Signatures,Jack Doyle,Indianapolis Colts,False,True,False,,Football
+127,Base Signatures,Antonio Morrison,Indianapolis Colts,False,True,False,,Football
+128,Base Signatures,Jacoby Brissett,Indianapolis Colts,False,True,False,,Football
+129,Base Signatures,Charles Tapper,Dallas Cowboys,False,True,False,,Football
+130,Base Signatures,La'el Collins,Dallas Cowboys,False,True,False,,Football
+131,Base Signatures,Jerrell Freeman,Chicago Bears,False,True,False,,Football
+132,Base Signatures,Mike Thomas,Los Angeles Rams,False,True,False,,Football
+133,Base Signatures,Nick Kwiatkoski,Chicago Bears,False,True,False,,Football
+134,Base Signatures,Taylor Gabriel,Chicago Bears,False,True,False,,Football
+135,Base Signatures,Sterling Shepard,New York Giants,False,True,False,,Football
+136,Base Signatures,Akeem Ayers,New York Giants,False,True,False,,Football
+137,Base Signatures,Chris Ivory,Buffalo Bills,False,True,False,,Football
+138,Base Signatures,Chad Williams,Arizona Cardinals,False,True,False,,Football
+139,Base Signatures,Miles Killebrew,Detroit Lions,False,True,False,,Football
+140,Base Signatures,Aaron Jones,Green Bay Packers,False,True,False,,Football
+141,Base Signatures,Aaron Ripkowski,Green Bay Packers,False,True,False,,Football
+142,Base Signatures,Kenny Clark,Green Bay Packers,False,True,False,,Football
+143,Base Signatures,Shaq Thompson,Carolina Panthers,False,True,False,,Football
+144,Base Signatures,Kyle Van Noy,New England Patriots,False,True,False,,Football
+145,Base Signatures,Karl Joseph,Oakland Raiders,False,True,False,,Football
+147,Base Signatures,Temarrick Hemingway,Los Angeles Rams,False,True,False,,Football
+148,Base Signatures,Brandon Williams,Baltimore Ravens,False,True,False,,Football
+149,Base Signatures,Tavon Young,Baltimore Ravens,False,True,False,,Football
+150,Base Signatures,Tyler Lockett,Seattle Seahawks,False,True,False,,Football
+151,Base Signatures,Arthur Moats,Pittsburgh Steelers,False,True,False,,Football
+152,Base Signatures,Nick Vigil,Cincinnati Bengals,False,True,False,,Football
+153,Base Signatures,Khalfani Muhammad,Tennessee Titans,False,True,False,,Football
+154,Base Signatures,Tajae Sharpe,Tennessee Titans,False,True,False,,Football
+155,Base Signatures,Eric Kendricks,Minnesota Vikings,False,True,False,,Football
+156,Base Signatures,Jameis Winston,Tampa Bay Buccaneers,False,True,False,,Football
+157,Base Signatures,Mike Evans,Tampa Bay Buccaneers,False,True,False,,Football
+158,Base Signatures,David Johnson,Arizona Cardinals,False,True,False,,Football
+159,Base Signatures,Philip Rivers,Los Angeles Chargers,False,True,False,,Football
+162,Base Signatures,Andrew Luck,Indianapolis Colts,False,True,False,,Football
+164,Base Signatures,Ezekiel Elliott,Dallas Cowboys,False,True,False,,Football
+165,Base Signatures,Carson Wentz,Philadelphia Eagles,False,True,False,,Football
+169,Base Signatures,Devonta Freeman,Atlanta Falcons,False,True,False,,Football
+170,Base Signatures,Eli Manning,New York Giants,False,True,False,,Football
+172,Base Signatures,Mitchell Trubisky,Chicago Bears,False,True,False,,Football
+173,Base Signatures,Leonard Fournette,Jacksonville Jaguars,False,True,False,,Football
+176,Base Signatures,Aaron Rodgers,Green Bay Packers,False,True,False,,Football
+178,Base Signatures,Tarik Cohen,Chicago Bears,False,True,False,,Football
+179,Base Signatures,Christian McCaffrey,Carolina Panthers,False,True,False,,Football
+180,Base Signatures,Greg Olsen,Carolina Panthers,False,True,False,,Football
+182,Base Signatures,Derek Carr,Oakland Raiders,False,True,False,,Football
+185,Base Signatures,Aaron Donald,Los Angeles Rams,False,True,False,,Football
+186,Base Signatures,Kirk Cousins,Minnesota Vikings,False,True,False,,Football
+188,Base Signatures,Joe Mixon,Cincinnati Bengals,False,True,False,,Football
+189,Base Signatures,Drew Brees,New Orleans Saints,False,True,False,,Football
+190,Base Signatures,Alvin Kamara,New Orleans Saints,False,True,False,,Football
+191,Base Signatures,Russell Wilson,Seattle Seahawks,False,True,False,,Football
+192,Base Signatures,Ben Roethlisberger,Pittsburgh Steelers,False,True,False,,Football
+193,Base Signatures,Antonio Brown,Pittsburgh Steelers,False,True,False,,Football
+195,Base Signatures,Deshaun Watson,Houston Texans,False,True,False,,Football
+196,Base Signatures,D'Onta Foreman,Houston Texans,False,True,False,,Football
+199,Base Signatures,Jimmy Garoppolo,San Francisco 49ers,False,True,False,,Football
+200,Base Signatures,Josh Gordon,Cleveland Browns,False,True,False,,Football
+201,Rookie Signatures,Akrum Wadley,Tennessee Titans,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+202,Rookie Signatures,Arden Key,Oakland Raiders,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+203,Rookie Signatures,Baker Mayfield,Cleveland Browns,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /5,Football
+204,Rookie Signatures,Bradley Chubb,Denver Broncos,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+205,Rookie Signatures,Cedrick Wilson Jr.,Dallas Cowboys,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+206,Rookie Signatures,Courtland Sutton,Denver Broncos,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+207,Rookie Signatures,DaeSean Hamilton,Denver Broncos,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+208,Rookie Signatures,Vita Vea,Tampa Bay Buccaneers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+209,Rookie Signatures,Darren Carrington II,Utah Utes,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+211,Rookie Signatures,Duke Dawson,New England Patriots,True,True,False,Panini Rewards Program redemption only; Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+212,Rookie Signatures,James Washington,Pittsburgh Steelers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+213,Rookie Signatures,Jordan Lasley,Baltimore Ravens,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+214,Rookie Signatures,Josh Rosen,Arizona Cardinals,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /5,Football
+215,Rookie Signatures,Kenny Hill,Oakland Raiders,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+216,Rookie Signatures,Lavon Coleman,Houston Texans,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+217,Rookie Signatures,Marcus Baugh,Oakland Raiders,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+218,Rookie Signatures,Maurice Hurst,Oakland Raiders,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+219,Rookie Signatures,Nick Chubb,Cleveland Browns,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+220,Rookie Signatures,Tre'Quan Smith,New Orleans Saints,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+221,Rookie Signatures,Robert Foster,Buffalo Bills,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+222,Rookie Signatures,Royce Freeman,Denver Broncos,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+223,Rookie Signatures,Sony Michel,New England Patriots,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+224,Rookie Signatures,Trey Quinn,Washington Redskins,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+225,Rookie Signatures,Allen Lazard,Jacksonville Jaguars,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+226,Rookie Signatures,Austin Allen,Tampa Bay Buccaneers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+227,Rookie Signatures,Calvin Ridley,Atlanta Falcons,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /5,Football
+228,Rookie Signatures,Marcus Davenport,New Orleans Saints,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+229,Rookie Signatures,Dalton Schultz,Dallas Cowboys,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+230,Rookie Signatures,DeAndre Goolsby,Detroit Lions,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+231,Rookie Signatures,Derrius Guice,Washington Redskins,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /5,Football
+232,Rookie Signatures,Harold Landry,Tennessee Titans,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+233,Rookie Signatures,Jaylen Samuels,Pittsburgh Steelers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+234,Rookie Signatures,Josh Allen,Buffalo Bills,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /5,Football
+235,Rookie Signatures,Kerryon Johnson,Detroit Lions,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+236,Rookie Signatures,Mason Rudolph,Pittsburgh Steelers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /5,Football
+237,Rookie Signatures,Ogbonnia Okoronkwo,Los Angeles Rams,True,True,False,Panini Rewards Program redemption only; Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+238,Rookie Signatures,Ronnie Harrison,Jacksonville Jaguars,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+239,Rookie Signatures,Sam Darnold,New York Jets,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /5,Football
+240,Rookie Signatures,Tanner Lee,Jacksonville Jaguars,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+241,Rookie Signatures,Troy Fumagalli,Denver Broncos,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+242,Rookie Signatures,Anthony Miller,Chicago Bears,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+243,Rookie Signatures,Bo Scarbrough,Dallas Cowboys,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+244,Rookie Signatures,DJ Moore,Carolina Panthers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+245,Rookie Signatures,Deontay Burnett,Tennessee Titans,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+246,Rookie Signatures,Jerome Baker,Miami Dolphins,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+247,Rookie Signatures,Justin Jackson,Los Angeles Chargers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+248,Rookie Signatures,Logan Woodside,Cincinnati Bengals,True,True,False,Panini Rewards Program redemption only; Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+249,Rookie Signatures,Marcell Ateman,Oakland Raiders,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /15,Football
+250,Rookie Signatures,Mark Andrews,Baltimore Ravens,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+251,Rookie Signatures,Max Browne,Pittsburgh Panthers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+252,Rookie Signatures,Orlando Brown,Baltimore Ravens,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+253,Rookie Signatures,Roquan Smith,Chicago Bears,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+254,Rookie Signatures,Tarvarus McFadden,San Francisco 49ers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+255,Rookie Signatures,Auden Tate,Cincinnati Bengals,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+256,Rookie Signatures,Billy Price,Cincinnati Bengals,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+257,Rookie Signatures,Dallas Goedert,Philadelphia Eagles,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+258,Rookie Signatures,Dorance Armstrong Jr.,Dallas Cowboys,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+259,Rookie Signatures,Kamryn Pettway,Minnesota Vikings,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+260,Rookie Signatures,Mike Gesicki,Miami Dolphins,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /15,Football
+261,Rookie Signatures,Saquon Barkley,New York Giants,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /5,Football
+262,Rookie Signatures,Sam Hubbard,Cincinnati Bengals,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+263,Rookie Signatures,Marquis Haynes,Carolina Panthers,True,True,False,Panini Rewards Program redemption only; Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+264,Rookie Signatures,Daron Payne,Washington Redskins,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+265,Rookie Signatures,J.T. Barrett,New Orleans Saints,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+266,Rookie Signatures,Josh Adams,Philadelphia Eagles,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+267,Rookie Signatures,Mark Walton,Cincinnati Bengals,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+268,Rookie Signatures,Ray-Ray McCloud,Buffalo Bills,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+269,Rookie Signatures,Tremaine Edmunds,Buffalo Bills,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+270,Rookie Signatures,Minkah Fitzpatrick,Miami Dolphins,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /5,Football
+271,Rookie Signatures,Kurt Benkert,Atlanta Falcons,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+272,Rookie Signatures,Hayden Hurst,Baltimore Ravens,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+273,Rookie Signatures,DJ Chark,Jacksonville Jaguars,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /15,Football
+274,Rookie Signatures,Carlton Davis,Tampa Bay Buccaneers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+275,Rookie Signatures,Denzel Ward,Cleveland Browns,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /15,Football
+276,Rookie Signatures,Dylan Cantrell,Los Angeles Chargers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+277,Rookie Signatures,Leighton Vander Esch,Dallas Cowboys,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+278,Rookie Signatures,J'Mon Moore,Green Bay Packers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+280,Rookie Signatures,Rashaad Penny,Seattle Seahawks,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+281,Rookie Signatures,Simmie Cobbs Jr.,Washington Redskins,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+282,Rookie Signatures,Christian Kirk,Arizona Cardinals,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+283,Rookie Signatures,Isaiah Oliver,Atlanta Falcons,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+284,Rookie Signatures,Derwin James,Los Angeles Chargers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /15,Football
+285,Rookie Signatures,John Kelly,Los Angeles Rams,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+286,Rookie Signatures,Luke Falk,Tennessee Titans,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+287,Rookie Signatures,Michael Gallup,Dallas Cowboys,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /15,Football
+288,Rookie Signatures,Riley Ferguson,Tampa Bay Buccaneers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+289,Rookie Signatures,Ronald Jones II,Tampa Bay Buccaneers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+290,Rookie Signatures,Ryan Izzo,New England Patriots,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+291,Rookie Signatures,Dante Pettis,San Francisco 49ers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /10,Football
+293,Rookie Signatures,Joshua Jackson,Green Bay Packers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+294,Rookie Signatures,Malik Jefferson,Cincinnati Bengals,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+295,Rookie Signatures,Nyheim Hines,Indianapolis Colts,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+296,Rookie Signatures,Kalen Ballage,Miami Dolphins,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+297,Rookie Signatures,Kyle Lauletta,New York Giants,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+298,Rookie Signatures,Marquez Valdes-Scantling,Green Bay Packers,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+299,Rookie Signatures,Kyzir White,Los Angeles Chargers,True,True,False,Panini Rewards Program redemption only; Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+300,Rookie Signatures,Trey Marshall,Denver Broncos,True,True,False,Gold Xtra Points parallel (Box Buy exclusive) numbered to /25,Football
+1,Highlight Reel Memorabilia,Cam Newton,Carolina Panthers,False,False,True,,Football
+2,Highlight Reel Memorabilia,Russell Wilson,Seattle Seahawks,False,False,True,,Football
+3,Highlight Reel Memorabilia,Kareem Hunt,Kansas City Chiefs,False,False,True,,Football
+4,Highlight Reel Memorabilia,Todd Gurley II,Los Angeles Rams,False,False,True,,Football
+5,Highlight Reel Memorabilia,Le'Veon Bell,Pittsburgh Steelers,False,False,True,,Football
+6,Highlight Reel Memorabilia,LeSean McCoy,Buffalo Bills,False,False,True,,Football
+7,Highlight Reel Memorabilia,Leonard Fournette,Jacksonville Jaguars,False,False,True,,Football
+8,Highlight Reel Memorabilia,Ezekiel Elliott,Dallas Cowboys,False,False,True,,Football
+9,Highlight Reel Memorabilia,Alvin Kamara,New Orleans Saints,False,False,True,,Football
+10,Highlight Reel Memorabilia,Tyreek Hill,Kansas City Chiefs,False,False,True,,Football
+11,Highlight Reel Memorabilia,Stefon Diggs,Minnesota Vikings,False,False,True,,Football
+12,Highlight Reel Memorabilia,DeAndre Hopkins,Houston Texans,False,False,True,,Football
+13,Highlight Reel Memorabilia,Keenan Allen,Los Angeles Chargers,False,False,True,,Football
+14,Highlight Reel Memorabilia,Antonio Brown,Pittsburgh Steelers,False,False,True,,Football
+15,Highlight Reel Memorabilia,Julio Jones,Atlanta Falcons,False,False,True,,Football
+1,NFL Passport Memorabilia,Sam Darnold,USC Trojans,False,False,True,"Team shown is the player's college, as printed on the card",Football
+2,NFL Passport Memorabilia,Josh Rosen,UCLA Bruins,False,False,True,"Team shown is the player's college, as printed on the card",Football
+3,NFL Passport Memorabilia,Sony Michel,Georgia Bulldogs,False,False,True,"Team shown is the player's college, as printed on the card",Football
+4,NFL Passport Memorabilia,J'Mon Moore,Missouri Tigers,False,False,True,"Team shown is the player's college, as printed on the card",Football
+5,NFL Passport Memorabilia,Josh Allen,Wyoming Cowboys,False,False,True,"Team shown is the player's college, as printed on the card",Football
+6,NFL Passport Memorabilia,Baker Mayfield,Oklahoma Sooners,False,False,True,"Team shown is the player's college, as printed on the card",Football
+7,NFL Passport Memorabilia,Auden Tate,Florida State Seminoles,False,False,True,"Team shown is the player's college, as printed on the card",Football
+8,NFL Passport Memorabilia,Christian Kirk,Texas A&M Aggies,False,False,True,"Team shown is the player's college, as printed on the card",Football
+10,NFL Passport Memorabilia,Deontay Burnett,USC Trojans,False,False,True,"Team shown is the player's college, as printed on the card",Football
+11,NFL Passport Memorabilia,Ronald Jones II,USC Trojans,False,False,True,"Team shown is the player's college, as printed on the card",Football
+12,NFL Passport Memorabilia,J.T. Barrett,Ohio State Buckeyes,False,False,True,"Team shown is the player's college, as printed on the card",Football
+13,NFL Passport Memorabilia,Calvin Ridley,Alabama Crimson Tide,False,False,True,"Team shown is the player's college, as printed on the card",Football
+14,NFL Passport Memorabilia,Derrius Guice,LSU Tigers,False,False,True,"Team shown is the player's college, as printed on the card",Football
+15,NFL Passport Memorabilia,Bo Scarbrough,Alabama Crimson Tide,False,False,True,"Team shown is the player's college, as printed on the card",Football
+16,NFL Passport Memorabilia,James Washington,Oklahoma State Cowboys,False,False,True,"Team shown is the player's college, as printed on the card",Football
+17,NFL Passport Memorabilia,DJ Chark,LSU Tigers,False,False,True,"Team shown is the player's college, as printed on the card",Football
+18,NFL Passport Memorabilia,Mason Rudolph,Oklahoma State Cowboys,False,False,True,"Team shown is the player's college, as printed on the card",Football
+19,NFL Passport Memorabilia,Courtland Sutton,SMU Mustangs,False,False,True,"Team shown is the player's college, as printed on the card",Football
+20,NFL Passport Memorabilia,John Kelly,Tennessee Volunteers,False,False,True,"Team shown is the player's college, as printed on the card",Football
+1,Power House Jerseys,Derrick Henry,Alabama Crimson Tide,False,False,True,"Team shown is the player's college, as printed on the card",Football
+2,Power House Jerseys,Jared Goff,Cal Golden Bears,False,False,True,"Team shown is the player's college, as printed on the card",Football
+3,Power House Jerseys,Deshaun Watson,Clemson Tigers,False,False,True,"Team shown is the player's college, as printed on the card",Football
+5,Power House Jerseys,Dalvin Cook,Florida State Seminoles,False,False,True,"Team shown is the player's college, as printed on the card",Football
+6,Power House Jerseys,Jameis Winston,Florida State Seminoles,False,False,True,"Team shown is the player's college, as printed on the card",Football
+7,Power House Jerseys,Todd Gurley II,Georgia Bulldogs,False,False,True,"Team shown is the player's college, as printed on the card",Football
+8,Power House Jerseys,Leonard Fournette,LSU Tigers,False,False,True,"Team shown is the player's college, as printed on the card",Football
+9,Power House Jerseys,Jabrill Peppers,Michigan Wolverines,False,False,True,"Team shown is the player's college, as printed on the card",Football
+10,Power House Jerseys,Devin Funchess,Michigan Wolverines,False,False,True,"Team shown is the player's college, as printed on the card",Football
+11,Power House Jerseys,Dak Prescott,Mississippi State Bulldogs,False,False,True,"Team shown is the player's college, as printed on the card",Football
+12,Power House Jerseys,Sam Darnold,USC Trojans,False,False,True,"Team shown is the player's college, as printed on the card",Football
+13,Power House Jerseys,Ryan Switzer,North Carolina Tar Heels,False,False,True,"Team shown is the player's college, as printed on the card",Football
+14,Power House Jerseys,Michael Thomas,Ohio State Buckeyes,False,False,True,"Team shown is the player's college, as printed on the card",Football
+15,Power House Jerseys,Baker Mayfield,Oklahoma Sooners,False,False,True,"Team shown is the player's college, as printed on the card",Football
+16,Power House Jerseys,Joe Mixon,Oklahoma Sooners,False,False,True,"Team shown is the player's college, as printed on the card",Football
+17,Power House Jerseys,Calvin Ridley,Alabama Crimson Tide,False,False,True,"Team shown is the player's college, as printed on the card",Football
+18,Power House Jerseys,James Conner,Pittsburgh Panthers,False,False,True,"Team shown is the player's college, as printed on the card",Football
+19,Power House Jerseys,Christian McCaffrey,Stanford Cardinal,False,False,True,"Team shown is the player's college, as printed on the card; No Prime Gold parallel issued for this card",Football
+20,Power House Jerseys,D'Onta Foreman,Texas Longhorns,False,False,True,"Team shown is the player's college, as printed on the card",Football
+1,Rising Stars Materials,Alvin Kamara,New Orleans Saints,False,False,True,,Football
+2,Rising Stars Materials,Christian McCaffrey,Carolina Panthers,False,False,True,,Football
+3,Rising Stars Materials,Cooper Kupp,Los Angeles Rams,False,False,True,,Football
+4,Rising Stars Materials,Dalvin Cook,Minnesota Vikings,False,False,True,,Football
+5,Rising Stars Materials,Corey Davis,Tennessee Titans,False,False,True,,Football
+6,Rising Stars Materials,Deshaun Watson,Houston Texans,False,False,True,,Football
+7,Rising Stars Materials,Joe Mixon,Cincinnati Bengals,False,False,True,,Football
+8,Rising Stars Materials,JuJu Smith-Schuster,Pittsburgh Steelers,False,False,True,,Football
+9,Rising Stars Materials,Kareem Hunt,Kansas City Chiefs,False,False,True,,Football
+10,Rising Stars Materials,Leonard Fournette,Jacksonville Jaguars,False,False,True,,Football
+11,Rising Stars Materials,Jalen Ramsey,Jacksonville Jaguars,False,False,True,No Prime Gold parallel issued for this card,Football
+12,Rising Stars Materials,D'Onta Foreman,Houston Texans,False,False,True,,Football
+13,Rising Stars Materials,T.J. Watt,Pittsburgh Steelers,False,False,True,,Football
+14,Rising Stars Materials,Marshon Lattimore,New Orleans Saints,False,False,True,,Football
+15,Rising Stars Materials,Jamal Adams,New York Jets,False,False,True,,Football
+16,Rising Stars Materials,Carson Wentz,Philadelphia Eagles,False,False,True,,Football
+17,Rising Stars Materials,Joey Bosa,Los Angeles Chargers,False,False,True,,Football
+18,Rising Stars Materials,Ezekiel Elliott,Dallas Cowboys,False,False,True,,Football
+19,Rising Stars Materials,Tyreek Hill,Kansas City Chiefs,False,False,True,,Football
+20,Rising Stars Materials,Derek Barnett,Philadelphia Eagles,False,False,True,,Football
+1,Stars of the NFL Jerseys,Dak Prescott,Dallas Cowboys,False,False,True,,Football
+2,Stars of the NFL Jerseys,Doug Baldwin,Seattle Seahawks,False,False,True,,Football
+3,Stars of the NFL Jerseys,Jadeveon Clowney,Houston Texans,False,False,True,,Football
+4,Stars of the NFL Jerseys,Matthew Stafford,Detroit Lions,False,False,True,,Football
+5,Stars of the NFL Jerseys,Matt Ryan,Atlanta Falcons,False,False,True,,Football
+6,Stars of the NFL Jerseys,Sterling Shepard,New York Giants,False,False,True,,Football
+7,Stars of the NFL Jerseys,DeVante Parker,Miami Dolphins,False,False,True,,Football
+8,Stars of the NFL Jerseys,Russell Wilson,Seattle Seahawks,False,False,True,,Football
+9,Stars of the NFL Jerseys,Stefon Diggs,Minnesota Vikings,False,False,True,,Football
+10,Stars of the NFL Jerseys,Tom Brady,New England Patriots,False,False,True,No Prime Gold parallel issued for this card,Football
+11,Stars of the NFL Jerseys,Melvin Gordon,Los Angeles Chargers,False,False,True,,Football
+12,Stars of the NFL Jerseys,Amari Cooper,Oakland Raiders,False,False,True,,Football
+13,Stars of the NFL Jerseys,Ty Montgomery,Green Bay Packers,False,False,True,,Football
+14,Stars of the NFL Jerseys,Jordan Howard,Chicago Bears,False,False,True,,Football
+15,Stars of the NFL Jerseys,Joey Bosa,Los Angeles Chargers,False,False,True,,Football
+16,Stars of the NFL Jerseys,David Johnson,Arizona Cardinals,False,False,True,,Football
+17,Stars of the NFL Jerseys,Nelson Agholor,Philadelphia Eagles,False,False,True,,Football
+18,Stars of the NFL Jerseys,Jared Goff,Los Angeles Rams,False,False,True,,Football
+19,Stars of the NFL Jerseys,Devin Funchess,Carolina Panthers,False,False,True,,Football
+20,Stars of the NFL Jerseys,Derrick Henry,Tennessee Titans,False,False,True,,Football
+21,Stars of the NFL Jerseys,Alvin Kamara,New Orleans Saints,False,False,True,,Football
+22,Stars of the NFL Jerseys,Leonard Fournette,Jacksonville Jaguars,False,False,True,,Football
+23,Stars of the NFL Jerseys,JuJu Smith-Schuster,Pittsburgh Steelers,False,False,True,,Football
+24,Stars of the NFL Jerseys,Aaron Rodgers,Green Bay Packers,False,False,True,,Football
+25,Stars of the NFL Jerseys,Carson Wentz,Philadelphia Eagles,False,False,True,,Football
