@@ -1,0 +1,161 @@
+subset,name,print_run,is_autograph,is_relic
+Autographed Memorabilia,Black Prizms,1,True,True
+Autographed Memorabilia,Blue Prizms,35,True,True
+Autographed Memorabilia,Flash Prizms,,True,True
+Autographed Memorabilia,Gold Flash Prizms,10,True,True
+Autographed Memorabilia,Gold Prizms,10,True,True
+Autographed Memorabilia,Red Prizms,49,True,True
+Autographed Memorabilia,Tie-Dye Prizms,25,True,True
+Base Set - Grandstand,Black and Blue Prizms,49,False,False
+Base Set - Grandstand,Black and White Prizms,149,False,False
+Base Set - Grandstand,Black Finite Prizms,1,False,False
+Base Set - Grandstand,Black Prizms,1,False,False
+Base Set - Grandstand,Gold Flash Prizms,10,False,False
+Base Set - Grandstand,Gold Ice Prizms,10,False,False
+Base Set - Grandstand,Gold Power Plaid,13,False,False
+Base Set - Grandstand,Gold Prizms,10,False,False
+Base Set - Grandstand,Green Ice Prizms,5,False,False
+Base Set - Grandstand,Green Prizms,5,False,False
+Base Set - Grandstand,Light Blue Prizms,199,False,False
+Base Set - Grandstand,Neon Green Prizms,75,False,False
+Base Set - Grandstand,Orange Flash Prizms,,False,False
+Base Set - Grandstand,Orange Ice Prizms,,False,False
+Base Set - Grandstand,Red and Blue Prizms,249,False,False
+Base Set - Grandstand,Red Flash Prizms,,False,False
+Base Set - Grandstand,Red Prizms,125,False,False
+Base Set - Grandstand,Silver Prizms,,False,False
+Base Set - Grandstand,Tie-Dye Prizms,25,False,False
+Base Set - Grandstand,Tri-Color Prizms,,False,False
+Base Set - Grandstand,White Prizms,99,False,False
+Base Set - Pit Road,Black and Blue Prizms,49,False,False
+Base Set - Pit Road,Black and White Prizms,149,False,False
+Base Set - Pit Road,Black Finite Prizms,1,False,False
+Base Set - Pit Road,Black Prizms,1,False,False
+Base Set - Pit Road,Blue Prizms,175,False,False
+Base Set - Pit Road,Gold Flash Prizms,10,False,False
+Base Set - Pit Road,Gold Ice Prizms,10,False,False
+Base Set - Pit Road,Gold Power Plaid,13,False,False
+Base Set - Pit Road,Gold Prizms,10,False,False
+Base Set - Pit Road,Green Ice Prizms,5,False,False
+Base Set - Pit Road,Green Prizms,5,False,False
+Base Set - Pit Road,Maroon Prizms,125,False,False
+Base Set - Pit Road,Orange Flash Prizms,,False,False
+Base Set - Pit Road,Orange Ice Prizms,,False,False
+Base Set - Pit Road,Orange Prizms,49,False,False
+Base Set - Pit Road,Purple Prizms,85,False,False
+Base Set - Pit Road,Red and Blue Prizms,149,False,False
+Base Set - Pit Road,Red Flash Prizms,,False,False
+Base Set - Pit Road,Silver Prizms,,False,False
+Base Set - Pit Road,Tie-Dye Prizms,25,False,False
+Base Set - Pit Road,Tri-Color Prizms,,False,False
+Base Set - Trackside,Black and Blue Prizms,49,False,False
+Base Set - Trackside,Black Finite Prizms,1,False,False
+Base Set - Trackside,Black Prizms,1,False,False
+Base Set - Trackside,Gold Flash Prizms,10,False,False
+Base Set - Trackside,Gold Ice Prizms,10,False,False
+Base Set - Trackside,Gold Power Plaid,13,False,False
+Base Set - Trackside,Gold Prizms,10,False,False
+Base Set - Trackside,Green Ice Prizms,5,False,False
+Base Set - Trackside,Green Prizms,5,False,False
+Base Set - Trackside,Orange Flash Prizms,,False,False
+Base Set - Trackside,Orange Ice Prizms,,False,False
+Base Set - Trackside,Red and Blue Prizms,25,False,False
+Base Set - Trackside,Red Flash Prizms,,False,False
+Base Set - Trackside,Silver NASCAR Logo,,False,False
+Base Set - Trackside,Silver Prizms,,False,False
+Base Set - Trackside,Tie-Dye Prizms,25,False,False
+Base Set - Trackside,Tiger Prizms,,False,False
+Base Set - Trackside,Zebra Prizms,,False,False
+Claim To Fame,Black Prizms,1,False,False
+Claim To Fame,Blue Ice Prizms,35,False,False
+Claim To Fame,Blue Prizms,49,False,False
+Claim To Fame,Flash Prizms,,False,False
+Claim To Fame,Gold Flash Prizms,10,False,False
+Claim To Fame,Gold Ice Prizms,10,False,False
+Claim To Fame,Gold Prizms,10,False,False
+Claim To Fame,Gold Vinyl Prizms,1,False,False
+Claim To Fame,Red Ice Prizms,49,False,False
+Claim To Fame,Red Prizms,99,False,False
+Claim To Fame,Tie-Dye Ice Prizms,25,False,False
+Claim To Fame,Tie-Dye Prizms,25,False,False
+En Fuego,Black Prizms,1,False,False
+En Fuego,Blue Ice Prizms,35,False,False
+En Fuego,Blue Prizms,49,False,False
+En Fuego,Flash Prizms,,False,False
+En Fuego,Gold Flash Prizms,10,False,False
+En Fuego,Gold Ice Prizms,10,False,False
+En Fuego,Gold Prizms,10,False,False
+En Fuego,Gold Vinyl Prizms,1,False,False
+En Fuego,Red Ice Prizms,49,False,False
+En Fuego,Red Prizms,99,False,False
+En Fuego,Tie-Dye Ice Prizms,25,False,False
+En Fuego,Tie-Dye Prizms,25,False,False
+Legendary Signatures,Black Prizms,1,True,False
+Legendary Signatures,Blue Prizms,99,True,False
+Legendary Signatures,Flash Prizms,,True,False
+Legendary Signatures,Gold Flash Prizms,10,True,False
+Legendary Signatures,Gold Ice Prizms,10,True,False
+Legendary Signatures,Gold Prizms,10,True,False
+Legendary Signatures,Ice Prizms,,True,False
+Legendary Signatures,Purple Prizms,49,True,False
+Legendary Signatures,Tie-Dye Prizms,25,True,False
+Select Skills,Black Prizms,1,False,False
+Select Skills,Blue Ice Prizms,35,False,False
+Select Skills,Blue Prizms,49,False,False
+Select Skills,Flash Prizms,,False,False
+Select Skills,Gold Flash Prizms,10,False,False
+Select Skills,Gold Ice Prizms,10,False,False
+Select Skills,Gold Prizms,10,False,False
+Select Skills,Gold Vinyl Prizms,1,False,False
+Select Skills,Red Ice Prizms,49,False,False
+Select Skills,Red Prizms,99,False,False
+Select Skills,Tie-Dye Ice Prizms,25,False,False
+Select Skills,Tie-Dye Prizms,25,False,False
+Selective Swatches,Black Prizms,1,False,True
+Selective Swatches,Blue Prizms,49,False,True
+Selective Swatches,Flash Prizms,,False,True
+Selective Swatches,Gold Flash Prizms,10,False,True
+Selective Swatches,Gold Ice Prizms,10,False,True
+Selective Swatches,Gold Prizms,10,False,True
+Selective Swatches,Ice Prizms,,False,True
+Selective Swatches,Red Prizms,99,False,True
+Selective Swatches,Tie-Dye Prizms,25,False,True
+Signatures,Black Prizms,1,True,False
+Signatures,Blue Prizms,99,True,False
+Signatures,Flash Prizms,,True,False
+Signatures,Gold Flash Prizms,10,True,False
+Signatures,Gold Ice Prizms,10,True,False
+Signatures,Gold Prizms,10,True,False
+Signatures,Ice Prizms,,True,False
+Signatures,Purple Prizms,49,True,False
+Signatures,Tie-Dye Prizms,25,True,False
+Sparks,Black Prizms,1,False,True
+Sparks,Blue Prizms,49,False,True
+Sparks,Flash Prizms,,False,True
+Sparks,Gold Flash Prizms,10,False,True
+Sparks,Gold Ice Prizms,10,False,True
+Sparks,Gold Prizms,10,False,True
+Sparks,Ice Prizms,,False,True
+Sparks,Red Prizms,99,False,True
+Sparks,Tie-Dye Prizms,25,False,True
+Tandem Draft,Black Prizms,1,False,False
+Tandem Draft,Blue Ice Prizms,35,False,False
+Tandem Draft,Blue Prizms,49,False,False
+Tandem Draft,Flash Prizms,,False,False
+Tandem Draft,Gold Flash Prizms,10,False,False
+Tandem Draft,Gold Ice Prizms,10,False,False
+Tandem Draft,Gold Prizms,10,False,False
+Tandem Draft,Gold Vinyl Prizms,1,False,False
+Tandem Draft,Red Ice Prizms,49,False,False
+Tandem Draft,Red Prizms,99,False,False
+Tandem Draft,Tie-Dye Ice Prizms,25,False,False
+Tandem Draft,Tie-Dye Prizms,25,False,False
+Trackside Action Signatures,Black Prizms,1,True,False
+Trackside Action Signatures,Blue Prizms,99,True,False
+Trackside Action Signatures,Flash Prizms,,True,False
+Trackside Action Signatures,Gold Flash Prizms,10,True,False
+Trackside Action Signatures,Gold Ice Prizms,10,True,False
+Trackside Action Signatures,Gold Prizms,10,True,False
+Trackside Action Signatures,Ice Prizms,,True,False
+Trackside Action Signatures,Purple Prizms,49,True,False
+Trackside Action Signatures,Tie-Dye Prizms,25,True,False

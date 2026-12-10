@@ -1,0 +1,619 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Kevin Harvick,Stewart-Haas Racing,False,False,False,Numbered to 35,Racing
+2,Base,Chase Briscoe,Joe Gibbs Racing,False,False,False,Numbered to 35,Racing
+3,Base,Austin Cindric,Team Penske,False,False,False,Numbered to 35,Racing
+4,Base,AJ Allmendinger,Kaulig Racing,False,False,False,Numbered to 35,Racing
+5,Base,Brad Keselowski,RFK Racing,False,False,False,Numbered to 35,Racing
+6,Base,Riley Herbst,23XI,False,False,False,Numbered to 35,Racing
+7,Base,Jimmie Johnson,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+8,Base,Joey Logano,Team Penske,False,False,False,Numbered to 35,Racing
+9,Base,Ricky Stenhouse Jr,HYAK Motorsports,False,False,False,Numbered to 35,Racing
+10,Base,Matt Kenseth,Joe Gibbs Racing,False,False,False,Numbered to 35,Racing
+11,Base,Christopher Bell,Joe Gibbs Racing,False,False,False,Numbered to 35,Racing
+12,Base,Ross Chastain,Trackhouse Racing,False,False,False,Numbered to 35,Racing
+13,Base,Josh Berry,Wood Brothers Racing,False,False,False,Numbered to 35,Racing
+14,Base,Richard Petty,Petty Enterprises,False,False,False,Numbered to 35,Racing
+15,Base,Ryan Blaney,Team Penske,False,False,False,Numbered to 35,Racing
+16,Base,Denny Hamlin,Joe Gibbs Racing,False,False,False,Numbered to 35,Racing
+17,Base,Carson Kvapil,JR Motorsports,False,False,False,Numbered to 35,Racing
+18,Base,Carl Edwards,,False,False,False,"Numbered to 35; Teams: XFINITY, Joe Gibbs Racing",Racing
+19,Base,Toni Breidinger,TRICON Garage,False,False,False,Numbered to 35,Racing
+20,Base,William Byron,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+21,Base,Kyle Busch,Richard Childress Racing,False,False,False,Numbered to 35,Racing
+22,Base,Austin Dillon,Richard Childress Racing,False,False,False,Numbered to 35,Racing
+23,Base,Noah Gragson,Front Row Motorsports,False,False,False,Numbered to 35,Racing
+24,Base,Chase Elliott,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+25,Base,Tyler Reddick,23XI Racing,False,False,False,Numbered to 35,Racing
+26,Base,Layne Riggs,Front Row Motorsports,False,False,False,Numbered to 35,Racing
+27,Base,Rajah Caruth,Spire Motorsports,False,False,False,Numbered to 35,Racing
+28,Base,Shane Van Gisbergen,Trackhouse Racing,False,False,False,Numbered to 35,Racing
+29,Base,Ty Gibbs,Joe Gibbs Racing,False,False,False,Numbered to 35,Racing
+30,Base,Jeff Gordon,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+31,Base,Kyle Larson,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+32,Base,Corey Day,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+33,Base,Gio Ruggiero,Tricon Garage,False,False,False,Numbered to 35,Racing
+34,Base,"Brenden ""Butterbean"" Queen",,False,False,False,Numbered to 35,Racing
+35,Base,Frankie Muniz,Reaume Brothers Racing,False,False,False,Numbered to 35,Racing
+36,Base,Kaden Honeycutt,Niece Motorsports,False,False,False,Numbered to 35,Racing
+37,Base,Brent Crews,Joe Gibbs Racing,False,False,False,Numbered to 35,Racing
+38,Base,Luke Fenhaus,ThorSport Racing,False,False,False,Numbered to 35,Racing
+39,Base,Austin Beers,,False,False,False,Numbered to 35,Racing
+40,Base,Connor Zilisch,JR Motorsports,False,False,False,Numbered to 35,Racing
+1,Base 2016 Throwback,Shane Van Gisbergen,Trackhouse Racing,False,False,False,Numbered to 35,Racing
+2,Base 2016 Throwback,Richard Petty,Petty Enterprises,False,False,False,Numbered to 35,Racing
+3,Base 2016 Throwback,Rajah Caruth,Spire Motorsports,False,False,False,Numbered to 35,Racing
+4,Base 2016 Throwback,Kyle Busch,Richard Childress Racing,False,False,False,Numbered to 35,Racing
+5,Base 2016 Throwback,Justin Allgaier,JR Motorsports,False,False,False,Numbered to 35,Racing
+6,Base 2016 Throwback,Joey Logano,Team Penske,False,False,False,Numbered to 35,Racing
+7,Base 2016 Throwback,Jeff Gordon,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+8,Base 2016 Throwback,Erik Jones,Legacy Motor Club,False,False,False,Numbered to 35,Racing
+9,Base 2016 Throwback,Daniel Suarez,Trackhouse Racing,False,False,False,Numbered to 35,Racing
+10,Base 2016 Throwback,Dale Jarrett,Robert Yates Racing,False,False,False,Numbered to 35,Racing
+11,Base 2016 Throwback,Corey Day,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+12,Base 2016 Throwback,Christopher Bell,Joe Gibbs Racing,False,False,False,Numbered to 35,Racing
+13,Base 2016 Throwback,Chase Elliott,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+14,Base 2016 Throwback,Bubba Wallace,23XI Racing,False,False,False,Numbered to 35,Racing
+15,Base 2016 Throwback,Alex Bowman,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+16,Base 2016 Throwback,Austin Dillon,Richard Childress Racing,False,False,False,Numbered to 35,Racing
+17,Base 2016 Throwback,Brad Keselowski,RFK Racing,False,False,False,Numbered to 35,Racing
+18,Base 2016 Throwback,Carson Hocevar,Spire Motorsports,False,False,False,Numbered to 35,Racing
+19,Base 2016 Throwback,Chase Briscoe,Joe Gibbs Racing,False,False,False,Numbered to 35,Racing
+20,Base 2016 Throwback,Corey Heim,Tricon Garage,False,False,False,Numbered to 35,Racing
+21,Base 2016 Throwback,Dale Earnhardt Jr,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+22,Base 2016 Throwback,Denny Hamlin,Joe Gibbs Racing,False,False,False,Numbered to 35,Racing
+23,Base 2016 Throwback,Frankie Muniz,Reaume Brothers Racing,False,False,False,Numbered to 35,Racing
+24,Base 2016 Throwback,Connor Zilisch,JR Motorsports,False,False,False,Numbered to 35,Racing
+25,Base 2016 Throwback,Jamie McMurray,Roush Fenway Racing,False,False,False,Numbered to 35,Racing
+26,Base 2016 Throwback,Jesse Love,Richard Childress Racing,False,False,False,Numbered to 35,Racing
+27,Base 2016 Throwback,Jimmie Johnson,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+28,Base 2016 Throwback,Josh Berry,Wood Brothers Racing,False,False,False,Numbered to 35,Racing
+29,Base 2016 Throwback,Justin Haley,Spire Motorsports,False,False,False,Numbered to 35,Racing
+30,Base 2016 Throwback,Kasey Kahne,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+31,Base 2016 Throwback,Kyle Larson,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+32,Base 2016 Throwback,Layne Riggs,Front Row Motorsports,False,False,False,Numbered to 35,Racing
+33,Base 2016 Throwback,Matt DiBenedetto,Viking Motorsports,False,False,False,Numbered to 35,Racing
+34,Base 2016 Throwback,Noah Gragson,Front Row Motorsports,False,False,False,Numbered to 35,Racing
+35,Base 2016 Throwback,Ryan Blaney,Team Penske,False,False,False,Numbered to 35,Racing
+36,Base 2016 Throwback,Toni Breidinger,TRICON Garage,False,False,False,Numbered to 35,Racing
+37,Base 2016 Throwback,William Sawalich,Joe Gibbs Racing,False,False,False,Numbered to 35,Racing
+38,Base 2016 Throwback,Ty Gibbs,Joe Gibbs Racing,False,False,False,Numbered to 35,Racing
+39,Base 2016 Throwback,Ross Chastain,Trackhouse Racing,False,False,False,Numbered to 35,Racing
+40,Base 2016 Throwback,Ricky Stenhouse Jr,HYAK Motorsports,False,False,False,Numbered to 35,Racing
+2,Clutch Factor Signatures,Thad Moffitt,Faction 46,False,True,False,Numbered to 38,Racing
+3,Clutch Factor Signatures,Sammy Smith,JR Motorsports,False,True,False,Numbered to 30,Racing
+4,Clutch Factor Signatures,Ryan Truex,Sam Hunt Racing,False,True,False,Numbered to 99,Racing
+5,Clutch Factor Signatures,Kyle Weatherman,DGM Racing,False,True,False,Numbered to 99,Racing
+6,Clutch Factor Signatures,Justin Bonsignore,Joe Gibbs Racing,False,True,False,Numbered to 35,Racing
+7,Clutch Factor Signatures,Jeffrey Earnhardt,Alpha Prime Racing,False,True,False,Numbered to 35,Racing
+8,Clutch Factor Signatures,Garrett Smithley,JD Motorsports,False,True,False,Numbered to 99,Racing
+9,Clutch Factor Signatures,Ernie Irvan,Nelson Bowers,False,True,False,Numbered to 30,Racing
+10,Clutch Factor Signatures,Daniel Hemric,McAnally-Hilgemann Racing,False,True,False,Numbered to 10,Racing
+11,Clutch Factor Signatures,Connor Mosack,McAnally-Hilgemann Racing,False,True,False,Numbered to 25,Racing
+12,Clutch Factor Signatures,Cole Custer,Haas Factory Team,False,True,False,Numbered to 49,Racing
+13,Clutch Factor Signatures,Cody Ware,Rick Ware Racing,False,True,False,Numbered to 99,Racing
+14,Clutch Factor Signatures,Chris Buescher,RFK Racing,False,True,False,Numbered to 99,Racing
+15,Clutch Factor Signatures,Chandler Smith,Front Row Motorsports,False,True,False,Numbered to 99,Racing
+16,Clutch Factor Signatures,Carson Kvapil,JR Motorsports,False,True,False,Numbered to 99,Racing
+17,Clutch Factor Signatures,Brittney Zamora,Rackley Roofing | Toyota,False,True,False,Numbered to 99,Racing
+18,Clutch Factor Signatures,Brennan Poole,JD Motorsports,False,True,False,Numbered to 49,Racing
+19,Clutch Factor Signatures,Tanner Gray,TRICON Garage,False,True,False,Numbered to 49,Racing
+20,Clutch Factor Signatures,Todd Gilliland,Front Row Motorsports,False,True,False,Numbered to 49,Racing
+1,Colossal Material Auto,Bayley Currey,Niece Motorsports,False,True,True,Numbered to 49,Racing
+2,Colossal Material Auto,Anthony Alfredo,Young's Motorsports,False,True,True,Numbered to 35,Racing
+3,Colossal Material Auto,Austin Cindric,Team Penske,False,True,True,Numbered to 99,Racing
+5,Colossal Material Auto,Matt DiBenedetto,Viking Motorsports,False,True,True,Numbered to 49,Racing
+6,Colossal Material Auto,Landon Cassill,JD Motorsports,False,True,True,Numbered to 99,Racing
+7,Colossal Material Auto,Kaz Grala,Rick Ware Racing,False,True,True,Numbered to 49,Racing
+10,Colossal Material Auto,Joey Gase,Emerling-Gase Motorsports,False,True,True,Numbered to 99,Racing
+13,Colossal Material Auto,Jeff Burton,Roush Racing,False,True,True,Numbered to 49,Racing
+14,Colossal Material Auto,Jamie McMurray,Chip Ganassi Racing,False,True,True,Numbered to 99,Racing
+15,Colossal Material Auto,Erik Jones,Legacy Motor Club,False,True,True,Numbered to 99,Racing
+17,Colossal Material Auto,Daniel Dye,Kaulig Racing,False,True,True,Numbered to 99,Racing
+18,Colossal Material Auto,Corey LaJoie,,False,True,True,"Numbered to 60; Teams: Duramax, Rick Ware Racing",Racing
+19,Colossal Material Auto,Connor Mosack,McAnally-Hilgemann Racing,False,True,True,Numbered to 49,Racing
+20,Colossal Material Auto,Brittney Zamora,Rackley Roofing | Toyota,False,True,True,Numbered to 99,Racing
+21,Colossal Material Auto,Ben Rhodes,ThorSport Racing,False,True,True,Numbered to 24,Racing
+22,Colossal Material Auto,Ryan Preece,RFK Racing,False,True,True,Numbered to 99,Racing
+23,Colossal Material Auto,William Sawalich,Joe Gibbs Racing,False,True,True,Numbered to 10,Racing
+25,Colossal Material Auto,Brennan Poole,JD Motorsports,False,True,True,Numbered to 49,Racing
+1,Cut Signatures,Cale Yarborough,Junior Johnson,False,True,False,Numbered to 1,Racing
+2,Cut Signatures,David Pearson,Cotton Owens | Dodge,False,True,False,Numbered to 1,Racing
+3,Cut Signatures,Bill France Jr.,,False,True,False,Numbered to 1,Racing
+4,Cut Signatures,Herb Thomas,No NASCAR Team,False,True,False,Numbered to 1,Racing
+5,Cut Signatures,Jerry Cook,No NASCAR Team,False,True,False,Numbered to 1,Racing
+6,Cut Signatures,Rex White,Rex White,False,True,False,Numbered to 1,Racing
+7,Cut Signatures,Red Farmer,Willie Humphries,False,True,False,Numbered to 1,Racing
+8,Cut Signatures,Fred Lorenzen,Holman-Moody,False,True,False,Numbered to 1,Racing
+9,Cut Signatures,Buddy Baker,No NASCAR Team,False,True,False,Numbered to 1,Racing
+10,Cut Signatures,Benny Parsons,L.G. DeWitt,False,True,False,Numbered to 1,Racing
+1,Dual Autographs,Shane Van Gisbergen;Connor Zilisch,,False,True,False,"Numbered to 99; Teams: Trackhouse Racing, JR Motorsports",Racing
+2,Dual Autographs,Chris Buescher;Ryan Preece,RFK Racing,False,True,False,Numbered to 99,Racing
+3,Dual Autographs,Cliff Daniels;Kyle Larson,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+4,Dual Autographs,Rudy Fugle;William Byron,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+5,Dual Autographs,Alex Bowman;Blake Harris,Hendrick Motorsports,False,True,False,Numbered to 23,Racing
+6,Dual Autographs,Chase Elliott;Alan Gustafson,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+7,Dual Autographs,Brent Crews;William Sawalich,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+8,Dual Autographs,Sheldon Creed;Sam Mayer,Haas Factory Team,False,True,False,Numbered to 99,Racing
+9,Dual Autographs,Ryan Blaney;Joey Logano,Team Penske,False,True,False,Numbered to 36,Racing
+11,Dual Autographs,Ross Chastain;Daniel Suarez,Trackhouse Racing,False,True,False,Numbered to 35,Racing
+12,Dual Autographs,Daniel Hemric;Connor Mosack,McAnally-Hilgemann Racing,False,True,False,Numbered to 99,Racing
+13,Dual Autographs,Daniel Dye;Christian Eckes,Kaulig Racing,False,True,False,Numbered to 99,Racing
+14,Dual Autographs,Michael McDowell;Carson Hocevar,Spire Motorsports,False,True,False,Numbered to 99,Racing
+15,Dual Autographs,Mark Martin;Kasey Kahne,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+16,Dual Autographs,Layne Riggs;Chandler Smith,Front Row Motorsports,False,True,False,Numbered to 99,Racing
+17,Dual Autographs,Carl Edwards;Jeff Burton,,False,True,False,"Numbered to 99; Teams: Roush Fenway Racing, Roush Racing",Racing
+18,Dual Autographs,Kelley Earnhardt Miller;Dale Earnhardt Jr,,False,True,False,"Numbered to 99; Teams: JR Motorsports, Hendrick Motorsports",Racing
+19,Dual Autographs,Jeff Gordon;Jimmie Johnson,Hendrick Motorsports,False,True,False,Numbered to 25,Racing
+20,Dual Autographs,Austin Dillon;Ty Dillon,,False,True,False,"Numbered to 99; Teams: Richard Childress Racing, Kaulig Racing",Racing
+1,Firesuit Signatures,Josh Berry,Wood Brothers Racing,False,True,True,Numbered to 75,Racing
+2,Firesuit Signatures,Austin Cindric,Team Penske,False,True,True,Numbered to 75,Racing
+3,Firesuit Signatures,Joey Logano,Team Penske,False,True,True,Numbered to 75,Racing
+4,Firesuit Signatures,Ryan Blaney,Team Penske,False,True,True,Numbered to 75,Racing
+5,Firesuit Signatures,Aric Almirola,Joe Gibbs Racing,False,True,True,Numbered to 75,Racing
+6,Firesuit Signatures,Austin Dillon,Richard Childress Racing,False,True,True,Numbered to 75,Racing
+7,Firesuit Signatures,Chris Buescher,RFK Racing,False,True,True,Numbered to 75,Racing
+8,Firesuit Signatures,Clint Bowyer,Stewart-Haas Racing,False,True,True,Numbered to 75,Racing
+9,Firesuit Signatures,Daniel Dye,Kaulig Racing,False,True,True,Numbered to 75,Racing
+10,Firesuit Signatures,Darrell Waltrip,Hendrick Motorsports,False,True,True,Numbered to 29,Racing
+11,Firesuit Signatures,Kurt Busch,Stewart-Haas Racing,False,True,True,Numbered to 75,Racing
+12,Firesuit Signatures,Matt DiBenedetto,Viking Motorsports,False,True,True,Numbered to 75,Racing
+13,Firesuit Signatures,Sheldon Creed,Haas Factory Team,False,True,True,Numbered to 75,Racing
+15,Firesuit Signatures,Toni Breidinger,Venturini,False,True,True,Numbered to 75,Racing
+16,Firesuit Signatures,Daniel Hemric,McAnally-Hilgemann Racing,False,True,True,Numbered to 75,Racing
+17,Firesuit Signatures,Denny Hamlin,Joe Gibbs Racing,False,True,True,Numbered to 75,Racing
+18,Firesuit Signatures,Ernie Irvan,Ernie Irvan,False,True,True,Numbered to 75,Racing
+19,Firesuit Signatures,Jeffrey Earnhardt,Alpha Prime Racing,False,True,True,Numbered to 49,Racing
+20,Firesuit Signatures,Jesse Love,Richard Childress Racing,False,True,True,Numbered to 75,Racing
+1,Jumbo Booklet Firesuit,Austin Dillon,Richard Childress Racing,False,False,True,Numbered to 25,Racing
+2,Jumbo Booklet Firesuit,Aric Almirola,Joe Gibbs Racing,False,False,True,Numbered to 25,Racing
+3,Jumbo Booklet Firesuit,Justin Allgaier,JR Motorsports,False,False,True,Numbered to 25,Racing
+4,Jumbo Booklet Firesuit,Chase Elliott,Hendrick Motorsports,False,False,True,Numbered to 25,Racing
+5,Jumbo Booklet Firesuit,Jimmie Johnson,Hendrick Motorsports,False,False,True,Numbered to 25,Racing
+7,Jumbo Booklet Firesuit,Brandon Jones,Joe Gibbs Racing,False,False,True,Numbered to 25,Racing
+8,Jumbo Booklet Firesuit,Carson Kvapil,JR Motorsports,False,False,True,Numbered to 25,Racing
+9,Jumbo Booklet Firesuit,Christopher Bell,Joe Gibbs Racing,False,False,True,Numbered to 8,Racing
+10,Jumbo Booklet Firesuit,David Ragan,RFK Racing,False,False,True,Numbered to 25,Racing
+12,Jumbo Booklet Firesuit,Kyle Busch,Richard Childress Racing,False,False,True,Numbered to 25,Racing
+1,Jumbo Booklet Sheet Metal,Austin Dillon,Richard Childress Racing,False,False,True,Numbered to 25,Racing
+2,Jumbo Booklet Sheet Metal,Aric Almirola,Joe Gibbs Racing,False,False,True,Numbered to 5,Racing
+3,Jumbo Booklet Sheet Metal,Justin Allgaier,JR Motorsports,False,False,True,Numbered to 25,Racing
+4,Jumbo Booklet Sheet Metal,Chase Elliott,Hendrick Motorsports,False,False,True,Numbered to 25,Racing
+7,Jumbo Booklet Sheet Metal,Brandon Jones,Joe Gibbs Racing,False,False,True,Numbered to 25,Racing
+8,Jumbo Booklet Sheet Metal,Carson Kvapil,JR Motorsports,False,False,True,Numbered to 25,Racing
+9,Jumbo Booklet Sheet Metal,Christopher Bell,Joe Gibbs Racing,False,False,True,Numbered to 25,Racing
+10,Jumbo Booklet Sheet Metal,David Ragan,RFK Racing,False,False,True,Numbered to 25,Racing
+11,Jumbo Booklet Sheet Metal,Denny Hamlin,Joe Gibbs Racing,False,False,True,Numbered to 25,Racing
+12,Jumbo Booklet Sheet Metal,Kyle Busch,Richard Childress Racing,False,False,True,Numbered to 25,Racing
+1,Jumbo Booklet Tire,Austin Dillon,Richard Childress Racing,False,False,True,Numbered to 9,Racing
+2,Jumbo Booklet Tire,Aric Almirola,Joe Gibbs Racing,False,False,True,Numbered to 25,Racing
+3,Jumbo Booklet Tire,Justin Allgaier,JR Motorsports,False,False,True,Numbered to 25,Racing
+4,Jumbo Booklet Tire,Chase Elliott,Hendrick Motorsports,False,False,True,Numbered to 25,Racing
+5,Jumbo Booklet Tire,Jimmie Johnson,Hendrick Motorsports,False,False,True,Numbered to 25,Racing
+6,Jumbo Booklet Tire,Ty Gibbs,Joe Gibbs Racing,False,False,True,Numbered to 25,Racing
+7,Jumbo Booklet Tire,Brandon Jones,Joe Gibbs Racing,False,False,True,Numbered to 25,Racing
+8,Jumbo Booklet Tire,Carson Kvapil,JR Motorsports,False,False,True,Numbered to 25,Racing
+9,Jumbo Booklet Tire,Christopher Bell,Joe Gibbs Racing,False,False,True,Numbered to 15,Racing
+10,Jumbo Booklet Tire,David Ragan,RFK Racing,False,False,True,Numbered to 25,Racing
+11,Jumbo Booklet Tire,Denny Hamlin,Joe Gibbs Racing,False,False,True,Numbered to 25,Racing
+12,Jumbo Booklet Tire,Kyle Busch,Richard Childress Racing,False,False,True,Numbered to 25,Racing
+1,Net Gain,Aric Almirola,Joe Gibbs Racing,False,False,True,Numbered to 75,Racing
+2,Net Gain,Chandler Smith,Front Row Motorsports,False,False,True,Numbered to 75,Racing
+3,Net Gain,Joe Graf Jr.,RSS Racing,False,False,True,Numbered to 75,Racing
+4,Net Gain,John Hunter Nemechek,Legacy Motor Club,False,False,True,Numbered to 75,Racing
+5,Net Gain,Ryan Truex,Joe Gibbs Racing,False,False,True,Numbered to 75,Racing
+6,Net Gain,Sheldon Creed,Haas Factory Team,False,False,True,Numbered to 75,Racing
+7,Net Gain,Tanner Gray,TRICON Garage,False,False,True,Numbered to 75,Racing
+8,Net Gain,Taylor Gray,Joe Gibbs Racing,False,False,True,Numbered to 75,Racing
+9,Net Gain,William Sawalich,Joe Gibbs Racing,False,False,True,Numbered to 75,Racing
+1,Premium Patches,Austin Dillon,Richard Childress Racing,False,True,True,Numbered to 75,Racing
+2,Premium Patches,Ryan Blaney,Team Penske,False,True,True,Numbered to 75,Racing
+3,Premium Patches,Austin Cindric,Team Penske,False,True,True,Numbered to 75,Racing
+4,Premium Patches,Joey Logano,Team Penske,False,True,True,Numbered to 25,Racing
+5,Premium Patches,Josh Berry,Wood Brothers Racing,False,True,True,Numbered to 75,Racing
+6,Premium Patches,Dale Earnhardt Jr,Hendrick Motorsports,False,True,True,Numbered to 25,Racing
+7,Premium Patches,Kasey Kahne,Hendrick Motorsports,False,True,True,Numbered to 49,Racing
+8,Premium Patches,Kaz Grala,Rick Ware Racing,False,True,True,Numbered to 25,Racing
+9,Premium Patches,John Hunter Nemechek,Legacy Motor Club,False,True,True,Numbered to 75,Racing
+10,Premium Patches,Jeremy Clements,Jeremy Clements Racing,False,True,True,Numbered to 25,Racing
+11,Premium Patches,Daniel Dye,Kaulig Racing,False,True,True,Numbered to 75,Racing
+12,Premium Patches,Corey LaJoie,TriStar Motorsports,False,True,True,Numbered to 10,Racing
+13,Premium Patches,Cody Ware,Rick Ware Racing,False,True,True,Numbered to 75,Racing
+14,Premium Patches,Christian Eckes,Kaulig Racing,False,True,True,Numbered to 20,Racing
+15,Premium Patches,Bobby Labonte,Joe Gibbs Racing,False,True,True,Numbered to 10,Racing
+16,Premium Patches,Aric Almirola,Joe Gibbs Racing,False,True,True,Numbered to 75,Racing
+17,Premium Patches,Brad Keselowski,RFK Racing,False,True,True,Numbered to 75,Racing
+18,Premium Patches,Daniel Hemric,McAnally-Hilgemann Racing,False,True,True,Numbered to 25,Racing
+19,Premium Patches,Toni Breidinger,Venturini,False,True,True,Numbered to 25,Racing
+20,Premium Patches,Clint Bowyer,Stewart-Haas Racing,False,True,True,Numbered to 25,Racing
+21,Premium Patches,Josh Williams,Kaulig Racing,False,True,True,Numbered to 25,Racing
+24,Premium Patches,Josh Bilicki,DGM Racing |Chevrolet,False,True,True,Numbered to 40,Racing
+25,Premium Patches,Parker Chase,Sam Hunt Racing,False,True,True,Numbered to 75,Racing
+1,Prime Firesuit Material Signatures Booklet,Alex Bowman,Hendrick Motorsports,False,True,True,Numbered to 25,Racing
+2,Prime Firesuit Material Signatures Booklet,Kyle Busch,Richard Childress Racing,False,True,True,Numbered to 25,Racing
+3,Prime Firesuit Material Signatures Booklet,Kyle Larson,Hendrick Motorsports,False,True,True,Numbered to 25,Racing
+4,Prime Firesuit Material Signatures Booklet,John Hunter Nemechek,Legacy Motor Club,False,True,True,Numbered to 25,Racing
+5,Prime Firesuit Material Signatures Booklet,Kurt Busch,23XI Racing,False,True,True,Numbered to 25,Racing
+6,Prime Firesuit Material Signatures Booklet,Sheldon Creed,Haas Factory Team,False,True,True,Numbered to 25,Racing
+7,Prime Firesuit Material Signatures Booklet,Daniel Dye,Kaulig Racing,False,True,True,Numbered to 25,Racing
+8,Prime Firesuit Material Signatures Booklet,Daniel Hemric,McAnally-Hilgemann Racing,False,True,True,Numbered to 13,Racing
+9,Prime Firesuit Material Signatures Booklet,Joe Nemechek,Ginn Racing,False,True,True,Numbered to 25,Racing
+10,Prime Firesuit Material Signatures Booklet,Joey Logano,Team Penske,False,True,True,Numbered to 25,Racing
+11,Prime Firesuit Material Signatures Booklet,Ricky Stenhouse Jr,HYAK Motorsports,False,True,True,Numbered to 25,Racing
+12,Prime Firesuit Material Signatures Booklet,Ross Chastain,Trackhouse Racing,False,True,True,Numbered to 25,Racing
+1,Race Gear Graphs,Christian Eckes,Kaulig Racing,False,True,True,Numbered to 75,Racing
+3,Race Gear Graphs,Chris Buescher,RFK Racing,False,True,True,Numbered to 75,Racing
+4,Race Gear Graphs,Spencer Boyd,Freedom Racing Enterprises,False,True,True,Numbered to 75,Racing
+5,Race Gear Graphs,Austin Dillon,Richard Childress Racing,False,True,True,Numbered to 75,Racing
+7,Race Gear Graphs,Kyle Busch,Richard Childress Racing,False,True,True,Numbered to 75,Racing
+8,Race Gear Graphs,Brad Keselowski,RFK Racing,False,True,True,Numbered to 21,Racing
+9,Race Gear Graphs,Corey LaJoie,,False,True,True,"Numbered to 75; Teams: Duramax, Rick Ware Racing",Racing
+10,Race Gear Graphs,Jamie McMurray,Chip Ganassi Racing,False,True,True,Numbered to 75,Racing
+11,Race Gear Graphs,Kyle Weatherman,DGM Racing,False,True,True,Numbered to 75,Racing
+12,Race Gear Graphs,Denny Hamlin,Joe Gibbs Racing,False,True,True,Numbered to 75,Racing
+13,Race Gear Graphs,Dale Earnhardt Jr,Hendrick Motorsports,False,True,True,Numbered to 75,Racing
+14,Race Gear Graphs,Daniel Suarez,Trackhouse Racing,False,True,True,Numbered to 75,Racing
+15,Race Gear Graphs,Michael McDowell,Spire Motorsports,False,True,True,Numbered to 75,Racing
+16,Race Gear Graphs,Ryan Truex,Sam Hunt Racing,False,True,True,Numbered to 75,Racing
+17,Race Gear Graphs,Sammy Smith,JR Motorsports,False,True,True,Numbered to 75,Racing
+18,Race Gear Graphs,Sam Mayer,Haas Factory Team,False,True,True,Numbered to 75,Racing
+19,Race Gear Graphs,Brennan Poole,JD Motorsports,False,True,True,Numbered to 75,Racing
+2,Race Used Firesuit,Alex Bowman,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+3,Race Used Firesuit,William Byron,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+4,Race Used Firesuit,Toni Breidinger,TRICON Garage,False,False,True,Numbered to 99,Racing
+5,Race Used Firesuit,Tommy Joe Martins,Alpha Prime Racing | Chevrolet,False,False,True,Numbered to 99,Racing
+6,Race Used Firesuit,Taylor Gray,Joe Gibbs Racing,False,False,True,Numbered to 99,Racing
+7,Race Used Firesuit,Sheldon Creed,Haas Factory Team,False,False,True,Numbered to 99,Racing
+8,Race Used Firesuit,Ryan Vargas,On Point Motorsports,False,False,True,Numbered to 99,Racing
+9,Race Used Firesuit,Ryan Preece,RFK Racing,False,False,True,Numbered to 99,Racing
+10,Race Used Firesuit,Ryan Newman,Richard Childress Racing,False,False,True,Numbered to 99,Racing
+11,Race Used Firesuit,Ryan Blaney,Team Penske,False,False,True,Numbered to 99,Racing
+12,Race Used Firesuit,Anthony Alfredo,Young's Motorsports,False,False,True,Numbered to 99,Racing
+13,Race Used Firesuit,Aric Almirola,Joe Gibbs Racing,False,False,True,Numbered to 99,Racing
+14,Race Used Firesuit,Joey Logano,Team Penske,False,False,True,Numbered to 99,Racing
+15,Race Used Firesuit,Kyle Larson,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+16,Race Used Firesuit,Landon Cassill,JD Motorsports,False,False,True,Numbered to 99,Racing
+17,Race Used Firesuit,Matt DiBenedetto,Viking Motorsports,False,False,True,Numbered to 99,Racing
+18,Race Used Firesuit,Michael McDowell,Spire Motorsports,False,False,True,Numbered to 99,Racing
+19,Race Used Firesuit,Ricky Stenhouse Jr,HYAK Motorsports,False,False,True,Numbered to 99,Racing
+20,Race Used Firesuit,Dale Earnhardt Jr,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+21,Race Used Firesuit,Darrell Waltrip,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+22,Race Used Firesuit,Davey Allison,Robert Yates Racing,False,False,True,Numbered to 99,Racing
+23,Race Used Firesuit,Erik Jones,Legacy Motor Club,False,False,True,Numbered to 99,Racing
+24,Race Used Firesuit,Jimmie Johnson,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+25,Race Used Firesuit,Sammy Smith,JR Motorsports,False,False,True,Numbered to 99,Racing
+1,Race Used Sheet Metal,Chris Buescher,RFK Racing,False,False,True,Numbered to 99,Racing
+2,Race Used Sheet Metal,AJ Allmendinger,Kaulig Racing,False,False,True,Numbered to 99,Racing
+3,Race Used Sheet Metal,Brad Keselowski,RFK Racing,False,False,True,Numbered to 99,Racing
+4,Race Used Sheet Metal,David Ragan,Roush Fenway Racing,False,False,True,Numbered to 99,Racing
+5,Race Used Sheet Metal,William Byron,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+6,Race Used Sheet Metal,"Brenden ""Butterbean"" Queen",,False,False,True,Numbered to 99,Racing
+8,Race Used Sheet Metal,Erik Jones,Legacy Motor Club,False,False,True,Numbered to 99,Racing
+9,Race Used Sheet Metal,John Hunter Nemechek,Legacy Motor Club,False,False,True,Numbered to 99,Racing
+10,Race Used Sheet Metal,Todd Gilliland,Front Row Motorsports,False,False,True,Numbered to 99,Racing
+11,Race Used Sheet Metal,Austin Hill,Richard Childress Racing,False,False,True,Numbered to 99,Racing
+12,Race Used Sheet Metal,Bubba Wallace,23XI Racing,False,False,True,Numbered to 99,Racing
+13,Race Used Sheet Metal,Clint Bowyer,HScott Motorsports,False,False,True,Numbered to 99,Racing
+14,Race Used Sheet Metal,Justin Allgaier,JR Motorsports,False,False,True,Numbered to 99,Racing
+15,Race Used Sheet Metal,Ryan Newman,Richard Childress Racing,False,False,True,Numbered to 99,Racing
+16,Race Used Sheet Metal,Tyler Reddick,23XI,False,False,True,Numbered to 99,Racing
+17,Race Used Sheet Metal,Daniel Suarez,Trackhouse Racing,False,False,True,Numbered to 99,Racing
+18,Race Used Sheet Metal,Toni Breidinger,TRICON Garage,False,False,True,Numbered to 99,Racing
+19,Race Used Sheet Metal,Kevin Harvick,Stewart-Haas Racing,False,False,True,Numbered to 99,Racing
+20,Race Used Sheet Metal,Alex Bowman,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+21,Race Used Sheet Metal,Brennan Poole,Alpha Prime Racing,False,False,True,Numbered to 99,Racing
+22,Race Used Sheet Metal,Landon Cassill,JD Motorsports,False,False,True,Numbered to 99,Racing
+23,Race Used Sheet Metal,Dale Jarrett,Robert Yates Racing,False,False,True,Numbered to 99,Racing
+24,Race Used Sheet Metal,Chase Briscoe,Joe Gibbs Racing,False,False,True,Numbered to 99,Racing
+25,Race Used Sheet Metal,Connor Zilisch,JR Motorsports,False,False,True,Numbered to 99,Racing
+1,Race Used Tires,Dale Earnhardt Jr,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+2,Race Used Tires,David Ragan,Roush Fenway Racing,False,False,True,Numbered to 99,Racing
+3,Race Used Tires,Kyle Larson,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+4,Race Used Tires,Sheldon Creed,Haas Factory Team,False,False,True,Numbered to 99,Racing
+7,Race Used Tires,Alex Bowman,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+8,Race Used Tires,Austin Hill,Richard Childress Racing,False,False,True,Numbered to 99,Racing
+9,Race Used Tires,Chase Elliott,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+10,Race Used Tires,Clint Bowyer,HScott Motorsports,False,False,True,Numbered to 99,Racing
+11,Race Used Tires,Denny Hamlin,Joe Gibbs Racing,False,False,True,Numbered to 99,Racing
+12,Race Used Tires,William Byron,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+13,Race Used Tires,Tommy Joe Martins,Alpha Prime Racing | Chevrolet,False,False,True,Numbered to 99,Racing
+14,Race Used Tires,Sam Mayer,Haas Factory Team,False,False,True,Numbered to 99,Racing
+15,Race Used Tires,Aric Almirola,Joe Gibbs Racing,False,False,True,Numbered to 99,Racing
+16,Race Used Tires,Joey Gase,Emerling-Gase Motorsports,False,False,True,Numbered to 99,Racing
+17,Race Used Tires,Jimmie Johnson,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+18,Race Used Tires,Garrett Smithley,B.J. McLeod Motorsports,False,False,True,Numbered to 99,Racing
+19,Race Used Tires,Cody Ware,Rick Ware Racing,False,False,True,Numbered to 99,Racing
+20,Race Used Tires,Ryan Truex,Sam Hunt Racing,False,False,True,Numbered to 99,Racing
+21,Race Used Tires,Chandler Smith,Front Row Motorsports,False,False,True,Numbered to 99,Racing
+22,Race Used Tires,Christian Eckes,Kaulig Racing,False,False,True,Numbered to 99,Racing
+23,Race Used Tires,Landon Cassill,Kaulig Racing,False,False,True,Numbered to 99,Racing
+24,Race Used Tires,Ryan Vargas,3F Racing,False,False,True,Numbered to 99,Racing
+25,Race Used Tires,Ryan Newman,Roush Fenway Racing,False,False,True,Numbered to 99,Racing
+1,Rides,Richard Petty,Petty Enterprises,False,False,False,Numbered to 35,Racing
+2,Rides,Dale Earnhardt Jr,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+3,Rides,Frankie Muniz,Reaume Brothers Racing,False,False,False,Numbered to 35,Racing
+4,Rides,Jeff Gordon,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+5,Rides,Carson Hocevar,Spire Motorsports,False,False,False,Numbered to 35,Racing
+6,Rides,Corey Day,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+7,Rides,Toni Breidinger,TRICON Garage,False,False,False,Numbered to 35,Racing
+8,Rides,Shane Van Gisbergen,Trackhouse Racing,False,False,False,Numbered to 35,Racing
+9,Rides,Kyle Larson,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+10,Rides,Jimmie Johnson,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+11,Rides,Gio Ruggiero,TRICON Garage,False,False,False,Numbered to 35,Racing
+12,Rides,Connor Zilisch,JR Motorsports,False,False,False,Numbered to 35,Racing
+13,Rides,Alan Kulwicki,Alan Kulwicki,False,False,False,Numbered to 35,Racing
+14,Rides,"Brenden ""Butterbean"" Queen",,False,False,False,Numbered to 35,Racing
+15,Rides,Corey Heim,Tricon Garage,False,False,False,Numbered to 35,Racing
+16,Rides,William Byron,Hendrick Motorsports,False,False,False,Numbered to 35,Racing
+17,Rides,Noah Gragson,Front Row Motorsports,False,False,False,Numbered to 35,Racing
+18,Rides,Kaden Honeycutt,Niece Motorsports,False,False,False,Numbered to 35,Racing
+19,Rides,Austin Beers,KLM Motorsports,False,False,False,Numbered to 35,Racing
+20,Rides,Brent Crews,TRICON Garage,False,False,False,Numbered to 35,Racing
+1,Rookie of the Year Autographs,Daniel Hemric,McAnally-Hilgemann Racing,False,True,False,Numbered to 99,Racing
+2,Rookie of the Year Autographs,Layne Riggs,Front Row Motorsports,False,True,False,Numbered to 99,Racing
+3,Rookie of the Year Autographs,Nick Sanchez,Big Machine Racing,False,True,False,Numbered to 99,Racing
+4,Rookie of the Year Autographs,Corey Heim,Tricon Garage,False,True,False,Numbered to 99,Racing
+5,Rookie of the Year Autographs,Zane Smith,Front Row Motorsports,False,True,False,Numbered to 99,Racing
+6,Rookie of the Year Autographs,Jesse Love,Richard Childress Racing,False,True,False,Numbered to 44,Racing
+7,Rookie of the Year Autographs,Sammy Smith,JR Motorsports,False,True,False,Numbered to 99,Racing
+8,Rookie of the Year Autographs,Austin Hill,Richard Childress Racing,False,True,False,Numbered to 49,Racing
+9,Rookie of the Year Autographs,Harrison Burton,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+10,Rookie of the Year Autographs,Erik Jones,Legacy Motor Club,False,True,False,Numbered to 99,Racing
+11,Rookie of the Year Autographs,Carson Hocevar,Spire Motorsports,False,True,False,Numbered to 99,Racing
+12,Rookie of the Year Autographs,Austin Cindric,Team Penske,False,True,False,Numbered to 99,Racing
+13,Rookie of the Year Autographs,William Byron,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+14,Rookie of the Year Autographs,Kyle Larson,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+15,Rookie of the Year Autographs,Ricky Stenhouse Jr,HYAK Motorsports,False,True,False,Numbered to 99,Racing
+1,Rookie Signatures,"Brenden ""Butterbean"" Queen",,False,True,False,Numbered to 99,Racing
+2,Rookie Signatures,Austin Beers,,False,True,False,Numbered to 99,Racing
+3,Rookie Signatures,Brent Crews,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+4,Rookie Signatures,Luke Fenhaus,ThorSport Racing,False,True,False,Numbered to 99,Racing
+5,Rookie Signatures,Kaden Honeycutt,Niece Motorsports,False,True,False,Numbered to 99,Racing
+6,Rookie Signatures,Gio Ruggiero,Tricon Garage,False,True,False,Numbered to 99,Racing
+7,Rookie Signatures,Connor Zilisch,JR Motorsports,False,True,False,Numbered to 99,Racing
+8,Rookie Signatures,Corey Day,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+1,Signatures,Ross Chastain,Trackhouse Racing,False,True,False,Numbered to 99,Racing
+3,Signatures,Austin Dillon,Richard Childress Racing,False,True,False,Numbered to 99,Racing
+4,Signatures,Noah Gragson,Front Row Motorsports,False,True,False,Numbered to 99,Racing
+5,Signatures,Kyle Larson,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+6,Signatures,Brad Keselowski,RFK Racing,False,True,False,Numbered to 35,Racing
+7,Signatures,Justin Haley,Spire Motorsports,False,True,False,Numbered to 99,Racing
+8,Signatures,Kyle Busch,Richard Childress Racing,False,True,False,Numbered to 99,Racing
+9,Signatures,Chase Elliott,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+11,Signatures,Denny Hamlin,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+12,Signatures,Ryan Blaney,Team Penske,False,True,False,Numbered to 99,Racing
+13,Signatures,Chris Buescher,RFK Racing,False,True,False,Numbered to 99,Racing
+14,Signatures,Chase Briscoe,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+15,Signatures,Josh Berry,Wood Brothers Racing,False,True,False,Numbered to 99,Racing
+16,Signatures,Joey Logano,Team Penske,False,True,False,Numbered to 49,Racing
+17,Signatures,William Byron,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+18,Signatures,Todd Gilliland,Front Row Motorsports,False,True,False,Numbered to 99,Racing
+19,Signatures,Riley Herbst,23XI,False,True,False,Numbered to 69,Racing
+20,Signatures,Zane Smith,Front Row Motorsports,False,True,False,Numbered to 72,Racing
+21,Signatures,Cole Custer,Haas Factory Team,False,True,False,Numbered to 99,Racing
+22,Signatures,John Hunter Nemechek,Legacy Motor Club,False,True,False,Numbered to 99,Racing
+24,Signatures,Ricky Stenhouse Jr,Hyak Motorsports,False,True,False,Numbered to 99,Racing
+25,Signatures,Alex Bowman,Hendrick Motorsports,False,True,False,Numbered to 35,Racing
+26,Signatures,Ryan Preece,RFK Racing,False,True,False,Numbered to 99,Racing
+27,Signatures,Michael McDowell,Spire Motorsports,False,True,False,Numbered to 99,Racing
+28,Signatures,Carson Hocevar,Spire Motorsports,False,True,False,Numbered to 99,Racing
+29,Signatures,Shane Van Gisbergen,Trackhouse Racing,False,True,False,Numbered to 99,Racing
+30,Signatures,Daniel Suarez,Trackhouse Racing,False,True,False,Numbered to 35,Racing
+31,Signatures,Toni Breidinger,TRICON Garage,False,True,False,Numbered to 99,Racing
+32,Signatures,Thad Moffitt,Faction 46,False,True,False,Numbered to 99,Racing
+33,Signatures,Tanner Gray,TRICON Garage,False,True,False,Numbered to 99,Racing
+35,Signatures,Sheldon Creed,Haas Factory Team,False,True,False,Numbered to 99,Racing
+36,Signatures,Michael Waltrip,"Dale Earnhardt, Inc.",False,True,False,Numbered to 99,Racing
+37,Signatures,Hailie Deegan,AM Racing,False,True,False,Numbered to 99,Racing
+39,Signatures,Jeb Burton,Jordan Anderson Racing,False,True,False,Numbered to 99,Racing
+40,Signatures,Joe Nemechek,Ginn Racing,False,True,False,Numbered to 99,Racing
+41,Signatures,Justin Bonsignore,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+42,Signatures,Christian Eckes,Kaulig Racing,False,True,False,Numbered to 60,Racing
+43,Signatures,Justin Allgaier,JR Motorsports,False,True,False,Numbered to 99,Racing
+44,Signatures,Jeff Burton,Roush Racing,False,True,False,Numbered to 99,Racing
+45,Signatures,Clint Bowyer,Stewart-Haas Racing,False,True,False,Numbered to 99,Racing
+46,Signatures,Christian Rose,Niece Motorsports,False,True,False,Numbered to 99,Racing
+48,Signatures,Carl Edwards,Roush Fenway Racing,False,True,False,Numbered to 99,Racing
+49,Signatures,Rusty Wallace,Team Penske,False,True,False,Numbered to 99,Racing
+50,Signatures,Brandon Jones,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+51,Signatures,Connor Mosack,McAnally-Hilgemann Racing,False,True,False,Numbered to 99,Racing
+52,Signatures,Corey Heim,Tricon Garage,False,True,False,Numbered to 99,Racing
+54,Signatures,Parker Chase,Sam Hunt Racing,False,True,False,Numbered to 99,Racing
+55,Signatures,Ryan Newman,Roush Fenway Racing,False,True,False,Numbered to 99,Racing
+56,Signatures,Kurt Busch,23XI Racing,False,True,False,Numbered to 99,Racing
+57,Signatures,Harry Gant,Hal Needham,False,True,False,Numbered to 99,Racing
+58,Signatures,Josh Williams,Kaulig Racing,False,True,False,Numbered to 99,Racing
+59,Signatures,Jesse Iwuji,Jesse Iwuji Racing,False,True,False,Numbered to 99,Racing
+60,Signatures,Anthony Alfredo,B.J. McLeod Motorsports,False,True,False,Numbered to 99,Racing
+3,Silhouettes,Carl Edwards,Roush Fenway Racing,False,False,True,Numbered to 75,Racing
+4,Silhouettes,Chase Briscoe,Joe Gibbs Racing,False,False,True,Numbered to 62,Racing
+5,Silhouettes,Chris Buescher,RFK Racing,False,False,True,Numbered to 75,Racing
+6,Silhouettes,Connor Zilisch,JR Motorsports,False,False,True,Numbered to 75,Racing
+7,Silhouettes,Corey Heim,Tricon Garage,False,False,True,Numbered to 75,Racing
+8,Silhouettes,Garrett Smithley,B.J. McLeod Motorsports,False,False,True,Numbered to 75,Racing
+9,Silhouettes,Hailie Deegan,ThorSport Racing,False,False,True,Numbered to 75,Racing
+10,Silhouettes,Justin Allgaier,JR Motorsports,False,False,True,Numbered to 75,Racing
+11,Silhouettes,Sammy Smith,JR Motorsports,False,False,True,Numbered to 75,Racing
+12,Silhouettes,Tommy Joe Martins,Alpha Prime Racing,False,False,True,Numbered to 75,Racing
+13,Silhouettes,Kyle Larson,Hendrick Motorsports,False,False,True,Numbered to 75,Racing
+14,Silhouettes,David Ragan,Front Row Motorsports,False,False,True,Numbered to 75,Racing
+15,Silhouettes,AJ Allmendinger,Kaulig Racing,False,False,True,Numbered to 75,Racing
+16,Silhouettes,Landon Cassill,StarCom Racing,False,False,True,Numbered to 75,Racing
+17,Silhouettes,Alex Bowman,Hendrick Motorsports,False,False,True,Numbered to 75,Racing
+18,Silhouettes,Clint Bowyer,Stewart-Haas Racing,False,False,True,Numbered to 75,Racing
+19,Silhouettes,Ryan Newman,Richard Childress Racing,False,False,True,Numbered to 75,Racing
+20,Silhouettes,Richard Childress,Richard Childress Racing,False,False,True,Numbered to 75,Racing
+21,Silhouettes,Aric Almirola,Joe Gibbs Racing,False,False,True,Numbered to 75,Racing
+22,Silhouettes,Chase Elliott,Hendrick Motorsports,False,False,True,Numbered to 75,Racing
+23,Silhouettes,Cody Ware,Rick Ware Racing,False,False,True,Numbered to 75,Racing
+24,Silhouettes,Joey Gase,Emerling-Gase Motorsports,False,False,True,Numbered to 75,Racing
+25,Silhouettes,Sheldon Creed,Haas Factory Team,False,False,True,Numbered to 75,Racing
+1,Team Duals,Alex Bowman;Blake Harris,Hendrick Motorsports,False,False,True,Numbered to 75,Racing
+2,Team Duals,William Byron;Rudy Fugle,Hendrick Motorsports,False,False,True,Numbered to 75,Racing
+3,Team Duals,Cliff Daniels;Kyle Larson,Hendrick Motorsports,False,False,True,Numbered to 75,Racing
+4,Team Duals,Carson Kvapil;Connor Zilisch,JR Motorsports,False,False,True,Numbered to 75,Racing
+6,Team Duals,Ty Dillon;AJ Allmendinger,Kaulig Racing,False,False,True,Numbered to 75,Racing
+7,Team Duals,Noah Gragson;Todd Gilliland,Front Row Motorsports,False,False,True,Numbered to 75,Racing
+8,Team Duals,Michael McDowell;Carson Hocevar,Spire Motorsports,False,False,True,Numbered to 75,Racing
+9,Team Duals,Austin Hill;Jesse Love,Richard Childress Racing,False,False,True,Numbered to 75,Racing
+10,Team Duals,Joey Logano;Ryan Blaney,Team Penske,False,False,True,Numbered to 75,Racing
+11,Team Duals,Ryan Preece;Brad Keselowski,RFK Racing,False,False,True,Numbered to 75,Racing
+13,Team Duals,Bubba Wallace;Tyler Reddick,23XI Racing,False,False,True,Numbered to 75,Racing
+14,Team Duals,Chandler Smith;Layne Riggs,Front Row Motorsports,False,False,True,Numbered to 75,Racing
+15,Team Duals,John Hunter Nemechek;Erik Jones,Legacy Motor Club,False,False,True,Numbered to 75,Racing
+16,Team Duals,Sammy Smith;Justin Allgaier,JR Motorsports,False,False,True,Numbered to 75,Racing
+17,Team Duals,Ross Chastain;Daniel Suarez,Trackhouse Racing,False,False,True,Numbered to 75,Racing
+21,Team Duals,Jimmie Johnson;Chase Elliott,Hendrick Motorsports,False,False,True,Numbered to 75,Racing
+22,Team Duals,Christian Eckes;Josh Williams,Kaulig Racing,False,False,True,Numbered to 75,Racing
+23,Team Duals,Kevin Harvick;Jeff Burton,Richard Childress Racing,False,False,True,Numbered to 75,Racing
+24,Team Duals,Kyle Busch;Austin Dillon,Richard Childress Racing,False,False,True,Numbered to 75,Racing
+25,Team Duals,Dale Earnhardt Jr;Dale Jarrett,,False,False,True,"Numbered to 75; Teams: Hendrick Motorsports, Robert Yates Racing",Racing
+1,Tire Material Signatures Booklet,Carson Kvapil,JR Motorsports,False,True,True,Numbered to 25,Racing
+2,Tire Material Signatures Booklet,Sammy Smith,JR Motorsports,False,True,True,Numbered to 25,Racing
+3,Tire Material Signatures Booklet,Justin Allgaier,JR Motorsports,False,True,True,Numbered to 25,Racing
+4,Tire Material Signatures Booklet,Jesse Love,Richard Childress Racing,False,True,True,Numbered to 25,Racing
+5,Tire Material Signatures Booklet,Christian Eckes,Kaulig Racing,False,True,True,Numbered to 25,Racing
+6,Tire Material Signatures Booklet,Sam Mayer,Haas Factory Team,False,True,True,Numbered to 25,Racing
+7,Tire Material Signatures Booklet,Tanner Gray,TRICON Garage,False,True,True,Numbered to 7,Racing
+8,Tire Material Signatures Booklet,Taylor Gray,Joe Gibbs Racing,False,True,True,Numbered to 13,Racing
+9,Tire Material Signatures Booklet,Ryan Truex,Sam Hunt Racing,False,True,True,Numbered to 25,Racing
+10,Tire Material Signatures Booklet,Denny Hamlin,Joe Gibbs Racing,False,True,True,Numbered to 25,Racing
+11,Tire Material Signatures Booklet,Dale Earnhardt Jr,Hendrick Motorsports,False,True,True,Numbered to 25,Racing
+12,Tire Material Signatures Booklet,Chandler Smith,Front Row Motorsports,False,True,True,Numbered to 25,Racing
+1,Track Gear,Connor Zilisch,JR Motorsports,False,False,True,Numbered to 99,Racing
+2,Track Gear,Christopher Bell,Joe Gibbs Racing,False,False,True,Numbered to 99,Racing
+3,Track Gear,Daniel Dye,Kaulig Racing,False,False,True,Numbered to 99,Racing
+4,Track Gear,Denny Hamlin,Joe Gibbs Racing,False,False,True,Numbered to 99,Racing
+5,Track Gear,Michael McDowell,Spire Motorsports,False,False,True,Numbered to 99,Racing
+6,Track Gear,Sheldon Creed,Haas Factory Team,False,False,True,Numbered to 99,Racing
+7,Track Gear,Toni Breidinger,TRICON Garage,False,False,True,Numbered to 99,Racing
+8,Track Gear,Daniel Suarez,Trackhouse Racing,False,False,True,Numbered to 99,Racing
+9,Track Gear,Kyle Larson,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+10,Track Gear,Jimmie Johnson,Hendrick Motorsports,False,False,True,Numbered to 99,Racing
+11,Track Gear,Jamie McMurray,Chip Ganassi Racing,False,False,True,Numbered to 99,Racing
+12,Track Gear,David Ragan,Roush Fenway Racing,False,False,True,Numbered to 99,Racing
+13,Track Gear,Connor Mosack,McAnally-Hilgemann Racing,False,False,True,Numbered to 99,Racing
+14,Track Gear,Chris Buescher,RFK Racing,False,False,True,Numbered to 99,Racing
+15,Track Gear,"Brenden ""Butterbean"" Queen",,False,False,True,Numbered to 99,Racing
+1,Track Pass Signatures,Justin Allgaier,JR Motorsports,False,True,False,Numbered to 99,Racing
+2,Track Pass Signatures,Kasey Kahne,Evernham Motorsports,False,True,False,Numbered to 95,Racing
+3,Track Pass Signatures,Zane Smith,Front Row Motorsports,False,True,False,Numbered to 99,Racing
+4,Track Pass Signatures,Cole Custer,Haas Factory Team,False,True,False,Numbered to 99,Racing
+5,Track Pass Signatures,Ryan Newman,Richard Childress Racing,False,True,False,Numbered to 99,Racing
+6,Track Pass Signatures,Kevin Harvick,Stewart-Haas Racing,False,True,False,Numbered to 99,Racing
+7,Track Pass Signatures,Rajah Caruth,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+8,Track Pass Signatures,Carl Edwards,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+10,Track Pass Signatures,Andres Perez De Lara,Spire Motorsports,False,True,False,Numbered to 99,Racing
+11,Track Pass Signatures,Connor Mosack,McAnally-Hilgemann Racing,False,True,False,Numbered to 99,Racing
+12,Track Pass Signatures,William Sawalich,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+13,Track Pass Signatures,Layne Riggs,Front Row Motorsports,False,True,False,Numbered to 99,Racing
+14,Track Pass Signatures,Jeff Burton,Richard Childress Racing,False,True,False,Numbered to 99,Racing
+16,Track Pass Signatures,Kaz Grala,Rick Ware Racing,False,True,False,Numbered to 99,Racing
+17,Track Pass Signatures,Richard Petty,Petty Enterprises,False,True,False,Numbered to 99,Racing
+18,Track Pass Signatures,Chandler Smith,Front Row Motorsports,False,True,False,Numbered to 99,Racing
+19,Track Pass Signatures,Ryan Preece,RFK Racing,False,True,False,Numbered to 99,Racing
+20,Track Pass Signatures,Dale Earnhardt Jr,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+1,Treasured Moments,William Byron,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+2,Treasured Moments,Connor Zilisch,JR Motorsports,False,True,False,Numbered to 99,Racing
+3,Treasured Moments,Joey Logano,Team Penske,False,True,False,Numbered to 49,Racing
+5,Treasured Moments,"Brenden ""Butterbean"" Queen",,False,True,False,Numbered to 99,Racing
+6,Treasured Moments,Chase Briscoe,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+7,Treasured Moments,Daniel Hemric,McAnally-Hilgemann Racing,False,True,False,Numbered to 99,Racing
+8,Treasured Moments,Josh Berry,Wood Brothers Racing,False,True,False,Numbered to 99,Racing
+9,Treasured Moments,Matt Kenseth,Roush Fenway Racing,False,True,False,Numbered to 99,Racing
+10,Treasured Moments,Layne Riggs,Front Row Motorsports,False,True,False,Numbered to 99,Racing
+11,Treasured Moments,Jesse Love,Richard Childress Racing,False,True,False,Numbered to 99,Racing
+12,Treasured Moments,Carson Hocevar,Spire Motorsports,False,True,False,Numbered to 99,Racing
+13,Treasured Moments,Danica Patrick,Stewart-Haas Racing,False,True,False,Numbered to 99,Racing
+14,Treasured Moments,Justin Allgaier,JR Motorsports,False,True,False,Numbered to 99,Racing
+15,Treasured Moments,Michael Waltrip,"Dale Earnhardt, Inc.",False,True,False,Numbered to 99,Racing
+16,Treasured Moments,Corey Day,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+17,Treasured Moments,Riley Herbst,23XI,False,True,False,Numbered to 99,Racing
+1,Treasured Numbers Signatures,Ross Chastain,Trackhouse Racing,False,True,False,Numbered to 99,Racing
+3,Treasured Numbers Signatures,Austin Dillon,Richard Childress Racing,False,True,False,Numbered to 99,Racing
+4,Treasured Numbers Signatures,Noah Gragson,Front Row Motorsports,False,True,False,Numbered to 99,Racing
+5,Treasured Numbers Signatures,Kyle Larson,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+6,Treasured Numbers Signatures,Brad Keselowski,RFK Racing,False,True,False,Numbered to 40,Racing
+7,Treasured Numbers Signatures,Justin Haley,Spire Motorsports,False,True,False,Numbered to 99,Racing
+8,Treasured Numbers Signatures,Kyle Busch,Richard Childress Racing,False,True,False,Numbered to 99,Racing
+9,Treasured Numbers Signatures,Chase Elliott,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+10,Treasured Numbers Signatures,Shane Van Gisbergen,Trackhouse Racing,False,True,False,Numbered to 99,Racing
+11,Treasured Numbers Signatures,Dale Jarrett,Robert Yates Racing,False,True,False,Numbered to 99,Racing
+12,Treasured Numbers Signatures,Geoff Bodine,Geoff Bodine,False,True,False,Numbered to 99,Racing
+13,Treasured Numbers Signatures,Erik Jones,Legacy Motor Club,False,True,False,Numbered to 99,Racing
+14,Treasured Numbers Signatures,Richard Petty,Petty Enterprises,False,True,False,Numbered to 99,Racing
+15,Treasured Numbers Signatures,Kevin Harvick,Stewart-Haas Racing,False,True,False,Numbered to 99,Racing
+16,Treasured Numbers Signatures,Kurt Busch,Stewart-Haas Racing,False,True,False,Numbered to 99,Racing
+17,Treasured Numbers Signatures,Cole Custer,Haas Factory Team,False,True,False,Numbered to 99,Racing
+18,Treasured Numbers Signatures,Kasey Kahne,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+19,Treasured Numbers Signatures,Harrison Burton,AM Racing,False,True,False,Numbered to 99,Racing
+20,Treasured Numbers Signatures,Ryan Newman,Roush Fenway Racing,False,True,False,Numbered to 99,Racing
+1,Treasured Swatches,AJ Allmendinger,Kaulig Racing,False,False,True,Numbered to 75,Racing
+2,Treasured Swatches,Alex Bowman,Hendrick Motorsports,False,False,True,Numbered to 75,Racing
+3,Treasured Swatches,Richard Childress,Richard Childress Racing,False,False,True,Numbered to 75,Racing
+4,Treasured Swatches,Tyler Reddick,23XI Racing,False,False,True,Numbered to 75,Racing
+5,Treasured Swatches,Toni Breidinger,Tricon Garage,False,False,True,Numbered to 75,Racing
+6,Treasured Swatches,Todd Gilliland,Front Row Motorsports,False,False,True,Numbered to 75,Racing
+7,Treasured Swatches,Taylor Gray,Joe Gibbs Racing,False,False,True,Numbered to 75,Racing
+8,Treasured Swatches,Spencer Boyd,Freedom Racing Enterprises,False,False,True,Numbered to 75,Racing
+9,Treasured Swatches,Sheldon Creed,Haas Factory Team,False,False,True,Numbered to 75,Racing
+10,Treasured Swatches,Sammy Smith,JR Motorsports,False,False,True,Numbered to 75,Racing
+11,Treasured Swatches,Ryan Truex,Sam Hunt Racing,False,False,True,Numbered to 75,Racing
+12,Treasured Swatches,Ryan Preece,RFK Racing,False,False,True,Numbered to 75,Racing
+13,Treasured Swatches,Ryan Newman,Richard Childress Racing,False,False,True,Numbered to 75,Racing
+14,Treasured Swatches,Michael McDowell,Spire Motorsports,False,False,True,Numbered to 75,Racing
+15,Treasured Swatches,Matt DiBenedetto,Viking Motorsports,False,False,True,Numbered to 75,Racing
+16,Treasured Swatches,Landon Cassill,JD Motorsports,False,False,True,Numbered to 75,Racing
+17,Treasured Swatches,Kyle Larson,Hendrick Motorsports,False,False,True,Numbered to 75,Racing
+18,Treasured Swatches,Kyle Busch,Richard Childress Racing,False,False,True,Numbered to 75,Racing
+19,Treasured Swatches,Kevin Harvick,Stewart-Haas Racing,False,False,True,Numbered to 75,Racing
+20,Treasured Swatches,Kaz Grala,Rick Ware Racing,False,False,True,Numbered to 75,Racing
+21,Treasured Swatches,Justin Allgaier,JR Motorsports,False,False,True,Numbered to 75,Racing
+22,Treasured Swatches,John Hunter Nemechek,Legacy Motor Club,False,False,True,Numbered to 75,Racing
+23,Treasured Swatches,Joey Logano,Team Penske,False,False,True,Numbered to 75,Racing
+24,Treasured Swatches,Jimmie Johnson,Hendrick Motorsports,False,False,True,Numbered to 75,Racing
+25,Treasured Swatches,Jesse Love,Richard Childress Racing,False,False,True,Numbered to 75,Racing
+26,Treasured Swatches,Jeff Gordon,Hendrick Motorsports,False,False,True,Numbered to 75,Racing
+27,Treasured Swatches,Jeb Burton,Jordan Anderson Racing,False,False,True,Numbered to 75,Racing
+28,Treasured Swatches,Jamie McMurray,Chip Ganassi Racing,False,False,True,Numbered to 75,Racing
+29,Treasured Swatches,Hailie Deegan,AM Racing,False,False,True,Numbered to 75,Racing
+30,Treasured Swatches,Garrett Smithley,B.J. McLeod Motorsports,False,False,True,Numbered to 75,Racing
+31,Treasured Swatches,Ernie Irvan,Nelson Bowers,False,False,True,Numbered to 75,Racing
+32,Treasured Swatches,Erik Jones,Legacy Motor Club,False,False,True,Numbered to 75,Racing
+33,Treasured Swatches,Denny Hamlin,Joe Gibbs Racing,False,False,True,Numbered to 75,Racing
+34,Treasured Swatches,David Ragan,Front Row Motorsports,False,False,True,Numbered to 75,Racing
+35,Treasured Swatches,Davey Allison,Robert Yates Racing,False,False,True,Numbered to 75,Racing
+36,Treasured Swatches,Darrell Waltrip,Hendrick Motorsports,False,False,True,Numbered to 75,Racing
+37,Treasured Swatches,Daniel Suarez,Trackhouse Racing,False,False,True,Numbered to 75,Racing
+38,Treasured Swatches,Daniel Dye,Kaulig Racing,False,False,True,Numbered to 75,Racing
+39,Treasured Swatches,Corey Heim,Tricon Garage,False,False,True,Numbered to 75,Racing
+40,Treasured Swatches,Connor Zilisch,JR Motorsports,False,False,True,Numbered to 75,Racing
+1,Triple Threat Signers,Aric Almirola,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+3,Triple Threat Signers,Ryan Blaney,Team Penske,False,True,False,Numbered to 99,Racing
+4,Triple Threat Signers,Clint Bowyer,Stewart-Haas Racing,False,True,False,Numbered to 99,Racing
+5,Triple Threat Signers,Chase Briscoe,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+6,Triple Threat Signers,Kurt Busch,Chip Ganassi Racing,False,True,False,Numbered to 99,Racing
+7,Triple Threat Signers,Kyle Busch,Richard Childress Racing,False,True,False,Numbered to 99,Racing
+8,Triple Threat Signers,William Byron,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+9,Triple Threat Signers,Ross Chastain,Trackhouse Racing,False,True,False,Numbered to 99,Racing
+10,Triple Threat Signers,Austin Cindric,Team Penske,False,True,False,Numbered to 99,Racing
+11,Triple Threat Signers,Cole Custer,Haas Factory Team,False,True,False,Numbered to 99,Racing
+12,Triple Threat Signers,Austin Dillon,Richard Childress Racing,False,True,False,Numbered to 99,Racing
+13,Triple Threat Signers,Carl Edwards,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+14,Triple Threat Signers,Chase Elliott,Hendrick Motorsports,False,True,False,Numbered to 99,Racing
+15,Triple Threat Signers,Justin Haley,Spire Motorsports,False,True,False,Numbered to 99,Racing
+16,Triple Threat Signers,Denny Hamlin,Joe Gibbs Racing,False,True,False,Numbered to 99,Racing
+17,Triple Threat Signers,Kevin Harvick,Stewart-Haas Racing,False,True,False,Numbered to 99,Racing
+18,Triple Threat Signers,Erik Jones,Legacy Motor Club,False,True,False,Numbered to 99,Racing
+19,Triple Threat Signers,Mark Martin,Roush Racing,False,True,False,Numbered to 99,Racing
+20,Triple Threat Signers,Daniel Suarez,Trackhouse Racing,False,True,False,Numbered to 99,Racing
+1,Notable Nicknames,Anthony Alfredo,Young's Motorsports,False,True,False,,Racing
+2,Notable Nicknames,"Brenden ""Butterbean"" Queen",,False,True,False,,Racing
+3,Notable Nicknames,Corey Heim,Tricon Garage,False,True,False,,Racing
+4,Notable Nicknames,Jeff Burton,Richard Childress Racing,False,True,False,,Racing
+5,Notable Nicknames,Kevin Harvick,Stewart-Haas Racing,False,True,False,,Racing
+6,Notable Nicknames,Richard Petty,Petty Enterprises,False,True,False,,Racing
+7,Notable Nicknames,Ryan Newman,Richard Childress Racing,False,True,False,,Racing
+8,Notable Nicknames,Ryan Preece,RFK Racing,False,True,False,,Racing
+9,Notable Nicknames,Shane Van Gisbergen,Trackhouse Racing,False,True,False,,Racing
+10,Notable Nicknames,Kurt Busch,23XI Racing,False,True,False,,Racing
+1,Dual Jumbo Patch Autograph Booklet,Jeff Gordon,Hendrick Motorsports,False,True,True,Numbered to 1,Racing

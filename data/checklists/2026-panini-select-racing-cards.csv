@@ -1,0 +1,600 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Artistic Selections,Keelan Harvick,Hunt Brothers Pizza,False,False,False,,Racing
+2,Artistic Selections,Landon Huffman,,False,False,False,,Racing
+3,Artistic Selections,Connor Zilisch,Trackhouse Racing,False,False,False,,Racing
+4,Artistic Selections,Sally Mott,,False,False,False,,Racing
+5,Artistic Selections,"Brenden ""Butterbean"" Queen",Kaulig Racing,False,False,False,,Racing
+1,Autographed Memorabilia,Toni Breidinger,Tricon Garage,False,True,True,Numbered to 99,Racing
+2,Autographed Memorabilia,Connor Zilisch,Trackhouse Racing,False,True,True,Numbered to 99,Racing
+3,Autographed Memorabilia,Martin Truex Jr.,Furniture Row Racing,False,True,True,Numbered to 99,Racing
+5,Autographed Memorabilia,Chris Buescher,RFK Racing,False,True,True,Numbered to 99,Racing
+6,Autographed Memorabilia,Carson Kvapil,JR Motorsports,False,True,True,Numbered to 99,Racing
+7,Autographed Memorabilia,Corey Heim,23XI,False,True,True,Numbered to 99,Racing
+8,Autographed Memorabilia,Dale Jarrett,Robert Yates Racing,False,True,True,Numbered to 99,Racing
+9,Autographed Memorabilia,Justin Allgaier,JR Motorsports,False,True,True,Numbered to 49,Racing
+10,Autographed Memorabilia,Carson Hocevar,Spire Motorsports,False,True,True,Numbered to 99,Racing
+11,Autographed Memorabilia,Chase Elliott,Hendrick Motorsports,False,True,True,Numbered to 99,Racing
+12,Autographed Memorabilia,Josh Berry,Wood Brothers Racing,False,True,True,Numbered to 99,Racing
+13,Autographed Memorabilia,Ryan Preece,RFK Racing,False,True,True,Numbered to 99,Racing
+14,Autographed Memorabilia,Erik Jones,Legacy Motor Club,False,True,True,Numbered to 99,Racing
+15,Autographed Memorabilia,Carl Edwards,Joe Gibbs Racing,False,True,True,Numbered to 99,Racing
+16,Autographed Memorabilia,Christian Eckes,McAnally-Hilgemann Racing,False,True,True,Numbered to 99,Racing
+17,Autographed Memorabilia,Cole Custer,Haas Factory Team,False,True,True,Numbered to 99,Racing
+18,Autographed Memorabilia,Todd Gilliland,Front Row Motorsports,False,True,True,Numbered to 99,Racing
+19,Autographed Memorabilia,Connor Mosack,Spire Motorsports,False,True,True,Numbered to 99,Racing
+20,Autographed Memorabilia,Kurt Busch,Roush Racing,False,True,True,Numbered to 75,Racing
+1,Base Set - Grandstand,Landen Lewis,Niece Motorsports,False,False,False,,Racing
+2,Base Set - Grandstand,Dawson Sutton,Rackley WAR,False,False,False,,Racing
+3,Base Set - Grandstand,Brayton Laster,ARCA Menards,False,False,False,,Racing
+4,Base Set - Grandstand,Keelan Harvick,Hunt Brothers Pizza,False,False,False,,Racing
+5,Base Set - Grandstand,Sally Mott,,False,False,False,,Racing
+6,Base Set - Grandstand,John Paul Southern,,False,False,False,,Racing
+7,Base Set - Grandstand,Landon Huffman,,False,False,False,,Racing
+8,Base Set - Grandstand,Zachary Tinkle,Fast Track Racing,False,False,False,,Racing
+9,Base Set - Grandstand,Connor Hall,JR Motorsports,False,False,False,,Racing
+10,Base Set - Grandstand,Darrell Waltrip,DiGard Motorsports,False,False,False,,Racing
+11,Base Set - Grandstand,Alex Bowman,Hendrick Motorsports,False,False,False,,Racing
+12,Base Set - Grandstand,Austin Cindric,Team Penske,False,False,False,,Racing
+13,Base Set - Grandstand,Austin Dillon,Richard Childress Racing,False,False,False,,Racing
+14,Base Set - Grandstand,Austin Hill,Richard Childress Racing,False,False,False,,Racing
+15,Base Set - Grandstand,Brad Keselowski,RFK Racing,False,False,False,,Racing
+16,Base Set - Grandstand,Toni Breidinger,Rackley War,False,False,False,,Racing
+17,Base Set - Grandstand,Parker Retzlaff,Jordan Anderson Racing,False,False,False,,Racing
+18,Base Set - Grandstand,Jimmie Johnson,Hendrick Motorsports,False,False,False,,Racing
+19,Base Set - Grandstand,Corey LaJoie,RFK Racing,False,False,False,,Racing
+20,Base Set - Grandstand,Mark Martin,Roush Fenway Racing,False,False,False,,Racing
+21,Base Set - Grandstand,"Brenden ""Butterbean"" Queen",Kaulig Racing,False,False,False,,Racing
+22,Base Set - Grandstand,Chase Elliott,Hendrick Motorsports,False,False,False,,Racing
+23,Base Set - Grandstand,Corey Heim,23XI,False,False,False,,Racing
+24,Base Set - Grandstand,Connor Mosack,Spire Motorsports,False,False,False,,Racing
+25,Base Set - Grandstand,Luke Fenhaus,Hettinger Racing,False,False,False,,Racing
+26,Base Set - Grandstand,Carson Hocevar,Spire Motorsports,False,False,False,,Racing
+27,Base Set - Grandstand,Tyler Ankrum,McAnally-Hilgemann Racing,False,False,False,,Racing
+28,Base Set - Grandstand,Sammy Smith,JR Motorsports,False,False,False,,Racing
+29,Base Set - Grandstand,Ryan Ellis,Young's Motorsports,False,False,False,,Racing
+30,Base Set - Grandstand,Josh Berry,Wood Brothers Racing,False,False,False,,Racing
+31,Base Set - Grandstand,Michael McDowell,Spire Motorsports,False,False,False,,Racing
+32,Base Set - Grandstand,Brandon Jones,Joe Gibbs Racing,False,False,False,,Racing
+33,Base Set - Grandstand,Blaine Perkins,Jordan Anderson Racing,False,False,False,,Racing
+34,Base Set - Grandstand,Todd Gilliland,Front Row Motorsports,False,False,False,,Racing
+35,Base Set - Grandstand,Bayley Currey,Niece Motorsports,False,False,False,,Racing
+36,Base Set - Grandstand,Frankie Muniz,Team Reaume,False,False,False,,Racing
+37,Base Set - Grandstand,Christian Eckes,McAnally Hilgemann Racing,False,False,False,,Racing
+38,Base Set - Grandstand,Ryan Preece,RFK Racing,False,False,False,,Racing
+39,Base Set - Grandstand,Nick Sanchez,AM Racing,False,False,False,,Racing
+40,Base Set - Grandstand,Terry Labonte,Hendrick Motorsports,False,False,False,,Racing
+41,Base Set - Grandstand,Richard Petty,Petty Enterprises,False,False,False,,Racing
+42,Base Set - Grandstand,Corey Day,Hendrick Motorsports,False,False,False,,Racing
+43,Base Set - Grandstand,Shane Van Gisbergen,Trackhouse Racing,False,False,False,,Racing
+44,Base Set - Grandstand,Daniel Hemric,McAnally-Hilgemann Racing,False,False,False,,Racing
+45,Base Set - Grandstand,John Hunter Nemechek,Legacy Motor Club,False,False,False,,Racing
+46,Base Set - Grandstand,Ty Dillon,Kaulig Racing,False,False,False,,Racing
+47,Base Set - Grandstand,Ben Rhodes,ThorSport Racing,False,False,False,,Racing
+48,Base Set - Grandstand,David Ragan,Michael Waltrip Racing,False,False,False,,Racing
+49,Base Set - Grandstand,Kyle Larson,Hendrick Motorsports,False,False,False,,Racing
+50,Base Set - Grandstand,Cody Ware,Rick Ware Racing,False,False,False,,Racing
+51,Base Set - Grandstand,Rajah Caruth,JR Motorsports,False,False,False,,Racing
+52,Base Set - Grandstand,Kaden Honeycutt,Tricon Garage,False,False,False,,Racing
+53,Base Set - Grandstand,Gio Ruggiero,Tricon Garage,False,False,False,,Racing
+54,Base Set - Grandstand,Ross Chastain,Trackhouse Racing,False,False,False,,Racing
+55,Base Set - Grandstand,Bubba Wallace,23XI Racing,False,False,False,,Racing
+56,Base Set - Grandstand,Ryan Blaney,Team Penske,False,False,False,,Racing
+57,Base Set - Grandstand,Kyle Busch,Richard Childress Racing,False,False,False,,Racing
+58,Base Set - Grandstand,Connor Zilisch,Trackhouse Racing,False,False,False,,Racing
+59,Base Set - Grandstand,Daniel Suarez,Spire Motorsports,False,False,False,,Racing
+60,Base Set - Grandstand,Chris Buescher,RFK Racing,False,False,False,,Racing
+61,Base Set - Grandstand,Josh Williams,DGM Racing,False,False,False,,Racing
+62,Base Set - Grandstand,Brent Crews,Joe Gibbs Racing,False,False,False,,Racing
+63,Base Set - Grandstand,Chase Briscoe,Joe Gibbs Racing,False,False,False,,Racing
+64,Base Set - Grandstand,Austin Beers,KLM Motorsports,False,False,False,,Racing
+65,Base Set - Grandstand,Carson Kvapil,JR Motorsports,False,False,False,,Racing
+66,Base Set - Grandstand,Justin Haley,Kaulig Racing,False,False,False,,Racing
+67,Base Set - Grandstand,Christopher Bell,Joe Gibbs Racing,False,False,False,,Racing
+68,Base Set - Grandstand,Jeb Burton,Jordan Anderson Racing,False,False,False,,Racing
+69,Base Set - Grandstand,Harrison Burton,Sam Hunt Racing,False,False,False,,Racing
+70,Base Set - Grandstand,Chandler Smith,Front Row Motorsports,False,False,False,,Racing
+71,Base Set - Grandstand,William Byron,Hendrick Motorsports,False,False,False,,Racing
+72,Base Set - Grandstand,Spencer Boyd,Freedom Racing Enterprises,False,False,False,,Racing
+73,Base Set - Grandstand,Jake Garcia,ThorSport Racing,False,False,False,,Racing
+74,Base Set - Grandstand,Justin Allgaier,JR Motorsports,False,False,False,,Racing
+75,Base Set - Grandstand,Jesse Love,Richard Childress Racing,False,False,False,,Racing
+76,Base Set - Grandstand,Sheldon Creed,Haas Factory Team,False,False,False,,Racing
+77,Base Set - Grandstand,Joey Logano,Team Penske,False,False,False,,Racing
+78,Base Set - Grandstand,Erik Jones,Legacy Motor Club,False,False,False,,Racing
+79,Base Set - Grandstand,Riley Herbst,23XI,False,False,False,,Racing
+80,Base Set - Grandstand,Anthony Alfredo,Viking Motorsports,False,False,False,,Racing
+81,Base Set - Grandstand,Tanner Gray,TRICON Garage,False,False,False,,Racing
+82,Base Set - Grandstand,Tyler Reddick,23XI,False,False,False,,Racing
+83,Base Set - Grandstand,Denny Hamlin,Joe Gibbs Racing,False,False,False,,Racing
+84,Base Set - Grandstand,William Sawalich,Joe Gibbs Racing,False,False,False,,Racing
+85,Base Set - Grandstand,Jeremy Clements,Jeremy Clements Racing,False,False,False,,Racing
+86,Base Set - Grandstand,Kurt Busch,Stewart-Haas Racing,False,False,False,,Racing
+87,Base Set - Grandstand,Brennan Poole,Alpha Prime Racing,False,False,False,,Racing
+88,Base Set - Grandstand,Taylor Gray,Joe Gibbs Racing,False,False,False,,Racing
+89,Base Set - Grandstand,Sam Mayer,Haas Factory Team,False,False,False,,Racing
+90,Base Set - Grandstand,Cole Custer,Haas Factory Team,False,False,False,,Racing
+91,Base Set - Grandstand,Zane Smith,Front Row Motorsports,False,False,False,,Racing
+92,Base Set - Grandstand,Andres Perez De Lara,Niece Motorsports,False,False,False,,Racing
+93,Base Set - Grandstand,Josh Bilicki,DGM,False,False,False,,Racing
+94,Base Set - Grandstand,Jeff Burton,Roush Racing,False,False,False,,Racing
+95,Base Set - Grandstand,Ricky Stenhouse Jr.,HYAK Motorsports,False,False,False,,Racing
+96,Base Set - Grandstand,Jeff Gordon,Hendrick Motorsports,False,False,False,,Racing
+97,Base Set - Grandstand,Layne Riggs,Front Row Racing,False,False,False,,Racing
+98,Base Set - Grandstand,Noah Gragson,Front Row Motorsports,False,False,False,,Racing
+99,Base Set - Grandstand,Ty Gibbs,Joe Gibbs Racing,False,False,False,,Racing
+100,Base Set - Grandstand,Dale Earnhardt Jr,Hendrick Motorsports,False,False,False,,Racing
+101,Base Set - Pit Road,Landen Lewis,Niece Motorsports,False,False,False,,Racing
+102,Base Set - Pit Road,Dawson Sutton,Rackley WAR,False,False,False,,Racing
+103,Base Set - Pit Road,Brayton Laster,ARCA Menards,False,False,False,,Racing
+104,Base Set - Pit Road,Keelan Harvick,Hunt Brothers Pizza,False,False,False,,Racing
+105,Base Set - Pit Road,Sally Mott,,False,False,False,,Racing
+106,Base Set - Pit Road,John Paul Southern,,False,False,False,,Racing
+107,Base Set - Pit Road,Landon Huffman,,False,False,False,,Racing
+108,Base Set - Pit Road,Zachary Tinkle,Fast Track Racing,False,False,False,,Racing
+109,Base Set - Pit Road,Connor Hall,JR Motorsports,False,False,False,,Racing
+110,Base Set - Pit Road,Darrell Waltrip,Hendrick Motorsports,False,False,False,,Racing
+111,Base Set - Pit Road,Alex Bowman,Hendrick Motorsports,False,False,False,,Racing
+112,Base Set - Pit Road,Austin Cindric,Team Penske,False,False,False,,Racing
+113,Base Set - Pit Road,Austin Dillon,Richard Childress Racing,False,False,False,,Racing
+114,Base Set - Pit Road,Austin Hill,Richard Childress Racing,False,False,False,,Racing
+115,Base Set - Pit Road,Brad Keselowski,RFK Racing,False,False,False,,Racing
+116,Base Set - Pit Road,Toni Breidinger,Rackley War,False,False,False,,Racing
+117,Base Set - Pit Road,Parker Retzlaff,Jordan Anderson Racing,False,False,False,,Racing
+118,Base Set - Pit Road,Jimmie Johnson,Hendrick Motorsports,False,False,False,,Racing
+119,Base Set - Pit Road,Corey LaJoie,RFK Racing,False,False,False,,Racing
+120,Base Set - Pit Road,Mark Martin,Roush Fenway Racing,False,False,False,,Racing
+121,Base Set - Pit Road,"Brenden ""Butterbean"" Queen",Kaulig Racing,False,False,False,,Racing
+122,Base Set - Pit Road,Chase Elliott,Hendrick Motorsports,False,False,False,,Racing
+123,Base Set - Pit Road,Corey Heim,23XI,False,False,False,,Racing
+124,Base Set - Pit Road,Connor Mosack,Spire Motorsports,False,False,False,,Racing
+125,Base Set - Pit Road,Luke Fenhaus,Hettinger Racing,False,False,False,,Racing
+126,Base Set - Pit Road,Carson Hocevar,Spire Motorsports,False,False,False,,Racing
+127,Base Set - Pit Road,Tyler Ankrum,McAnally-Hilgemann Racing,False,False,False,,Racing
+128,Base Set - Pit Road,Sammy Smith,JR Motorsports,False,False,False,,Racing
+129,Base Set - Pit Road,Ryan Ellis,Young's Motorsports,False,False,False,,Racing
+130,Base Set - Pit Road,Josh Berry,Wood Brothers Racing,False,False,False,,Racing
+131,Base Set - Pit Road,Michael McDowell,Spire Motorsports,False,False,False,,Racing
+132,Base Set - Pit Road,Brandon Jones,Joe Gibbs Racing,False,False,False,,Racing
+133,Base Set - Pit Road,Blaine Perkins,Jordan Anderson Racing,False,False,False,,Racing
+134,Base Set - Pit Road,Todd Gilliland,Front Row Motorsports,False,False,False,,Racing
+135,Base Set - Pit Road,Bayley Currey,Niece Motorsports,False,False,False,,Racing
+136,Base Set - Pit Road,Frankie Muniz,Team Reaume,False,False,False,,Racing
+137,Base Set - Pit Road,Christian Eckes,McAnally-Hilgemann Racing,False,False,False,,Racing
+138,Base Set - Pit Road,Ryan Preece,RFK Racing,False,False,False,,Racing
+139,Base Set - Pit Road,Nick Sanchez,AM Racing,False,False,False,,Racing
+140,Base Set - Pit Road,Terry Labonte,Hendrick Motorsports,False,False,False,,Racing
+141,Base Set - Pit Road,Richard Petty,Petty Enterprises,False,False,False,,Racing
+142,Base Set - Pit Road,Corey Day,Hendrick Motorsports,False,False,False,,Racing
+143,Base Set - Pit Road,Shane Van Gisbergen,Trackhouse Racing,False,False,False,,Racing
+144,Base Set - Pit Road,Daniel Hemric,McAnally-Hilgemann Racing,False,False,False,,Racing
+145,Base Set - Pit Road,John Hunter Nemechek,Legacy Motor Club,False,False,False,,Racing
+146,Base Set - Pit Road,Ty Dillon,Kaulig Racing,False,False,False,,Racing
+147,Base Set - Pit Road,Ben Rhodes,ThorSport Racing,False,False,False,,Racing
+148,Base Set - Pit Road,David Ragan,Michael Waltrip Racing,False,False,False,,Racing
+149,Base Set - Pit Road,Kyle Larson,Hendrick Motorsports,False,False,False,,Racing
+150,Base Set - Pit Road,Cody Ware,Rick Ware Racing,False,False,False,,Racing
+151,Base Set - Pit Road,Rajah Caruth,JR Motorsports,False,False,False,,Racing
+152,Base Set - Pit Road,Kaden Honeycutt,Tricon Garage,False,False,False,,Racing
+153,Base Set - Pit Road,Gio Ruggiero,TRICON Garage,False,False,False,,Racing
+154,Base Set - Pit Road,Ross Chastain,Trackhouse Racing,False,False,False,,Racing
+155,Base Set - Pit Road,Bubba Wallace,23XI Racing,False,False,False,,Racing
+156,Base Set - Pit Road,Ryan Blaney,Team Penske,False,False,False,,Racing
+157,Base Set - Pit Road,Kyle Busch,Richard Childress Racing,False,False,False,,Racing
+158,Base Set - Pit Road,Connor Zilisch,Trackhouse Racing,False,False,False,,Racing
+159,Base Set - Pit Road,Daniel Suarez,Spire Motorsports,False,False,False,,Racing
+160,Base Set - Pit Road,Chris Buescher,RFK Racing,False,False,False,,Racing
+161,Base Set - Pit Road,Josh Williams,DGM Racing,False,False,False,,Racing
+162,Base Set - Pit Road,Brent Crews,Joe Gibbs Racing,False,False,False,,Racing
+163,Base Set - Pit Road,Chase Briscoe,Joe Gibbs Racing,False,False,False,,Racing
+164,Base Set - Pit Road,Austin Beers,KLM Motorsports,False,False,False,,Racing
+165,Base Set - Pit Road,Carson Kvapil,JR Motorsports,False,False,False,,Racing
+166,Base Set - Pit Road,Justin Haley,Kaulig Racing,False,False,False,,Racing
+167,Base Set - Pit Road,Christopher Bell,Joe Gibbs Racing,False,False,False,,Racing
+168,Base Set - Pit Road,Jeb Burton,Jordan Anderson Racing,False,False,False,,Racing
+169,Base Set - Pit Road,Harrison Burton,AM Racing,False,False,False,,Racing
+170,Base Set - Pit Road,Chandler Smith,Front Row Motor Sports,False,False,False,,Racing
+171,Base Set - Pit Road,William Byron,Hendrick Motorsports,False,False,False,,Racing
+172,Base Set - Pit Road,Spencer Boyd,Freedom Racing Enterprises,False,False,False,,Racing
+173,Base Set - Pit Road,Jake Garcia,ThorSport Racing,False,False,False,,Racing
+174,Base Set - Pit Road,Justin Allgaier,JR Motorsports,False,False,False,,Racing
+175,Base Set - Pit Road,Jesse Love,Richard Childress Racing,False,False,False,,Racing
+176,Base Set - Pit Road,Sheldon Creed,Haas Factory Team,False,False,False,,Racing
+177,Base Set - Pit Road,Joey Logano,Team Penske,False,False,False,,Racing
+178,Base Set - Pit Road,Erik Jones,Legacy Motor Club,False,False,False,,Racing
+179,Base Set - Pit Road,Riley Herbst,23XI,False,False,False,,Racing
+180,Base Set - Pit Road,Anthony Alfredo,Viking Motorsports,False,False,False,,Racing
+181,Base Set - Pit Road,Tanner Gray,TRICON Garage,False,False,False,,Racing
+182,Base Set - Pit Road,Tyler Reddick,23XI,False,False,False,,Racing
+183,Base Set - Pit Road,Denny Hamlin,Joe Gibbs Racing,False,False,False,,Racing
+184,Base Set - Pit Road,William Sawalich,Joe Gibbs Racing,False,False,False,,Racing
+185,Base Set - Pit Road,Jeremy Clements,Jeremy Clements Racing,False,False,False,,Racing
+186,Base Set - Pit Road,Kurt Busch,Stewart-Haas Racing,False,False,False,,Racing
+187,Base Set - Pit Road,Brennan Poole,Alpha Prime Racing,False,False,False,,Racing
+188,Base Set - Pit Road,Taylor Gray,Joe Gibbs Racing,False,False,False,,Racing
+189,Base Set - Pit Road,Sam Mayer,Haas Factory Team,False,False,False,,Racing
+190,Base Set - Pit Road,Cole Custer,Haas Factory Team,False,False,False,,Racing
+191,Base Set - Pit Road,Zane Smith,Front Row Motorsports,False,False,False,,Racing
+192,Base Set - Pit Road,Andres Perez De Lara,Niece Motorsports,False,False,False,,Racing
+193,Base Set - Pit Road,Josh Bilicki,SS Greenlight,False,False,False,,Racing
+194,Base Set - Pit Road,Jeff Burton,Roush Racing,False,False,False,,Racing
+195,Base Set - Pit Road,Ricky Stenhouse Jr.,HYAK Motorsports,False,False,False,,Racing
+196,Base Set - Pit Road,Jeff Gordon,Hendrick Motorsports,False,False,False,,Racing
+197,Base Set - Pit Road,Layne Riggs,Front Row Motorsports,False,False,False,,Racing
+198,Base Set - Pit Road,Noah Gragson,Front Row Motorsports,False,False,False,,Racing
+199,Base Set - Pit Road,Ty Gibbs,Joe Gibbs Racing,False,False,False,,Racing
+200,Base Set - Pit Road,Dale Earnhardt Jr,Hendrick Motorsports,False,False,False,,Racing
+201,Base Set - Trackside,Landen Lewis,Niece Motorsports,False,False,False,,Racing
+202,Base Set - Trackside,Dawson Sutton,Rackley WAR,False,False,False,,Racing
+203,Base Set - Trackside,Brayton Laster,ARCA Menards,False,False,False,,Racing
+204,Base Set - Trackside,Keelan Harvick,Hunt Brothers Pizza,False,False,False,,Racing
+205,Base Set - Trackside,Sally Mott,,False,False,False,,Racing
+206,Base Set - Trackside,John Paul Southern,,False,False,False,,Racing
+207,Base Set - Trackside,Landon Huffman,,False,False,False,,Racing
+208,Base Set - Trackside,Zachary Tinkle,Fast Track Racing,False,False,False,,Racing
+209,Base Set - Trackside,Connor Hall,JR Motorsports,False,False,False,,Racing
+210,Base Set - Trackside,Darrell Waltrip,Hendrick Motorsports,False,False,False,,Racing
+211,Base Set - Trackside,Alex Bowman,Hendrick Motorsports,False,False,False,,Racing
+212,Base Set - Trackside,Austin Cindric,Team Penske,False,False,False,,Racing
+213,Base Set - Trackside,Austin Dillon,Richard Childress Racing,False,False,False,,Racing
+214,Base Set - Trackside,Austin Hill,Richard Childress Racing,False,False,False,,Racing
+215,Base Set - Trackside,Brad Keselowski,RFK Racing,False,False,False,,Racing
+216,Base Set - Trackside,Toni Breidinger,Rackley War,False,False,False,,Racing
+217,Base Set - Trackside,Parker Retzlaff,Viking Motorsports,False,False,False,,Racing
+218,Base Set - Trackside,Jimmie Johnson,Hendrick Motorsports,False,False,False,,Racing
+219,Base Set - Trackside,Corey LaJoie,RFK Racing,False,False,False,,Racing
+220,Base Set - Trackside,Mark Martin,Roush Fenway Racing,False,False,False,,Racing
+221,Base Set - Trackside,"Brenden ""Butterbean"" Queen",Kaulig Racing,False,False,False,,Racing
+222,Base Set - Trackside,Chase Elliott,Hendrick Motorsports,False,False,False,,Racing
+223,Base Set - Trackside,Corey Heim,23XI,False,False,False,,Racing
+224,Base Set - Trackside,Connor Mosack,Spire Motorsports,False,False,False,,Racing
+225,Base Set - Trackside,Luke Fenhaus,Hettinger Racing,False,False,False,,Racing
+226,Base Set - Trackside,Carson Hocevar,Spire Motorsports,False,False,False,,Racing
+227,Base Set - Trackside,Tyler Ankrum,McAnally-Hilgemann Racing,False,False,False,,Racing
+228,Base Set - Trackside,Sammy Smith,JR Motorsports,False,False,False,,Racing
+229,Base Set - Trackside,Ryan Ellis,Alpha Prime Racing,False,False,False,,Racing
+230,Base Set - Trackside,Josh Berry,Wood Brothers Racing,False,False,False,,Racing
+231,Base Set - Trackside,Michael McDowell,Spire Motorsports,False,False,False,,Racing
+232,Base Set - Trackside,Brandon Jones,Joe Gibbs Racing,False,False,False,,Racing
+233,Base Set - Trackside,Blaine Perkins,Jordan Anderson Racing,False,False,False,,Racing
+234,Base Set - Trackside,Todd Gilliland,Front Row Motorsports,False,False,False,,Racing
+235,Base Set - Trackside,Bayley Currey,Niece Motorsports,False,False,False,,Racing
+236,Base Set - Trackside,Frankie Muniz,Reaume Brothers Racing,False,False,False,,Racing
+237,Base Set - Trackside,Christian Eckes,McAnally Hilgemann Racing,False,False,False,,Racing
+238,Base Set - Trackside,Ryan Preece,RFK Racing,False,False,False,,Racing
+239,Base Set - Trackside,Nick Sanchez,AM Racing,False,False,False,,Racing
+240,Base Set - Trackside,Terry Labonte,Hendrick Motorsports,False,False,False,,Racing
+241,Base Set - Trackside,Richard Petty,Petty Enterprises,False,False,False,,Racing
+242,Base Set - Trackside,Corey Day,Hendrick Motorsports,False,False,False,,Racing
+243,Base Set - Trackside,Shane Van Gisbergen,Trackhouse Racing,False,False,False,,Racing
+244,Base Set - Trackside,Daniel Hemric,McAnally-Hilgemann Racing,False,False,False,,Racing
+245,Base Set - Trackside,John Hunter Nemechek,Legacy Motor Club,False,False,False,,Racing
+246,Base Set - Trackside,Ty Dillon,Kaulig Racing,False,False,False,,Racing
+247,Base Set - Trackside,Ben Rhodes,ThorSport Racing,False,False,False,,Racing
+248,Base Set - Trackside,David Ragan,Michael Waltrip Racing,False,False,False,,Racing
+249,Base Set - Trackside,Kyle Larson,Hendrick Motorsports,False,False,False,,Racing
+250,Base Set - Trackside,Cody Ware,Rick Ware Racing,False,False,False,,Racing
+251,Base Set - Trackside,Rajah Caruth,JR Motorsports,False,False,False,,Racing
+252,Base Set - Trackside,Kaden Honeycutt,Tricon Garage,False,False,False,,Racing
+253,Base Set - Trackside,Gio Ruggiero,TRICON Garage,False,False,False,,Racing
+254,Base Set - Trackside,Ross Chastain,Trackhouse Racing,False,False,False,,Racing
+255,Base Set - Trackside,Bubba Wallace,23XI Racing,False,False,False,,Racing
+256,Base Set - Trackside,Ryan Blaney,Team Penske,False,False,False,,Racing
+257,Base Set - Trackside,Kyle Busch,Richard Childress Racing,False,False,False,,Racing
+258,Base Set - Trackside,Connor Zilisch,Trackhouse Racing,False,False,False,,Racing
+259,Base Set - Trackside,Daniel Suarez,Spire Motorsports,False,False,False,,Racing
+260,Base Set - Trackside,Chris Buescher,RFK Racing,False,False,False,,Racing
+261,Base Set - Trackside,Josh Williams,DGM Racing,False,False,False,,Racing
+262,Base Set - Trackside,Brent Crews,Joe Gibbs Racing,False,False,False,,Racing
+263,Base Set - Trackside,Chase Briscoe,Joe Gibbs Racing,False,False,False,,Racing
+264,Base Set - Trackside,Austin Beers,KLM Motorsports,False,False,False,,Racing
+265,Base Set - Trackside,Carson Kvapil,JR Motorsports,False,False,False,,Racing
+266,Base Set - Trackside,Justin Haley,Kaulig Racing,False,False,False,,Racing
+267,Base Set - Trackside,Christopher Bell,Joe Gibbs Racing,False,False,False,,Racing
+268,Base Set - Trackside,Jeb Burton,Jordan Anderson Racing,False,False,False,,Racing
+269,Base Set - Trackside,Harrison Burton,AM Racing,False,False,False,,Racing
+270,Base Set - Trackside,Chandler Smith,Front Row Motorsports,False,False,False,,Racing
+271,Base Set - Trackside,William Byron,Hendrick Motorsports,False,False,False,,Racing
+272,Base Set - Trackside,Spencer Boyd,Freedom Racing Enterprises,False,False,False,,Racing
+273,Base Set - Trackside,Jake Garcia,ThorSport Racing,False,False,False,,Racing
+274,Base Set - Trackside,Justin Allgaier,JR Motorsports,False,False,False,,Racing
+275,Base Set - Trackside,Jesse Love,Richard Childress Racing,False,False,False,,Racing
+276,Base Set - Trackside,Sheldon Creed,Haas Factory Team,False,False,False,,Racing
+277,Base Set - Trackside,Joey Logano,Team Penske,False,False,False,,Racing
+278,Base Set - Trackside,Erik Jones,Legacy Motor Club,False,False,False,,Racing
+279,Base Set - Trackside,Riley Herbst,23XI,False,False,False,,Racing
+280,Base Set - Trackside,Anthony Alfredo,Viking Motorsports,False,False,False,,Racing
+281,Base Set - Trackside,Tanner Gray,TRICON Garage,False,False,False,,Racing
+282,Base Set - Trackside,Tyler Reddick,23XI,False,False,False,,Racing
+283,Base Set - Trackside,Denny Hamlin,Joe Gibbs Racing,False,False,False,,Racing
+284,Base Set - Trackside,William Sawalich,Joe Gibbs Racing,False,False,False,,Racing
+285,Base Set - Trackside,Jeremy Clements,Jeremy Clements Racing,False,False,False,,Racing
+286,Base Set - Trackside,Kurt Busch,Stewart-Haas Racing,False,False,False,,Racing
+287,Base Set - Trackside,Brennan Poole,Alpha Prime Racing,False,False,False,,Racing
+288,Base Set - Trackside,Taylor Gray,Joe Gibbs Racing,False,False,False,,Racing
+289,Base Set - Trackside,Sam Mayer,Haas Factory Team,False,False,False,,Racing
+290,Base Set - Trackside,Cole Custer,Haas Factory Team,False,False,False,,Racing
+291,Base Set - Trackside,Zane Smith,Front Row Motorsports,False,False,False,,Racing
+292,Base Set - Trackside,Andres Perez De Lara,Niece Motorsports,False,False,False,,Racing
+293,Base Set - Trackside,Josh Bilicki,SS Greenlight,False,False,False,,Racing
+294,Base Set - Trackside,Jeff Burton,Roush Racing,False,False,False,,Racing
+295,Base Set - Trackside,Ricky Stenhouse Jr.,HYAK Motorsports,False,False,False,,Racing
+296,Base Set - Trackside,Jeff Gordon,Hendrick Motorsports,False,False,False,,Racing
+297,Base Set - Trackside,Layne Riggs,Front Row Racing,False,False,False,,Racing
+298,Base Set - Trackside,Noah Gragson,Front Row Motorsports,False,False,False,,Racing
+299,Base Set - Trackside,Ty Gibbs,Joe Gibbs Racing,False,False,False,,Racing
+300,Base Set - Trackside,Dale Earnhardt Jr,Hendrick Motorsports,False,False,False,,Racing
+1,Black Color Blast,Connor Zilisch,Trackhouse Racing,False,False,False,,Racing
+2,Black Color Blast,Keelan Harvick,Hunt Brothers Pizza,False,False,False,,Racing
+3,Black Color Blast,Jeff Gordon,Hendrick Motorsports,False,False,False,,Racing
+4,Black Color Blast,Alex Bowman,Hendrick Motorsports,False,False,False,,Racing
+5,Black Color Blast,Carson Hocevar,Spire Motorsports,False,False,False,,Racing
+6,Black Color Blast,Chase Elliott,Hendrick Motorsports,False,False,False,,Racing
+7,Black Color Blast,Corey Heim,23XI,False,False,False,,Racing
+8,Black Color Blast,Jimmie Johnson,Hendrick Motorsports,False,False,False,,Racing
+9,Black Color Blast,Justin Allgaier,JR Motorsports,False,False,False,,Racing
+10,Black Color Blast,Kyle Larson,Hendrick Motorsports,False,False,False,,Racing
+11,Black Color Blast,Noah Gragson,Front Row Motorsports,False,False,False,,Racing
+12,Black Color Blast,Ryan Blaney,Team Penske,False,False,False,,Racing
+13,Black Color Blast,Shane Van Gisbergen,Trackhouse Racing,False,False,False,,Racing
+14,Black Color Blast,Dale Earnhardt Jr,Hendrick Motorsports,False,False,False,,Racing
+15,Black Color Blast,Toni Breidinger,Tricon Garage,False,False,False,,Racing
+16,Black Color Blast,Kaden Honeycutt,Tricon Garage,False,False,False,,Racing
+17,Black Color Blast,Jesse Love,Richard Childress Racing,False,False,False,,Racing
+18,Black Color Blast,Chase Briscoe,Joe Gibbs Racing,False,False,False,,Racing
+19,Black Color Blast,Kyle Busch,Richard Childress Racing,False,False,False,,Racing
+20,Black Color Blast,Denny Hamlin,Joe Gibbs Racing,False,False,False,,Racing
+1,Claim To Fame,Richard Petty,Petty Enterprises,False,False,False,,Racing
+2,Claim To Fame,Brad Keselowski,RFK Racing,False,False,False,,Racing
+3,Claim To Fame,"Brenden ""Butterbean"" Queen",Kaulig Racing,False,False,False,,Racing
+4,Claim To Fame,Carl Edwards,Roush Fenway Racing,False,False,False,,Racing
+5,Claim To Fame,Chase Elliott,Hendrick Motorsports,False,False,False,,Racing
+6,Claim To Fame,Connor Zilisch,Trackhouse Racing,False,False,False,,Racing
+7,Claim To Fame,Corey Heim,23XI,False,False,False,,Racing
+8,Claim To Fame,Dale Earnhardt Jr,Hendrick Motorsports,False,False,False,,Racing
+9,Claim To Fame,Dale Jarrett,Robert Yates Racing,False,False,False,,Racing
+10,Claim To Fame,Darrell Waltrip,Hendrick Motorsports,False,False,False,,Racing
+11,Claim To Fame,Denny Hamlin,Joe Gibbs Racing,False,False,False,,Racing
+12,Claim To Fame,Frankie Muniz,Reaume Brothers Racing,False,False,False,,Racing
+13,Claim To Fame,Jeff Gordon,Hendrick Motorsports,False,False,False,,Racing
+14,Claim To Fame,Jesse Love,Richard Childress Racing,False,False,False,,Racing
+15,Claim To Fame,Jimmie Johnson,Hendrick Motorsports,False,False,False,,Racing
+16,Claim To Fame,Joey Logano,Team Penske,False,False,False,,Racing
+17,Claim To Fame,Justin Allgaier,JR Motorsports,False,False,False,,Racing
+18,Claim To Fame,Kevin Harvick,Richard Childress Racing,False,False,False,,Racing
+19,Claim To Fame,Kyle Busch,Richard Childress Racing,False,False,False,,Racing
+20,Claim To Fame,Kyle Larson,Hendrick Motorsports,False,False,False,,Racing
+21,Claim To Fame,William Byron,Hendrick Motorsports,False,False,False,,Racing
+22,Claim To Fame,Terry Labonte,Hendrick Motorsports,False,False,False,,Racing
+23,Claim To Fame,Shane Van Gisbergen,Trackhouse Racing,False,False,False,,Racing
+24,Claim To Fame,Ryan Blaney,Team Penske,False,False,False,,Racing
+25,Claim To Fame,Rusty Wallace,Team Penske,False,False,False,,Racing
+26,Claim To Fame,Matt Kenseth,Joe Gibbs Racing,False,False,False,,Racing
+27,Claim To Fame,Martin Truex Jr.,Joe Gibbs Racing,False,False,False,,Racing
+28,Claim To Fame,Kurt Busch,23XI Racing,False,False,False,,Racing
+29,Claim To Fame,Bobby Labonte,JTG Daugherty Racing,False,False,False,,Racing
+30,Claim To Fame,Chase Briscoe,Joe Gibbs Racing,False,False,False,,Racing
+1,En Fuego,Dale Earnhardt Jr,JR Motorsports,False,False,False,,Racing
+2,En Fuego,Jimmie Johnson,Hendrick Motorsports,False,False,False,,Racing
+3,En Fuego,Kyle Busch,Richard Childress Racing,False,False,False,,Racing
+4,En Fuego,Chase Elliott,Hendrick Motorsports,False,False,False,,Racing
+5,En Fuego,Jeff Gordon,Hendrick Motorsports,False,False,False,,Racing
+6,En Fuego,Bubba Wallace,23XI Racing,False,False,False,,Racing
+7,En Fuego,Brad Keselowski,RFK Racing,False,False,False,,Racing
+8,En Fuego,Joey Logano,Team Penske,False,False,False,,Racing
+9,En Fuego,Ryan Blaney,Team Penske,False,False,False,,Racing
+10,En Fuego,Kyle Larson,Hendrick Motorsports,False,False,False,,Racing
+11,En Fuego,Martin Truex Jr.,Furniture Row Racing,False,False,False,,Racing
+12,En Fuego,Kevin Harvick,Stewart-Haas Racing,False,False,False,,Racing
+13,En Fuego,Austin Dillon,Richard Childress Racing,False,False,False,,Racing
+14,En Fuego,William Byron,Hendrick Motorsports,False,False,False,,Racing
+15,En Fuego,Ross Chastain,Trackhouse Racing,False,False,False,,Racing
+16,En Fuego,Christopher Bell,Joe Gibbs Racing,False,False,False,,Racing
+17,En Fuego,Tyler Reddick,23XI,False,False,False,,Racing
+18,En Fuego,Chase Briscoe,Joe Gibbs Racing,False,False,False,,Racing
+19,En Fuego,Ty Gibbs,Joe Gibbs Racing,False,False,False,,Racing
+20,En Fuego,Ricky Stenhouse Jr.,HYAK Motorsports,False,False,False,,Racing
+21,En Fuego,Michael McDowell,Spire Motorsports,False,False,False,,Racing
+22,En Fuego,Noah Gragson,Front Row Motorsports,False,False,False,,Racing
+23,En Fuego,Richard Petty,Petty Enterprises,False,False,False,,Racing
+24,En Fuego,Connor Zilisch,Trackhouse Racing,False,False,False,,Racing
+25,En Fuego,Rajah Caruth,JR Motorsports,False,False,False,,Racing
+26,En Fuego,Carson Hocevar,Spire Motorsports,False,False,False,,Racing
+27,En Fuego,Shane Van Gisbergen,Trackhouse Racing,False,False,False,,Racing
+28,En Fuego,Corey Heim,23XI,False,False,False,,Racing
+29,En Fuego,Brent Crews,Joe Gibbs Racing,False,False,False,,Racing
+30,En Fuego,"Brenden ""Butterbean"" Queen",Kaulig Racing,False,False,False,,Racing
+1,Legendary Signatures,Alan Gustafson,Hendrick Motorsports,False,True,False,,Racing
+2,Legendary Signatures,Chad Knaus,Hendrick Motorsports,False,True,False,,Racing
+3,Legendary Signatures,Carl Edwards,Roush Fenway Racing,False,True,False,,Racing
+4,Legendary Signatures,Dale Earnhardt Jr,Hendrick Motorsports,False,True,False,,Racing
+5,Legendary Signatures,Darrell Waltrip,DiGard Motorsports,False,True,False,,Racing
+6,Legendary Signatures,Ernie Irvan,Larry McClure,False,True,False,,Racing
+7,Legendary Signatures,Michael Waltrip,"Dale Earnhardt, Inc.",False,True,False,,Racing
+8,Legendary Signatures,Matt Kenseth,Roush Fenway Racing,False,True,False,,Racing
+9,Legendary Signatures,Richard Petty,Petty Enterprises,False,True,False,,Racing
+10,Legendary Signatures,Rusty Wallace,Team Penske,False,True,False,,Racing
+11,Legendary Signatures,Ryan Newman,Richard Childress Racing,False,True,False,,Racing
+12,Legendary Signatures,Martin Truex Jr.,Joe Gibbs Racing,False,True,False,,Racing
+13,Legendary Signatures,Jeff Burton,Roush Racing,False,True,False,,Racing
+14,Legendary Signatures,Ken Schrader,Hendrick Motorsports,False,True,False,,Racing
+15,Legendary Signatures,Bobby Labonte,Go FAS Racing,False,True,False,,Racing
+16,Legendary Signatures,Clint Bowyer,Stewart-Haas Racing,False,True,False,,Racing
+17,Legendary Signatures,Harry Gant,Mach 1 Racing,False,True,False,,Racing
+18,Legendary Signatures,Denny Hamlin,Joe Gibbs Racing,False,True,False,,Racing
+19,Legendary Signatures,Kasey Kahne,Hendrick Motorsports,False,True,False,,Racing
+20,Legendary Signatures,Danica Patrick,Stewart-Haas Racing,False,True,False,,Racing
+1,Select Skills,Connor Zilisch,Trackhouse Racing,False,False,False,,Racing
+2,Select Skills,Dale Earnhardt Jr,Hendrick Motorsports,False,False,False,,Racing
+3,Select Skills,Austin Hill,Richard Childress Racing,False,False,False,,Racing
+4,Select Skills,Denny Hamlin,Joe Gibbs Racing,False,False,False,,Racing
+5,Select Skills,William Byron,Hendrick Motorsports,False,False,False,,Racing
+6,Select Skills,Christopher Bell,Joe Gibbs Racing,False,False,False,,Racing
+7,Select Skills,Chase Elliott,Hendrick Motorsports,False,False,False,,Racing
+8,Select Skills,Kyle Larson,Hendrick Motorsports,False,False,False,,Racing
+9,Select Skills,Shane Van Gisbergen,Trackhouse Racing,False,False,False,,Racing
+10,Select Skills,Corey Heim,23XI,False,False,False,,Racing
+11,Select Skills,Jeff Gordon,Hendrick Motorsports,False,False,False,,Racing
+12,Select Skills,Joey Logano,Team Penske,False,False,False,,Racing
+13,Select Skills,Rusty Wallace,Team Penske,False,False,False,,Racing
+14,Select Skills,Richard Petty,Petty Enterprises,False,False,False,,Racing
+15,Select Skills,Ty Gibbs,Joe Gibbs Racing,False,False,False,,Racing
+16,Select Skills,Jimmie Johnson,Hendrick Motorsports,False,False,False,,Racing
+17,Select Skills,Justin Allgaier,JR Motorsports,False,False,False,,Racing
+18,Select Skills,Kyle Busch,Richard Childress Racing,False,False,False,,Racing
+19,Select Skills,Chase Briscoe,Joe Gibbs Racing,False,False,False,,Racing
+20,Select Skills,Ross Chastain,Trackhouse Racing,False,False,False,,Racing
+21,Select Skills,Ryan Blaney,Team Penske,False,False,False,,Racing
+22,Select Skills,Matt Kenseth,Joe Gibbs Racing,False,False,False,,Racing
+23,Select Skills,Brad Keselowski,RFK Racing,False,False,False,,Racing
+24,Select Skills,Ryan Newman,Richard Childress Racing,False,False,False,,Racing
+25,Select Skills,Austin Cindric,Team Penske,False,False,False,,Racing
+26,Select Skills,Chris Buescher,RFK Racing,False,False,False,,Racing
+27,Select Skills,Darrell Waltrip,Hendrick Motorsports,False,False,False,,Racing
+28,Select Skills,Tyler Reddick,23XI,False,False,False,,Racing
+29,Select Skills,Bubba Wallace,23XI,False,False,False,,Racing
+30,Select Skills,Justin Bonsignore,Phoenix Communications | Kenneth Massa Motorsports,False,False,False,,Racing
+1,Selective Swatches,Taylor Gray,Joe Gibbs Racing,False,False,True,,Racing
+2,Selective Swatches,Connor Zilisch,Trackhouse Racing,False,False,True,,Racing
+3,Selective Swatches,Denny Hamlin,Joe Gibbs Racing,False,False,True,,Racing
+4,Selective Swatches,Daniel Hemric,McAnally-Hilgemann Racing,False,False,True,,Racing
+5,Selective Swatches,Joey Logano,Team Penske,False,False,True,,Racing
+6,Selective Swatches,Austin Cindric,Team Penske,False,False,True,,Racing
+7,Selective Swatches,Josh Williams,DGM Racing,False,False,True,,Racing
+8,Selective Swatches,Austin Dillon,Richard Childress Racing,False,False,True,,Racing
+9,Selective Swatches,Toni Breidinger,Rackley War,False,False,True,,Racing
+10,Selective Swatches,Sammy Smith,JR Motorsports,False,False,True,,Racing
+11,Selective Swatches,Cody Ware,Rick Ware Racing,False,False,True,,Racing
+12,Selective Swatches,Jimmie Johnson,Hendrick Motorsports,False,False,True,,Racing
+13,Selective Swatches,Brad Keselowski,RFK Racing,False,False,True,,Racing
+14,Selective Swatches,Christian Eckes,McAnally Hilgemann Racing,False,False,True,,Racing
+15,Selective Swatches,Tommy Joe Martins,Alpha Prime Racing | Chevrolet,False,False,True,,Racing
+16,Selective Swatches,Garrett Smithley,SS Greenlight Racing,False,False,True,,Racing
+17,Selective Swatches,B.J. McLeod,Live Fast Motorsports | Chevrolet,False,False,True,,Racing
+18,Selective Swatches,Landon Cassill,StarCom Racing,False,False,True,,Racing
+19,Selective Swatches,Justin Allgaier,JR Motorsports,False,False,True,,Racing
+20,Selective Swatches,Chris Buescher,RFK Racing,False,False,True,,Racing
+21,Selective Swatches,Brandon Jones,Joe Gibbs Racing,False,False,True,,Racing
+22,Selective Swatches,Spencer Boyd,Freedom Racing Enterprises,False,False,True,,Racing
+23,Selective Swatches,Todd Gilliland,Front Row Motorsports,False,False,True,,Racing
+24,Selective Swatches,John Hunter Nemechek,Legacy Motor Club,False,False,True,,Racing
+25,Selective Swatches,Matt DiBenedetto,Viking Motorsports,False,False,True,,Racing
+26,Selective Swatches,Ross Chastain,Trackhouse Racing,False,False,True,,Racing
+27,Selective Swatches,William Sawalich,Joe Gibbs Racing,False,False,True,,Racing
+28,Selective Swatches,Erik Jones,Legacy Motor Club,False,False,True,,Racing
+29,Selective Swatches,Bubba Wallace,23XI Racing,False,False,True,,Racing
+30,Selective Swatches,Corey Heim,23XI,False,False,True,,Racing
+1,Signatures,Layne Riggs,Front Row Motorsports,False,True,False,,Racing
+2,Signatures,Ben Rhodes,ThorSport Racing,False,True,False,,Racing
+3,Signatures,Joey Logano,Team Penske,False,True,False,,Racing
+4,Signatures,John Paul Southern,,False,True,False,,Racing
+5,Signatures,Landen Lewis,Niece Motorsports,False,True,False,,Racing
+6,Signatures,Brayton Laster,ARCA Menards,False,True,False,,Racing
+7,Signatures,Blaine Perkins,Jordan Anderson Racing,False,True,False,,Racing
+8,Signatures,Landon Huffman,,False,True,False,,Racing
+9,Signatures,Matt Mills,Niece Motorsports,False,True,False,,Racing
+10,Signatures,Connor Hall,JR Motorsports,False,True,False,,Racing
+11,Signatures,Taylor Gray,Joe Gibbs Racing,False,True,False,,Racing
+12,Signatures,Alex Bowman,Hendrick Motorsports,False,True,False,,Racing
+13,Signatures,Ricky Stenhouse Jr.,HYAK Motorsports,False,True,False,,Racing
+14,Signatures,Chase Briscoe,Joe Gibbs Racing,False,True,False,,Racing
+15,Signatures,Daniel Hemric,McAnally-Hilgemann Racing,False,True,False,,Racing
+16,Signatures,Todd Gilliland,Front Row Motorsports,False,True,False,,Racing
+17,Signatures,Jeff Burton,Richard Childress Racing,False,True,False,,Racing
+18,Signatures,Tyler Ankrum,McAnally-Hilgemann Racing,False,True,False,,Racing
+19,Signatures,Andres Perez De Lara,Niece Motorsports,False,True,False,,Racing
+20,Signatures,Justin Bonsignore,Joe Gibbs Racing,False,True,False,,Racing
+21,Signatures,Ty Dillon,Kaulig Racing,False,True,False,,Racing
+22,Signatures,Takuma Koga,Fast Track Racing,False,True,False,,Racing
+23,Signatures,Daniel Suarez,Spire Motorsports,False,True,False,,Racing
+24,Signatures,Jack Wood,McAnally-Hilgemann Racing,False,True,False,,Racing
+25,Signatures,Brad Keselowski,RFK Racing,False,True,False,,Racing
+26,Signatures,Eric Estepp,,False,True,False,,Racing
+27,Signatures,Jeffrey Earnhardt,Sam Hunt Racing,False,True,False,,Racing
+28,Signatures,Garrett Smithley,SS Greenlight Racing,False,True,False,,Racing
+29,Signatures,Cody Ware,Rick Ware Racing,False,True,False,,Racing
+30,Signatures,Shane Van Gisbergen,Trackhouse Racing,False,True,False,,Racing
+31,Signatures,Dale Earnhardt Jr,Hendrick Motorsports,False,True,False,,Racing
+32,Signatures,Brittney Zamora,Rackley Roofing | Toyota,False,True,False,,Racing
+33,Signatures,Bayley Currey,Niece Motorsports,False,True,False,,Racing
+34,Signatures,Kyle Weatherman,DGM Racing,False,True,False,,Racing
+35,Signatures,Riley Herbst,23XI,False,True,False,,Racing
+36,Signatures,Corey Day,Hendrick Motorsports,False,True,False,,Racing
+37,Signatures,Ryan Vargas,On Point Motorsports,False,True,False,,Racing
+38,Signatures,Alan Gustafson,Hendrick Motorsports,False,True,False,,Racing
+39,Signatures,Sam Mayer,Haas Factory Team,False,True,False,,Racing
+40,Signatures,Carson Hocevar,Spire Motorsports,False,True,False,,Racing
+1,Sparks,Kurt Busch,Stewart-Haas Racing,False,False,True,,Racing
+2,Sparks,Alex Bowman,Hendrick Motorsports,False,False,True,,Racing
+3,Sparks,Austin Hill,Richard Childress Racing,False,False,True,,Racing
+4,Sparks,Brad Keselowski,RFK Racing,False,False,True,,Racing
+5,Sparks,Carson Kvapil,JR Motorsports,False,False,True,,Racing
+6,Sparks,Chris Buescher,RFK Racing,False,False,True,,Racing
+7,Sparks,Ty Majeski,Niece Motorsports,False,False,True,,Racing
+8,Sparks,Jesse Iwuji,Jesse Iwuji Racing,False,False,True,,Racing
+9,Sparks,Kyle Busch,Richard Childress Racing,False,False,True,,Racing
+10,Sparks,Ryan Blaney,Team Penske,False,False,True,,Racing
+11,Sparks,Sammy Smith,JR Motorsports,False,False,True,,Racing
+12,Sparks,Toni Breidinger,Tricon Garage,False,False,True,,Racing
+13,Sparks,Taylor Gray,Joe Gibbs Racing,False,False,True,,Racing
+14,Sparks,Tommy Joe Martins,Alpha Prime Racing | Chevrolet,False,False,True,,Racing
+15,Sparks,Kyle Larson,Hendrick Motorsports,False,False,True,,Racing
+16,Sparks,Josh Berry,Wood Brothers Racing,False,False,True,,Racing
+17,Sparks,John Hunter Nemechek,Legacy Motor Club,False,False,True,,Racing
+18,Sparks,Joey Logano,Team Penske,False,False,True,,Racing
+19,Sparks,Jeremy Clements,Jeremy Clements Racing,False,False,True,,Racing
+20,Sparks,Erik Jones,Legacy Motor Club,False,False,True,,Racing
+21,Sparks,Denny Hamlin,Joe Gibbs Racing,False,False,True,,Racing
+22,Sparks,Daniel Hemric,McAnally-Hilgemann Racing,False,False,True,,Racing
+23,Sparks,Connor Zilisch,Trackhouse Racing,False,False,True,,Racing
+24,Sparks,Christopher Bell,Joe Gibbs Racing,False,False,True,,Racing
+25,Sparks,Carl Edwards,Roush Fenway Racing,False,False,True,,Racing
+1,Tandem Draft,Alex Bowman;Blake Harris,Hendrick Motorsports,False,False,False,,Racing
+2,Tandem Draft,Alan Gustafson;Chase Elliott,Hendrick Motorsports,False,False,False,,Racing
+3,Tandem Draft,Cliff Daniels;Kyle Larson,Hendrick Motorsports,False,False,False,,Racing
+4,Tandem Draft,Rudy Fugle;William Byron,Hendrick Motorsports,False,False,False,,Racing
+5,Tandem Draft,Justin Allgaier;Rajah Caruth,JR Motorsports,False,False,False,,Racing
+6,Tandem Draft,Dale Earnhardt Jr;Kelley Earnhardt Miller,,False,False,False,"Teams: Hendrick Motorsports, JR Motorsports",Racing
+7,Tandem Draft,Keelan Harvick;Kevin Harvick,,False,False,False,"Teams: Hunt Brothers Pizza, Stewart-Haas Racing",Racing
+8,Tandem Draft,Kurt Busch;Kyle Busch,,False,False,False,"Teams: Chip Ganassi Racing, Richard Childress Racing",Racing
+9,Tandem Draft,Connor Zilisch;Shane Van Gisbergen,Trackhouse Racing,False,False,False,,Racing
+10,Tandem Draft,Brent Crews;William Sawalich,Joe Gibbs Racing,False,False,False,,Racing
+1,Trackside Action Signatures,"Brenden ""Butterbean"" Queen",Kaulig Racing,False,True,False,,Racing
+2,Trackside Action Signatures,Sam Mayer,Haas Factory Team,False,True,False,,Racing
+3,Trackside Action Signatures,Parker Retzlaff,Alpha Prime Racing,False,True,False,,Racing
+4,Trackside Action Signatures,Ernie Irvan,Robert Yates Racing,False,True,False,,Racing
+5,Trackside Action Signatures,Jimmie Johnson,Hendrick Motorsports,False,True,False,,Racing
+6,Trackside Action Signatures,Tyler Ankrum,McAnally-Hilgemann Racing,False,True,False,,Racing
+7,Trackside Action Signatures,Geoff Bodine,Hendrick Motorsports,False,True,False,,Racing
+8,Trackside Action Signatures,Jake Garcia,ThorSport Racing,False,True,False,,Racing
+9,Trackside Action Signatures,Jeremy Clements,Jeremy Clements Racing,False,True,False,,Racing
+10,Trackside Action Signatures,Ryan Newman,Rousch Fenway Racing,False,True,False,,Racing
+11,Trackside Action Signatures,Toni Breidinger,Rackley War,False,True,False,,Racing
+12,Trackside Action Signatures,Luke Fenhaus,ThorSport Racing,False,True,False,,Racing
+13,Trackside Action Signatures,Spencer Boyd,Freedom Racing Enterprises,False,True,False,,Racing
+14,Trackside Action Signatures,Josh Bilicki,DGM,False,True,False,,Racing
+15,Trackside Action Signatures,Jamie McMurray,Chip Ganassi Racing,False,True,False,,Racing
+16,Trackside Action Signatures,David Ragan,Roush Fenway Racing,False,True,False,,Racing
+17,Trackside Action Signatures,Joey Logano,Team Penske,False,True,False,,Racing
+18,Trackside Action Signatures,Alex Bowman,Hendrick Motorsports,False,True,False,,Racing
+19,Trackside Action Signatures,Ben Rhodes,ThorSport Racing,False,True,False,,Racing
+20,Trackside Action Signatures,Kevin Harvick,Richard Childress Racing,False,True,False,,Racing
+21,Trackside Action Signatures,Chase Briscoe,Joe Gibbs Racing,False,True,False,,Racing
+22,Trackside Action Signatures,Austin Dillon,Richard Childress Racing,False,True,False,,Racing
+23,Trackside Action Signatures,Justin Bonsignore,Joe Gibbs Racing,False,True,False,,Racing
+24,Trackside Action Signatures,Todd Gilliland,Front Row Motorsports,False,True,False,,Racing
+25,Trackside Action Signatures,Daniel Suarez,Spire Motorsports,False,True,False,,Racing
+26,Trackside Action Signatures,Josh Williams,DGM Racing,False,True,False,,Racing
+27,Trackside Action Signatures,Kyle Larson,Hendrick Motorsports,False,True,False,,Racing
+28,Trackside Action Signatures,Nick Sanchez,Big Machine Racing,False,True,False,,Racing
+29,Trackside Action Signatures,Layne Riggs,Front Row Motorsports,False,True,False,,Racing
+30,Trackside Action Signatures,Ricky Stenhouse Jr.,HYAK Motorsports,False,True,False,,Racing
+31,Trackside Action Signatures,Brad Keselowski,RFK Racing,False,True,False,,Racing
+32,Trackside Action Signatures,Mark Martin,Roush Racing,False,True,False,,Racing
+33,Trackside Action Signatures,Michael McDowell,Spire Motorsports,False,True,False,,Racing
+34,Trackside Action Signatures,Austin Beers,KLM Motorsports,False,True,False,,Racing
+35,Trackside Action Signatures,Joey Gase,Emerling-Gase Motorsports,False,True,False,,Racing
+36,Trackside Action Signatures,Hailie Deegan,DGR-Crosley,False,True,False,,Racing
+37,Trackside Action Signatures,Kaden Honeycutt,Friesen Racing,False,True,False,,Racing
+38,Trackside Action Signatures,Ross Chastain,Trackhouse Racing,False,True,False,,Racing
+39,Trackside Action Signatures,Jack Wood,McAnally-Hilgemann Racing,False,True,False,,Racing
+40,Trackside Action Signatures,Noah Gragson,Front Row Motorsports,False,True,False,,Racing
