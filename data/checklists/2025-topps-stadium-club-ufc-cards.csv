@@ -1,0 +1,924 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Islam Makhachev,,False,False,False,,MMA
+2,Base,Grant Dawson,,False,False,False,,MMA
+3,Base,Deiveson Figueiredo,,False,False,False,,MMA
+4,Base,Khabib Nurmagomedov,,False,False,False,,MMA
+5,Base,Danny Barlow,,True,False,False,,MMA
+6,Base,Yan Xiaonan,,False,False,False,,MMA
+7,Base,Cory Sandhagen,,False,False,False,,MMA
+8,Base,Tom Aspinall,,False,False,False,,MMA
+9,Base,Rinya Nakamura,,True,False,False,,MMA
+10,Base,Max Holloway,,False,False,False,,MMA
+11,Base,Ciryl Gane,,False,False,False,,MMA
+12,Base,Mike Breeden,,True,False,False,,MMA
+13,Base,José Aldo,,False,False,False,,MMA
+14,Base,Alexander Volkanovski,,False,False,False,,MMA
+15,Base,Joshua Van,,True,False,False,,MMA
+16,Base,Norma Dumont,,False,False,False,,MMA
+17,Base,Curtis Blaydes,,False,False,False,,MMA
+18,Base,Manel Kape,,False,False,False,,MMA
+19,Base,Joanderson Brito,,True,False,False,,MMA
+20,Base,Sean O'Malley,,False,False,False,,MMA
+21,Base,Alex Perez,,False,False,False,,MMA
+22,Base,Tagir Ulanbekov,,False,False,False,,MMA
+23,Base,Ilia Topuria,,False,False,False,,MMA
+24,Base,Rodolfo Bellato,,True,False,False,,MMA
+25,Base,Ketlen Vieira,,False,False,False,,MMA
+26,Base,Payton Talbott,,True,False,False,,MMA
+27,Base,Alexandre Pantoja,,False,False,False,,MMA
+28,Base,Macy Chiasson,,False,False,False,,MMA
+29,Base,Jailton Malhadinho,,False,False,False,,MMA
+30,Base,Daniel Zellhuber,,True,False,False,,MMA
+31,Base,Marlon Vera,,False,False,False,,MMA
+32,Base,Georges St-Pierre,,False,False,False,,MMA
+33,Base,Irene Aldana,,False,False,False,,MMA
+34,Base,Brandon Moreno,,False,False,False,,MMA
+35,Base,Modestas Bukauskas,,True,False,False,,MMA
+36,Base,Charles Oliveira,,False,False,False,,MMA
+37,Base,Stephen Thompson,,False,False,False,,MMA
+38,Base,Raul Rosas,,False,False,False,,MMA
+39,Base,Brandon Royval,,False,False,False,,MMA
+40,Base,Nazim Sadykhov,,True,False,False,,MMA
+41,Base,Belal Muhammad,,False,False,False,,MMA
+42,Base,Matheus Nicolau,,False,False,False,,MMA
+43,Base,Josh Emmett,,False,False,False,,MMA
+44,Base,Jan Błachowicz,,False,False,False,,MMA
+45,Base,Said Nurmagomedov,,False,False,False,,MMA
+46,Base,Jean Silva,,True,False,False,,MMA
+47,Base,Rose Namajunas,,False,False,False,,MMA
+48,Base,Erin Blanchfield,,False,False,False,,MMA
+49,Base,Eduarda Moura,,True,False,False,,MMA
+50,Base,Aljamain Sterling,,False,False,False,,MMA
+51,Base,Jamahal Hill,,False,False,False,,MMA
+52,Base,Westin Wilson,,True,False,False,,MMA
+53,Base,Aleksandar Rakic,,False,False,False,,MMA
+54,Base,Carlos Ulberg,,False,False,False,,MMA
+55,Base,Muhammadjon Naimov,,True,False,False,,MMA
+56,Base,Manon Fiorot,,False,False,False,,MMA
+57,Base,Jack Della Maddalena,,False,False,False,,MMA
+58,Base,Tatsuro Taira,,False,False,False,,MMA
+59,Base,Vinicius Oliveira,,True,False,False,,MMA
+60,Base,Natalia Cristina Da Silva,,False,False,False,,MMA
+61,Base,Dan Ige,,False,False,False,,MMA
+62,Base,Trey Waters,,True,False,False,,MMA
+63,Base,Casey O'Neill,,False,False,False,,MMA
+64,Base,Tai Tuivasa,,False,False,False,,MMA
+65,Base,Reinier de Ridder,,True,False,False,,MMA
+66,Base,Johnny Walker,,False,False,False,,MMA
+67,Base,Kai Kara-France,,False,False,False,,MMA
+68,Base,Ariane Da Silva,,False,False,False,,MMA
+69,Base,Roman Kopylov,,True,False,False,,MMA
+70,Base,Mackenzie Dern,,False,False,False,,MMA
+71,Base,Amir Albazi,,False,False,False,,MMA
+72,Base,Kai Asakura,,True,False,False,,MMA
+73,Base,Derrick Lewis,,False,False,False,,MMA
+74,Base,Khalil Rountree Jr.,,False,False,False,,MMA
+75,Base,Jonathan Martinez,,True,False,False,,MMA
+76,Base,Nassourdine Imavov,,False,False,False,,MMA
+77,Base,Maycee Barber,,False,False,False,,MMA
+78,Base,Carlos Prates,,True,False,False,,MMA
+79,Base,Rinat Fakhretdinov,,False,False,False,,MMA
+80,Base,Lerone Murphy,,False,False,False,,MMA
+81,Base,Shamil Gaziev,,True,False,False,,MMA
+82,Base,Sean Strickland,,False,False,False,,MMA
+83,Base,Bo Nickal,,False,False,False,,MMA
+84,Base,Adrian Yanez,,False,False,False,,MMA
+85,Base,Katlyn Cerminara,,False,False,False,,MMA
+86,Base,Kamaru Usman,,False,False,False,,MMA
+87,Base,Nurullo Aliev,,True,False,False,,MMA
+88,Base,Volkan Oezdemir,,False,False,False,,MMA
+89,Base,Joe Pyfer,,False,False,False,,MMA
+90,Base,Khamzat Chimaev,,False,False,False,,MMA
+91,Base,Virna Jandiroba,,False,False,False,,MMA
+92,Base,Maria Godinez Gonzalez,,False,False,False,,MMA
+93,Base,Ailin Perez,,True,False,False,,MMA
+94,Base,Michel Pereira,,False,False,False,,MMA
+95,Base,Themba Gorimbo,,False,False,False,,MMA
+96,Base,Robert Whittaker,,False,False,False,,MMA
+97,Base,Alex Pereira,,False,False,False,,MMA
+98,Base,Caio Borralho,,False,False,False,,MMA
+99,Base,Marcus McGhee,,True,False,False,,MMA
+100,Base,Jon Jones,,False,False,False,,MMA
+101,Base,Iasmin Lucindo,,False,False,False,,MMA
+102,Base,Azamat Murzakanov,,False,False,False,,MMA
+103,Base,Farid Basharat,,True,False,False,,MMA
+104,Base,Mario Bautista,,False,False,False,,MMA
+105,Base,Mauricio Santos,,True,False,False,,MMA
+106,Base,Tabatha Ricci,,False,False,False,,MMA
+107,Base,Toshiomi Kazama,,True,False,False,,MMA
+108,Base,Paulo Costa,,False,False,False,,MMA
+109,Base,Edson Barboza,,False,False,False,,MMA
+110,Base,Yair Rodríguez,,False,False,False,,MMA
+111,Base,Brendan Allen,,False,False,False,,MMA
+112,Base,Hyunsung Park,,True,False,False,,MMA
+113,Base,Petr Yan,,False,False,False,,MMA
+114,Base,Ian Machado Garry,,False,False,False,,MMA
+115,Base,Aiemann Zahabi,,False,False,False,,MMA
+116,Base,Assu Almabayev,,True,False,False,,MMA
+117,Base,Shavkat Rakhmonov,,False,False,False,,MMA
+118,Base,Diego Lopes,,False,False,False,,MMA
+119,Base,Vicente Luque,,False,False,False,,MMA
+120,Base,Trevor Peek,,True,False,False,,MMA
+121,Base,Joaquin Buckley,,False,False,False,,MMA
+122,Base,Zhang Weili,,False,False,False,,MMA
+123,Base,Alexa Grasso,,False,False,False,,MMA
+124,Base,Viktoriia Dudakova,,True,False,False,,MMA
+125,Base,Kayla Harrison,,False,False,False,,MMA
+126,Base,Dricus du Plessis,,False,False,False,,MMA
+127,Base,Nikita Krylov,,False,False,False,,MMA
+128,Base,Claudio Ribeiro,,True,False,False,,MMA
+129,Base,Sean Brady,,False,False,False,,MMA
+130,Base,Bruno Silva,,False,False,False,,MMA
+131,Base,Amanda Lemos,,False,False,False,,MMA
+132,Base,Karl Williams,,True,False,False,,MMA
+133,Base,Alexander Volkov,,False,False,False,,MMA
+134,Base,Christian Rodriguez,,False,False,False,,MMA
+135,Base,Tracy Cortez,,False,False,False,,MMA
+136,Base,Charles Jourdain,,True,False,False,,MMA
+137,Base,Umar Nurmagomedov,,False,False,False,,MMA
+138,Base,Dustin Poirier,,False,False,False,,MMA
+139,Base,Colby Covington,,False,False,False,,MMA
+140,Base,Nate Landwehr,,True,False,False,,MMA
+141,Base,Mateusz Gamrot,,False,False,False,,MMA
+142,Base,Alonzo Menifield,,False,False,False,,MMA
+143,Base,Sergei Pavlovich,,False,False,False,,MMA
+144,Base,Daniel Marcos,,True,False,False,,MMA
+145,Base,Merab Dvalishvili,,False,False,False,,MMA
+146,Base,Israel Adesanya,,False,False,False,,MMA
+147,Base,Gilbert Burns,,False,False,False,,MMA
+148,Base,Melissa Mullins,,True,False,False,,MMA
+149,Base,Benoit Saint-Denis,,False,False,False,,MMA
+150,Base,Yadong Song,,False,False,False,,MMA
+151,Base,Michael Morales,,False,False,False,,MMA
+152,Base,Renato Moicano,,False,False,False,,MMA
+153,Base,Victor Henry,,True,False,False,,MMA
+154,Base,Arman Tsarukyan,,False,False,False,,MMA
+155,Base,Justin Gaethje,,False,False,False,,MMA
+156,Base,Valentina Shevchenko,,False,False,False,,MMA
+157,Base,Ismael Bonfim,,True,False,False,,MMA
+158,Base,Mateusz Rębecki,,False,False,False,,MMA
+159,Base,Arnold Allen,,False,False,False,,MMA
+160,Base,Marvin Vettori,,False,False,False,,MMA
+161,Base,Waldo Cortes,,True,False,False,,MMA
+162,Base,Michael Page,,False,False,False,,MMA
+163,Base,Leon Edwards,,False,False,False,,MMA
+164,Base,Gabriel Bonfim,,True,False,False,,MMA
+165,Base,Yazmin Jauregui,,False,False,False,,MMA
+166,Base,Manuel Torres,,False,False,False,,MMA
+167,Base,Hunter Campbell,,False,False,False,,MMA
+168,Base,Morgan Charriere,,True,False,False,,MMA
+169,Base,Roman Dolidze,,False,False,False,,MMA
+170,Base,Cody Durden,,False,False,False,,MMA
+171,Base,Movsar Evloev,,False,False,False,,MMA
+172,Base,Vitor Petrino,,True,False,False,,MMA
+173,Base,Michael Chandler,,False,False,False,,MMA
+174,Base,Tatiana Suarez,,False,False,False,,MMA
+175,Base,Christian Duncan,,True,False,False,,MMA
+176,Base,Raquel Pennington,,False,False,False,,MMA
+177,Base,Magomed Ankalaev,,False,False,False,,MMA
+178,Base,Jake Matthews,,False,False,False,,MMA
+179,Base,Jean Matsumoto,,True,False,False,,MMA
+180,Base,Brian Ortega,,False,False,False,,MMA
+181,Base,Tony Ferguson,,False,False,False,,MMA
+182,Base,Molly McCann,,False,False,False,,MMA
+183,Base,Stephen Erceg,,True,False,False,,MMA
+184,Base,Daniel Hooker,,False,False,False,,MMA
+185,Base,Jessica Andrade,,False,False,False,,MMA
+186,Base,Esteban Ribovics,,True,False,False,,MMA
+187,Base,Paul Craig,,False,False,False,,MMA
+188,Base,Cameron Saaiman,,False,False,False,,MMA
+189,Base,Anderson Silva,,False,False,False,,MMA
+190,Base,Myktybek Orolbai,,True,False,False,,MMA
+191,Base,Sharabutdin Magomedov,,False,False,False,,MMA
+192,Base,Jiri Prochazka,,False,False,False,,MMA
+193,Base,Jose Mariscal,,True,False,False,,MMA
+194,Base,Paddy Pimblett,,False,False,False,,MMA
+195,Base,Brunno Ferreira,,False,False,False,,MMA
+196,Base,Miranda Maverick,,False,False,False,,MMA
+197,Base,Luana Santos,,True,False,False,,MMA
+198,Base,Kevin Holland,,False,False,False,,MMA
+199,Base,Bogdan Guskov,,True,False,False,,MMA
+200,Base,Conor McGregor,,False,False,False,,MMA
+C-1,Base Chrome,Islam Makhachev,,False,False,False,,MMA
+C-2,Base Chrome,Grant Dawson,,False,False,False,,MMA
+C-3,Base Chrome,Deiveson Figueiredo,,False,False,False,,MMA
+C-4,Base Chrome,Khabib Nurmagomedov,,False,False,False,,MMA
+C-5,Base Chrome,Danny Barlow,,True,False,False,,MMA
+C-6,Base Chrome,Yan Xiaonan,,False,False,False,,MMA
+C-7,Base Chrome,Cory Sandhagen,,False,False,False,,MMA
+C-8,Base Chrome,Tom Aspinall,,False,False,False,,MMA
+C-9,Base Chrome,Rinya Nakamura,,True,False,False,,MMA
+C-10,Base Chrome,Max Holloway,,False,False,False,,MMA
+C-11,Base Chrome,Ciryl Gane,,False,False,False,,MMA
+C-12,Base Chrome,Mike Breeden,,True,False,False,,MMA
+C-13,Base Chrome,José Aldo,,False,False,False,,MMA
+C-14,Base Chrome,Alexander Volkanovski,,False,False,False,,MMA
+C-15,Base Chrome,Joshua Van,,True,False,False,,MMA
+C-16,Base Chrome,Norma Dumont,,False,False,False,,MMA
+C-17,Base Chrome,Curtis Blaydes,,False,False,False,,MMA
+C-18,Base Chrome,Manel Kape,,False,False,False,,MMA
+C-19,Base Chrome,Joanderson Brito,,True,False,False,,MMA
+C-20,Base Chrome,Sean O'Malley,,False,False,False,,MMA
+C-21,Base Chrome,Alex Perez,,False,False,False,,MMA
+C-22,Base Chrome,Tagir Ulanbekov,,False,False,False,,MMA
+C-23,Base Chrome,Ilia Topuria,,False,False,False,,MMA
+C-24,Base Chrome,Rodolfo Bellato,,True,False,False,,MMA
+C-25,Base Chrome,Ketlen Vieira,,False,False,False,,MMA
+C-26,Base Chrome,Payton Talbott,,True,False,False,,MMA
+C-27,Base Chrome,Alexandre Pantoja,,False,False,False,,MMA
+C-28,Base Chrome,Macy Chiasson,,False,False,False,,MMA
+C-29,Base Chrome,Jailton Malhadinho,,False,False,False,,MMA
+C-30,Base Chrome,Daniel Zellhuber,,True,False,False,,MMA
+C-31,Base Chrome,Marlon Vera,,False,False,False,,MMA
+C-32,Base Chrome,Georges St-Pierre,,False,False,False,,MMA
+C-33,Base Chrome,Irene Aldana,,False,False,False,,MMA
+C-34,Base Chrome,Brandon Moreno,,False,False,False,,MMA
+C-35,Base Chrome,Modestas Bukauskas,,True,False,False,,MMA
+C-36,Base Chrome,Charles Oliveira,,False,False,False,,MMA
+C-37,Base Chrome,Stephen Thompson,,False,False,False,,MMA
+C-38,Base Chrome,Raul Rosas,,False,False,False,,MMA
+C-39,Base Chrome,Brandon Royval,,False,False,False,,MMA
+C-40,Base Chrome,Nazim Sadykhov,,True,False,False,,MMA
+C-41,Base Chrome,Belal Muhammad,,False,False,False,,MMA
+C-42,Base Chrome,Matheus Nicolau,,False,False,False,,MMA
+C-43,Base Chrome,Josh Emmett,,False,False,False,,MMA
+C-44,Base Chrome,Jan Błachowicz,,False,False,False,,MMA
+C-45,Base Chrome,Said Nurmagomedov,,False,False,False,,MMA
+C-46,Base Chrome,Jean Silva,,True,False,False,,MMA
+C-47,Base Chrome,Rose Namajunas,,False,False,False,,MMA
+C-48,Base Chrome,Erin Blanchfield,,False,False,False,,MMA
+C-49,Base Chrome,Eduarda Moura,,True,False,False,,MMA
+C-50,Base Chrome,Aljamain Sterling,,False,False,False,,MMA
+C-51,Base Chrome,Jamahal Hill,,False,False,False,,MMA
+C-52,Base Chrome,Westin Wilson,,True,False,False,,MMA
+C-53,Base Chrome,Aleksandar Rakic,,False,False,False,,MMA
+C-54,Base Chrome,Carlos Ulberg,,False,False,False,,MMA
+C-55,Base Chrome,Muhammadjon Naimov,,True,False,False,,MMA
+C-56,Base Chrome,Manon Fiorot,,False,False,False,,MMA
+C-57,Base Chrome,Jack Della Maddalena,,False,False,False,,MMA
+C-58,Base Chrome,Tatsuro Taira,,False,False,False,,MMA
+C-59,Base Chrome,Vinicius Oliveira,,True,False,False,,MMA
+C-60,Base Chrome,Natalia Cristina Da Silva,,False,False,False,,MMA
+C-61,Base Chrome,Dan Ige,,False,False,False,,MMA
+C-62,Base Chrome,Trey Waters,,True,False,False,,MMA
+C-63,Base Chrome,Casey O'Neill,,False,False,False,,MMA
+C-64,Base Chrome,Tai Tuivasa,,False,False,False,,MMA
+C-65,Base Chrome,Reinier de Ridder,,True,False,False,,MMA
+C-66,Base Chrome,Johnny Walker,,False,False,False,,MMA
+C-67,Base Chrome,Kai Kara-France,,False,False,False,,MMA
+C-68,Base Chrome,Ariane da Silva,,False,False,False,,MMA
+C-69,Base Chrome,Roman Kopylov,,True,False,False,,MMA
+C-70,Base Chrome,Mackenzie Dern,,False,False,False,,MMA
+C-71,Base Chrome,Amir Albazi,,False,False,False,,MMA
+C-72,Base Chrome,Kai Asakura,,True,False,False,,MMA
+C-73,Base Chrome,Derrick Lewis,,False,False,False,,MMA
+C-74,Base Chrome,Khalil Rountree Jr.,,False,False,False,,MMA
+C-75,Base Chrome,Jonathan Martinez,,True,False,False,,MMA
+C-76,Base Chrome,Nassourdine Imavov,,False,False,False,,MMA
+C-77,Base Chrome,Maycee Barber,,False,False,False,,MMA
+C-78,Base Chrome,Carlos Prates,,True,False,False,,MMA
+C-79,Base Chrome,Rinat Fakhretdinov,,False,False,False,,MMA
+C-80,Base Chrome,Lerone Murphy,,False,False,False,,MMA
+C-81,Base Chrome,Shamil Gaziev,,True,False,False,,MMA
+C-82,Base Chrome,Sean Strickland,,False,False,False,,MMA
+C-83,Base Chrome,Bo Nickal,,False,False,False,,MMA
+C-84,Base Chrome,Adrian Yanez,,False,False,False,,MMA
+C-85,Base Chrome,Katlyn Cerminara,,False,False,False,,MMA
+C-86,Base Chrome,Kamaru Usman,,False,False,False,,MMA
+C-87,Base Chrome,Nurullo Aliev,,True,False,False,,MMA
+C-88,Base Chrome,Volkan Oezdemir,,False,False,False,,MMA
+C-89,Base Chrome,Joe Pyfer,,False,False,False,,MMA
+C-90,Base Chrome,Khamzat Chimaev,,False,False,False,,MMA
+C-91,Base Chrome,Virna Jandiroba,,False,False,False,,MMA
+C-92,Base Chrome,Maria Godinez Gonzalez,,False,False,False,,MMA
+C-93,Base Chrome,Ailin Perez,,True,False,False,,MMA
+C-94,Base Chrome,Michel Pereira,,False,False,False,,MMA
+C-95,Base Chrome,Themba Gorimbo,,False,False,False,,MMA
+C-96,Base Chrome,Robert Whittaker,,False,False,False,,MMA
+C-97,Base Chrome,Alex Pereira,,False,False,False,,MMA
+C-98,Base Chrome,Caio Borralho,,False,False,False,,MMA
+C-99,Base Chrome,Marcus McGhee,,True,False,False,,MMA
+C-100,Base Chrome,Jon Jones,,False,False,False,,MMA
+C-101,Base Chrome,Iasmin Lucindo,,False,False,False,,MMA
+C-102,Base Chrome,Azamat Murzakanov,,False,False,False,,MMA
+C-103,Base Chrome,Farid Basharat,,True,False,False,,MMA
+C-104,Base Chrome,Mario Bautista,,False,False,False,,MMA
+C-105,Base Chrome,Mauricio Santos,,True,False,False,,MMA
+C-106,Base Chrome,Tabatha Ricci,,False,False,False,,MMA
+C-107,Base Chrome,Toshiomi Kazama,,True,False,False,,MMA
+C-108,Base Chrome,Paulo Costa,,False,False,False,,MMA
+C-109,Base Chrome,Edson Barboza,,False,False,False,,MMA
+C-110,Base Chrome,Yair Rodriguez,,False,False,False,,MMA
+C-111,Base Chrome,Brendan Allen,,False,False,False,,MMA
+C-112,Base Chrome,Hyunsung Park,,True,False,False,,MMA
+C-113,Base Chrome,Petr Yan,,False,False,False,,MMA
+C-114,Base Chrome,Ian Machado Garry,,False,False,False,,MMA
+C-115,Base Chrome,Aiemann Zahabi,,False,False,False,,MMA
+C-116,Base Chrome,Assu Almabayev,,True,False,False,,MMA
+C-117,Base Chrome,Shavkat Rakhmonov,,False,False,False,,MMA
+C-118,Base Chrome,Diego Lopes,,False,False,False,,MMA
+C-119,Base Chrome,Vicente Luque,,False,False,False,,MMA
+C-120,Base Chrome,Trevor Peek,,True,False,False,,MMA
+C-121,Base Chrome,Joaquin Buckley,,False,False,False,,MMA
+C-122,Base Chrome,Zhang Weili,,False,False,False,,MMA
+C-123,Base Chrome,Alexa Grasso,,False,False,False,,MMA
+C-124,Base Chrome,Viktoriia Dudakova,,True,False,False,,MMA
+C-125,Base Chrome,Kayla Harrison,,False,False,False,,MMA
+C-126,Base Chrome,Dricus du Plessis,,False,False,False,,MMA
+C-127,Base Chrome,Nikita Krylov,,False,False,False,,MMA
+C-128,Base Chrome,Claudio Ribeiro,,True,False,False,,MMA
+C-129,Base Chrome,Sean Brady,,False,False,False,,MMA
+C-130,Base Chrome,Bruno Silva,,False,False,False,,MMA
+C-131,Base Chrome,Amanda Lemos,,False,False,False,,MMA
+C-132,Base Chrome,Karl Williams,,True,False,False,,MMA
+C-133,Base Chrome,Alexander Volkov,,False,False,False,,MMA
+C-134,Base Chrome,Christian Rodriguez,,False,False,False,,MMA
+C-135,Base Chrome,Tracy Cortez,,False,False,False,,MMA
+C-136,Base Chrome,Charles Jourdain,,True,False,False,,MMA
+C-137,Base Chrome,Umar Nurmagomedov,,False,False,False,,MMA
+C-138,Base Chrome,Dustin Poirier,,False,False,False,,MMA
+C-139,Base Chrome,Colby Covington,,False,False,False,,MMA
+C-140,Base Chrome,Nate Landwehr,,True,False,False,,MMA
+C-141,Base Chrome,Mateusz Gamrot,,False,False,False,,MMA
+C-142,Base Chrome,Alonzo Menifield,,False,False,False,,MMA
+C-143,Base Chrome,Sergei Pavlovich,,False,False,False,,MMA
+C-144,Base Chrome,Daniel Marcos,,True,False,False,,MMA
+C-145,Base Chrome,Merab Dvalishvili,,False,False,False,,MMA
+C-146,Base Chrome,Israel Adesanya,,False,False,False,,MMA
+C-147,Base Chrome,Gilbert Burns,,False,False,False,,MMA
+C-148,Base Chrome,Melissa Mullins,,True,False,False,,MMA
+C-149,Base Chrome,Benoit Saint-Denis,,False,False,False,,MMA
+C-150,Base Chrome,Yadong Song,,False,False,False,,MMA
+C-151,Base Chrome,Michael Morales,,False,False,False,,MMA
+C-152,Base Chrome,Renato Moicano,,False,False,False,,MMA
+C-153,Base Chrome,Victor Henry,,True,False,False,,MMA
+C-154,Base Chrome,Arman Tsarukyan,,False,False,False,,MMA
+C-155,Base Chrome,Justin Gaethje,,False,False,False,,MMA
+C-156,Base Chrome,Valentina Shevchenko,,False,False,False,,MMA
+C-157,Base Chrome,Ismael Bonfim,,True,False,False,,MMA
+C-158,Base Chrome,Mateusz Rębecki,,False,False,False,,MMA
+C-159,Base Chrome,Arnold Allen,,False,False,False,,MMA
+C-160,Base Chrome,Marvin Vettori,,False,False,False,,MMA
+C-161,Base Chrome,Waldo Cortes,,True,False,False,,MMA
+C-162,Base Chrome,Michael Page,,False,False,False,,MMA
+C-163,Base Chrome,Leon Edwards,,False,False,False,,MMA
+C-164,Base Chrome,Gabriel Bonfim,,True,False,False,,MMA
+C-165,Base Chrome,Yazmin Jauregui,,False,False,False,,MMA
+C-166,Base Chrome,Manuel Torres,,False,False,False,,MMA
+C-167,Base Chrome,Hunter Campbell,,False,False,False,,MMA
+C-168,Base Chrome,Morgan Charriere,,True,False,False,,MMA
+C-169,Base Chrome,Roman Dolidze,,False,False,False,,MMA
+C-170,Base Chrome,Cody Durden,,False,False,False,,MMA
+C-171,Base Chrome,Movsar Evloev,,False,False,False,,MMA
+C-172,Base Chrome,Vitor Petrino,,True,False,False,,MMA
+C-173,Base Chrome,Michael Chandler,,False,False,False,,MMA
+C-174,Base Chrome,Tatiana Suarez,,False,False,False,,MMA
+C-175,Base Chrome,Christian Duncan,,True,False,False,,MMA
+C-176,Base Chrome,Raquel Pennington,,False,False,False,,MMA
+C-177,Base Chrome,Magomed Ankalaev,,False,False,False,,MMA
+C-178,Base Chrome,Jake Matthews,,False,False,False,,MMA
+C-179,Base Chrome,Jean Matsumoto,,True,False,False,,MMA
+C-180,Base Chrome,Brian Ortega,,False,False,False,,MMA
+C-181,Base Chrome,Tony Ferguson,,False,False,False,,MMA
+C-182,Base Chrome,Molly McCann,,False,False,False,,MMA
+C-183,Base Chrome,Stephen Erceg,,True,False,False,,MMA
+C-184,Base Chrome,Daniel Hooker,,False,False,False,,MMA
+C-185,Base Chrome,Jessica Andrade,,False,False,False,,MMA
+C-186,Base Chrome,Esteban Ribovics,,True,False,False,,MMA
+C-187,Base Chrome,Paul Craig,,False,False,False,,MMA
+C-188,Base Chrome,Cameron Saaiman,,False,False,False,,MMA
+C-189,Base Chrome,Anderson Silva,,False,False,False,,MMA
+C-190,Base Chrome,Myktybek Orolbai,,True,False,False,,MMA
+C-191,Base Chrome,Sharabutdin Magomedov,,False,False,False,,MMA
+C-192,Base Chrome,Jiri Prochazka,,False,False,False,,MMA
+C-193,Base Chrome,Jose Mariscal,,True,False,False,,MMA
+C-194,Base Chrome,Paddy Pimblett,,False,False,False,,MMA
+C-195,Base Chrome,Brunno Ferreira,,False,False,False,,MMA
+C-196,Base Chrome,Miranda Maverick,,False,False,False,,MMA
+C-197,Base Chrome,Luana Santos,,True,False,False,,MMA
+C-198,Base Chrome,Kevin Holland,,False,False,False,,MMA
+C-199,Base Chrome,Bogdan Guskov,,True,False,False,,MMA
+C-200,Base Chrome,Conor McGregor,,False,False,False,,MMA
+201,Base Image Variations,Khabib Nurmagomedov,,False,False,False,,MMA
+202,Base Image Variations,Islam Makhachev,,False,False,False,,MMA
+203,Base Image Variations,Jon Jones,,False,False,False,,MMA
+204,Base Image Variations,Tom Aspinall,,False,False,False,,MMA
+205,Base Image Variations,Alexander Volkanovski,,False,False,False,,MMA
+206,Base Image Variations,Ilia Topuria,,False,False,False,,MMA
+207,Base Image Variations,Max Holloway,,False,False,False,,MMA
+208,Base Image Variations,Sean O'Malley,,False,False,False,,MMA
+209,Base Image Variations,Alexandre Pantoja,,False,False,False,,MMA
+210,Base Image Variations,Georges St-Pierre,,False,False,False,,MMA
+211,Base Image Variations,Charles Oliveira,,False,False,False,,MMA
+212,Base Image Variations,Belal Muhammad,,False,False,False,,MMA
+213,Base Image Variations,Conor McGregor,,False,False,False,,MMA
+214,Base Image Variations,Paddy Pimblett,,False,False,False,,MMA
+215,Base Image Variations,Anderson Silva,,False,False,False,,MMA
+216,Base Image Variations,Khamzat Chimaev,,False,False,False,,MMA
+217,Base Image Variations,Sean Strickland,,False,False,False,,MMA
+218,Base Image Variations,Bo Nickal,,False,False,False,,MMA
+219,Base Image Variations,Alex Pereira,,False,False,False,,MMA
+220,Base Image Variations,Caio Borralho,,False,False,False,,MMA
+221,Base Image Variations,Kayla Harrison,,False,False,False,,MMA
+222,Base Image Variations,Dricus du Plessis,,False,False,False,,MMA
+223,Base Image Variations,Umar Nurmagomedov,,False,False,False,,MMA
+224,Base Image Variations,Dustin Poirier,,False,False,False,,MMA
+225,Base Image Variations,Shavkat Rakhmonov,,False,False,False,,MMA
+226,Base Image Variations,Diego Lopes,,False,False,False,,MMA
+227,Base Image Variations,Zhang Weili,,False,False,False,,MMA
+228,Base Image Variations,Alexa Grasso,,False,False,False,,MMA
+229,Base Image Variations,Merab Dvalishvili,,False,False,False,,MMA
+230,Base Image Variations,Israel Adesanya,,False,False,False,,MMA
+231,Base Image Variations,Valentina Shevchenko,,False,False,False,,MMA
+232,Base Image Variations,Ian Machado Garry,,False,False,False,,MMA
+233,Base Image Variations,Arman Tsarukyan,,False,False,False,,MMA
+234,Base Image Variations,Justin Gaethje,,False,False,False,,MMA
+235,Base Image Variations,Michael Chandler,,False,False,False,,MMA
+236,Base Image Variations,Tatiana Suarez,,False,False,False,,MMA
+237,Base Image Variations,Raquel Pennington,,False,False,False,,MMA
+238,Base Image Variations,Magomed Ankalaev,,False,False,False,,MMA
+239,Base Image Variations,Daniel Hooker,,False,False,False,,MMA
+240,Base Image Variations,Jessica Andrade,,False,False,False,,MMA
+241,Base Image Variations,Michael Page,,False,False,False,,MMA
+242,Base Image Variations,Leon Edwards,,False,False,False,,MMA
+243,Base Image Variations,Sharabutdin Magomedov,,False,False,False,,MMA
+244,Base Image Variations,Jiri Prochazka,,False,False,False,,MMA
+245,Base Image Variations,Nassourdine Imavov,,False,False,False,,MMA
+246,Base Image Variations,Maycee Barber,,False,False,False,,MMA
+247,Base Image Variations,Manon Fiorot,,False,False,False,,MMA
+248,Base Image Variations,Jack Della Maddalena,,False,False,False,,MMA
+249,Base Image Variations,Rose Namajunas,,False,False,False,,MMA
+250,Base Image Variations,Erin Blanchfield,,False,False,False,,MMA
+251,Base Rookie Design Variations,Mike Breeden,,True,False,False,,MMA
+252,Base Rookie Design Variations,Danny Barlow,,True,False,False,,MMA
+253,Base Rookie Design Variations,Joanderson Brito,,True,False,False,,MMA
+254,Base Rookie Design Variations,Rodolfo Bellato,,True,False,False,,MMA
+255,Base Rookie Design Variations,Daniel Zellhuber,,True,False,False,,MMA
+256,Base Rookie Design Variations,Modestas Bukauskas,,True,False,False,,MMA
+257,Base Rookie Design Variations,Mauricio Santos,,True,False,False,,MMA
+258,Base Rookie Design Variations,Eduarda Moura,,True,False,False,,MMA
+259,Base Rookie Design Variations,Muhammadjon Naimov,,True,False,False,,MMA
+260,Base Rookie Design Variations,Trey Waters,,True,False,False,,MMA
+261,Base Rookie Design Variations,Roman Kopylov,,True,False,False,,MMA
+262,Base Rookie Design Variations,Jonathan Martinez,,True,False,False,,MMA
+263,Base Rookie Design Variations,Shamil Gaziev,,True,False,False,,MMA
+264,Base Rookie Design Variations,Nurullo Aliev,,True,False,False,,MMA
+265,Base Rookie Design Variations,Ailin Perez,,True,False,False,,MMA
+266,Base Rookie Design Variations,Marcus McGhee,,True,False,False,,MMA
+267,Base Rookie Design Variations,Farid Basharat,,True,False,False,,MMA
+268,Base Rookie Design Variations,Toshiomi Kazama,,True,False,False,,MMA
+269,Base Rookie Design Variations,Hyunsung Park,,True,False,False,,MMA
+270,Base Rookie Design Variations,Assu Almabayev,,True,False,False,,MMA
+271,Base Rookie Design Variations,Kai Asakura,,True,False,False,,MMA
+272,Base Rookie Design Variations,Viktoriia Dudakova,,True,False,False,,MMA
+273,Base Rookie Design Variations,Claudio Ribeiro,,True,False,False,,MMA
+274,Base Rookie Design Variations,Karl Williams,,True,False,False,,MMA
+275,Base Rookie Design Variations,Charles Jourdain,,True,False,False,,MMA
+276,Base Rookie Design Variations,Nate Landwehr,,True,False,False,,MMA
+277,Base Rookie Design Variations,Daniel Marcos,,True,False,False,,MMA
+278,Base Rookie Design Variations,Melissa Mullins,,True,False,False,,MMA
+279,Base Rookie Design Variations,Victor Henry,,True,False,False,,MMA
+280,Base Rookie Design Variations,Ismael Bonfim,,True,False,False,,MMA
+281,Base Rookie Design Variations,Waldo Cortes,,True,False,False,,MMA
+282,Base Rookie Design Variations,Gabriel Bonfim,,True,False,False,,MMA
+283,Base Rookie Design Variations,Morgan Charriere,,True,False,False,,MMA
+284,Base Rookie Design Variations,Vitor Petrino,,True,False,False,,MMA
+285,Base Rookie Design Variations,Christian Duncan,,True,False,False,,MMA
+286,Base Rookie Design Variations,Jean Matsumoto,,True,False,False,,MMA
+287,Base Rookie Design Variations,Stephen Erceg,,True,False,False,,MMA
+288,Base Rookie Design Variations,Esteban Ribovics,,True,False,False,,MMA
+289,Base Rookie Design Variations,Myktybek Orolbai,,True,False,False,,MMA
+290,Base Rookie Design Variations,Jose Mariscal,,True,False,False,,MMA
+291,Base Rookie Design Variations,Luana Santos,,True,False,False,,MMA
+292,Base Rookie Design Variations,Bogdan Guskov,,True,False,False,,MMA
+293,Base Rookie Design Variations,Rinya Nakamura,,True,False,False,,MMA
+294,Base Rookie Design Variations,Joshua Van,,True,False,False,,MMA
+295,Base Rookie Design Variations,Payton Talbott,,True,False,False,,MMA
+296,Base Rookie Design Variations,Nazim Sadykhov,,True,False,False,,MMA
+297,Base Rookie Design Variations,Vinicius Oliveira,,True,False,False,,MMA
+298,Base Rookie Design Variations,Jean Silva,,True,False,False,,MMA
+299,Base Rookie Design Variations,Carlos Prates,,True,False,False,,MMA
+300,Base Rookie Design Variations,Reinier de Ridder,,True,False,False,,MMA
+HM-1,Hype Machines,Ilia Topuria,,False,False,False,,MMA
+HM-2,Hype Machines,Dustin Poirier,,False,False,False,,MMA
+HM-3,Hype Machines,Sean O'Malley,,False,False,False,,MMA
+HM-4,Hype Machines,Conor McGregor,,False,False,False,,MMA
+HM-5,Hype Machines,Israel Adesanya,,False,False,False,,MMA
+HM-6,Hype Machines,Alexander Volkanovski,,False,False,False,,MMA
+HM-7,Hype Machines,Valentina Shevchenko,,False,False,False,,MMA
+HM-8,Hype Machines,Jon Jones,,False,False,False,,MMA
+HM-9,Hype Machines,Alex Pereira,,False,False,False,,MMA
+HM-10,Hype Machines,Raul Rosas,,False,False,False,,MMA
+HM-11,Hype Machines,Amanda Nunes,,False,False,False,,MMA
+HM-12,Hype Machines,Georges St-Pierre,,False,False,False,,MMA
+HM-13,Hype Machines,Max Holloway,,False,False,False,,MMA
+HM-14,Hype Machines,Colby Covington,,False,False,False,,MMA
+HM-15,Hype Machines,José Aldo,,False,False,False,,MMA
+HM-16,Hype Machines,Chan Sung Jung,,False,False,False,,MMA
+HM-17,Hype Machines,Khamzat Chimaev,,False,False,False,,MMA
+HM-18,Hype Machines,Paddy Pimblett,,False,False,False,,MMA
+HM-19,Hype Machines,Brian Ortega,,False,False,False,,MMA
+HM-20,Hype Machines,Charles Oliveira,,False,False,False,,MMA
+DD-1,Dynasty and Destiny,Khabib Nurmagomedov,,False,False,False,,MMA
+DD-2,Dynasty and Destiny,Islam Makhachev,,False,False,False,,MMA
+DD-3,Dynasty and Destiny,Jon Jones,,False,False,False,,MMA
+DD-4,Dynasty and Destiny,Tom Aspinall,,False,False,False,,MMA
+DD-5,Dynasty and Destiny,Alexander Volkanovski,,False,False,False,,MMA
+DD-6,Dynasty and Destiny,Ilia Topuria,,False,False,False,,MMA
+DD-7,Dynasty and Destiny,Max Holloway,,False,False,False,,MMA
+DD-8,Dynasty and Destiny,Sean O'Malley,,False,False,False,,MMA
+DD-9,Dynasty and Destiny,Alexandre Pantoja,,False,False,False,,MMA
+DD-10,Dynasty and Destiny,Kai Asakura,,True,False,False,,MMA
+DD-11,Dynasty and Destiny,Charles Oliveira,,False,False,False,,MMA
+DD-12,Dynasty and Destiny,Carlos Prates,,True,False,False,,MMA
+DD-13,Dynasty and Destiny,Conor McGregor,,False,False,False,,MMA
+DD-14,Dynasty and Destiny,Paddy Pimblett,,False,False,False,,MMA
+DD-15,Dynasty and Destiny,Anderson Silva,,False,False,False,,MMA
+DD-16,Dynasty and Destiny,Khamzat Chimaev,,False,False,False,,MMA
+DD-17,Dynasty and Destiny,Sean Strickland,,False,False,False,,MMA
+DD-18,Dynasty and Destiny,Bo Nickal,,False,False,False,,MMA
+DD-19,Dynasty and Destiny,Alex Pereira,,False,False,False,,MMA
+DD-20,Dynasty and Destiny,Caio Borralho,,False,False,False,,MMA
+IV-1,Instavision,Kayla Harrison,,False,False,False,,MMA
+IV-2,Instavision,Dricus du Plessis,,False,False,False,,MMA
+IV-3,Instavision,Umar Nurmagomedov,,False,False,False,,MMA
+IV-4,Instavision,Dustin Poirier,,False,False,False,,MMA
+IV-5,Instavision,Shavkat Rakhmonov,,False,False,False,,MMA
+IV-6,Instavision,Diego Lopes,,False,False,False,,MMA
+IV-7,Instavision,Zhang Weili,,False,False,False,,MMA
+IV-8,Instavision,Alexa Grasso,,False,False,False,,MMA
+IV-9,Instavision,Merab Dvalishvili,,False,False,False,,MMA
+IV-10,Instavision,Israel Adesanya,,False,False,False,,MMA
+PD-1,Power Packed,Dricus du Plessis,,False,False,False,,MMA
+PD-2,Power Packed,Caio Borralho,,False,False,False,,MMA
+PD-3,Power Packed,Reinier de Ridder,,True,False,False,,MMA
+PD-4,Power Packed,Justin Gaethje,,False,False,False,,MMA
+PD-5,Power Packed,Michael Chandler,,False,False,False,,MMA
+PD-6,Power Packed,Tatiana Suarez,,False,False,False,,MMA
+PD-7,Power Packed,Charles Oliveira,,False,False,False,,MMA
+PD-8,Power Packed,Magomed Ankalaev,,False,False,False,,MMA
+PD-9,Power Packed,Carlos Prates,,True,False,False,,MMA
+PD-10,Power Packed,Jessica Andrade,,False,False,False,,MMA
+PD-11,Power Packed,Stephen Erceg,,True,False,False,,MMA
+PD-12,Power Packed,Alexandre Pantoja,,False,False,False,,MMA
+PD-13,Power Packed,Sharabutdin Magomedov,,False,False,False,,MMA
+PD-14,Power Packed,Jiri Prochazka,,False,False,False,,MMA
+PD-15,Power Packed,Payton Talbott,,True,False,False,,MMA
+PD-16,Power Packed,Maycee Barber,,False,False,False,,MMA
+PD-17,Power Packed,Paddy Pimblett,,False,False,False,,MMA
+PD-18,Power Packed,Jack Della Maddalena,,False,False,False,,MMA
+PD-19,Power Packed,Rose Namajunas,,False,False,False,,MMA
+PD-20,Power Packed,Alex Pereira,,False,False,False,,MMA
+SF-1,Special Forces,Petr Yan,,False,False,False,,MMA
+SF-2,Special Forces,Daniel Zellhuber,,True,False,False,,MMA
+SF-3,Special Forces,Arman Tsarukyan,,False,False,False,,MMA
+SF-4,Special Forces,Merab Dvalishvili,,False,False,False,,MMA
+SF-5,Special Forces,Rinya Nakamura,,True,False,False,,MMA
+SF-6,Special Forces,Ian Machado Garry,,False,False,False,,MMA
+SF-7,Special Forces,Tom Aspinall,,False,False,False,,MMA
+SF-8,Special Forces,Jean Silva,,True,False,False,,MMA
+SF-9,Special Forces,Myktybek Orolbai,,True,False,False,,MMA
+SF-10,Special Forces,Valentina Shevchenko,,False,False,False,,MMA
+SF-11,Special Forces,Ketlen Vieira,,False,False,False,,MMA
+SF-12,Special Forces,Tabatha Ricci,,False,False,False,,MMA
+SF-13,Special Forces,Ilia Topuria,,False,False,False,,MMA
+SF-14,Special Forces,Ailin Perez,,True,False,False,,MMA
+SF-15,Special Forces,Joshua Van,,True,False,False,,MMA
+SF-16,Special Forces,Michael Page,,False,False,False,,MMA
+SF-17,Special Forces,Islam Makhachev,,False,False,False,,MMA
+SF-18,Special Forces,Hyunsung Park,,True,False,False,,MMA
+SF-19,Special Forces,Daniel Hooker,,False,False,False,,MMA
+SF-20,Special Forces,Mackenzie Dern,,False,False,False,,MMA
+SF-21,Special Forces,Shavkat Rakhmonov,,False,False,False,,MMA
+SF-22,Special Forces,Leon Edwards,,False,False,False,,MMA
+SF-23,Special Forces,Sean Strickland,,False,False,False,,MMA
+SF-24,Special Forces,Bo Nickal,,False,False,False,,MMA
+SF-25,Special Forces,Joaquin Buckley,,False,False,False,,MMA
+SF-26,Special Forces,Khabib Nurmagomedov,,False,False,False,,MMA
+SF-27,Special Forces,Manon Fiorot,,False,False,False,,MMA
+SF-28,Special Forces,Belal Muhammad,,False,False,False,,MMA
+SF-29,Special Forces,Raquel Pennington,,False,False,False,,MMA
+SF-30,Special Forces,Nassourdine Imavov,,False,False,False,,MMA
+BT-1,Beam Team,Khamzat Chimaev,,False,False,False,,MMA
+BT-2,Beam Team,Ilia Topuria,,False,False,False,,MMA
+BT-3,Beam Team,Carlos Prates,,True,False,False,,MMA
+BT-4,Beam Team,Kai Asakura,,True,False,False,,MMA
+BT-5,Beam Team,Alex Pereira,,False,False,False,,MMA
+BT-6,Beam Team,Rinya Nakamura,,True,False,False,,MMA
+BT-7,Beam Team,Bo Nickal,,False,False,False,,MMA
+BT-8,Beam Team,Stephen Erceg,,True,False,False,,MMA
+BT-9,Beam Team,Kayla Harrison,,False,False,False,,MMA
+BT-10,Beam Team,Payton Talbott,,True,False,False,,MMA
+BT-11,Beam Team,Shavkat Rakhmonov,,False,False,False,,MMA
+BT-12,Beam Team,Zhang Weili,,False,False,False,,MMA
+BT-13,Beam Team,Islam Makhachev,,False,False,False,,MMA
+BT-14,Beam Team,Tom Aspinall,,False,False,False,,MMA
+BT-15,Beam Team,Valentina Shevchenko,,False,False,False,,MMA
+BT-16,Beam Team,Jon Jones,,False,False,False,,MMA
+BT-17,Beam Team,Reinier de Ridder,,True,False,False,,MMA
+BT-18,Beam Team,Dustin Poirier,,False,False,False,,MMA
+BT-19,Beam Team,Sean O'Malley,,False,False,False,,MMA
+BT-20,Beam Team,Conor McGregor,,False,False,False,,MMA
+TV-1,Triumvirates,Islam Makhachev,,False,False,False,,MMA
+TV-2,Triumvirates,Islam Makhachev,,False,False,False,,MMA
+TV-3,Triumvirates,Islam Makhachev,,False,False,False,,MMA
+TV-4,Triumvirates,Jon Jones,,False,False,False,,MMA
+TV-5,Triumvirates,Jon Jones,,False,False,False,,MMA
+TV-6,Triumvirates,Jon Jones,,False,False,False,,MMA
+TV-7,Triumvirates,Conor McGregor,,False,False,False,,MMA
+TV-8,Triumvirates,Conor McGregor,,False,False,False,,MMA
+TV-9,Triumvirates,Conor McGregor,,False,False,False,,MMA
+TV-10,Triumvirates,Sean O'Malley,,False,False,False,,MMA
+TV-11,Triumvirates,Sean O'Malley,,False,False,False,,MMA
+TV-12,Triumvirates,Sean O'Malley,,False,False,False,,MMA
+TV-13,Triumvirates,Ilia Topuria,,False,False,False,,MMA
+TV-14,Triumvirates,Ilia Topuria,,False,False,False,,MMA
+TV-15,Triumvirates,Ilia Topuria,,False,False,False,,MMA
+TV-16,Triumvirates,Alex Pereira,,False,False,False,,MMA
+TV-17,Triumvirates,Alex Pereira,,False,False,False,,MMA
+TV-18,Triumvirates,Alex Pereira,,False,False,False,,MMA
+BCA-ADS,Base Autographs,Ariane da Silva,,False,True,False,,MMA
+BCA-AMD,Base Autographs,Alonzo Menifield,,False,True,False,,MMA
+BCA-ANS,Base Autographs,Amanda Nunes,,False,True,False,,MMA
+BCA-AOM,Base Autographs,Alistair Overeem,,False,True,False,,MMA
+BCA-APA,Base Autographs,Alexandre Pantoja,,False,True,False,,MMA
+BCA-APP,Base Autographs,Alex Pereira,,False,True,False,,MMA
+BCA-APZ,Base Autographs,Alex Perez,,False,True,False,,MMA
+BCA-ARC,Base Autographs,Aleksandar Rakic,,False,True,False,,MMA
+BCA-ATN,Base Autographs,Arman Tsarukyan,,False,True,False,,MMA
+BCA-AYZ,Base Autographs,Adrian Yanez,,False,True,False,,MMA
+BCA-AZI,Base Autographs,Aiemann Zahabi,,False,True,False,,MMA
+BCA-BGV,Base Autographs,Bogdan Guskov,,True,True,False,,MMA
+BCA-BJP,Base Autographs,BJ Penn,,False,True,False,,MMA
+BCA-CBO,Base Autographs,Caio Borralho,,False,True,False,,MMA
+BCA-CBS,Base Autographs,Curtis Blaydes,,False,True,False,,MMA
+BCA-CCN,Base Autographs,Colby Covington,,False,True,False,,MMA
+BCA-CDN,Base Autographs,Christian Duncan,,True,True,False,,MMA
+BCA-CHR,Base Autographs,Chase Hooper,,False,True,False,,MMA
+BCA-CJN,Base Autographs,Charles Jourdain,,True,True,False,,MMA
+BCA-CLL,Base Autographs,Chuck Liddell,,False,True,False,,MMA
+BCA-CML,Base Autographs,Jose Mariscal,,True,True,False,,MMA
+BCA-COA,Base Autographs,Charles Oliveira,,False,True,False,,MMA
+BCA-COL,Base Autographs,Casey O'Neill,,False,True,False,,MMA
+BCA-CRZ,Base Autographs,Christian Rodriguez,,False,True,False,,MMA
+BCA-CSA,Base Autographs,Cory Sandhagen,,False,True,False,,MMA
+BCA-CSJ,Base Autographs,Chan Sung Jung,,False,True,False,,MMA
+BCA-CSN,Base Autographs,Chael Sonnen,,False,True,False,,MMA
+BCA-DBW,Base Autographs,Danny Barlow,,True,True,False,,MMA
+BCA-DDP,Base Autographs,Dricus du Plessis,,False,True,False,,MMA
+BCA-DFO,Base Autographs,Deiveson Figueiredo,,False,True,False,,MMA
+BCA-DHN,Base Autographs,Dan Henderson,,False,True,False,,MMA
+BCA-DHR,Base Autographs,Daniel Hooker,,False,True,False,,MMA
+BCA-DIG,Base Autographs,Dan Ige,,False,True,False,,MMA
+BCA-EBD,Base Autographs,Erin Blanchfield,,False,True,False,,MMA
+BCA-EMA,Base Autographs,Eduarda Moura,,True,True,False,,MMA
+BCA-ERS,Base Autographs,Esteban Ribovics,,True,True,False,,MMA
+BCA-FBT,Base Autographs,Farid Basharat,,True,True,False,,MMA
+BCA-GBS,Base Autographs,Gilbert Burns,,False,True,False,,MMA
+BCA-IMG,Base Autographs,Ian Machado Garry,,False,True,False,,MMA
+BCA-JBO,Base Autographs,Joanderson Brito,,True,True,False,,MMA
+BCA-JBZ,Base Autographs,Jan Blachowicz,,False,True,False,,MMA
+BCA-JDM,Base Autographs,Jack Della Maddalena,,False,True,False,,MMA
+BCA-JJK,Base Autographs,Joanna Jedrzejczyk,,False,True,False,,MMA
+BCA-JMA,Base Autographs,Jailton Malhadinho,,False,True,False,,MMA
+BCA-JMO,Base Autographs,Jean Matsumoto,,True,True,False,,MMA
+BCA-JMZ,Base Autographs,Jonathan Martinez,,True,True,False,,MMA
+BCA-JPR,Base Autographs,Joe Pyfer,,False,True,False,,MMA
+BCA-JPU,Base Autographs,Jens Pulver,,False,True,False,,MMA
+BCA-JSA,Base Autographs,Jean Silva,,True,True,False,,MMA
+BCA-JWR,Base Autographs,Johnny Walker,,False,True,False,,MMA
+BCA-KAA,Base Autographs,Kai Asakura,,True,True,False,,MMA
+BCA-KCA,Base Autographs,Katlyn Cerminara,,False,True,False,,MMA
+BCA-KCV,Base Autographs,Khamzat Chimaev,,False,True,False,,MMA
+BCA-KHN,Base Autographs,Kayla Harrison,,False,True,False,,MMA
+BCA-KKF,Base Autographs,Kai Kara-France,,False,True,False,,MMA
+BCA-KRJ,Base Autographs,Khalil Rountree Jr.,,False,True,False,,MMA
+BCA-LGZ,Base Autographs,Maria Godinez Gonzalez,,False,True,False,,MMA
+BCA-LMA,Base Autographs,Lyoto Machida,,False,True,False,,MMA
+BCA-LMY,Base Autographs,Lerone Murphy,,False,True,False,,MMA
+BCA-MAV,Base Autographs,Magomed Ankalaev,,False,True,False,,MMA
+BCA-MCN,Base Autographs,Mark Coleman,,False,True,False,,MMA
+BCA-MCR,Base Autographs,Michael Chandler,,False,True,False,,MMA
+BCA-MHS,Base Autographs,Matt Hughes,,False,True,False,,MMA
+BCA-MKE,Base Autographs,Manel Kape,,False,True,False,,MMA
+BCA-MNV,Base Autographs,Muhammadjon Naimov,,True,True,False,,MMA
+BCA-MOI,Base Autographs,Myktybek Orolbai,,True,True,False,,MMA
+BCA-MPA,Base Autographs,Michel Pereira,,False,True,False,,MMA
+BCA-MPE,Base Autographs,Michael Page,,False,True,False,,MMA
+BCA-MRI,Base Autographs,Mateusz Rebecki,,False,True,False,,MMA
+BCA-MRY,Base Autographs,Mauricio Santos,,True,True,False,,MMA
+BCA-NIV,Base Autographs,Nassourdine Imavov,,False,True,False,,MMA
+BCA-PPT,Base Autographs,Paddy Pimblett,,False,True,False,,MMA
+BCA-RBO,Base Autographs,Rodolfo Bellato,,True,True,False,,MMA
+BCA-RFV,Base Autographs,Rinat Fakhretdinov,,False,True,False,,MMA
+BCA-RGE,Base Autographs,Royce Gracie,,False,True,False,,MMA
+BCA-RKV,Base Autographs,Roman Kopylov,,True,True,False,,MMA
+BCA-RNA,Base Autographs,Rinya Nakamura,,True,True,False,,MMA
+BCA-RNS,Base Autographs,Rose Namajunas,,False,True,False,,MMA
+BCA-RRS,Base Autographs,Raul Rosas,,False,True,False,,MMA
+BCA-SGV,Base Autographs,Shamil Gaziev,,True,True,False,,MMA
+BCA-SMV,Base Autographs,Sharabutdin Magomedov,,False,True,False,,MMA
+BCA-SNV,Base Autographs,Said Nurmagomedov,,False,True,False,,MMA
+BCA-SOM,Base Autographs,Sean O'Malley,,False,True,False,,MMA
+BCA-SRA,Base Autographs,Shogun Rua,,False,True,False,,MMA
+BCA-STN,Base Autographs,Stephen Thompson,,False,True,False,,MMA
+BCA-TGO,Base Autographs,Themba Gorimbo,,False,True,False,,MMA
+BCA-TSA,Base Autographs,Tim Sylvia,,False,True,False,,MMA
+BCA-TUV,Base Autographs,Tagir Ulanbekov,,False,True,False,,MMA
+BCA-UNV,Base Autographs,Umar Nurmagomedov,,False,True,False,,MMA
+BCA-VJA,Base Autographs,Virna Jandiroba,,False,True,False,,MMA
+BCA-VOA,Base Autographs,Vinicius Oliveira,,True,True,False,,MMA
+BCA-VSO,Base Autographs,Valentina Shevchenko,,False,True,False,,MMA
+BCA-WCA,Base Autographs,Waldo Cortes,,True,True,False,,MMA
+BCA-WSA,Base Autographs,Wanderlei Silva,,False,True,False,,MMA
+BCA-WWN,Base Autographs,Westin Wilson,,True,True,False,,MMA
+BCA-YXN,Base Autographs,Yan Xiaonan,,False,True,False,,MMA
+BTA-AG,Beam Team Autographs,Alexa Grasso,,False,True,False,,MMA
+BTA-AP,Beam Team Autographs,Alex Pereira,,False,True,False,,MMA
+BTA-AS,Beam Team Autographs,Anderson Silva,,False,True,False,,MMA
+BTA-BN,Beam Team Autographs,Bo Nickal,,False,True,False,,MMA
+BTA-CM,Beam Team Autographs,Conor McGregor,,False,True,False,,MMA
+BTA-CO,Beam Team Autographs,Charles Oliveira,,False,True,False,,MMA
+BTA-DC,Beam Team Autographs,Daniel Cormier,,False,True,False,,MMA
+BTA-DL,Beam Team Autographs,Diego Lopes,,False,True,False,,MMA
+BTA-IM,Beam Team Autographs,Islam Makhachev,,False,True,False,,MMA
+BTA-IT,Beam Team Autographs,Ilia Topuria,,False,True,False,,MMA
+BTA-JJ,Beam Team Autographs,Jon Jones,,False,True,False,,MMA
+BTA-JP,Beam Team Autographs,Julianna Peña,,False,True,False,,MMA
+BTA-KA,Beam Team Autographs,Kai Asakura,,True,True,False,,MMA
+BTA-KH,Beam Team Autographs,Kayla Harrison,,False,True,False,,MMA
+BTA-KN,Beam Team Autographs,Khabib Nurmagomedov,,False,True,False,,MMA
+BTA-MH,Beam Team Autographs,Max Holloway,,False,True,False,,MMA
+BTA-RN,Beam Team Autographs,Rose Namajunas,,False,True,False,,MMA
+BTA-SM,Beam Team Autographs,Sean O'Malley,,False,True,False,,MMA
+BTA-SR,Beam Team Autographs,Shavkat Rakhmonov,,False,True,False,,MMA
+BTA-SS,Beam Team Autographs,Sean Strickland,,False,True,False,,MMA
+BTA-TA,Beam Team Autographs,Tom Aspinall,,False,True,False,,MMA
+BTA-UN,Beam Team Autographs,Umar Nurmagomedov,,False,True,False,,MMA
+BTA-VS,Beam Team Autographs,Valentina Shevchenko,,False,True,False,,MMA
+BTA-WS,Beam Team Autographs,Wanderlei Silva,,False,True,False,,MMA
+BTA-ZW,Beam Team Autographs,Zhang Weili,,False,True,False,,MMA
+CSA-AT,Co-Signers Autographs,Kai Asakura;Tatsuro Taira,,False,True,False,,MMA
+CSA-CS,Co-Signers Autographs,Sean Strickland;Donald Cerrone,,False,True,False,,MMA
+CSA-GL,Co-Signers Autographs,Alexa Grasso;Diego Lopes,,False,True,False,,MMA
+CSA-HG,Co-Signers Autographs,Max Holloway;Justin Gaethje,,False,True,False,,MMA
+CSA-JP,Co-Signers Autographs,Alex Pereira;Jon Jones,,False,True,False,,MMA
+CSA-MG,Co-Signers Autographs,Ian Machado Garry;Conor McGregor,,False,True,False,,MMA
+CSA-MN,Co-Signers Autographs,Umar Nurmagomedov;Islam Makhachev,,False,True,False,,MMA
+CSA-PH,Co-Signers Autographs,Dustin Poirier;Daniel Hooker,,False,True,False,,MMA
+CSA-WC,Co-Signers Autographs,Hunter Campbell;Dana White,,False,True,False,,MMA
+LSS-AA,Lone Star Signatures,Assu Almabayev,,True,True,False,,MMA
+LSS-CB,Lone Star Signatures,Caio Borralho,,False,True,False,,MMA
+LSS-CC,Lone Star Signatures,Colby Covington,,False,True,False,,MMA
+LSS-CL,Lone Star Signatures,Chuck Liddell,,False,True,False,,MMA
+LSS-DC,Lone Star Signatures,Donald Cerrone,,False,True,False,,MMA
+LSS-DH,Lone Star Signatures,Daniel Hooker,,False,True,False,,MMA
+LSS-DL,Lone Star Signatures,Diego Lopes,,False,True,False,,MMA
+LSS-DP,Lone Star Signatures,Dricus du Plessis,,False,True,False,,MMA
+LSS-DZ,Lone Star Signatures,Daniel Zellhuber,,True,True,False,,MMA
+LSS-EB,Lone Star Signatures,Erin Blanchfield,,False,True,False,,MMA
+LSS-HP,Lone Star Signatures,Hyunsung Park,,True,True,False,,MMA
+LSS-IG,Lone Star Signatures,Ian Machado Garry,,False,True,False,,MMA
+LSS-IL,Lone Star Signatures,Iasmin Lucindo,,False,True,False,,MMA
+LSS-JA,Lone Star Signatures,Jessica Andrade,,False,True,False,,MMA
+LSS-JB,Lone Star Signatures,Jan Błachowicz,,False,True,False,,MMA
+LSS-JJ,Lone Star Signatures,Jon Jones,,False,True,False,,MMA
+LSS-JV,Lone Star Signatures,Joshua Van,,True,True,False,,MMA
+LSS-KH,Lone Star Signatures,Kevin Holland,,False,True,False,,MMA
+LSS-KN,Lone Star Signatures,Khabib Nurmagomedov,,False,True,False,,MMA
+LSS-MD,Lone Star Signatures,Merab Dvalishvili,,False,True,False,,MMA
+LSS-PP,Lone Star Signatures,Paddy Pimblett,,False,True,False,,MMA
+LSS-PT,Lone Star Signatures,Payton Talbott,,True,True,False,,MMA
+LSS-RD,Lone Star Signatures,Reinier de Ridder,,True,True,False,,MMA
+LSS-RR,Lone Star Signatures,Raul Rosas,,False,True,False,,MMA
+LSS-SE,Lone Star Signatures,Stephen Erceg,,True,True,False,,MMA
+LSS-SG,Lone Star Signatures,Shamil Gaziev,,True,True,False,,MMA
+LSS-TC,Lone Star Signatures,Tracy Cortez,,False,True,False,,MMA
+LSS-TR,Lone Star Signatures,Tabatha Ricci,,False,True,False,,MMA
+LSS-TT,Lone Star Signatures,Tatsuro Taira,,False,True,False,,MMA
+PPA-AA,Power Packed Autographs,Arnold Allen,,False,True,False,,MMA
+PPA-AP,Power Packed Autographs,Alexandre Pantoja,,False,True,False,,MMA
+PPA-AS,Power Packed Autographs,Anderson Silva,,False,True,False,,MMA
+PPA-AT,Power Packed Autographs,Arman Tsarukyan,,False,True,False,,MMA
+PPA-AV,Power Packed Autographs,Alexander Volkanovski,,False,True,False,,MMA
+PPA-BD,Power Packed Autographs,Benoit Saint Denis,,False,True,False,,MMA
+PPA-BR,Power Packed Autographs,Brandon Royval,,False,True,False,,MMA
+PPA-CD,Power Packed Autographs,Christian Duncan,,True,True,False,,MMA
+PPA-CM,Power Packed Autographs,Conor McGregor,,False,True,False,,MMA
+PPA-DP,Power Packed Autographs,Dustin Poirier,,False,True,False,,MMA
+PPA-FM,Power Packed Autographs,Frank Mir,,False,True,False,,MMA
+PPA-GS,Power Packed Autographs,Georges St-Pierre,,False,True,False,,MMA
+PPA-IT,Power Packed Autographs,Ilia Topuria,,False,True,False,,MMA
+PPA-JB,Power Packed Autographs,Joanderson Brito,,True,True,False,,MMA
+PPA-JG,Power Packed Autographs,Justin Gaethje,,False,True,False,,MMA
+PPA-JM,Power Packed Autographs,Jean Matsumoto,,True,True,False,,MMA
+PPA-JP,Power Packed Autographs,Joe Pyfer,,False,True,False,,MMA
+PPA-JS,Power Packed Autographs,Jean Silva,,True,True,False,,MMA
+PPA-JW,Power Packed Autographs,Johnny Walker,,False,True,False,,MMA
+PPA-KC,Power Packed Autographs,Khamzat Chimaev,,False,True,False,,MMA
+PPA-KV,Power Packed Autographs,Ketlen Vieira,,False,True,False,,MMA
+PPA-LE,Power Packed Autographs,Leon Edwards,,False,True,False,,MMA
+PPA-MA,Power Packed Autographs,Magomed Ankalaev,,False,True,False,,MMA
+PPA-MB,Power Packed Autographs,Maycee Barber,,False,True,False,,MMA
+PPA-MC,Power Packed Autographs,Michael Chandler,,False,True,False,,MMA
+PPA-MF,Power Packed Autographs,Manon Fiorot,,False,True,False,,MMA
+PPA-MM,Power Packed Autographs,Michael Morales,,False,True,False,,MMA
+PPA-MO,Power Packed Autographs,Myktybek Orolbai,,True,True,False,,MMA
+PPA-RN,Power Packed Autographs,Rinya Nakamura,,True,True,False,,MMA
+PPA-RP,Power Packed Autographs,Raquel Pennington,,False,True,False,,MMA
+PPA-RW,Power Packed Autographs,Robert Whittaker,,False,True,False,,MMA
+PPA-SC,Power Packed Autographs,Stipe Miocic,,False,True,False,,MMA
+PPA-SM,Power Packed Autographs,Sharabutdin Magomedov,,False,True,False,,MMA
+PPA-TS,Power Packed Autographs,Tatiana Suarez,,False,True,False,,MMA
+PPA-VO,Power Packed Autographs,Vinicius Oliveira,,True,True,False,,MMA
+CAS-AAI,Chrome Autographs,Amir Albazi,,False,True,False,,MMA
+CAS-AAN,Chrome Autographs,Arnold Allen,,False,True,False,,MMA
+CAS-AAV,Chrome Autographs,Assu Almabayev,,True,True,False,,MMA
+CAS-AGO,Chrome Autographs,Alexa Grasso,,False,True,False,,MMA
+CAS-APZ,Chrome Autographs,Ailin Perez,,True,True,False,,MMA
+CAS-ARN,Chrome Autographs,Antonio Rodrigo Nogueira,,False,True,False,,MMA
+CAS-AVI,Chrome Autographs,Alexander Volkanovski,,False,True,False,,MMA
+CAS-AVV,Chrome Autographs,Alexander Volkov,,False,True,False,,MMA
+CAS-BFA,Chrome Autographs,Brunno Ferreira,,False,True,False,,MMA
+CAS-BMO,Chrome Autographs,Brandon Moreno,,False,True,False,,MMA
+CAS-BOA,Chrome Autographs,Brian Ortega,,False,True,False,,MMA
+CAS-BRN,Chrome Autographs,Bas Rutten,,False,True,False,,MMA
+CAS-BSD,Chrome Autographs,Benoit Saint Denis,,False,True,False,,MMA
+CAS-CDN,Chrome Autographs,Cody Durden,,False,True,False,,MMA
+CAS-CGE,Chrome Autographs,Ciryl Gane,,False,True,False,,MMA
+CAS-CSN,Chrome Autographs,Cameron Saaiman,,False,True,False,,MMA
+CAS-CUG,Chrome Autographs,Carlos Ulberg,,False,True,False,,MMA
+CAS-DFE,Chrome Autographs,Don Frye,,False,True,False,,MMA
+CAS-DLS,Chrome Autographs,Diego Lopes,,False,True,False,,MMA
+CAS-DMS,Chrome Autographs,Daniel Marcos,,True,True,False,,MMA
+CAS-DPR,Chrome Autographs,Dustin Poirier,,False,True,False,,MMA
+CAS-DZR,Chrome Autographs,Daniel Zellhuber,,True,True,False,,MMA
+CAS-FGN,Chrome Autographs,Forrest Griffin,,False,True,False,,MMA
+CAS-GBM,Chrome Autographs,Gabriel Bonfim,,True,True,False,,MMA
+CAS-GSP,Chrome Autographs,Georges St-Pierre,,False,True,False,,MMA
+CAS-HCL,Chrome Autographs,Hunter Campbell,,False,True,False,,MMA
+CAS-HSP,Chrome Autographs,Hyunsung Park,,True,True,False,,MMA
+CAS-IBM,Chrome Autographs,Ismael Bonfim,,True,True,False,,MMA
+CAS-ITA,Chrome Autographs,Ilia Topuria,,False,True,False,,MMA
+CAS-JAO,Chrome Autographs,José Aldo,,False,True,False,,MMA
+CAS-JBY,Chrome Autographs,Joaquin Buckley,,False,True,False,,MMA
+CAS-JDS,Chrome Autographs,Junior Dos Santos,,False,True,False,,MMA
+CAS-JGE,Chrome Autographs,Justin Gaethje,,False,True,False,,MMA
+CAS-JHL,Chrome Autographs,Jamahal Hill,,False,True,False,,MMA
+CAS-JMS,Chrome Autographs,Jake Matthews,,False,True,False,,MMA
+CAS-JPA,Chrome Autographs,Julianna Peña,,False,True,False,,MMA
+CAS-JPR,Chrome Autographs,Jiri Prochazka,,False,True,False,,MMA
+CAS-JPY,Chrome Autographs,Joe Pyfer,,False,True,False,,MMA
+CAS-JVN,Chrome Autographs,Joshua Van,,True,True,False,,MMA
+CAS-KHD,Chrome Autographs,Kevin Holland,,False,True,False,,MMA
+CAS-KSK,Chrome Autographs,Ken Shamrock,,False,True,False,,MMA
+CAS-KVA,Chrome Autographs,Ketlen Vieira,,False,True,False,,MMA
+CAS-LES,Chrome Autographs,Leon Edwards,,False,True,False,,MMA
+CAS-LGZ,Chrome Autographs,Maria Godinez Gonzalez,,False,True,False,,MMA
+CAS-LSS,Chrome Autographs,Luana Santos,,True,True,False,,MMA
+CAS-MBG,Chrome Autographs,Michael Bisping,,False,True,False,,MMA
+CAS-MBR,Chrome Autographs,Maycee Barber,,False,True,False,,MMA
+CAS-MBS,Chrome Autographs,Modestas Bukauskas,,True,True,False,,MMA
+CAS-MDI,Chrome Autographs,Merab Dvalishvili,,False,True,False,,MMA
+CAS-MFT,Chrome Autographs,Manon Fiorot,,False,True,False,,MMA
+CAS-MHY,Chrome Autographs,Max Holloway,,False,True,False,,MMA
+CAS-MMC,Chrome Autographs,Molly McCann,,False,True,False,,MMA
+CAS-MMG,Chrome Autographs,Marcus McGhee,,True,True,False,,MMA
+CAS-MMK,Chrome Autographs,Miranda Maverick,,False,True,False,,MMA
+CAS-MMO,Chrome Autographs,Michael Morales,,False,True,False,,MMA
+CAS-MMS,Chrome Autographs,Melissa Mullins,,True,True,False,,MMA
+CAS-MTE,Chrome Autographs,Miesha Tate,,False,True,False,,MMA
+CAS-MTS,Chrome Autographs,Manuel Torres,,False,True,False,,MMA
+CAS-MVI,Chrome Autographs,Marvin Vettori,,False,True,False,,MMA
+CAS-NDT,Chrome Autographs,Norma Dumont,,False,True,False,,MMA
+CAS-NLR,Chrome Autographs,Nate Landwehr,,True,True,False,,MMA
+CAS-NSV,Chrome Autographs,Nazim Sadykhov,,True,True,False,,MMA
+CAS-PCA,Chrome Autographs,Paulo Costa,,False,True,False,,MMA
+CAS-PCG,Chrome Autographs,Paul Craig,,False,True,False,,MMA
+CAS-PTT,Chrome Autographs,Payton Talbott,,True,True,False,,MMA
+CAS-RDR,Chrome Autographs,Reinier de Ridder,,True,True,False,,MMA
+CAS-RES,Chrome Autographs,Rashad Evans,,False,True,False,,MMA
+CAS-RFN,Chrome Autographs,Rich Franklin,,False,True,False,,MMA
+CAS-RLR,Chrome Autographs,Robbie Lawler,,False,True,False,,MMA
+CAS-RPN,Chrome Autographs,Raquel Pennington,,False,True,False,,MMA
+CAS-RWR,Chrome Autographs,Robert Whittaker,,False,True,False,,MMA
+CAS-SBY,Chrome Autographs,Sean Brady,,False,True,False,,MMA
+CAS-SEG,Chrome Autographs,Stephen Erceg,,True,True,False,,MMA
+CAS-SRV,Chrome Autographs,Shavkat Rakhmonov,,False,True,False,,MMA
+CAS-SSC,Chrome Autographs,Serghei Spivac,,False,True,False,,MMA
+CAS-SSD,Chrome Autographs,Sean Strickland,,False,True,False,,MMA
+CAS-TAL,Chrome Autographs,Tom Aspinall,,False,True,False,,MMA
+CAS-TCZ,Chrome Autographs,Tracy Cortez,,False,True,False,,MMA
+CAS-TFN,Chrome Autographs,Tony Ferguson,,False,True,False,,MMA
+CAS-TKA,Chrome Autographs,Toshiomi Kazama,,True,True,False,,MMA
+CAS-TPK,Chrome Autographs,Trevor Peek,,True,True,False,,MMA
+CAS-TRI,Chrome Autographs,Tabatha Ricci,,False,True,False,,MMA
+CAS-TTA,Chrome Autographs,Tatsuro Taira,,False,True,False,,MMA
+CAS-TWS,Chrome Autographs,Trey Waters,,True,True,False,,MMA
+CAS-UFR,Chrome Autographs,Urijah Faber,,False,True,False,,MMA
+CAS-VHY,Chrome Autographs,Victor Henry,,True,True,False,,MMA
+CAS-VOR,Chrome Autographs,Volkan Oezdemir,,False,True,False,,MMA
+CAS-VPO,Chrome Autographs,Vitor Petrino,,True,True,False,,MMA
+CAS-YJI,Chrome Autographs,Yazmin Jauregui,,False,True,False,,MMA
+CAS-YSG,Chrome Autographs,Yadong Song,,False,True,False,,MMA
+CAS-ZWI,Chrome Autographs,Zhang Weili,,False,True,False,,MMA

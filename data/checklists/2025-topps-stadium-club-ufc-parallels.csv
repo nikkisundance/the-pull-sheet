@@ -1,0 +1,61 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Red Foil,,False,False
+Base,Black Foil,,False,False
+Base,Orange Foil,,False,False
+Base,Sepia,,False,False
+Base,Black & White,,False,False
+Base,Gold Foil,,False,False
+Base,Member's Only,,False,False
+Base,Photographer's Proof,,False,False
+Base,Green Foil,199,False,False
+Base,Turquoise Foil,99,False,False
+Base,Purple Foil,75,False,False
+Base,Blue Foil,50,False,False
+Base,Rainbow Foil,25,False,False
+Base,First Day Issue,10,False,False
+Base,Gold Rainbow Foil,1,False,False
+Base Chrome,Refractor,,False,False
+Base Chrome,X-Fractor,,False,False
+Base Chrome,Lava Refractor,,False,False
+Base Chrome,Green Refractor,,False,False
+Base Chrome,Gold Minted Refractor,,False,False
+Base Chrome,Orange Refractor,99,False,False
+Base Chrome,Purple Refractor,75,False,False
+Base Chrome,Gold Refractor,50,False,False
+Base Chrome,Pearl White Refractor,30,False,False
+Base Chrome,SuperFractor,1,False,False
+Dynasty and Destiny,Red,,False,False
+Dynasty and Destiny,Black,99,False,False
+Dynasty and Destiny,Green,50,False,False
+Dynasty and Destiny,Gold Rainbow,1,False,False
+Hype Machines,Red,,False,False
+Hype Machines,Black,99,False,False
+Hype Machines,Green,50,False,False
+Hype Machines,Gold Rainbow,1,False,False
+Instavision,Red,,False,False
+Instavision,Black,99,False,False
+Instavision,Green,50,False,False
+Instavision,Gold Rainbow,1,False,False
+Power Packed,Red,,False,False
+Power Packed,Black,99,False,False
+Power Packed,Green,50,False,False
+Power Packed,Gold Rainbow,1,False,False
+Special Forces,Red,,False,False
+Special Forces,Black,99,False,False
+Special Forces,Green,50,False,False
+Special Forces,Gold Rainbow,1,False,False
+Base Autographs,Red,50,True,False
+Base Autographs,Black,25,True,False
+Base Autographs,Rainbow,10,True,False
+Base Autographs,Green,5,True,False
+Base Autographs,Gold Rainbow,1,True,False
+Beam Team Autographs,Orange,5,True,False
+Beam Team Autographs,Gold Rainbow,1,True,False
+Lone Star Signatures,Orange,5,True,False
+Lone Star Signatures,Gold Rainbow,1,True,False
+Power Packed Autographs,Orange,5,True,False
+Power Packed Autographs,Gold Rainbow,1,True,False
+Chrome Autographs,Red Refractor,50,True,False
+Chrome Autographs,Orange Refractor,25,True,False
+Chrome Autographs,SuperFractor,1,True,False
+Co-Signers Autographs,Gold Rainbow,1,True,False

@@ -1,0 +1,85 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Sepia,,False,False
+Base,Light Blue,,False,False
+Base,Lime Green,,False,False
+Base,Red,,False,False
+Base,Bronze,,False,False
+Base,Gold,,False,False
+Base,Black & White,,False,False
+Base,Members Only,,False,False
+Base,Photographer's Proof,,False,False
+Base,Green,299,False,False
+Base,Turquoise,99,False,False
+Base,Purple,75,False,False
+Base,Blue,50,False,False
+Base,Rainbow Foilboard,25,False,False
+Base,Gold Rainbow Foilboard,1,False,False
+Base,Printing Plates,1,False,False
+Base Chrome,Refractor,,False,False
+Base Chrome,Orange Refractor,,False,False
+Base Chrome,Gold Minted Refractor,,False,False
+Base Chrome,Tie-Dye Refractor,,False,False
+Base Chrome,Red/White/Blue Refractor,,False,False
+Base Chrome,Turquoise Refractor,99,False,False
+Base Chrome,Purple Refractor,75,False,False
+Base Chrome,Blue Refractor,50,False,False
+Base Chrome,Pearl White Refractor,30,False,False
+Base Chrome,SuperFractor,1,False,False
+Fight Motion,Red,,False,False
+Fight Motion,Turquoise,99,False,False
+Fight Motion,Blue,50,False,False
+Fight Motion,Gold Rainbow Foilboard,1,False,False
+Concentration,Red,,False,False
+Concentration,Turquoise,99,False,False
+Concentration,Blue,50,False,False
+Concentration,Gold Rainbow Foilboard,1,False,False
+The Aftermath,Red,,False,False
+The Aftermath,Turquoise,99,False,False
+The Aftermath,Blue,50,False,False
+The Aftermath,Gold Rainbow Foilboard,1,False,False
+Main Stage,Red,,False,False
+Main Stage,Turquoise,99,False,False
+Main Stage,Blue,50,False,False
+Main Stage,Gold Rainbow Foilboard,1,False,False
+Triumvirates Chrome,Red Refractor,,False,False
+Triumvirates Chrome,Black Refractor,99,False,False
+Triumvirates Chrome,Green Refractor,50,False,False
+Triumvirates Chrome,SuperFractor,1,False,False
+Triumvirates Nicknames Chrome,Red Refractor,,False,False
+Triumvirates Nicknames Chrome,Black Refractor,99,False,False
+Triumvirates Nicknames Chrome,Green Refractor,50,False,False
+Triumvirates Nicknames Chrome,SuperFractor,1,False,False
+Base Autographs,Yellow,,True,False
+Base Autographs,Turquoise,99,True,False
+Base Autographs,Gold,50,True,False
+Base Autographs,Rainbow Foilboard,25,True,False
+Base Autographs,Green,5,True,False
+Base Autographs,Gold Rainbow Foilboard,1,True,False
+Chrome Autographs,Turquoise Refractor,99,True,False
+Chrome Autographs,Red Refractor,50,True,False
+Chrome Autographs,Orange Refractor,25,True,False
+Chrome Autographs,SuperFractor,1,True,False
+Fight Motion Autographs,Turquoise,99,True,False
+Fight Motion Autographs,Purple,25,True,False
+Fight Motion Autographs,Green,5,True,False
+Fight Motion Autographs,Gold Rainbow Foilboard,1,True,False
+The Aftermath Autographs,Turquoise,99,True,False
+The Aftermath Autographs,Purple,25,True,False
+The Aftermath Autographs,Green,5,True,False
+The Aftermath Autographs,Gold Rainbow Foilboard,1,True,False
+Dual Autographs,Turquoise,99,True,False
+Dual Autographs,Purple,25,True,False
+Dual Autographs,Green,5,True,False
+Dual Autographs,Gold Rainbow Foilboard,1,True,False
+Main Stage Autographs,Turquoise,99,True,False
+Main Stage Autographs,Purple,25,True,False
+Main Stage Autographs,Green,5,True,False
+Main Stage Autographs,Gold Rainbow Foilboard,1,True,False
+Abstract Autographs,Turquoise,99,True,False
+Abstract Autographs,Purple,25,True,False
+Abstract Autographs,Green,5,True,False
+Abstract Autographs,Gold Rainbow Foilboard,1,True,False
+Concentration Autographs,Turquoise,99,True,False
+Concentration Autographs,Purple,25,True,False
+Concentration Autographs,Green,5,True,False
+Concentration Autographs,Gold Rainbow Foilboard,1,True,False

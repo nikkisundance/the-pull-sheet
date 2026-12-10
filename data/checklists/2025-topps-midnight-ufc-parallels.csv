@@ -1,0 +1,83 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Morning,125,False,False
+Base,Twilight,99,False,False
+Base,Dusk,75,False,False
+Base,Zodiac,,False,False
+Base,Moonrise,25,False,False
+Base,Midnight,12,False,False
+Base,Moon Beam,,False,False
+Base,Daybreak,5,False,False
+Base,Black Light,1,False,False
+Nightfall,Dusk,75,False,False
+Nightfall,Moon Beam,,False,False
+Nightfall,Moonrise,25,False,False
+Nightfall,Midnight,12,False,False
+Nightfall,Daybreak,5,False,False
+Nightfall,Black Light,1,False,False
+Lunar Tide,Dusk,75,False,False
+Lunar Tide,Moon Beam,,False,False
+Lunar Tide,Moonrise,25,False,False
+Lunar Tide,Midnight,12,False,False
+Lunar Tide,Daybreak,5,False,False
+Lunar Tide,Black Light,1,False,False
+Constellations,Dusk,75,False,False
+Constellations,Moon Beam,,False,False
+Constellations,Moonrise,25,False,False
+Constellations,Midnight,12,False,False
+Constellations,Daybreak,5,False,False
+Constellations,Black Light,1,False,False
+The One and Only,Dusk,75,False,False
+The One and Only,Moon Beam,,False,False
+The One and Only,Moonrise,25,False,False
+The One and Only,Midnight,12,False,False
+The One and Only,Daybreak,5,False,False
+The One and Only,Black Light,1,False,False
+Insomnia,Dusk,75,False,False
+Insomnia,Moon Beam,,False,False
+Insomnia,Moonrise,25,False,False
+Insomnia,Midnight,12,False,False
+Insomnia,Daybreak,5,False,False
+Insomnia,Black Light,1,False,False
+Dream Chasers,Daybreak,5,False,False
+Dream Chasers,Black Light,1,False,False
+Greetings From,Daybreak,5,False,False
+Greetings From,Black Light,1,False,False
+Twilight,Daybreak,5,False,False
+Twilight,Black Light,1,False,False
+Night Vision,Daybreak,5,False,False
+Night Vision,Black Light,1,False,False
+Glimmer Graphs,Twilight,99,True,False
+Glimmer Graphs,Dusk,75,True,False
+Glimmer Graphs,Moonrise,25,True,False
+Glimmer Graphs,Midnight,12,True,False
+Glimmer Graphs,Moon Beam,,True,False
+Glimmer Graphs,Daybreak,5,True,False
+Glimmer Graphs,Black Light,1,True,False
+Horizon Signatures,Twilight,99,True,False
+Horizon Signatures,Dusk,75,True,False
+Horizon Signatures,Moonrise,25,True,False
+Horizon Signatures,Midnight,12,True,False
+Horizon Signatures,Moon Beam,,True,False
+Horizon Signatures,Daybreak,5,True,False
+Horizon Signatures,Black Light,1,True,False
+Stroke of Midnight,Twilight,99,True,False
+Stroke of Midnight,Dusk,75,True,False
+Stroke of Midnight,Moonrise,25,True,False
+Stroke of Midnight,Midnight,12,True,False
+Stroke of Midnight,Moon Beam,,True,False
+Stroke of Midnight,Daybreak,5,True,False
+Stroke of Midnight,Black Light,1,True,False
+Relic Autographs,Twilight,99,True,True
+Relic Autographs,Dusk,75,True,True
+Relic Autographs,Moonrise,25,True,True
+Relic Autographs,Midnight,12,True,True
+Relic Autographs,Moon Beam,,True,True
+Relic Autographs,Daybreak,5,True,True
+Relic Autographs,Black Light,1,True,True
+Rookie Relic Autographs,Twilight,99,True,True
+Rookie Relic Autographs,Dusk,75,True,True
+Rookie Relic Autographs,Moonrise,25,True,True
+Rookie Relic Autographs,Midnight,12,True,True
+Rookie Relic Autographs,Moon Beam,,True,True
+Rookie Relic Autographs,Daybreak,5,True,True
+Rookie Relic Autographs,Black Light,1,True,True
