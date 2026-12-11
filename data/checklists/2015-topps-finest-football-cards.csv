@@ -1,0 +1,363 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Aaron Rodgers,Green Bay Packers,,,,,Football
+2,Base,Arian Foster,Houston Texans,,,,,Football
+3,Base,Jeremy Langford,Chicago Bears,yes,,,,Football
+4,Base,Eric Ebron,Detroit Lions,,,,,Football
+5,Base,Antonio Brown,Pittsburgh Steelers,,,,,Football
+6,Base,Marshawn Lynch,Seattle Seahawks,,,,,Football
+7,Base,Tyler Lockett,Seattle Seahawks,yes,,,,Football
+8,Base,Karlos Williams,Buffalo Bills,yes,,,,Football
+9,Base,Ty Montgomery,Green Bay Packers,yes,,,,Football
+10,Base,Mike Evans,Tampa Bay Buccaneers,,,,,Football
+11,Base,Eli Manning,New York Giants,,,,,Football
+12,Base,Cameron Artis-Payne,Carolina Panthers,yes,,,,Football
+13,Base,T.J. Yeldon,Jacksonville Jaguars,yes,,,,Football
+14,Base,Cam Newton,Carolina Panthers,,,,,Football
+15,Base,Demaryius Thomas,Denver Broncos,,,,,Football
+16,Base,Austin Hill,New York Jets,yes,,,,Football
+17,Base,Jay Cutler,Chicago Bears,,,,,Football
+18,Base,Phillip Dorsett,Indianapolis Colts,yes,,,,Football
+19,Base,Devin Smith,New York Jets,yes,,,,Football
+20,Base,Marcus Mariota,Tennessee Titans,yes,,,,Football
+21,Base,Vince Mayle,Cleveland Browns,yes,,,,Football
+22,Base,Eric Decker,New York Jets,,,,,Football
+23,Base,Travis Kelce,Kansas City Chiefs,,,,,Football
+24,Base,Bryce Petty,New York Jets,yes,,,,Football
+25,Base,Andrew Luck,Indianapolis Colts,,,,,Football
+26,Base,Justin Houston,Kansas City Chiefs,,,,,Football
+27,Base,Justin Hardy,Atlanta Falcons,yes,,,,Football
+28,Base,Von Miller,Denver Broncos,,,,,Football
+29,Base,Tony Lippett,Miami Dolphins,yes,,,,Football
+30,Base,Matt Ryan,Atlanta Falcons,,,,,Football
+31,Base,David Cobb,Tennessee Titans,yes,,,,Football
+32,Base,Alfred Morris,Washington Redskins,,,,,Football
+33,Base,Kenny Bell,Tampa Bay Buccaneers,yes,,,,Football
+34,Base,Golden Tate,Detroit Lions,,,,,Football
+35,Base,Jordy Nelson,Green Bay Packers,,,,,Football
+36,Base,Sammie Coates,Pittsburgh Steelers,yes,,,,Football
+37,Base,Devin Funchess,Carolina Panthers,yes,,,,Football
+38,Base,Brandon Marshall,New York Jets,,,,,Football
+39,Base,Sean Mannion,St. Louis Rams,yes,,,,Football
+40,Base,Jeremy Hill,Cincinnati Bengals,,,,,Football
+41,Base,Jason Witten,Dallas Cowboys,,,,,Football
+42,Base,Andy Dalton,Cincinnati Bengals,,,,,Football
+43,Base,Drew Brees,New Orleans Saints,,,,,Football
+44,Base,Donte Moncrief,Indianapolis Colts,,,,,Football
+45,Base,Amari Cooper,Oakland Raiders,yes,,,,Football
+46,Base,Robert Griffin III,Washington Redskins,,,,,Football
+47,Base,Danny Shelton,Cleveland Browns,yes,,,,Football
+48,Base,Terrell Suggs,Baltimore Ravens,,,,,Football
+49,Base,Breshad Perriman,Baltimore Ravens,yes,,,,Football
+50,Base,Russell Wilson,Seattle Seahawks,,,,,Football
+51,Base,Joe Flacco,Baltimore Ravens,,,,,Football
+52,Base,Mark Ingram,New Orleans Saints,,,,,Football
+53,Base,Eddie Lacy,Green Bay Packers,,,,,Football
+54,Base,Richard Sherman,Seattle Seahawks,,,,,Football
+55,Base,Ndamukong Suh,Miami Dolphins,,,,,Football
+56,Base,Derek Carr,Oakland Raiders,,,,,Football
+57,Base,Davante Adams,Green Bay Packers,,,,,Football
+58,Base,Stefon Diggs,Minnesota Vikings,yes,,,,Football
+59,Base,Josh Harper,Oakland Raiders,yes,,,,Football
+60,Base,DeMarco Murray,Philadelphia Eagles,,,,,Football
+61,Base,Alshon Jeffery,Chicago Bears,,,,,Football
+62,Base,Larry Donnell,New York Giants,,,,,Football
+63,Base,Tony Romo,Dallas Cowboys,,,,,Football
+64,Base,DeAndre Hopkins,Houston Texans,,,,,Football
+65,Base,Darrelle Revis,New York Jets,,,,,Football
+66,Base,Peyton Manning,Denver Broncos,,,,,Football
+67,Base,Javorius Allen,Baltimore Ravens,yes,,,,Football
+68,Base,Jason Pierre-Paul,New York Giants,,,,,Football
+69,Base,Emmanuel Sanders,Denver Broncos,,,,,Football
+70,Base,Jameis Winston,Tampa Bay Buccaneers,yes,,,,Football
+71,Base,Philip Rivers,San Diego Chargers,,,,,Football
+72,Base,Patrick Peterson,Arizona Cardinals,,,,,Football
+73,Base,Rob Gronkowski,New England Patriots,,,,,Football
+74,Base,Clive Walford,Oakland Raiders,yes,,,,Football
+75,Base,Kelvin Benjamin,Carolina Panthers,,,,,Football
+76,Base,Dorial Green-Beckham,Tennessee Titans,yes,,,,Football
+77,Base,Jimmy Graham,Seattle Seahawks,,,,,Football
+78,Base,Larry Fitzgerald,Arizona Cardinals,,,,,Football
+79,Base,Landon Collins,New York Giants,yes,,,,Football
+80,Base,Melvin Gordon,San Diego Chargers,yes,,,,Football
+81,Base,Sam Bradford,Philadelphia Eagles,,,,,Football
+82,Base,Brandon Scherff,Washington Redskins,yes,,,,Football
+83,Base,Duke Johnson,Cleveland Browns,yes,,,,Football
+84,Base,Matt Forte,Chicago Bears,,,,,Football
+85,Base,Todd Gurley,St. Louis Rams,yes,,,,Football
+86,Base,Garrett Grayson,New Orleans Saints,yes,,,,Football
+87,Base,Clay Matthews,Green Bay Packers,,,,,Football
+88,Base,Titus Davis,San Diego Chargers,yes,,,,Football
+89,Base,Jeremy Maclin,Kansas City Chiefs,,,,,Football
+90,Base,Randall Cobb,Green Bay Packers,,,,,Football
+91,Base,Julian Edelman,New England Patriots,,,,,Football
+92,Base,Jaelen Strong,Houston Texans,yes,,,,Football
+93,Base,A.J. Green,Cincinnati Bengals,,,,,Football
+94,Base,Andrus Peat,New Orleans Saints,yes,,,,Football
+95,Base,Teddy Bridgewater,Minnesota Vikings,,,,,Football
+96,Base,Lamar Miller,Miami Dolphins,,,,,Football
+97,Base,Rashad Greene,Jacksonville Jaguars,yes,,,,Football
+98,Base,Matt Jones,Washington Redskins,yes,,,,Football
+99,Base,Calvin Johnson,Detroit Lions,,,,,Football
+100,Base,Odell Beckham Jr.,New York Giants,,,,,Football
+101,Base,Colin Kaepernick,San Francisco 49ers,,,,,Football
+102,Base,Tre Mason,St. Louis Rams,,,,,Football
+103,Base,Mike Davis,San Francisco 49ers,yes,,,,Football
+104,Base,Joique Bell,Detroit Lions,,,,,Football
+105,Base,DeVante Parker,Miami Dolphins,yes,,,,Football
+106,Base,Sammy Watkins,Buffalo Bills,,,,,Football
+107,Base,Jay Ajayi,Miami Dolphins,yes,,,,Football
+108,Base,David Johnson,Arizona Cardinals,yes,,,,Football
+109,Base,Shaq Thompson,Carolina Panthers,yes,,,,Football
+110,Base,Kevin White,Chicago Bears,yes,,,,Football
+111,Base,Julio Jones,Atlanta Falcons,,,,,Football
+112,Base,Antonio Gates,San Diego Chargers,,,,,Football
+113,Base,Nick Foles,St. Louis Rams,,,,,Football
+114,Base,Nelson Agholor,Philadelphia Eagles,yes,,,,Football
+115,Base,J.J. Watt,Houston Texans,,,,,Football
+116,Base,T.Y. Hilton,Indianapolis Colts,,,,,Football
+117,Base,Vic Beasley,Atlanta Falcons,yes,,,,Football
+118,Base,Tre McBride,Tennessee Titans,yes,,,,Football
+119,Base,Tevin Coleman,Atlanta Falcons,yes,,,,Football
+120,Base,Brett Hundley,Green Bay Packers,yes,,,,Football
+121,Base,Adrian Peterson,Minnesota Vikings,,,,,Football
+122,Base,Chris Conley,Kansas City Chiefs,yes,,,,Football
+123,Base,Greg Olsen,Carolina Panthers,,,,,Football
+124,Base,Alvin Dupree,Pittsburgh Steelers,yes,,,,Football
+125,Base,Dez Bryant,Dallas Cowboys,,,,,Football
+126,Base,Randy Gregory,Dallas Cowboys,yes,,,,Football
+127,Base,LeSean McCoy,Buffalo Bills,,,,,Football
+128,Base,Dante Fowler Jr.,Jacksonville Jaguars,yes,,,,Football
+129,Base,Alex Smith,Kansas City Chiefs,,,,,Football
+130,Base,Blake Bortles,Jacksonville Jaguars,,,,,Football
+131,Base,Jamison Crowder,Washington Redskins,yes,,,,Football
+132,Base,Jeff Heuerman,Denver Broncos,yes,,,,Football
+133,Base,Shane Ray,Denver Broncos,yes,,,,Football
+134,Base,Victor Cruz,New York Giants,,,,,Football
+135,Base,Jordan Matthews,Philadelphia Eagles,,,,,Football
+136,Base,Andre Johnson,Indianapolis Colts,,,,,Football
+137,Base,Le'Veon Bell,Pittsburgh Steelers,,,,,Football
+138,Base,Julius Thomas,Jacksonville Jaguars,,,,,Football
+139,Base,Ameer Abdullah,Detroit Lions,yes,,,,Football
+140,Base,Tom Brady,New England Patriots,,,,,Football
+141,Base,Johnny Manziel,Cleveland Browns,,,,,Football
+142,Base,Luke Kuechly,Carolina Panthers,,,,,Football
+143,Base,Jamaal Charles,Kansas City Chiefs,,,,,Football
+144,Base,Maxx Williams,Baltimore Ravens,yes,,,,Football
+145,Base,C.J. Anderson,Denver Broncos,,,,,Football
+146,Base,Ben Roethlisberger,Pittsburgh Steelers,,,,,Football
+147,Base,Carlos Hyde,San Francisco 49ers,,,,,Football
+148,Base,Leonard Williams,New York Jets,yes,,,,Football
+149,Base,Ryan Tannehill,Miami Dolphins,,,,,Football
+150,Base,Matthew Stafford,Detroit Lions,,,,,Football
+13,Rookie Refractor Autograph Variation,T.J. Yeldon,Jacksonville Jaguars,,yes,,,Football
+19,Rookie Refractor Autograph Variation,Devin Smith,New York Jets,,yes,,,Football
+20,Rookie Refractor Autograph Variation,Marcus Mariota,Tennessee Titans,,yes,,,Football
+37,Rookie Refractor Autograph Variation,Devin Funchess,Carolina Panthers,,yes,,,Football
+45,Rookie Refractor Autograph Variation,Amari Cooper,Oakland Raiders,,yes,,,Football
+47,Rookie Refractor Autograph Variation,Danny Shelton,Cleveland Browns,,yes,,,Football
+49,Rookie Refractor Autograph Variation,Breshad Perriman,Baltimore Ravens,,yes,,,Football
+70,Rookie Refractor Autograph Variation,Jameis Winston,Tampa Bay Buccaneers,,yes,,,Football
+79,Rookie Refractor Autograph Variation,Landon Collins,New York Giants,,yes,,,Football
+80,Rookie Refractor Autograph Variation,Melvin Gordon,San Diego Chargers,,yes,,,Football
+82,Rookie Refractor Autograph Variation,Brandon Scherff,Washington Redskins,,yes,,,Football
+85,Rookie Refractor Autograph Variation,Todd Gurley,St. Louis Rams,,yes,,,Football
+94,Rookie Refractor Autograph Variation,Andrus Peat,New Orleans Saints,,yes,,,Football
+105,Rookie Refractor Autograph Variation,DeVante Parker,Miami Dolphins,,yes,,,Football
+107,Rookie Refractor Autograph Variation,Jay Ajayi,Miami Dolphins,,yes,,,Football
+109,Rookie Refractor Autograph Variation,Shaq Thompson,Carolina Panthers,,yes,,,Football
+110,Rookie Refractor Autograph Variation,Kevin White,Chicago Bears,,yes,,,Football
+117,Rookie Refractor Autograph Variation,Vic Beasley,Atlanta Falcons,,yes,,,Football
+120,Rookie Refractor Autograph Variation,Brett Hundley,Green Bay Packers,,yes,,,Football
+124,Rookie Refractor Autograph Variation,Alvin Dupree,Pittsburgh Steelers,,yes,,,Football
+128,Rookie Refractor Autograph Variation,Dante Fowler Jr.,Jacksonville Jaguars,,yes,,,Football
+133,Rookie Refractor Autograph Variation,Shane Ray,Denver Broncos,,yes,,,Football
+139,Rookie Refractor Autograph Variation,Ameer Abdullah,Detroit Lions,,yes,,,Football
+RRAP-AA,Rookie Refractor Autographed Patch,Ameer Abdullah,Detroit Lions,,yes,yes,,Football
+RRAP-AC,Rookie Refractor Autographed Patch,Amari Cooper,Oakland Raiders,,yes,yes,,Football
+RRAP-BH,Rookie Refractor Autographed Patch,Brett Hundley,Green Bay Packers,,yes,yes,,Football
+RRAP-BP,Rookie Refractor Autographed Patch,Breshad Perriman,Baltimore Ravens,,yes,yes,,Football
+RRAP-BPE,Rookie Refractor Autographed Patch,Bryce Petty,New York Jets,,yes,yes,,Football
+RRAP-CA,Rookie Refractor Autographed Patch,Cameron Artis-Payne,Carolina Panthers,,yes,yes,,Football
+RRAP-CC,Rookie Refractor Autographed Patch,Chris Conley,Kansas City Chiefs,,yes,yes,,Football
+RRAP-CW,Rookie Refractor Autographed Patch,Clive Walford,Oakland Raiders,,yes,yes,,Football
+RRAP-DC,Rookie Refractor Autographed Patch,David Cobb,Tennessee Titans,,yes,yes,,Football
+RRAP-DF,Rookie Refractor Autographed Patch,Devin Funchess,Carolina Panthers,,yes,yes,,Football
+RRAP-DG,Rookie Refractor Autographed Patch,Dorial Green-Beckham,Tennessee Titans,,yes,yes,,Football
+RRAP-DJ,Rookie Refractor Autographed Patch,Duke Johnson,Cleveland Browns,,yes,yes,,Football
+RRAP-DJO,Rookie Refractor Autographed Patch,David Johnson,Arizona Cardinals,,yes,yes,,Football
+RRAP-DP,Rookie Refractor Autographed Patch,DeVante Parker,Miami Dolphins,,yes,yes,,Football
+RRAP-DS,Rookie Refractor Autographed Patch,Devin Smith,New York Jets,,yes,yes,,Football
+RRAP-JA,Rookie Refractor Autographed Patch,Jay Ajayi,Miami Dolphins,,yes,yes,,Football
+RRAP-JAL,Rookie Refractor Autographed Patch,Javorius Allen,Baltimore Ravens,,yes,yes,,Football
+RRAP-JC,Rookie Refractor Autographed Patch,Jamison Crowder,Washington Redskins,,yes,yes,,Football
+RRAP-JHA,Rookie Refractor Autographed Patch,Justin Hardy,Atlanta Falcons,,yes,yes,,Football
+RRAP-JL,Rookie Refractor Autographed Patch,Jeremy Langford,Chicago Bears,,yes,yes,,Football
+RRAP-JS,Rookie Refractor Autographed Patch,Jaelen Strong,Houston Texans,,yes,yes,,Football
+RRAP-JW,Rookie Refractor Autographed Patch,Jameis Winston,Tampa Bay Buccaneers,,yes,yes,,Football
+RRAP-KW,Rookie Refractor Autographed Patch,Kevin White,Chicago Bears,,yes,yes,,Football
+RRAP-KWI,Rookie Refractor Autographed Patch,Karlos Williams,Buffalo Bills,,yes,yes,,Football
+RRAP-MD,Rookie Refractor Autographed Patch,Mike Davis,San Francisco 49ers,,yes,yes,,Football
+RRAP-MG,Rookie Refractor Autographed Patch,Melvin Gordon,San Diego Chargers,,yes,yes,,Football
+RRAP-MJ,Rookie Refractor Autographed Patch,Matt Jones,Washington Redskins,,yes,yes,,Football
+RRAP-MM,Rookie Refractor Autographed Patch,Marcus Mariota,Tennessee Titans,,yes,yes,,Football
+RRAP-MW,Rookie Refractor Autographed Patch,Maxx Williams,Baltimore Ravens,,yes,yes,,Football
+RRAP-NA,Rookie Refractor Autographed Patch,Nelson Agholor,Philadelphia Eagles,,yes,yes,,Football
+RRAP-PD,Rookie Refractor Autographed Patch,Phillip Dorsett,Indianapolis Colts,,yes,yes,,Football
+RRAP-RG,Rookie Refractor Autographed Patch,Rashad Greene,Jacksonville Jaguars,,yes,yes,,Football
+RRAP-SC,Rookie Refractor Autographed Patch,Sammie Coates,Pittsburgh Steelers,,yes,yes,,Football
+RRAP-SD,Rookie Refractor Autographed Patch,Stefon Diggs,Minnesota Vikings,,yes,yes,,Football
+RRAP-SM,Rookie Refractor Autographed Patch,Sean Mannion,St. Louis Rams,,yes,yes,,Football
+RRAP-TG,Rookie Refractor Autographed Patch,Todd Gurley,St. Louis Rams,,yes,yes,,Football
+RRAP-TL,Rookie Refractor Autographed Patch,Tyler Lockett,Seattle Seahawks,,yes,yes,,Football
+RRAP-TM,Rookie Refractor Autographed Patch,Ty Montgomery,Green Bay Packers,,yes,yes,,Football
+RRAP-TY,Rookie Refractor Autographed Patch,T.J. Yeldon,Jacksonville Jaguars,,yes,yes,,Football
+RRAP-VM,Rookie Refractor Autographed Patch,Vince Mayle,Cleveland Browns,,yes,yes,,Football
+95FRR-AR,1995 Topps Finest Rookie Refractor,Aaron Rodgers,Green Bay Packers,,,,,Football
+95FRR-AJ,1995 Topps Finest Rookie Refractor,Alshon Jeffery,Chicago Bears,,,,,Football
+95FRR-AC,1995 Topps Finest Rookie Refractor,Amari Cooper,Oakland Raiders,,,,,Football
+95FRR-BP,1995 Topps Finest Rookie Refractor,Breshad Perriman,Baltimore Ravens,,,,,Football
+95FRR-DP,1995 Topps Finest Rookie Refractor,DeVante Parker,Miami Dolphins,,,,,Football
+95FRR-DG,1995 Topps Finest Rookie Refractor,Dorial Green-Beckham,Tennessee Titans,,,,,Football
+95FRR-DJ,1995 Topps Finest Rookie Refractor,Duke Johnson,Cleveland Browns,,,,,Football
+95FRR-EL,1995 Topps Finest Rookie Refractor,Eddie Lacy,Green Bay Packers,,,,,Football
+95FRR-EM,1995 Topps Finest Rookie Refractor,Eli Manning,New York Giants,,,,,Football
+95FRR-JS,1995 Topps Finest Rookie Refractor,Jaelen Strong,Houston Texans,,,,,Football
+95FRR-JW,1995 Topps Finest Rookie Refractor,Jameis Winston,Tampa Bay Buccaneers,,,,,Football
+95FRR-JH,1995 Topps Finest Rookie Refractor,Jeremy Hill,Cincinnati Bengals,,,,,Football
+95FRR-JM,1995 Topps Finest Rookie Refractor,Jordan Matthews,Philadelphia Eagles,,,,,Football
+95FRR-KB,1995 Topps Finest Rookie Refractor,Kelvin Benjamin,Carolina Panthers,,,,,Football
+95FRR-KW,1995 Topps Finest Rookie Refractor,Kevin White,Chicago Bears,,,,,Football
+95FRR-MM,1995 Topps Finest Rookie Refractor,Marcus Mariota,Tennessee Titans,,,,,Football
+95FRR-MF,1995 Topps Finest Rookie Refractor,Matt Forte,Chicago Bears,,,,,Football
+95FRR-MG,1995 Topps Finest Rookie Refractor,Melvin Gordon,San Diego Chargers,,,,,Football
+95FRR-ME,1995 Topps Finest Rookie Refractor,Mike Evans,Tampa Bay Buccaneers,,,,,Football
+95FRR-OB,1995 Topps Finest Rookie Refractor,Odell Beckham Jr.,New York Giants,,,,,Football
+95FRR-PM,1995 Topps Finest Rookie Refractor,Peyton Manning,Denver Broncos,,,,,Football
+95FRR-PD,1995 Topps Finest Rookie Refractor,Phillip Dorsett,Indianapolis Colts,,,,,Football
+95FRR-RW,1995 Topps Finest Rookie Refractor,Russell Wilson,Seattle Seahawks,,,,,Football
+95FRR-TG,1995 Topps Finest Rookie Refractor,Todd Gurley,St. Louis Rams,,,,,Football
+95FRR-TB,1995 Topps Finest Rookie Refractor,Tom Brady,New England Patriots,,,,,Football
+95FRA-AC,1995 Topps Finest Refractor Autographs,Amari Cooper,Oakland Raiders,,yes,,,Football
+95FRA-AJ,1995 Topps Finest Refractor Autographs,Alshon Jeffery,Chicago Bears,,yes,,,Football
+95FRA-BP,1995 Topps Finest Refractor Autographs,Breshad Perriman,Baltimore Ravens,,yes,,,Football
+95FRA-DG,1995 Topps Finest Refractor Autographs,Dorial Green-Beckham,Tennessee Titans,,yes,,,Football
+95FRA-DJ,1995 Topps Finest Refractor Autographs,Duke Johnson,Cleveland Browns,,yes,,,Football
+95FRA-DP,1995 Topps Finest Refractor Autographs,DeVante Parker,Miami Dolphins,,yes,,,Football
+95FRA-EL,1995 Topps Finest Refractor Autographs,Eddie Lacy,Green Bay Packers,,yes,,,Football
+95FRA-JH,1995 Topps Finest Refractor Autographs,Jeremy Hill,Cincinnati Bengals,,yes,,,Football
+95FRA-JM,1995 Topps Finest Refractor Autographs,Jordan Matthews,Philadelphia Eagles,,yes,,,Football
+95FRA-JS,1995 Topps Finest Refractor Autographs,Jaelen Strong,Houston Texans,,yes,,,Football
+95FRA-JW,1995 Topps Finest Refractor Autographs,Jameis Winston,Tampa Bay Buccaneers,,yes,,,Football
+95FRA-KB,1995 Topps Finest Refractor Autographs,Kelvin Benjamin,Carolina Panthers,,yes,,,Football
+95FRA-KW,1995 Topps Finest Refractor Autographs,Kevin White,Chicago Bears,,yes,,,Football
+95FRA-ME,1995 Topps Finest Refractor Autographs,Mike Evans,Tampa Bay Buccaneers,,yes,,,Football
+95FRA-MF,1995 Topps Finest Refractor Autographs,Matt Forte,Chicago Bears,,yes,,,Football
+95FRA-MG,1995 Topps Finest Refractor Autographs,Melvin Gordon,San Diego Chargers,,yes,,,Football
+95FRA-MM,1995 Topps Finest Refractor Autographs,Marcus Mariota,Tennessee Titans,,yes,,,Football
+95FRA-TG,1995 Topps Finest Refractor Autographs,Todd Gurley,St. Louis Rams,,yes,,,Football
+ARDC-AA,Atomic Refractor Rookie Die-Cut,Ameer Abdullah,Detroit Lions,,,,,Football
+ARDC-AC,Atomic Refractor Rookie Die-Cut,Amari Cooper,Oakland Raiders,,,,,Football
+ARDC-BH,Atomic Refractor Rookie Die-Cut,Brett Hundley,Green Bay Packers,,,,,Football
+ARDC-BP,Atomic Refractor Rookie Die-Cut,Breshad Perriman,Baltimore Ravens,,,,,Football
+ARDC-BPE,Atomic Refractor Rookie Die-Cut,Bryce Petty,New York Jets,,,,,Football
+ARDC-CA,Atomic Refractor Rookie Die-Cut,Cameron Artis-Payne,Carolina Panthers,,,,,Football
+ARDC-CC,Atomic Refractor Rookie Die-Cut,Chris Conley,Kansas City Chiefs,,,,,Football
+ARDC-DC,Atomic Refractor Rookie Die-Cut,David Cobb,Tennessee Titans,,,,,Football
+ARDC-DF,Atomic Refractor Rookie Die-Cut,Devin Funchess,Carolina Panthers,,,,,Football
+ARDC-DG,Atomic Refractor Rookie Die-Cut,Dorial Green-Beckham,Tennessee Titans,,,,,Football
+ARDC-DJ,Atomic Refractor Rookie Die-Cut,Duke Johnson,Cleveland Browns,,,,,Football
+ARDC-DJJ,Atomic Refractor Rookie Die-Cut,David Johnson,Arizona Cardinals,,,,,Football
+ARDC-DP,Atomic Refractor Rookie Die-Cut,DeVante Parker,Miami Dolphins,,,,,Football
+ARDC-DS,Atomic Refractor Rookie Die-Cut,Devin Smith,New York Jets,,,,,Football
+ARDC-GG,Atomic Refractor Rookie Die-Cut,Garrett Grayson,New Orleans Saints,,,,,Football
+ARDC-JA,Atomic Refractor Rookie Die-Cut,Jay Ajayi,Miami Dolphins,,,,,Football
+ARDC-JAL,Atomic Refractor Rookie Die-Cut,Javorius Allen,Baltimore Ravens,,,,,Football
+ARDC-JL,Atomic Refractor Rookie Die-Cut,Jeremy Langford,Chicago Bears,,,,,Football
+ARDC-JS,Atomic Refractor Rookie Die-Cut,Jaelen Strong,Houston Texans,,,,,Football
+ARDC-JW,Atomic Refractor Rookie Die-Cut,Jameis Winston,Tampa Bay Buccaneers,,,,,Football
+ARDC-KB,Atomic Refractor Rookie Die-Cut,Kenny Bell,Tampa Bay Buccaneers,,,,,Football
+ARDC-KW,Atomic Refractor Rookie Die-Cut,Kevin White,Chicago Bears,,,,,Football
+ARDC-KWI,Atomic Refractor Rookie Die-Cut,Karlos Williams,Buffalo Bills,,,,,Football
+ARDC-MD,Atomic Refractor Rookie Die-Cut,Mike Davis,San Francisco 49ers,,,,,Football
+ARDC-MG,Atomic Refractor Rookie Die-Cut,Melvin Gordon,San Diego Chargers,,,,,Football
+ARDC-MM,Atomic Refractor Rookie Die-Cut,Marcus Mariota,Tennessee Titans,,,,,Football
+ARDC-MW,Atomic Refractor Rookie Die-Cut,Maxx Williams,Baltimore Ravens,,,,,Football
+ARDC-NA,Atomic Refractor Rookie Die-Cut,Nelson Agholor,Philadelphia Eagles,,,,,Football
+ARDC-PD,Atomic Refractor Rookie Die-Cut,Phillip Dorsett,Indianapolis Colts,,,,,Football
+ARDC-RG,Atomic Refractor Rookie Die-Cut,Rashad Greene,Jacksonville Jaguars,,,,,Football
+ARDC-SC,Atomic Refractor Rookie Die-Cut,Sammie Coates,Pittsburgh Steelers,,,,,Football
+ARDC-SD,Atomic Refractor Rookie Die-Cut,Stefon Diggs,Minnesota Vikings,,,,,Football
+ARDC-SM,Atomic Refractor Rookie Die-Cut,Sean Mannion,St. Louis Rams,,,,,Football
+ARDC-TC,Atomic Refractor Rookie Die-Cut,Tevin Coleman,Atlanta Falcons,,,,,Football
+ARDC-TG,Atomic Refractor Rookie Die-Cut,Todd Gurley,St. Louis Rams,,,,,Football
+ARDC-TL,Atomic Refractor Rookie Die-Cut,Tyler Lockett,Seattle Seahawks,,,,,Football
+ARDC-TLI,Atomic Refractor Rookie Die-Cut,Tony Lippett,Miami Dolphins,,,,,Football
+ARDC-TM,Atomic Refractor Rookie Die-Cut,Ty Montgomery,Green Bay Packers,,,,,Football
+ARDC-TY,Atomic Refractor Rookie Die-Cut,T.J. Yeldon,Jacksonville Jaguars,,,,,Football
+ARDC-VM,Atomic Refractor Rookie Die-Cut,Vince Mayle,Cleveland Browns,,,,,Football
+RADC-2,Atomic Rookies Refractor Autograph Die Cuts,Devin Funchess,Carolina Panthers,,yes,,,Football
+RADC-5,Atomic Rookies Refractor Autograph Die Cuts,Melvin Gordon,San Diego Chargers,,yes,,,Football
+RADC-6,Atomic Rookies Refractor Autograph Die Cuts,DeVante Parker,Miami Dolphins,,yes,,,Football
+RADC-7,Atomic Rookies Refractor Autograph Die Cuts,Brett Hundley,Green Bay Packers,,yes,,,Football
+RADC-8,Atomic Rookies Refractor Autograph Die Cuts,Amari Cooper,Oakland Raiders,,yes,,,Football
+RADC-9,Atomic Rookies Refractor Autograph Die Cuts,Kevin White,Chicago Bears,,yes,,,Football
+RADC-10,Atomic Rookies Refractor Autograph Die Cuts,Marcus Mariota,Tennessee Titans,,yes,,,Football
+RADC-11,Atomic Rookies Refractor Autograph Die Cuts,Jameis Winston,Tampa Bay Buccaneers,,yes,,,Football
+RADC-13,Atomic Rookies Refractor Autograph Die Cuts,Ameer Abdullah,Detroit Lions,,yes,,,Football
+RADC-14,Atomic Rookies Refractor Autograph Die Cuts,Breshad Perriman,Baltimore Ravens,,yes,,,Football
+RADC-16,Atomic Rookies Refractor Autograph Die Cuts,Devin Smith,New York Jets,,yes,,,Football
+RADC-19,Atomic Rookies Refractor Autograph Die Cuts,Tyler Lockett,Seattle Seahawks,,yes,,,Football
+RADC-20,Atomic Rookies Refractor Autograph Die Cuts,Tevin Coleman,Atlanta Falcons,,yes,,,Football
+RADC-22,Atomic Rookies Refractor Autograph Die Cuts,Jay Ajayi,Miami Dolphins,,yes,,,Football
+RADC-23,Atomic Rookies Refractor Autograph Die Cuts,Bryce Petty,New York Jets,,yes,,,Football
+RADC-25,Atomic Rookies Refractor Autograph Die Cuts,Jeremy Langford,Chicago Bears,,yes,,,Football
+RADC-26,Atomic Rookies Refractor Autograph Die Cuts,David Johnson,Arizona Cardinals,,yes,,,Football
+RADC-27,Atomic Rookies Refractor Autograph Die Cuts,Ty Montgomery,Green Bay Packers,,yes,,,Football
+RADC-28,Atomic Rookies Refractor Autograph Die Cuts,T.J. Yeldon,Jacksonville Jaguars,,yes,,,Football
+RADC-29,Atomic Rookies Refractor Autograph Die Cuts,Mike Davis,San Francisco 49ers,,yes,,,Football
+RADC-30,Atomic Rookies Refractor Autograph Die Cuts,Rashad Greene,Jacksonville Jaguars,,yes,,,Football
+AJRR-AA,Autographed Jumbo Relic Refractor,Ameer Abdullah,Detroit Lions,,yes,yes,,Football
+AJRR-AC,Autographed Jumbo Relic Refractor,Amari Cooper,Oakland Raiders,,yes,yes,,Football
+AJRR-BH,Autographed Jumbo Relic Refractor,Brett Hundley,Green Bay Packers,,yes,yes,,Football
+AJRR-BP,Autographed Jumbo Relic Refractor,Breshad Perriman,Baltimore Ravens,,yes,yes,,Football
+AJRR-BPE,Autographed Jumbo Relic Refractor,Bryce Petty,New York Jets,,yes,yes,,Football
+AJRR-CA,Autographed Jumbo Relic Refractor,Cameron Artis-Payne,Carolina Panthers,,yes,yes,,Football
+AJRR-CC,Autographed Jumbo Relic Refractor,Chris Conley,Kansas City Chiefs,,yes,yes,,Football
+AJRR-CW,Autographed Jumbo Relic Refractor,Clive Walford,Oakland Raiders,,yes,yes,,Football
+AJRR-DA,Autographed Jumbo Relic Refractor,Davante Adams,Green Bay Packers,,yes,yes,,Football
+AJRR-DCO,Autographed Jumbo Relic Refractor,David Cobb,Tennessee Titans,,yes,yes,,Football
+AJRR-DF,Autographed Jumbo Relic Refractor,Devin Funchess,Carolina Panthers,,yes,yes,,Football
+AJRR-DG,Autographed Jumbo Relic Refractor,Dorial Green-Beckham,Tennessee Titans,,yes,yes,,Football
+AJRR-DJ,Autographed Jumbo Relic Refractor,Duke Johnson,Cleveland Browns,,yes,yes,,Football
+AJRR-DJO,Autographed Jumbo Relic Refractor,David Johnson,Arizona Cardinals,,yes,yes,,Football
+AJRR-DM,Autographed Jumbo Relic Refractor,Donte Moncrief,Indianapolis Colts,,yes,yes,,Football
+AJRR-DP,Autographed Jumbo Relic Refractor,DeVante Parker,Miami Dolphins,,yes,yes,,Football
+AJRR-DS,Autographed Jumbo Relic Refractor,Devin Smith,New York Jets,,yes,yes,,Football
+AJRR-JA,Autographed Jumbo Relic Refractor,Jay Ajayi,Miami Dolphins,,yes,yes,,Football
+AJRR-JAL,Autographed Jumbo Relic Refractor,Javorius Allen,Baltimore Ravens,,yes,yes,,Football
+AJRR-JC,Autographed Jumbo Relic Refractor,Jamison Crowder,Washington Redskins,,yes,yes,,Football
+AJRR-JHA,Autographed Jumbo Relic Refractor,Justin Hardy,Atlanta Falcons,,yes,yes,,Football
+AJRR-JL,Autographed Jumbo Relic Refractor,Jeremy Langford,Chicago Bears,,yes,yes,,Football
+AJRR-JS,Autographed Jumbo Relic Refractor,Jaelen Strong,Houston Texans,,yes,yes,,Football
+AJRR-JW,Autographed Jumbo Relic Refractor,Jameis Winston,Tampa Bay Buccaneers,,yes,yes,,Football
+AJRR-KB,Autographed Jumbo Relic Refractor,Kelvin Benjamin,Carolina Panthers,,yes,yes,,Football
+AJRR-KBE,Autographed Jumbo Relic Refractor,Kenny Bell,Tampa Bay Buccaneers,,yes,yes,,Football
+AJRR-KW,Autographed Jumbo Relic Refractor,Kevin White,Chicago Bears,,yes,yes,,Football
+AJRR-KWI,Autographed Jumbo Relic Refractor,Karlos Williams,Buffalo Bills,,yes,yes,,Football
+AJRR-MD,Autographed Jumbo Relic Refractor,Mike Davis,San Francisco 49ers,,yes,yes,,Football
+AJRR-ME,Autographed Jumbo Relic Refractor,Mike Evans,Tampa Bay Buccaneers,,yes,yes,,Football
+AJRR-MG,Autographed Jumbo Relic Refractor,Melvin Gordon,San Diego Chargers,,yes,yes,,Football
+AJRR-MJ,Autographed Jumbo Relic Refractor,Matt Jones,Washington Redskins,,yes,yes,,Football
+AJRR-MM,Autographed Jumbo Relic Refractor,Marcus Mariota,Tennessee Titans,,yes,yes,,Football
+AJRR-MW,Autographed Jumbo Relic Refractor,Maxx Williams,Baltimore Ravens,,yes,yes,,Football
+AJRR-NA,Autographed Jumbo Relic Refractor,Nelson Agholor,Philadelphia Eagles,,yes,yes,,Football
+AJRR-PD,Autographed Jumbo Relic Refractor,Phillip Dorsett,Indianapolis Colts,,yes,yes,,Football
+AJRR-RG,Autographed Jumbo Relic Refractor,Rashad Greene,Jacksonville Jaguars,,yes,yes,,Football
+AJRR-SC,Autographed Jumbo Relic Refractor,Sammie Coates,Pittsburgh Steelers,,yes,yes,,Football
+AJRR-SM,Autographed Jumbo Relic Refractor,Sean Mannion,St. Louis Rams,,yes,yes,,Football
+AJRR-SW,Autographed Jumbo Relic Refractor,Sammy Watkins,Buffalo Bills,,yes,yes,,Football
+AJRR-TG,Autographed Jumbo Relic Refractor,Todd Gurley,St. Louis Rams,,yes,yes,,Football
+AJRR-TL,Autographed Jumbo Relic Refractor,Tyler Lockett,Seattle Seahawks,,yes,yes,,Football
+AJRR-TM,Autographed Jumbo Relic Refractor,Ty Montgomery,Green Bay Packers,,yes,yes,,Football
+AJRR-TY,Autographed Jumbo Relic Refractor,T.J. Yeldon,Jacksonville Jaguars,,yes,yes,,Football
+AJRR-VM,Autographed Jumbo Relic Refractor,Vince Mayle,Cleveland Browns,,yes,yes,,Football
