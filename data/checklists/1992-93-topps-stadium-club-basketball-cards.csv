@@ -1,0 +1,418 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Michael Jordan,Chicago Bulls,0,0,0,,Basketball
+2,Base,Greg Anthony,New York Knicks,0,0,0,,Basketball
+3,Base,Otis Thorpe,Houston Rockets,0,0,0,,Basketball
+4,Base,Jim Les,Sacramento Kings,0,0,0,,Basketball
+5,Base,Kevin Willis,Atlanta Hawks,0,0,0,,Basketball
+6,Base,Derek Harper,Dallas Mavericks,0,0,0,,Basketball
+7,Base,Elden Campbell,Los Angeles Lakers,0,0,0,,Basketball
+8,Base,A.J. English,Washington Bullets,0,0,0,,Basketball
+9,Base,Kenny Gattison,Charlotte Hornets,0,0,0,,Basketball
+10,Base,Drazen Petrovic,New Jersey Nets,0,0,0,,Basketball
+11,Base,Chris Mullin,Golden State Warriors,0,0,0,,Basketball
+12,Base,Mark Price,Cleveland Cavaliers,0,0,0,,Basketball
+13,Base,Karl Malone,Utah Jazz,0,0,0,,Basketball
+14,Base,Gerald Glass,Minnesota Timberwolves,0,0,0,,Basketball
+15,Base,Negele Knight,Phoenix Suns,0,0,0,,Basketball
+16,Base,Mark Macon,Denver Nuggets,0,0,0,,Basketball
+17,Base,Michael Cage,Seattle SuperSonics,0,0,0,,Basketball
+18,Base,Kevin Edwards,Miami Heat,0,0,0,,Basketball
+19,Base,Sherman Douglas,Boston Celtics,0,0,0,,Basketball
+20,Base,Ron Harper,Los Angeles Clippers,0,0,0,,Basketball
+21,Base,Clifford Robinson,Portland Trail Blazers,0,0,0,,Basketball
+22,Base,Byron Scott,Los Angeles Lakers,0,0,0,,Basketball
+23,Base,Antoine Carr,San Antonio Spurs,0,0,0,,Basketball
+24,Base,Greg Dreiling,Indiana Pacers,0,0,0,,Basketball
+25,Base,Bill Laimbeer,Detroit Pistons,0,0,0,,Basketball
+26,Base,Hersey Hawkins,Philadelphia 76ers,0,0,0,,Basketball
+27,Base,Will Perdue,Chicago Bulls,0,0,0,,Basketball
+28,Base,Todd Lichti,Denver Nuggets,0,0,0,,Basketball
+29,Base,Gary Grant,Los Angeles Clippers,0,0,0,,Basketball
+30,Base,Sam Perkins,Los Angeles Lakers,0,0,0,,Basketball
+31,Base,Jayson Williams,Philadelphia 76ers,0,0,0,,Basketball
+32,Base,Magic Johnson,Los Angeles Lakers,0,0,0,,Basketball
+33,Base,Larry Bird,Boston Celtics,0,0,0,,Basketball
+34,Base,Chris Morris,New Jersey Nets,0,0,0,,Basketball
+35,Base,Nick Anderson,Orlando Magic,0,0,0,,Basketball
+36,Base,Scott Hastings,Denver Nuggets,0,0,0,,Basketball
+37,Base,Ledell Eackles,Washington Bullets,0,0,0,,Basketball
+38,Base,Robert Pack,Portland Trail Blazers,0,0,0,,Basketball
+39,Base,Dana Barros,Seattle SuperSonics,0,0,0,,Basketball
+40,Base,Anthony Bonner,Sacramento Kings,0,0,0,,Basketball
+41,Base,J.R. Reid,Charlotte Hornets,0,0,0,,Basketball
+42,Base,Tyrone Hill,Golden State Warriors,0,0,0,,Basketball
+43,Base,Rik Smits,Indiana Pacers,0,0,0,,Basketball
+44,Base,Kevin Duckworth,Portland Trail Blazers,0,0,0,,Basketball
+45,Base,LaSalle Thompson,Indiana Pacers,0,0,0,,Basketball
+46,Base,Brian Williams,Orlando Magic,0,0,0,,Basketball
+47,Base,Willie Anderson,San Antonio Spurs,0,0,0,,Basketball
+48,Base,Ken Norman,Los Angeles Clippers,0,0,0,,Basketball
+49,Base,Mike Iuzzolino,Dallas Mavericks,0,0,0,,Basketball
+50,Base,Isiah Thomas,Detroit Pistons,0,0,0,,Basketball
+51,Base,Alec Kessler,Miami Heat,0,0,0,,Basketball
+52,Base,Johnny Dawkins,Philadelphia 76ers,0,0,0,,Basketball
+53,Base,Avery Johnson,Houston Rockets,0,0,0,,Basketball
+54,Base,Stacey Augmon,Atlanta Hawks,0,0,0,,Basketball
+55,Base,Charles Oakley,New York Knicks,0,0,0,,Basketball
+56,Base,Rex Chapman,Washington Bullets,0,0,0,,Basketball
+57,Base,Charles Shackleford,Philadelphia 76ers,0,0,0,,Basketball
+58,Base,Jeff Ruland,Philadelphia 76ers,0,0,0,,Basketball
+59,Base,Craig Ehlo,Cleveland Cavaliers,0,0,0,,Basketball
+60,Base,Jon Koncak,Atlanta Hawks,0,0,0,,Basketball
+61,Base,Danny Schayes,Milwaukee Bucks,0,0,0,,Basketball
+62,Base,David Benoit,Utah Jazz,0,0,0,,Basketball
+63,Base,Robert Parish,Boston Celtics,0,0,0,,Basketball
+64,Base,Mookie Blaylock,New Jersey Nets,0,0,0,,Basketball
+65,Base,Sean Elliott,San Antonio Spurs,0,0,0,,Basketball
+66,Base,Mark Aguirre,Detroit Pistons,0,0,0,,Basketball
+67,Base,Scott Williams,Chicago Bulls,0,0,0,,Basketball
+68,Base,Doug West,Minnesota Timberwolves,0,0,0,,Basketball
+69,Base,Kenny Anderson,New Jersey Nets,0,0,0,,Basketball
+70,Base,Randy Brown,Sacramento Kings,0,0,0,,Basketball
+71,Base,Muggsy Bogues,Charlotte Hornets,0,0,0,,Basketball
+72,Base,Spud Webb,Sacramento Kings,0,0,0,,Basketball
+73,Base,Sedale Threatt,Los Angeles Lakers,0,0,0,,Basketball
+74,Base,Chris Gatling,Golden State Warriors,0,0,0,,Basketball
+75,Base,Derrick McKey,Seattle SuperSonics,0,0,0,,Basketball
+76,Base,Sleepy Floyd,Houston Rockets,0,0,0,,Basketball
+77,Base,Chris Jackson,Denver Nuggets,0,0,0,,Basketball
+78,Base,Thurl Bailey,Minnesota Timberwolves,0,0,0,,Basketball
+79,Base,Steve Smith,Miami Heat,0,0,0,,Basketball
+80,Base,Cedric Ceballos,Phoenix Suns,0,0,0,,Basketball
+81,Base,Anthony Bowie,Orlando Magic,0,0,0,,Basketball
+82,Base,John Williams,Washington Bullets,0,0,0,,Basketball
+83,Base,Paul Graham,Atlanta Hawks,0,0,0,,Basketball
+84,Base,Willie Burton,Miami Heat,0,0,0,,Basketball
+85,Base,Vernon Maxwell,Houston Rockets,0,0,0,,Basketball
+86,Base,Stacey King,Chicago Bulls,0,0,0,,Basketball
+87,Base,B.J. Armstrong,Chicago Bulls,0,0,0,,Basketball
+88,Base,Kevin Gamble,Boston Celtics,0,0,0,,Basketball
+89,Base,Terry Catledge,Orlando Magic,0,0,0,,Basketball
+90,Base,Jeff Malone,Utah Jazz,0,0,0,,Basketball
+91,Base,Sam Bowie,New Jersey Nets,0,0,0,,Basketball
+92,Base,Orlando Woolridge,Detroit Pistons,0,0,0,,Basketball
+93,Base,Steve Kerr,Cleveland Cavaliers,0,0,0,,Basketball
+94,Base,Eric Leckner,Charlotte Hornets,0,0,0,,Basketball
+95,Base,Loy Vaught,Los Angeles Clippers,0,0,0,,Basketball
+96,Base,Jud Buechler,Golden State Warriors,0,0,0,,Basketball
+97,Base,Doug Smith,Dallas Mavericks,0,0,0,,Basketball
+98,Base,Sidney Green,San Antonio Spurs,0,0,0,,Basketball
+99,Base,Jerome Kersey,Portland Trail Blazers,0,0,0,,Basketball
+100,Base,Patrick Ewing,New York Knicks,0,0,0,,Basketball
+101,Base,Ed Nealy,Phoenix Suns,0,0,0,,Basketball
+102,Base,Shawn Kemp,Seattle SuperSonics,0,0,0,,Basketball
+103,Base,Luc Longley,Minnesota Timberwolves,0,0,0,,Basketball
+104,Base,George McCloud,Indiana Pacers,0,0,0,,Basketball
+105,Base,Ron Anderson,Philadelphia 76ers,0,0,0,,Basketball
+106,Base,Moses Malone,Milwaukee Bucks,0,0,0,,Basketball
+107,Base,Tony Smith,Los Angeles Lakers,0,0,0,,Basketball
+108,Base,Terry Porter,Portland Trail Blazers,0,0,0,,Basketball
+109,Base,Blair Rasmussen,Atlanta Hawks,0,0,0,,Basketball
+110,Base,Bimbo Coles,Miami Heat,0,0,0,,Basketball
+111,Base,Grant Long,Miami Heat,0,0,0,,Basketball
+112,Base,John Battle,Cleveland Cavaliers,0,0,0,,Basketball
+113,Base,Brian Oliver,Philadelphia 76ers,0,0,0,,Basketball
+114,Base,Tyrone Corbin,Utah Jazz,0,0,0,,Basketball
+115,Base,Benoit Benjamin,Seattle SuperSonics,0,0,0,,Basketball
+116,Base,Rick Fox,Boston Celtics,0,0,0,,Basketball
+117,Base,Rafael Addison,New Jersey Nets,0,0,0,,Basketball
+118,Base,Danny Young,Los Angeles Clippers,0,0,0,,Basketball
+119,Base,Lafayette Lever,Dallas Mavericks,0,0,0,,Basketball
+120,Base,Terry Cummings,San Antonio Spurs,0,0,0,,Basketball
+121,Base,Felton Spencer,Minnesota Timberwolves,0,0,0,,Basketball
+122,Base,Joe Kleine,Boston Celtics,0,0,0,,Basketball
+123,Base,Johnny Newman,Charlotte Hornets,0,0,0,,Basketball
+124,Base,Gary Payton,Seattle SuperSonics,0,0,0,,Basketball
+125,Base,Kurt Rambis,Phoenix Suns,0,0,0,,Basketball
+126,Base,Vlade Divac,Los Angeles Lakers,0,0,0,,Basketball
+127,Base,John Paxson,Chicago Bulls,0,0,0,,Basketball
+128,Base,Lionel Simmons,Sacramento Kings,0,0,0,,Basketball
+129,Base,Randy Wittman,Indiana Pacers,0,0,0,,Basketball
+130,Base,Winston Garland,Denver Nuggets,0,0,0,,Basketball
+131,Base,Jerry Reynolds,Orlando Magic,0,0,0,,Basketball
+132,Base,Dell Curry,Charlotte Hornets,0,0,0,,Basketball
+133,Base,Fred Roberts,Milwaukee Bucks,0,0,0,,Basketball
+134,Base,Michael Adams,Washington Bullets,0,0,0,,Basketball
+135,Base,Charles Jones,Washington Bullets,0,0,0,,Basketball
+136,Base,Frank Brickowski,Milwaukee Bucks,0,0,0,,Basketball
+137,Base,Alton Lister,Golden State Warriors,0,0,0,,Basketball
+138,Base,Horace Grant,Chicago Bulls,0,0,0,,Basketball
+139,Base,Greg Sutton,San Antonio Spurs,0,0,0,,Basketball
+140,Base,John Starks,New York Knicks,0,0,0,,Basketball
+141,Base,Detlef Schrempf,Indiana Pacers,0,0,0,,Basketball
+142,Base,Rodney Monroe,Atlanta Hawks,0,0,0,,Basketball
+143,Base,Pete Chilcutt,Sacramento Kings,0,0,0,,Basketball
+144,Base,Mike Brown,Utah Jazz,0,0,0,,Basketball
+145,Base,Rony Seikaly,Miami Heat,0,0,0,,Basketball
+146,Base,Donald Hodge,Dallas Mavericks,0,0,0,,Basketball
+147,Base,Kevin McHale,Boston Celtics,0,0,0,,Basketball
+148,Base,Ricky Pierce,Seattle SuperSonics,0,0,0,,Basketball
+149,Base,Brian Shaw,Miami Heat,0,0,0,,Basketball
+150,Base,Reggie Williams,Denver Nuggets,0,0,0,,Basketball
+151,Base,Kendall Gill,Charlotte Hornets,0,0,0,,Basketball
+152,Base,Tom Chambers,Phoenix Suns,0,0,0,,Basketball
+153,Base,Jack Haley,Los Angeles Lakers,0,0,0,,Basketball
+154,Base,Terrell Brandon,Cleveland Cavaliers,0,0,0,,Basketball
+155,Base,Dennis Scott,Orlando Magic,0,0,0,,Basketball
+156,Base,Mark Randall,Minnesota Timberwolves,0,0,0,,Basketball
+157,Base,Kenny Payne,Philadelphia 76ers,0,0,0,,Basketball
+158,Base,Bernard King,Washington Bullets,0,0,0,,Basketball
+159,Base,Tate George,New Jersey Nets,0,0,0,,Basketball
+160,Base,Scott Skiles,Orlando Magic,0,0,0,,Basketball
+161,Base,Pervis Ellison,Washington Bullets,0,0,0,,Basketball
+162,Base,Marcus Liberty,Denver Nuggets,0,0,0,,Basketball
+163,Base,Rumeal Robinson,Atlanta Hawks,0,0,0,,Basketball
+164,Base,Anthony Mason,New York Knicks,0,0,0,,Basketball
+165,Base,Les Jepsen,Sacramento Kings,0,0,0,,Basketball
+166,Base,Kenny Smith,Houston Rockets,0,0,0,,Basketball
+167,Base,Randy White,Dallas Mavericks,0,0,0,,Basketball
+168,Base,Dee Brown,Boston Celtics,0,0,0,,Basketball
+169,Base,Chris Dudley,New Jersey Nets,0,0,0,,Basketball
+170,Base,Armon Gilliam,Philadelphia 76ers,0,0,0,,Basketball
+171,Base,Eddie Johnson,Seattle SuperSonics,0,0,0,,Basketball
+172,Base,A.C. Green,Los Angeles Lakers,0,0,0,,Basketball
+173,Base,Darrell Walker,Detroit Pistons,0,0,0,,Basketball
+174,Base,Bill Cartwright,Chicago Bulls,0,0,0,,Basketball
+175,Base,Mike Gminski,Charlotte Hornets,0,0,0,,Basketball
+176,Base,Tom Tolbert,Golden State Warriors,0,0,0,,Basketball
+177,Base,Buck Williams,Portland Trail Blazers,0,0,0,,Basketball
+178,Base,Mark Eaton,Utah Jazz,0,0,0,,Basketball
+179,Base,Danny Manning,Los Angeles Clippers,0,0,0,,Basketball
+180,Base,Glen Rice,Miami Heat,0,0,0,,Basketball
+181,Base,Sarunas Marciulionis,Golden State Warriors,0,0,0,,Basketball
+182,Base,Danny Ferry,Cleveland Cavaliers,0,0,0,,Basketball
+183,Base,Chris Corchiani,Orlando Magic,0,0,0,,Basketball
+184,Base,Dan Majerle,Phoenix Suns,0,0,0,,Basketball
+185,Base,Alvin Robertson,Milwaukee Bucks,0,0,0,,Basketball
+186,Base,Vern Fleming,Indiana Pacers,0,0,0,,Basketball
+187,Base,Kevin Lynch,Charlotte Hornets,0,0,0,,Basketball
+188,Base,John Williams,Cleveland Cavaliers,0,0,0,,Basketball
+191,Members Choice,David Robinson,San Antonio Spurs,0,0,0,,Basketball
+192,Members Choice,Larry Johnson,Charlotte Hornets,0,0,0,,Basketball
+193,Members Choice,Derrick Coleman,New Jersey Nets,0,0,0,,Basketball
+194,Members Choice,Larry Bird,Boston Celtics,0,0,0,,Basketball
+195,Members Choice,Billy Owens,Golden State Warriors,0,0,0,,Basketball
+196,Members Choice,Dikembe Mutombo,Denver Nuggets,0,0,0,,Basketball
+197,Members Choice,Charles Barkley,Phoenix Suns,0,0,0,,Basketball
+198,Members Choice,Scottie Pippen,Chicago Bulls,0,0,0,,Basketball
+199,Members Choice,Clyde Drexler,Portland Trail Blazers,0,0,0,,Basketball
+200,Members Choice,John Stockton,Utah Jazz,0,0,0,,Basketball
+201,Members Choice,Shaquille O'Neal,Orlando Magic,0,0,0,,Basketball
+202,Members Choice,Chris Mullin,Golden State Warriors,0,0,0,,Basketball
+203,Members Choice,Glen Rice,Miami Heat,0,0,0,,Basketball
+204,Members Choice,Isiah Thomas,Detroit Pistons,0,0,0,,Basketball
+205,Members Choice,Karl Malone,Utah Jazz,0,0,0,,Basketball
+206,Members Choice,Christian Laettner,Minnesota Timberwolves,0,0,0,,Basketball
+207,Members Choice,Patrick Ewing,New York Knicks,0,0,0,,Basketball
+208,Members Choice,Dominique Wilkins,Atlanta Hawks,0,0,0,,Basketball
+209,Members Choice,Alonzo Mourning,Charlotte Hornets,0,0,0,,Basketball
+210,Members Choice,Michael Jordan,Chicago Bulls,0,0,0,,Basketball
+211,Base,Tim Hardaway,Golden State Warriors,0,0,0,,Basketball
+212,Base,Rodney McCray,Chicago Bulls,0,0,0,,Basketball
+213,Base,Larry Johnson,Charlotte Hornets,0,0,0,,Basketball
+214,Base,Charles Smith,New York Knicks,0,0,0,,Basketball
+215,Base,Kevin Brooks,Denver Nuggets,0,0,0,,Basketball
+216,Base,Kevin Johnson,Phoenix Suns,0,0,0,,Basketball
+217,Base,Duane Cooper,Los Angeles Lakers,1,0,0,,Basketball
+218,Base,Christian Laettner,Minnesota Timberwolves,1,0,0,,Basketball
+219,Base,Tim Perry,Philadelphia 76ers,0,0,0,,Basketball
+220,Base,Hakeem Olajuwon,Houston Rockets,0,0,0,,Basketball
+221,Base,Lee Mayberry,Milwaukee Bucks,1,0,0,,Basketball
+222,Base,Mark Bryant,Portland Trail Blazers,0,0,0,,Basketball
+223,Base,Robert Horry,Houston Rockets,1,0,0,,Basketball
+224,Base,Tracy Murray,Portland Trail Blazers,1,0,0,,Basketball
+225,Base,Greg Grant,Philadelphia 76ers,0,0,0,,Basketball
+226,Base,Rolando Blackman,New York Knicks,0,0,0,,Basketball
+227,Base,James Edwards,Los Angeles Lakers,0,0,0,,Basketball
+228,Base,Sean Green,Indiana Pacers,0,0,0,,Basketball
+229,Base,Buck Johnson,Washington Bullets,0,0,0,,Basketball
+230,Base,Andrew Lang,Philadelphia 76ers,0,0,0,,Basketball
+231,Base,Tracy Moore,Dallas Mavericks,1,0,0,,Basketball
+232,Base,Adam Keefe,Atlanta Hawks,1,0,0,,Basketball
+233,Base,Tony Campbell,New York Knicks,0,0,0,,Basketball
+234,Base,Rod Strickland,Portland Trail Blazers,0,0,0,,Basketball
+235,Base,Terry Mills,Detroit Pistons,0,0,0,,Basketball
+236,Base,Billy Owens,Golden State Warriors,0,0,0,,Basketball
+237,Base,Bryant Stith,Denver Nuggets,1,0,0,,Basketball
+238,Base,Tony Bennett,Charlotte Hornets,1,0,0,,Basketball
+239,Base,David Wood,San Antonio Spurs,0,0,0,,Basketball
+240,Base,Jay Humphries,Utah Jazz,0,0,0,,Basketball
+241,Base,Doc Rivers,New York Knicks,0,0,0,,Basketball
+242,Base,Wayman Tisdale,Sacramento Kings,0,0,0,,Basketball
+243,Base,Litterial Green,Orlando Magic,1,0,0,,Basketball
+244,Base,Jon Barry,Milwaukee Bucks,0,0,0,,Basketball
+245,Base,Brad Daugherty,Cleveland Cavaliers,0,0,0,,Basketball
+246,Base,Nate McMillan,Seattle SuperSonics,0,0,0,,Basketball
+247,Base,Shaquille O'Neal,Orlando Magic,1,0,0,,Basketball
+248,Base,Chris Smith,Minnesota Timberwolves,1,0,0,,Basketball
+249,Base,Duane Ferrell,Atlanta Hawks,0,0,0,,Basketball
+250,Base,Anthony Peeler,Los Angeles Lakers,1,0,0,,Basketball
+251,Base,Gundars Vetra,Minnesota Timberwolves,1,0,0,,Basketball
+252,Base,Danny Ainge,Phoenix Suns,0,0,0,,Basketball
+253,Base,Mitch Richmond,Sacramento Kings,0,0,0,,Basketball
+254,Base,Malik Sealy,Indiana Pacers,1,0,0,,Basketball
+255,Base,Brent Price,Washington Bullets,1,0,0,,Basketball
+256,Base,Xavier McDaniel,Boston Celtics,0,0,0,,Basketball
+257,Base,Bobby Phills,Cleveland Cavaliers,1,0,0,,Basketball
+258,Base,Donald Royal,Orlando Magic,0,0,0,,Basketball
+259,Base,Olden Polynice,Detroit Pistons,0,0,0,,Basketball
+260,Base,Dominique Wilkins,Atlanta Hawks,0,0,0,,Basketball
+261,Base,Larry Krystkowiak,Utah Jazz,0,0,0,,Basketball
+262,Base,Duane Causwell,Sacramento Kings,0,0,0,,Basketball
+263,Base,Todd Day,Milwaukee Bucks,1,0,0,,Basketball
+264,Base,Sam Mack,San Antonio Spurs,1,0,0,,Basketball
+265,Base,John Stockton,Utah Jazz,0,0,0,,Basketball
+266,Base,Eddie Lee Wilkins,Philadelphia 76ers,0,0,0,,Basketball
+267,Base,Gerald Glass,Detroit Pistons,0,0,0,,Basketball
+268,Base,Robert Pack,Denver Nuggets,0,0,0,,Basketball
+269,Base,Gerald Wilkins,Cleveland Cavaliers,0,0,0,,Basketball
+270,Base,Reggie Lewis,Boston Celtics,0,0,0,,Basketball
+271,Base,Scott Brooks,Houston Rockets,0,0,0,,Basketball
+272,Base,Randy Woods,Los Angeles Clippers,1,0,0,,Basketball
+273,Base,Dikembe Mutombo,Denver Nuggets,0,0,0,,Basketball
+274,Base,Kiki Vandeweghe,Los Angeles Clippers,0,0,0,,Basketball
+275,Base,Rich King,Seattle SuperSonics,0,0,0,,Basketball
+276,Base,Jeff Turner,Orlando Magic,0,0,0,,Basketball
+277,Base,Vinny Del Negro,San Antonio Spurs,0,0,0,,Basketball
+278,Base,Marlon Maxey,Minnesota Timberwolves,1,0,0,,Basketball
+279,Base,Elmore Spencer,Los Angeles Clippers,1,0,0,,Basketball
+280,Base,Cedric Ceballos,Phoenix Suns,0,0,0,,Basketball
+281,Base,Alex Blackwell,Los Angeles Lakers,1,0,0,,Basketball
+282,Base,Terry Davis,Dallas Mavericks,0,0,0,,Basketball
+283,Base,Morlon Wiley,Atlanta Hawks,0,0,0,,Basketball
+284,Base,Trent Tucker,Chicago Bulls,0,0,0,,Basketball
+285,Base,Carl Herrera,Houston Rockets,0,0,0,,Basketball
+286,Base,Eric Anderson,New York Knicks,1,0,0,,Basketball
+287,Base,Clyde Drexler,Portland Trail Blazers,0,0,0,,Basketball
+288,Base,Tom Gugliotta,Washington Bullets,1,0,0,,Basketball
+289,Base,Dale Ellis,San Antonio Spurs,0,0,0,,Basketball
+290,Base,Lance Blanks,Minnesota Timberwolves,0,0,0,,Basketball
+291,Base,Tom Hammonds,Charlotte Hornets,0,0,0,,Basketball
+292,Base,Eric Murdock,Milwaukee Bucks,0,0,0,,Basketball
+293,Base,Walt Williams,Sacramento Kings,1,0,0,,Basketball
+294,Base,Gerald Paddio,Seattle SuperSonics,0,0,0,,Basketball
+295,Base,Brian Howard,Dallas Mavericks,1,0,0,,Basketball
+296,Base,Ken Williams,Indiana Pacers,0,0,0,,Basketball
+297,Base,Alonzo Mourning,Charlotte Hornets,1,0,0,,Basketball
+298,Base,Larry Nance,Cleveland Cavaliers,0,0,0,,Basketball
+299,Base,Jeff Grayer,Golden State Warriors,0,0,0,,Basketball
+300,Base,Dave Johnson,Portland Trail Blazers,1,0,0,,Basketball
+301,Base,Bob McCann,Minnesota Timberwolves,1,0,0,,Basketball
+302,Base,Bart Kofoed,Boston Celtics,0,0,0,,Basketball
+303,Base,Anthony Cook,Denver Nuggets,0,0,0,,Basketball
+304,Base,Radisav Cuic,Dallas Mavericks,1,0,0,,Basketball
+305,Base,John Crotty,Utah Jazz,1,0,0,,Basketball
+306,Base,Brad Sellers,Minnesota Timberwolves,0,0,0,,Basketball
+307,Base,Maus Webb,Boston Celtics,1,0,0,,Basketball
+308,Base,Winston Garland,Houston Rockets,0,0,0,,Basketball
+309,Base,Walter Palmer,Dallas Mavericks,0,0,0,,Basketball
+310,Base,Rod Higgins,Sacramento Kings,0,0,0,,Basketball
+311,Base,Travis Mays,Atlanta Hawks,0,0,0,,Basketball
+312,Base,Alex Stivrins,Phoenix Suns,1,0,0,,Basketball
+313,Base,Greg Kite,Orlando Magic,0,0,0,,Basketball
+314,Base,Dennis Rodman,Detroit Pistons,0,0,0,,Basketball
+315,Base,Mike Sanders,Cleveland Cavaliers,0,0,0,,Basketball
+316,Base,Ed Pinckney,Boston Celtics,0,0,0,,Basketball
+317,Base,Harold Miner,Miami Heat,1,0,0,,Basketball
+318,Base,Pooh Richardson,Indiana Pacers,0,0,0,,Basketball
+319,Base,Oliver Miller,Phoenix Suns,1,0,0,,Basketball
+320,Base,Latrell Sprewell,Golden State Warriors,1,0,0,,Basketball
+321,Base,Anthony Pullard,Milwaukee Bucks,1,0,0,,Basketball
+322,Base,Mark Randall,Detroit Pistons,0,0,0,,Basketball
+323,Base,Jeff Hornacek,Philadelphia 76ers,0,0,0,,Basketball
+324,Base,Rick Mahorn,New Jersey Nets,0,0,0,,Basketball
+325,Base,Sean Rooks,Dallas Mavericks,1,0,0,,Basketball
+326,Base,Paul Pressey,Golden State Warriors,0,0,0,,Basketball
+327,Base,James Worthy,Los Angeles Lakers,0,0,0,,Basketball
+328,Base,Matt Bullard,Houston Rockets,0,0,0,,Basketball
+329,Base,Reggie Smith,Portland Trail Blazers,1,0,0,,Basketball
+330,Base,Don MacLean,Washington Bullets,1,0,0,,Basketball
+331,Base,John Williams,Los Angeles Clippers,0,0,0,,Basketball
+332,Base,Frank Johnson,Phoenix Suns,0,0,0,,Basketball
+333,Base,Hubert Davis,New York Knicks,1,0,0,,Basketball
+334,Base,Lloyd Daniels,San Antonio Spurs,1,0,0,,Basketball
+335,Base,Steve Bardo,Dallas Mavericks,1,0,0,,Basketball
+336,Base,Jeff Sanders,Atlanta Hawks,0,0,0,,Basketball
+337,Base,Tree Rollins,Houston Rockets,0,0,0,,Basketball
+338,Base,Micheal Williams,Minnesota Timberwolves,0,0,0,,Basketball
+339,Base,Lorenzo Williams,Orlando Magic,1,0,0,,Basketball
+340,Base,Harvey Grant,Washington Bullets,0,0,0,,Basketball
+341,Base,Avery Johnson,San Antonio Spurs,0,0,0,,Basketball
+342,Base,Bo Kimble,New York Knicks,0,0,0,,Basketball
+343,Base,LaPhonso Ellis,Denver Nuggets,1,0,0,,Basketball
+344,Base,Mookie Blaylock,Atlanta Hawks,0,0,0,,Basketball
+345,Base,Isaiah Morris,Detroit Pistons,1,0,0,,Basketball
+346,Base,Clarence Weatherspoon,Philadelphia 76ers,1,0,0,,Basketball
+347,Base,Manute Bol,Philadelphia 76ers,0,0,0,,Basketball
+348,Base,Victor Alexander,Golden State Warriors,0,0,0,,Basketball
+349,Base,Corey Williams,Chicago Bulls,1,0,0,,Basketball
+350,Base,Byron Houston,Golden State Warriors,1,0,0,,Basketball
+351,Base,Stanley Roberts,Los Angeles Clippers,0,0,0,,Basketball
+352,Base,Anthony Avent,Milwaukee Bucks,1,0,0,,Basketball
+353,Base,Vincent Askew,Seattle SuperSonics,0,0,0,,Basketball
+354,Base,Herb Williams,New York Knicks,0,0,0,,Basketball
+355,Base,J.R. Reid,San Antonio Spurs,0,0,0,,Basketball
+356,Base,Brad Lohaus,Milwaukee Bucks,0,0,0,,Basketball
+357,Base,Reggie Miller,Indiana Pacers,0,0,0,,Basketball
+358,Base,Blue Edwards,Milwaukee Bucks,0,0,0,,Basketball
+359,Base,Tom Tolbert,Orlando Magic,0,0,0,,Basketball
+360,Base,Charles Barkley,Phoenix Suns,0,0,0,,Basketball
+361,Base,David Robinson,San Antonio Spurs,0,0,0,,Basketball
+362,Base,Dale Davis,Indiana Pacers,0,0,0,,Basketball
+363,Base,Robert Werdann,Denver Nuggets,1,0,0,,Basketball
+364,Base,Chuck Person,Minnesota Timberwolves,0,0,0,,Basketball
+365,Base,Alaa Abdelnaby,Boston Celtics,0,0,0,,Basketball
+366,Base,Dave Jamerson,Houston Rockets,0,0,0,,Basketball
+367,Base,Scottie Pippen,Chicago Bulls,0,0,0,,Basketball
+368,Base,Mark Jackson,Los Angeles Clippers,0,0,0,,Basketball
+369,Base,Keith Askins,Miami Heat,0,0,0,,Basketball
+370,Base,Marty Conlon,Sacramento Kings,0,0,0,,Basketball
+371,Base,Chucky Brown,New Jersey Nets,0,0,0,,Basketball
+372,Base,LaBradford Smith,Washington Bullets,0,0,0,,Basketball
+373,Base,Tim Kempton,Phoenix Suns,0,0,0,,Basketball
+374,Base,Sam Mitchell,Indiana Pacers,0,0,0,,Basketball
+375,Base,John Salley,Miami Heat,0,0,0,,Basketball
+376,Base,Mario Elie,Portland Trail Blazers,0,0,0,,Basketball
+377,Base,Mark West,Phoenix Suns,0,0,0,,Basketball
+378,Base,David Wingate,Charlotte Hornets,0,0,0,,Basketball
+379,Base,Jaren Jackson,Los Angeles Clippers,1,0,0,,Basketball
+380,Base,Rumeal Robinson,New Jersey Nets,0,0,0,,Basketball
+381,Base,Kennard Winchester,Houston Rockets,0,0,0,,Basketball
+382,Base,Walter Bond,Dallas Mavericks,1,0,0,,Basketball
+383,Base,Isaac Austin,Utah Jazz,1,0,0,,Basketball
+384,Base,Derrick Coleman,New Jersey Nets,0,0,0,,Basketball
+385,Base,Larry Smith,San Antonio Spurs,0,0,0,,Basketball
+386,Base,Joe Dumars,Detroit Pistons,0,0,0,,Basketball
+387,Base,Matt Geiger,Miami Heat,1,0,0,,Basketball
+388,Base,Stephen Howard,Utah Jazz,1,0,0,,Basketball
+389,Base,William Bedford,San Antonio Spurs,0,0,0,,Basketball
+390,Base,Jayson Williams,New Jersey Nets,0,0,0,,Basketball
+391,Base,Kurt Rambis,Sacramento Kings,0,0,0,,Basketball
+392,Base,Keith Jennings,Golden State Warriors,1,0,0,,Basketball
+393,Base,Steve Kerr,Orlando Magic,0,0,0,,Basketball
+394,Base,Larry Stewart,Washington Bullets,0,0,0,,Basketball
+395,Base,Danny Young,Detroit Pistons,0,0,0,,Basketball
+396,Base,Doug Overton,Washington Bullets,0,0,0,,Basketball
+397,Base,Mark Acres,Washington Bullets,0,0,0,,Basketball
+398,Base,John Bagley,Boston Celtics,0,0,0,,Basketball
+1,Beam Team,Michael Jordan,Chicago Bulls,0,0,0,,Basketball
+2,Beam Team,Dominique Wilkins,Atlanta Hawks,0,0,0,,Basketball
+3,Beam Team,Shawn Kemp,Seattle SuperSonics,0,0,0,,Basketball
+4,Beam Team,Clyde Drexler,Portland Trail Blazers,0,0,0,,Basketball
+5,Beam Team,Scottie Pippen,Chicago Bulls,0,0,0,,Basketball
+6,Beam Team,Chris Mullin,Golden State Warriors,0,0,0,,Basketball
+7,Beam Team,Reggie Miller,Indiana Pacers,0,0,0,,Basketball
+8,Beam Team,Glen Rice,Miami Heat,0,0,0,,Basketball
+9,Beam Team,Jeff Hornacek,Philadelphia 76ers,0,0,0,,Basketball
+10,Beam Team,Jeff Malone,Utah Jazz,0,0,0,,Basketball
+11,Beam Team,John Stockton,Utah Jazz,0,0,0,,Basketball
+12,Beam Team,Kevin Johnson,Phoenix Suns,0,0,0,,Basketball
+13,Beam Team,Mark Price,Cleveland Cavaliers,0,0,0,,Basketball
+14,Beam Team,Tim Hardaway,Golden State Warriors,0,0,0,,Basketball
+15,Beam Team,Charles Barkley,Phoenix Suns,0,0,0,,Basketball
+16,Beam Team,Hakeem Olajuwon,Houston Rockets,0,0,0,,Basketball
+17,Beam Team,Karl Malone,Utah Jazz,0,0,0,,Basketball
+18,Beam Team,Patrick Ewing,New York Knicks,0,0,0,,Basketball
+19,Beam Team,Dennis Rodman,Detroit Pistons,0,0,0,,Basketball
+20,Beam Team,David Robinson,San Antonio Spurs,0,0,0,,Basketball
+21,Beam Team,Shaquille O'Neal,Orlando Magic,0,0,0,,Basketball
