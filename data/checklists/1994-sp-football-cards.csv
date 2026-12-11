@@ -1,0 +1,244 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Premier Prospects,Dan Wilkinson,,TRUE,FALSE,FALSE,,Football
+2,Premier Prospects,Heath Shuler,,TRUE,FALSE,FALSE,,Football
+3,Premier Prospects,Marshall Faulk,,TRUE,FALSE,FALSE,,Football
+4,Premier Prospects,Willie McGinest,,TRUE,FALSE,FALSE,,Football
+5,Premier Prospects,Trent Dilfer,,TRUE,FALSE,FALSE,,Football
+6,Premier Prospects,Bryant Young,,TRUE,FALSE,FALSE,,Football
+7,Premier Prospects,Antonio Langham,,TRUE,FALSE,FALSE,,Football
+8,Premier Prospects,John Thierry,,TRUE,FALSE,FALSE,,Football
+9,Premier Prospects,Aaron Glenn,,TRUE,FALSE,FALSE,,Football
+10,Premier Prospects,Charles Johnson,,TRUE,FALSE,FALSE,,Football
+11,Premier Prospects,Dewayne Washington,,TRUE,FALSE,FALSE,,Football
+12,Premier Prospects,Johnnie Morton,,TRUE,FALSE,FALSE,,Football
+13,Premier Prospects,Greg Hill,,TRUE,FALSE,FALSE,,Football
+14,Premier Prospects,William Floyd,,TRUE,FALSE,FALSE,,Football
+15,Premier Prospects,Derrick Alexander,,TRUE,FALSE,FALSE,,Football
+16,Premier Prospects,Darnay Scott,,TRUE,FALSE,FALSE,,Football
+17,Premier Prospects,Errict Rhett,,TRUE,FALSE,FALSE,,Football
+18,Premier Prospects,Charlie Garner,,TRUE,FALSE,FALSE,,Football
+19,Premier Prospects,Thomas Lewis,,TRUE,FALSE,FALSE,,Football
+20,Premier Prospects,David Palmer,,TRUE,FALSE,FALSE,,Football
+21,Base,Andre Reed,,FALSE,FALSE,FALSE,,Football
+22,Base,Thurman Thomas,,FALSE,FALSE,FALSE,,Football
+23,Base,Bruce Smith,,FALSE,FALSE,FALSE,,Football
+24,Base,Jim Kelly,,FALSE,FALSE,FALSE,,Football
+25,Base,Cornelius Bennett,,FALSE,FALSE,FALSE,,Football
+26,Base,Bucky Brooks,,TRUE,FALSE,FALSE,,Football
+27,Base,Jeff Burris,,TRUE,FALSE,FALSE,,Football
+28,Base,Jim Harbaugh,,FALSE,FALSE,FALSE,,Football
+29,Base,Tony Bennett,,FALSE,FALSE,FALSE,,Football
+30,Base,Quentin Coryatt,,FALSE,FALSE,FALSE,,Football
+31,Base,Floyd Turner,,FALSE,FALSE,FALSE,,Football
+32,Base,Roosevelt Potts,,FALSE,FALSE,FALSE,,Football
+33,Base,Jeff Herrod,,FALSE,FALSE,FALSE,,Football
+34,Base,Irving Fryar,,FALSE,FALSE,FALSE,,Football
+35,Base,Bryan Cox,,FALSE,FALSE,FALSE,,Football
+36,Base,Dan Marino,,FALSE,FALSE,FALSE,,Football
+37,Base,Terry Kirby,,FALSE,FALSE,FALSE,,Football
+38,Base,Michael Stewart,,FALSE,FALSE,FALSE,,Football
+39,Base,Bernie Kosar,,FALSE,FALSE,FALSE,,Football
+40,Base,Aubrey Beavers,,TRUE,FALSE,FALSE,,Football
+41,Base,Vincent Brisby,,FALSE,FALSE,FALSE,,Football
+42,Base,Ben Coates,,FALSE,FALSE,FALSE,,Football
+43,Base,Drew Bledsoe,,FALSE,FALSE,FALSE,,Football
+44,Base,Marion Butts,,FALSE,FALSE,FALSE,,Football
+45,Base,Chris Slade,,FALSE,FALSE,FALSE,,Football
+46,Base,Michael Timpson,,FALSE,FALSE,FALSE,,Football
+47,Base,Ray Crittenden,,TRUE,FALSE,FALSE,,Football
+48,Base,Rob Moore,,FALSE,FALSE,FALSE,,Football
+49,Base,Johnny Mitchell,,FALSE,FALSE,FALSE,,Football
+50,Base,Art Monk,,FALSE,FALSE,FALSE,,Football
+51,Base,Boomer Esiason,,FALSE,FALSE,FALSE,,Football
+52,Base,Ronnie Lott,,FALSE,FALSE,FALSE,,Football
+53,Base,Ryan Yarborough,,TRUE,FALSE,FALSE,,Football
+54,Base,Carl Pickens,,FALSE,FALSE,FALSE,,Football
+55,Base,David Klingler,,FALSE,FALSE,FALSE,,Football
+56,Base,Harold Green,,FALSE,FALSE,FALSE,,Football
+57,Base,John Copeland,,FALSE,FALSE,FALSE,,Football
+58,Base,Louis Oliver,,FALSE,FALSE,FALSE,,Football
+59,Base,Corey Sawyer,,FALSE,FALSE,FALSE,,Football
+60,Base,Michael Jackson,,FALSE,FALSE,FALSE,,Football
+61,Base,Mark Rypien,,FALSE,FALSE,FALSE,,Football
+62,Base,Vinny Testaverde,,FALSE,FALSE,FALSE,,Football
+63,Base,Eric Metcalf,,FALSE,FALSE,FALSE,,Football
+64,Base,Eric Turner,,FALSE,FALSE,FALSE,,Football
+65,Base,Haywood Jeffires,,FALSE,FALSE,FALSE,,Football
+66,Base,Micheal Barrow,,FALSE,FALSE,FALSE,,Football
+67,Base,Cody Carlson,,FALSE,FALSE,FALSE,,Football
+68,Base,Gary Brown,,FALSE,FALSE,FALSE,,Football
+69,Base,Bucky Richardson,,FALSE,FALSE,FALSE,,Football
+70,Base,Al Smith,,FALSE,FALSE,FALSE,,Football
+71,Base,Eric Green,,FALSE,FALSE,FALSE,,Football
+72,Base,Neil O'Donnell,,FALSE,FALSE,FALSE,,Football
+73,Base,Barry Foster,,FALSE,FALSE,FALSE,,Football
+74,Base,Greg Lloyd,,FALSE,FALSE,FALSE,,Football
+75,Base,Rod Woodson,,FALSE,FALSE,FALSE,,Football
+76,Base,Bam Morris,,TRUE,FALSE,FALSE,,Football
+77,Base,John L. Williams,,FALSE,FALSE,FALSE,,Football
+78,Base,Anthony Miller,,FALSE,FALSE,FALSE,,Football
+79,Base,Mike Pritchard,,FALSE,FALSE,FALSE,,Football
+80,Base,John Elway,,FALSE,FALSE,FALSE,,Football
+81,Base,Shannon Sharpe,,FALSE,FALSE,FALSE,,Football
+82,Base,Steve Atwater,,FALSE,FALSE,FALSE,,Football
+83,Base,Simon Fletcher,,FALSE,FALSE,FALSE,,Football
+84,Base,Glyn Milburn,,FALSE,FALSE,FALSE,,Football
+85,Base,Mark Collins,,FALSE,FALSE,FALSE,,Football
+86,Base,Keith Cash,,FALSE,FALSE,FALSE,,Football
+87,Base,Willie Davis,,FALSE,FALSE,FALSE,,Football
+88,Base,Joe Montana,,FALSE,FALSE,FALSE,,Football
+89,Base,Marcus Allen,,FALSE,FALSE,FALSE,,Football
+90,Base,Neil Smith,,FALSE,FALSE,FALSE,,Football
+91,Base,Derrick Thomas,,FALSE,FALSE,FALSE,,Football
+92,Base,Tim Brown,,FALSE,FALSE,FALSE,,Football
+93,Base,Jeff Hostetler,,FALSE,FALSE,FALSE,,Football
+94,Base,Terry McDaniel,,FALSE,FALSE,FALSE,,Football
+95,Base,Rocket Ismail,,FALSE,FALSE,FALSE,,Football
+96,Base,Rob Fredrickson,,TRUE,FALSE,FALSE,,Football
+97,Base,Harvey Williams,,FALSE,FALSE,FALSE,,Football
+98,Base,Steve Wisniewski,,FALSE,FALSE,FALSE,,Football
+99,Base,Stan Humphries,,FALSE,FALSE,FALSE,,Football
+100,Base,Natrone Means,,FALSE,FALSE,FALSE,,Football
+101,Base,Leslie O'Neal,,FALSE,FALSE,FALSE,,Football
+102,Base,Junior Seau,,FALSE,FALSE,FALSE,,Football
+103,Base,Ronnie Harmon,,FALSE,FALSE,FALSE,,Football
+104,Base,Shawn Jefferson,,FALSE,FALSE,FALSE,,Football
+105,Base,Howard Ballard,,FALSE,FALSE,FALSE,,Football
+106,Base,Rick Mirer,,FALSE,FALSE,FALSE,,Football
+107,Base,Cortez Kennedy,,FALSE,FALSE,FALSE,,Football
+108,Base,Chris Warren,,FALSE,FALSE,FALSE,,Football
+109,Base,Brian Blades,,FALSE,FALSE,FALSE,,Football
+110,Base,Sam Adams,,TRUE,FALSE,FALSE,,Football
+111,Base,Gary Clark,,FALSE,FALSE,FALSE,,Football
+112,Base,Steve Beuerlein,,FALSE,FALSE,FALSE,,Football
+113,Base,Ronald Moore,,FALSE,FALSE,FALSE,,Football
+114,Base,Eric Swann,,FALSE,FALSE,FALSE,,Football
+115,Base,Clyde Simmons,,FALSE,FALSE,FALSE,,Football
+116,Base,Seth Joyner,,FALSE,FALSE,FALSE,,Football
+117,Base,Troy Aikman,,FALSE,FALSE,FALSE,,Football
+118,Base,Charles Haley,,FALSE,FALSE,FALSE,,Football
+119,Base,Alvin Harper,,FALSE,FALSE,FALSE,,Football
+120,Base,Michael Irvin,,FALSE,FALSE,FALSE,,Football
+121,Base,Daryl Johnston,,FALSE,FALSE,FALSE,,Football
+122,Base,Emmitt Smith,,FALSE,FALSE,FALSE,,Football
+123,Base,Shante Carver,,TRUE,FALSE,FALSE,,Football
+124,Base,Dave Brown,,FALSE,FALSE,FALSE,,Football
+125,Base,Rodney Hampton,,FALSE,FALSE,FALSE,,Football
+126,Base,Dave Meggett,,FALSE,FALSE,FALSE,,Football
+127,Base,Chris Calloway,,FALSE,FALSE,FALSE,,Football
+128,Base,Mike Sherrard,,FALSE,FALSE,FALSE,,Football
+129,Base,Carlton Bailey,,FALSE,FALSE,FALSE,,Football
+130,Base,Randall Cunningham,,FALSE,FALSE,FALSE,,Football
+131,Base,William Fuller,,FALSE,FALSE,FALSE,,Football
+132,Base,Eric Allen,,FALSE,FALSE,FALSE,,Football
+133,Base,Calvin Williams,,FALSE,FALSE,FALSE,,Football
+134,Base,Herschel Walker,,FALSE,FALSE,FALSE,,Football
+135,Base,Bernard Williams,,TRUE,FALSE,FALSE,,Football
+136,Base,Henry Ellard,,FALSE,FALSE,FALSE,,Football
+137,Base,Ethan Horton,,FALSE,FALSE,FALSE,,Football
+138,Base,Desmond Howard,,FALSE,FALSE,FALSE,,Football
+139,Base,Reggie Brooks,,FALSE,FALSE,FALSE,,Football
+140,Base,John Friesz,,FALSE,FALSE,FALSE,,Football
+141,Base,Tom Carter,,FALSE,FALSE,FALSE,,Football
+142,Base,Terry Allen,,FALSE,FALSE,FALSE,,Football
+143,Base,Adrian Cooper,,FALSE,FALSE,FALSE,,Football
+144,Base,Qadry Ismail,,FALSE,FALSE,FALSE,,Football
+145,Base,Warren Moon,,FALSE,FALSE,FALSE,,Football
+146,Base,Henry Thomas,,FALSE,FALSE,FALSE,,Football
+147,Base,Todd Steussie,,TRUE,FALSE,FALSE,,Football
+148,Base,Cris Carter,,FALSE,FALSE,FALSE,,Football
+149,Base,Andy Heck,,FALSE,FALSE,FALSE,,Football
+150,Base,Curtis Conway,,FALSE,FALSE,FALSE,,Football
+151,Base,Erik Kramer,,FALSE,FALSE,FALSE,,Football
+152,Base,Lewis Tillman,,FALSE,FALSE,FALSE,,Football
+153,Base,Dante Jones,,FALSE,FALSE,FALSE,,Football
+154,Base,Alonzo Spellman,,FALSE,FALSE,FALSE,,Football
+155,Base,Herman Moore,,FALSE,FALSE,FALSE,,Football
+156,Base,Broderick Thomas,,FALSE,FALSE,FALSE,,Football
+157,Base,Scott Mitchell,,FALSE,FALSE,FALSE,,Football
+158,Base,Barry Sanders,,FALSE,FALSE,FALSE,,Football
+159,Base,Chris Spielman,,FALSE,FALSE,FALSE,,Football
+160,Base,Pat Swilling,,FALSE,FALSE,FALSE,,Football
+161,Base,Bennie Blades,,FALSE,FALSE,FALSE,,Football
+162,Base,Sterling Sharpe,,FALSE,FALSE,FALSE,,Football
+163,Base,Brett Favre,,FALSE,FALSE,FALSE,,Football
+164,Base,Reggie Cobb,,FALSE,FALSE,FALSE,,Football
+165,Base,Reggie White,,FALSE,FALSE,FALSE,,Football
+166,Base,Sean Jones,,FALSE,FALSE,FALSE,,Football
+167,Base,George Teague,,FALSE,FALSE,FALSE,,Football
+168,Base,LeShon Johnson,,TRUE,FALSE,FALSE,,Football
+169,Base,Courtney Hawkins,,FALSE,FALSE,FALSE,,Football
+170,Base,Jackie Harris,,FALSE,FALSE,FALSE,,Football
+171,Base,Craig Erickson,,FALSE,FALSE,FALSE,,Football
+172,Base,Santana Dotson,,FALSE,FALSE,FALSE,,Football
+173,Base,Eric Curry,,FALSE,FALSE,FALSE,,Football
+174,Base,Hardy Nickerson,,FALSE,FALSE,FALSE,,Football
+175,Base,Derek Brown,,FALSE,FALSE,FALSE,,Football
+176,Base,Jim Everett,,FALSE,FALSE,FALSE,,Football
+177,Base,Michael Haynes,,FALSE,FALSE,FALSE,,Football
+178,Base,Tyrone Hughes,,FALSE,FALSE,FALSE,,Football
+179,Base,Wayne Martin,,FALSE,FALSE,FALSE,,Football
+180,Base,Willie Roaf,,FALSE,FALSE,FALSE,,Football
+181,Base,Irv Smith,,FALSE,FALSE,FALSE,,Football
+182,Base,Jeff George,,FALSE,FALSE,FALSE,,Football
+183,Base,Andre Rison,,FALSE,FALSE,FALSE,,Football
+184,Base,Erric Pegram,,FALSE,FALSE,FALSE,,Football
+185,Base,Bert Emanuel,,TRUE,FALSE,FALSE,,Football
+186,Base,Chris Doleman,,FALSE,FALSE,FALSE,,Football
+187,Base,Ron George,,FALSE,FALSE,FALSE,,Football
+188,Base,Chris Miller,,FALSE,FALSE,FALSE,,Football
+189,Base,Troy Drayton,,FALSE,FALSE,FALSE,,Football
+190,Base,Chris Chandler,,FALSE,FALSE,FALSE,,Football
+191,Base,Jerome Bettis,,FALSE,FALSE,FALSE,,Football
+192,Base,Jimmie Jones,,FALSE,FALSE,FALSE,,Football
+193,Base,Sean Gilbert,,FALSE,FALSE,FALSE,,Football
+194,Base,Jerry Rice,,FALSE,FALSE,FALSE,,Football
+195,Base,Brent Jones,,FALSE,FALSE,FALSE,,Football
+196,Base,Deion Sanders,,FALSE,FALSE,FALSE,,Football
+197,Base,Steve Young,,FALSE,FALSE,FALSE,,Football
+198,Base,Ricky Watters,,FALSE,FALSE,FALSE,,Football
+199,Base,Dana Stubblefield,,FALSE,FALSE,FALSE,,Football
+200,Base,Ken Norton Jr.,,FALSE,FALSE,FALSE,,Football
+PB1,All-Pro Holoviews,Jamir Miller,,FALSE,FALSE,FALSE,,Football
+PB2,All-Pro Holoviews,Andre Rison,,FALSE,FALSE,FALSE,,Football
+PB3,All-Pro Holoviews,Bucky Brooks,,FALSE,FALSE,FALSE,,Football
+PB4,All-Pro Holoviews,Thurman Thomas,,FALSE,FALSE,FALSE,,Football
+PB5,All-Pro Holoviews,John Thierry,,FALSE,FALSE,FALSE,,Football
+PB6,All-Pro Holoviews,Dan Wilkinson,,FALSE,FALSE,FALSE,,Football
+PB7,All-Pro Holoviews,Darnay Scott,,FALSE,FALSE,FALSE,,Football
+PB8,All-Pro Holoviews,Antonio Langham,,FALSE,FALSE,FALSE,,Football
+PB9,All-Pro Holoviews,Troy Aikman,,FALSE,FALSE,FALSE,,Football
+PB10,All-Pro Holoviews,Emmitt Smith,,FALSE,FALSE,FALSE,,Football
+PB11,All-Pro Holoviews,John Elway,,FALSE,FALSE,FALSE,,Football
+PB12,All-Pro Holoviews,Barry Sanders,,FALSE,FALSE,FALSE,,Football
+PB13,All-Pro Holoviews,Johnnie Morton,,FALSE,FALSE,FALSE,,Football
+PB14,All-Pro Holoviews,Reggie White,,FALSE,FALSE,FALSE,,Football
+PB15,All-Pro Holoviews,Brett Favre,,FALSE,FALSE,FALSE,,Football
+PB16,All-Pro Holoviews,LeShon Johnson,,FALSE,FALSE,FALSE,,Football
+PB17,All-Pro Holoviews,Joe Montana,,FALSE,FALSE,FALSE,,Football
+PB18,All-Pro Holoviews,Greg Hill,,FALSE,FALSE,FALSE,,Football
+PB19,All-Pro Holoviews,Calvin Jones,,FALSE,FALSE,FALSE,,Football
+PB20,All-Pro Holoviews,Tim Brown,,FALSE,FALSE,FALSE,,Football
+PB21,All-Pro Holoviews,Isaac Bruce,,FALSE,FALSE,FALSE,,Football
+PB22,All-Pro Holoviews,Jerome Bettis,,FALSE,FALSE,FALSE,,Football
+PB23,All-Pro Holoviews,Dan Marino,,FALSE,FALSE,FALSE,,Football
+PB24,All-Pro Holoviews,O.J. McDuffie,,FALSE,FALSE,FALSE,,Football
+PB25,All-Pro Holoviews,Willie McGinest,,FALSE,FALSE,FALSE,,Football
+PB26,All-Pro Holoviews,Mario Bates,,FALSE,FALSE,FALSE,,Football
+PB27,All-Pro Holoviews,Rodney Hampton,,FALSE,FALSE,FALSE,,Football
+PB28,All-Pro Holoviews,Thomas Lewis,,FALSE,FALSE,FALSE,,Football
+PB29,All-Pro Holoviews,Aaron Glenn,,FALSE,FALSE,FALSE,,Football
+PB30,All-Pro Holoviews,Barry Foster,,FALSE,FALSE,FALSE,,Football
+PB31,All-Pro Holoviews,Charles Johnson,,FALSE,FALSE,FALSE,,Football
+PB32,All-Pro Holoviews,Steve Young,,FALSE,FALSE,FALSE,,Football
+PB33,All-Pro Holoviews,Jerry Rice,,FALSE,FALSE,FALSE,,Football
+PB34,All-Pro Holoviews,Bryant Young,,FALSE,FALSE,FALSE,,Football
+PB35,All-Pro Holoviews,William Floyd,,FALSE,FALSE,FALSE,,Football
+PB36,All-Pro Holoviews,Sam Adams,,FALSE,FALSE,FALSE,,Football
+PB37,All-Pro Holoviews,Rick Mirer,,FALSE,FALSE,FALSE,,Football
+PB38,All-Pro Holoviews,Errict Rhett,,FALSE,FALSE,FALSE,,Football
+PB39,All-Pro Holoviews,Reggie Brooks,,FALSE,FALSE,FALSE,,Football
+PB40,All-Pro Holoviews,Heath Shuler,,FALSE,FALSE,FALSE,,Football
+RB1,Record Breakers,Dan Marino,,FALSE,FALSE,FALSE,Celebrates Marino's 300th career touchdown pass.,Football
+RB2,Record Breakers,Jerry Rice,,FALSE,FALSE,FALSE,Celebrates Rice's 127th career touchdown.,Football
+19,Promo,Joe Montana,,FALSE,FALSE,FALSE,Promo-only card reusing card number 19 with a different player than the base-set #19.,Football
