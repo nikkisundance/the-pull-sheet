@@ -31,6 +31,7 @@ urlpatterns = [
     path('cards/<int:pk>/', views.CardDetailRedirectView.as_view(), name='card_detail_legacy'),
     path('cards/<int:pk>-<slug:slug>/', views.CardDetailView.as_view(), name='card_detail'),
     path('about/', TemplateView.as_view(template_name='cards/about.html'), name='about'),
+    path('guide/', TemplateView.as_view(template_name='cards/guide.html'), name='guide'),
     path('privacy/', TemplateView.as_view(template_name='cards/privacy.html'), name='privacy'),
     path('ads.txt', ads_txt, name='ads_txt'),
     path('robots.txt', robots_txt, name='robots_txt'),
