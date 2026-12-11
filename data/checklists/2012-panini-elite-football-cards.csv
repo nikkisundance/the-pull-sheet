@@ -1,0 +1,393 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,Larry Fitzgerald,,False,False,False,,Football
+2,Base,Beanie Wells,,False,False,False,,Football
+3,Base,Kevin Kolb,,False,False,False,,Football
+4,Base,Michael Turner,,False,False,False,,Football
+5,Base,Julio Jones,,False,False,False,,Football
+6,Base,Roddy White,,False,False,False,,Football
+7,Base,Matt Ryan,,False,False,False,,Football
+8,Base,Ray Lewis,,False,False,False,,Football
+9,Base,Ray Rice,,False,False,False,,Football
+10,Base,Anquan Boldin,,False,False,False,,Football
+11,Base,Joe Flacco,,False,False,False,,Football
+12,Base,Ryan Fitzpatrick,,False,False,False,,Football
+13,Base,Fred Jackson,,False,False,False,,Football
+14,Base,Steve Johnson,,False,False,False,,Football
+15,Base,Cam Newton,,False,False,False,,Football
+16,Base,DeAngelo Williams,,False,False,False,,Football
+17,Base,Steve Smith,,False,False,False,,Football
+18,Base,Brian Urlacher,,False,False,False,,Football
+19,Base,Jay Cutler,,False,False,False,,Football
+20,Base,Devin Hester,,False,False,False,,Football
+21,Base,Matt Forte,,False,False,False,,Football
+22,Base,Andy Dalton,,False,False,False,,Football
+23,Base,Greg Little,,False,False,False,,Football
+24,Base,A.J. Green,,False,False,False,,Football
+25,Base,Colt McCoy,,False,False,False,,Football
+26,Base,Peyton Hillis,,False,False,False,,Football
+27,Base,DeMarcus Ware,,False,False,False,,Football
+28,Base,Tony Romo,,False,False,False,,Football
+29,Base,DeMarco Murray,,False,False,False,,Football
+30,Base,Jason Witten,,False,False,False,,Football
+31,Base,Von Miller,,False,False,False,,Football
+32,Base,Tim Tebow,,False,False,False,,Football
+33,Base,Willis McGahee,,False,False,False,,Football
+34,Base,Ndamukong Suh,,False,False,False,,Football
+35,Base,Matthew Stafford,,False,False,False,,Football
+36,Base,Calvin Johnson Jr.,,False,False,False,,Football
+37,Base,Charles Woodson,,False,False,False,,Football
+38,Base,Clay Matthews,,False,False,False,,Football
+39,Base,Aaron Rodgers,,False,False,False,,Football
+40,Base,Greg Jennings,,False,False,False,,Football
+41,Base,Andre Johnson,,False,False,False,,Football
+42,Base,Arian Foster,,False,False,False,,Football
+43,Base,Matt Schaub,,False,False,False,,Football
+44,Base,Reggie Wayne,,False,False,False,,Football
+45,Base,Peyton Manning,,False,False,False,,Football
+46,Base,Maurice Jones-Drew,,False,False,False,,Football
+47,Base,Blaine Gabbert,,False,False,False,,Football
+48,Base,Jamaal Charles,,False,False,False,,Football
+49,Base,Eric Berry,,False,False,False,,Football
+50,Base,Dwayne Bowe,,False,False,False,,Football
+51,Base,Matt Cassel,,False,False,False,,Football
+52,Base,Reggie Bush,,False,False,False,,Football
+53,Base,Brandon Marshall,,False,False,False,,Football
+54,Base,Jared Allen,,False,False,False,,Football
+55,Base,Adrian Peterson,,False,False,False,,Football
+56,Base,Christian Ponder,,False,False,False,,Football
+57,Base,Tom Brady,,False,False,False,,Football
+58,Base,BenJarvus Green-Ellis,,False,False,False,,Football
+59,Base,Rob Gronkowski,,False,False,False,,Football
+60,Base,Wes Welker,,False,False,False,,Football
+61,Base,Drew Brees,,False,False,False,,Football
+62,Base,Darren Sproles,,False,False,False,,Football
+63,Base,Jimmy Graham,,False,False,False,,Football
+64,Base,Marques Colston,,False,False,False,,Football
+65,Base,Eli Manning,,False,False,False,,Football
+66,Base,Brandon Jacobs,,False,False,False,,Football
+67,Base,Victor Cruz,,False,False,False,,Football
+68,Base,Darrelle Revis,,False,False,False,,Football
+69,Base,Mark Sanchez,,False,False,False,,Football
+70,Base,Plaxico Burress,,False,False,False,,Football
+71,Base,Darren McFadden,,False,False,False,,Football
+72,Base,Richard Seymour,,False,False,False,,Football
+73,Base,Carson Palmer,,False,False,False,,Football
+74,Base,Michael Vick,,False,False,False,,Football
+75,Base,LeSean McCoy,,False,False,False,,Football
+76,Base,DeSean Jackson,,False,False,False,,Football
+77,Base,Ben Roethlisberger,,False,False,False,,Football
+78,Base,Rashard Mendenhall,,False,False,False,,Football
+79,Base,Troy Polamalu,,False,False,False,,Football
+80,Base,Heath Miller,,False,False,False,,Football
+81,Base,Philip Rivers,,False,False,False,,Football
+82,Base,Ryan Mathews,,False,False,False,,Football
+83,Base,Antonio Gates,,False,False,False,,Football
+84,Base,Vincent Jackson,,False,False,False,,Football
+85,Base,Patrick Willis,,False,False,False,,Football
+86,Base,Alex Smith,,False,False,False,,Football
+87,Base,Frank Gore,,False,False,False,,Football
+88,Base,Vernon Davis,,False,False,False,,Football
+89,Base,Tarvaris Jackson,,False,False,False,,Football
+90,Base,Marshawn Lynch,,False,False,False,,Football
+91,Base,Steven Jackson,,False,False,False,,Football
+92,Base,James Laurinaitis,,False,False,False,,Football
+93,Base,Sam Bradford,,False,False,False,,Football
+94,Base,LeGarrette Blount,,False,False,False,,Football
+95,Base,Josh Freeman,,False,False,False,,Football
+96,Base,Matt Hasselbeck,,False,False,False,,Football
+97,Base,Chris Johnson,,False,False,False,,Football
+98,Base,Nate Washington,,False,False,False,,Football
+99,Base,Brian Orakpo,,False,False,False,,Football
+100,Base,Roy Helu Jr.,,False,False,False,,Football
+101,Rookie Base,Andrew Luck,,True,False,False,Numbered to /699.,Football
+102,Rookie Base,Robert Griffin III,,True,False,False,Numbered to /699.,Football
+103,Rookie Base,Matt Kalil,,True,False,False,Numbered to /799.,Football
+104,Rookie Base,Morris Claiborne,,True,False,False,Numbered to /799.,Football
+105,Rookie Base,Justin Blackmon,,True,False,False,Numbered to /699.,Football
+106,Rookie Base,Trent Richardson,,True,False,False,Numbered to /699.,Football
+107,Rookie Base,Riley Reiff,,True,False,False,Numbered to /999.,Football
+108,Rookie Base,Quinton Coples,,True,False,False,Numbered to /999.,Football
+109,Rookie Base,Melvin Ingram,,True,False,False,Numbered to /999.,Football
+110,Rookie Base,Michael Brockers,,True,False,False,Numbered to /999.,Football
+111,Rookie Base,Ryan Tannehill,,True,False,False,Numbered to /699.,Football
+112,Rookie Base,David DeCastro,,True,False,False,Numbered to /999.,Football
+113,Rookie Base,Michael Floyd,,True,False,False,Numbered to /699.,Football
+114,Rookie Base,Luke Kuechly,,True,False,False,Numbered to /999.,Football
+115,Rookie Base,Janoris Jenkins,,True,False,False,Numbered to /999.,Football
+116,Rookie Base,Jonathan Martin,,True,False,False,Numbered to /999.,Football
+117,Rookie Base,Devon Still,,True,False,False,Numbered to /999.,Football
+118,Rookie Base,Dre Kirkpatrick,,True,False,False,Numbered to /999.,Football
+119,Rookie Base,Kendall Wright,,True,False,False,Numbered to /799.,Football
+120,Rookie Base,Fletcher Cox,,True,False,False,Numbered to /999.,Football
+121,Rookie Base,Courtney Upshaw,,True,False,False,Numbered to /999.,Football
+122,Rookie Base,Dontari Poe,,True,False,False,Numbered to /999.,Football
+123,Rookie Base,Rueben Randle,,True,False,False,Numbered to /799.,Football
+124,Rookie Base,Nick Perry,,True,False,False,Numbered to /999.,Football
+125,Rookie Base,Whitney Mercilus,,True,False,False,Numbered to /999.,Football
+126,Rookie Base,Dont'a Hightower,,True,False,False,Numbered to /999.,Football
+127,Rookie Base,Mark Barron,,True,False,False,Numbered to /999.,Football
+128,Rookie Base,Stephen Hill,,True,False,False,Numbered to /799.,Football
+129,Rookie Base,Zach Brown,,True,False,False,Numbered to /999.,Football
+130,Rookie Base,Andre Branch,,True,False,False,Numbered to /999.,Football
+131,Rookie Base,Dwayne Allen,,True,False,False,Numbered to /799.,Football
+132,Rookie Base,David Wilson,,True,False,False,Numbered to /799.,Football
+133,Rookie Base,Lamar Miller,,True,False,False,Numbered to /799.,Football
+134,Rookie Base,Brock Osweiler,,True,False,False,Numbered to /799.,Football
+135,Rookie Base,Lavonte David,,True,False,False,Numbered to /999.,Football
+136,Rookie Base,Alshon Jeffery,,True,False,False,Numbered to /799.,Football
+137,Rookie Base,Bobby Wagner,,True,False,False,Numbered to /999.,Football
+138,Rookie Base,Doug Martin,,True,False,False,Numbered to /799.,Football
+139,Rookie Base,Chris Givens,,True,False,False,Numbered to /799.,Football
+140,Rookie Base,Coby Fleener,,True,False,False,Numbered to /799.,Football
+141,Rookie Base,Brandon Weeden,,True,False,False,Numbered to /699.,Football
+142,Rookie Base,Jared Crick,,True,False,False,Numbered to /999.,Football
+143,Rookie Base,Shea McClellin,,True,False,False,Numbered to /999.,Football
+144,Rookie Base,Ronnell Lewis,,True,False,False,Numbered to /999.,Football
+145,Rookie Base,Orson Charles,,True,False,False,Numbered to /999.,Football
+146,Rookie Base,Vinny Curry,,True,False,False,Numbered to /999.,Football
+147,Rookie Base,Chandler Jones,,True,False,False,Numbered to /999.,Football
+148,Rookie Base,Isaiah Pead,,True,False,False,Numbered to /799.,Football
+149,Rookie Base,George Iloka,,True,False,False,Numbered to /999.,Football
+150,Rookie Base,Mohamed Sanu,,True,False,False,Numbered to /799.,Football
+151,Rookie Base,Nick Toon,,True,False,False,Numbered to /799.,Football
+152,Rookie Base,LaMichael James,,True,False,False,Numbered to /799.,Football
+153,Rookie Base,Kirk Cousins,,True,False,False,Numbered to /999.,Football
+154,Rookie Base,T.J. Graham,,True,False,False,Numbered to /799.,Football
+155,Rookie Base,Mychal Kendricks,,True,False,False,Numbered to /999.,Football
+156,Rookie Base,Juron Criner,,True,False,False,Numbered to /999.,Football
+157,Rookie Base,Stephon Gilmore,,True,False,False,Numbered to /999.,Football
+158,Rookie Base,Bernard Pierce,,True,False,False,Numbered to /799.,Football
+159,Rookie Base,Ladarius Green,,True,False,False,Numbered to /999.,Football
+160,Rookie Base,Cyrus Gray,,True,False,False,Numbered to /999.,Football
+161,Rookie Base,Brian Quick,,True,False,False,Numbered to /799.,Football
+162,Rookie Base,Nick Foles,,True,False,False,Numbered to /799.,Football
+163,Rookie Base,Ronnie Hillman,,True,False,False,Numbered to /799.,Football
+164,Rookie Base,Michael Egnew,,True,False,False,Numbered to /799.,Football
+165,Rookie Base,Keshawn Martin,,True,False,False,Numbered to /999.,Football
+166,Rookie Base,Chris Rainey,,True,False,False,Numbered to /999.,Football
+167,Rookie Base,Joe Adams,,True,False,False,Numbered to /799.,Football
+168,Rookie Base,Marvin Jones,,True,False,False,Numbered to /999.,Football
+169,Rookie Base,Ryan Lindley,,True,False,False,Numbered to /999.,Football
+170,Rookie Base,Greg Childs,,True,False,False,Numbered to /999.,Football
+171,Rookie Base,Jarius Wright,,True,False,False,Numbered to /799.,Football
+172,Rookie Base,Michael Smith,,True,False,False,Numbered to /999.,Football
+173,Rookie Base,Tommy Streeter,,True,False,False,Numbered to /999.,Football
+174,Rookie Base,Robert Turbin,,True,False,False,Numbered to /799.,Football
+175,Rookie Base,A.J. Jenkins,,True,False,False,Numbered to /799.,Football
+176,Rookie Base,DeVier Posey,,True,False,False,Numbered to /799.,Football
+177,Rookie Base,Bryce Brown,,True,False,False,Numbered to /999.,Football
+178,Rookie Base,Dan Herron,,True,False,False,Numbered to /999.,Football
+179,Rookie Base,Vick Ballard,,True,False,False,Numbered to /999.,Football
+180,Rookie Base,T.Y. Hilton,,True,False,False,Numbered to /999.,Football
+181,Rookie Base,Bruce Irvin,,True,False,False,Numbered to /999.,Football
+182,Rookie Base,Marvin McNutt,,True,False,False,Numbered to /999.,Football
+183,Rookie Base,Terrance Ganaway,,True,False,False,Numbered to /999.,Football
+184,Rookie Base,B.J. Coleman,,True,False,False,Numbered to /999.,Football
+185,Rookie Base,Alfred Morris,,True,False,False,Numbered to /999.,Football
+186,Rookie Base,Jeff Fuller,,True,False,False,Numbered to /999.,Football
+187,Rookie Base,Rishard Matthews,,True,False,False,Numbered to /999.,Football
+188,Rookie Base,B.J. Cunningham,,True,False,False,Numbered to /799.,Football
+189,Rookie Base,Ryan Broyles,,True,False,False,Numbered to /799.,Football
+190,Rookie Base,Russell Wilson,,True,False,False,Numbered to /799.,Football
+191,Rookie Base,Devon Wylie,,True,False,False,Numbered to /999.,Football
+192,Rookie Base,LaVon Brazill,,True,False,False,Numbered to /999.,Football
+193,Rookie Base,Travis Benjamin,,True,False,False,Numbered to /999.,Football
+194,Rookie Base,Kevin Zeitler,,True,False,False,Numbered to /999.,Football
+195,Rookie Base,Chandler Harnish,,True,False,False,Numbered to /999.,Football
+196,Rookie Base,Marc Tyler,,True,False,False,Numbered to /999.,Football
+197,Rookie Base,Harrison Smith,,True,False,False,Numbered to /999.,Football
+198,Rookie Base,Danny Coale,,True,False,False,Numbered to /999.,Football
+199,Rookie Base,Kellen Moore,,True,False,False,Numbered to /999.,Football
+200,Rookie Base,Case Keenum,,True,False,False,Numbered to /999.,Football
+1,Passing the Torch Autographs,Dan Marino;Drew Brees,,False,True,False,Dual on-card autograph. Numbered to /20.,Football
+2,Passing the Torch Autographs,Kellen Winslow;Rob Gronkowski,,False,True,False,Dual on-card autograph. Numbered to /20.,Football
+3,Passing the Torch Autographs,Cam Newton;Sam Bradford,,False,True,False,Dual on-card autograph. Numbered to /5.,Football
+4,Passing the Torch Autographs,Doug Williams;Robert Griffin III,,False,True,False,Dual on-card autograph. Numbered to /25.,Football
+5,Passing the Torch Autographs,Cam Newton;Robert Griffin III,,False,True,False,Dual on-card autograph. Numbered to /5.,Football
+6,Passing the Torch Autographs,Darren Sproles;Derrick Mason,,False,True,False,Dual on-card autograph. Numbered to /5.,Football
+7,Passing the Torch Autographs,Aaron Rodgers;Peyton Manning,,False,True,False,Dual on-card autograph. Numbered to /5.,Football
+8,Passing the Torch Autographs,Andy Dalton;Boomer Esiason,,False,True,False,Dual on-card autograph. Numbered to /20.,Football
+9,Passing the Torch Autographs,Fred Taylor;Maurice Jones-Drew,,False,True,False,Dual on-card autograph. Numbered to /20.,Football
+10,Passing the Torch Autographs,Donald Driver;James Lofton,,False,True,False,Dual on-card autograph. Numbered to /20.,Football
+11,Passing the Torch Autographs,Andrew Luck;Peyton Manning,,False,True,False,Dual on-card autograph. Numbered to /20.,Football
+12,Passing the Torch Autographs,DeMarco Murray;Emmitt Smith,,False,True,False,Dual on-card autograph. Numbered to /20.,Football
+13,Passing the Torch Autographs,Bill Romanowski;Von Miller,,False,True,False,Dual on-card autograph. Numbered to /20.,Football
+14,Passing the Torch Autographs,Andre Rison;Julio Jones,,False,True,False,Dual on-card autograph. Numbered to /5.,Football
+15,Passing the Torch Autographs,A.J. Green;Chad Ochocinco,,False,True,False,Dual on-card autograph. Numbered to /20.,Football
+16,Passing the Torch Autographs,Carson Palmer;Jim Plunkett,,False,True,False,Dual on-card autograph. Numbered to /20.,Football
+17,Passing the Torch Autographs,Calvin Johnson Jr.;Herman Moore,,False,True,False,Dual on-card autograph. Numbered to /5.,Football
+18,Passing the Torch Autographs,Anquan Boldin;Torrey Smith,,False,True,False,Dual on-card autograph. Numbered to /5.,Football
+19,Passing the Torch Autographs,Christian Ponder;Fran Tarkenton,,False,True,False,Dual on-card autograph. Numbered to /20.,Football
+20,Passing the Torch Autographs,John Elway;Peyton Manning,,False,True,False,Dual on-card autograph. Numbered to /20.,Football
+1,Craftsmen Silver,Andre Johnson,,False,False,False,,Football
+2,Craftsmen Silver,Ben Roethlisberger,,False,False,False,,Football
+3,Craftsmen Silver,Wes Welker,,False,False,False,,Football
+4,Craftsmen Silver,Reggie Wayne,,False,False,False,,Football
+5,Craftsmen Silver,Julio Jones,,False,False,False,,Football
+6,Craftsmen Silver,Darren McFadden,,False,False,False,,Football
+7,Craftsmen Silver,Peyton Manning,,False,False,False,,Football
+8,Craftsmen Silver,Hakeem Nicks,,False,False,False,,Football
+9,Craftsmen Silver,Miles Austin,,False,False,False,,Football
+10,Craftsmen Silver,Jason Witten,,False,False,False,,Football
+11,Craftsmen Silver,Michael Turner,,False,False,False,,Football
+12,Craftsmen Silver,Tony Romo,,False,False,False,,Football
+13,Craftsmen Silver,A.J. Green,,False,False,False,,Football
+14,Craftsmen Silver,Frank Gore,,False,False,False,,Football
+15,Craftsmen Silver,Darren Sproles,,False,False,False,,Football
+1,Elite Series Silver,Calvin Johnson Jr.,,False,False,False,,Football
+2,Elite Series Silver,Greg Jennings,,False,False,False,,Football
+3,Elite Series Silver,Rob Gronkowski,,False,False,False,,Football
+4,Elite Series Silver,Chris Johnson,,False,False,False,,Football
+5,Elite Series Silver,Arian Foster,,False,False,False,,Football
+6,Elite Series Silver,DeAngelo Williams,,False,False,False,,Football
+7,Elite Series Silver,Drew Brees,,False,False,False,,Football
+8,Elite Series Silver,Aaron Rodgers,,False,False,False,,Football
+9,Elite Series Silver,Ray Rice,,False,False,False,,Football
+10,Elite Series Silver,Antonio Gates,,False,False,False,,Football
+11,Elite Series Silver,Matt Ryan,,False,False,False,,Football
+12,Elite Series Silver,Wes Welker,,False,False,False,,Football
+13,Elite Series Silver,Larry Fitzgerald,,False,False,False,,Football
+14,Elite Series Silver,Eli Manning,,False,False,False,,Football
+15,Elite Series Silver,DeSean Jackson,,False,False,False,,Football
+16,Elite Series Silver,Tom Brady,,False,False,False,,Football
+17,Elite Series Silver,Dwayne Bowe,,False,False,False,,Football
+18,Elite Series Silver,Michael Vick,,False,False,False,,Football
+19,Elite Series Silver,Cam Newton,,False,False,False,,Football
+20,Elite Series Silver,Maurice Jones-Drew,,False,False,False,,Football
+1,Hit List Silver,London Fletcher,,False,False,False,,Football
+2,Hit List Silver,D'Qwell Jackson,,False,False,False,,Football
+3,Hit List Silver,Chad Greenway,,False,False,False,,Football
+4,Hit List Silver,James Laurinaitis,,False,False,False,,Football
+5,Hit List Silver,Clay Matthews,,False,False,False,,Football
+6,Hit List Silver,Sean Lee,,False,False,False,,Football
+7,Hit List Silver,Curtis Lofton,,False,False,False,,Football
+8,Hit List Silver,Jason Babin,,False,False,False,,Football
+9,Hit List Silver,Jared Allen,,False,False,False,,Football
+10,Hit List Silver,Pat Angerer,,False,False,False,,Football
+11,Hit List Silver,James Anderson,,False,False,False,,Football
+12,Hit List Silver,Chris Long,,False,False,False,,Football
+13,Hit List Silver,Navorro Bowman,,False,False,False,,Football
+14,Hit List Silver,Aldon Smith,,False,False,False,,Football
+15,Hit List Silver,Charles Woodson,,False,False,False,,Football
+16,Hit List Silver,Daryl Washington,,False,False,False,,Football
+17,Hit List Silver,Derrick Johnson,,False,False,False,,Football
+18,Hit List Silver,Desmond Bishop,,False,False,False,,Football
+19,Hit List Silver,Karlos Dansby,,False,False,False,,Football
+20,Hit List Silver,Lance Briggs,,False,False,False,,Football
+1,Prime Numbers Silver,Aaron Rodgers,,False,False,False,,Football
+2,Prime Numbers Silver,Mike Wallace,,False,False,False,,Football
+3,Prime Numbers Silver,Steve Smith,,False,False,False,,Football
+4,Prime Numbers Silver,LeSean McCoy,,False,False,False,,Football
+5,Prime Numbers Silver,Adrian Peterson,,False,False,False,,Football
+6,Prime Numbers Silver,BenJarvus Green-Ellis,,False,False,False,,Football
+7,Prime Numbers Silver,Calvin Johnson Jr.,,False,False,False,,Football
+8,Prime Numbers Silver,Jermichael Finley,,False,False,False,,Football
+9,Prime Numbers Silver,Matthew Stafford,,False,False,False,,Football
+10,Prime Numbers Silver,Jordy Nelson,,False,False,False,,Football
+11,Prime Numbers Silver,Jimmy Graham,,False,False,False,,Football
+12,Prime Numbers Silver,Roddy White,,False,False,False,,Football
+13,Prime Numbers Silver,Eli Manning,,False,False,False,,Football
+14,Prime Numbers Silver,Steven Jackson,,False,False,False,,Football
+15,Prime Numbers Silver,Andy Dalton,,False,False,False,,Football
+16,Prime Numbers Silver,Marshawn Lynch,,False,False,False,,Football
+17,Prime Numbers Silver,Victor Cruz,,False,False,False,,Football
+18,Prime Numbers Silver,Brandon Marshall,,False,False,False,,Football
+19,Prime Numbers Silver,Maurice Jones-Drew,,False,False,False,,Football
+20,Prime Numbers Silver,Ahmad Bradshaw,,False,False,False,,Football
+1,Rookie Elite Series Silver,Andrew Luck,,True,False,False,,Football
+2,Rookie Elite Series Silver,Robert Griffin III,,True,False,False,,Football
+3,Rookie Elite Series Silver,Trent Richardson,,True,False,False,,Football
+4,Rookie Elite Series Silver,Justin Blackmon,,True,False,False,,Football
+5,Rookie Elite Series Silver,Ryan Tannehill,,True,False,False,,Football
+6,Rookie Elite Series Silver,Michael Floyd,,True,False,False,,Football
+7,Rookie Elite Series Silver,Kendall Wright,,True,False,False,,Football
+8,Rookie Elite Series Silver,Brandon Weeden,,True,False,False,,Football
+9,Rookie Elite Series Silver,A.J. Jenkins,,True,False,False,,Football
+10,Rookie Elite Series Silver,Doug Martin,,True,False,False,,Football
+11,Rookie Elite Series Silver,David Wilson,,True,False,False,,Football
+12,Rookie Elite Series Silver,Brian Quick,,True,False,False,,Football
+13,Rookie Elite Series Silver,Coby Fleener,,True,False,False,,Football
+14,Rookie Elite Series Silver,Stephen Hill,,True,False,False,,Football
+15,Rookie Elite Series Silver,Alshon Jeffery,,True,False,False,,Football
+16,Rookie Elite Series Silver,Isaiah Pead,,True,False,False,,Football
+17,Rookie Elite Series Silver,Ryan Broyles,,True,False,False,,Football
+18,Rookie Elite Series Silver,Brock Osweiler,,True,False,False,,Football
+19,Rookie Elite Series Silver,LaMichael James,,True,False,False,,Football
+20,Rookie Elite Series Silver,Rueben Randle,,True,False,False,,Football
+21,Rookie Elite Series Silver,Dwayne Allen,,True,False,False,,Football
+22,Rookie Elite Series Silver,Ronnie Hillman,,True,False,False,,Football
+23,Rookie Elite Series Silver,DeVier Posey,,True,False,False,,Football
+24,Rookie Elite Series Silver,T.J. Graham,,True,False,False,,Football
+25,Rookie Elite Series Silver,Russell Wilson,,True,False,False,,Football
+1,RPS Rookie Inscriptions,Andrew Luck,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+2,RPS Rookie Inscriptions,Robert Griffin III,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+3,RPS Rookie Inscriptions,Trent Richardson,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+4,RPS Rookie Inscriptions,Justin Blackmon,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+5,RPS Rookie Inscriptions,Ryan Tannehill,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+6,RPS Rookie Inscriptions,Michael Floyd,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+7,RPS Rookie Inscriptions,Kendall Wright,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+8,RPS Rookie Inscriptions,Brandon Weeden,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+9,RPS Rookie Inscriptions,A.J. Jenkins,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+10,RPS Rookie Inscriptions,Doug Martin,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+11,RPS Rookie Inscriptions,David Wilson,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+12,RPS Rookie Inscriptions,Alshon Jeffery,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+13,RPS Rookie Inscriptions,Bernard Pierce,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+14,RPS Rookie Inscriptions,Brian Quick,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+15,RPS Rookie Inscriptions,Brock Osweiler,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+16,RPS Rookie Inscriptions,Coby Fleener,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+17,RPS Rookie Inscriptions,DeVier Posey,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+18,RPS Rookie Inscriptions,Dwayne Allen,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+19,RPS Rookie Inscriptions,Isaiah Pead,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+20,RPS Rookie Inscriptions,Chris Givens,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+21,RPS Rookie Inscriptions,Joe Adams,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+22,RPS Rookie Inscriptions,Lamar Miller,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+23,RPS Rookie Inscriptions,LaMichael James,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+24,RPS Rookie Inscriptions,Michael Egnew,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+25,RPS Rookie Inscriptions,Mohamed Sanu,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+26,RPS Rookie Inscriptions,Nick Foles,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+27,RPS Rookie Inscriptions,Nick Toon,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+28,RPS Rookie Inscriptions,Robert Turbin,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+29,RPS Rookie Inscriptions,Ronnie Hillman,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+30,RPS Rookie Inscriptions,Rueben Randle,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+31,RPS Rookie Inscriptions,Russell Wilson,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+32,RPS Rookie Inscriptions,Ryan Broyles,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+33,RPS Rookie Inscriptions,Stephen Hill,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+34,RPS Rookie Inscriptions,T.J. Graham,,True,True,False,"On-card rookie patch inscription, not serial numbered.",Football
+1,Throwback Threads,Marshall Faulk,,False,False,True,Numbered to /199.,Football
+2,Throwback Threads,Steven Jackson,,False,False,True,Numbered to /110.,Football
+3,Throwback Threads,Ozzie Newsome,,False,False,True,Numbered to /199.,Football
+4,Throwback Threads,Tony Gonzalez,,False,False,True,Numbered to /199.,Football
+5,Throwback Threads,Sterling Sharpe,,False,False,True,Numbered to /199.,Football
+6,Throwback Threads,Jay Novacek,,False,False,True,Numbered to /199.,Football
+7,Throwback Threads,"Raghib ""Rocket"" Ismail",,False,False,True,Numbered to /199.,Football
+8,Throwback Threads,Jerry Rice,,False,False,True,Numbered to /199.,Football
+9,Throwback Threads,Darrell Green,,False,False,True,Numbered to /126.,Football
+12,Throwback Threads,Julius Peppers,,False,False,True,Numbered to /199.,Football
+13,Throwback Threads,Doug Flutie,,False,False,True,Numbered to /199.,Football
+14,Throwback Threads,Eddie George,,False,False,True,Numbered to /199.,Football
+15,Throwback Threads,Chris Johnson,,False,False,True,Numbered to /199.,Football
+16,Throwback Threads,Chris Johnson;Eddie George,,False,False,True,Numbered to /199.,Football
+17,Throwback Threads,Doug Flutie;Ryan Fitzpatrick,,False,False,True,Numbered to /15.,Football
+18,Throwback Threads,Jason Witten;Jay Novacek,,False,False,True,Numbered to /111.,Football
+19,Throwback Threads,Marshall Faulk;Steven Jackson,,False,False,True,Numbered to /108.,Football
+20,Throwback Threads,Ozzie Newsome;Tony Gonzalez,,False,False,True,Numbered to /199.,Football
+1,Back to the Future Materials,Dan Fouts,,False,False,True,Not serial numbered in source checklist.,Football
+2,Back to the Future Materials,Bob Hayes,,False,False,True,Numbered to /180.,Football
+3,Back to the Future Materials,Knute Rockne,,False,False,True,Not serial numbered in source checklist.,Football
+4,Back to the Future Materials,Buck Buchanan,,False,False,True,Not serial numbered in source checklist.,Football
+5,Back to the Future Materials,Bob Griese,,False,False,True,Not serial numbered in source checklist.,Football
+6,Back to the Future Materials,"Raghib ""Rocket"" Ismail",,False,False,True,Not serial numbered in source checklist.,Football
+7,Back to the Future Materials,Todd Christensen,,False,False,True,Not serial numbered in source checklist.,Football
+8,Back to the Future Materials,Doug Williams,,False,False,True,Not serial numbered in source checklist.,Football
+9,Back to the Future Materials,Sterling Sharpe,,False,False,True,Not serial numbered in source checklist.,Football
+10,Back to the Future Materials,Mark Carrier,,False,False,True,Numbered to /195.,Football
+11,Back to the Future Materials,Ted Hendricks,,False,False,True,Not serial numbered in source checklist.,Football
+12,Back to the Future Materials,Doak Walker,,False,False,True,Not serial numbered in source checklist.,Football
+13,Back to the Future Materials,John Fuqua,,False,False,True,Not serial numbered in source checklist.,Football
+14,Back to the Future Materials,Steve Young,,False,False,True,Not serial numbered in source checklist.,Football
+15,Back to the Future Materials,Don Meredith,,False,False,True,Not serial numbered in source checklist.,Football
+16,Back to the Future Materials,John Hadl,,False,False,True,Not serial numbered in source checklist.,Football
+17,Back to the Future Materials,Deion Sanders,,False,False,True,Not serial numbered in source checklist.,Football
+18,Back to the Future Materials,George Blanda,,False,False,True,Not serial numbered in source checklist.,Football
+19,Back to the Future Materials,Otto Graham,,False,False,True,Not serial numbered in source checklist.,Football
+20,Back to the Future Materials,Junior Seau,,False,False,True,Not serial numbered in source checklist.,Football
