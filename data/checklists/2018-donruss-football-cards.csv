@@ -1,0 +1,443 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1,Base,David Johnson,Arizona Cardinals,,,,,Football
+2,Base,Larry Fitzgerald,Arizona Cardinals,,,,,Football
+3,Base,Chandler Jones,Arizona Cardinals,,,,,Football
+4,Base,Haason Reddick,Arizona Cardinals,,,,,Football
+5,Base,Deone Bucannon,Arizona Cardinals,,,,,Football
+6,Base,J.J. Nelson,Arizona Cardinals,,,,,Football
+7,Base,Patrick Peterson,Arizona Cardinals,,,,,Football
+8,Base,Tyrann Mathieu,Houston Texans,,,,,Football
+9,Base,Kurt Warner,Arizona Cardinals,,,,,Football
+10,Base,Julio Jones,Atlanta Falcons,,,,,Football
+11,Base,Alex Mack,Atlanta Falcons,,,,,Football
+12,Base,Matt Ryan,Atlanta Falcons,,,,,Football
+13,Base,Devonta Freeman,Atlanta Falcons,,,,,Football
+14,Base,Mohamed Sanu,Atlanta Falcons,,,,,Football
+15,Base,Vic Beasley Jr.,Atlanta Falcons,,,,,Football
+16,Base,Keanu Neal,Atlanta Falcons,,,,,Football
+17,Base,Desmond Trufant,Atlanta Falcons,,,,,Football
+18,Base,Deion Sanders,Atlanta Falcons,,,,,Football
+19,Base,Joe Flacco,Baltimore Ravens,,,,,Football
+20,Base,Terrell Suggs,Baltimore Ravens,,,,,Football
+21,Base,Jimmy Smith,Baltimore Ravens,,,,,Football
+22,Base,Alex Collins,Baltimore Ravens,,,,,Football
+23,Base,C.J. Mosley,Baltimore Ravens,,,,,Football
+24,Base,Jared Cook,Oakland Raiders,,,,,Football
+25,Base,Eric Weddle,Baltimore Ravens,,,,,Football
+26,Base,Justin Tucker,Baltimore Ravens,,,,,Football
+27,Base,Jonathan Ogden,Baltimore Ravens,,,,,Football
+28,Base,Tyrod Taylor,Cleveland Browns,,,,,Football
+29,Base,LeSean McCoy,Buffalo Bills,,,,,Football
+30,Base,Kelvin Benjamin,Buffalo Bills,,,,,Football
+31,Base,Charles Clay,Buffalo Bills,,,,,Football
+32,Base,Thurman Thomas,Buffalo Bills,,,,,Football
+33,Base,Tre'Davious White,Buffalo Bills,,,,,Football
+34,Base,Zay Jones,Buffalo Bills,,,,,Football
+35,Base,Jordan Matthews,New England Patriots,,,,,Football
+36,Base,AJ McCarron,Buffalo Bills,,,,,Football
+37,Base,Cam Newton,Carolina Panthers,,,,,Football
+38,Base,Luke Kuechly,Carolina Panthers,,,,,Football
+39,Base,Greg Olsen,Carolina Panthers,,,,,Football
+40,Base,Christian McCaffrey,Carolina Panthers,,,,,Football
+41,Base,Devin Funchess,Carolina Panthers,,,,,Football
+42,Base,Thomas Davis,Carolina Panthers,,,,,Football
+43,Base,Kawann Short,Carolina Panthers,,,,,Football
+44,Base,Julius Peppers,Carolina Panthers,,,,,Football
+45,Base,Mario Addison,Carolina Panthers,,,,,Football
+46,Base,Mitchell Trubisky,Chicago Bears,,,,,Football
+47,Base,Jordan Howard,Chicago Bears,,,,,Football
+48,Base,Kyle Long,Chicago Bears,,,,,Football
+49,Base,Leonard Floyd,Chicago Bears,,,,,Football
+50,Base,Tarik Cohen,Chicago Bears,,,,,Football
+51,Base,Adam Shaheen,Chicago Bears,,,,,Football
+52,Base,Cameron Meredith,New Orleans Saints,,,,,Football
+53,Base,Eddie Jackson,Chicago Bears,,,,,Football
+54,Base,Teddy Bridgewater,New York Jets,,,,,Football
+55,Base,Andy Dalton,Cincinnati Bengals,,,,,Football
+56,Base,A.J. Green,Cincinnati Bengals,,,,,Football
+57,Base,Ken Anderson,Cincinnati Bengals,,,,,Football
+58,Base,Giovani Bernard,Cincinnati Bengals,,,,,Football
+59,Base,Geno Atkins,Cincinnati Bengals,,,,,Football
+60,Base,Joe Mixon,Cincinnati Bengals,,,,,Football
+61,Base,Tyler Eifert,Cincinnati Bengals,,,,,Football
+62,Base,Carlos Dunlap,Cincinnati Bengals,,,,,Football
+63,Base,Carl Lawson,Cincinnati Bengals,,,,,Football
+64,Base,Alex Smith,Washington Redskins,,,,,Football
+65,Base,Nathan Peterman,Buffalo Bills,,,,,Football
+66,Base,Jabrill Peppers,Cleveland Browns,,,,,Football
+67,Base,Duke Johnson,Cleveland Browns,,,,,Football
+68,Base,David Njoku,Cleveland Browns,,,,,Football
+69,Base,Josh Gordon,Cleveland Browns,,,,,Football
+70,Base,Chris Hogan,New England Patriots,,,,,Football
+71,Base,Joe Thomas,Cleveland Browns,,,,,Football
+72,Base,Myles Garrett,Cleveland Browns,,,,,Football
+73,Base,Brian Urlacher,Chicago Bears,,,,,Football
+74,Base,Ozzie Newsome,Cleveland Browns,,,,,Football
+75,Base,Dak Prescott,Dallas Cowboys,,,,,Football
+76,Base,Ezekiel Elliott,Dallas Cowboys,,,,,Football
+77,Base,Zack Martin,Dallas Cowboys,,,,,Football
+78,Base,Jason Witten,Dallas Cowboys,,,,,Football
+79,Base,Sean Lee,Dallas Cowboys,,,,,Football
+80,Base,Tony Dorsett,Dallas Cowboys,,,,,Football
+81,Base,Dan Bailey,Dallas Cowboys,,,,,Football
+82,Base,Travis Frederick,Dallas Cowboys,,,,,Football
+83,Base,DeMarcus Lawrence,Dallas Cowboys,,,,,Football
+84,Base,Peyton Manning,Indianapolis Colts,,,,,Football
+85,Base,Von Miller,Denver Broncos,,,,,Football
+86,Base,Aqib Talib,Los Angeles Rams,,,,,Football
+87,Base,Demaryius Thomas,Denver Broncos,,,,,Football
+88,Base,Emmanuel Sanders,Denver Broncos,,,,,Football
+89,Base,Chris Harris Jr.,Denver Broncos,,,,,Football
+90,Base,Devontae Booker,Denver Broncos,,,,,Football
+91,Base,Darian Stewart,Denver Broncos,,,,,Football
+92,Base,Brandon Marshall,Denver Broncos,,,,,Football
+93,Base,Brandon McManus,Denver Broncos,,,,,Football
+94,Base,Matthew Stafford,Detroit Lions,,,,,Football
+95,Base,Golden Tate III,Detroit Lions,,,,,Football
+96,Base,Ezekiel Ansah,Detroit Lions,,,,,Football
+97,Base,Darius Slay,Detroit Lions,,,,,Football
+98,Base,Ameer Abdullah,Detroit Lions,,,,,Football
+99,Base,Kenny Golladay,Detroit Lions,,,,,Football
+100,Base,Marvin Jones Jr.,Detroit Lions,,,,,Football
+101,Base,Jarrad Davis,Detroit Lions,,,,,Football
+102,Base,Barry Sanders,Detroit Lions,,,,,Football
+103,Base,Aaron Rodgers,Green Bay Packers,,,,,Football
+104,Base,Jordy Nelson,Oakland Raiders,,,,,Football
+105,Base,Aaron Jones,Green Bay Packers,,,,,Football
+106,Base,Ha Ha Clinton-Dix,Green Bay Packers,,,,,Football
+107,Base,Clay Matthews,Green Bay Packers,,,,,Football
+108,Base,Randall Cobb,Green Bay Packers,,,,,Football
+109,Base,Davante Adams,Green Bay Packers,,,,,Football
+110,Base,Brett Favre,Green Bay Packers,,,,,Football
+111,Base,Ty Montgomery,Green Bay Packers,,,,,Football
+112,Base,Tony Gonzalez,Kansas City Chiefs,,,,,Football
+113,Base,J.J. Watt,Houston Texans,,,,,Football
+114,Base,Deshaun Watson,Houston Texans,,,,,Football
+115,Base,DeAndre Hopkins,Houston Texans,,,,,Football
+116,Base,Will Fuller V,Houston Texans,,,,,Football
+117,Base,D'Onta Foreman,Houston Texans,,,,,Football
+118,Base,Jadeveon Clowney,Houston Texans,,,,,Football
+119,Base,Lamar Miller,Houston Texans,,,,,Football
+120,Base,Zach Cunningham,Houston Texans,,,,,Football
+121,Base,Andrew Luck,Indianapolis Colts,,,,,Football
+122,Base,Jacoby Brissett,Indianapolis Colts,,,,,Football
+123,Base,T.Y. Hilton,Indianapolis Colts,,,,,Football
+124,Base,Marlon Mack,Indianapolis Colts,,,,,Football
+125,Base,Jack Doyle,Indianapolis Colts,,,,,Football
+126,Base,Malik Hooker,Indianapolis Colts,,,,,Football
+127,Base,Antonio Morrison,Indianapolis Colts,,,,,Football
+128,Base,Adam Vinatieri,Indianapolis Colts,,,,,Football
+129,Base,Blake Bortles,Jacksonville Jaguars,,,,,Football
+130,Base,Leonard Fournette,Jacksonville Jaguars,,,,,Football
+131,Base,Allen Robinson,Chicago Bears,,,,,Football
+132,Base,Jalen Ramsey,Jacksonville Jaguars,,,,,Football
+133,Base,Calais Campbell,Jacksonville Jaguars,,,,,Football
+134,Base,A.J. Bouye,Jacksonville Jaguars,,,,,Football
+135,Base,Marqise Lee,Jacksonville Jaguars,,,,,Football
+136,Base,Myles Jack,Jacksonville Jaguars,,,,,Football
+137,Base,Mark Brunell,Jacksonville Jaguars,,,,,Football
+138,Base,Patrick Mahomes II,Kansas City Chiefs,,,,,Football
+139,Base,Tyreek Hill,Kansas City Chiefs,,,,,Football
+140,Base,Kareem Hunt,Kansas City Chiefs,,,,,Football
+141,Base,Travis Kelce,Kansas City Chiefs,,,,,Football
+142,Base,Eric Berry,Kansas City Chiefs,,,,,Football
+143,Base,Justin Houston,Kansas City Chiefs,,,,,Football
+144,Base,Marcus Peters,Los Angeles Rams,,,,,Football
+145,Base,Daniel Sorensen,Kansas City Chiefs,,,,,Football
+146,Base,Eric Fisher,Kansas City Chiefs,,,,,Football
+147,Base,Jared Goff,Los Angeles Rams,,,,,Football
+148,Base,Todd Gurley II,Los Angeles Rams,,,,,Football
+149,Base,Robert Woods,Los Angeles Rams,,,,,Football
+150,Base,Aaron Donald,Los Angeles Rams,,,,,Football
+151,Base,Sammy Watkins,Kansas City Chiefs,,,,,Football
+152,Base,Cooper Kupp,Los Angeles Rams,,,,,Football
+153,Base,Alec Ogletree,New York Giants,,,,,Football
+154,Base,Johnny Hekker,Los Angeles Rams,,,,,Football
+155,Base,Marshall Faulk,St. Louis Rams,,,,,Football
+156,Base,Joey Bosa,Los Angeles Chargers,,,,,Football
+157,Base,Keenan Allen,Los Angeles Chargers,,,,,Football
+158,Base,Melvin Gordon,Los Angeles Chargers,,,,,Football
+159,Base,Philip Rivers,Los Angeles Chargers,,,,,Football
+160,Base,Tyrell Williams,Los Angeles Chargers,,,,,Football
+161,Base,Mike Williams,Los Angeles Chargers,,,,,Football
+162,Base,Hunter Henry,Los Angeles Chargers,,,,,Football
+163,Base,LaDainian Tomlinson,San Diego Chargers,,,,,Football
+164,Base,Ryan Tannehill,Miami Dolphins,,,,,Football
+165,Base,Jarvis Landry,Cleveland Browns,,,,,Football
+166,Base,DeVante Parker,Miami Dolphins,,,,,Football
+167,Base,Kenyan Drake,Miami Dolphins,,,,,Football
+168,Base,Jason Taylor,Miami Dolphins,,,,,Football
+169,Base,Reshad Jones,Miami Dolphins,,,,,Football
+170,Base,Cameron Wake,Miami Dolphins,,,,,Football
+171,Base,Robert Quinn,Miami Dolphins,,,,,Football
+172,Base,Kenny Stills,Miami Dolphins,,,,,Football
+173,Base,Stefon Diggs,Minnesota Vikings,,,,,Football
+174,Base,Adam Thielen,Minnesota Vikings,,,,,Football
+175,Base,Case Keenum,Denver Broncos,,,,,Football
+176,Base,Cris Carter,Minnesota Vikings,,,,,Football
+177,Base,Sam Bradford,Arizona Cardinals,,,,,Football
+178,Base,Anthony Barr,Minnesota Vikings,,,,,Football
+179,Base,Dalvin Cook,Minnesota Vikings,,,,,Football
+180,Base,Everson Griffen,Minnesota Vikings,,,,,Football
+181,Base,Xavier Rhodes,Minnesota Vikings,,,,,Football
+182,Base,Harrison Smith,Minnesota Vikings,,,,,Football
+183,Base,Tom Brady,New England Patriots,,,,,Football
+184,Base,Brandin Cooks,Los Angeles Rams,,,,,Football
+185,Base,Rob Gronkowski,New England Patriots,,,,,Football
+186,Base,Julian Edelman,New England Patriots,,,,,Football
+187,Base,Devin McCourty,New England Patriots,,,,,Football
+188,Base,Stephon Gilmore,New England Patriots,,,,,Football
+189,Base,Malcolm Butler,Tennessee Titans,,,,,Football
+190,Base,James White,New England Patriots,,,,,Football
+191,Base,Danny Amendola,Miami Dolphins,,,,,Football
+192,Base,Drew Bledsoe,New England Patriots,,,,,Football
+193,Base,Drew Brees,New Orleans Saints,,,,,Football
+194,Base,Michael Thomas,New Orleans Saints,,,,,Football
+195,Base,Mark Ingram,New Orleans Saints,,,,,Football
+196,Base,Alvin Kamara,New Orleans Saints,,,,,Football
+197,Base,Marshon Lattimore,New Orleans Saints,,,,,Football
+198,Base,Ted Ginn Jr.,New Orleans Saints,,,,,Football
+199,Base,Marcus Williams,New Orleans Saints,,,,,Football
+200,Base,Archie Manning,New Orleans Saints,,,,,Football
+201,Base,Brandon Graham,Philadelphia Eagles,,,,,Football
+202,Base,Odell Beckham Jr.,New York Giants,,,,,Football
+203,Base,Eli Manning,New York Giants,,,,,Football
+204,Base,Landon Collins,New York Giants,,,,,Football
+205,Base,Evan Engram,New York Giants,,,,,Football
+206,Base,Olivier Vernon,New York Giants,,,,,Football
+207,Base,Wayne Gallman,New York Giants,,,,,Football
+208,Base,Sterling Shepard,New York Giants,,,,,Football
+209,Base,Lawrence Taylor,New York Giants,,,,,Football
+210,Base,Josh McCown,New York Jets,,,,,Football
+211,Base,Robby Anderson,New York Jets,,,,,Football
+212,Base,Jermaine Kearse,New York Jets,,,,,Football
+213,Base,Jamal Adams,New York Jets,,,,,Football
+214,Base,Bilal Powell,New York Jets,,,,,Football
+215,Base,Joe Klecko,New York Jets,,,,,Football
+216,Base,Leonard Williams,New York Jets,,,,,Football
+217,Base,Derek Carr,Oakland Raiders,,,,,Football
+218,Base,Michael Crabtree,Baltimore Ravens,,,,,Football
+219,Base,Amari Cooper,Oakland Raiders,,,,,Football
+220,Base,Marshawn Lynch,Oakland Raiders,,,,,Football
+221,Base,Khalil Mack,Oakland Raiders,,,,,Football
+222,Base,Rodney Hudson,Oakland Raiders,,,,,Football
+223,Base,Kelechi Osemele,Oakland Raiders,,,,,Football
+224,Base,Bo Jackson,Los Angeles Raiders,,,,,Football
+225,Base,Doug Martin,Oakland Raiders,,,,,Football
+226,Base,Bruce Irvin,Oakland Raiders,,,,,Football
+227,Base,Carson Wentz,Philadelphia Eagles,,,,,Football
+228,Base,Nick Foles,Philadelphia Eagles,,,,,Football
+229,Base,Jerry Rice,San Francisco 49ers,,,,,Football
+230,Base,Alshon Jeffery,Philadelphia Eagles,,,,,Football
+231,Base,Jay Ajayi,Philadelphia Eagles,,,,,Football
+232,Base,Fletcher Cox,Philadelphia Eagles,,,,,Football
+233,Base,Zach Ertz,Philadelphia Eagles,,,,,Football
+234,Base,Ron Jaworski,Philadelphia Eagles,,,,,Football
+235,Base,Mike Alstott,Tampa Bay Buccaneers,,,,,Football
+236,Base,LeGarrette Blount,Detroit Lions,,,,,Football
+237,Base,Nelson Agholor,Philadelphia Eagles,,,,,Football
+238,Base,Ben Roethlisberger,Pittsburgh Steelers,,,,,Football
+239,Base,Antonio Brown,Pittsburgh Steelers,,,,,Football
+240,Base,Le'Veon Bell,Pittsburgh Steelers,,,,,Football
+241,Base,Terry Bradshaw,Pittsburgh Steelers,,,,,Football
+242,Base,David DeCastro,Pittsburgh Steelers,,,,,Football
+243,Base,Maurkice Pouncey,Pittsburgh Steelers,,,,,Football
+244,Base,Ryan Shazier,Pittsburgh Steelers,,,,,Football
+245,Base,Alejandro Villanueva,Pittsburgh Steelers,,,,,Football
+246,Base,JuJu Smith-Schuster,Pittsburgh Steelers,,,,,Football
+247,Base,T.J. Watt,Pittsburgh Steelers,,,,,Football
+248,Base,Kyle Juszczyk,San Francisco 49ers,,,,,Football
+249,Base,Jimmy Garoppolo,San Francisco 49ers,,,,,Football
+250,Base,Carlos Hyde,Cleveland Browns,,,,,Football
+251,Base,Marquise Goodwin,San Francisco 49ers,,,,,Football
+252,Base,George Kittle,San Francisco 49ers,,,,,Football
+253,Base,Pierre Garcon,San Francisco 49ers,,,,,Football
+254,Base,Jerick McKinnon,San Francisco 49ers,,,,,Football
+255,Base,Kirk Cousins,Minnesota Vikings,,,,,Football
+256,Base,DeForest Buckner,San Francisco 49ers,,,,,Football
+257,Base,Russell Wilson,Seattle Seahawks,,,,,Football
+258,Base,Richard Sherman,San Francisco 49ers,,,,,Football
+259,Base,Jimmy Graham,Green Bay Packers,,,,,Football
+260,Base,Earl Thomas III,Seattle Seahawks,,,,,Football
+261,Base,Bobby Wagner,Seattle Seahawks,,,,,Football
+262,Base,Doug Baldwin,Seattle Seahawks,,,,,Football
+263,Base,Chris Carson,Seattle Seahawks,,,,,Football
+264,Base,Tyler Lockett,Seattle Seahawks,,,,,Football
+265,Base,Frank Clark,Seattle Seahawks,,,,,Football
+266,Base,Jameis Winston,Tampa Bay Buccaneers,,,,,Football
+267,Base,Mike Evans,Tampa Bay Buccaneers,,,,,Football
+268,Base,Gerald McCoy,Tampa Bay Buccaneers,,,,,Football
+269,Base,Cameron Brate,Tampa Bay Buccaneers,,,,,Football
+270,Base,DeSean Jackson,Tampa Bay Buccaneers,,,,,Football
+271,Base,Kwon Alexander,Tampa Bay Buccaneers,,,,,Football
+272,Base,Jason Pierre-Paul,Tampa Bay Buccaneers,,,,,Football
+273,Base,O.J. Howard,Tampa Bay Buccaneers,,,,,Football
+274,Base,Jacquizz Rodgers,Tampa Bay Buccaneers,,,,,Football
+275,Base,Earl Campbell,Houston Oilers,,,,,Football
+276,Base,Brett Kern,Tennessee Titans,,,,,Football
+277,Base,Jurrell Casey,Tennessee Titans,,,,,Football
+278,Base,Marcus Mariota,Tennessee Titans,,,,,Football
+279,Base,Derrick Henry,Tennessee Titans,,,,,Football
+280,Base,Dion Lewis,Tennessee Titans,,,,,Football
+281,Base,Delanie Walker,Tennessee Titans,,,,,Football
+282,Base,Corey Davis,Tennessee Titans,,,,,Football
+283,Base,Kevin Byard,Tennessee Titans,,,,,Football
+284,Base,Brian Orakpo,Tennessee Titans,,,,,Football
+285,Base,Ryan Kerrigan,Washington Redskins,,,,,Football
+286,Base,Brandon Scherff,Washington Redskins,,,,,Football
+287,Base,Walter Jones,Seattle Seahawks,,,,,Football
+288,Base,Samaje Perine,Washington Redskins,,,,,Football
+289,Base,Jamison Crowder,Washington Redskins,,,,,Football
+290,Base,Josh Norman,Washington Redskins,,,,,Football
+291,Base,Vernon Davis,Washington Redskins,,,,,Football
+292,Base,Chris Thompson,Washington Redskins,,,,,Football
+293,Base,Josh Doctson,Washington Redskins,,,,,Football
+294,Base,Joe Theismann,Washington Redskins,,,,,Football
+295,Base,Frank Gore,Miami Dolphins,,,,,Football
+296,Base,Casey Hayward,Los Angeles Chargers,,,,,Football
+297,Base,Cameron Jordan,New Orleans Saints,,,,,Football
+298,Base,Damon Harrison,New York Giants,,,,,Football
+299,Base,Isaiah Crowell,New York Jets,,,,,Football
+300,Base,John Elway,Denver Broncos,,,,,Football
+301,Rated Rookies,Sam Darnold,New York Jets,true,,,,Football
+302,Rated Rookies,Josh Rosen,Arizona Cardinals,true,,,,Football
+303,Rated Rookies,Baker Mayfield,Cleveland Browns,true,,,,Football
+304,Rated Rookies,Josh Allen,Buffalo Bills,true,,,,Football
+305,Rated Rookies,Mason Rudolph,Pittsburgh Steelers,true,,,,Football
+306,Rated Rookies,Saquon Barkley,New York Giants,true,,,,Football
+307,Rated Rookies,Derrius Guice,Washington Redskins,true,,,,Football
+308,Rated Rookies,Nick Chubb,Cleveland Browns,true,,,,Football
+309,Rated Rookies,Ronald Jones II,Tampa Bay Buccaneers,true,,,,Football
+310,Rated Rookies,Sony Michel,New England Patriots,true,,,,Football
+311,Rated Rookies,Calvin Ridley,Atlanta Falcons,true,,,,Football
+312,Rated Rookies,Courtland Sutton,Denver Broncos,true,,,,Football
+313,Rated Rookies,Christian Kirk,Arizona Cardinals,true,,,,Football
+314,Rated Rookies,Anthony Miller,Chicago Bears,true,,,,Football
+315,Rated Rookies,DJ Chark,Jacksonville Jaguars,true,,,,Football
+316,Rated Rookies,DJ Moore,Carolina Panthers,true,,,,Football
+317,Rated Rookies,Lamar Jackson,Baltimore Ravens,true,,,,Football
+318,Rated Rookies,Rashaad Penny,Seattle Seahawks,true,,,,Football
+319,Rated Rookies,Bradley Chubb,Denver Broncos,true,,,,Football
+320,Rated Rookies,Kerryon Johnson,Detroit Lions,true,,,,Football
+321,Rated Rookies,Dante Pettis,San Francisco 49ers,true,,,,Football
+322,Rated Rookies,James Washington,Pittsburgh Steelers,true,,,,Football
+323,Rated Rookies,Royce Freeman,Denver Broncos,true,,,,Football
+324,Rated Rookies,Michael Gallup,Dallas Cowboys,true,,,,Football
+325,Rated Rookies,Tre'Quan Smith,New Orleans Saints,true,,,,Football
+326,Rated Rookies,Keke Coutee,Houston Texans,true,,,,Football
+327,Rated Rookies,Nyheim Hines,Indianapolis Colts,true,,,,Football
+328,Rated Rookies,Kyle Lauletta,New York Giants,true,,,,Football
+329,Rated Rookies,Mark Walton,Cincinnati Bengals,true,,,,Football
+330,Rated Rookies,Kalen Ballage,Miami Dolphins,true,,,,Football
+331,Rated Rookies,Jaleel Scott,Baltimore Ravens,true,,,,Football
+332,Rated Rookies,J'Mon Moore,Green Bay Packers,true,,,,Football
+333,Rated Rookies,Daurice Fountain,Indianapolis Colts,true,,,,Football
+334,Rated Rookies,Jaylen Samuels,Pittsburgh Steelers,true,,,,Football
+335,Rated Rookies,Mike White,Dallas Cowboys,true,,,,Football
+336,Rated Rookies,Marquez Valdes-Scantling,Green Bay Packers,true,,,,Football
+337,Rated Rookies,Mike Gesicki,Miami Dolphins,true,,,,Football
+338,Rated Rookies,DaeSean Hamilton,Denver Broncos,true,,,,Football
+339,Rated Rookies,Hayden Hurst,Baltimore Ravens,true,,,,Football
+340,Rated Rookies,Ito Smith,Atlanta Falcons,true,,,,Football
+341,Rated Rookies,Antonio Callaway,Cleveland Browns,true,,,,Football
+342,Rated Rookies,Braxton Berrios,New England Patriots,true,,,,Football
+343,Rated Rookies,Equanimeous St. Brown,Green Bay Packers,true,,,,Football
+344,Rated Rookies,Bo Scarbrough,Dallas Cowboys,true,,,,Football
+345,Rated Rookies,John Kelly,Los Angeles Rams,true,,,,Football
+346,Rated Rookies,Shaquem Griffin,Seattle Seahawks,true,,,,Football
+347,Rated Rookies,Dallas Goedert,Philadelphia Eagles,true,,,,Football
+348,Rated Rookies,Denzel Ward,Cleveland Browns,true,,,,Football
+349,Rated Rookies,Jordan Lasley,Baltimore Ravens,true,,,,Football
+350,Rated Rookies,Ian Thomas,Carolina Panthers,true,,,,Football
+351,Rookies,Quenton Nelson,Indianapolis Colts,true,,,,Football
+352,Rookies,Mike McGlinchey,San Francisco 49ers,true,,,,Football
+353,Rookies,Minkah Fitzpatrick,Miami Dolphins,true,,,,Football
+354,Rookies,Vita Vea,Tampa Bay Buccaneers,true,,,,Football
+355,Rookies,Daron Payne,Washington Redskins,true,,,,Football
+356,Rookies,Marcus Davenport,New Orleans Saints,true,,,,Football
+357,Rookies,Tremaine Edmunds,Buffalo Bills,true,,,,Football
+358,Rookies,Derwin James,Los Angeles Chargers,true,,,,Football
+359,Rookies,Jaire Alexander,Green Bay Packers,true,,,,Football
+360,Rookies,Leighton Vander Esch,Dallas Cowboys,true,,,,Football
+361,Rookies,Rashaan Evans,Tennessee Titans,true,,,,Football
+362,Rookies,Terrell Edmunds,Pittsburgh Steelers,true,,,,Football
+363,Rookies,Taven Bryan,Jacksonville Jaguars,true,,,,Football
+364,Rookies,Mike Hughes,Minnesota Vikings,true,,,,Football
+365,Rookies,Darius Leonard,Indianapolis Colts,true,,,,Football
+366,Rookies,Harold Landry,Tennessee Titans,true,,,,Football
+367,Rookies,Joshua Jackson,Green Bay Packers,true,,,,Football
+368,Rookies,Breeland Speaks,Kansas City Chiefs,true,,,,Football
+369,Rookies,Uchenna Nwosu,Los Angeles Chargers,true,,,,Football
+370,Rookies,Kemoko Turay,Indianapolis Colts,true,,,,Football
+371,Rookies,M.J. Stewart,Tampa Bay Buccaneers,true,,,,Football
+372,Rookies,Jessie Bates,Cincinnati Bengals,true,,,,Football
+373,Rookies,Donte Jackson,Carolina Panthers,true,,,,Football
+374,Rookies,Duke Dawson,New England Patriots,true,,,,Football
+375,Rookies,P.J. Hall,Oakland Raiders,true,,,,Football
+376,Rookies,Isaiah Oliver,Atlanta Falcons,true,,,,Football
+377,Rookies,Carlton Davis,Tampa Bay Buccaneers,true,,,,Football
+378,Rookies,Tyquan Lewis,Indianapolis Colts,true,,,,Football
+379,Rookies,Troy Fumagalli,Denver Broncos,true,,,,Football
+380,Rookies,Tyler Conklin,Minnesota Vikings,true,,,,Football
+381,Rookies,Jordan Wilkins,Indianapolis Colts,true,,,,Football
+382,Rookies,Luke Falk,Tennessee Titans,true,,,,Football
+383,Rookies,Tanner Lee,Jacksonville Jaguars,true,,,,Football
+384,Rookies,Christopher Herndon IV,New York Jets,true,,,,Football
+385,Rookies,Durham Smythe,Miami Dolphins,true,,,,Football
+386,Rookies,Chase Edmonds,Arizona Cardinals,true,,,,Football
+387,Rookies,Dalton Schultz,Dallas Cowboys,true,,,,Football
+388,Rookies,Jordan Akins,Houston Texans,true,,,,Football
+389,Rookies,Danny Etling,New England Patriots,true,,,,Football
+390,Rookies,Alex McGough,Seattle Seahawks,true,,,,Football
+391,Rookies,Javon Wims,Chicago Bears,true,,,,Football
+392,Rookies,Derrick Nnadi,Kansas City Chiefs,true,,,,Football
+393,Rookies,Da'Shawn Hand,Detroit Lions,true,,,,Football
+394,Rookies,Micah Kiser,Los Angeles Rams,true,,,,Football
+395,Rookies,Marcell Ateman,Oakland Raiders,true,,,,Football
+396,Rookies,Avonte Maddox,Philadelphia Eagles,true,,,,Football
+397,Rookies,Josh Sweat,Philadelphia Eagles,true,,,,Football
+398,Rookies,Dylan Cantrell,Los Angeles Chargers,true,,,,Football
+399,Rookies,Daniel Carlson,Minnesota Vikings,true,,,,Football
+400,Rookies,Trenton Cannon,New York Jets,true,,,,Football
+1,Rookie Phenom Jersey Autographs,Sam Darnold,New York Jets,true,true,true,Numbered to /49.,Football
+2,Rookie Phenom Jersey Autographs,Josh Rosen,Arizona Cardinals,true,true,true,Numbered to /49.,Football
+3,Rookie Phenom Jersey Autographs,Baker Mayfield,Cleveland Browns,true,true,true,Numbered to /49.,Football
+4,Rookie Phenom Jersey Autographs,Josh Allen,Buffalo Bills,true,true,true,Numbered to /49.,Football
+5,Rookie Phenom Jersey Autographs,Mason Rudolph,Pittsburgh Steelers,true,true,true,Numbered to /99.,Football
+6,Rookie Phenom Jersey Autographs,Saquon Barkley,New York Giants,true,true,true,Numbered to /49.,Football
+7,Rookie Phenom Jersey Autographs,Derrius Guice,Washington Redskins,true,true,true,Numbered to /99.,Football
+8,Rookie Phenom Jersey Autographs,Nick Chubb,Cleveland Browns,true,true,true,Numbered to /99.,Football
+9,Rookie Phenom Jersey Autographs,Ronald Jones II,Tampa Bay Buccaneers,true,true,true,Numbered to /99.,Football
+10,Rookie Phenom Jersey Autographs,Sony Michel,New England Patriots,true,true,true,Numbered to /99.,Football
+11,Rookie Phenom Jersey Autographs,Calvin Ridley,Atlanta Falcons,true,true,true,Numbered to /99.,Football
+12,Rookie Phenom Jersey Autographs,Courtland Sutton,Denver Broncos,true,true,true,Numbered to /99.,Football
+13,Rookie Phenom Jersey Autographs,Christian Kirk,Arizona Cardinals,true,true,true,Numbered to /99.,Football
+14,Rookie Phenom Jersey Autographs,Anthony Miller,Chicago Bears,true,true,true,Numbered to /99.,Football
+15,Rookie Phenom Jersey Autographs,DJ Chark,Jacksonville Jaguars,true,true,true,Numbered to /99.,Football
+16,Rookie Phenom Jersey Autographs,DJ Moore,Carolina Panthers,true,true,true,Numbered to /99.,Football
+17,Rookie Phenom Jersey Autographs,Lamar Jackson,Baltimore Ravens,true,true,true,Numbered to /15.,Football
+18,Rookie Phenom Jersey Autographs,Rashaad Penny,Seattle Seahawks,true,true,true,Numbered to /99.,Football
+19,Rookie Phenom Jersey Autographs,Bradley Chubb,Denver Broncos,true,true,true,Numbered to /99.,Football
+20,Rookie Phenom Jersey Autographs,Kerryon Johnson,Detroit Lions,true,true,true,Numbered to /99.,Football
+1,1988 Tribute Autographs,Aaron Rodgers,Green Bay Packers,,true,,Numbered to /5.,Football
+2,1988 Tribute Autographs,Carson Wentz,Philadelphia Eagles,,true,,Numbered to /10.,Football
+3,1988 Tribute Autographs,Jameis Winston,Tampa Bay Buccaneers,,true,,Numbered to /10.,Football
+4,1988 Tribute Autographs,Deshaun Watson,Houston Texans,,true,,Numbered to /10.,Football
+5,1988 Tribute Autographs,Alvin Kamara,New Orleans Saints,,true,,Numbered to /25.,Football
+7,1988 Tribute Autographs,Tyreek Hill,Kansas City Chiefs,,true,,Numbered to /25.,Football
+8,1988 Tribute Autographs,Matt Ryan,Atlanta Falcons,,true,,Numbered to /10.,Football
+9,1988 Tribute Autographs,A.J. Green,Cincinnati Bengals,,true,,Numbered to /10.,Football
+11,1988 Tribute Autographs,Matthew Stafford,Detroit Lions,,true,,Numbered to /10.,Football
+12,1988 Tribute Autographs,Melvin Gordon,Los Angeles Chargers,,true,,Numbered to /25.,Football
+13,1988 Tribute Autographs,Derek Carr,Oakland Raiders,,true,,Numbered to /10.,Football
+14,1988 Tribute Autographs,Russell Wilson,Seattle Seahawks,,true,,Numbered to /5.,Football
+15,1988 Tribute Autographs,Rob Gronkowski,New England Patriots,,true,,Numbered to /10.,Football
+1,1998 Tribute Autographs,Tom Brady,New England Patriots,,true,,Numbered to /5.,Football
+3,1998 Tribute Autographs,Antonio Brown,Pittsburgh Steelers,,true,,Numbered to /5.,Football
+4,1998 Tribute Autographs,Jordan Howard,Chicago Bears,,true,,Numbered to /10.,Football
+5,1998 Tribute Autographs,Ezekiel Elliott,Dallas Cowboys,,true,,Numbered to /10.,Football
+6,1998 Tribute Autographs,Jared Goff,Los Angeles Rams,,true,,Numbered to /10.,Football
+7,1998 Tribute Autographs,Jimmy Garoppolo,San Francisco 49ers,,true,,Numbered to /10.,Football
+9,1998 Tribute Autographs,Adam Thielen,Minnesota Vikings,,true,,Numbered to /25.,Football
+11,1998 Tribute Autographs,Drew Brees,New Orleans Saints,,true,,Numbered to /10.,Football
+12,1998 Tribute Autographs,Marcus Mariota,Tennessee Titans,,true,,Numbered to /10.,Football
