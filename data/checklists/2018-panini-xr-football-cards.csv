@@ -1,0 +1,895 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+1,Base,LeSean McCoy,Buffalo Bills,,,,
+2,Base,AJ McCarron,Buffalo Bills,,,,
+3,Base,Kelvin Benjamin,Buffalo Bills,,,,
+4,Base,Ryan Tannehill,Miami Dolphins,,,,
+5,Base,Kenyan Drake,Miami Dolphins,,,,
+6,Base,Kiko Alonso,Miami Dolphins,,,,
+7,Base,Tom Brady,New England Patriots,,,,
+8,Base,Julian Edelman,New England Patriots,,,,
+9,Base,Rob Gronkowski,New England Patriots,,,,
+10,Base,Jermaine Kearse,New York Jets,,,,
+11,Base,Leonard Williams,New York Jets,,,,
+12,Base,Jamal Adams,New York Jets,,,,
+13,Base,Joe Flacco,Baltimore Ravens,,,,
+14,Base,C.J. Mosley,Baltimore Ravens,,,,
+15,Base,Terrell Suggs,Baltimore Ravens,,,,
+16,Base,Andy Dalton,Cincinnati Bengals,,,,
+17,Base,A.J. Green,Cincinnati Bengals,,,,
+18,Base,Joe Mixon,Cincinnati Bengals,,,,
+19,Base,Tyrod Taylor,Cleveland Browns,,,,
+20,Base,Jarvis Landry,Cleveland Browns,,,,
+21,Base,Josh Gordon,Cleveland Browns,,,,
+22,Base,Ben Roethlisberger,Pittsburgh Steelers,,,,
+23,Base,Antonio Brown,Pittsburgh Steelers,,,,
+24,Base,Le'Veon Bell,Pittsburgh Steelers,,,,
+25,Base,JuJu Smith-Schuster,Pittsburgh Steelers,,,,
+26,Base,Deshaun Watson,Houston Texans,,,,
+27,Base,DeAndre Hopkins,Houston Texans,,,,
+28,Base,J.J. Watt,Houston Texans,,,,
+29,Base,Andrew Luck,Indianapolis Colts,,,,
+30,Base,T.Y. Hilton,Indianapolis Colts,,,,
+31,Base,Marlon Mack,Indianapolis Colts,,,,
+32,Base,Blake Bortles,Jacksonville Jaguars,,,,
+33,Base,Leonard Fournette,Jacksonville Jaguars,,,,
+34,Base,Jalen Ramsey,Jacksonville Jaguars,,,,
+35,Base,Marcus Mariota,Tennessee Titans,,,,
+36,Base,Derrick Henry,Tennessee Titans,,,,
+37,Base,Corey Davis,Tennessee Titans,,,,
+38,Base,Case Keenum,Denver Broncos,,,,
+39,Base,Demaryius Thomas,Denver Broncos,,,,
+40,Base,Von Miller,Denver Broncos,,,,
+41,Base,Philip Rivers,Los Angeles Chargers,,,,
+42,Base,Melvin Gordon,Los Angeles Chargers,,,,
+43,Base,Hunter Henry,Los Angeles Chargers,,,,
+44,Base,Joey Bosa,Los Angeles Chargers,,,,
+45,Base,Derek Carr,Oakland Raiders,,,,
+46,Base,Marshawn Lynch,Oakland Raiders,,,,
+47,Base,Amari Cooper,Oakland Raiders,,,,
+48,Base,Khalil Mack,Oakland Raiders,,,,
+49,Base,Dak Prescott,Dallas Cowboys,,,,
+50,Base,Ezekiel Elliott,Dallas Cowboys,,,,
+51,Base,DeMarcus Lawrence,Dallas Cowboys,,,,
+52,Base,Eli Manning,New York Giants,,,,
+53,Base,Odell Beckham Jr.,New York Giants,,,,
+54,Base,Sterling Shepard,New York Giants,,,,
+55,Base,Carson Wentz,Philadelphia Eagles,,,,
+56,Base,Alshon Jeffery,Philadelphia Eagles,,,,
+57,Base,Jay Ajayi,Philadelphia Eagles,,,,
+58,Base,Alex Smith,Washington Redskins,,,,
+59,Base,Jamison Crowder,Washington Redskins,,,,
+60,Base,Josh Norman,Washington Redskins,,,,
+61,Base,Mitchell Trubisky,Chicago Bears,,,,
+62,Base,Jordan Howard,Chicago Bears,,,,
+63,Base,Allen Robinson,Chicago Bears,,,,
+64,Base,Matthew Stafford,Detroit Lions,,,,
+65,Base,Marvin Jones Jr.,Detroit Lions,,,,
+66,Base,Golden Tate III,Detroit Lions,,,,
+67,Base,Aaron Rodgers,Green Bay Packers,,,,
+68,Base,Davante Adams,Green Bay Packers,,,,
+69,Base,Jimmy Graham,Green Bay Packers,,,,
+70,Base,Kirk Cousins,Minnesota Vikings,,,,
+71,Base,Adam Thielen,Minnesota Vikings,,,,
+72,Base,Dalvin Cook,Minnesota Vikings,,,,
+73,Base,Harrison Smith,Minnesota Vikings,,,,
+74,Base,Matt Ryan,Atlanta Falcons,,,,
+75,Base,Julio Jones,Atlanta Falcons,,,,
+76,Base,Devonta Freeman,Atlanta Falcons,,,,
+77,Base,Cam Newton,Carolina Panthers,,,,
+78,Base,Christian McCaffrey,Carolina Panthers,,,,
+79,Base,Luke Kuechly,Carolina Panthers,,,,
+80,Base,Drew Brees,New Orleans Saints,,,,
+81,Base,Alvin Kamara,New Orleans Saints,,,,
+82,Base,Michael Thomas,New Orleans Saints,,,,
+83,Base,Jameis Winston,Tampa Bay Buccaneers,,,,
+84,Base,Mike Evans,Tampa Bay Buccaneers,,,,
+85,Base,Gerald McCoy,Tampa Bay Buccaneers,,,,
+86,Base,Sam Bradford,Arizona Cardinals,,,,
+87,Base,David Johnson,Arizona Cardinals,,,,
+88,Base,Larry Fitzgerald,Arizona Cardinals,,,,
+89,Base,Jared Goff,Los Angeles Rams,,,,
+90,Base,Todd Gurley II,Los Angeles Rams,,,,
+91,Base,Brandin Cooks,Los Angeles Rams,,,,
+92,Base,Russell Wilson,Seattle Seahawks,,,,
+93,Base,Doug Baldwin,Seattle Seahawks,,,,
+94,Base,Earl Thomas III,Seattle Seahawks,,,,
+95,Base,Jimmy Garoppolo,San Francisco 49ers,,,,
+96,Base,Marquise Goodwin,San Francisco 49ers,,,,
+97,Base,Richard Sherman,San Francisco 49ers,,,,
+98,Base,Aaron Donald,Los Angeles Rams,,,,
+99,Base,Stefon Diggs,Minnesota Vikings,,,,
+100,Base,Clay Matthews,Green Bay Packers,,,,
+101,Base,Quenton Nelson,Indianapolis Colts,yes,,,
+102,Base,Kurt Benkert,Atlanta Falcons,yes,,,
+103,Base,Deontay Burnett,Tennessee Titans,yes,,,
+104,Base,Simmie Cobbs Jr.,Washington Redskins,yes,,,
+105,Base,Shaquem Griffin,Seattle Seahawks,yes,,,
+106,Base,Denzel Ward,Cleveland Browns,yes,,,
+107,Base,Luke Falk,Tennessee Titans,yes,,,
+108,Base,Mike Hughes,Minnesota Vikings,yes,,,
+109,Base,Kemoko Turay,Indianapolis Colts,yes,,,
+110,Base,Carlton Davis,Tampa Bay Buccaneers,yes,,,
+111,Base,Taven Bryan,Jacksonville Jaguars,yes,,,
+112,Base,Tremaine Edmunds,Buffalo Bills,yes,,,
+113,Base,J.T. Barrett,New Orleans Saints,yes,,,
+114,Base,Roquan Smith,Chicago Bears,yes,,,
+115,Base,Minkah Fitzpatrick,Miami Dolphins,yes,,,
+116,Base,Vita Vea,Tampa Bay Buccaneers,yes,,,
+117,Base,Marcus Davenport,New Orleans Saints,yes,,,
+118,Base,Derwin James,Los Angeles Chargers,yes,,,
+119,Base,Daron Payne,Washington Redskins,yes,,,
+120,Base,Leighton Vander Esch,Dallas Cowboys,yes,,,
+121,Base,Braxton Berrios,New England Patriots,yes,,,
+122,Base,Jaire Alexander,Green Bay Packers,yes,,,
+123,Base,Rashaan Evans,Tennessee Titans,yes,,,
+124,Base,Terrell Edmunds,Pittsburgh Steelers,yes,,,
+125,Base,Harold Landry,Tennessee Titans,yes,,,
+126,Base,Joshua Jackson,Green Bay Packers,yes,,,
+127,Base,M.J. Stewart,Tampa Bay Buccaneers,yes,,,
+128,Base,Mark Andrews,Baltimore Ravens,yes,,,
+129,Base,Duke Dawson,New England Patriots,yes,,,
+130,Base,Isaiah Oliver,Atlanta Falcons,yes,,,
+131,Base,Tyquan Lewis,Indianapolis Colts,yes,,,
+132,Base,Lorenzo Carter,New York Giants,yes,,,
+133,Base,Fred Warner,San Francisco 49ers,yes,,,
+134,Base,Chad Thomas,Cleveland Browns,yes,,,
+135,Base,Malik Jefferson,Cincinnati Bengals,yes,,,
+136,Base,Jerome Baker,Miami Dolphins,yes,,,
+137,Base,Justin Reid,Houston Texans,yes,,,
+138,Base,Rasheem Green,Seattle Seahawks,yes,,,
+139,Base,Sam Hubbard,Cincinnati Bengals,yes,,,
+140,Base,Arden Key,Oakland Raiders,yes,,,
+141,Base,Ronnie Harrison,Jacksonville Jaguars,yes,,,
+142,Base,Ian Thomas,Carolina Panthers,yes,,,
+143,Base,Jalyn Holmes,Minnesota Vikings,yes,,,
+144,Base,Josey Jewell,Denver Broncos,yes,,,
+145,Base,Tyler Conklin,Minnesota Vikings,yes,,,
+146,Base,Jordan Lasley,Baltimore Ravens,yes,,,
+147,Base,Dallas Goedert,Philadelphia Eagles,yes,,,
+148,Base,John Kelly,Los Angeles Rams,yes,,,
+149,Base,Antonio Callaway,Cleveland Browns,yes,,,
+150,Base,Ray-Ray McCloud,Buffalo Bills,yes,,,
+151,Base,Dylan Cantrell,Los Angeles Chargers,yes,,,
+152,Base,Cedrick Wilson Jr.,Dallas Cowboys,yes,,,
+153,Base,Richie James,San Francisco 49ers,yes,,,
+154,Base,Josh Adams,Philadelphia Eagles,yes,,,
+155,Base,Marcell Ateman,Oakland Raiders,yes,,,
+156,Base,Bo Scarbrough,Dallas Cowboys,yes,,,
+157,Base,Ryan Izzo,New England Patriots,yes,,,
+158,Base,Auden Tate,Cincinnati Bengals,yes,,,
+159,Base,Austin Proehl,Buffalo Bills,yes,,,
+160,Base,Trey Quinn,Washington Redskins,yes,,,
+161,Rookie Triple Swatch Autographs,Baker Mayfield,Cleveland Browns,yes,yes,yes,Numbered to /25.
+162,Rookie Triple Swatch Autographs,Saquon Barkley,New York Giants,yes,yes,yes,Numbered to /25.
+163,Rookie Triple Swatch Autographs,Sam Darnold,New York Jets,yes,yes,yes,Numbered to /25.
+164,Rookie Triple Swatch Autographs,Bradley Chubb,Denver Broncos,yes,yes,yes,Numbered to /99.
+165,Rookie Triple Swatch Autographs,Josh Allen,Buffalo Bills,yes,yes,yes,Numbered to /25.
+166,Rookie Triple Swatch Autographs,Josh Rosen,Arizona Cardinals,yes,yes,yes,Numbered to /25.
+167,Rookie Triple Swatch Autographs,DJ Moore,Carolina Panthers,yes,yes,yes,Numbered to /49.
+168,Rookie Triple Swatch Autographs,Hayden Hurst,Baltimore Ravens,yes,yes,yes,Numbered to /99.
+169,Rookie Triple Swatch Autographs,Calvin Ridley,Atlanta Falcons,yes,yes,yes,Numbered to /49.
+170,Rookie Triple Swatch Autographs,Rashaad Penny,Seattle Seahawks,yes,yes,yes,Numbered to /99.
+171,Rookie Triple Swatch Autographs,Sony Michel,New England Patriots,yes,yes,yes,Numbered to /49.
+172,Rookie Triple Swatch Autographs,Lamar Jackson,Baltimore Ravens,yes,yes,yes,Numbered to /15. Not included in Red or Gold parallels per source footnote.
+173,Rookie Triple Swatch Autographs,Nick Chubb,Cleveland Browns,yes,yes,yes,Numbered to /49.
+174,Rookie Triple Swatch Autographs,Ronald Jones II,Tampa Bay Buccaneers,yes,yes,yes,Numbered to /99.
+175,Rookie Triple Swatch Autographs,Courtland Sutton,Denver Broncos,yes,yes,yes,Numbered to /99.
+176,Rookie Triple Swatch Autographs,Mike Gesicki,Miami Dolphins,yes,yes,yes,Numbered to /199.
+177,Rookie Triple Swatch Autographs,Kerryon Johnson,Detroit Lions,yes,yes,yes,Numbered to /199.
+178,Rookie Triple Swatch Autographs,Dante Pettis,San Francisco 49ers,yes,yes,yes,Numbered to /99.
+179,Rookie Triple Swatch Autographs,Christian Kirk,Arizona Cardinals,yes,yes,yes,Numbered to /99.
+180,Rookie Triple Swatch Autographs,Anthony Miller,Chicago Bears,yes,yes,yes,Numbered to /199.
+181,Rookie Triple Swatch Autographs,Derrius Guice,Washington Redskins,yes,yes,yes,Numbered to /49.
+182,Rookie Triple Swatch Autographs,James Washington,Pittsburgh Steelers,yes,yes,yes,Numbered to /99.
+183,Rookie Triple Swatch Autographs,DJ Chark Jr.,Jacksonville Jaguars,yes,yes,yes,Numbered to /199.
+184,Rookie Triple Swatch Autographs,Royce Freeman,Denver Broncos,yes,yes,yes,Numbered to /199.
+185,Rookie Triple Swatch Autographs,Mason Rudolph,Pittsburgh Steelers,yes,yes,yes,Numbered to /99.
+186,Rookie Triple Swatch Autographs,Michael Gallup,Dallas Cowboys,yes,yes,yes,Numbered to /199.
+187,Rookie Triple Swatch Autographs,Tre'Quan Smith,New Orleans Saints,yes,yes,yes,Numbered to /199.
+188,Rookie Triple Swatch Autographs,Keke Coutee,Houston Texans,yes,yes,yes,Numbered to /199.
+189,Rookie Triple Swatch Autographs,Nyheim Hines,Indianapolis Colts,yes,yes,yes,Numbered to /199.
+190,Rookie Triple Swatch Autographs,Kyle Lauletta,New York Giants,yes,yes,yes,Numbered to /199.
+191,Rookie Triple Swatch Autographs,Mark Walton,Cincinnati Bengals,yes,yes,yes,Numbered to /199.
+192,Rookie Triple Swatch Autographs,DaeSean Hamilton,Denver Broncos,yes,yes,yes,Numbered to /199.
+193,Rookie Triple Swatch Autographs,Ito Smith,Atlanta Falcons,yes,yes,yes,Numbered to /199.
+194,Rookie Triple Swatch Autographs,Kalen Ballage,Miami Dolphins,yes,yes,yes,Numbered to /199.
+195,Rookie Triple Swatch Autographs,Jaleel Scott,Baltimore Ravens,yes,yes,yes,Numbered to /199.
+196,Rookie Triple Swatch Autographs,J'Mon Moore,Green Bay Packers,yes,yes,yes,Numbered to /199.
+197,Rookie Triple Swatch Autographs,Daurice Fountain,Indianapolis Colts,yes,yes,yes,Numbered to /199.
+198,Rookie Triple Swatch Autographs,Jaylen Samuels,Pittsburgh Steelers,yes,yes,yes,Numbered to /199.
+199,Rookie Triple Swatch Autographs,Mike White,Dallas Cowboys,yes,yes,yes,Numbered to /199.
+200,Rookie Triple Swatch Autographs,Marquez Valdes-Scantling,Green Bay Packers,yes,yes,yes,Numbered to /199.
+5,Base Autographs,Kenyan Drake,Miami Dolphins,,yes,,Numbered to /10.
+6,Base Autographs,Kiko Alonso,Miami Dolphins,,yes,,Numbered to /10.
+7,Base Autographs,Tom Brady,New England Patriots,,yes,,Numbered to /5.
+9,Base Autographs,Rob Gronkowski,New England Patriots,,yes,,Numbered to /10.
+10,Base Autographs,Jermaine Kearse,New York Jets,,yes,,Numbered to /10.
+12,Base Autographs,Jamal Adams,New York Jets,,yes,,Numbered to /10.
+13,Base Autographs,Joe Flacco,Baltimore Ravens,,yes,,Numbered to /10.
+14,Base Autographs,C.J. Mosley,Baltimore Ravens,,yes,,Numbered to /10.
+15,Base Autographs,Terrell Suggs,Baltimore Ravens,,yes,,Numbered to /10.
+17,Base Autographs,A.J. Green,Cincinnati Bengals,,yes,,Numbered to /10.
+18,Base Autographs,Joe Mixon,Cincinnati Bengals,,yes,,Numbered to /10.
+22,Base Autographs,Ben Roethlisberger,Pittsburgh Steelers,,yes,,Numbered to /5.
+23,Base Autographs,Antonio Brown,Pittsburgh Steelers,,yes,,Numbered to /5.
+25,Base Autographs,JuJu Smith-Schuster,Pittsburgh Steelers,,yes,,Numbered to /10.
+26,Base Autographs,Deshaun Watson,Houston Texans,,yes,,Numbered to /5.
+29,Base Autographs,Andrew Luck,Indianapolis Colts,,yes,,Numbered to /5.
+30,Base Autographs,T.Y. Hilton,Indianapolis Colts,,yes,,Numbered to /10.
+31,Base Autographs,Marlon Mack,Indianapolis Colts,,yes,,Numbered to /10.
+32,Base Autographs,Blake Bortles,Jacksonville Jaguars,,yes,,Numbered to /5.
+33,Base Autographs,Leonard Fournette,Jacksonville Jaguars,,yes,,Numbered to /5.
+35,Base Autographs,Marcus Mariota,Tennessee Titans,,yes,,Numbered to /5.
+36,Base Autographs,Derrick Henry,Tennessee Titans,,yes,,Numbered to /10.
+37,Base Autographs,Corey Davis,Tennessee Titans,,yes,,Numbered to /10.
+41,Base Autographs,Philip Rivers,Los Angeles Chargers,,yes,,Numbered to /10.
+42,Base Autographs,Melvin Gordon,Los Angeles Chargers,,yes,,Numbered to /10.
+43,Base Autographs,Hunter Henry,Los Angeles Chargers,,yes,,Numbered to /10.
+44,Base Autographs,Joey Bosa,Los Angeles Chargers,,yes,,Numbered to /10.
+45,Base Autographs,Derek Carr,Oakland Raiders,,yes,,Numbered to /5.
+46,Base Autographs,Marshawn Lynch,Oakland Raiders,,yes,,Numbered to /5.
+49,Base Autographs,Dak Prescott,Dallas Cowboys,,yes,,Numbered to /5.
+50,Base Autographs,Ezekiel Elliott,Dallas Cowboys,,yes,,Numbered to /10.
+52,Base Autographs,Eli Manning,New York Giants,,yes,,Numbered to /5.
+54,Base Autographs,Sterling Shepard,New York Giants,,yes,,Numbered to /10.
+55,Base Autographs,Carson Wentz,Philadelphia Eagles,,yes,,Numbered to /5.
+58,Base Autographs,Alex Smith,Washington Redskins,,yes,,Numbered to /10.
+59,Base Autographs,Jamison Crowder,Washington Redskins,,yes,,Numbered to /10.
+61,Base Autographs,Mitchell Trubisky,Chicago Bears,,yes,,Numbered to /5.
+62,Base Autographs,Jordan Howard,Chicago Bears,,yes,,Numbered to /10.
+63,Base Autographs,Allen Robinson,Chicago Bears,,yes,,Numbered to /10.
+64,Base Autographs,Matthew Stafford,Detroit Lions,,yes,,Numbered to /5.
+65,Base Autographs,Marvin Jones Jr.,Detroit Lions,,yes,,Numbered to /10.
+66,Base Autographs,Golden Tate III,Detroit Lions,,yes,,Numbered to /10.
+67,Base Autographs,Aaron Rodgers,Green Bay Packers,,yes,,Numbered to /5.
+68,Base Autographs,Davante Adams,Green Bay Packers,,yes,,Numbered to /10.
+70,Base Autographs,Kirk Cousins,Minnesota Vikings,,yes,,Numbered to /10.
+71,Base Autographs,Adam Thielen,Minnesota Vikings,,yes,,Numbered to /10.
+73,Base Autographs,Harrison Smith,Minnesota Vikings,,yes,,Numbered to /10.
+74,Base Autographs,Matt Ryan,Atlanta Falcons,,yes,,Numbered to /5.
+76,Base Autographs,Devonta Freeman,Atlanta Falcons,,yes,,Numbered to /10.
+78,Base Autographs,Christian McCaffrey,Carolina Panthers,,yes,,Numbered to /10.
+79,Base Autographs,Luke Kuechly,Carolina Panthers,,yes,,Numbered to /10.
+80,Base Autographs,Drew Brees,New Orleans Saints,,yes,,Numbered to /5.
+81,Base Autographs,Alvin Kamara,New Orleans Saints,,yes,,Numbered to /10.
+82,Base Autographs,Michael Thomas,New Orleans Saints,,yes,,Numbered to /10.
+83,Base Autographs,Jameis Winston,Tampa Bay Buccaneers,,yes,,Numbered to /5.
+85,Base Autographs,Gerald McCoy,Tampa Bay Buccaneers,,yes,,Numbered to /10.
+87,Base Autographs,David Johnson,Arizona Cardinals,,yes,,Numbered to /10.
+89,Base Autographs,Jared Goff,Los Angeles Rams,,yes,,Numbered to /5.
+92,Base Autographs,Russell Wilson,Seattle Seahawks,,yes,,Numbered to /5.
+93,Base Autographs,Doug Baldwin,Seattle Seahawks,,yes,,Numbered to /10.
+94,Base Autographs,Earl Thomas III,Seattle Seahawks,,yes,,Numbered to /10.
+95,Base Autographs,Jimmy Garoppolo,San Francisco 49ers,,yes,,Numbered to /10.
+97,Base Autographs,Richard Sherman,San Francisco 49ers,,yes,,Numbered to /10.
+98,Base Autographs,Aaron Donald,Los Angeles Rams,,yes,,Numbered to /10.
+99,Base Autographs,Stefon Diggs,Minnesota Vikings,,yes,,Numbered to /10.
+100,Base Autographs,Clay Matthews,Green Bay Packers,,yes,,Numbered to /10.
+2,Base Autographs Black,AJ McCarron,Buffalo Bills,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+5,Base Autographs Black,Kenyan Drake,Miami Dolphins,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+6,Base Autographs Black,Kiko Alonso,Miami Dolphins,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+7,Base Autographs Black,Tom Brady,New England Patriots,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+9,Base Autographs Black,Rob Gronkowski,New England Patriots,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+10,Base Autographs Black,Jermaine Kearse,New York Jets,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+12,Base Autographs Black,Jamal Adams,New York Jets,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+13,Base Autographs Black,Joe Flacco,Baltimore Ravens,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+14,Base Autographs Black,C.J. Mosley,Baltimore Ravens,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+15,Base Autographs Black,Terrell Suggs,Baltimore Ravens,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+16,Base Autographs Black,Andy Dalton,Cincinnati Bengals,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+17,Base Autographs Black,A.J. Green,Cincinnati Bengals,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+18,Base Autographs Black,Joe Mixon,Cincinnati Bengals,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+22,Base Autographs Black,Ben Roethlisberger,Pittsburgh Steelers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+23,Base Autographs Black,Antonio Brown,Pittsburgh Steelers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+25,Base Autographs Black,JuJu Smith-Schuster,Pittsburgh Steelers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+26,Base Autographs Black,Deshaun Watson,Houston Texans,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+28,Base Autographs Black,J.J. Watt,Houston Texans,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+29,Base Autographs Black,Andrew Luck,Indianapolis Colts,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+30,Base Autographs Black,T.Y. Hilton,Indianapolis Colts,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+31,Base Autographs Black,Marlon Mack,Indianapolis Colts,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+32,Base Autographs Black,Blake Bortles,Jacksonville Jaguars,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+33,Base Autographs Black,Leonard Fournette,Jacksonville Jaguars,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+35,Base Autographs Black,Marcus Mariota,Tennessee Titans,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+36,Base Autographs Black,Derrick Henry,Tennessee Titans,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+37,Base Autographs Black,Corey Davis,Tennessee Titans,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+38,Base Autographs Black,Case Keenum,Denver Broncos,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+39,Base Autographs Black,Demaryius Thomas,Denver Broncos,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+41,Base Autographs Black,Philip Rivers,Los Angeles Chargers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+42,Base Autographs Black,Melvin Gordon,Los Angeles Chargers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+43,Base Autographs Black,Hunter Henry,Los Angeles Chargers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+44,Base Autographs Black,Joey Bosa,Los Angeles Chargers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+45,Base Autographs Black,Derek Carr,Oakland Raiders,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+46,Base Autographs Black,Marshawn Lynch,Oakland Raiders,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+49,Base Autographs Black,Dak Prescott,Dallas Cowboys,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+50,Base Autographs Black,Ezekiel Elliott,Dallas Cowboys,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+52,Base Autographs Black,Eli Manning,New York Giants,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+54,Base Autographs Black,Sterling Shepard,New York Giants,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+55,Base Autographs Black,Carson Wentz,Philadelphia Eagles,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+58,Base Autographs Black,Alex Smith,Washington Redskins,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+59,Base Autographs Black,Jamison Crowder,Washington Redskins,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+61,Base Autographs Black,Mitchell Trubisky,Chicago Bears,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+62,Base Autographs Black,Jordan Howard,Chicago Bears,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+63,Base Autographs Black,Allen Robinson,Chicago Bears,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+64,Base Autographs Black,Matthew Stafford,Detroit Lions,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+65,Base Autographs Black,Marvin Jones Jr.,Detroit Lions,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+66,Base Autographs Black,Golden Tate III,Detroit Lions,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+67,Base Autographs Black,Aaron Rodgers,Green Bay Packers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+68,Base Autographs Black,Davante Adams,Green Bay Packers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+70,Base Autographs Black,Kirk Cousins,Minnesota Vikings,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+71,Base Autographs Black,Adam Thielen,Minnesota Vikings,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+73,Base Autographs Black,Harrison Smith,Minnesota Vikings,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+74,Base Autographs Black,Matt Ryan,Atlanta Falcons,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+76,Base Autographs Black,Devonta Freeman,Atlanta Falcons,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+78,Base Autographs Black,Christian McCaffrey,Carolina Panthers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+79,Base Autographs Black,Luke Kuechly,Carolina Panthers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+80,Base Autographs Black,Drew Brees,New Orleans Saints,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+81,Base Autographs Black,Alvin Kamara,New Orleans Saints,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+82,Base Autographs Black,Michael Thomas,New Orleans Saints,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+83,Base Autographs Black,Jameis Winston,Tampa Bay Buccaneers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+85,Base Autographs Black,Gerald McCoy,Tampa Bay Buccaneers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+87,Base Autographs Black,David Johnson,Arizona Cardinals,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+89,Base Autographs Black,Jared Goff,Los Angeles Rams,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+91,Base Autographs Black,Brandin Cooks,Los Angeles Rams,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+92,Base Autographs Black,Russell Wilson,Seattle Seahawks,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+93,Base Autographs Black,Doug Baldwin,Seattle Seahawks,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+94,Base Autographs Black,Earl Thomas III,Seattle Seahawks,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+95,Base Autographs Black,Jimmy Garoppolo,San Francisco 49ers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+97,Base Autographs Black,Richard Sherman,San Francisco 49ers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+98,Base Autographs Black,Aaron Donald,Los Angeles Rams,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+99,Base Autographs Black,Stefon Diggs,Minnesota Vikings,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+100,Base Autographs Black,Clay Matthews,Green Bay Packers,,yes,,"Numbered 1/1. Roster for this Black-parallel subset differs slightly from the plain Base Autographs subset per source — transcribed as printed, not corrected."
+101,Rookies Autographs,Quenton Nelson,Indianapolis Colts,yes,yes,,Numbered to /199.
+102,Rookies Autographs,Kurt Benkert,Atlanta Falcons,yes,yes,,Numbered to /199.
+103,Rookies Autographs,Deontay Burnett,Tennessee Titans,yes,yes,,Numbered to /199.
+104,Rookies Autographs,Simmie Cobbs Jr.,Washington Redskins,yes,yes,,Numbered to /199.
+105,Rookies Autographs,Shaquem Griffin,Seattle Seahawks,yes,yes,,Numbered to /99.
+106,Rookies Autographs,Denzel Ward,Cleveland Browns,yes,yes,,Numbered to /99.
+107,Rookies Autographs,Luke Falk,Tennessee Titans,yes,yes,,Numbered to /99.
+108,Rookies Autographs,Mike Hughes,Minnesota Vikings,yes,yes,,Numbered to /199.
+109,Rookies Autographs,Kemoko Turay,Indianapolis Colts,yes,yes,,Numbered to /199.
+110,Rookies Autographs,Carlton Davis,Tampa Bay Buccaneers,yes,yes,,Numbered to /199.
+111,Rookies Autographs,Taven Bryan,Jacksonville Jaguars,yes,yes,,Numbered to /199.
+112,Rookies Autographs,Tremaine Edmunds,Buffalo Bills,yes,yes,,Numbered to /199.
+113,Rookies Autographs,J.T. Barrett,New Orleans Saints,yes,yes,,Numbered to /99.
+114,Rookies Autographs,Roquan Smith,Chicago Bears,yes,yes,,Numbered to /199.
+115,Rookies Autographs,Minkah Fitzpatrick,Miami Dolphins,yes,yes,,Numbered to /99.
+116,Rookies Autographs,Vita Vea,Tampa Bay Buccaneers,yes,yes,,Numbered to /199.
+117,Rookies Autographs,Marcus Davenport,New Orleans Saints,yes,yes,,Numbered to /199.
+118,Rookies Autographs,Derwin James,Los Angeles Chargers,yes,yes,,Numbered to /99.
+119,Rookies Autographs,Daron Payne,Washington Redskins,yes,yes,,Numbered to /199.
+120,Rookies Autographs,Leighton Vander Esch,Dallas Cowboys,yes,yes,,Numbered to /199.
+121,Rookies Autographs,Braxton Berrios,New England Patriots,yes,yes,,Numbered to /199.
+122,Rookies Autographs,Jaire Alexander,Green Bay Packers,yes,yes,,Numbered to /199.
+123,Rookies Autographs,Rashaan Evans,Tennessee Titans,yes,yes,,Numbered to /199.
+124,Rookies Autographs,Terrell Edmunds,Pittsburgh Steelers,yes,yes,,Numbered to /199.
+125,Rookies Autographs,Harold Landry,Tennessee Titans,yes,yes,,Numbered to /199.
+126,Rookies Autographs,Joshua Jackson,Green Bay Packers,yes,yes,,Numbered to /199.
+127,Rookies Autographs,M.J. Stewart,Tampa Bay Buccaneers,yes,yes,,Numbered to /199.
+128,Rookies Autographs,Mark Andrews,Baltimore Ravens,yes,yes,,Numbered to /199.
+129,Rookies Autographs,Duke Dawson,New England Patriots,yes,yes,,Numbered to /199.
+130,Rookies Autographs,Isaiah Oliver,Atlanta Falcons,yes,yes,,Numbered to /199.
+131,Rookies Autographs,Tyquan Lewis,Indianapolis Colts,yes,yes,,Numbered to /199.
+132,Rookies Autographs,Lorenzo Carter,New York Giants,yes,yes,,Numbered to /49. Short-printed out of base — only available via specific parallel per source footnote.
+133,Rookies Autographs,Fred Warner,San Francisco 49ers,yes,yes,,Numbered to /199.
+134,Rookies Autographs,Chad Thomas,Cleveland Browns,yes,yes,,Numbered to /199.
+135,Rookies Autographs,Malik Jefferson,Cincinnati Bengals,yes,yes,,Numbered to /199.
+136,Rookies Autographs,Jerome Baker,Miami Dolphins,yes,yes,,Numbered to /1. Short-printed out of base — only available via specific parallel per source footnote.
+137,Rookies Autographs,Justin Reid,Houston Texans,yes,yes,,Numbered to /199.
+138,Rookies Autographs,Rasheem Green,Seattle Seahawks,yes,yes,,Numbered to /199.
+139,Rookies Autographs,Sam Hubbard,Cincinnati Bengals,yes,yes,,Numbered to /199.
+140,Rookies Autographs,Arden Key,Oakland Raiders,yes,yes,,Numbered to /199.
+141,Rookies Autographs,Ronnie Harrison,Jacksonville Jaguars,yes,yes,,Numbered to /199.
+142,Rookies Autographs,Ian Thomas,Carolina Panthers,yes,yes,,Numbered to /199.
+143,Rookies Autographs,Jalyn Holmes,Minnesota Vikings,yes,yes,,Numbered to /199.
+144,Rookies Autographs,Josey Jewell,Denver Broncos,yes,yes,,Numbered to /199.
+145,Rookies Autographs,Tyler Conklin,Minnesota Vikings,yes,yes,,Numbered to /199.
+146,Rookies Autographs,Jordan Lasley,Baltimore Ravens,yes,yes,,Numbered to /199.
+147,Rookies Autographs,Dallas Goedert,Philadelphia Eagles,yes,yes,,Numbered to /199.
+148,Rookies Autographs,John Kelly,Los Angeles Rams,yes,yes,,Numbered to /199.
+149,Rookies Autographs,Antonio Callaway,Cleveland Browns,yes,yes,,Numbered to /199.
+150,Rookies Autographs,Ray-Ray McCloud,Buffalo Bills,yes,yes,,Numbered to /199.
+151,Rookies Autographs,Dylan Cantrell,Los Angeles Chargers,yes,yes,,Numbered to /199.
+152,Rookies Autographs,Cedrick Wilson Jr.,Dallas Cowboys,yes,yes,,Numbered to /199.
+153,Rookies Autographs,Richie James,San Francisco 49ers,yes,yes,,Numbered to /199.
+154,Rookies Autographs,Josh Adams,Philadelphia Eagles,yes,yes,,Numbered to /199.
+155,Rookies Autographs,Marcell Ateman,Oakland Raiders,yes,yes,,Numbered to /199.
+156,Rookies Autographs,Bo Scarbrough,Dallas Cowboys,yes,yes,,Numbered to /99.
+157,Rookies Autographs,Ryan Izzo,New England Patriots,yes,yes,,Numbered to /199.
+158,Rookies Autographs,Auden Tate,Cincinnati Bengals,yes,yes,,Numbered to /1. Short-printed out of base — only available via specific parallel per source footnote.
+159,Rookies Autographs,Austin Proehl,Buffalo Bills,yes,yes,,Numbered to /199.
+160,Rookies Autographs,Trey Quinn,Washington Redskins,yes,yes,,Numbered to /199.
+1,Acclaimed Autographs,Donald Driver,Green Bay Packers,,yes,,Numbered to /20.
+2,Acclaimed Autographs,Ron Jaworski,Philadelphia Eagles,,yes,,Numbered to /20.
+3,Acclaimed Autographs,Tedy Bruschi,New England Patriots,,yes,,Numbered to /20.
+4,Acclaimed Autographs,Trent Dilfer,Tampa Bay Buccaneers,,yes,,Numbered to /20.
+5,Acclaimed Autographs,Mike Ditka,Chicago Bears,,yes,,Numbered to /10.
+6,Acclaimed Autographs,Rodney Harrison,New England Patriots,,yes,,Numbered to /20.
+7,Acclaimed Autographs,Deion Sanders,Dallas Cowboys,,yes,,Numbered to /10.
+8,Acclaimed Autographs,LaVar Arrington,Washington Redskins,,yes,,Numbered to /20.
+9,Acclaimed Autographs,Mark Brunell,Jacksonville Jaguars,,yes,,Numbered to /20.
+10,Acclaimed Autographs,Hines Ward,Pittsburgh Steelers,,yes,,Numbered to /20.
+12,Acclaimed Autographs,Tony Gonzalez,Kansas City Chiefs,,yes,,Numbered to /20.
+13,Acclaimed Autographs,Terry Bradshaw,Pittsburgh Steelers,,yes,,Numbered to /10.
+14,Acclaimed Autographs,Dick LeBeau,Detroit Lions,,yes,,Numbered to /20.
+15,Acclaimed Autographs,John Lynch,Tampa Bay Buccaneers,,yes,,Numbered to /20.
+16,Acclaimed Autographs,Shaun Alexander,Seattle Seahawks,,yes,,Numbered to /20.
+17,Acclaimed Autographs,Bo Jackson,Los Angeles Raiders,,yes,,Numbered to /20.
+18,Acclaimed Autographs,Champ Bailey,Washington Redskins,,yes,,Numbered to /20.
+19,Acclaimed Autographs,Steve Largent,Seattle Seahawks,,yes,,Numbered to /20.
+20,Acclaimed Autographs,Dick Butkus,Chicago Bears,,yes,,Numbered to /10.
+1,Autographed Swatches,John Randle,Minnesota Vikings,,yes,yes,Numbered to /20. Not in Tag parallel per source footnote.
+2,Autographed Swatches,Aaron Donald,Los Angeles Rams,,yes,yes,Numbered to /20. Not in Tag parallel per source footnote.
+3,Autographed Swatches,Alvin Kamara,New Orleans Saints,,yes,yes,Numbered to /20.
+4,Autographed Swatches,O.J. Howard,Tampa Bay Buccaneers,,yes,yes,Numbered to /20.
+5,Autographed Swatches,Hunter Henry,Los Angeles Chargers,,yes,yes,Numbered to /20.
+6,Autographed Swatches,T.J. Watt,Pittsburgh Steelers,,yes,yes,Numbered to /1. Only in 1/1 parallels per source footnote.
+7,Autographed Swatches,Adam Thielen,Minnesota Vikings,,yes,yes,Numbered to /20.
+8,Autographed Swatches,Ozzie Newsome,Cleveland Browns,,yes,yes,Numbered to /20. Not in Tag parallel per source footnote.
+9,Autographed Swatches,Joe Mixon,Cincinnati Bengals,,yes,yes,Numbered to /20.
+10,Autographed Swatches,Peyton Manning,Denver Broncos,,yes,yes,Numbered to /5. Not in Gold parallel per source footnote.
+11,Autographed Swatches,Deshaun Watson,Houston Texans,,yes,yes,Numbered to /10.
+12,Autographed Swatches,Tyreek Hill,Kansas City Chiefs,,yes,yes,Numbered to /10.
+13,Autographed Swatches,Ty Law,New England Patriots,,yes,yes,Numbered to /10.
+14,Autographed Swatches,Antonio Brown,Pittsburgh Steelers,,yes,yes,Numbered to /10.
+15,Autographed Swatches,Jevon Kearse,Tennessee Titans,,yes,yes,"Numbered to /4. Numbered to /4; source footnote spells this player ""Kevon Kearse,"" an apparent typo for the well-documented NFL player Jevon Kearse — corrected here."
+16,Autographed Swatches,David Johnson,Arizona Cardinals,,yes,yes,Numbered to /20.
+17,Autographed Swatches,Carson Wentz,Philadelphia Eagles,,yes,yes,Numbered to /10.
+18,Autographed Swatches,Travis Kelce,Kansas City Chiefs,,yes,yes,Numbered to /20.
+19,Autographed Swatches,Jordan Howard,Chicago Bears,,yes,yes,Numbered to /20.
+20,Autographed Swatches,JuJu Smith-Schuster,Pittsburgh Steelers,,yes,yes,Numbered to /20.
+21,Autographed Swatches,Stefon Diggs,Minnesota Vikings,,yes,yes,Numbered to /20.
+22,Autographed Swatches,Brian Dawkins,Philadelphia Eagles,,yes,yes,Numbered to /20.
+23,Autographed Swatches,Blake Bortles,Jacksonville Jaguars,,yes,yes,Numbered to /10.
+25,Autographed Swatches,Jeff Saturday,Indianapolis Colts,,yes,yes,Numbered to /20.
+26,Autographed Swatches,Rich Gannon,Oakland Raiders,,yes,yes,Numbered to /20.
+27,Autographed Swatches,Derek Carr,Oakland Raiders,,yes,yes,Numbered to /10.
+28,Autographed Swatches,Jeff Garcia,San Francisco 49ers,,yes,yes,Numbered to /20. Not in Tag parallel per source footnote.
+29,Autographed Swatches,Quincy Enunwa,New York Jets,,yes,yes,Numbered to /20.
+30,Autographed Swatches,A.J. Green,Cincinnati Bengals,,yes,yes,Numbered to /10.
+1,Dual Autographed Swatches,Josh Rosen;Kurt Warner,Arizona Cardinals,,yes,yes,Numbered to /10.
+2,Dual Autographed Swatches,Ben Roethlisberger;Mason Rudolph,Pittsburgh Steelers,,yes,yes,Numbered to /10.
+3,Dual Autographed Swatches,Eli Manning;Saquon Barkley,New York Giants,,yes,yes,Numbered to /10.
+4,Dual Autographed Swatches,Baker Mayfield;Josh Gordon,Cleveland Browns,,yes,yes,Numbered to /10.
+5,Dual Autographed Swatches,Clinton Portis;Derrius Guice,Washington Redskins,,yes,yes,Numbered to /10.
+6,Dual Autographed Swatches,Duke Johnson Jr.;Nick Chubb,Cleveland Browns,,yes,yes,Numbered to /20.
+7,Dual Autographed Swatches,James White;Sony Michel,New England Patriots,,yes,yes,Numbered to /20.
+8,Dual Autographed Swatches,Ronald Jones II;Warrick Dunn,Tampa Bay Buccaneers,,yes,yes,Numbered to /20.
+9,Dual Autographed Swatches,Calvin Ridley;Matt Ryan,Atlanta Falcons,,yes,yes,Numbered to /10.
+10,Dual Autographed Swatches,Courtland Sutton;Demaryius Thomas,Denver Broncos,,yes,yes,Numbered to /20.
+11,Dual Autographed Swatches,Christian Kirk;David Johnson,Arizona Cardinals,,yes,yes,Numbered to /20.
+12,Dual Autographed Swatches,Anthony Miller;Mitchell Trubisky,Chicago Bears,,yes,yes,Numbered to /10.
+13,Dual Autographed Swatches,Blake Bortles;DJ Chark Jr.,Jacksonville Jaguars,,yes,yes,Numbered to /20.
+14,Dual Autographed Swatches,Joe Flacco;Lamar Jackson,Baltimore Ravens,,yes,yes,Numbered to /5. Not in Gold or Tag parallel per source footnote.
+16,Dual Autographed Swatches,James Washington;JuJu Smith-Schuster,Pittsburgh Steelers,,yes,yes,Numbered to /20.
+17,Dual Autographed Swatches,Doug Baldwin;Rashaad Penny,Seattle Seahawks,,yes,yes,Numbered to /20.
+18,Dual Autographed Swatches,Mike White;Tony Romo,Dallas Cowboys,,yes,yes,Numbered to /10.
+19,Dual Autographed Swatches,Marquez Valdes-Scantling;Randall Cobb,Green Bay Packers,,yes,yes,Numbered to /20.
+20,Dual Autographed Swatches,Christian McCaffrey;DJ Moore,Carolina Panthers,,yes,yes,Numbered to /20.
+1,Luminous Endorsements Autographs,Baker Mayfield,Cleveland Browns,yes,yes,,Numbered to /49.
+2,Luminous Endorsements Autographs,Saquon Barkley,New York Giants,yes,yes,,Numbered to /49.
+3,Luminous Endorsements Autographs,Sam Darnold,New York Jets,yes,yes,,Numbered to /49.
+4,Luminous Endorsements Autographs,Bradley Chubb,Denver Broncos,yes,yes,,Numbered to /99.
+5,Luminous Endorsements Autographs,Josh Allen,Buffalo Bills,yes,yes,,Numbered to /49.
+6,Luminous Endorsements Autographs,Josh Rosen,Arizona Cardinals,yes,yes,,Numbered to /49.
+7,Luminous Endorsements Autographs,DJ Moore,Carolina Panthers,yes,yes,,Numbered to /99.
+8,Luminous Endorsements Autographs,Hayden Hurst,Baltimore Ravens,yes,yes,,Numbered to /99.
+9,Luminous Endorsements Autographs,Calvin Ridley,Atlanta Falcons,yes,yes,,Numbered to /49.
+10,Luminous Endorsements Autographs,Rashaad Penny,Seattle Seahawks,yes,yes,,Numbered to /49.
+11,Luminous Endorsements Autographs,Sony Michel,New England Patriots,yes,yes,,Numbered to /99.
+12,Luminous Endorsements Autographs,Lamar Jackson,Baltimore Ravens,yes,yes,,Numbered to /49.
+13,Luminous Endorsements Autographs,Nick Chubb,Cleveland Browns,yes,yes,,Numbered to /49.
+14,Luminous Endorsements Autographs,Ronald Jones II,Tampa Bay Buccaneers,yes,yes,,Numbered to /99.
+15,Luminous Endorsements Autographs,Courtland Sutton,Denver Broncos,yes,yes,,Numbered to /49.
+16,Luminous Endorsements Autographs,Mike Gesicki,Miami Dolphins,yes,yes,,Numbered to /99.
+17,Luminous Endorsements Autographs,Kerryon Johnson,Detroit Lions,yes,yes,,Numbered to /99.
+18,Luminous Endorsements Autographs,Dante Pettis,San Francisco 49ers,yes,yes,,Numbered to /99.
+19,Luminous Endorsements Autographs,Christian Kirk,Arizona Cardinals,yes,yes,,Numbered to /49.
+20,Luminous Endorsements Autographs,Anthony Miller,Chicago Bears,yes,yes,,Numbered to /99.
+21,Luminous Endorsements Autographs,Derrius Guice,Washington Redskins,yes,yes,,Numbered to /49.
+22,Luminous Endorsements Autographs,James Washington,Pittsburgh Steelers,yes,yes,,Numbered to /99.
+23,Luminous Endorsements Autographs,DJ Chark Jr.,Jacksonville Jaguars,yes,yes,,Numbered to /99.
+24,Luminous Endorsements Autographs,Royce Freeman,Denver Broncos,yes,yes,,Numbered to /99.
+25,Luminous Endorsements Autographs,Mason Rudolph,Pittsburgh Steelers,yes,yes,,Numbered to /49.
+26,Luminous Endorsements Autographs,Michael Gallup,Dallas Cowboys,yes,yes,,Numbered to /99.
+27,Luminous Endorsements Autographs,Tre'Quan Smith,New Orleans Saints,yes,yes,,Numbered to /99.
+28,Luminous Endorsements Autographs,Keke Coutee,Houston Texans,yes,yes,,Numbered to /99.
+29,Luminous Endorsements Autographs,Nyheim Hines,Indianapolis Colts,yes,yes,,Numbered to /99.
+30,Luminous Endorsements Autographs,Kyle Lauletta,New York Giants,yes,yes,,Numbered to /99.
+31,Luminous Endorsements Autographs,Mark Walton,Cincinnati Bengals,yes,yes,,Numbered to /99.
+32,Luminous Endorsements Autographs,DaeSean Hamilton,Denver Broncos,yes,yes,,Numbered to /99.
+33,Luminous Endorsements Autographs,Ito Smith,Atlanta Falcons,yes,yes,,Numbered to /99.
+34,Luminous Endorsements Autographs,Kalen Ballage,Miami Dolphins,yes,yes,,Numbered to /99.
+35,Luminous Endorsements Autographs,Jaleel Scott,Baltimore Ravens,yes,yes,,Numbered to /99.
+36,Luminous Endorsements Autographs,J'Mon Moore,Green Bay Packers,yes,yes,,Numbered to /99.
+37,Luminous Endorsements Autographs,Daurice Fountain,Indianapolis Colts,yes,yes,,Numbered to /99.
+38,Luminous Endorsements Autographs,Jaylen Samuels,Pittsburgh Steelers,yes,yes,,Numbered to /99.
+39,Luminous Endorsements Autographs,Mike White,Dallas Cowboys,yes,yes,,Numbered to /99.
+40,Luminous Endorsements Autographs,Marquez Valdes-Scantling,Green Bay Packers,yes,yes,,Numbered to /99.
+1,Rookie Swatch Autographs,Baker Mayfield,Cleveland Browns,yes,yes,yes,Numbered to /25.
+2,Rookie Swatch Autographs,Saquon Barkley,New York Giants,yes,yes,yes,Numbered to /25.
+3,Rookie Swatch Autographs,Sam Darnold,New York Jets,yes,yes,yes,Numbered to /25.
+4,Rookie Swatch Autographs,Bradley Chubb,Denver Broncos,yes,yes,yes,Numbered to /99.
+5,Rookie Swatch Autographs,Josh Allen,Buffalo Bills,yes,yes,yes,Numbered to /25.
+6,Rookie Swatch Autographs,Josh Rosen,Arizona Cardinals,yes,yes,yes,Numbered to /25.
+7,Rookie Swatch Autographs,DJ Moore,Carolina Panthers,yes,yes,yes,Numbered to /99.
+8,Rookie Swatch Autographs,Hayden Hurst,Baltimore Ravens,yes,yes,yes,Numbered to /99.
+9,Rookie Swatch Autographs,Calvin Ridley,Atlanta Falcons,yes,yes,yes,Numbered to /49.
+10,Rookie Swatch Autographs,Rashaad Penny,Seattle Seahawks,yes,yes,yes,Numbered to /99.
+11,Rookie Swatch Autographs,Sony Michel,New England Patriots,yes,yes,yes,Numbered to /49.
+13,Rookie Swatch Autographs,Nick Chubb,Cleveland Browns,yes,yes,yes,Numbered to /49.
+14,Rookie Swatch Autographs,Ronald Jones II,Tampa Bay Buccaneers,yes,yes,yes,Numbered to /99.
+15,Rookie Swatch Autographs,Courtland Sutton,Denver Broncos,yes,yes,yes,Numbered to /99.
+16,Rookie Swatch Autographs,Mike Gesicki,Miami Dolphins,yes,yes,yes,Numbered to /99.
+17,Rookie Swatch Autographs,Kerryon Johnson,Detroit Lions,yes,yes,yes,Numbered to /99.
+18,Rookie Swatch Autographs,Dante Pettis,San Francisco 49ers,yes,yes,yes,Numbered to /99.
+19,Rookie Swatch Autographs,Christian Kirk,Arizona Cardinals,yes,yes,yes,Numbered to /49.
+20,Rookie Swatch Autographs,Anthony Miller,Chicago Bears,yes,yes,yes,Numbered to /99.
+21,Rookie Swatch Autographs,Derrius Guice,Washington Redskins,yes,yes,yes,Numbered to /49.
+22,Rookie Swatch Autographs,James Washington,Pittsburgh Steelers,yes,yes,yes,Numbered to /99.
+23,Rookie Swatch Autographs,DJ Chark Jr.,Jacksonville Jaguars,yes,yes,yes,Numbered to /199.
+24,Rookie Swatch Autographs,Royce Freeman,Denver Broncos,yes,yes,yes,Numbered to /199.
+25,Rookie Swatch Autographs,Mason Rudolph,Pittsburgh Steelers,yes,yes,yes,Numbered to /49.
+26,Rookie Swatch Autographs,Michael Gallup,Dallas Cowboys,yes,yes,yes,Numbered to /199.
+27,Rookie Swatch Autographs,Tre'Quan Smith,New Orleans Saints,yes,yes,yes,Numbered to /199.
+28,Rookie Swatch Autographs,Keke Coutee,Houston Texans,yes,yes,yes,Numbered to /199.
+29,Rookie Swatch Autographs,Nyheim Hines,Indianapolis Colts,yes,yes,yes,Numbered to /199.
+30,Rookie Swatch Autographs,Kyle Lauletta,New York Giants,yes,yes,yes,Numbered to /199.
+31,Rookie Swatch Autographs,Mark Walton,Cincinnati Bengals,yes,yes,yes,Numbered to /199.
+32,Rookie Swatch Autographs,DaeSean Hamilton,Denver Broncos,yes,yes,yes,Numbered to /199.
+33,Rookie Swatch Autographs,Ito Smith,Atlanta Falcons,yes,yes,yes,Numbered to /199.
+34,Rookie Swatch Autographs,Kalen Ballage,Miami Dolphins,yes,yes,yes,Numbered to /199.
+35,Rookie Swatch Autographs,Jaleel Scott,Baltimore Ravens,yes,yes,yes,Numbered to /199.
+36,Rookie Swatch Autographs,J'Mon Moore,Green Bay Packers,yes,yes,yes,Numbered to /199.
+37,Rookie Swatch Autographs,Daurice Fountain,Indianapolis Colts,yes,yes,yes,Numbered to /199.
+38,Rookie Swatch Autographs,Jaylen Samuels,Pittsburgh Steelers,yes,yes,yes,Numbered to /199.
+39,Rookie Swatch Autographs,Mike White,Dallas Cowboys,yes,yes,yes,Numbered to /199.
+40,Rookie Swatch Autographs,Marquez Valdes-Scantling,Green Bay Packers,yes,yes,yes,Numbered to /199.
+1,Rookie Jumbo Swatch Autographs,Baker Mayfield,Cleveland Browns,yes,yes,yes,Numbered to /25.
+2,Rookie Jumbo Swatch Autographs,Sam Darnold,New York Jets,yes,yes,yes,Numbered to /25.
+3,Rookie Jumbo Swatch Autographs,Josh Rosen,Arizona Cardinals,yes,yes,yes,Numbered to /25.
+4,Rookie Jumbo Swatch Autographs,Josh Allen,Buffalo Bills,yes,yes,yes,Numbered to /25.
+5,Rookie Jumbo Swatch Autographs,Saquon Barkley,New York Giants,yes,yes,yes,Numbered to /25.
+6,Rookie Jumbo Swatch Autographs,Derrius Guice,Washington Redskins,yes,yes,yes,Numbered to /49.
+7,Rookie Jumbo Swatch Autographs,Calvin Ridley,Atlanta Falcons,yes,yes,yes,Numbered to /49.
+8,Rookie Jumbo Swatch Autographs,Courtland Sutton,Denver Broncos,yes,yes,yes,Numbered to /99.
+9,Rookie Jumbo Swatch Autographs,DJ Moore,Carolina Panthers,yes,yes,yes,Numbered to /99.
+10,Rookie Jumbo Swatch Autographs,Sony Michel,New England Patriots,yes,yes,yes,Numbered to /49.
+11,Rookie Jumbo Swatch Autographs,Nick Chubb,Cleveland Browns,yes,yes,yes,Numbered to /49.
+12,Rookie Jumbo Swatch Autographs,Ronald Jones II,Tampa Bay Buccaneers,yes,yes,yes,Numbered to /99.
+13,Rookie Jumbo Swatch Autographs,Christian Kirk,Arizona Cardinals,yes,yes,yes,Numbered to /49.
+14,Rookie Jumbo Swatch Autographs,James Washington,Pittsburgh Steelers,yes,yes,yes,Numbered to /99.
+15,Rookie Jumbo Swatch Autographs,Anthony Miller,Chicago Bears,yes,yes,yes,Numbered to /99.
+16,Rookie Jumbo Swatch Autographs,Mason Rudolph,Pittsburgh Steelers,yes,yes,yes,Numbered to /49.
+17,Rookie Jumbo Swatch Autographs,Rashaad Penny,Seattle Seahawks,yes,yes,yes,Numbered to /99.
+18,Rookie Jumbo Swatch Autographs,Michael Gallup,Dallas Cowboys,yes,yes,yes,Numbered to /99.
+19,Rookie Jumbo Swatch Autographs,Dante Pettis,San Francisco 49ers,yes,yes,yes,Numbered to /99.
+20,Rookie Jumbo Swatch Autographs,Royce Freeman,Denver Broncos,yes,yes,yes,Numbered to /99.
+1,Triple Autographed Swatches,Brian Urlacher;Dick Butkus;Mike Singletary,Chicago Bears,,yes,yes,Numbered to /10.
+2,Triple Autographed Swatches,Jason Witten;Rob Gronkowski;Tony Gonzalez,,,yes,yes,"Numbered to /10. Cross-team combo card: Jason Witten (Dallas Cowboys), Rob Gronkowski (New England Patriots), Tony Gonzalez (Kansas City Chiefs)."
+3,Triple Autographed Swatches,Aaron Rodgers;Drew Brees;Tom Brady,,,yes,yes,"Numbered to /5. Cross-team combo card: Aaron Rodgers (Green Bay Packers), Drew Brees (New Orleans Saints), Tom Brady (New England Patriots). Only in base, Gold, and Super Prime parallels per source footnote."
+4,Triple Autographed Swatches,Adam Thielen;Kirk Cousins;Stefon Diggs,Minnesota Vikings,,yes,yes,Numbered to /20.
+5,Triple Autographed Swatches,Carson Wentz;Michael Vick;Nick Foles,Philadelphia Eagles,,yes,yes,Numbered to /20.
+6,Triple Autographed Swatches,Christian Kirk;David Johnson;Josh Rosen,Arizona Cardinals,,yes,yes,Numbered to /10.
+7,Triple Autographed Swatches,James Washington;Jaylen Samuels;Mason Rudolph,Pittsburgh Steelers,,yes,yes,Numbered to /20.
+8,Triple Autographed Swatches,Bradley Chubb;Courtland Sutton;Royce Freeman,Denver Broncos,,yes,yes,Numbered to /20.
+9,Triple Autographed Swatches,Alvin Kamara;Drew Brees;Marshon Lattimore,New Orleans Saints,,yes,yes,Numbered to /20.
+10,Triple Autographed Swatches,Clinton Portis;Derrius Guice;John Riggins,Washington Redskins,,yes,yes,Numbered to /10.
+1,X-Ponential Ink,Alvin Kamara,New Orleans Saints,,yes,,Numbered to /20.
+2,X-Ponential Ink,Kareem Hunt,Kansas City Chiefs,,yes,,Numbered to /20.
+3,X-Ponential Ink,JuJu Smith-Schuster,Pittsburgh Steelers,,yes,,Numbered to /20.
+4,X-Ponential Ink,Jared Goff,Los Angeles Rams,,yes,,Numbered to /10.
+5,X-Ponential Ink,Jermaine Kearse,New York Jets,,yes,,Numbered to /20.
+6,X-Ponential Ink,Deshaun Watson,Houston Texans,,yes,,Numbered to /10.
+7,X-Ponential Ink,Marlon Mack,Indianapolis Colts,,yes,,Numbered to /20.
+8,X-Ponential Ink,Case Keenum,Denver Broncos,,yes,,Numbered to /20.
+9,X-Ponential Ink,Sterling Shepard,New York Giants,,yes,,Numbered to /20.
+10,X-Ponential Ink,Carson Wentz,Philadelphia Eagles,,yes,,Numbered to /10.
+11,X-Ponential Ink,Marcus Mariota,Tennessee Titans,,yes,,Numbered to /10.
+12,X-Ponential Ink,Hunter Henry,Los Angeles Chargers,,yes,,Numbered to /20.
+13,X-Ponential Ink,Adam Thielen,Minnesota Vikings,,yes,,Numbered to /20.
+14,X-Ponential Ink,Derek Carr,Oakland Raiders,,yes,,Numbered to /10.
+15,X-Ponential Ink,Fletcher Cox,Philadelphia Eagles,,yes,,Numbered to /20.
+16,X-Ponential Ink,Jimmy Garoppolo,San Francisco 49ers,,yes,,Numbered to /20.
+17,X-Ponential Ink,D'Onta Foreman,Houston Texans,,yes,,Numbered to /1. Only in Black parallel per source footnote.
+18,X-Ponential Ink,Davante Adams,Green Bay Packers,,yes,,Numbered to /20.
+19,X-Ponential Ink,Vic Beasley Jr.,Atlanta Falcons,,yes,,Numbered to /20.
+20,X-Ponential Ink,Alex Collins,Baltimore Ravens,,yes,,Numbered to /20.
+1,Maximal Materials,Deshaun Watson,Houston Texans,,,yes,Numbered to /49.
+2,Maximal Materials,Carson Wentz,Philadelphia Eagles,,,yes,Numbered to /49.
+3,Maximal Materials,Ezekiel Elliott,Dallas Cowboys,,,yes,Numbered to /49.
+4,Maximal Materials,Leonard Fournette,Jacksonville Jaguars,,,yes,Numbered to /49.
+5,Maximal Materials,JuJu Smith-Schuster,Pittsburgh Steelers,,,yes,Numbered to /49.
+6,Maximal Materials,Mitchell Trubisky,Chicago Bears,,,yes,Numbered to /49.
+7,Maximal Materials,Jordan Howard,Chicago Bears,,,yes,Numbered to /49.
+8,Maximal Materials,Kareem Hunt,Kansas City Chiefs,,,yes,Numbered to /49.
+9,Maximal Materials,Patrick Mahomes II,Kansas City Chiefs,,,yes,Numbered to /49.
+10,Maximal Materials,Dalvin Cook,Minnesota Vikings,,,yes,Numbered to /49.
+11,Maximal Materials,Christian McCaffrey,Carolina Panthers,,,yes,Numbered to /49.
+12,Maximal Materials,Corey Davis,Tennessee Titans,,,yes,Numbered to /49.
+13,Maximal Materials,Michael Thomas,New Orleans Saints,,,yes,Numbered to /49.
+14,Maximal Materials,Alvin Kamara,New Orleans Saints,,,yes,Numbered to /49.
+15,Maximal Materials,David Johnson,Arizona Cardinals,,,yes,Numbered to /49.
+16,Maximal Materials,Joey Bosa,Los Angeles Chargers,,,yes,Numbered to /49.
+17,Maximal Materials,Jadeveon Clowney,Houston Texans,,,yes,Numbered to /49.
+18,Maximal Materials,Derrick Henry,Tennessee Titans,,,yes,Numbered to /49.
+19,Maximal Materials,O.J. Howard,Tampa Bay Buccaneers,,,yes,Numbered to /49.
+20,Maximal Materials,Doug Baldwin,Seattle Seahawks,,,yes,Numbered to /49.
+21,Maximal Materials,Andy Dalton,Cincinnati Bengals,,,yes,Numbered to /49. Not in Gold parallel per source footnote.
+22,Maximal Materials,Jabrill Peppers,Cleveland Browns,,,yes,Numbered to /49.
+23,Maximal Materials,Matthew Stafford,Detroit Lions,,,yes,Numbered to /49.
+24,Maximal Materials,Andrew Luck,Indianapolis Colts,,,yes,Numbered to /49.
+25,Maximal Materials,Blake Bortles,Jacksonville Jaguars,,,yes,Numbered to /49.
+26,Maximal Materials,Jared Goff,Los Angeles Rams,,,yes,Numbered to /49.
+27,Maximal Materials,Rob Gronkowski,New England Patriots,,,yes,Numbered to /49.
+28,Maximal Materials,Jordan Reed,Washington Redskins,,,yes,Numbered to /49.
+29,Maximal Materials,Odell Beckham Jr.,New York Giants,,,yes,Numbered to /49. Not in Gold parallel per source footnote.
+30,Maximal Materials,Evan Engram,New York Giants,,,yes,Numbered to /49.
+1,NFL Shields,Jimmy Garoppolo,San Francisco 49ers,,,yes,Numbered 1/1.
+2,NFL Shields,Odell Beckham Jr.,New York Giants,,,yes,Numbered 1/1.
+3,NFL Shields,Allen Robinson,Chicago Bears,,,yes,Numbered 1/1.
+4,NFL Shields,Blake Bortles,Jacksonville Jaguars,,,yes,Numbered 1/1.
+5,NFL Shields,Carson Wentz,Philadelphia Eagles,,,yes,Numbered 1/1.
+6,NFL Shields,Jalen Ramsey,Jacksonville Jaguars,,,yes,Numbered 1/1.
+7,NFL Shields,Jarvis Landry,Cleveland Browns,,,yes,Numbered 1/1.
+8,NFL Shields,Jason Kelce,Philadelphia Eagles,,,yes,Numbered 1/1.
+9,NFL Shields,Johnny Hekker,Los Angeles Rams,,,yes,Numbered 1/1.
+10,NFL Shields,Justin Tucker,Baltimore Ravens,,,yes,Numbered 1/1.
+11,NFL Shields,Khalil Mack,Oakland Raiders,,,yes,Numbered 1/1.
+12,NFL Shields,Larry Fitzgerald,Arizona Cardinals,,,yes,Numbered 1/1.
+13,NFL Shields,Alex Smith,Washington Redskins,,,yes,Numbered 1/1.
+14,NFL Shields,Patrick Mahomes II,Kansas City Chiefs,,,yes,Numbered 1/1.
+15,NFL Shields,Stefon Diggs,Minnesota Vikings,,,yes,Numbered 1/1.
+16,NFL Shields,T.J. Watt,Pittsburgh Steelers,,,yes,Numbered 1/1.
+17,NFL Shields,Travis Frederick,Dallas Cowboys,,,yes,Numbered 1/1.
+18,NFL Shields,Von Miller,Denver Broncos,,,yes,Numbered 1/1.
+19,NFL Shields,Todd Gurley II,Los Angeles Rams,,,yes,Numbered 1/1.
+20,NFL Shields,Richard Sherman,San Francisco 49ers,,,yes,Numbered 1/1.
+1,Rookie Jumbo Materials,Baker Mayfield,Cleveland Browns,yes,,yes,Numbered to /99.
+2,Rookie Jumbo Materials,Saquon Barkley,New York Giants,yes,,yes,Numbered to /99.
+3,Rookie Jumbo Materials,Sam Darnold,New York Jets,yes,,yes,Numbered to /99.
+4,Rookie Jumbo Materials,Bradley Chubb,Denver Broncos,yes,,yes,Numbered to /99.
+5,Rookie Jumbo Materials,Josh Allen,Buffalo Bills,yes,,yes,Numbered to /99.
+6,Rookie Jumbo Materials,Josh Rosen,Arizona Cardinals,yes,,yes,Numbered to /99.
+7,Rookie Jumbo Materials,DJ Moore,Carolina Panthers,yes,,yes,Numbered to /99.
+8,Rookie Jumbo Materials,Hayden Hurst,Baltimore Ravens,yes,,yes,Numbered to /99.
+9,Rookie Jumbo Materials,Calvin Ridley,Atlanta Falcons,yes,,yes,Numbered to /99.
+10,Rookie Jumbo Materials,Rashaad Penny,Seattle Seahawks,yes,,yes,Numbered to /99.
+11,Rookie Jumbo Materials,Sony Michel,New England Patriots,yes,,yes,Numbered to /99.
+12,Rookie Jumbo Materials,Lamar Jackson,Baltimore Ravens,yes,,yes,Numbered to /99.
+13,Rookie Jumbo Materials,Nick Chubb,Cleveland Browns,yes,,yes,Numbered to /99.
+14,Rookie Jumbo Materials,Ronald Jones II,Tampa Bay Buccaneers,yes,,yes,Numbered to /99.
+15,Rookie Jumbo Materials,Courtland Sutton,Denver Broncos,yes,,yes,Numbered to /99.
+16,Rookie Jumbo Materials,Mike Gesicki,Miami Dolphins,yes,,yes,Numbered to /99.
+17,Rookie Jumbo Materials,Kerryon Johnson,Detroit Lions,yes,,yes,Numbered to /99.
+18,Rookie Jumbo Materials,Dante Pettis,San Francisco 49ers,yes,,yes,Numbered to /99.
+19,Rookie Jumbo Materials,Christian Kirk,Arizona Cardinals,yes,,yes,Numbered to /99.
+20,Rookie Jumbo Materials,Anthony Miller,Chicago Bears,yes,,yes,Numbered to /99.
+21,Rookie Jumbo Materials,Derrius Guice,Washington Redskins,yes,,yes,Numbered to /99.
+22,Rookie Jumbo Materials,James Washington,Pittsburgh Steelers,yes,,yes,Numbered to /99.
+23,Rookie Jumbo Materials,DJ Chark Jr.,Jacksonville Jaguars,yes,,yes,Numbered to /99.
+24,Rookie Jumbo Materials,Royce Freeman,Denver Broncos,yes,,yes,Numbered to /99.
+25,Rookie Jumbo Materials,Mason Rudolph,Pittsburgh Steelers,yes,,yes,Numbered to /99.
+26,Rookie Jumbo Materials,Michael Gallup,Dallas Cowboys,yes,,yes,Numbered to /99.
+27,Rookie Jumbo Materials,Tre'Quan Smith,New Orleans Saints,yes,,yes,Numbered to /99.
+28,Rookie Jumbo Materials,Keke Coutee,Houston Texans,yes,,yes,Numbered to /99.
+29,Rookie Jumbo Materials,Nyheim Hines,Indianapolis Colts,yes,,yes,Numbered to /99.
+30,Rookie Jumbo Materials,Kyle Lauletta,New York Giants,yes,,yes,Numbered to /99.
+31,Rookie Jumbo Materials,Mark Walton,Cincinnati Bengals,yes,,yes,Numbered to /99.
+32,Rookie Jumbo Materials,DaeSean Hamilton,Denver Broncos,yes,,yes,Numbered to /99.
+33,Rookie Jumbo Materials,Ito Smith,Atlanta Falcons,yes,,yes,Numbered to /99.
+34,Rookie Jumbo Materials,Kalen Ballage,Miami Dolphins,yes,,yes,Numbered to /99.
+35,Rookie Jumbo Materials,Jaleel Scott,Baltimore Ravens,yes,,yes,Numbered to /99.
+36,Rookie Jumbo Materials,J'Mon Moore,Green Bay Packers,yes,,yes,Numbered to /99.
+37,Rookie Jumbo Materials,Daurice Fountain,Indianapolis Colts,yes,,yes,Numbered to /99.
+38,Rookie Jumbo Materials,Jaylen Samuels,Pittsburgh Steelers,yes,,yes,Numbered to /99.
+39,Rookie Jumbo Materials,Mike White,Dallas Cowboys,yes,,yes,Numbered to /99.
+40,Rookie Jumbo Materials,Marquez Valdes-Scantling,Green Bay Packers,yes,,yes,Numbered to /99.
+1,Rookie Triple Threats Materials,Baker Mayfield,Cleveland Browns,yes,,yes,Numbered to /99.
+2,Rookie Triple Threats Materials,Saquon Barkley,New York Giants,yes,,yes,Numbered to /99.
+3,Rookie Triple Threats Materials,Sam Darnold,New York Jets,yes,,yes,Numbered to /99.
+4,Rookie Triple Threats Materials,Bradley Chubb,Denver Broncos,yes,,yes,Numbered to /99.
+5,Rookie Triple Threats Materials,Josh Allen,Buffalo Bills,yes,,yes,Numbered to /99.
+6,Rookie Triple Threats Materials,Josh Rosen,Arizona Cardinals,yes,,yes,Numbered to /99.
+7,Rookie Triple Threats Materials,DJ Moore,Carolina Panthers,yes,,yes,Numbered to /99.
+8,Rookie Triple Threats Materials,Hayden Hurst,Baltimore Ravens,yes,,yes,Numbered to /99.
+9,Rookie Triple Threats Materials,Calvin Ridley,Atlanta Falcons,yes,,yes,Numbered to /99.
+10,Rookie Triple Threats Materials,Rashaad Penny,Seattle Seahawks,yes,,yes,Numbered to /99.
+11,Rookie Triple Threats Materials,Sony Michel,New England Patriots,yes,,yes,Numbered to /99.
+12,Rookie Triple Threats Materials,Lamar Jackson,Baltimore Ravens,yes,,yes,Numbered to /99.
+13,Rookie Triple Threats Materials,Nick Chubb,Cleveland Browns,yes,,yes,Numbered to /99.
+14,Rookie Triple Threats Materials,Ronald Jones II,Tampa Bay Buccaneers,yes,,yes,Numbered to /99.
+15,Rookie Triple Threats Materials,Courtland Sutton,Denver Broncos,yes,,yes,Numbered to /99.
+16,Rookie Triple Threats Materials,Mike Gesicki,Miami Dolphins,yes,,yes,Numbered to /99.
+17,Rookie Triple Threats Materials,Kerryon Johnson,Detroit Lions,yes,,yes,Numbered to /99.
+18,Rookie Triple Threats Materials,Dante Pettis,San Francisco 49ers,yes,,yes,Numbered to /99.
+19,Rookie Triple Threats Materials,Christian Kirk,Arizona Cardinals,yes,,yes,Numbered to /99.
+20,Rookie Triple Threats Materials,Anthony Miller,Chicago Bears,yes,,yes,Numbered to /99.
+21,Rookie Triple Threats Materials,Derrius Guice,Washington Redskins,yes,,yes,Numbered to /99.
+22,Rookie Triple Threats Materials,James Washington,Pittsburgh Steelers,yes,,yes,Numbered to /99.
+23,Rookie Triple Threats Materials,DJ Chark Jr.,Jacksonville Jaguars,yes,,yes,Numbered to /99.
+24,Rookie Triple Threats Materials,Royce Freeman,Denver Broncos,yes,,yes,Numbered to /99.
+25,Rookie Triple Threats Materials,Mason Rudolph,Pittsburgh Steelers,yes,,yes,Numbered to /99.
+26,Rookie Triple Threats Materials,Michael Gallup,Dallas Cowboys,yes,,yes,Numbered to /99.
+27,Rookie Triple Threats Materials,Tre'Quan Smith,New Orleans Saints,yes,,yes,Numbered to /99.
+28,Rookie Triple Threats Materials,Keke Coutee,Houston Texans,yes,,yes,Numbered to /99.
+29,Rookie Triple Threats Materials,Nyheim Hines,Indianapolis Colts,yes,,yes,Numbered to /99.
+30,Rookie Triple Threats Materials,Kyle Lauletta,New York Giants,yes,,yes,Numbered to /99.
+31,Rookie Triple Threats Materials,Mark Walton,Cincinnati Bengals,yes,,yes,Numbered to /99.
+32,Rookie Triple Threats Materials,DaeSean Hamilton,Denver Broncos,yes,,yes,Numbered to /99.
+33,Rookie Triple Threats Materials,Ito Smith,Atlanta Falcons,yes,,yes,Numbered to /99.
+34,Rookie Triple Threats Materials,Kalen Ballage,Miami Dolphins,yes,,yes,Numbered to /99.
+35,Rookie Triple Threats Materials,Jaleel Scott,Baltimore Ravens,yes,,yes,Numbered to /99.
+36,Rookie Triple Threats Materials,J'Mon Moore,Green Bay Packers,yes,,yes,Numbered to /99.
+37,Rookie Triple Threats Materials,Daurice Fountain,Indianapolis Colts,yes,,yes,Numbered to /99.
+38,Rookie Triple Threats Materials,Jaylen Samuels,Pittsburgh Steelers,yes,,yes,Numbered to /99.
+39,Rookie Triple Threats Materials,Mike White,Dallas Cowboys,yes,,yes,Numbered to /99.
+40,Rookie Triple Threats Materials,Marquez Valdes-Scantling,Green Bay Packers,yes,,yes,Numbered to /99.
+1,Xtreme Rookies,Baker Mayfield,Cleveland Browns,yes,,,Numbered to /99.
+2,Xtreme Rookies,Saquon Barkley,New York Giants,yes,,,Numbered to /99.
+3,Xtreme Rookies,Sam Darnold,New York Jets,yes,,,Numbered to /99.
+4,Xtreme Rookies,Bradley Chubb,Denver Broncos,yes,,,Numbered to /99.
+5,Xtreme Rookies,Josh Allen,Buffalo Bills,yes,,,Numbered to /99.
+6,Xtreme Rookies,Josh Rosen,Arizona Cardinals,yes,,,Numbered to /99.
+7,Xtreme Rookies,DJ Moore,Carolina Panthers,yes,,,Numbered to /99.
+8,Xtreme Rookies,Hayden Hurst,Baltimore Ravens,yes,,,Numbered to /99.
+9,Xtreme Rookies,Calvin Ridley,Atlanta Falcons,yes,,,Numbered to /99.
+10,Xtreme Rookies,Rashaad Penny,Seattle Seahawks,yes,,,Numbered to /99.
+11,Xtreme Rookies,Sony Michel,New England Patriots,yes,,,Numbered to /99.
+12,Xtreme Rookies,Lamar Jackson,Baltimore Ravens,yes,,,Numbered to /99.
+13,Xtreme Rookies,Nick Chubb,Cleveland Browns,yes,,,Numbered to /99.
+14,Xtreme Rookies,Ronald Jones II,Tampa Bay Buccaneers,yes,,,Numbered to /99.
+15,Xtreme Rookies,Courtland Sutton,Denver Broncos,yes,,,Numbered to /99.
+16,Xtreme Rookies,Mike Gesicki,Miami Dolphins,yes,,,Numbered to /99.
+17,Xtreme Rookies,Kerryon Johnson,Detroit Lions,yes,,,Numbered to /99.
+18,Xtreme Rookies,Dante Pettis,San Francisco 49ers,yes,,,Numbered to /99.
+19,Xtreme Rookies,Christian Kirk,Arizona Cardinals,yes,,,Numbered to /99.
+20,Xtreme Rookies,Anthony Miller,Chicago Bears,yes,,,Numbered to /99.
+21,Xtreme Rookies,Derrius Guice,Washington Redskins,yes,,,Numbered to /99.
+22,Xtreme Rookies,James Washington,Pittsburgh Steelers,yes,,,Numbered to /99.
+23,Xtreme Rookies,DJ Chark Jr.,Jacksonville Jaguars,yes,,,Numbered to /99.
+24,Xtreme Rookies,Royce Freeman,Denver Broncos,yes,,,Numbered to /99.
+25,Xtreme Rookies,Mason Rudolph,Pittsburgh Steelers,yes,,,Numbered to /99.
+26,Xtreme Rookies,Michael Gallup,Dallas Cowboys,yes,,,Numbered to /99.
+27,Xtreme Rookies,Tre'Quan Smith,New Orleans Saints,yes,,,Numbered to /99.
+28,Xtreme Rookies,Keke Coutee,Houston Texans,yes,,,Numbered to /99.
+29,Xtreme Rookies,Nyheim Hines,Indianapolis Colts,yes,,,Numbered to /99.
+30,Xtreme Rookies,Kyle Lauletta,New York Giants,yes,,,Numbered to /99.
+31,Xtreme Rookies,Mark Walton,Cincinnati Bengals,yes,,,Numbered to /99.
+32,Xtreme Rookies,DaeSean Hamilton,Denver Broncos,yes,,,Numbered to /99.
+33,Xtreme Rookies,Ito Smith,Atlanta Falcons,yes,,,Numbered to /99.
+34,Xtreme Rookies,Kalen Ballage,Miami Dolphins,yes,,,Numbered to /99.
+35,Xtreme Rookies,Jaleel Scott,Baltimore Ravens,yes,,,Numbered to /99.
+36,Xtreme Rookies,J'Mon Moore,Green Bay Packers,yes,,,Numbered to /99.
+37,Xtreme Rookies,Daurice Fountain,Indianapolis Colts,yes,,,Numbered to /99.
+38,Xtreme Rookies,Jaylen Samuels,Pittsburgh Steelers,yes,,,Numbered to /99.
+39,Xtreme Rookies,Mike White,Dallas Cowboys,yes,,,Numbered to /99.
+40,Xtreme Rookies,Marquez Valdes-Scantling,Green Bay Packers,yes,,,Numbered to /99.
+1,Team Trios Materials,Christian Kirk;David Johnson;Josh Rosen,Arizona Cardinals,,,yes,Numbered to /99.
+2,Team Trios Materials,Calvin Ridley;Devonta Freeman;Matt Ryan,Atlanta Falcons,,,yes,Numbered to /99.
+3,Team Trios Materials,Hayden Hurst;Joe Flacco;Lamar Jackson,Baltimore Ravens,,,yes,Numbered to /99.
+4,Team Trios Materials,Josh Allen;LeSean McCoy;Zay Jones,Buffalo Bills,,,yes,Numbered to /99.
+5,Team Trios Materials,Cam Newton;Christian McCaffrey;DJ Moore,Carolina Panthers,,,yes,Numbered to /99.
+6,Team Trios Materials,Anthony Miller;Jordan Howard;Mitchell Trubisky,Chicago Bears,,,yes,Numbered to /99.
+7,Team Trios Materials,A.J. Green;Andy Dalton;Mark Walton,Cincinnati Bengals,,,yes,Numbered to /99.
+8,Team Trios Materials,Baker Mayfield;David Njoku;Nick Chubb,Cleveland Browns,,,yes,Numbered to /99.
+9,Team Trios Materials,Dak Prescott;Ezekiel Elliott;Michael Gallup,Dallas Cowboys,,,yes,Numbered to /99.
+10,Team Trios Materials,Bradley Chubb;Brandon Marshall;Von Miller,Denver Broncos,,,yes,Numbered to /99. Franchise has two separate trio cards in this subset (as printed).
+11,Team Trios Materials,Aaron Rodgers;Davante Adams;J'Mon Moore,Green Bay Packers,,,yes,Numbered to /99.
+12,Team Trios Materials,D'Onta Foreman;Deshaun Watson;Keke Coutee,Houston Texans,,,yes,Numbered to /99.
+13,Team Trios Materials,Andrew Luck;Nyheim Hines;T.Y. Hilton,Indianapolis Colts,,,yes,Numbered to /99.
+14,Team Trios Materials,Blake Bortles;DJ Chark Jr.;Leonard Fournette,Jacksonville Jaguars,,,yes,Numbered to /99.
+15,Team Trios Materials,Kareem Hunt;Patrick Mahomes II;Tyreek Hill,Kansas City Chiefs,,,yes,Numbered to /99.
+16,Team Trios Materials,Joey Bosa;Melvin Gordon;Philip Rivers,Los Angeles Chargers,,,yes,Numbered to /99.
+17,Team Trios Materials,Kalen Ballage;Kenyan Drake;Ryan Tannehill,Miami Dolphins,,,yes,Numbered to /99.
+18,Team Trios Materials,James White;Rob Gronkowski;Sony Michel,New England Patriots,,,yes,Numbered to /99.
+19,Team Trios Materials,Alvin Kamara;Michael Thomas;Tre'Quan Smith,New Orleans Saints,,,yes,Numbered to /99.
+20,Team Trios Materials,Eli Manning;Kyle Lauletta;Saquon Barkley,New York Giants,,,yes,Numbered to /99.
+21,Team Trios Materials,Amari Cooper;Derek Carr;Marshawn Lynch,Oakland Raiders,,,yes,Numbered to /99.
+22,Team Trios Materials,Antonio Brown;Ben Roethlisberger;Mason Rudolph,Pittsburgh Steelers,,,yes,Numbered to /99. Franchise has two separate trio cards in this subset (as printed).
+23,Team Trios Materials,Antonio Brown;James Washington;JuJu Smith-Schuster,Pittsburgh Steelers,,,yes,Numbered to /99. Franchise has two separate trio cards in this subset (as printed).
+24,Team Trios Materials,Doug Baldwin;Rashaad Penny;Russell Wilson,Seattle Seahawks,,,yes,Numbered to /99.
+25,Team Trios Materials,Jameis Winston;Mike Evans;Ronald Jones II,Tampa Bay Buccaneers,,,yes,Numbered to /99.
+26,Team Trios Materials,Courtland Sutton;Demaryius Thomas;Emmanuel Sanders,Denver Broncos,,,yes,Numbered to /99. Franchise has two separate trio cards in this subset (as printed).
+27,Team Trios Materials,Corey Davis;Derrick Henry;Marcus Mariota,Tennessee Titans,,,yes,Numbered to /99.
+28,Team Trios Materials,Derrius Guice;Jordan Reed;Josh Doctson,Washington Redskins,,,yes,Numbered to /99.
+29,Team Trios Materials,Carson Wentz;Nelson Agholor;Zach Ertz,Philadelphia Eagles,,,yes,Numbered to /99.
+30,Team Trios Materials,Kerryon Johnson;Marvin Jones Jr.;Matthew Stafford,Detroit Lions,,,yes,Numbered to /99.
+1,Gilded Greats,Morten Andersen,New Orleans Saints,,,,Numbered to /99.
+2,Gilded Greats,Jonathan Ogden,Baltimore Ravens,,,,Numbered to /99.
+3,Gilded Greats,Curtis Martin,New England Patriots,,,,Numbered to /99.
+4,Gilded Greats,Michael Strahan,New York Giants,,,,Numbered to /99.
+5,Gilded Greats,Tim Brown,Oakland Raiders,,,,Numbered to /99.
+6,Gilded Greats,Jason Taylor,Miami Dolphins,,,,Numbered to /99.
+7,Gilded Greats,Kurt Warner,St. Louis Rams,,,,Numbered to /99.
+8,Gilded Greats,LaDainian Tomlinson,San Diego Chargers,,,,Numbered to /99.
+9,Gilded Greats,Terrell Davis,Denver Broncos,,,,Numbered to /99.
+10,Gilded Greats,Harry Carson,New York Giants,,,,Numbered to /99.
+11,Gilded Greats,Joe Montana,San Francisco 49ers,,,,Numbered to /99.
+12,Gilded Greats,Jim Kelly,Buffalo Bills,,,,Numbered to /99.
+13,Gilded Greats,Michael Irvin,Dallas Cowboys,,,,Numbered to /99.
+14,Gilded Greats,Thurman Thomas,Buffalo Bills,,,,Numbered to /99.
+15,Gilded Greats,John Randle,Minnesota Vikings,,,,Numbered to /99.
+16,Gilded Greats,Jerry Rice,San Francisco 49ers,,,,Numbered to /99.
+17,Gilded Greats,Franco Harris,Pittsburgh Steelers,,,,Numbered to /99.
+18,Gilded Greats,John Riggins,Washington Redskins,,,,Numbered to /99.
+19,Gilded Greats,Tony Dorsett,Dallas Cowboys,,,,Numbered to /99.
+20,Gilded Greats,Steve Largent,Seattle Seahawks,,,,Numbered to /99.
+1,Mirrored,Baker Mayfield;Russell Wilson,,,,,Numbered to /75. Cross-team combo card: Baker Mayfield (Cleveland Browns) / Russell Wilson (Seattle Seahawks).
+2,Mirrored,David Johnson;Saquon Barkley,,,,,Numbered to /75. Cross-team combo card: David Johnson (Arizona Cardinals) / Saquon Barkley (New York Giants).
+3,Mirrored,Andrew Luck;Sam Darnold,,,,,Numbered to /75. Cross-team combo card: Andrew Luck (Indianapolis Colts) / Sam Darnold (New York Jets).
+4,Mirrored,Bradley Chubb;Von Miller,Denver Broncos,,,,Numbered to /75.
+5,Mirrored,Jim Kelly;Josh Allen,Buffalo Bills,,,,Numbered to /75.
+6,Mirrored,Aaron Rodgers;Josh Rosen,,,,,Numbered to /75. Cross-team combo card: Aaron Rodgers (Green Bay Packers) / Josh Rosen (Arizona Cardinals).
+7,Mirrored,DJ Moore;Stefon Diggs,,,,,Numbered to /75. Cross-team combo card: DJ Moore (Carolina Panthers) / Stefon Diggs (Minnesota Vikings).
+8,Mirrored,Hayden Hurst;Rob Gronkowski,,,,,Numbered to /75. Cross-team combo card: Hayden Hurst (Baltimore Ravens) / Rob Gronkowski (New England Patriots).
+9,Mirrored,Calvin Ridley;Julio Jones,Atlanta Falcons,,,,Numbered to /75.
+10,Mirrored,Marshawn Lynch;Rashaad Penny,Seattle Seahawks,,,,Numbered to /75.
+11,Mirrored,Alvin Kamara;Sony Michel,,,,,Numbered to /75. Cross-team combo card: Alvin Kamara (New Orleans Saints) / Sony Michel (New England Patriots).
+12,Mirrored,Lamar Jackson;Michael Vick,,,,,Numbered to /75. Cross-team combo card: Lamar Jackson (Baltimore Ravens) / Michael Vick (Atlanta Falcons).
+13,Mirrored,Nick Chubb;Todd Gurley II,,,,,Numbered to /75. Cross-team combo card: Nick Chubb (Cleveland Browns) / Todd Gurley II (Los Angeles Rams).
+14,Mirrored,Jamaal Charles;Ronald Jones II,,,,,Numbered to /75. Cross-team combo card: Jamaal Charles (Kansas City Chiefs) / Ronald Jones II (Tampa Bay Buccaneers).
+15,Mirrored,Courtland Sutton;Demaryius Thomas,Denver Broncos,,,,Numbered to /75.
+16,Mirrored,Jason Witten;Mike Gesicki,,,,,Numbered to /75. Cross-team combo card: Jason Witten (Dallas Cowboys) / Mike Gesicki (Miami Dolphins).
+17,Mirrored,Kerryon Johnson;Le'Veon Bell,,,,,Numbered to /75. Cross-team combo card: Kerryon Johnson (Detroit Lions) / Le'Veon Bell (Pittsburgh Steelers).
+18,Mirrored,Dante Pettis;Devin Hester,,,,,Numbered to /75. Cross-team combo card: Dante Pettis (San Francisco 49ers) / Devin Hester (Chicago Bears).
+19,Mirrored,Christian Kirk;Julian Edelman,,,,,Numbered to /75. Cross-team combo card: Christian Kirk (Arizona Cardinals) / Julian Edelman (New England Patriots).
+20,Mirrored,Anthony Miller;Antonio Brown,,,,,Numbered to /75. Cross-team combo card: Anthony Miller (Chicago Bears) / Antonio Brown (Pittsburgh Steelers).
+21,Mirrored,Derrius Guice;Leonard Fournette,,,,,Numbered to /75. Cross-team combo card: Derrius Guice (Washington Redskins) / Leonard Fournette (Jacksonville Jaguars).
+22,Mirrored,Dez Bryant;James Washington,,,,,Numbered to /75. Cross-team combo card: Dez Bryant (Dallas Cowboys) / James Washington (Pittsburgh Steelers).
+23,Mirrored,DJ Chark Jr.;Odell Beckham Jr.,,,,,Numbered to /75. Cross-team combo card: DJ Chark Jr. (Jacksonville Jaguars) / Odell Beckham Jr. (New York Giants).
+24,Mirrored,Marshawn Lynch;Royce Freeman,,,,,Numbered to /75. Cross-team combo card: Marshawn Lynch (Oakland Raiders) / Royce Freeman (Denver Broncos).
+25,Mirrored,Ben Roethlisberger;Mason Rudolph,Pittsburgh Steelers,,,,Numbered to /75.
+26,Mirrored,Michael Gallup;Sammy Watkins,,,,,"Numbered to /75. Source names ""Sammy Watkins,"" a likely misspelling of the well-known receiver's name, transcribed as printed. Cross-team combo card: Michael Gallup (Dallas Cowboys) / Sammy Watkins (Kansas City Chiefs)."
+27,Mirrored,Michael Thomas;Tre'Quan Smith,New Orleans Saints,,,,Numbered to /75.
+28,Mirrored,DeAndre Hopkins;Keke Coutee,Houston Texans,,,,Numbered to /75.
+29,Mirrored,Maurice Jones-Drew;Nyheim Hines,,,,,Numbered to /75. Cross-team combo card: Maurice Jones-Drew (Jacksonville Jaguars) / Nyheim Hines (Indianapolis Colts).
+30,Mirrored,Eli Manning;Kyle Lauletta,New York Giants,,,,Numbered to /75.
+31,Mirrored,Frank Gore;Mark Walton,,,,,Numbered to /75. Cross-team combo card: Frank Gore (San Francisco 49ers) / Mark Walton (Cincinnati Bengals).
+32,Mirrored,DaeSean Hamilton;Emmanuel Sanders,Denver Broncos,,,,Numbered to /75.
+33,Mirrored,Duke Johnson Jr.;Ito Smith,,,,,Numbered to /75. Cross-team combo card: Duke Johnson Jr. (Cleveland Browns) / Ito Smith (Atlanta Falcons).
+34,Mirrored,Derrick Henry;Kalen Ballage,,,,,Numbered to /75. Cross-team combo card: Derrick Henry (Tennessee Titans) / Kalen Ballage (Miami Dolphins).
+35,Mirrored,Jaleel Scott;Michael Crabtree,Baltimore Ravens,,,,Numbered to /75.
+36,Mirrored,Davante Adams;J'Mon Moore,Green Bay Packers,,,,Numbered to /75.
+37,Mirrored,Daurice Fountain;T.Y. Hilton,Indianapolis Colts,,,,Numbered to /75.
+38,Mirrored,Jaylen Samuels;Jerome Bettis,Pittsburgh Steelers,,,,Numbered to /75.
+39,Mirrored,Mike White;Tony Romo,Dallas Cowboys,,,,Numbered to /75.
+40,Mirrored,Marquez Valdes-Scantling;Marvin Jones Jr.,,,,,Numbered to /75. Cross-team combo card: Marquez Valdes-Scantling (Green Bay Packers) / Marvin Jones Jr. (Detroit Lions).
+1,Vanguard,Kyle Long,Chicago Bears,,,,Numbered to /99.
+2,Vanguard,Jason Kelce,Philadelphia Eagles,,,,Numbered to /99.
+3,Vanguard,David DeCastro,Pittsburgh Steelers,,,,Numbered to /99.
+4,Vanguard,Alejandro Villanueva,Pittsburgh Steelers,,,,Numbered to /99.
+5,Vanguard,Zack Martin,Dallas Cowboys,,,,Numbered to /99.
+6,Vanguard,Alex Mack,Atlanta Falcons,,,,Numbered to /99.
+7,Vanguard,Travis Frederick,Dallas Cowboys,,,,Numbered to /99.
+8,Vanguard,Lane Johnson,Philadelphia Eagles,,,,Numbered to /99.
+9,Vanguard,Brandon Scherff,Washington Redskins,,,,Numbered to /99.
+10,Vanguard,Taylor Lewan,Tennessee Titans,,,,Numbered to /99.
+11,Vanguard,Maurkice Pouncey,Pittsburgh Steelers,,,,Numbered to /99.
+12,Vanguard,Trent Williams,Washington Redskins,,,,Numbered to /99.
+13,Vanguard,T.J. Lang,Detroit Lions,,,,Numbered to /99.
+14,Vanguard,Jonathan Ogden,Baltimore Ravens,,,,Numbered to /99.
+15,Vanguard,Walter Jones,Seattle Seahawks,,,,Numbered to /99.
+16,Vanguard,John Hannah,New England Patriots,,,,Numbered to /99.
+17,Vanguard,Larry Allen,Dallas Cowboys,,,,Numbered to /99.
+18,Vanguard,Art Shell,Los Angeles Raiders,,,,Numbered to /99.
+19,Vanguard,Mark Schlereth,Denver Broncos,,,,Numbered to /99.
+20,Vanguard,Ron Yary,Minnesota Vikings,,,,Numbered to /99.
+1,X-Factor,Tom Brady,New England Patriots,,,,Numbered to /99.
+2,X-Factor,Jimmy Garoppolo,San Francisco 49ers,,,,Numbered to /99.
+3,X-Factor,Russell Wilson,Seattle Seahawks,,,,Numbered to /99.
+4,X-Factor,Ezekiel Elliott,Dallas Cowboys,,,,Numbered to /99.
+5,X-Factor,Antonio Brown,Pittsburgh Steelers,,,,Numbered to /99.
+6,X-Factor,Deshaun Watson,Houston Texans,,,,Numbered to /99.
+7,X-Factor,Patrick Mahomes II,Kansas City Chiefs,,,,Numbered to /99.
+8,X-Factor,Aaron Rodgers,Green Bay Packers,,,,Numbered to /99.
+9,X-Factor,Matt Ryan,Atlanta Falcons,,,,Numbered to /99.
+10,X-Factor,Carson Wentz,Philadelphia Eagles,,,,Numbered to /99.
+11,X-Factor,Von Miller,Denver Broncos,,,,Numbered to /99.
+12,X-Factor,Odell Beckham Jr.,New York Giants,,,,Numbered to /99.
+13,X-Factor,David Johnson,Arizona Cardinals,,,,Numbered to /99.
+14,X-Factor,Drew Brees,New Orleans Saints,,,,Numbered to /99.
+15,X-Factor,Cam Newton,Carolina Panthers,,,,Numbered to /99.
+16,X-Factor,Matthew Stafford,Detroit Lions,,,,Numbered to /99.
+17,X-Factor,Jordan Howard,Chicago Bears,,,,Numbered to /99.
+18,X-Factor,Adam Thielen,Minnesota Vikings,,,,Numbered to /99.
+19,X-Factor,Marcus Mariota,Tennessee Titans,,,,Numbered to /99.
+20,X-Factor,A.J. Green,Cincinnati Bengals,,,,Numbered to /99.
