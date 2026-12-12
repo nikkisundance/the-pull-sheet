@@ -25,7 +25,10 @@ class Command(BaseCommand):
         'card_number, subset (optional, default "Base"), players (optional, ";"-separated), '
         'team (optional), is_rookie (optional), is_autograph (optional), is_relic (optional), '
         'notes (optional), sport (optional — overrides --sport for this card\'s players/team, '
-        'for multi-sport sets like Goodwin Champions). '
+        'for multi-sport sets like Goodwin Champions), print_run (optional — for a card whose '
+        'own numbered print run varies card-by-card within its subset, e.g. a low-numbered '
+        'autograph/relic insert; creates a "Base" Variation for that card. Use --parallels '
+        'instead for a print run shared by every card in a subset). '
         'Use --parallels for a second CSV that applies a shared parallel list to every card '
         'in a subset, with columns: subset (blank = every subset in the set), name, '
         'print_run (optional), is_autograph (optional), is_relic (optional), '
@@ -52,11 +55,16 @@ class Command(BaseCommand):
                     name=options['set_name'], sport=sport, manufacturer=manufacturer, year=options['year'],
                 )
 
-                cards_created, cards_updated = self._import_cards(options['csv_path'], set_obj, sport)
+                cards_created, cards_updated, variations_created, variations_updated = self._import_cards(
+                    options['csv_path'], set_obj, sport,
+                )
 
-                variations_created, variations_updated = 0, 0
                 if options['parallels']:
-                    variations_created, variations_updated = self._import_parallels(options['parallels'], set_obj)
+                    parallel_variations_created, parallel_variations_updated = self._import_parallels(
+                        options['parallels'], set_obj,
+                    )
+                    variations_created += parallel_variations_created
+                    variations_updated += parallel_variations_updated
 
                 self.stdout.write(self.style.SUCCESS(
                     f'Set: {set_obj}\n'
@@ -79,6 +87,8 @@ class Command(BaseCommand):
     def _import_cards(self, csv_path, set_obj, sport):
         created = 0
         updated = 0
+        variations_created = 0
+        variations_updated = 0
         with open(csv_path, newline='', encoding='utf-8') as f:
             reader = csv.DictReader(f)
             if 'card_number' not in (reader.fieldnames or []):
@@ -121,7 +131,20 @@ class Command(BaseCommand):
                     ]
                     card.players.set(players)
 
-        return created, updated
+                print_run = (row.get('print_run') or '').strip()
+                if print_run.isdigit():
+                    _, variation_created = Variation.objects.update_or_create(
+                        card=card, name='Base',
+                        defaults={
+                            'print_run': int(print_run),
+                            'is_autograph': card.is_autograph,
+                            'is_relic': card.is_relic,
+                        },
+                    )
+                    variations_created += variation_created
+                    variations_updated += not variation_created
+
+        return created, updated, variations_created, variations_updated
 
     def _import_parallels(self, parallels_path, set_obj):
         created = 0
