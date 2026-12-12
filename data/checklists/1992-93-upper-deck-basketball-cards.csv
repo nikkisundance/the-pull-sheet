@@ -1,0 +1,311 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+1b,Draft,Shaquille O'Neal,Orlando Magic,True,False,False,"Mail-in redemption for Shaq's pack-pulled rookie card (High Series #1); offered because his likeness was unavailable via Classic's competing license when Low Series packs shipped. Redemption window Jan 1-Jun 30, 1993.",Basketball
+2,Draft,Alonzo Mourning,Charlotte Hornets,True,False,False,,Basketball
+3,Draft,Christian Laettner,Minnesota Timberwolves,True,False,False,,Basketball
+4,Draft,LaPhonso Ellis,Denver Nuggets,True,False,False,,Basketball
+5,Draft,Clarence Weatherspoon,Philadelphia 76ers,True,False,False,,Basketball
+6,Draft,Adam Keefe,Atlanta Hawks,True,False,False,,Basketball
+7,Draft,Robert Horry,Houston Rockets,True,False,False,,Basketball
+8,Draft,Harold Miner,Miami Heat,True,False,False,,Basketball
+9,Draft,Bryant Stith,Denver Nuggets,True,False,False,,Basketball
+10,Draft,Malik Sealy,Indiana Pacers,True,False,False,,Basketball
+11,Draft,Anthony Peeler,Los Angeles Lakers,True,False,False,,Basketball
+12,Draft,Randy Woods,Los Angeles Clippers,True,False,False,,Basketball
+13,Draft,Tracy Murray,Portland Trail Blazers,True,False,False,,Basketball
+14,Draft,Tom Gugliotta,Washington Bullets,True,False,False,,Basketball
+15,Draft,Hubert Davis,New York Knicks,True,False,False,,Basketball
+16,Draft,Don MacLean,Washington Bullets,True,False,False,,Basketball
+17,Draft,Lee Mayberry,Milwaukee Bucks,True,False,False,,Basketball
+18,Draft,Corey Williams,Chicago Bulls,True,False,False,,Basketball
+19,Draft,Sean Rooks,Dallas Mavericks,True,False,False,,Basketball
+20,Draft,Todd Day,Milwaukee Bucks,True,False,False,,Basketball
+21,Checklist,Bryant Stith;LaPhonso Ellis,Denver Nuggets,False,False,False,Checklist card pairing the set's two Denver Nuggets draft picks.,Basketball
+22,Base,Jeff Hornacek,Philadelphia 76ers,False,False,False,,Basketball
+23,Base,Michael Jordan,Chicago Bulls,False,False,False,,Basketball
+24,Base,John Salley,Miami Heat,False,False,False,,Basketball
+25,Base,Andre Turner,Washington Bullets,False,False,False,,Basketball
+26,Base,Charles Barkley,Phoenix Suns,False,False,False,Barkley was traded from Philadelphia to Phoenix in June 1992; some checklist sources note his card photo may still show his prior 76ers look.,Basketball
+27,Base,Anthony Frederick,Charlotte Hornets,False,False,False,,Basketball
+28,Base,Mario Elie,Portland Trail Blazers,False,False,False,,Basketball
+29,Base,Olden Polynice,Detroit Pistons,False,False,False,,Basketball
+30,Base,Rodney Monroe,Atlanta Hawks,False,False,False,,Basketball
+31,Base,Tim Perry,Philadelphia 76ers,False,False,False,,Basketball
+32,Base,Magic Johnson,Los Angeles Lakers,False,False,False,"Short print, Low Series only; High Series uses this same number for a different (rookie) card.",Basketball
+33,Base,Larry Bird,Boston Celtics,False,False,False,"Short print, Low Series only; High Series uses this same number for a different (rookie) card.",Basketball
+34,Base,Randy White,Dallas Mavericks,False,False,False,,Basketball
+35,Team Checklists,Frank Brickowski,Milwaukee Bucks,False,False,False,,Basketball
+36,Team Checklists,Michael Adams,Washington Bullets,False,False,False,,Basketball
+37,Team Checklists,Scottie Pippen,Chicago Bulls,False,False,False,,Basketball
+38,Team Checklists,Mark Price,Cleveland Cavaliers,False,False,False,,Basketball
+39,Team Checklists,Robert Parish,Boston Celtics,False,False,False,,Basketball
+40,Team Checklists,Danny Manning,Los Angeles Clippers,False,False,False,,Basketball
+41,Team Checklists,Kevin Willis,Atlanta Hawks,False,False,False,,Basketball
+42,Team Checklists,Glen Rice,Miami Heat,False,False,False,,Basketball
+43,Team Checklists,Kendall Gill,Charlotte Hornets,False,False,False,,Basketball
+44,Team Checklists,Karl Malone,Utah Jazz,False,False,False,,Basketball
+45,Team Checklists,Mitch Richmond,Sacramento Kings,False,False,False,,Basketball
+46,Team Checklists,Patrick Ewing,New York Knicks,False,False,False,,Basketball
+47,Team Checklists,Sam Perkins,Los Angeles Lakers,False,False,False,,Basketball
+48,Team Checklists,Dennis Scott,Orlando Magic,False,False,False,,Basketball
+49,Team Checklists,Derek Harper,Dallas Mavericks,False,False,False,,Basketball
+50,Team Checklists,Drazen Petrovic,New Jersey Nets,False,False,False,,Basketball
+51,Team Checklists,Reggie Williams,Denver Nuggets,False,False,False,,Basketball
+52,Team Checklists,Rik Smits,Indiana Pacers,False,False,False,,Basketball
+53,Team Checklists,Joe Dumars,Detroit Pistons,False,False,False,,Basketball
+54,Team Checklists,Otis Thorpe,Houston Rockets,False,False,False,,Basketball
+55,Team Checklists,Johnny Dawkins,Philadelphia 76ers,False,False,False,,Basketball
+56,Team Checklists,Sean Elliott,San Antonio Spurs,False,False,False,,Basketball
+57,Team Checklists,Kevin Johnson,Phoenix Suns,False,False,False,,Basketball
+58,Team Checklists,Ricky Pierce,Seattle SuperSonics,False,False,False,,Basketball
+59,Team Checklists,Doug West,Minnesota Timberwolves,False,False,False,,Basketball
+60,Team Checklists,Terry Porter,Portland Trail Blazers,False,False,False,,Basketball
+61,Team Checklists,Tim Hardaway,Golden State Warriors,False,False,False,,Basketball
+62,Scoring Threats,Michael Jordan;Scottie Pippen,Chicago Bulls,False,False,False,,Basketball
+63,Scoring Threats,Kendall Gill;Larry Johnson,Charlotte Hornets,False,False,False,,Basketball
+64,Scoring Threats,Tom Chambers;Kevin Johnson,Phoenix Suns,False,False,False,,Basketball
+65,Scoring Threats,Tim Hardaway;Chris Mullin,Golden State Warriors,False,False,False,,Basketball
+66,Scoring Threats,Karl Malone;John Stockton,Utah Jazz,False,False,False,,Basketball
+67,Base,Michael Jordan,Chicago Bulls,False,False,False,"Card text reads ""Back to Back MVP.""",Basketball
+68,Base,Stacey Augmon,Atlanta Hawks,False,False,False,"Card text reads ""6 Million Point Man"" as printed; wording as sourced.",Basketball
+69,Base,Bob Lanier,Detroit Pistons,False,False,False,"Retired Hall of Famer; card text reads ""Stay in School.""",Basketball
+70,Base,Alaa Abdelnaby,Milwaukee Bucks,False,False,False,,Basketball
+71,Base,Andrew Lang,Philadelphia 76ers,False,False,False,,Basketball
+72,Base,Larry Krystkowiak,Utah Jazz,False,False,False,,Basketball
+73,Base,Gerald Wilkins,Cleveland Cavaliers,False,False,False,,Basketball
+74,Base,Rod Strickland,Portland Trail Blazers,False,False,False,,Basketball
+75,Base,Danny Ainge,Phoenix Suns,False,False,False,,Basketball
+76,Base,Chris Corchiani,Orlando Magic,False,False,False,,Basketball
+77,Base,Jeff Grayer,Golden State Warriors,False,False,False,,Basketball
+78,Base,Eric Murdock,Milwaukee Bucks,False,False,False,,Basketball
+79,Base,Rex Chapman,Washington Bullets,False,False,False,,Basketball
+80,Base,LaBradford Smith,Washington Bullets,False,False,False,,Basketball
+81,Base,Jay Humphries,Utah Jazz,False,False,False,,Basketball
+82,Base,David Robinson,San Antonio Spurs,False,False,False,,Basketball
+83,Base,William Bedford,Washington Bullets,False,False,False,,Basketball
+84,Base,James Edwards,Los Angeles Lakers,False,False,False,,Basketball
+85,Base,Dan Schayes,Milwaukee Bucks,False,False,False,,Basketball
+86,Base,Lloyd Daniels,San Antonio Spurs,True,False,False,,Basketball
+87,Base,Blue Edwards,Milwaukee Bucks,False,False,False,,Basketball
+88,Base,Dale Ellis,San Antonio Spurs,False,False,False,,Basketball
+89,Base,Rolando Blackman,New York Knicks,False,False,False,,Basketball
+90,Checklist,,,False,False,False,"Numbered checklist card, no player photo.",Basketball
+91,Base,Rik Smits,Indiana Pacers,False,False,False,,Basketball
+92,Base,Terry Davis,Dallas Mavericks,False,False,False,,Basketball
+93,Base,Bill Cartwright,Chicago Bulls,False,False,False,,Basketball
+94,Base,Avery Johnson,Houston Rockets,False,False,False,,Basketball
+95,Base,Micheal Williams,Minnesota Timberwolves,False,False,False,,Basketball
+96,Base,Spud Webb,Sacramento Kings,False,False,False,,Basketball
+97,Base,Benoit Benjamin,Seattle SuperSonics,False,False,False,,Basketball
+98,Base,Derek Harper,Dallas Mavericks,False,False,False,,Basketball
+99,Base,Matt Bullard,Houston Rockets,False,False,False,,Basketball
+100,Base,Tyrone Corbin,Utah Jazz,False,False,False,,Basketball
+101,Base,Doc Rivers,New York Knicks,False,False,False,,Basketball
+102,Base,Tony Smith,Los Angeles Lakers,False,False,False,,Basketball
+103,Base,Doug West,Minnesota Timberwolves,False,False,False,,Basketball
+104,Base,Kevin Duckworth,Portland Trail Blazers,False,False,False,,Basketball
+105,Base,Luc Longley,Minnesota Timberwolves,False,False,False,,Basketball
+106,Base,Antoine Carr,San Antonio Spurs,False,False,False,,Basketball
+107,Base,Cliff Robinson,Portland Trail Blazers,False,False,False,,Basketball
+108,Base,Grant Long,Miami Heat,False,False,False,,Basketball
+109,Base,Terry Porter,Portland Trail Blazers,False,False,False,,Basketball
+110,Base,Steve Smith,Miami Heat,False,False,False,,Basketball
+111,Base,Brian Williams,Orlando Magic,False,False,False,,Basketball
+112,Base,Karl Malone,Utah Jazz,False,False,False,,Basketball
+113,Base,Reggie Williams,Denver Nuggets,False,False,False,,Basketball
+114,Base,Tom Chambers,Phoenix Suns,False,False,False,,Basketball
+115,Base,Winston Garland,Denver Nuggets,False,False,False,,Basketball
+116,Base,John Stockton,Utah Jazz,False,False,False,,Basketball
+117,Base,Chris Jackson,Denver Nuggets,False,False,False,,Basketball
+118,Base,Mike Brown,Utah Jazz,False,False,False,,Basketball
+119,Base,Kevin Johnson,Phoenix Suns,False,False,False,,Basketball
+120,Base,Reggie Lewis,Boston Celtics,False,False,False,,Basketball
+121,Base,Bimbo Coles,Miami Heat,False,False,False,,Basketball
+122,Base,Drazen Petrovic,New Jersey Nets,False,False,False,,Basketball
+123,Base,Reggie Miller,Indiana Pacers,False,False,False,,Basketball
+124,Base,Derrick Coleman,New Jersey Nets,False,False,False,,Basketball
+125,Base,Chuck Person,Minnesota Timberwolves,False,False,False,,Basketball
+126,Base,Glen Rice,Miami Heat,False,False,False,,Basketball
+127,Base,Kenny Anderson,New Jersey Nets,False,False,False,,Basketball
+128,Base,Willie Burton,Miami Heat,False,False,False,,Basketball
+129,Base,Chris Morris,New Jersey Nets,False,False,False,,Basketball
+130,Base,Patrick Ewing,New York Knicks,False,False,False,,Basketball
+131,Base,Sean Elliott,San Antonio Spurs,False,False,False,,Basketball
+132,Base,Clyde Drexler,Portland Trail Blazers,False,False,False,,Basketball
+133,Base,Scottie Pippen,Chicago Bulls,False,False,False,,Basketball
+134,Base,Pooh Richardson,Indiana Pacers,False,False,False,,Basketball
+135,Base,Horace Grant,Chicago Bulls,False,False,False,,Basketball
+136,Base,Hakeem Olajuwon,Houston Rockets,False,False,False,,Basketball
+137,Base,John Paxson,Chicago Bulls,False,False,False,,Basketball
+138,Base,Kendall Gill,Charlotte Hornets,False,False,False,,Basketball
+139,Base,Michael Adams,Washington Bullets,False,False,False,,Basketball
+140,Base,Otis Thorpe,Houston Rockets,False,False,False,,Basketball
+141,Base,Dennis Scott,Orlando Magic,False,False,False,,Basketball
+142,Base,Stacey Augmon,Atlanta Hawks,False,False,False,,Basketball
+143,Base,Robert Pack,Denver Nuggets,False,False,False,,Basketball
+144,Base,Kevin Willis,Atlanta Hawks,False,False,False,,Basketball
+145,Base,Jerome Kersey,Portland Trail Blazers,False,False,False,,Basketball
+146,Base,Paul Graham,Atlanta Hawks,False,False,False,,Basketball
+147,Base,Stanley Roberts,Los Angeles Clippers,False,False,False,,Basketball
+148,Base,Dominique Wilkins,Atlanta Hawks,False,False,False,,Basketball
+149,Base,Scott Skiles,Orlando Magic,False,False,False,,Basketball
+150,Base,Rumeal Robinson,New Jersey Nets,False,False,False,,Basketball
+151,Base,Mookie Blaylock,Atlanta Hawks,False,False,False,,Basketball
+152,Base,Elden Campbell,Los Angeles Lakers,False,False,False,,Basketball
+153,Base,Chris Dudley,New Jersey Nets,False,False,False,,Basketball
+154,Base,Sedale Threatt,Los Angeles Lakers,False,False,False,,Basketball
+155,Base,Tate George,New Jersey Nets,False,False,False,,Basketball
+156,Base,James Worthy,Los Angeles Lakers,False,False,False,,Basketball
+157,Base,B.J. Armstrong,Chicago Bulls,False,False,False,,Basketball
+158,Base,Gary Payton,Seattle SuperSonics,False,False,False,,Basketball
+159,Base,Ledell Eackles,Washington Bullets,False,False,False,,Basketball
+160,Base,Sam Perkins,Los Angeles Lakers,False,False,False,,Basketball
+161,Base,Nick Anderson,Orlando Magic,False,False,False,,Basketball
+162,Base,Mitch Richmond,Sacramento Kings,False,False,False,,Basketball
+163,Base,Buck Williams,Portland Trail Blazers,False,False,False,,Basketball
+164,Base,Blair Rasmussen,Atlanta Hawks,False,False,False,,Basketball
+165,Base,Vern Fleming,Indiana Pacers,False,False,False,,Basketball
+166,Base,Duane Ferrell,Atlanta Hawks,False,False,False,,Basketball
+167,Base,George McCloud,Indiana Pacers,False,False,False,,Basketball
+168,Base,Terry Cummings,San Antonio Spurs,False,False,False,,Basketball
+169,Base,Detlef Schrempf,Indiana Pacers,False,False,False,,Basketball
+170,Base,Willie Anderson,San Antonio Spurs,False,False,False,,Basketball
+171,Base,Scott Williams,Chicago Bulls,False,False,False,,Basketball
+172,Base,Vernon Maxwell,Houston Rockets,False,False,False,,Basketball
+173,Base,Todd Lichti,Denver Nuggets,False,False,False,,Basketball
+174,Base,David Benoit,Utah Jazz,False,False,False,,Basketball
+175,Base,Marcus Liberty,Denver Nuggets,False,False,False,,Basketball
+176,Base,Kenny Smith,Houston Rockets,False,False,False,,Basketball
+177,Base,Dan Majerle,Phoenix Suns,False,False,False,,Basketball
+178,Base,Jeff Malone,Utah Jazz,False,False,False,,Basketball
+179,Base,Robert Parish,Boston Celtics,False,False,False,,Basketball
+180,Base,Mark Eaton,Utah Jazz,False,False,False,,Basketball
+181,Base,Rony Seikaly,Miami Heat,False,False,False,,Basketball
+182,Base,Tony Campbell,New York Knicks,False,False,False,,Basketball
+183,Base,Kevin McHale,Boston Celtics,False,False,False,,Basketball
+184,Base,Thurl Bailey,Minnesota Timberwolves,False,False,False,,Basketball
+185,Base,Kevin Edwards,Miami Heat,False,False,False,,Basketball
+186,Base,Gerald Glass,Minnesota Timberwolves,False,False,False,,Basketball
+187,Base,Hersey Hawkins,Philadelphia 76ers,False,False,False,,Basketball
+188,Base,Sam Mitchell,Indiana Pacers,False,False,False,,Basketball
+189,Base,Brian Shaw,Miami Heat,False,False,False,,Basketball
+190,Base,Felton Spencer,Minnesota Timberwolves,False,False,False,,Basketball
+191,Base,Mark Macon,Denver Nuggets,False,False,False,,Basketball
+192,Base,Jerry Reynolds,Orlando Magic,False,False,False,,Basketball
+193,Base,Dale Davis,Indiana Pacers,False,False,False,,Basketball
+194,Base,Sleepy Floyd,Houston Rockets,False,False,False,,Basketball
+195,Base,A.C. Green,Los Angeles Lakers,False,False,False,,Basketball
+196,Base,Terry Catledge,Orlando Magic,False,False,False,,Basketball
+197,Base,Byron Scott,Los Angeles Lakers,False,False,False,,Basketball
+198,Base,Sam Bowie,New Jersey Nets,False,False,False,,Basketball
+199,Base,Vlade Divac,Los Angeles Lakers,False,False,False,,Basketball
+200,Checklist,,,False,False,False,"Numbered checklist card, no player photo.",Basketball
+201,Base,Brad Lohaus,Milwaukee Bucks,False,False,False,,Basketball
+202,Base,Johnny Newman,Charlotte Hornets,False,False,False,,Basketball
+203,Base,Gary Grant,Los Angeles Clippers,False,False,False,,Basketball
+204,Base,Sidney Green,San Antonio Spurs,False,False,False,,Basketball
+205,Base,Frank Brickowski,Milwaukee Bucks,False,False,False,,Basketball
+206,Base,Anthony Bowie,Orlando Magic,False,False,False,,Basketball
+207,Base,Duane Causwell,Sacramento Kings,False,False,False,,Basketball
+208,Base,A.J. English,Washington Bullets,False,False,False,,Basketball
+209,Base,Mark Aguirre,Detroit Pistons,False,False,False,,Basketball
+210,Base,Jon Koncak,Atlanta Hawks,False,False,False,,Basketball
+211,Base,Kevin Gamble,Boston Celtics,False,False,False,,Basketball
+212,Base,Craig Ehlo,Cleveland Cavaliers,False,False,False,,Basketball
+213,Base,Herb Williams,Dallas Mavericks,False,False,False,,Basketball
+214,Base,Cedric Ceballos,Phoenix Suns,False,False,False,,Basketball
+215,Base,Mark Jackson,Los Angeles Clippers,False,False,False,,Basketball
+216,Base,John Bagley,Boston Celtics,False,False,False,,Basketball
+217,Base,Ron Anderson,Philadelphia 76ers,False,False,False,,Basketball
+218,Base,John Battle,Cleveland Cavaliers,False,False,False,,Basketball
+219,Base,Kevin Lynch,Charlotte Hornets,False,False,False,,Basketball
+220,Base,Donald Hodge,Dallas Mavericks,False,False,False,,Basketball
+221,Base,Chris Gatling,Golden State Warriors,False,False,False,,Basketball
+222,Base,Muggsy Bogues,Charlotte Hornets,False,False,False,,Basketball
+223,Base,Bill Laimbeer,Detroit Pistons,False,False,False,,Basketball
+224,Base,Anthony Bonner,Sacramento Kings,False,False,False,,Basketball
+225,Base,Fred Roberts,Milwaukee Bucks,False,False,False,,Basketball
+226,Base,Larry Stewart,Washington Bullets,False,False,False,,Basketball
+227,Base,Darrell Walker,Detroit Pistons,False,False,False,,Basketball
+228,Base,Larry Smith,San Antonio Spurs,False,False,False,,Basketball
+229,Base,Billy Owens,Golden State Warriors,False,False,False,,Basketball
+230,Base,Vinnie Johnson,San Antonio Spurs,False,False,False,,Basketball
+231,Base,Johnny Dawkins,Philadelphia 76ers,False,False,False,,Basketball
+232,Base,Rick Fox,Boston Celtics,True,False,False,,Basketball
+233,Base,Travis Mays,Atlanta Hawks,False,False,False,,Basketball
+234,Base,Mark Price,Cleveland Cavaliers,False,False,False,,Basketball
+235,Base,Derrick McKey,Seattle SuperSonics,False,False,False,,Basketball
+236,Base,Greg Anthony,New York Knicks,True,False,False,,Basketball
+237,Base,Doug Smith,Dallas Mavericks,False,False,False,,Basketball
+238,Base,Alec Kessler,Miami Heat,False,False,False,,Basketball
+239,Base,Anthony Mason,New York Knicks,False,False,False,,Basketball
+240,Base,Shawn Kemp,Seattle SuperSonics,False,False,False,,Basketball
+241,Base,Jim Les,Sacramento Kings,False,False,False,,Basketball
+242,Base,Dennis Rodman,Detroit Pistons,False,False,False,,Basketball
+243,Base,Lionel Simmons,Sacramento Kings,False,False,False,,Basketball
+244,Base,Pervis Ellison,Washington Bullets,False,False,False,,Basketball
+245,Base,Terrell Brandon,Cleveland Cavaliers,False,False,False,,Basketball
+246,Base,Mark Bryant,Portland Trail Blazers,False,False,False,,Basketball
+247,Base,Brad Daugherty,Cleveland Cavaliers,False,False,False,,Basketball
+248,Base,Scott Brooks,Houston Rockets,False,False,False,,Basketball
+249,Base,Sarunas Marciulionis,Golden State Warriors,False,False,False,,Basketball
+250,Base,Danny Ferry,Cleveland Cavaliers,False,False,False,,Basketball
+251,Base,Loy Vaught,Los Angeles Clippers,False,False,False,,Basketball
+252,Base,Dee Brown,Boston Celtics,False,False,False,,Basketball
+253,Base,Alvin Robertson,Milwaukee Bucks,False,False,False,,Basketball
+254,Base,Charles Smith,New York Knicks,False,False,False,,Basketball
+255,Base,Dikembe Mutombo,Denver Nuggets,False,False,False,,Basketball
+256,Base,Greg Kite,Orlando Magic,False,False,False,,Basketball
+257,Base,Ed Pinckney,Boston Celtics,False,False,False,,Basketball
+258,Base,Ron Harper,Los Angeles Clippers,False,False,False,,Basketball
+259,Base,Elliot Perry,Charlotte Hornets,False,False,False,,Basketball
+260,Base,Rafael Addison,New Jersey Nets,False,False,False,,Basketball
+261,Base,Tim Hardaway,Golden State Warriors,False,False,False,,Basketball
+262,Base,Randy Brown,Sacramento Kings,False,False,False,,Basketball
+263,Base,Isiah Thomas,Detroit Pistons,False,False,False,,Basketball
+264,Base,Victor Alexander,Golden State Warriors,False,False,False,,Basketball
+265,Base,Wayman Tisdale,Sacramento Kings,False,False,False,,Basketball
+266,Base,Harvey Grant,Washington Bullets,False,False,False,,Basketball
+267,Base,Mike Iuzzolino,Dallas Mavericks,False,False,False,,Basketball
+268,Base,Joe Dumars,Detroit Pistons,False,False,False,,Basketball
+269,Base,Xavier McDaniel,Boston Celtics,False,False,False,,Basketball
+270,Base,Jeff Sanders,Atlanta Hawks,False,False,False,,Basketball
+271,Base,Danny Manning,Los Angeles Clippers,False,False,False,,Basketball
+272,Base,Jayson Williams,New Jersey Nets,False,False,False,,Basketball
+273,Base,Ricky Pierce,Seattle SuperSonics,False,False,False,,Basketball
+274,Base,Will Perdue,Chicago Bulls,False,False,False,,Basketball
+275,Base,Dana Barros,Seattle SuperSonics,False,False,False,,Basketball
+276,Base,Randy Breuer,Minnesota Timberwolves,False,False,False,,Basketball
+277,Base,Manute Bol,Philadelphia 76ers,False,False,False,,Basketball
+278,Base,Negele Knight,Phoenix Suns,False,False,False,,Basketball
+279,Base,Rodney McCray,Chicago Bulls,False,False,False,,Basketball
+280,Base,Greg Sutton,San Antonio Spurs,False,False,False,,Basketball
+281,Base,Larry Nance,Cleveland Cavaliers,False,False,False,,Basketball
+282,Base,John Starks,New York Knicks,False,False,False,,Basketball
+283,Base,Pete Chilcutt,Sacramento Kings,False,False,False,,Basketball
+284,Base,Kenny Gattison,Charlotte Hornets,False,False,False,,Basketball
+285,Base,Stacey King,Chicago Bulls,False,False,False,,Basketball
+286,Base,Bernard King,Washington Bullets,False,False,False,,Basketball
+287,Base,Larry Johnson,Charlotte Hornets,False,False,False,,Basketball
+288,Base,John Williams,Cleveland Cavaliers,False,False,False,,Basketball
+289,Base,Dell Curry,Charlotte Hornets,False,False,False,,Basketball
+290,Base,Orlando Woolridge,Detroit Pistons,False,False,False,,Basketball
+291,Base,Nate McMillan,Seattle SuperSonics,False,False,False,,Basketball
+292,Base,Terry Mills,Detroit Pistons,False,False,False,,Basketball
+293,Base,Sherman Douglas,Boston Celtics,False,False,False,,Basketball
+294,Base,Charles Shackleford,Philadelphia 76ers,False,False,False,,Basketball
+295,Base,Ken Norman,Los Angeles Clippers,False,False,False,,Basketball
+296,Base,LaSalle Thompson,Indiana Pacers,False,False,False,,Basketball
+297,Base,Chris Mullin,Golden State Warriors,False,False,False,,Basketball
+298,Base,Eddie Johnson,Seattle SuperSonics,False,False,False,,Basketball
+299,Base,Armon Gilliam,Philadelphia 76ers,False,False,False,,Basketball
+300,Base,Michael Cage,Seattle SuperSonics,False,False,False,,Basketball
+301,Base,Moses Malone,Milwaukee Bucks,False,False,False,,Basketball
+302,Base,Charles Oakley,New York Knicks,False,False,False,,Basketball
+303,Base,David Wingate,Washington Bullets,False,False,False,,Basketball
+304,Base,Steve Kerr,Cleveland Cavaliers,False,False,False,,Basketball
+305,Base,Tyrone Hill,Golden State Warriors,False,False,False,,Basketball
+306,Base,Mark West,Phoenix Suns,False,False,False,,Basketball
+307,Base,Fat Lever,Dallas Mavericks,False,False,False,,Basketball
+308,Base,J.R. Reid,Charlotte Hornets,False,False,False,,Basketball
+309,Base,Ed Nealy,Phoenix Suns,False,False,False,,Basketball
+310,Checklist,,,False,False,False,"Numbered checklist card, no player photo.",Basketball
