@@ -102,6 +102,16 @@
     window.addEventListener('resize', function () {
         scrollers.forEach(update);
     });
+
+    // A table-scroll inside a closed <details> (e.g. a long parallel list)
+    // measures as zero-width while hidden, so it never picks up "scrollable"
+    // on load — recheck once its <details> is opened.
+    document.querySelectorAll('details').forEach(function (details) {
+        details.addEventListener('toggle', function () {
+            if (!details.open) return;
+            details.querySelectorAll('.table-scroll').forEach(update);
+        });
+    });
 })();
 
 (function () {
