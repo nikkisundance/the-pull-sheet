@@ -1,23 +1,23 @@
 card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
 1,Base,Alex Sarr,Washington Wizards,False,False,False,,Basketball
 2,Base,Stephon Castle,San Antonio Spurs,False,False,False,,Basketball
-3,Base,Zaccharie Risacher,Atlanta Hawks,False,False,False,,Basketball
+3,Base,Zaccharie Risacher,Dallas Mavericks,False,False,False,,Basketball
 4,Base,Reed Sheppard,Houston Rockets,False,False,False,,Basketball
 5,Base,Rob Dillingham,Chicago Bulls,False,False,False,,Basketball
 6,Base,Tidjane Salaün,Charlotte Hornets,False,False,False,,Basketball
-7,Base,Quinten Post,Golden State Warriors,False,False,False,,Basketball
-8,Base,Kelly Oubre Jr.,Philadelphia 76ers,False,False,False,,Basketball
+7,Base,Quinten Post,Memphis Grizzlies,False,False,False,,Basketball
+8,Base,Kelly Oubre Jr.,Indiana Pacers,False,False,False,,Basketball
 9,Base,Tyrese Maxey,Philadelphia 76ers,False,False,False,,Basketball
 10,Base,Joel Embiid,Philadelphia 76ers,False,False,False,,Basketball
 11,Base,Ty Jerome,Memphis Grizzlies,False,False,False,,Basketball
 12,Base,Payton Pritchard,Boston Celtics,False,False,False,,Basketball
-13,Base,Lonzo Ball,Cleveland Cavaliers,False,False,False,,Basketball
+13,Base,Lonzo Ball,,False,False,False,"Reported traded to the Utah Jazz in a February 2026 deal, but not listed on any team's current roster as of December 2026; team left blank rather than guessed.",Basketball
 14,Base,Jarrett Allen,Cleveland Cavaliers,False,False,False,,Basketball
-15,Base,Nikola Vučević,Boston Celtics,False,False,False,,Basketball
-16,Base,Buddy Hield,Atlanta Hawks,False,False,False,,Basketball
+15,Base,Nikola Vučević,Orlando Magic,False,False,False,,Basketball
+16,Base,Buddy Hield,Chicago Bulls,False,False,False,,Basketball
 17,Base,Coby White,Charlotte Hornets,False,False,False,,Basketball
 18,Base,Damian Lillard,Portland Trail Blazers,False,False,False,,Basketball
-19,Base,Khris Middleton,Dallas Mavericks,False,False,False,,Basketball
+19,Base,Khris Middleton,Washington Wizards,False,False,False,,Basketball
 20,Base,Zach LaVine,Sacramento Kings,False,False,False,,Basketball
 21,Base,Giannis Antetokounmpo,Miami Heat,False,False,False,,Basketball
 22,Base,Maxime Raynaud,Sacramento Kings,False,False,False,,Basketball
@@ -29,17 +29,17 @@ card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
 28,Base,Jrue Holiday,Portland Trail Blazers,False,False,False,,Basketball
 29,Base,Jayson Tatum,Boston Celtics,False,False,False,,Basketball
 30,Base,Kristaps Porziņģis,Golden State Warriors,False,False,False,,Basketball
-31,Base,Jaylen Brown,Boston Celtics,False,False,False,,Basketball
+31,Base,Jaylen Brown,Philadelphia 76ers,False,False,False,,Basketball
 32,Base,Derrick White,Boston Celtics,False,False,False,,Basketball
-33,Base,Russell Westbrook,Sacramento Kings,False,False,False,,Basketball
+33,Base,Russell Westbrook,,False,False,False,Team not confirmed in current sources.,Basketball
 34,Base,Ivica Zubac,Indiana Pacers,False,False,False,,Basketball
 35,Base,James Harden,Cleveland Cavaliers,False,False,False,,Basketball
-36,Base,Kawhi Leonard,Los Angeles Clippers,False,False,False,,Basketball
-37,Base,Paul George,Philadelphia 76ers,False,False,False,,Basketball
-38,Base,Norman Powell,Miami Heat,False,False,False,,Basketball
+36,Base,Kawhi Leonard,Toronto Raptors,False,False,False,,Basketball
+37,Base,Paul George,Boston Celtics,False,False,False,,Basketball
+38,Base,Norman Powell,Chicago Bulls,False,False,False,,Basketball
 39,Base,Jaren Jackson Jr.,Utah Jazz,False,False,False,,Basketball
 40,Base,Desmond Bane,Orlando Magic,False,False,False,,Basketball
-41,Base,Ja Morant,Memphis Grizzlies,False,False,False,,Basketball
+41,Base,Ja Morant,Portland Trail Blazers,False,False,False,,Basketball
 42,Base,Malik Monk,Sacramento Kings,False,False,False,,Basketball
 43,Base,Domantas Sabonis,Sacramento Kings,False,False,False,,Basketball
 44,Base,Jordan Clarkson,New York Knicks,False,False,False,,Basketball
@@ -48,13 +48,13 @@ card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
 47,Base,Keyonte George,Utah Jazz,False,False,False,,Basketball
 48,Base,Mark Williams,Phoenix Suns,False,False,False,,Basketball
 49,Base,Brandon Miller,Charlotte Hornets,False,False,False,,Basketball
-50,Base,Miles Bridges,Charlotte Hornets,False,False,False,,Basketball
-51,Base,LaMelo Ball,Charlotte Hornets,False,False,False,,Basketball
+50,Base,Miles Bridges,Phoenix Suns,False,False,False,,Basketball
+51,Base,LaMelo Ball,Minnesota Timberwolves,False,False,False,,Basketball
 52,Base,Jimmy Butler,Golden State Warriors,False,False,False,,Basketball
-53,Base,Tyler Herro,Miami Heat,False,False,False,,Basketball
+53,Base,Tyler Herro,Milwaukee Bucks,False,False,False,,Basketball
 54,Base,Bam Adebayo,Miami Heat,False,False,False,,Basketball
-55,Base,Jaime Jaquez Jr.,Miami Heat,False,False,False,,Basketball
-56,Base,Dejounte Murray,New Orleans Pelicans,False,False,False,,Basketball
+55,Base,Jaime Jaquez Jr.,Milwaukee Bucks,False,False,False,,Basketball
+56,Base,Dejounte Murray,Phoenix Suns,False,False,False,,Basketball
 57,Base,Trae Young,Washington Wizards,False,False,False,,Basketball
 58,Base,Clint Capela,Houston Rockets,False,False,False,,Basketball
 59,Base,Jalen Johnson,Atlanta Hawks,False,False,False,,Basketball
@@ -62,96 +62,96 @@ card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
 61,Base,Dereck Lively II,Dallas Mavericks,False,False,False,,Basketball
 62,Base,Derrick Jones Jr.,Los Angeles Clippers,False,False,False,,Basketball
 63,Base,P.J. Washington,Dallas Mavericks,False,False,False,,Basketball
-64,Base,LeBron James,Los Angeles Lakers,False,False,False,,Basketball
+64,Base,LeBron James,Philadelphia 76ers,False,False,False,,Basketball
 65,Base,Franz Wagner,Orlando Magic,False,False,False,,Basketball
 66,Base,Paolo Banchero,Orlando Magic,False,False,False,,Basketball
 67,Base,Anthony Black,Orlando Magic,False,False,False,,Basketball
-68,Base,Rui Hachimura,Los Angeles Lakers,False,False,False,,Basketball
-69,Base,Julius Randle,Minnesota Timberwolves,False,False,False,,Basketball
+68,Base,Rui Hachimura,Los Angeles Clippers,False,False,False,,Basketball
+69,Base,Julius Randle,Brooklyn Nets,False,False,False,,Basketball
 70,Base,Jalen Brunson,New York Knicks,False,False,False,,Basketball
 71,Base,Josh Hart,New York Knicks,False,False,False,,Basketball
 72,Base,Anthony Davis,Washington Wizards,False,False,False,,Basketball
-73,Base,D'Angelo Russell,Dallas Mavericks,False,False,False,,Basketball
+73,Base,D'Angelo Russell,Washington Wizards,False,False,False,,Basketball
 74,Base,Max Christie,Dallas Mavericks,False,False,False,,Basketball
 75,Base,Austin Reaves,Los Angeles Lakers,False,False,False,,Basketball
 76,Base,Wendell Carter Jr.,Orlando Magic,False,False,False,,Basketball
 77,Base,Jalen Suggs,Orlando Magic,False,False,False,,Basketball
-78,Base,Cole Anthony,Milwaukee Bucks,False,False,False,,Basketball
+78,Base,Cole Anthony,,False,False,False,Team not confirmed in current sources.,Basketball
 80,Base,Luka Dončić,Los Angeles Lakers,False,False,False,,Basketball
 85,Base,Tyrese Haliburton,Indiana Pacers,False,False,False,,Basketball
 89,Base,Andrew Nembhard,Indiana Pacers,False,False,False,,Basketball
 90,Base,Myles Turner,Milwaukee Bucks,False,False,False,,Basketball
 92,Base,Mikal Bridges,New York Knicks,False,False,False,,Basketball
 94,Base,Zion Williamson,New Orleans Pelicans,False,False,False,,Basketball
-95,Base,Cam Thomas,Milwaukee Bucks,False,False,False,,Basketball
+95,Base,Cam Thomas,Utah Jazz,False,False,False,,Basketball
 96,Base,Obi Toppin,Indiana Pacers,False,False,False,,Basketball
 97,Base,Jarace Walker,Indiana Pacers,False,False,False,,Basketball
-99,Base,Brandon Ingram,Toronto Raptors,False,False,False,,Basketball
-100,Base,Caleb Love,Portland Trail Blazers,False,False,False,,Basketball
+99,Base,Brandon Ingram,Los Angeles Clippers,False,False,False,,Basketball
+100,Base,Caleb Love,Philadelphia 76ers,False,False,False,,Basketball
 101,Base,Devin Booker,Phoenix Suns,False,False,False,,Basketball
 102,Base,Keldon Johnson,San Antonio Spurs,False,False,False,,Basketball
-103,Base,Jeremy Sochan,New York Knicks,False,False,False,,Basketball
+103,Base,Jeremy Sochan,,False,False,False,Team not confirmed in current sources.,Basketball
 104,Base,Victor Wembanyama,San Antonio Spurs,False,False,False,,Basketball
 106,Base,Dillon Brooks,Phoenix Suns,False,False,False,,Basketball
-108,Base,Jalen Green,Phoenix Suns,False,False,False,,Basketball
+108,Base,Jalen Green,New Orleans Pelicans,False,False,False,,Basketball
 109,Base,Scottie Barnes,Toronto Raptors,False,False,False,,Basketball
 110,Base,RJ Barrett,Toronto Raptors,False,False,False,,Basketball
 111,Base,Pascal Siakam,Indiana Pacers,False,False,False,,Basketball
-112,Base,Gradey Dick,Toronto Raptors,False,False,False,,Basketball
+112,Base,Gradey Dick,Los Angeles Clippers,False,False,False,,Basketball
 113,Base,OG Anunoby,New York Knicks,False,False,False,,Basketball
 114,Base,Immanuel Quickley,Toronto Raptors,False,False,False,,Basketball
 117,Base,Bradley Beal,Los Angeles Clippers,False,False,False,,Basketball
-118,Base,Grayson Allen,Phoenix Suns,False,False,False,,Basketball
-119,Base,Mike Conley,Minnesota Timberwolves,False,False,False,,Basketball
-120,Base,Naz Reid,Minnesota Timberwolves,False,False,False,,Basketball
+118,Base,Grayson Allen,Charlotte Hornets,False,False,False,,Basketball
+119,Base,Mike Conley,Boston Celtics,False,False,False,,Basketball
+120,Base,Naz Reid,Charlotte Hornets,False,False,False,,Basketball
 121,Base,Rudy Gobert,Minnesota Timberwolves,False,False,False,,Basketball
 122,Base,Anthony Edwards,Minnesota Timberwolves,False,False,False,,Basketball
 123,Base,Karl-Anthony Towns,New York Knicks,False,False,False,,Basketball
-124,Base,Deandre Ayton,Los Angeles Lakers,False,False,False,,Basketball
+124,Base,Deandre Ayton,Washington Wizards,False,False,False,,Basketball
 126,Base,Scoot Henderson,Portland Trail Blazers,False,False,False,,Basketball
 127,Base,Shaedon Sharpe,Portland Trail Blazers,False,False,False,,Basketball
-128,Base,Luguentz Dort,Oklahoma City Thunder,False,False,False,,Basketball
+128,Base,Luguentz Dort,Atlanta Hawks,False,False,False,,Basketball
 129,Base,Jalen Williams,Oklahoma City Thunder,False,False,False,,Basketball
-130,Base,Isaiah Joe,Oklahoma City Thunder,False,False,False,,Basketball
+130,Base,Isaiah Joe,Detroit Pistons,False,False,False,,Basketball
 131,Base,Cason Wallace,Oklahoma City Thunder,False,False,False,,Basketball
 133,Base,Chet Holmgren,Oklahoma City Thunder,False,False,False,,Basketball
 134,Base,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False,False,,Basketball
 135,Base,Deni Avdija,Portland Trail Blazers,False,False,False,,Basketball
 136,Base,Bilal Coulibaly,Washington Wizards,False,False,False,,Basketball
-137,Base,Jordan Poole,New Orleans Pelicans,False,False,False,,Basketball
+137,Base,Jordan Poole,Brooklyn Nets,False,False,False,,Basketball
 142,Base,Andrew Wiggins,Miami Heat,False,False,False,,Basketball
 145,Base,Kyle Kuzma,Milwaukee Bucks,False,False,False,,Basketball
 149,Base,Miles McBride,New York Knicks,False,False,False,,Basketball
-150,Base,Quentin Grimes,Philadelphia 76ers,False,False,False,,Basketball
+150,Base,Quentin Grimes,Los Angeles Lakers,False,False,False,,Basketball
 151,Base,Jaden McDaniels,Minnesota Timberwolves,False,False,False,,Basketball
 157,Base,Zach Edey,Memphis Grizzlies,False,False,False,,Basketball
-158,Base,Kel'el Ware,Miami Heat,False,False,False,,Basketball
+158,Base,Kel'el Ware,Milwaukee Bucks,False,False,False,,Basketball
 159,Base,Jared McCain,Oklahoma City Thunder,False,False,False,,Basketball
 160,Base,Yves Missi,New Orleans Pelicans,False,False,False,,Basketball
 161,Base,Kyshawn George,Washington Wizards,False,False,False,,Basketball
 162,Base,Jaylen Wells,Memphis Grizzlies,False,False,False,,Basketball
 164,Base,Cam Spencer,Memphis Grizzlies,False,False,False,,Basketball
-165,Base,Bobby Portis,Milwaukee Bucks,False,False,False,,Basketball
+165,Base,Bobby Portis,Miami Heat,False,False,False,,Basketball
 166,Base,Ayo Dosunmu,Minnesota Timberwolves,False,False,False,,Basketball
-167,Base,Santi Aldama,Memphis Grizzlies,False,False,False,,Basketball
+167,Base,Santi Aldama,Dallas Mavericks,False,False,False,,Basketball
 171,Base,Saddiq Bey,New Orleans Pelicans,False,False,False,,Basketball
 172,Base,De'Andre Hunter,Sacramento Kings,False,False,False,,Basketball
 174,Base,Harrison Barnes,San Antonio Spurs,False,False,False,,Basketball
-177,Base,Royce O'Neale,Phoenix Suns,False,False,False,,Basketball
+177,Base,Royce O'Neale,Charlotte Hornets,False,False,False,,Basketball
 180,Base,Toumani Camara,Portland Trail Blazers,False,False,False,,Basketball
 181,Base,Ryan Rollins,Milwaukee Bucks,False,False,False,,Basketball
 182,Base,Collin Gillespie,Phoenix Suns,False,False,False,,Basketball
-185,Base,Marcus Smart,Los Angeles Lakers,False,False,False,,Basketball
+185,Base,Marcus Smart,Houston Rockets,False,False,False,,Basketball
 186,Base,Jake LaRavia,Los Angeles Lakers,False,False,False,,Basketball
 187,Base,T.J. McConnell,Indiana Pacers,False,False,False,,Basketball
 188,Base,Jose Alvarado,New York Knicks,False,False,False,,Basketball
 189,Base,Jusuf Nurkić,Utah Jazz,False,False,False,,Basketball
 191,Base,Luke Kornet,San Antonio Spurs,False,False,False,,Basketball
-192,Base,Mason Plumlee,San Antonio Spurs,False,False,False,,Basketball
-194,Base,Luke Kennard,Los Angeles Lakers,False,False,False,,Basketball
+192,Base,Mason Plumlee,,False,False,False,"Conflicting source reports (a Spurs signing in Feb 2026, then listed as a free agent again in Jul 2026); team not confirmed.",Basketball
+194,Base,Luke Kennard,Phoenix Suns,False,False,False,,Basketball
 195,Base,Julian Champagnie,San Antonio Spurs,False,False,False,,Basketball
-196,Base,Kentavious Caldwell-Pope,Memphis Grizzlies,False,False,False,,Basketball
-199,Base,Eric Gordon,Philadelphia 76ers,False,False,False,,Basketball
+196,Base,Kentavious Caldwell-Pope,Philadelphia 76ers,False,False,False,,Basketball
+199,Base,Eric Gordon,,False,False,False,Unconfirmed report of a 76ers signing; team not confirmed.,Basketball
 201,Base,Ace Bailey,Utah Jazz,False,False,False,,Basketball
 202,Base,Dylan Harper,San Antonio Spurs,False,False,False,,Basketball
 203,Base,VJ Edgecombe,Philadelphia 76ers,False,False,False,,Basketball
@@ -182,8 +182,8 @@ card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
 246,Base,Baba Miller,Los Angeles Clippers,True,False,False,,Basketball
 247,Base,Ryan Conwell,Miami Heat,True,False,False,,Basketball
 248,Base,Braden Smith,Indiana Pacers,True,False,False,,Basketball
-249,Base,Jack Kayil,New York Knicks,True,False,False,,Basketball
-251,Base,Otega Oweh,Oklahoma City Thunder,True,False,False,,Basketball
+249,Base,Jack Kayil,,True,False,False,Team not confirmed in current sources.,Basketball
+251,Base,Otega Oweh,,True,False,False,Team not confirmed in current sources.,Basketball
 252,Base,Ja'Kobi Gillespie,San Antonio Spurs,True,False,False,,Basketball
 254,Base,Maliq Brown,San Antonio Spurs,True,False,False,,Basketball
 255,Base,Emanuel Sharp,Sacramento Kings,True,False,False,,Basketball
@@ -191,15 +191,15 @@ card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
 257,Base,Tyler Nickel,New York Knicks,True,False,False,,Basketball
 260,Base,Jaden Bradley,Toronto Raptors,True,False,False,,Basketball
 261,Base Highlights,Bam Adebayo,Miami Heat,False,False,False,,Basketball
-265,Base Highlights,LeBron James,Los Angeles Lakers,False,False,False,,Basketball
+265,Base Highlights,LeBron James,Philadelphia 76ers,False,False,False,,Basketball
 266,Base Highlights,Victor Wembanyama,San Antonio Spurs,False,False,False,,Basketball
 267,Base Highlights,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False,False,,Basketball
 268,Base Highlights,Tyrese Maxey,Philadelphia 76ers,False,False,False,,Basketball
 269,Base Highlights,Luka Dončić,Los Angeles Lakers,False,False,False,,Basketball
 271,Base All-Stars,Tyrese Maxey,Philadelphia 76ers,False,False,False,,Basketball
 272,Base All-Stars,De'Aaron Fox,San Antonio Spurs,False,False,False,,Basketball
-274,Base All-Stars,Kawhi Leonard,Los Angeles Clippers,False,False,False,,Basketball
-276,Base All-Stars,LeBron James,Los Angeles Lakers,False,False,False,,Basketball
+274,Base All-Stars,Kawhi Leonard,Toronto Raptors,False,False,False,,Basketball
+276,Base All-Stars,LeBron James,Philadelphia 76ers,False,False,False,,Basketball
 277,Base All-Stars,Jalen Brunson,New York Knicks,False,False,False,,Basketball
 278,Base All-Stars,Luka Dončić,Los Angeles Lakers,False,False,False,,Basketball
 281,Base All-Stars,Devin Booker,Phoenix Suns,False,False,False,,Basketball
@@ -210,11 +210,11 @@ card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
 288,Base All-Stars,Chet Holmgren,Oklahoma City Thunder,False,False,False,,Basketball
 289,Base All-Stars,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,False,False,,Basketball
 292,Base All-Stars,Dylan Harper,San Antonio Spurs,False,False,False,,Basketball
-293,Base All-Stars,Carter Bryant,,False,False,False,Team not confirmed in source.,Basketball
+293,Base All-Stars,Carter Bryant,San Antonio Spurs,False,False,False,,Basketball
 294,Base All-Stars,Damian Lillard,Portland Trail Blazers,False,False,False,,Basketball
 295,Base All-Stars,Jalen Brunson,New York Knicks,False,False,False,Second All-Star card for Brunson in this subset; both #277 and #295 are listed in the source checklist.,Basketball
 296,Base All-Stars,Karl-Anthony Towns,New York Knicks,False,False,False,,Basketball
-297,Base All-Stars,Keshad Johnson,,False,False,False,Team not confirmed in source.,Basketball
+297,Base All-Stars,Keshad Johnson,Miami Heat,False,False,False,,Basketball
 298,Base All-Stars,VJ Edgecombe,Philadelphia 76ers,False,False,False,,Basketball
 299,Base All-Stars,Devin Booker,Phoenix Suns,False,False,False,,Basketball
 300,Base All-Stars,Jeremiah Fears,New Orleans Pelicans,False,False,False,,Basketball
@@ -235,23 +235,23 @@ O-1,Oasis,VJ Edgecombe,Philadelphia 76ers,False,False,False,,Basketball
 O-25,Oasis,Darius Acuff Jr.,Sacramento Kings,True,False,False,,Basketball
 SO-1,Smooth Operators,VJ Edgecombe,Philadelphia 76ers,False,False,False,,Basketball
 TII-1,There It Is,Victor Wembanyama,San Antonio Spurs,False,False,False,,Basketball
-FP-1,Finals Pursuit,LeBron James,Los Angeles Lakers,False,False,False,Finals Pursuit tier 1 (First Round).,Basketball
+FP-1,Finals Pursuit,LeBron James,Philadelphia 76ers,False,False,False,Finals Pursuit tier 1 (First Round).,Basketball
 FP-100,Finals Pursuit,Jalen Brunson,New York Knicks,False,False,False,Finals Pursuit tier 7 (Finals MVP) — rarest tier in the chase.,Basketball
-BHS-KD,Hoops Signatures,Kevin Durant,,False,True,False,Team not confirmed in source.,Basketball
+BHS-KD,Hoops Signatures,Kevin Durant,Houston Rockets,False,True,False,,Basketball
 BHS-VW,Hoops Signatures,Victor Wembanyama,San Antonio Spurs,False,True,False,,Basketball
-BHS-LJ,Hoops Signatures,LeBron James,Los Angeles Lakers,False,True,False,,Basketball
+BHS-LJ,Hoops Signatures,LeBron James,Philadelphia 76ers,False,True,False,,Basketball
 BHS-SG,Hoops Signatures,Shai Gilgeous-Alexander,Oklahoma City Thunder,False,True,False,,Basketball
 BHS-TM,Hoops Signatures,Tyrese Maxey,Philadelphia 76ers,False,True,False,,Basketball
 BHS-TH,Hoops Signatures,Tyrese Haliburton,Indiana Pacers,False,True,False,,Basketball
-BHSR-BT,Hoops Signatures Rookies,Bruce Thornton,,False,True,False,"Listed under the Rookies autograph checklist in source, but player entered the league before the 2026 draft class; rookie status not independently confirmed.",Basketball
+BHSR-BT,Hoops Signatures Rookies,Bruce Thornton,Houston Rockets,False,True,False,"Listed under the Rookies autograph checklist in source, but player entered the league before the 2026 draft class; rookie status not independently confirmed.",Basketball
 BHSR-CB,Hoops Signatures Rookies,Cameron Boozer,Memphis Grizzlies,True,True,False,,Basketball
 BHSR-KW,Hoops Signatures Rookies,Keaton Wagler,Los Angeles Clippers,True,True,False,,Basketball
 BHSR-DP,Hoops Signatures Rookies,Darryn Peterson,Utah Jazz,True,True,False,,Basketball
-CS-KL,Curated Signatures,Kawhi Leonard,Los Angeles Clippers,False,True,False,,Basketball
+CS-KL,Curated Signatures,Kawhi Leonard,Toronto Raptors,False,True,False,,Basketball
 CS-JGR,Curated Signatures,Jeff Green,,False,True,False,Team not confirmed in source.,Basketball
 CS-RS,Curated Signatures,Reed Sheppard,Houston Rockets,False,True,False,,Basketball
 CS-GP,Curated Signatures,Gary Payton,,False,True,False,Seattle SuperSonics (historical); that franchise is now the Oklahoma City Thunder.,Basketball
-HS-LJ,Hoops Signs,LeBron James,Los Angeles Lakers,False,True,False,,Basketball
+HS-LJ,Hoops Signs,LeBron James,Philadelphia 76ers,False,True,False,,Basketball
 HS-MJ,Hoops Signs,Magic Johnson,Los Angeles Lakers,False,True,False,Historical signature card.,Basketball
 HS-DWA,Hoops Signs,Dwyane Wade,Miami Heat,False,True,False,Historical signature card.,Basketball
 HS-CB,Hoops Signs,Chris Bosh,Miami Heat,False,True,False,Historical signature card.,Basketball
@@ -264,7 +264,7 @@ HPS-DP,Rookie First Signs,Darryn Peterson,Utah Jazz,True,True,False,,Basketball
 HRS-AD,Rookie Signatures,AJ Dybantsa,Washington Wizards,True,True,False,,Basketball
 HRS-CB,Rookie Signatures,Cameron Boozer,Memphis Grizzlies,True,True,False,,Basketball
 RD-AD,Rookie Duals,AJ Dybantsa;Darryn Peterson,,True,True,False,Dual rookie autograph: AJ Dybantsa (Washington Wizards) and Darryn Peterson (Utah Jazz).,Basketball
-RD-KK,Rookie Duals,Keaton Wagler;Kingston Flemings,,True,True,False,Dual rookie autograph: Keaton Wagler (Los Angeles Clippers) and Kingston Flemings.,Basketball
-RVD-AC,Rookie/Veteran Duals,AJ Dybantsa;Cooper Flagg,,True,True,False,"Rookie/veteran dual autograph: AJ Dybantsa (rookie, Washington Wizards) and Cooper Flagg (2nd-year veteran).",Basketball
+RD-KK,Rookie Duals,Keaton Wagler;Kingston Flemings,,True,True,False,"Dual rookie autograph: Keaton Wagler (Los Angeles Clippers) and Kingston Flemings (Atlanta Hawks).",Basketball
+RVD-AC,Rookie/Veteran Duals,AJ Dybantsa;Cooper Flagg,,True,True,False,"Rookie/veteran dual autograph: AJ Dybantsa (rookie, Washington Wizards) and Cooper Flagg (2nd-year veteran, Dallas Mavericks).",Basketball
 RVD-CG,Rookie/Veteran Duals,Giannis Antetokounmpo;Cameron Boozer,,True,True,False,"Rookie/veteran dual autograph: Giannis Antetokounmpo (veteran, Miami Heat) and Cameron Boozer (rookie, Memphis Grizzlies).",Basketball
 HRT-ADC,Rookie Triples,AJ Dybantsa;Cameron Boozer;Darryn Peterson,,True,True,False,"Triple rookie autograph: AJ Dybantsa (Washington Wizards), Cameron Boozer (Memphis Grizzlies), Darryn Peterson (Utah Jazz).",Basketball
