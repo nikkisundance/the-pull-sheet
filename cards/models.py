@@ -178,6 +178,17 @@ class Variation(models.Model):
     is_autograph = models.BooleanField(default=False)
     is_relic = models.BooleanField(default=False)
 
+    # Pull odds, as published in the manufacturer's official checklist/odds
+    # sheet for each box format — standard hobby notation, "1 in N packs"
+    # (not cards). Stored as the raw odds string (e.g. "1:42", "1:1,148")
+    # rather than a number since not every parallel is offered in every box
+    # format, and manufacturers sometimes publish ranges or "N/A".
+    odds_hobby = models.CharField(max_length=24, blank=True)
+    odds_value = models.CharField(max_length=24, blank=True)
+    odds_hanger = models.CharField(max_length=24, blank=True)
+    odds_fanatics = models.CharField(max_length=24, blank=True)
+    odds_mega = models.CharField(max_length=24, blank=True)
+
     class Meta:
         ordering = ['card', '-print_run', 'name']
         unique_together = ('card', 'name')

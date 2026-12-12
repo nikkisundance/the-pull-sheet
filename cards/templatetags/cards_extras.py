@@ -61,6 +61,11 @@ _DOT_KEYWORDS = [
 ]
 
 
+@register.filter
+def has_any_odds(variations):
+    return any(v.get('odds') for v in variations)
+
+
 def _match_dot_keyword(name):
     lowered = (name or '').lower()
     for keyword, css_class in _DOT_KEYWORDS:

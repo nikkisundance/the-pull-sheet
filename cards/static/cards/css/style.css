@@ -781,6 +781,37 @@ h3.subset-heading .subset-count {
 
 .variation .print-run { color: var(--text-muted); margin-left: 0.3rem; flex-shrink: 0; }
 
+table.odds-table {
+    width: 100%;
+    min-width: max-content;
+    border-collapse: collapse;
+    margin-top: 0.6rem;
+    font-size: 0.82rem;
+}
+
+table.odds-table th {
+    text-align: left;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    font-weight: 600;
+    padding: 0.4rem 0.8rem 0.3rem 0;
+    white-space: nowrap;
+}
+
+table.odds-table td {
+    padding: 0.3rem 0.8rem 0.3rem 0;
+    border-top: 1px solid var(--border);
+    white-space: nowrap;
+}
+
+table.odds-table td:first-child { white-space: normal; }
+
+table.odds-table tbody tr:hover td { background: var(--primary-soft); }
+
+table.odds-table .print-run { color: var(--text-muted); margin-left: 0.3rem; }
+
 /* Badges / chips */
 .chip {
     display: inline-block;

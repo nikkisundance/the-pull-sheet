@@ -68,11 +68,33 @@
 {% if data.key %}
 <details class="parallel-key"{% if data.key|length <= 10 %} open{% endif %}>
     <summary class="parallel-key-label">Parallels <span class="parallel-count">({{ data.key|length }})</span></summary>
+    {% if data.key|has_any_odds %}
+    <div class="table-scroll">
+    <table class="odds-table">
+        <thead>
+            <tr><th>Parallel</th><th>Hobby</th><th>Value</th><th>Hanger</th><th>Fanatics</th><th>Mega</th></tr>
+        </thead>
+        <tbody>
+            {% for variation in data.key %}
+            <tr>
+                <td><span class="dot {{ variation.name|dot_class }}" style="{{ variation.name|dot_style }}"></span>{{ variation.name }}{% if variation.print_run %}<span class="print-run">/{{ variation.print_run }}</span>{% endif %}</td>
+                <td>{{ variation.odds.Hobby|default:"—" }}</td>
+                <td>{{ variation.odds.Value|default:"—" }}</td>
+                <td>{{ variation.odds.Hanger|default:"—" }}</td>
+                <td>{{ variation.odds.Fanatics|default:"—" }}</td>
+                <td>{{ variation.odds.Mega|default:"—" }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    </div>
+    {% else %}
     <div class="parallel-grid">
         {% for variation in data.key %}
         <span class="variation"><span class="dot {{ variation.name|dot_class }}" style="{{ variation.name|dot_style }}"></span>{{ variation.name }}{% if variation.print_run %}<span class="print-run">/{{ variation.print_run }}</span>{% endif %}</span>
         {% endfor %}
     </div>
+    {% endif %}
 </details>
 {% endif %}
 <div class="table-scroll">

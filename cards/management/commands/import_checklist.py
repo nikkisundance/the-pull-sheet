@@ -28,7 +28,9 @@ class Command(BaseCommand):
         'for multi-sport sets like Goodwin Champions). '
         'Use --parallels for a second CSV that applies a shared parallel list to every card '
         'in a subset, with columns: subset (blank = every subset in the set), name, '
-        'print_run (optional), is_autograph (optional), is_relic (optional).'
+        'print_run (optional), is_autograph (optional), is_relic (optional), '
+        'odds_hobby, odds_value, odds_hanger, odds_fanatics, odds_mega (all optional — '
+        'raw odds strings like "1:42", from the manufacturer\'s official odds sheet).'
     )
 
     def add_arguments(self, parser):
@@ -52,14 +54,14 @@ class Command(BaseCommand):
 
                 cards_created, cards_updated = self._import_cards(options['csv_path'], set_obj, sport)
 
-                variations_created = 0
+                variations_created, variations_updated = 0, 0
                 if options['parallels']:
-                    variations_created = self._import_parallels(options['parallels'], set_obj)
+                    variations_created, variations_updated = self._import_parallels(options['parallels'], set_obj)
 
                 self.stdout.write(self.style.SUCCESS(
                     f'Set: {set_obj}\n'
                     f'Cards created: {cards_created}, updated: {cards_updated}\n'
-                    f'Variations created: {variations_created}'
+                    f'Variations created: {variations_created}, updated: {variations_updated}'
                 ))
 
                 if dry_run:
@@ -123,6 +125,7 @@ class Command(BaseCommand):
 
     def _import_parallels(self, parallels_path, set_obj):
         created = 0
+        updated = 0
         with open(parallels_path, newline='', encoding='utf-8') as f:
             reader = csv.DictReader(f)
             if 'name' not in (reader.fieldnames or []):
@@ -140,14 +143,20 @@ class Command(BaseCommand):
                     cards = cards.filter(subset=subset)
 
                 for card in cards:
-                    _, was_created = Variation.objects.get_or_create(
+                    _, was_created = Variation.objects.update_or_create(
                         card=card, name=name,
                         defaults={
                             'print_run': int(print_run) if print_run.isdigit() else None,
                             'is_autograph': parse_bool(row.get('is_autograph', '')),
                             'is_relic': parse_bool(row.get('is_relic', '')),
+                            'odds_hobby': (row.get('odds_hobby') or '').strip(),
+                            'odds_value': (row.get('odds_value') or '').strip(),
+                            'odds_hanger': (row.get('odds_hanger') or '').strip(),
+                            'odds_fanatics': (row.get('odds_fanatics') or '').strip(),
+                            'odds_mega': (row.get('odds_mega') or '').strip(),
                         },
                     )
                     created += was_created
+                    updated += not was_created
 
-        return created
+        return created, updated
