@@ -177,7 +177,7 @@ header.site-header .brand-wordmark {
 
 h1, h2, h3 { letter-spacing: -0.01em; color: var(--text); }
 
-h2.page-title {
+.page-title {
     font-size: 1.6rem;
     margin: 0 0 0.25rem;
 }

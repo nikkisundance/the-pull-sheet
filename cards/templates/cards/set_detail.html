@@ -13,7 +13,7 @@
 
 {% block content %}
 <a class="back-link" href="{% url 'cards:set_list' %}">&larr; All checklists</a>
-<h2 class="page-title">{{ set.display_title }}</h2>
+<h1 class="page-title">{{ set.display_title }}</h1>
 <p class="subtitle"><a class="sport-subtitle-link" href="{% url 'cards:set_list' %}?sport={{ set.sport_id }}">{{ set.sport }}</a></p>
 
 {% if set_images or set.description %}
