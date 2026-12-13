@@ -34,6 +34,7 @@ class Command(BaseCommand):
 
         self.audit_suspicious_names(sets)
         self.audit_duplicate_sets(sets)
+        self.audit_renamed_duplicates(sets)
         self.audit_empty_sets(sets)
         self.audit_print_run_gaps(sets, fix=options['fix_print_runs'])
 
@@ -81,6 +82,50 @@ class Command(BaseCommand):
                     self.stdout.write(
                         f'  [{a.pk}] {a.display_title} and [{b.pk}] {b.display_title} '
                         f'both have exactly {count_a} cards'
+                    )
+        if not found:
+            self.stdout.write('  none found')
+        self.stdout.write('')
+
+    def audit_renamed_duplicates(self, sets):
+        # Catches the case audit_duplicate_sets can't: the same product
+        # imported twice under two different Set.name values (e.g. "Stadium
+        # Club" and "Stadium Club Basketball"), where one import is older or
+        # incomplete so the card counts don't match exactly either. Stripping
+        # the set's own sport name off the end of its name field and
+        # comparing within (sport, manufacturer, year) catches exactly this
+        # — a name that's otherwise identical except for a redundant/missing
+        # sport-name suffix — without flagging real sub-brands like "Donruss"
+        # vs "Donruss Optic", whose extra word isn't the sport's name.
+        self.stdout.write(self.style.MIGRATE_HEADING(
+            'Sets that may be duplicates under inconsistent naming '
+            '(same name once the sport name is stripped off the end)'
+        ))
+        found = False
+        groups = defaultdict(list)
+        for s in sets:
+            groups[(s.sport_id, s.manufacturer_id, s.year)].append(s)
+
+        def normalize(name, sport_name):
+            name = name.lower().strip()
+            sport_name = sport_name.lower().strip()
+            if sport_name and name.endswith(sport_name):
+                name = name[:-len(sport_name)].strip()
+            return name
+
+        for group in groups.values():
+            if len(group) < 2:
+                continue
+            normed = [(s, normalize(s.name, s.sport.name)) for s in group]
+            for (a, na), (b, nb) in itertools.combinations(normed, 2):
+                if na == nb:
+                    found = True
+                    count_a = a.cards.count()
+                    count_b = b.cards.count()
+                    self.stdout.write(
+                        f'  [{a.pk}] {a.display_title} ({count_a} cards) and '
+                        f'[{b.pk}] {b.display_title} ({count_b} cards) — '
+                        f'names match once "{a.sport.name}" is stripped off the end'
                     )
         if not found:
             self.stdout.write('  none found')
