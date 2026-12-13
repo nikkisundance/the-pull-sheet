@@ -51,17 +51,17 @@
     /* Sport-identity tag colors — a warm jewel-tone set, kept separate from
        the literal parallel-color variables above (--green, --red, --teal,
        etc. still need to look like their real-world parallel names). */
-    --sport-football: #c9524f;
-    --sport-basketball: #d97b93;
-    --sport-baseball: #4c6fc9;
-    --sport-soccer: #3e9e72;
-    --sport-hockey: #5f9ecc;
-    --sport-tennis: #5fa85e;
-    --sport-wrestling: #9955b3;
-    --sport-racing: #d9822e;
-    --sport-golf: #96672e;
-    --sport-mma: #8f3a42;
-    --sport-multi: #7b5ea3;
+    --sport-football: #bf7260;
+    --sport-basketball: #ce8288;
+    --sport-baseball: #5e69bf;
+    --sport-soccer: #4da06c;
+    --sport-hockey: #6cacc2;
+    --sport-tennis: #76a46c;
+    --sport-wrestling: #a565ad;
+    --sport-racing: #ca9c47;
+    --sport-golf: #9b7b3f;
+    --sport-mma: #954f49;
+    --sport-multi: #8b6ca0;
 
     --chip-soft: rgba(255, 255, 255, 0.06);
     --chip-border: rgba(255, 255, 255, 0.14);
@@ -250,17 +250,17 @@ h1, h2, h3 { letter-spacing: -0.01em; color: var(--text); }
 
 .sport-pill-count { color: var(--text-muted); font-weight: 400; }
 
-.sport-pill[data-sport="Football"]:not(.active):hover { border-color: rgba(201, 82, 79, 0.35); color: var(--sport-football); }
-.sport-pill[data-sport="Basketball"]:not(.active):hover { border-color: rgba(217, 123, 147, 0.35); color: var(--sport-basketball); }
-.sport-pill[data-sport="Baseball"]:not(.active):hover { border-color: rgba(76, 111, 201, 0.35); color: var(--sport-baseball); }
-.sport-pill[data-sport="Soccer"]:not(.active):hover { border-color: rgba(62, 158, 114, 0.35); color: var(--sport-soccer); }
-.sport-pill[data-sport="Hockey"]:not(.active):hover { border-color: rgba(95, 158, 204, 0.35); color: var(--sport-hockey); }
-.sport-pill[data-sport="Tennis"]:not(.active):hover { border-color: rgba(95, 168, 94, 0.35); color: var(--sport-tennis); }
-.sport-pill[data-sport="Wrestling"]:not(.active):hover { border-color: rgba(153, 85, 179, 0.35); color: var(--sport-wrestling); }
-.sport-pill[data-sport="Racing"]:not(.active):hover { border-color: rgba(217, 130, 46, 0.35); color: var(--sport-racing); }
-.sport-pill[data-sport="Golf"]:not(.active):hover { border-color: rgba(150, 103, 46, 0.35); color: var(--sport-golf); }
-.sport-pill[data-sport="MMA"]:not(.active):hover { border-color: rgba(143, 58, 66, 0.35); color: var(--sport-mma); }
-.sport-pill[data-sport="Multi-Sport"]:not(.active):hover { border-color: rgba(123, 94, 163, 0.35); color: var(--sport-multi); }
+.sport-pill[data-sport="Football"]:not(.active):hover { border-color: rgba(191, 114, 96, 0.35); color: var(--sport-football); }
+.sport-pill[data-sport="Basketball"]:not(.active):hover { border-color: rgba(206, 130, 136, 0.35); color: var(--sport-basketball); }
+.sport-pill[data-sport="Baseball"]:not(.active):hover { border-color: rgba(94, 105, 191, 0.35); color: var(--sport-baseball); }
+.sport-pill[data-sport="Soccer"]:not(.active):hover { border-color: rgba(77, 160, 108, 0.35); color: var(--sport-soccer); }
+.sport-pill[data-sport="Hockey"]:not(.active):hover { border-color: rgba(108, 172, 194, 0.35); color: var(--sport-hockey); }
+.sport-pill[data-sport="Tennis"]:not(.active):hover { border-color: rgba(118, 164, 108, 0.35); color: var(--sport-tennis); }
+.sport-pill[data-sport="Wrestling"]:not(.active):hover { border-color: rgba(165, 101, 173, 0.35); color: var(--sport-wrestling); }
+.sport-pill[data-sport="Racing"]:not(.active):hover { border-color: rgba(202, 156, 71, 0.35); color: var(--sport-racing); }
+.sport-pill[data-sport="Golf"]:not(.active):hover { border-color: rgba(155, 123, 63, 0.35); color: var(--sport-golf); }
+.sport-pill[data-sport="MMA"]:not(.active):hover { border-color: rgba(149, 79, 73, 0.35); color: var(--sport-mma); }
+.sport-pill[data-sport="Multi-Sport"]:not(.active):hover { border-color: rgba(139, 108, 160, 0.35); color: var(--sport-multi); }
 
 /* Filter bar */
 form.filters {
@@ -419,30 +419,30 @@ form.filters button:hover { background: var(--primary-hover); }
 .set-tile[data-sport="Multi-Sport"] .sport-tag,
 .set-tile[data-sport="Multi-Sport"] .set-tile-fallback-icon { background: var(--sport-multi); }
 
-.set-tile[data-sport="Football"]:hover { border-color: rgba(201, 82, 79, 0.4); box-shadow: 0 6px 20px rgba(201, 82, 79, 0.12); }
-.set-tile[data-sport="Soccer"]:hover { border-color: rgba(62, 158, 114, 0.4); box-shadow: 0 6px 20px rgba(62, 158, 114, 0.12); }
-.set-tile[data-sport="Baseball"]:hover { border-color: rgba(76, 111, 201, 0.4); box-shadow: 0 6px 20px rgba(76, 111, 201, 0.12); }
-.set-tile[data-sport="Basketball"]:hover { border-color: rgba(217, 123, 147, 0.4); box-shadow: 0 6px 20px rgba(217, 123, 147, 0.12); }
-.set-tile[data-sport="Hockey"]:hover { border-color: rgba(95, 158, 204, 0.4); box-shadow: 0 6px 20px rgba(95, 158, 204, 0.12); }
-.set-tile[data-sport="Tennis"]:hover { border-color: rgba(95, 168, 94, 0.4); box-shadow: 0 6px 20px rgba(95, 168, 94, 0.12); }
-.set-tile[data-sport="Wrestling"]:hover { border-color: rgba(153, 85, 179, 0.4); box-shadow: 0 6px 20px rgba(153, 85, 179, 0.12); }
-.set-tile[data-sport="Racing"]:hover { border-color: rgba(217, 130, 46, 0.4); box-shadow: 0 6px 20px rgba(217, 130, 46, 0.12); }
-.set-tile[data-sport="Golf"]:hover { border-color: rgba(150, 103, 46, 0.4); box-shadow: 0 6px 20px rgba(150, 103, 46, 0.12); }
-.set-tile[data-sport="MMA"]:hover { border-color: rgba(143, 58, 66, 0.4); box-shadow: 0 6px 20px rgba(143, 58, 66, 0.12); }
-.set-tile[data-sport="Multi-Sport"]:hover { border-color: rgba(123, 94, 163, 0.4); box-shadow: 0 6px 20px rgba(123, 94, 163, 0.12); }
+.set-tile[data-sport="Football"]:hover { border-color: rgba(191, 114, 96, 0.4); box-shadow: 0 6px 20px rgba(191, 114, 96, 0.12); }
+.set-tile[data-sport="Soccer"]:hover { border-color: rgba(77, 160, 108, 0.4); box-shadow: 0 6px 20px rgba(77, 160, 108, 0.12); }
+.set-tile[data-sport="Baseball"]:hover { border-color: rgba(94, 105, 191, 0.4); box-shadow: 0 6px 20px rgba(94, 105, 191, 0.12); }
+.set-tile[data-sport="Basketball"]:hover { border-color: rgba(206, 130, 136, 0.4); box-shadow: 0 6px 20px rgba(206, 130, 136, 0.12); }
+.set-tile[data-sport="Hockey"]:hover { border-color: rgba(108, 172, 194, 0.4); box-shadow: 0 6px 20px rgba(108, 172, 194, 0.12); }
+.set-tile[data-sport="Tennis"]:hover { border-color: rgba(118, 164, 108, 0.4); box-shadow: 0 6px 20px rgba(118, 164, 108, 0.12); }
+.set-tile[data-sport="Wrestling"]:hover { border-color: rgba(165, 101, 173, 0.4); box-shadow: 0 6px 20px rgba(165, 101, 173, 0.12); }
+.set-tile[data-sport="Racing"]:hover { border-color: rgba(202, 156, 71, 0.4); box-shadow: 0 6px 20px rgba(202, 156, 71, 0.12); }
+.set-tile[data-sport="Golf"]:hover { border-color: rgba(155, 123, 63, 0.4); box-shadow: 0 6px 20px rgba(155, 123, 63, 0.12); }
+.set-tile[data-sport="MMA"]:hover { border-color: rgba(149, 79, 73, 0.4); box-shadow: 0 6px 20px rgba(149, 79, 73, 0.12); }
+.set-tile[data-sport="Multi-Sport"]:hover { border-color: rgba(139, 108, 160, 0.4); box-shadow: 0 6px 20px rgba(139, 108, 160, 0.12); }
 
 /* Always-on soft sport-tinted glow */
-.set-tile[data-sport="Football"] { border-color: rgba(201, 82, 79, 0.3); box-shadow: 0 0 14px rgba(201, 82, 79, 0.08); }
-.set-tile[data-sport="Soccer"] { border-color: rgba(62, 158, 114, 0.3); box-shadow: 0 0 14px rgba(62, 158, 114, 0.08); }
-.set-tile[data-sport="Baseball"] { border-color: rgba(76, 111, 201, 0.3); box-shadow: 0 0 14px rgba(76, 111, 201, 0.08); }
-.set-tile[data-sport="Basketball"] { border-color: rgba(217, 123, 147, 0.3); box-shadow: 0 0 14px rgba(217, 123, 147, 0.08); }
-.set-tile[data-sport="Tennis"] { border-color: rgba(95, 168, 94, 0.3); box-shadow: 0 0 14px rgba(95, 168, 94, 0.08); }
-.set-tile[data-sport="Wrestling"] { border-color: rgba(153, 85, 179, 0.3); box-shadow: 0 0 14px rgba(153, 85, 179, 0.08); }
-.set-tile[data-sport="Racing"] { border-color: rgba(217, 130, 46, 0.3); box-shadow: 0 0 14px rgba(217, 130, 46, 0.08); }
-.set-tile[data-sport="Golf"] { border-color: rgba(150, 103, 46, 0.3); box-shadow: 0 0 14px rgba(150, 103, 46, 0.08); }
-.set-tile[data-sport="MMA"] { border-color: rgba(143, 58, 66, 0.3); box-shadow: 0 0 14px rgba(143, 58, 66, 0.08); }
-.set-tile[data-sport="Hockey"] { border-color: rgba(95, 158, 204, 0.3); box-shadow: 0 0 14px rgba(95, 158, 204, 0.08); }
-.set-tile[data-sport="Multi-Sport"] { border-color: rgba(123, 94, 163, 0.3); box-shadow: 0 0 14px rgba(123, 94, 163, 0.08); }
+.set-tile[data-sport="Football"] { border-color: rgba(191, 114, 96, 0.3); box-shadow: 0 0 14px rgba(191, 114, 96, 0.08); }
+.set-tile[data-sport="Soccer"] { border-color: rgba(77, 160, 108, 0.3); box-shadow: 0 0 14px rgba(77, 160, 108, 0.08); }
+.set-tile[data-sport="Baseball"] { border-color: rgba(94, 105, 191, 0.3); box-shadow: 0 0 14px rgba(94, 105, 191, 0.08); }
+.set-tile[data-sport="Basketball"] { border-color: rgba(206, 130, 136, 0.3); box-shadow: 0 0 14px rgba(206, 130, 136, 0.08); }
+.set-tile[data-sport="Tennis"] { border-color: rgba(118, 164, 108, 0.3); box-shadow: 0 0 14px rgba(118, 164, 108, 0.08); }
+.set-tile[data-sport="Wrestling"] { border-color: rgba(165, 101, 173, 0.3); box-shadow: 0 0 14px rgba(165, 101, 173, 0.08); }
+.set-tile[data-sport="Racing"] { border-color: rgba(202, 156, 71, 0.3); box-shadow: 0 0 14px rgba(202, 156, 71, 0.08); }
+.set-tile[data-sport="Golf"] { border-color: rgba(155, 123, 63, 0.3); box-shadow: 0 0 14px rgba(155, 123, 63, 0.08); }
+.set-tile[data-sport="MMA"] { border-color: rgba(149, 79, 73, 0.3); box-shadow: 0 0 14px rgba(149, 79, 73, 0.08); }
+.set-tile[data-sport="Hockey"] { border-color: rgba(108, 172, 194, 0.3); box-shadow: 0 0 14px rgba(108, 172, 194, 0.08); }
+.set-tile[data-sport="Multi-Sport"] { border-color: rgba(139, 108, 160, 0.3); box-shadow: 0 0 14px rgba(139, 108, 160, 0.08); }
 
 .set-tile .set-name {
     font-size: 1.05rem;
