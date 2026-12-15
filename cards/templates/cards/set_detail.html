@@ -21,7 +21,7 @@
     {% if set_images %}
     <div class="set-hero-gallery">
         {% for img in set_images %}
-        <img class="set-hero-img" src="{{ img.image_url }}" alt="{{ img.caption|default:set.name }}" title="{{ img.caption }}">
+        <img class="set-hero-img" src="{{ img.image_url }}" alt="{{ img.caption|default:set.name }}" title="{{ img.caption }}" {% if not forloop.first %}loading="lazy"{% endif %}>
         {% endfor %}
     </div>
     {% endif %}
