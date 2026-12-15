@@ -6,6 +6,25 @@
 <h2 class="page-title">Search</h2>
 {% if query %}
 <p class="subtitle">{{ paginator.count }} result{{ paginator.count|pluralize }} for "{{ query }}"</p>
+
+{% if sport_counts %}
+<div class="sport-pills">
+    <a class="sport-pill {% if not selected_sport %}active{% endif %}" href="?{{ type_querystring }}">All sports</a>
+    {% for s in sport_counts %}
+    <a class="sport-pill {% if selected_sport == s.set__sport_id|stringformat:'s' %}active{% endif %}" href="?{{ type_querystring }}&sport={{ s.set__sport_id }}">{{ s.set__sport__name }} <span class="sport-pill-count">{{ s.count }}</span></a>
+    {% endfor %}
+</div>
+{% endif %}
+
+<form class="filters" method="get">
+    <input type="hidden" name="q" value="{{ query }}">
+    {% if selected_sport %}<input type="hidden" name="sport" value="{{ selected_sport }}">{% endif %}
+    <label class="filter-checkbox"><input type="checkbox" name="rc" value="1" {% if selected_rc %}checked{% endif %}> Rookie</label>
+    <label class="filter-checkbox"><input type="checkbox" name="auto" value="1" {% if selected_auto %}checked{% endif %}> Autograph</label>
+    <label class="filter-checkbox"><input type="checkbox" name="relic" value="1" {% if selected_relic %}checked{% endif %}> Relic</label>
+    <button type="submit">Apply</button>
+    {% if selected_sport or selected_rc or selected_auto or selected_relic %}<a href="?q={{ query|urlencode }}">Clear filters</a>{% endif %}
+</form>
 {% else %}
 <p class="subtitle">Enter a player name above.</p>
 {% endif %}
@@ -46,9 +65,9 @@
 
 {% if is_paginated %}
 <p class="pagination">
-    {% if page_obj.has_previous %}<a href="?q={{ query|urlencode }}&page={{ page_obj.previous_page_number }}">Previous</a>{% endif %}
+    {% if page_obj.has_previous %}<a href="?{{ querystring }}&page={{ page_obj.previous_page_number }}">Previous</a>{% endif %}
     Page {{ page_obj.number }} of {{ paginator.num_pages }}
-    {% if page_obj.has_next %}<a href="?q={{ query|urlencode }}&page={{ page_obj.next_page_number }}">Next</a>{% endif %}
+    {% if page_obj.has_next %}<a href="?{{ querystring }}&page={{ page_obj.next_page_number }}">Next</a>{% endif %}
 </p>
 {% endif %}
 {% endblock %}

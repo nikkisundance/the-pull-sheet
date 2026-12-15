@@ -326,24 +326,69 @@ class CardSearchView(ListView):
     template_name = 'cards/search_results.html'
     context_object_name = 'cards'
     paginate_by = 50
+    sport_counts = []
+    selected_sport = ''
+    selected_rc = False
+    selected_auto = False
+    selected_relic = False
 
     def get_queryset(self):
         self.query = self.request.GET.get('q', '').replace('\x00', '').strip()
         if not self.query:
             return Card.objects.none()
         query_unaccented = strip_accents(self.query)
-        return (
+        name_matched = (
             Card.objects
             .select_related('set', 'set__sport', 'set__manufacturer', 'team')
             .prefetch_related('players')
             .filter(players__name_unaccent__icontains=query_unaccented)
-            .distinct()
-            .order_by('set', 'subset', 'sort_key', 'card_number')
         )
+
+        self.selected_rc = self.request.GET.get('rc') == '1'
+        self.selected_auto = self.request.GET.get('auto') == '1'
+        self.selected_relic = self.request.GET.get('relic') == '1'
+        type_filtered = name_matched
+        if self.selected_rc:
+            type_filtered = type_filtered.filter(is_rookie=True)
+        if self.selected_auto:
+            type_filtered = type_filtered.filter(is_autograph=True)
+        if self.selected_relic:
+            type_filtered = type_filtered.filter(is_relic=True)
+
+        # Facet counts reflect the active rookie/auto/relic filters but not
+        # the sport filter itself, so each pill shows what selecting it
+        # would actually return instead of the unfiltered total.
+        self.sport_counts = (
+            type_filtered
+            .values('set__sport_id', 'set__sport__name')
+            .annotate(count=Count('id', distinct=True))
+            .order_by('set__sport__name')
+        )
+
+        qs = type_filtered.distinct()
+
+        self.selected_sport = self.request.GET.get('sport', '')
+        if self.selected_sport.isdigit():
+            qs = qs.filter(set__sport_id=self.selected_sport)
+
+        return qs.order_by('set', 'subset', 'sort_key', 'card_number')
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         context['query'] = self.query
+        context['sport_counts'] = self.sport_counts
+        context['selected_sport'] = self.selected_sport
+        context['selected_rc'] = self.selected_rc
+        context['selected_auto'] = self.selected_auto
+        context['selected_relic'] = self.selected_relic
+        filters = self.request.GET.copy()
+        filters.pop('page', None)
+        context['querystring'] = filters.urlencode()
+        # Used to build the sport-pill links: the current filters minus
+        # 'sport' itself, so each pill only adds/changes the sport param.
+        type_filters = filters.copy()
+        type_filters.pop('sport', None)
+        context['type_querystring'] = type_filters.urlencode()
         return context
 
 

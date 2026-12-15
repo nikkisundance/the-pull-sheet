@@ -305,6 +305,18 @@ form.filters button {
 
 form.filters button:hover { background: var(--primary-hover); }
 
+.filter-checkbox {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.filter-checkbox input[type="checkbox"] {
+    accent-color: var(--primary);
+}
+
 /* Set tile grid */
 .set-grid {
     display: grid;
