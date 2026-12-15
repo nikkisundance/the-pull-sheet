@@ -1,0 +1,1450 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+1,Base Association Edition,Victor Wembanyama,San Antonio Spurs,,,,
+2,Base Association Edition,LeBron James,Los Angeles Lakers,,,,
+3,Base Association Edition,Karl-Anthony Towns,New York Knicks,,,,
+4,Base Association Edition,Shai Gilgeous-Alexander,Oklahoma City Thunder,,,,
+5,Base Association Edition,Jalen Brunson,New York Knicks,,,,
+6,Base Association Edition,Tyrese Maxey,Philadelphia 76ers,,,,
+7,Base Association Edition,Kyrie Irving,Dallas Mavericks,,,,
+8,Base Association Edition,Ja Morant,Memphis Grizzlies,,,,
+9,Base Association Edition,Giannis Antetokounmpo,Milwaukee Bucks,,,,
+10,Base Association Edition,Jayson Tatum,Boston Celtics,,,,
+11,Base Association Edition,Paul George,Philadelphia 76ers,,,,
+12,Base Association Edition,Trae Young,Atlanta Hawks,,,,
+13,Base Association Edition,Devin Booker,Phoenix Suns,,,,
+14,Base Association Edition,DeMar DeRozan,Sacramento Kings,,,,
+15,Base Association Edition,Nikola Jokic,Denver Nuggets,,,,
+16,Base Association Edition,Anthony Davis,Los Angeles Lakers,,,,
+17,Base Association Edition,Lauri Markkanen,Utah Jazz,,,,
+18,Base Association Edition,Anthony Edwards,Minnesota Timberwolves,,,,
+19,Base Association Edition,Joel Embiid,Philadelphia 76ers,,,,
+20,Base Association Edition,Damian Lillard,Milwaukee Bucks,,,,
+21,Base Association Edition,Brandon Ingram,New Orleans Pelicans,,,,
+22,Base Association Edition,Jalen Green,Houston Rockets,,,,
+23,Base Association Edition,Donovan Mitchell,Cleveland Cavaliers,,,,
+24,Base Association Edition,Anfernee Simons,Portland Trail Blazers,,,,
+25,Base Association Edition,Julius Randle,Minnesota Timberwolves,,,,
+26,Base Association Edition,Pascal Siakam,Indiana Pacers,,,,
+27,Base Association Edition,Jamal Murray,Denver Nuggets,,,,
+28,Base Association Edition,Zion Williamson,New Orleans Pelicans,,,,
+29,Base Association Edition,Chet Holmgren,Oklahoma City Thunder,,,,
+30,Base Association Edition,Paolo Banchero,Orlando Magic,,,,
+31,Base Association Edition,Jimmy Butler III,Miami Heat,,,,
+32,Base Association Edition,Darius Garland,Cleveland Cavaliers,,,,
+33,Base Association Edition,Cade Cunningham,Detroit Pistons,,,,
+34,Base Association Edition,Domantas Sabonis,Sacramento Kings,,,,
+35,Base Association Edition,Stephen Curry,Golden State Warriors,,,,
+36,Base Association Edition,Tyrese Haliburton,Indiana Pacers,,,,
+37,Base Association Edition,Zach LaVine,Chicago Bulls,,,,
+38,Base Association Edition,Scottie Barnes,Toronto Raptors,,,,
+39,Base Association Edition,Alperen Sengun,Houston Rockets,,,,
+40,Base Association Edition,Jalen Williams,Oklahoma City Thunder,,,,
+41,Base Association Edition,Klay Thompson,Dallas Mavericks,,,,
+42,Base Association Edition,Kyle Kuzma,Washington Wizards,,,,
+43,Base Association Edition,Keegan Murray,Sacramento Kings,,,,
+44,Base Association Edition,Russell Westbrook,Denver Nuggets,,,,
+45,Base Association Edition,Chris Paul,San Antonio Spurs,,,,
+46,Base Association Edition,Jaren Jackson Jr.,Memphis Grizzlies,,,,
+47,Base Association Edition,Amen Thompson,Houston Rockets,,,,
+48,Base Association Edition,Ausar Thompson,Detroit Pistons,,,,
+49,Base Association Edition,Kevin Durant,Phoenix Suns,,,,
+50,Base Association Edition,James Harden,Los Angeles Clippers,,,,
+51,Base Association Edition,Jordan Poole,Washington Wizards,,,,
+52,Base Association Edition,Franz Wagner,Orlando Magic,,,,
+53,Base Association Edition,Bam Adebayo,Miami Heat,,,,
+54,Base Association Edition,Jaylen Brown,Boston Celtics,,,,
+55,Base Association Edition,LaMelo Ball,Charlotte Hornets,,,,
+56,Base Association Edition,Brandin Podziemski,Golden State Warriors,,,,
+57,Base Association Edition,Jrue Holiday,Boston Celtics,,,,
+58,Base Association Edition,Luka Doncic,Dallas Mavericks,,,,
+59,Base Association Edition,Mikal Bridges,New York Knicks,,,,
+60,Base Association Edition,Brandon Miller,Charlotte Hornets,,,,
+61,Base Association Edition,Scoot Henderson,Portland Trail Blazers,,,,
+62,Base Association Edition,De'Aaron Fox,Sacramento Kings,,,,
+63,Base Association Edition,Dejounte Murray,New Orleans Pelicans,,,,
+64,Base Association Edition,Shaedon Sharpe,Portland Trail Blazers,,,,
+65,Base Association Edition,Kawhi Leonard,Los Angeles Clippers,,,,
+66,Base Association Edition,Austin Reaves,Los Angeles Lakers,,,,
+67,Base Association Edition,Evan Mobley,Cleveland Cavaliers,,,,
+68,Base Association Edition,RJ Barrett,Toronto Raptors,,,,
+69,Base Association Edition,Desmond Bane,Memphis Grizzlies,,,,
+70,Base Association Edition,Bradley Beal,Phoenix Suns,,,,
+71,Base Icon Edition,Victor Wembanyama,San Antonio Spurs,,,,mirrors Base Association Edition player pool
+72,Base Icon Edition,LeBron James,Los Angeles Lakers,,,,mirrors Base Association Edition player pool
+73,Base Icon Edition,Karl-Anthony Towns,New York Knicks,,,,mirrors Base Association Edition player pool
+74,Base Icon Edition,Shai Gilgeous-Alexander,Oklahoma City Thunder,,,,mirrors Base Association Edition player pool
+75,Base Icon Edition,Jalen Brunson,New York Knicks,,,,mirrors Base Association Edition player pool
+76,Base Icon Edition,Tyrese Maxey,Philadelphia 76ers,,,,mirrors Base Association Edition player pool
+77,Base Icon Edition,Kyrie Irving,Dallas Mavericks,,,,mirrors Base Association Edition player pool
+78,Base Icon Edition,Ja Morant,Memphis Grizzlies,,,,mirrors Base Association Edition player pool
+79,Base Icon Edition,Giannis Antetokounmpo,Milwaukee Bucks,,,,mirrors Base Association Edition player pool
+80,Base Icon Edition,Jayson Tatum,Boston Celtics,,,,mirrors Base Association Edition player pool
+81,Base Icon Edition,Paul George,Philadelphia 76ers,,,,mirrors Base Association Edition player pool
+82,Base Icon Edition,Trae Young,Atlanta Hawks,,,,mirrors Base Association Edition player pool
+83,Base Icon Edition,Devin Booker,Phoenix Suns,,,,mirrors Base Association Edition player pool
+84,Base Icon Edition,DeMar DeRozan,Sacramento Kings,,,,mirrors Base Association Edition player pool
+85,Base Icon Edition,Nikola Jokic,Denver Nuggets,,,,mirrors Base Association Edition player pool
+86,Base Icon Edition,Anthony Davis,Los Angeles Lakers,,,,mirrors Base Association Edition player pool
+87,Base Icon Edition,Lauri Markkanen,Utah Jazz,,,,mirrors Base Association Edition player pool
+88,Base Icon Edition,Anthony Edwards,Minnesota Timberwolves,,,,mirrors Base Association Edition player pool
+89,Base Icon Edition,Joel Embiid,Philadelphia 76ers,,,,mirrors Base Association Edition player pool
+90,Base Icon Edition,Damian Lillard,Milwaukee Bucks,,,,mirrors Base Association Edition player pool
+91,Base Icon Edition,Brandon Ingram,New Orleans Pelicans,,,,mirrors Base Association Edition player pool
+92,Base Icon Edition,Jalen Green,Houston Rockets,,,,mirrors Base Association Edition player pool
+93,Base Icon Edition,Donovan Mitchell,Cleveland Cavaliers,,,,mirrors Base Association Edition player pool
+94,Base Icon Edition,Anfernee Simons,Portland Trail Blazers,,,,mirrors Base Association Edition player pool
+95,Base Icon Edition,Julius Randle,Minnesota Timberwolves,,,,mirrors Base Association Edition player pool
+96,Base Icon Edition,Pascal Siakam,Indiana Pacers,,,,mirrors Base Association Edition player pool
+97,Base Icon Edition,Jamal Murray,Denver Nuggets,,,,mirrors Base Association Edition player pool
+98,Base Icon Edition,Zion Williamson,New Orleans Pelicans,,,,mirrors Base Association Edition player pool
+99,Base Icon Edition,Chet Holmgren,Oklahoma City Thunder,,,,mirrors Base Association Edition player pool
+100,Base Icon Edition,Paolo Banchero,Orlando Magic,,,,mirrors Base Association Edition player pool
+101,Base Icon Edition,Jimmy Butler III,Miami Heat,,,,mirrors Base Association Edition player pool
+102,Base Icon Edition,Darius Garland,Cleveland Cavaliers,,,,mirrors Base Association Edition player pool
+103,Base Icon Edition,Cade Cunningham,Detroit Pistons,,,,mirrors Base Association Edition player pool
+104,Base Icon Edition,Domantas Sabonis,Sacramento Kings,,,,mirrors Base Association Edition player pool
+105,Base Icon Edition,Stephen Curry,Golden State Warriors,,,,mirrors Base Association Edition player pool
+106,Base Icon Edition,Tyrese Haliburton,Indiana Pacers,,,,mirrors Base Association Edition player pool
+107,Base Icon Edition,Zach LaVine,Chicago Bulls,,,,mirrors Base Association Edition player pool
+108,Base Icon Edition,Scottie Barnes,Toronto Raptors,,,,mirrors Base Association Edition player pool
+109,Base Icon Edition,Alperen Sengun,Houston Rockets,,,,mirrors Base Association Edition player pool
+110,Base Icon Edition,Jalen Williams,Oklahoma City Thunder,,,,mirrors Base Association Edition player pool
+111,Base Icon Edition,Klay Thompson,Dallas Mavericks,,,,mirrors Base Association Edition player pool
+112,Base Icon Edition,Kyle Kuzma,Washington Wizards,,,,mirrors Base Association Edition player pool
+113,Base Icon Edition,Keegan Murray,Sacramento Kings,,,,mirrors Base Association Edition player pool
+114,Base Icon Edition,Russell Westbrook,Denver Nuggets,,,,mirrors Base Association Edition player pool
+115,Base Icon Edition,Chris Paul,San Antonio Spurs,,,,mirrors Base Association Edition player pool
+116,Base Icon Edition,Jaren Jackson Jr.,Memphis Grizzlies,,,,mirrors Base Association Edition player pool
+117,Base Icon Edition,Amen Thompson,Houston Rockets,,,,mirrors Base Association Edition player pool
+118,Base Icon Edition,Ausar Thompson,Detroit Pistons,,,,mirrors Base Association Edition player pool
+119,Base Icon Edition,Kevin Durant,Phoenix Suns,,,,mirrors Base Association Edition player pool
+120,Base Icon Edition,James Harden,Los Angeles Clippers,,,,mirrors Base Association Edition player pool
+121,Base Icon Edition,Jordan Poole,Washington Wizards,,,,mirrors Base Association Edition player pool
+122,Base Icon Edition,Franz Wagner,Orlando Magic,,,,mirrors Base Association Edition player pool
+123,Base Icon Edition,Bam Adebayo,Miami Heat,,,,mirrors Base Association Edition player pool
+124,Base Icon Edition,Jaylen Brown,Boston Celtics,,,,mirrors Base Association Edition player pool
+125,Base Icon Edition,LaMelo Ball,Charlotte Hornets,,,,mirrors Base Association Edition player pool
+126,Base Icon Edition,Brandin Podziemski,Golden State Warriors,,,,mirrors Base Association Edition player pool
+127,Base Icon Edition,Jrue Holiday,Boston Celtics,,,,mirrors Base Association Edition player pool
+128,Base Icon Edition,Luka Doncic,Dallas Mavericks,,,,mirrors Base Association Edition player pool
+129,Base Icon Edition,Mikal Bridges,New York Knicks,,,,mirrors Base Association Edition player pool
+130,Base Icon Edition,Brandon Miller,Charlotte Hornets,,,,mirrors Base Association Edition player pool
+131,Base Icon Edition,Scoot Henderson,Portland Trail Blazers,,,,mirrors Base Association Edition player pool
+132,Base Icon Edition,De'Aaron Fox,Sacramento Kings,,,,mirrors Base Association Edition player pool
+133,Base Icon Edition,Dejounte Murray,New Orleans Pelicans,,,,mirrors Base Association Edition player pool
+134,Base Icon Edition,Shaedon Sharpe,Portland Trail Blazers,,,,mirrors Base Association Edition player pool
+135,Base Icon Edition,Kawhi Leonard,Los Angeles Clippers,,,,mirrors Base Association Edition player pool
+136,Base Icon Edition,Austin Reaves,Los Angeles Lakers,,,,mirrors Base Association Edition player pool
+137,Base Icon Edition,Evan Mobley,Cleveland Cavaliers,,,,mirrors Base Association Edition player pool
+138,Base Icon Edition,RJ Barrett,Toronto Raptors,,,,mirrors Base Association Edition player pool
+139,Base Icon Edition,Desmond Bane,Memphis Grizzlies,,,,mirrors Base Association Edition player pool
+140,Base Icon Edition,Bradley Beal,Phoenix Suns,,,,mirrors Base Association Edition player pool
+141,Base Rookies Association Edition,Bronny James Jr.,Los Angeles Lakers,True,,,
+142,Base Rookies Association Edition,Zaccharie Risacher,Atlanta Hawks,True,,,
+143,Base Rookies Association Edition,Adem Bona,Philadelphia 76ers,True,,,
+144,Base Rookies Association Edition,Matas Buzelis,Chicago Bulls,True,,,
+145,Base Rookies Association Edition,Yves Missi,New Orleans Pelicans,True,,,
+146,Base Rookies Association Edition,AJ Johnson,Milwaukee Bucks,True,,,
+147,Base Rookies Association Edition,Alexandre Sarr,Washington Wizards,True,,,
+148,Base Rookies Association Edition,Kyshawn George,Washington Wizards,True,,,
+149,Base Rookies Association Edition,Jamal Shead,Toronto Raptors,True,,,
+150,Base Rookies Association Edition,Reed Sheppard,Houston Rockets,True,,,
+151,Base Rookies Association Edition,Devin Carter,Sacramento Kings,True,,,
+152,Base Rookies Association Edition,Bub Carrington,Washington Wizards,True,,,
+153,Base Rookies Association Edition,Kel'el Ware,Miami Heat,True,,,
+154,Base Rookies Association Edition,Jared McCain,Philadelphia 76ers,True,,,
+155,Base Rookies Association Edition,Stephon Castle,San Antonio Spurs,True,,,
+156,Base Rookies Association Edition,Dalton Knecht,Los Angeles Lakers,True,,,
+157,Base Rookies Association Edition,Pacome Dadiet,New York Knicks,True,,,
+158,Base Rookies Association Edition,Ron Holland II,Detroit Pistons,True,,,
+159,Base Rookies Association Edition,Dillon Jones,Oklahoma City Thunder,True,,,
+160,Base Rookies Association Edition,Tristan da Silva,Orlando Magic,True,,,
+161,Base Rookies Association Edition,Terrence Shannon Jr.,Minnesota Timberwolves,True,,,
+162,Base Rookies Association Edition,Tidjane Salaun,Charlotte Hornets,True,,,
+163,Base Rookies Association Edition,Ryan Dunn,Phoenix Suns,True,,,
+164,Base Rookies Association Edition,Ja'Kobe Walter,Toronto Raptors,True,,,
+165,Base Rookies Association Edition,Donovan Clingan,Portland Trail Blazers,True,,,
+166,Base Rookies Association Edition,Jonathan Mogbo,Toronto Raptors,True,,,
+167,Base Rookies Association Edition,Yuki Kawamura,Memphis Grizzlies,True,,,
+168,Base Rookies Association Edition,Rob Dillingham,Minnesota Timberwolves,True,,,
+169,Base Rookies Association Edition,Jaylon Tyson,Cleveland Cavaliers,True,,,
+170,Base Rookies Association Edition,Zach Edey,Memphis Grizzlies,True,,,
+171,Base Rookies Icon Edition,Bronny James Jr.,Los Angeles Lakers,True,,,mirrors Base Rookies Association Edition player pool
+172,Base Rookies Icon Edition,Zaccharie Risacher,Atlanta Hawks,True,,,mirrors Base Rookies Association Edition player pool
+173,Base Rookies Icon Edition,Adem Bona,Philadelphia 76ers,True,,,mirrors Base Rookies Association Edition player pool
+174,Base Rookies Icon Edition,Matas Buzelis,Chicago Bulls,True,,,mirrors Base Rookies Association Edition player pool
+175,Base Rookies Icon Edition,Yves Missi,New Orleans Pelicans,True,,,mirrors Base Rookies Association Edition player pool
+176,Base Rookies Icon Edition,AJ Johnson,Milwaukee Bucks,True,,,mirrors Base Rookies Association Edition player pool
+177,Base Rookies Icon Edition,Alexandre Sarr,Washington Wizards,True,,,mirrors Base Rookies Association Edition player pool
+178,Base Rookies Icon Edition,Kyshawn George,Washington Wizards,True,,,mirrors Base Rookies Association Edition player pool
+179,Base Rookies Icon Edition,Jamal Shead,Toronto Raptors,True,,,mirrors Base Rookies Association Edition player pool
+180,Base Rookies Icon Edition,Reed Sheppard,Houston Rockets,True,,,mirrors Base Rookies Association Edition player pool
+181,Base Rookies Icon Edition,Devin Carter,Sacramento Kings,True,,,mirrors Base Rookies Association Edition player pool
+182,Base Rookies Icon Edition,Bub Carrington,Washington Wizards,True,,,mirrors Base Rookies Association Edition player pool
+183,Base Rookies Icon Edition,Kel'el Ware,Miami Heat,True,,,mirrors Base Rookies Association Edition player pool
+184,Base Rookies Icon Edition,Jared McCain,Philadelphia 76ers,True,,,mirrors Base Rookies Association Edition player pool
+185,Base Rookies Icon Edition,Stephon Castle,San Antonio Spurs,True,,,mirrors Base Rookies Association Edition player pool
+186,Base Rookies Icon Edition,Dalton Knecht,Los Angeles Lakers,True,,,mirrors Base Rookies Association Edition player pool
+187,Base Rookies Icon Edition,Pacome Dadiet,New York Knicks,True,,,mirrors Base Rookies Association Edition player pool
+188,Base Rookies Icon Edition,Ron Holland II,Detroit Pistons,True,,,mirrors Base Rookies Association Edition player pool
+189,Base Rookies Icon Edition,Dillon Jones,Oklahoma City Thunder,True,,,mirrors Base Rookies Association Edition player pool
+190,Base Rookies Icon Edition,Tristan da Silva,Orlando Magic,True,,,mirrors Base Rookies Association Edition player pool
+191,Base Rookies Icon Edition,Terrence Shannon Jr.,Minnesota Timberwolves,True,,,mirrors Base Rookies Association Edition player pool
+192,Base Rookies Icon Edition,Tidjane Salaun,Charlotte Hornets,True,,,mirrors Base Rookies Association Edition player pool
+193,Base Rookies Icon Edition,Ryan Dunn,Phoenix Suns,True,,,mirrors Base Rookies Association Edition player pool
+194,Base Rookies Icon Edition,Ja'Kobe Walter,Toronto Raptors,True,,,mirrors Base Rookies Association Edition player pool
+195,Base Rookies Icon Edition,Donovan Clingan,Portland Trail Blazers,True,,,mirrors Base Rookies Association Edition player pool
+196,Base Rookies Icon Edition,Jonathan Mogbo,Toronto Raptors,True,,,mirrors Base Rookies Association Edition player pool
+197,Base Rookies Icon Edition,Yuki Kawamura,Memphis Grizzlies,True,,,mirrors Base Rookies Association Edition player pool
+198,Base Rookies Icon Edition,Rob Dillingham,Minnesota Timberwolves,True,,,mirrors Base Rookies Association Edition player pool
+199,Base Rookies Icon Edition,Jaylon Tyson,Cleveland Cavaliers,True,,,mirrors Base Rookies Association Edition player pool
+200,Base Rookies Icon Edition,Zach Edey,Memphis Grizzlies,True,,,mirrors Base Rookies Association Edition player pool
+201,Base Metal Frame City Edition,Tyrese Haliburton,Indiana Pacers,,,,
+202,Base Metal Frame City Edition,Devin Booker,Phoenix Suns,,,,
+203,Base Metal Frame City Edition,LeBron James,Los Angeles Lakers,,,,
+204,Base Metal Frame City Edition,Stephen Curry,Golden State Warriors,,,,
+205,Base Metal Frame City Edition,Victor Wembanyama,San Antonio Spurs,,,,
+206,Base Metal Frame City Edition,Zion Williamson,New Orleans Pelicans,,,,
+207,Base Metal Frame City Edition,Luka Doncic,Dallas Mavericks,,,,
+208,Base Metal Frame City Edition,Nikola Jokic,Denver Nuggets,,,,
+209,Base Metal Frame City Edition,Giannis Antetokounmpo,Milwaukee Bucks,,,,
+210,Base Metal Frame City Edition,Kevin Durant,Phoenix Suns,,,,
+211,Base Metal Frame City Edition,Kyrie Irving,Dallas Mavericks,,,,
+212,Base Metal Frame City Edition,Jayson Tatum,Boston Celtics,,,,
+213,Base Metal Frame City Edition,Jaylen Brown,Boston Celtics,,,,
+214,Base Metal Frame City Edition,Joel Embiid,Philadelphia 76ers,,,,
+215,Base Metal Frame City Edition,Shai Gilgeous-Alexander,Oklahoma City Thunder,,,,
+216,Base Metal Frame City Edition,Anthony Edwards,Minnesota Timberwolves,,,,
+217,Base Metal Frame City Edition,Tyrese Maxey,Philadelphia 76ers,,,,
+218,Base Metal Frame City Edition,Ja Morant,Memphis Grizzlies,,,,
+219,Base Metal Frame City Edition,Anthony Davis,Los Angeles Lakers,,,,
+220,Base Metal Frame City Edition,Damian Lillard,Milwaukee Bucks,,,,
+221,Base Metal Frame City Edition,Trae Young,Atlanta Hawks,,,,
+222,Base Metal Frame City Edition,Paolo Banchero,Orlando Magic,,,,
+223,Base Metal Frame City Edition,Jalen Brunson,New York Knicks,,,,
+224,Base Metal Frame City Edition,Paul George,Philadelphia 76ers,,,,
+225,Base Metal Frame City Edition,DeMar DeRozan,Sacramento Kings,,,,
+226,Base Metal Frame City Edition,Domantas Sabonis,Sacramento Kings,,,,
+227,Base Metal Frame City Edition,Jimmy Butler III,Miami Heat,,,,
+228,Base Metal Frame City Edition,Donovan Mitchell,Cleveland Cavaliers,,,,
+229,Base Metal Frame City Edition,LaMelo Ball,Charlotte Hornets,,,,
+230,Base Metal Frame City Edition,James Harden,Los Angeles Clippers,,,,
+231,Base Metal Frame City Edition,Karl-Anthony Towns,New York Knicks,,,,
+232,Base Metal Frame City Edition,Cade Cunningham,Detroit Pistons,,,,
+233,Base Metal Frame City Edition,Chris Paul,San Antonio Spurs,,,,
+234,Base Metal Frame City Edition,Jalen Williams,Oklahoma City Thunder,,,,
+235,Base Metal Frame City Edition,De'Aaron Fox,Sacramento Kings,,,,
+236,Base Metal Frame Biopic,Magic Johnson,Los Angeles Lakers,,,,
+237,Base Metal Frame Biopic,LeBron James,Los Angeles Lakers,,,,
+238,Base Metal Frame Biopic,Tim Duncan,San Antonio Spurs,,,,
+239,Base Metal Frame Biopic,Stephen Curry,Golden State Warriors,,,,
+240,Base Metal Frame Biopic,Nikola Jokic,Denver Nuggets,,,,
+241,Base Metal Frame Biopic,Shaquille O'Neal,Los Angeles Lakers,,,,
+242,Base Metal Frame Biopic,Giannis Antetokounmpo,Milwaukee Bucks,,,,
+243,Base Metal Frame Biopic,Dirk Nowitzki,Dallas Mavericks,,,,
+244,Base Metal Frame Biopic,Luka Doncic,Dallas Mavericks,,,,
+245,Base Metal Frame Biopic,Kevin Durant,Phoenix Suns,,,,
+246,Base Metal Frame Biopic,Dwyane Wade,Miami Heat,,,,
+247,Base Metal Frame Biopic,Larry Bird,Boston Celtics,,,,
+248,Base Metal Frame Biopic,Jayson Tatum,Boston Celtics,,,,
+249,Base Metal Frame Biopic,Anthony Davis,Los Angeles Lakers,,,,
+250,Base Metal Frame Biopic,Kareem Abdul-Jabbar,Los Angeles Lakers,,,,
+251,Base Metal Frame Feature Length,Ja Morant,Memphis Grizzlies,,,,
+252,Base Metal Frame Feature Length,Anthony Edwards,Minnesota Timberwolves,,,,
+253,Base Metal Frame Feature Length,Giannis Antetokounmpo,Milwaukee Bucks,,,,
+254,Base Metal Frame Feature Length,Jayson Tatum,Boston Celtics,,,,
+255,Base Metal Frame Feature Length,Shai Gilgeous-Alexander,Oklahoma City Thunder,,,,
+256,Base Metal Frame Feature Length,LeBron James,Los Angeles Lakers,,,,
+257,Base Metal Frame Feature Length,Stephen Curry,Golden State Warriors,,,,
+258,Base Metal Frame Feature Length,Victor Wembanyama,San Antonio Spurs,,,,
+259,Base Metal Frame Feature Length,Luka Doncic,Dallas Mavericks,,,,
+260,Base Metal Frame Feature Length,Nikola Jokic,Denver Nuggets,,,,
+261,Base Metal Frame Feature Length,Kevin Durant,Phoenix Suns,,,,
+262,Base Metal Frame Feature Length,Tim Duncan,San Antonio Spurs,,,,
+263,Base Metal Frame Feature Length,Julius Erving,Philadelphia 76ers,,,,
+264,Base Metal Frame Feature Length,Derrick Rose,Chicago Bulls,,,,
+265,Base Metal Frame Feature Length,Yao Ming,Houston Rockets,,,,
+266,Base Metal Frame Feature Length,Reed Sheppard,Houston Rockets,True,,,
+267,Base Metal Frame Feature Length,Stephon Castle,San Antonio Spurs,True,,,
+268,Base Metal Frame Feature Length,Ron Holland II,Detroit Pistons,True,,,
+269,Base Metal Frame Feature Length,Tidjane Salaun,Charlotte Hornets,True,,,
+270,Base Metal Frame Feature Length,Alexandre Sarr,Washington Wizards,True,,,
+271,Base Metal Frame Motion Picture,LeBron James,Los Angeles Lakers,,,,
+272,Base Metal Frame Motion Picture,Victor Wembanyama,San Antonio Spurs,,,,
+273,Base Metal Frame Motion Picture,Stephen Curry,Golden State Warriors,,,,
+274,Base Metal Frame Motion Picture,Luka Doncic,Dallas Mavericks,,,,
+275,Base Metal Frame Motion Picture,Zaccharie Risacher,Atlanta Hawks,True,,,
+276,Base Metal Frame Vintage Art,Anthony Edwards,Minnesota Timberwolves,,,,
+277,Base Metal Frame Vintage Art,Stephen Curry,Golden State Warriors,,,,
+278,Base Metal Frame Vintage Art,Jayson Tatum,Boston Celtics,,,,
+279,Base Metal Frame Vintage Art,Luka Doncic,Dallas Mavericks,,,,
+280,Base Metal Frame Vintage Art,Shai Gilgeous-Alexander,Oklahoma City Thunder,,,,
+281,Base Metal Frame Vintage Art,Zaccharie Risacher,Atlanta Hawks,True,,,
+282,Base Metal Frame Vintage Art,Alexandre Sarr,Washington Wizards,True,,,
+283,Base Metal Frame Vintage Art,Reed Sheppard,Houston Rockets,True,,,
+284,Base Metal Frame Vintage Art,Stephon Castle,San Antonio Spurs,True,,,
+285,Base Metal Frame Vintage Art,LeBron James,Los Angeles Lakers,,,,
+286,Base Metal Frame Vintage Art,Victor Wembanyama,San Antonio Spurs,,,,
+287,Base Metal Frame Vintage Art,Allen Iverson,Philadelphia 76ers,,,,
+288,Base Metal Frame Vintage Art,Yao Ming,Houston Rockets,,,,
+289,Base Metal Frame Vintage Art,Carmelo Anthony,New York Knicks,,,,
+290,Base Metal Frame Vintage Art,Tracy McGrady,Orlando Magic,,,,
+291,Base Metal Frame Critically Acclaimed,Victor Wembanyama,San Antonio Spurs,,,,
+292,Base Metal Frame Critically Acclaimed,Derrick Rose,Chicago Bulls,,,,
+293,Base Metal Frame Critically Acclaimed,LeBron James,Cleveland Cavaliers,,,,
+294,Base Metal Frame Critically Acclaimed,Stephen Curry,Golden State Warriors,,,,
+295,Base Metal Frame Critically Acclaimed,Giannis Antetokounmpo,Milwaukee Bucks,,,,
+296,Base Metal Frame Critically Acclaimed,Nikola Jokic,Denver Nuggets,,,,
+297,Base Metal Frame Critically Acclaimed,Kevin Durant,Oklahoma City Thunder,,,,
+298,Base Metal Frame Critically Acclaimed,Dwyane Wade,Miami Heat,,,,
+299,Base Metal Frame Critically Acclaimed,Dirk Nowitzki,Dallas Mavericks,,,,
+300,Base Metal Frame Critically Acclaimed,Tim Duncan,San Antonio Spurs,,,,
+301,Rookie Patch Autographs Black and White,Reed Sheppard,Houston Rockets,True,True,,
+302,Rookie Patch Autographs Black and White,AJ Johnson,Milwaukee Bucks,True,True,,
+303,Rookie Patch Autographs Black and White,Donovan Clingan,Portland Trail Blazers,True,True,,
+304,Rookie Patch Autographs Black and White,Devin Carter,Sacramento Kings,True,True,,
+305,Rookie Patch Autographs Black and White,Yves Missi,New Orleans Pelicans,True,True,,
+306,Rookie Patch Autographs Black and White,Terrence Shannon Jr.,Minnesota Timberwolves,True,True,,
+307,Rookie Patch Autographs Black and White,Kyshawn George,Washington Wizards,True,True,,
+308,Rookie Patch Autographs Black and White,DaRon Holmes II,Denver Nuggets,True,True,,
+309,Rookie Patch Autographs Black and White,Tristan da Silva,Orlando Magic,True,True,,
+310,Rookie Patch Autographs Black and White,Matas Buzelis,Chicago Bulls,True,True,,
+313,Rookie Patch Autographs Black and White,Johnny Furphy,Indiana Pacers,True,True,,
+314,Rookie Patch Autographs Black and White,Bobi Klintman,Detroit Pistons,True,True,,
+315,Rookie Patch Autographs Black and White,Ja'Kobe Walter,Toronto Raptors,True,True,,
+317,Rookie Patch Autographs Black and White,Jaylen Wells,Memphis Grizzlies,True,True,,
+318,Rookie Patch Autographs Black and White,Oso Ighodaro,Phoenix Suns,True,True,,
+319,Rookie Patch Autographs Black and White,Adem Bona,Philadelphia 76ers,True,True,,
+320,Rookie Patch Autographs Black and White,Jared McCain,Philadelphia 76ers,True,True,,
+321,Rookie Patch Autographs Black and White,KJ Simpson,Charlotte Hornets,True,True,,
+322,Rookie Patch Autographs Black and White,Nikola Durisic,Atlanta Hawks,True,True,,
+323,Rookie Patch Autographs Black and White,Jaylon Tyson,Cleveland Cavaliers,True,True,,
+324,Rookie Patch Autographs Black and White,Cam Christie,Los Angeles Clippers,True,True,,
+325,Rookie Patch Autographs Black and White,Pelle Larsson,Miami Heat,True,True,,
+326,Rookie Patch Autographs Black and White,Tidjane Salaun,Charlotte Hornets,True,True,,
+327,Rookie Patch Autographs Black and White,Jamal Shead,Toronto Raptors,True,True,,
+329,Rookie Patch Autographs Black and White,Harrison Ingram,San Antonio Spurs,True,True,,
+330,Rookie Patch Autographs Black and White,Zach Edey,Memphis Grizzlies,True,True,,
+331,Rookie Patch Autographs Black and White,Bub Carrington,Washington Wizards,True,True,,
+332,Rookie Patch Autographs Black and White,Dillon Jones,Oklahoma City Thunder,True,True,,
+334,Rookie Patch Autographs Black and White,Tristen Newton,Indiana Pacers,True,True,,
+335,Rookie Patch Autographs Black and White,Tyler Kolek,New York Knicks,True,True,,
+336,Rookie Patch Autographs Black and White,Yongxi Jacky Cui,Brooklyn Nets,True,True,,
+337,Rookie Patch Autographs Black and White,Jonathan Mogbo,Toronto Raptors,True,True,,
+338,Rookie Patch Autographs Black and White,Yuki Kawamura,Memphis Grizzlies,True,True,,
+339,Rookie Patch Autographs Black and White,Dalton Knecht,Los Angeles Lakers,True,True,,
+341,Rookie Patch Autographs Color,Reed Sheppard,Houston Rockets,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+342,Rookie Patch Autographs Color,AJ Johnson,Milwaukee Bucks,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+343,Rookie Patch Autographs Color,Donovan Clingan,Portland Trail Blazers,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+344,Rookie Patch Autographs Color,Devin Carter,Sacramento Kings,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+345,Rookie Patch Autographs Color,Yves Missi,New Orleans Pelicans,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+346,Rookie Patch Autographs Color,Terrence Shannon Jr.,Minnesota Timberwolves,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+347,Rookie Patch Autographs Color,Kyshawn George,Washington Wizards,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+348,Rookie Patch Autographs Color,DaRon Holmes II,Denver Nuggets,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+349,Rookie Patch Autographs Color,Tristan da Silva,Orlando Magic,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+350,Rookie Patch Autographs Color,Matas Buzelis,Chicago Bulls,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+353,Rookie Patch Autographs Color,Johnny Furphy,Indiana Pacers,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+354,Rookie Patch Autographs Color,Bobi Klintman,Detroit Pistons,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+355,Rookie Patch Autographs Color,Ja'Kobe Walter,Toronto Raptors,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+357,Rookie Patch Autographs Color,Jaylen Wells,Memphis Grizzlies,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+358,Rookie Patch Autographs Color,Oso Ighodaro,Phoenix Suns,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+359,Rookie Patch Autographs Color,Adem Bona,Philadelphia 76ers,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+360,Rookie Patch Autographs Color,Jared McCain,Philadelphia 76ers,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+361,Rookie Patch Autographs Color,KJ Simpson,Charlotte Hornets,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+362,Rookie Patch Autographs Color,Nikola Durisic,Atlanta Hawks,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+363,Rookie Patch Autographs Color,Jaylon Tyson,Cleveland Cavaliers,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+364,Rookie Patch Autographs Color,Cam Christie,Los Angeles Clippers,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+365,Rookie Patch Autographs Color,Pelle Larsson,Miami Heat,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+366,Rookie Patch Autographs Color,Tidjane Salaun,Charlotte Hornets,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+367,Rookie Patch Autographs Color,Jamal Shead,Toronto Raptors,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+369,Rookie Patch Autographs Color,Harrison Ingram,San Antonio Spurs,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+370,Rookie Patch Autographs Color,Zach Edey,Memphis Grizzlies,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+371,Rookie Patch Autographs Color,Bub Carrington,Washington Wizards,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+372,Rookie Patch Autographs Color,Dillon Jones,Oklahoma City Thunder,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+374,Rookie Patch Autographs Color,Tristen Newton,Indiana Pacers,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+375,Rookie Patch Autographs Color,Tyler Kolek,New York Knicks,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+376,Rookie Patch Autographs Color,Yongxi Jacky Cui,Brooklyn Nets,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+377,Rookie Patch Autographs Color,Jonathan Mogbo,Toronto Raptors,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+378,Rookie Patch Autographs Color,Yuki Kawamura,Memphis Grizzlies,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+379,Rookie Patch Autographs Color,Dalton Knecht,Los Angeles Lakers,True,True,,mirrors Rookie Patch Autographs Black and White player pool
+381,10th Anniversary Patch Autographs,Reed Sheppard,Houston Rockets,True,True,,base print run /75
+382,10th Anniversary Patch Autographs,Matas Buzelis,Chicago Bulls,True,True,,base print run /75
+383,10th Anniversary Patch Autographs,Donovan Clingan,Portland Trail Blazers,True,True,,base print run /75
+384,10th Anniversary Patch Autographs,Dalton Knecht,Los Angeles Lakers,True,True,,base print run /75
+385,10th Anniversary Patch Autographs,Zach Edey,Memphis Grizzlies,True,True,,base print run /75
+386,10th Anniversary Patch Autographs,Trae Young,Atlanta Hawks,,True,,base print run /25
+387,10th Anniversary Patch Autographs,Giannis Antetokounmpo,Milwaukee Bucks,,True,,base print run /25
+388,10th Anniversary Patch Autographs,Paolo Banchero,Orlando Magic,,True,,base print run /25
+389,10th Anniversary Patch Autographs,Stephen Curry,Golden State Warriors,,True,,base print run /25
+390,10th Anniversary Patch Autographs,Anthony Davis,Los Angeles Lakers,,True,,base print run /25
+391,Rookie Autographs,Matas Buzelis,Chicago Bulls,True,True,,base print run /49
+392,Rookie Autographs,Reed Sheppard,Houston Rockets,True,True,,base print run /49
+393,Rookie Autographs,Donovan Clingan,Portland Trail Blazers,True,True,,base print run /49
+394,Rookie Autographs,Dalton Knecht,Los Angeles Lakers,True,True,,base print run /49
+395,Rookie Autographs,Tristan da Silva,Orlando Magic,True,True,,base print run /49
+396,Rookie Autographs,Tidjane Salaun,Charlotte Hornets,True,True,,base print run /99
+397,Rookie Autographs,Zach Edey,Memphis Grizzlies,True,True,,base print run /49
+398,Rookie Autographs,Jared McCain,Philadelphia 76ers,True,True,,base print run /99
+399,Rookie Autographs,Bub Carrington,Washington Wizards,True,True,,base print run /99
+400,Rookie Autographs,Devin Carter,Sacramento Kings,True,True,,base print run /99
+1,Spotlight,Zaccharie Risacher,Atlanta Hawks,True,,,
+2,Spotlight,Rob Dillingham,Minnesota Timberwolves,True,,,
+3,Spotlight,Alexandre Sarr,Washington Wizards,True,,,
+4,Spotlight,Stephon Castle,San Antonio Spurs,True,,,
+5,Spotlight,Ron Holland II,Detroit Pistons,True,,,
+6,Spotlight,Cody Williams,Utah Jazz,True,,,
+7,Spotlight,Kareem Abdul-Jabbar,Los Angeles Lakers,,,,
+8,Spotlight,Karl Malone,Utah Jazz,,,,
+9,Spotlight,Oscar Robertson,Milwaukee Bucks,,,,
+10,Spotlight,Joel Embiid,Philadelphia 76ers,,,,
+11,Spotlight,Devin Booker,Phoenix Suns,,,,
+12,Spotlight,Kevin Durant,Phoenix Suns,,,,
+13,Spotlight,Jayson Tatum,Boston Celtics,,,,
+14,Spotlight,LeBron James,Los Angeles Lakers,,,,
+15,Spotlight,Victor Wembanyama,San Antonio Spurs,,,,
+1,Sneaker Spotlight,LeBron James,Cleveland Cavaliers,,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+2,Sneaker Spotlight,Victor Wembanyama,San Antonio Spurs,,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+3,Sneaker Spotlight,Jayson Tatum,Boston Celtics,,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+4,Sneaker Spotlight,Kevin Durant,Phoenix Suns,,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+5,Sneaker Spotlight,Devin Booker,Phoenix Suns,,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+6,Sneaker Spotlight,Joel Embiid,Philadelphia 76ers,,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+7,Sneaker Spotlight,Victor Wembanyama,San Antonio Spurs,,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+8,Sneaker Spotlight,DeMar DeRozan,Chicago Bulls,,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+9,Sneaker Spotlight,Kyrie Irving,Dallas Mavericks,,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+10,Sneaker Spotlight,Jaylen Brown,Boston Celtics,,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+11,Sneaker Spotlight,LeBron James,Los Angeles Lakers,,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+12,Sneaker Spotlight,LeBron James,Miami Heat,,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+13,Sneaker Spotlight,Stephen Curry,Golden State Warriors,,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+14,Sneaker Spotlight,Stephon Castle,San Antonio Spurs,True,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+15,Sneaker Spotlight,Rob Dillingham,Minnesota Timberwolves,True,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+16,Sneaker Spotlight,Cody Williams,Utah Jazz,True,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+17,Sneaker Spotlight,Kel'el Ware,Miami Heat,True,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+18,Sneaker Spotlight,Ron Holland II,Detroit Pistons,True,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+19,Sneaker Spotlight,Zaccharie Risacher,Atlanta Hawks,True,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+20,Sneaker Spotlight,Alexandre Sarr,Washington Wizards,True,,True,shoe memorabilia insert; duplicate card numbers 2/7 are different photo variations of Wembanyama per source
+1,Sneaker Spotlight International,Joel Embiid,Philadelphia 76ers,,,True,card #2 not found in source; shoe memorabilia insert
+3,Sneaker Spotlight International,Jaylen Brown,Boston Celtics,,,True,card #2 not found in source; shoe memorabilia insert
+4,Sneaker Spotlight International,Luka Doncic,Dallas Mavericks,,,True,card #2 not found in source; shoe memorabilia insert
+5,Sneaker Spotlight International,LeBron James,Cleveland Cavaliers,,,True,card #2 not found in source; shoe memorabilia insert
+6,Sneaker Spotlight International,Victor Wembanyama,San Antonio Spurs,,,True,card #2 not found in source; shoe memorabilia insert
+7,Sneaker Spotlight International,LeBron James,Cleveland Cavaliers,,,True,card #2 not found in source; shoe memorabilia insert
+8,Sneaker Spotlight International,Kevin Durant,Golden State Warriors,,,True,card #2 not found in source; shoe memorabilia insert
+9,Sneaker Spotlight International,Devin Booker,Phoenix Suns,,,True,card #2 not found in source; shoe memorabilia insert
+10,Sneaker Spotlight International,Jayson Tatum,Boston Celtics,,,True,card #2 not found in source; shoe memorabilia insert
+1,Tag Line,Luka Doncic,Dallas Mavericks,,,True,"1/1 base print run, nameplate/tag relic"
+2,Tag Line,LeBron James,Los Angeles Lakers,,,True,"1/1 base print run, nameplate/tag relic"
+3,Tag Line,Victor Wembanyama,San Antonio Spurs,,,True,"1/1 base print run, nameplate/tag relic"
+4,Tag Line,Stephen Curry,Golden State Warriors,,,True,"1/1 base print run, nameplate/tag relic"
+5,Tag Line,Anthony Edwards,Minnesota Timberwolves,,,True,"1/1 base print run, nameplate/tag relic"
+6,Tag Line,Ja Morant,Memphis Grizzlies,,,True,"1/1 base print run, nameplate/tag relic"
+7,Tag Line,Giannis Antetokounmpo,Milwaukee Bucks,,,True,"1/1 base print run, nameplate/tag relic"
+8,Tag Line,Nikola Jokic,Denver Nuggets,,,True,"1/1 base print run, nameplate/tag relic"
+9,Tag Line,Jayson Tatum,Boston Celtics,,,True,"1/1 base print run, nameplate/tag relic"
+10,Tag Line,Kevin Durant,Phoenix Suns,,,True,"1/1 base print run, nameplate/tag relic"
+1,A-List Signatures,Tyrese Haliburton,Indiana Pacers,,True,,base print run /49
+2,A-List Signatures,Giannis Antetokounmpo,Milwaukee Bucks,,True,,base print run /49
+3,A-List Signatures,Dirk Nowitzki,Dallas Mavericks,,True,,base print run /25
+4,A-List Signatures,Julius Erving,Philadelphia 76ers,,True,,base print run /25
+5,A-List Signatures,Magic Johnson,Los Angeles Lakers,,True,,base print run /49
+6,A-List Signatures,Tim Duncan,San Antonio Spurs,,True,,base print run /25
+7,A-List Signatures,Anthony Edwards,Minnesota Timberwolves,,True,,base print run /25
+8,A-List Signatures,Luka Doncic,Dallas Mavericks,,True,,base print run /25
+9,A-List Signatures,Shai Gilgeous-Alexander,Oklahoma City Thunder,,True,,base print run /25
+10,A-List Signatures,Dwyane Wade,Miami Heat,,True,,base print run /25
+11,A-List Signatures,Stephen Curry,Golden State Warriors,,True,,base print run /25
+12,A-List Signatures,Derrick Rose,Chicago Bulls,,True,,base print run /25
+13,A-List Signatures,Allen Iverson,Philadelphia 76ers,,True,,base print run /25
+14,A-List Signatures,Damian Lillard,Milwaukee Bucks,,True,,base print run /25
+15,A-List Signatures,Trae Young,Atlanta Hawks,,True,,base print run /25
+2,Auto Noir Black and White,Quentin Grimes,Dallas Mavericks,,True,,
+3,Auto Noir Black and White,Keyonte George,Utah Jazz,,True,,
+4,Auto Noir Black and White,Jermaine O'Neal,Indiana Pacers,,True,,
+5,Auto Noir Black and White,Daniel Gafford,Dallas Mavericks,,True,,
+6,Auto Noir Black and White,Joe Johnson,Brooklyn Nets,,True,,
+7,Auto Noir Black and White,Dennis Schroder,Golden State Warriors,,True,,
+11,Auto Noir Black and White,Muggsy Bogues,Charlotte Hornets,,True,,
+12,Auto Noir Black and White,Ausar Thompson,Detroit Pistons,,True,,
+14,Auto Noir Black and White,Magic Johnson,Los Angeles Lakers,,True,,
+15,Auto Noir Black and White,Chris Mullin,Indiana Pacers,,True,,
+16,Auto Noir Black and White,Larry Johnson,New York Knicks,,True,,
+17,Auto Noir Black and White,Seth Curry,Charlotte Hornets,,True,,
+18,Auto Noir Black and White,Clint Capela,Atlanta Hawks,,True,,
+19,Auto Noir Black and White,Manu Ginobili,San Antonio Spurs,,True,,
+20,Auto Noir Black and White,Pau Gasol,Los Angeles Lakers,,True,,
+21,Auto Noir Black and White,RJ Barrett,Toronto Raptors,,True,,
+22,Auto Noir Black and White,Grant Hill,Detroit Pistons,,True,,
+24,Auto Noir Black and White,Yves Missi,New Orleans Pelicans,True,True,,
+25,Auto Noir Black and White,DaRon Holmes II,Denver Nuggets,True,True,,
+26,Auto Noir Black and White,Tyler Kolek,New York Knicks,True,True,,
+28,Auto Noir Black and White,Glen Rice,Miami Heat,,True,,
+29,Auto Noir Black and White,Adrian Dantley,Detroit Pistons,,True,,
+30,Auto Noir Black and White,B.J. Armstrong,Chicago Bulls,,True,,
+31,Auto Noir Black and White,Dillon Jones,Oklahoma City Thunder,True,True,,
+32,Auto Noir Black and White,Yongxi Cui,Brooklyn Nets,True,True,,
+33,Auto Noir Black and White,Jerry Stackhouse,Detroit Pistons,,True,,
+34,Auto Noir Black and White,Ja'Kobe Walter,Toronto Raptors,True,True,,
+35,Auto Noir Black and White,OG Anunoby,New York Knicks,,True,,
+2,Auto Noir Color,Quentin Grimes,Dallas Mavericks,,True,,mirrors Auto Noir Black and White player pool
+3,Auto Noir Color,Keyonte George,Utah Jazz,,True,,mirrors Auto Noir Black and White player pool
+4,Auto Noir Color,Jermaine O'Neal,Indiana Pacers,,True,,mirrors Auto Noir Black and White player pool
+5,Auto Noir Color,Daniel Gafford,Dallas Mavericks,,True,,mirrors Auto Noir Black and White player pool
+6,Auto Noir Color,Joe Johnson,Brooklyn Nets,,True,,mirrors Auto Noir Black and White player pool
+7,Auto Noir Color,Dennis Schroder,Golden State Warriors,,True,,mirrors Auto Noir Black and White player pool
+11,Auto Noir Color,Muggsy Bogues,Charlotte Hornets,,True,,mirrors Auto Noir Black and White player pool
+12,Auto Noir Color,Ausar Thompson,Detroit Pistons,,True,,mirrors Auto Noir Black and White player pool
+14,Auto Noir Color,Magic Johnson,Los Angeles Lakers,,True,,mirrors Auto Noir Black and White player pool
+15,Auto Noir Color,Chris Mullin,Indiana Pacers,,True,,mirrors Auto Noir Black and White player pool
+16,Auto Noir Color,Larry Johnson,New York Knicks,,True,,mirrors Auto Noir Black and White player pool
+17,Auto Noir Color,Seth Curry,Charlotte Hornets,,True,,mirrors Auto Noir Black and White player pool
+18,Auto Noir Color,Clint Capela,Atlanta Hawks,,True,,mirrors Auto Noir Black and White player pool
+19,Auto Noir Color,Manu Ginobili,San Antonio Spurs,,True,,mirrors Auto Noir Black and White player pool
+20,Auto Noir Color,Pau Gasol,Los Angeles Lakers,,True,,mirrors Auto Noir Black and White player pool
+21,Auto Noir Color,RJ Barrett,Toronto Raptors,,True,,mirrors Auto Noir Black and White player pool
+22,Auto Noir Color,Grant Hill,Detroit Pistons,,True,,mirrors Auto Noir Black and White player pool
+24,Auto Noir Color,Yves Missi,New Orleans Pelicans,True,True,,mirrors Auto Noir Black and White player pool
+25,Auto Noir Color,DaRon Holmes II,Denver Nuggets,True,True,,mirrors Auto Noir Black and White player pool
+26,Auto Noir Color,Tyler Kolek,New York Knicks,True,True,,mirrors Auto Noir Black and White player pool
+28,Auto Noir Color,Glen Rice,Miami Heat,,True,,mirrors Auto Noir Black and White player pool
+29,Auto Noir Color,Adrian Dantley,Detroit Pistons,,True,,mirrors Auto Noir Black and White player pool
+30,Auto Noir Color,B.J. Armstrong,Chicago Bulls,,True,,mirrors Auto Noir Black and White player pool
+31,Auto Noir Color,Dillon Jones,Oklahoma City Thunder,True,True,,mirrors Auto Noir Black and White player pool
+32,Auto Noir Color,Yongxi Cui,Brooklyn Nets,True,True,,mirrors Auto Noir Black and White player pool
+33,Auto Noir Color,Jerry Stackhouse,Detroit Pistons,,True,,mirrors Auto Noir Black and White player pool
+34,Auto Noir Color,Ja'Kobe Walter,Toronto Raptors,True,True,,mirrors Auto Noir Black and White player pool
+35,Auto Noir Color,OG Anunoby,New York Knicks,,True,,mirrors Auto Noir Black and White player pool
+1,Autographed Prime Black and White,Kristaps Porzingis,Boston Celtics,,True,,base print run /49
+2,Autographed Prime Black and White,Fred VanVleet,Houston Rockets,,True,,base print run /15; no base version
+4,Autographed Prime Black and White,Miles Bridges,Charlotte Hornets,,True,,base print run /15; no base version
+6,Autographed Prime Black and White,Ayo Dosunmu,Chicago Bulls,,True,,base print run /49
+7,Autographed Prime Black and White,Marcus Smart,Memphis Grizzlies,,True,,base print run /49
+8,Autographed Prime Black and White,Desmond Bane,Memphis Grizzlies,,True,,base print run /49
+9,Autographed Prime Black and White,Cade Cunningham,Detroit Pistons,,True,,base print run /49
+10,Autographed Prime Black and White,Rudy Gobert,Minnesota Timberwolves,,True,,base print run /75
+11,Autographed Prime Black and White,Lauri Markkanen,Utah Jazz,,True,,base print run /75
+12,Autographed Prime Black and White,Franz Wagner,Orlando Magic,,True,,base print run /49
+13,Autographed Prime Black and White,Cameron Johnson,Brooklyn Nets,,True,,base print run /49
+14,Autographed Prime Black and White,Khris Middleton,Milwaukee Bucks,,True,,base print run /49
+15,Autographed Prime Black and White,Austin Reaves,Los Angeles Lakers,,True,,base print run /49
+1,Autographed Prime Color,Kristaps Porzingis,Boston Celtics,,True,,base print run /49; mirrors B&W except Markkanen is /49 in Color vs /75 in B&W
+2,Autographed Prime Color,Fred VanVleet,Houston Rockets,,True,,base print run /15; mirrors B&W except Markkanen is /49 in Color vs /75 in B&W
+4,Autographed Prime Color,Miles Bridges,Charlotte Hornets,,True,,base print run /15; mirrors B&W except Markkanen is /49 in Color vs /75 in B&W
+6,Autographed Prime Color,Ayo Dosunmu,Chicago Bulls,,True,,base print run /49; mirrors B&W except Markkanen is /49 in Color vs /75 in B&W
+7,Autographed Prime Color,Marcus Smart,Memphis Grizzlies,,True,,base print run /49; mirrors B&W except Markkanen is /49 in Color vs /75 in B&W
+8,Autographed Prime Color,Desmond Bane,Memphis Grizzlies,,True,,base print run /49; mirrors B&W except Markkanen is /49 in Color vs /75 in B&W
+9,Autographed Prime Color,Cade Cunningham,Detroit Pistons,,True,,base print run /49; mirrors B&W except Markkanen is /49 in Color vs /75 in B&W
+10,Autographed Prime Color,Rudy Gobert,Minnesota Timberwolves,,True,,base print run /75; mirrors B&W except Markkanen is /49 in Color vs /75 in B&W
+11,Autographed Prime Color,Lauri Markkanen,Utah Jazz,,True,,base print run /49; mirrors B&W except Markkanen is /49 in Color vs /75 in B&W
+12,Autographed Prime Color,Franz Wagner,Orlando Magic,,True,,base print run /49; mirrors B&W except Markkanen is /49 in Color vs /75 in B&W
+13,Autographed Prime Color,Cameron Johnson,Brooklyn Nets,,True,,base print run /49; mirrors B&W except Markkanen is /49 in Color vs /75 in B&W
+14,Autographed Prime Color,Khris Middleton,Milwaukee Bucks,,True,,base print run /49; mirrors B&W except Markkanen is /49 in Color vs /75 in B&W
+15,Autographed Prime Color,Austin Reaves,Los Angeles Lakers,,True,,base print run /49; mirrors B&W except Markkanen is /49 in Color vs /75 in B&W
+1,Capstones,Carmelo Anthony,New York Knicks,,True,,
+2,Capstones,David Robinson,San Antonio Spurs,,True,,
+3,Capstones,Derrick Rose,Chicago Bulls,,True,,
+4,Capstones,Tracy McGrady,Toronto Raptors,,True,,
+5,Capstones,Larry Bird,Boston Celtics,,True,,
+6,Capstones,Giannis Antetokounmpo,Milwaukee Bucks,,True,,
+7,Capstones,Shai Gilgeous-Alexander,Oklahoma City Thunder,,True,,
+8,Capstones,Jeremy Lin,Houston Rockets,,True,,
+9,Capstones,Stephen Curry,Golden State Warriors,,True,,
+10,Capstones,Luka Doncic,Dallas Mavericks,,True,,
+1,Cinema Autographs International,Alperen Sengun,Houston Rockets,,True,,
+2,Cinema Autographs International,Brandon Roy,Portland Trail Blazers,,True,,
+3,Cinema Autographs International,Yuta Tabuse,Phoenix Suns,,True,,
+4,Cinema Autographs International,Ja Morant,Memphis Grizzlies,,True,,
+5,Cinema Autographs International,Yuki Kawamura,Memphis Grizzlies,True,True,,
+6,Cinema Autographs International,Dirk Nowitzki,Dallas Mavericks,,True,,
+7,Cinema Autographs International,Tony Parker,San Antonio Spurs,,True,,
+9,Cinema Autographs International,Tim Hardaway,Golden State Warriors,,True,,
+10,Cinema Autographs International,Allan Houston,New York Knicks,,True,,
+11,Cinema Autographs International,Zach Edey,Memphis Grizzlies,True,True,,
+12,Cinema Autographs International,Devin Carter,Sacramento Kings,True,True,,
+13,Cinema Autographs International,Damian Lillard,Milwaukee Bucks,,True,,
+14,Cinema Autographs International,Kristaps Porzingis,Boston Celtics,,True,,
+17,Cinema Autographs International,Yao Ming,Houston Rockets,,True,,
+18,Cinema Autographs International,Evan Mobley,Cleveland Cavaliers,,True,,
+19,Cinema Autographs International,Tayshaun Prince,Detroit Pistons,,True,,
+20,Cinema Autographs International,Amen Thompson,Houston Rockets,,True,,
+22,Cinema Autographs International,Terrence Shannon Jr.,Minnesota Timberwolves,True,True,,
+23,Cinema Autographs International,DaRon Holmes II,Denver Nuggets,True,True,,
+24,Cinema Autographs International,Yves Missi,New Orleans Pelicans,True,True,,
+25,Cinema Autographs International,Tristan da Silva,Orlando Magic,True,True,,
+1,Curtain Call Autographs International,Yuta Watanabe,Memphis Grizzlies,,True,,
+3,Curtain Call Autographs International,Tyrese Haliburton,Indiana Pacers,,True,,
+4,Curtain Call Autographs International,Paul George,Philadelphia 76ers,,True,,
+5,Curtain Call Autographs International,Yongxi Cui,Brooklyn Nets,True,True,,
+6,Curtain Call Autographs International,Magic Johnson,Los Angeles Lakers,,True,,
+7,Curtain Call Autographs International,Kevin McHale,Boston Celtics,,True,,
+9,Curtain Call Autographs International,Josh Giddey,Chicago Bulls,,True,,
+10,Curtain Call Autographs International,Gary Payton,Seattle SuperSonics,,True,,
+11,Curtain Call Autographs International,Alonzo Mourning,Miami Heat,,True,,
+13,Curtain Call Autographs International,Arvydas Sabonis,Portland Trail Blazers,,True,,
+14,Curtain Call Autographs International,Dalton Knecht,Los Angeles Lakers,True,True,,
+15,Curtain Call Autographs International,Ja'Kobe Walter,Toronto Raptors,True,True,,
+1,Emblazoned Ink,Anthony Davis,Los Angeles Lakers,,True,,base print run /49
+2,Emblazoned Ink,Reed Sheppard,Houston Rockets,True,True,,base print run /75
+3,Emblazoned Ink,Trae Young,Atlanta Hawks,,True,,base print run /49
+4,Emblazoned Ink,Nikola Jokic,Denver Nuggets,,True,,base print run /25
+5,Emblazoned Ink,Donovan Clingan,Portland Trail Blazers,True,True,,base print run /75
+6,Emblazoned Ink,Carmelo Anthony,New York Knicks,,True,,base print run /75
+7,Emblazoned Ink,Paul George,Philadelphia 76ers,,True,,base print run /49
+8,Emblazoned Ink,John Stockton,Utah Jazz,,True,,base print run /75
+9,Emblazoned Ink,Shai Gilgeous-Alexander,Oklahoma City Thunder,,True,,base print run /49
+10,Emblazoned Ink,Luka Doncic,Dallas Mavericks,,True,,base print run /49
+11,Emblazoned Ink,Pau Gasol,Los Angeles Lakers,,True,,base print run /75
+12,Emblazoned Ink,Tidjane Salaun,Charlotte Hornets,True,True,,base print run /75
+13,Emblazoned Ink,Isiah Thomas,Detroit Pistons,,True,,base print run /75
+14,Emblazoned Ink,Jared McCain,Philadelphia 76ers,True,True,,base print run /75
+15,Emblazoned Ink,Damian Lillard,Milwaukee Bucks,,True,,base print run /49
+16,Emblazoned Ink,Zach Edey,Memphis Grizzlies,True,True,,base print run /75
+17,Emblazoned Ink,Matas Buzelis,Chicago Bulls,True,True,,base print run /75
+18,Emblazoned Ink,Ja'Kobe Walter,Toronto Raptors,True,True,,base print run /75
+19,Emblazoned Ink,Dalton Knecht,Los Angeles Lakers,True,True,,base print run /75
+20,Emblazoned Ink,Steve Nash,Phoenix Suns,,True,,base print run /49
+21,Emblazoned Ink,DeMarcus Cousins,Sacramento Kings,,True,,base print run /49
+22,Emblazoned Ink,Ray Allen,Milwaukee Bucks,,True,,base print run /49
+23,Emblazoned Ink,Devin Carter,Sacramento Kings,True,True,,base print run /99
+24,Emblazoned Ink,Bub Carrington,Washington Wizards,True,True,,base print run /75
+25,Emblazoned Ink,Karl-Anthony Towns,New York Knicks,,True,,base print run /49
+26,Emblazoned Ink,Giannis Antetokounmpo,Milwaukee Bucks,,True,,base print run /25
+27,Emblazoned Ink,Tristan da Silva,Orlando Magic,True,True,,base print run /75
+28,Emblazoned Ink,Pascal Siakam,Indiana Pacers,,True,,base print run /49
+29,Emblazoned Ink,AJ Johnson,Milwaukee Bucks,True,True,,base print run /99
+30,Emblazoned Ink,Yao Ming,Houston Rockets,,True,,base print run /25
+1,Encore Signatures International,CJ McCollum,New Orleans Pelicans,,True,,
+2,Encore Signatures International,Steve Francis,Houston Rockets,,True,,
+3,Encore Signatures International,Sun Yue,Los Angeles Lakers,,True,,
+4,Encore Signatures International,Hakeem Olajuwon,Houston Rockets,,True,,
+5,Encore Signatures International,Jalen Brunson,New York Knicks,,True,,
+6,Encore Signatures International,Isiah Thomas,Detroit Pistons,,True,,
+8,Encore Signatures International,Jaren Jackson Jr.,Memphis Grizzlies,,True,,
+9,Encore Signatures International,Rick Barry,Golden State Warriors,,True,,
+10,Encore Signatures International,Al Horford,Boston Celtics,,True,,
+11,Encore Signatures International,Peja Stojakovic,Sacramento Kings,,True,,
+12,Encore Signatures International,Jonas Valanciunas,Washington Wizards,,True,,
+13,Encore Signatures International,Shawn Kemp,Seattle SuperSonics,,True,,
+14,Encore Signatures International,Tidjane Salaun,Charlotte Hornets,True,True,,
+15,Encore Signatures International,Bub Carrington,Washington Wizards,True,True,,
+16,Encore Signatures International,Donovan Clingan,Portland Trail Blazers,True,True,,
+17,Encore Signatures International,Deandre Ayton,Portland Trail Blazers,,True,,
+18,Encore Signatures International,Kentavious Caldwell-Pope,Orlando Magic,,True,,
+19,Encore Signatures International,AJ Johnson,Milwaukee Bucks,True,True,,
+21,Encore Signatures International,Richard Hamilton,Detroit Pistons,,True,,
+22,Encore Signatures International,Jaden Ivey,Detroit Pistons,,True,,
+23,Encore Signatures International,Chris Bosh,Toronto Raptors,,True,,
+24,Encore Signatures International,Devin Vassell,San Antonio Spurs,,True,,
+25,Encore Signatures International,Nikola Jokic,Denver Nuggets,,True,,
+26,Encore Signatures International,Isaiah Thomas,Sacramento Kings,,True,,
+27,Encore Signatures International,Spud Webb,Atlanta Hawks,,True,,
+28,Encore Signatures International,Zion Williamson,New Orleans Pelicans,,True,,
+29,Encore Signatures International,Julius Erving,Philadelphia 76ers,,True,,
+30,Encore Signatures International,Jaylon Tyson,Cleveland Cavaliers,True,True,,
+1,Freeze Frame Signatures,Grant Hill,Detroit Pistons,,True,,base print run /49
+2,Freeze Frame Signatures,Joe Dumars,Detroit Pistons,,True,,base print run /75
+3,Freeze Frame Signatures,Al Horford,Boston Celtics,,True,,base print run /99
+5,Freeze Frame Signatures,GG Jackson II,Memphis Grizzlies,,True,,base print run /75
+6,Freeze Frame Signatures,Amen Thompson,Houston Rockets,,True,,base print run /75
+7,Freeze Frame Signatures,Rick Barry,Golden State Warriors,,True,,base print run /75
+9,Freeze Frame Signatures,Jamal Shead,Toronto Raptors,True,True,,base print run /99
+10,Freeze Frame Signatures,Jrue Holiday,Boston Celtics,,True,,base print run /49
+11,Freeze Frame Signatures,Bobi Klintman,Detroit Pistons,True,True,,base print run /99
+13,Freeze Frame Signatures,Elvin Hayes,Washington Wizards,,True,,base print run /99
+14,Freeze Frame Signatures,Allan Houston,New York Knicks,,True,,base print run /99
+15,Freeze Frame Signatures,Sam Cassell,Los Angeles Clippers,,True,,base print run /99
+16,Freeze Frame Signatures,Luol Deng,Chicago Bulls,,True,,base print run /99
+17,Freeze Frame Signatures,Bill Laimbeer,Detroit Pistons,,True,,base print run /99
+18,Freeze Frame Signatures,Pascal Siakam,Indiana Pacers,,True,,base print run /49
+19,Freeze Frame Signatures,Kyle Korver,Atlanta Hawks,,True,,base print run /49
+21,Freeze Frame Signatures,Zydrunas Ilgauskas,Cleveland Cavaliers,,True,,base print run /99
+22,Freeze Frame Signatures,Kentavious Caldwell-Pope,Orlando Magic,,True,,base print run /99
+23,Freeze Frame Signatures,Kristaps Porzingis,Boston Celtics,,True,,base print run /49
+24,Freeze Frame Signatures,Jeremy Lin,Houston Rockets,,True,,base print run /49
+25,Freeze Frame Signatures,Zach LaVine,Chicago Bulls,,True,,base print run /49
+26,Freeze Frame Signatures,John Stockton,Utah Jazz,,True,,base print run /49
+27,Freeze Frame Signatures,Tidjane Salaun,Charlotte Hornets,True,True,,base print run /49
+28,Freeze Frame Signatures,De'Aaron Fox,Sacramento Kings,,True,,base print run /25
+29,Freeze Frame Signatures,CJ McCollum,New Orleans Pelicans,,True,,base print run /49
+31,Freeze Frame Signatures,Jeremy Sochan,San Antonio Spurs,,True,,base print run /99
+32,Freeze Frame Signatures,Gail Goodrich,Los Angeles Lakers,,True,,base print run /99
+33,Freeze Frame Signatures,Richard Hamilton,Detroit Pistons,,True,,base print run /99
+34,Freeze Frame Signatures,Bob Dandridge,Milwaukee Bucks,,True,,base print run /99
+36,Freeze Frame Signatures,Khris Middleton,Milwaukee Bucks,,True,,base print run /49
+37,Freeze Frame Signatures,Lauri Markkanen,Utah Jazz,,True,,base print run /49
+38,Freeze Frame Signatures,Aaron Gordon,Denver Nuggets,,True,,base print run /49
+39,Freeze Frame Signatures,Gilbert Arenas,Washington Wizards,,True,,base print run /49
+1,GenreGraphs,Miles Bridges,Charlotte Hornets,,True,,base print run /15; no base version
+2,GenreGraphs,David Robinson,San Antonio Spurs,,True,,base print run /99
+3,GenreGraphs,Zach LaVine,Chicago Bulls,,True,,base print run /35
+4,GenreGraphs,Dee Brown,Boston Celtics,,True,,base print run /99
+5,GenreGraphs,Bernard King,New York Knicks,,True,,base print run /99
+6,GenreGraphs,Steve Francis,Houston Rockets,,True,,base print run /99
+7,GenreGraphs,Latrell Sprewell,Minnesota Timberwolves,,True,,base print run /99
+8,GenreGraphs,Chauncey Billups,Detroit Pistons,,True,,base print run /99
+9,GenreGraphs,Stephen Curry,Golden State Warriors,,True,,base print run /25
+10,GenreGraphs,Anfernee Simons,Portland Trail Blazers,,True,,base print run /75
+12,GenreGraphs,Jamal Crawford,Los Angeles Clippers,,True,,base print run /99
+13,GenreGraphs,Peja Stojakovic,Sacramento Kings,,True,,base print run /99
+14,GenreGraphs,Jeremy Lin,Houston Rockets,,True,,base print run /49
+15,GenreGraphs,Yao Ming,Houston Rockets,,True,,base print run /25
+16,GenreGraphs,Dominique Wilkins,Atlanta Hawks,,True,,base print run /99
+17,GenreGraphs,Donovan Mitchell,Cleveland Cavaliers,,True,,base print run /25
+18,GenreGraphs,Shawn Kemp,Seattle SuperSonics,,True,,base print run /49
+19,GenreGraphs,Damian Lillard,Milwaukee Bucks,,True,,base print run /25
+20,GenreGraphs,Anthony Edwards,Minnesota Timberwolves,,True,,base print run /25
+1,Midnight Signatures,Chris Paul,San Antonio Spurs,,True,,base print run /49
+2,Midnight Signatures,De'Aaron Fox,Sacramento Kings,,True,,base print run /49
+3,Midnight Signatures,Jrue Holiday,Boston Celtics,,True,,base print run /49
+4,Midnight Signatures,Manu Ginobili,San Antonio Spurs,,True,,base print run /49
+5,Midnight Signatures,Dominique Wilkins,Atlanta Hawks,,True,,base print run /75
+6,Midnight Signatures,Jason Kidd,Dallas Mavericks,,True,,base print run /49
+7,Midnight Signatures,Larry Bird,Boston Celtics,,True,,base print run /25
+8,Midnight Signatures,Bradley Beal,Phoenix Suns,,True,,base print run /49
+9,Midnight Signatures,Alonzo Mourning,Miami Heat,,True,,base print run /49
+10,Midnight Signatures,Shawn Kemp,Seattle SuperSonics,,True,,base print run /99
+11,Midnight Signatures,Karl-Anthony Towns,New York Knicks,,True,,base print run /49
+12,Midnight Signatures,Anthony Edwards,Minnesota Timberwolves,,True,,base print run /25
+13,Midnight Signatures,Bob Cousy,Boston Celtics,,True,,base print run /49
+14,Midnight Signatures,Zion Williamson,New Orleans Pelicans,,True,,base print run /25
+15,Midnight Signatures,Jamal Murray,Denver Nuggets,,True,,base print run /49
+16,Midnight Signatures,Jared McCain,Philadelphia 76ers,True,True,,base print run /49
+17,Midnight Signatures,Reed Sheppard,Houston Rockets,True,True,,base print run /49
+18,Midnight Signatures,Matas Buzelis,Chicago Bulls,True,True,,base print run /49
+19,Midnight Signatures,Donovan Clingan,Portland Trail Blazers,True,True,,base print run /49
+20,Midnight Signatures,Dalton Knecht,Los Angeles Lakers,True,True,,base print run /49
+1,NBA at Night Signatures,Cade Cunningham,Detroit Pistons,,True,,base print run /49
+2,NBA at Night Signatures,CJ McCollum,New Orleans Pelicans,,True,,base print run /49
+3,NBA at Night Signatures,Jalen Brunson,New York Knicks,,True,,base print run /25
+4,NBA at Night Signatures,Gary Payton,Seattle SuperSonics,,True,,base print run /49
+5,NBA at Night Signatures,Gilbert Arenas,Washington Wizards,,True,,base print run /75
+6,NBA at Night Signatures,OG Anunoby,New York Knicks,,True,,base print run /15; no base version
+7,NBA at Night Signatures,Bradley Beal,Phoenix Suns,,True,,base print run /49
+8,NBA at Night Signatures,Kevin McHale,Boston Celtics,,True,,base print run /75
+9,NBA at Night Signatures,Metta World Peace,Los Angeles Lakers,,True,,base print run /49
+10,NBA at Night Signatures,Ben Wallace,Detroit Pistons,,True,,base print run /49
+11,NBA at Night Signatures,Devin Vassell,San Antonio Spurs,,True,,base print run /99
+12,NBA at Night Signatures,Julius Erving,Philadelphia 76ers,,True,,base print run /25
+13,NBA at Night Signatures,Paul Pierce,Boston Celtics,,True,,base print run /49
+14,NBA at Night Signatures,Magic Johnson,Los Angeles Lakers,,True,,base print run /25
+15,NBA at Night Signatures,Julius Randle,Minnesota Timberwolves,,True,,base print run /15; no base version
+16,NBA at Night Signatures,Jaren Jackson Jr.,Memphis Grizzlies,,True,,base print run /75
+17,NBA at Night Signatures,Shaquille O'Neal,Los Angeles Lakers,,True,,base print run /25
+18,NBA at Night Signatures,Alonzo Mourning,Miami Heat,,True,,base print run /49
+19,NBA at Night Signatures,P.J. Washington Jr.,Dallas Mavericks,,True,,base print run /99
+20,NBA at Night Signatures,Mikal Bridges,New York Knicks,,True,,base print run /15; no base version
+21,NBA at Night Signatures,Fred VanVleet,Houston Rockets,,True,,base print run /15; no base version
+22,NBA at Night Signatures,Isiah Thomas,Detroit Pistons,,True,,base print run /49
+23,NBA at Night Signatures,Lonzo Ball,Cleveland Cavaliers,,True,,base print run /75
+24,NBA at Night Signatures,Zach LaVine,Chicago Bulls,,True,,base print run /35
+25,NBA at Night Signatures,Rasheed Wallace,Detroit Pistons,,True,,base print run /99
+26,NBA at Night Signatures,Michael Finley,Dallas Mavericks,,True,,base print run /99
+27,NBA at Night Signatures,Amar'e Stoudemire,Phoenix Suns,,True,,base print run /75
+28,NBA at Night Signatures,Jalen Johnson,Atlanta Hawks,,True,,base print run /75
+1,NEONoir Signatures,Chet Holmgren,Oklahoma City Thunder,,True,,base print run /49
+2,NEONoir Signatures,Dwyane Wade,Miami Heat,,True,,base print run /49
+3,NEONoir Signatures,Alperen Sengun,Houston Rockets,,True,,base print run /49
+4,NEONoir Signatures,Julius Randle,Minnesota Timberwolves,,True,,base print run /15; no base version
+6,NEONoir Signatures,Andrew Wiggins,Miami Heat,,True,,base print run /99
+7,NEONoir Signatures,Jaylon Tyson,Cleveland Cavaliers,True,True,,base print run /99
+8,NEONoir Signatures,AJ Johnson,Milwaukee Bucks,True,True,,base print run /99
+10,NEONoir Signatures,Gary Payton,Seattle SuperSonics,,True,,base print run /49
+11,NEONoir Signatures,Klay Thompson,Dallas Mavericks,,True,,base print run /25
+13,NEONoir Signatures,Karl-Anthony Towns,New York Knicks,,True,,base print run /49
+14,NEONoir Signatures,Dalton Knecht,Los Angeles Lakers,True,True,,base print run /25
+15,NEONoir Signatures,Tristan da Silva,Orlando Magic,True,True,,base print run /49
+16,NEONoir Signatures,DaRon Holmes II,Denver Nuggets,True,True,,base print run /15; no base version
+17,NEONoir Signatures,Mike Bibby,Sacramento Kings,,True,,base print run /99
+18,NEONoir Signatures,Manu Ginobili,San Antonio Spurs,,True,,base print run /49
+19,NEONoir Signatures,Trae Young,Atlanta Hawks,,True,,base print run /25
+21,NEONoir Signatures,Anfernee Hardaway,Orlando Magic,,True,,base print run /49
+22,NEONoir Signatures,GG Jackson II,Memphis Grizzlies,,True,,base print run /99
+23,NEONoir Signatures,Zion Williamson,New Orleans Pelicans,,True,,base print run /25
+24,NEONoir Signatures,Jalen Suggs,Orlando Magic,,True,,base print run /99
+25,NEONoir Signatures,Dennis Rodman,Chicago Bulls,,True,,base print run /49
+1,Night Lights Autographs,James Harden,Los Angeles Clippers,,True,,base print run /25
+2,Night Lights Autographs,Jalen Brunson,New York Knicks,,True,,base print run /49
+3,Night Lights Autographs,Tyrese Maxey,Philadelphia 76ers,,True,,base print run /49
+4,Night Lights Autographs,Jason Kidd,Dallas Mavericks,,True,,base print run /49
+5,Night Lights Autographs,Derrick Rose,Chicago Bulls,,True,,base print run /25
+6,Night Lights Autographs,Carmelo Anthony,New York Knicks,,True,,base print run /49
+7,Night Lights Autographs,Bam Adebayo,Miami Heat,,True,,base print run /49
+8,Night Lights Autographs,Nikola Jokic,Denver Nuggets,,True,,base print run /25
+9,Night Lights Autographs,Dwyane Wade,Miami Heat,,True,,base print run /49
+10,Night Lights Autographs,Klay Thompson,Dallas Mavericks,,True,,base print run /25
+1,Shadow Signatures,Allen Iverson,Philadelphia 76ers,,True,,base print run /49
+2,Shadow Signatures,Hakeem Olajuwon,Houston Rockets,,True,,base print run /49
+3,Shadow Signatures,Tony Parker,San Antonio Spurs,,True,,base print run /49
+5,Shadow Signatures,J.J. Barea,Dallas Mavericks,,True,,base print run /75
+6,Shadow Signatures,Franz Wagner,Orlando Magic,,True,,base print run /99
+7,Shadow Signatures,Jalen Johnson,Atlanta Hawks,,True,,base print run /99
+9,Shadow Signatures,Ray Allen,Milwaukee Bucks,,True,,base print run /49
+10,Shadow Signatures,Rasheed Wallace,Detroit Pistons,,True,,base print run /75
+11,Shadow Signatures,Rafer Alston,Houston Rockets,,True,,base print run /99
+12,Shadow Signatures,Amar'e Stoudemire,Phoenix Suns,,True,,base print run /49
+13,Shadow Signatures,Larry Bird,Boston Celtics,,True,,base print run /49
+14,Shadow Signatures,Tyrese Haliburton,Indiana Pacers,,True,,base print run /75
+15,Shadow Signatures,Lonzo Ball,Cleveland Cavaliers,,True,,base print run /49
+16,Shadow Signatures,Tristan da Silva,Orlando Magic,True,True,,base print run /99
+17,Shadow Signatures,Jaylon Tyson,Cleveland Cavaliers,True,True,,base print run /99
+18,Shadow Signatures,AJ Johnson,Milwaukee Bucks,True,True,,base print run /99
+21,Shadow Signatures,Kyshawn George,Washington Wizards,True,True,,base print run /99
+22,Shadow Signatures,Ja'Kobe Walter,Toronto Raptors,True,True,,base print run /75
+23,Shadow Signatures,Devin Carter,Sacramento Kings,True,True,,base print run /99
+24,Shadow Signatures,Tyrese Maxey,Philadelphia 76ers,,True,,base print run /25
+25,Shadow Signatures,Ben Wallace,Detroit Pistons,,True,,base print run /75
+26,Shadow Signatures,Jaylen Wells,Memphis Grizzlies,True,True,,base print run /99
+27,Shadow Signatures,Jason Richardson,Phoenix Suns,,True,,base print run /75
+29,Shadow Signatures,Bradley Beal,Phoenix Suns,,True,,base print run /49
+30,Shadow Signatures,Harrison Barnes,San Antonio Spurs,,True,,base print run /99
+31,Shadow Signatures,Austin Reaves,Los Angeles Lakers,,True,,base print run /49
+32,Shadow Signatures,Alperen Sengun,Houston Rockets,,True,,base print run /49
+33,Shadow Signatures,Jonathan Mogbo,Toronto Raptors,True,True,,base print run /99
+34,Shadow Signatures,Terrence Shannon Jr.,Minnesota Timberwolves,True,True,,base print run /99
+36,Shadow Signatures,Anfernee Simons,Portland Trail Blazers,,True,,base print run /49
+37,Shadow Signatures,George Hill,Golden State Warriors,,True,,base print run /99
+38,Shadow Signatures,Dalton Knecht,Los Angeles Lakers,True,True,,base print run /49
+39,Shadow Signatures,James Harden,Los Angeles Clippers,,True,,base print run /25
+40,Shadow Signatures,Amen Thompson,Houston Rockets,,True,,base print run /75
+1,Showrunner Signatures,Jason Kidd,Dallas Mavericks,,True,,base print run /25
+2,Showrunner Signatures,Doc Rivers,N/A - Coach,,True,,base print run /99
+3,Showrunner Signatures,Pat Riley,N/A - Coach,,True,,base print run /49
+4,Showrunner Signatures,Steve Kerr,N/A - Coach,,True,,base print run /49
+2,Showtime Signatures,Dwyane Wade,Miami Heat,,True,,base print run /25
+3,Showtime Signatures,Chris Paul,San Antonio Spurs,,True,,base print run /49
+4,Showtime Signatures,Tidjane Salaun,Charlotte Hornets,True,True,,base print run /99
+6,Showtime Signatures,Shaquille O'Neal,Los Angeles Lakers,,True,,base print run /25
+7,Showtime Signatures,Reed Sheppard,Houston Rockets,True,True,,base print run /25
+8,Showtime Signatures,Matas Buzelis,Chicago Bulls,True,True,,base print run /25
+9,Showtime Signatures,Donovan Clingan,Portland Trail Blazers,True,True,,base print run /25
+10,Showtime Signatures,Jared McCain,Philadelphia 76ers,True,True,,base print run /25
+1,Smoke Show Signatures International,Andrew Wiggins,Miami Heat,,True,,
+2,Smoke Show Signatures International,D'Angelo Russell,Brooklyn Nets,,True,,
+3,Smoke Show Signatures International,Carmelo Anthony,New York Knicks,,True,,
+4,Smoke Show Signatures International,Anfernee Hardaway,Orlando Magic,,True,,
+5,Smoke Show Signatures International,Desmond Bane,Memphis Grizzlies,,True,,
+7,Smoke Show Signatures International,Austin Reaves,Los Angeles Lakers,,True,,
+8,Smoke Show Signatures International,Jamal Crawford,Los Angeles Clippers,,True,,
+9,Smoke Show Signatures International,Reed Sheppard,Houston Rockets,True,True,,
+10,Smoke Show Signatures International,Jared McCain,Philadelphia 76ers,True,True,,
+11,Smoke Show Signatures International,Matas Buzelis,Chicago Bulls,True,True,,
+12,Smoke Show Signatures International,Chet Holmgren,Oklahoma City Thunder,,True,,
+13,Smoke Show Signatures International,Klay Thompson,Dallas Mavericks,,True,,
+14,Smoke Show Signatures International,Miles Bridges,Charlotte Hornets,,True,,
+16,Smoke Show Signatures International,Manu Ginobili,San Antonio Spurs,,True,,
+17,Smoke Show Signatures International,Paul Pierce,Boston Celtics,,True,,
+18,Smoke Show Signatures International,Myles Turner,Indiana Pacers,,True,,
+20,Smoke Show Signatures International,Donovan Mitchell,Cleveland Cavaliers,,True,,
+21,Smoke Show Signatures International,Shaquille O'Neal,Los Angeles Lakers,,True,,
+22,Smoke Show Signatures International,Chauncey Billups,Detroit Pistons,,True,,
+23,Smoke Show Signatures International,Mikal Bridges,New York Knicks,,True,,
+24,Smoke Show Signatures International,Chris Paul,San Antonio Spurs,,True,,
+25,Smoke Show Signatures International,Marcus Smart,Memphis Grizzlies,,True,,
+26,Smoke Show Signatures International,Mike Bibby,Sacramento Kings,,True,,
+27,Smoke Show Signatures International,Harrison Barnes,San Antonio Spurs,,True,,
+29,Smoke Show Signatures International,Daniel Gafford,Dallas Mavericks,,True,,
+30,Smoke Show Signatures International,Trayce Jackson-Davis,Golden State Warriors,,True,,
+1,Snapshot Signatures,RJ Barrett,Toronto Raptors,,True,,base print run /99
+2,Snapshot Signatures,Tayshaun Prince,Detroit Pistons,,True,,base print run /99
+3,Snapshot Signatures,Josh Giddey,Chicago Bulls,,True,,base print run /99
+4,Snapshot Signatures,Jason Terry,Dallas Mavericks,,True,,base print run /99
+5,Snapshot Signatures,Bruce Brown,Brooklyn Nets,,True,,base print run /10; no base version
+6,Snapshot Signatures,Zach Randolph,Memphis Grizzlies,,True,,base print run /99
+7,Snapshot Signatures,Keyonte George,Utah Jazz,,True,,base print run /99
+8,Snapshot Signatures,Donte DiVincenzo,Minnesota Timberwolves,,True,,base print run /10; no base version
+9,Snapshot Signatures,Bogdan Bogdanovic,Los Angeles Clippers,,True,,base print run /10; no base version
+10,Snapshot Signatures,Alex English,Denver Nuggets,,True,,base print run /99
+11,Snapshot Signatures,Spud Webb,Atlanta Hawks,,True,,base print run /99
+12,Snapshot Signatures,Deandre Ayton,Portland Trail Blazers,,True,,base print run /99
+13,Snapshot Signatures,Myles Turner,Indiana Pacers,,True,,base print run /99
+14,Snapshot Signatures,Bobby Portis,Milwaukee Bucks,,True,,base print run /10; no base version
+15,Snapshot Signatures,Cam Christie,Los Angeles Clippers,True,True,,base print run /99
+16,Snapshot Signatures,David Thompson,Denver Nuggets,,True,,base print run /99
+17,Snapshot Signatures,Yves Missi,New Orleans Pelicans,True,True,,base print run /99
+18,Snapshot Signatures,Pacome Dadiet,New York Knicks,True,True,,base print run /10; no base version
+19,Snapshot Signatures,Adem Bona,Philadelphia 76ers,True,True,,base print run /99
+20,Snapshot Signatures,Dave Bing,Detroit Pistons,,True,,base print run /99
+21,Snapshot Signatures,Yuki Kawamura,Memphis Grizzlies,True,True,,base print run /25
+22,Snapshot Signatures,Robert Horry,Los Angeles Lakers,,True,,base print run /99
+23,Snapshot Signatures,Danny Granger,Indiana Pacers,,True,,base print run /99
+24,Snapshot Signatures,Arvydas Sabonis,Portland Trail Blazers,,True,,base print run /99
+25,Snapshot Signatures,LaMarcus Aldridge,San Antonio Spurs,,True,,base print run /99
+26,Snapshot Signatures,Joe Johnson,Brooklyn Nets,,True,,base print run /99
+27,Snapshot Signatures,Aaron Nesmith,Indiana Pacers,,True,,base print run /99
+28,Snapshot Signatures,Ayo Dosunmu,Chicago Bulls,,True,,base print run /99
+29,Snapshot Signatures,Damian Lillard,Milwaukee Bucks,,True,,base print run /49
+30,Snapshot Signatures,Jrue Holiday,Boston Celtics,,True,,base print run /49
+1,Sneaker Spotlight Signatures,Trae Young,Atlanta Hawks,,True,,base print run /99
+2,Sneaker Spotlight Signatures,Luka Doncic,Dallas Mavericks,,True,,base print run /99
+3,Sneaker Spotlight Signatures,Shai Gilgeous-Alexander,Oklahoma City Thunder,,True,,base print run /99
+4,Sneaker Spotlight Signatures,Stephen Curry,Golden State Warriors,,True,,base print run /99
+5,Sneaker Spotlight Signatures,Chet Holmgren,Oklahoma City Thunder,,True,,base print run /99
+6,Sneaker Spotlight Signatures,Paul George,Philadelphia 76ers,,True,,base print run /99
+7,Sneaker Spotlight Signatures,Tyrese Haliburton,Indiana Pacers,,True,,base print run /99
+8,Sneaker Spotlight Signatures,Monta Ellis,Indiana Pacers,,True,,base print run /99
+9,Sneaker Spotlight Signatures,Paolo Banchero,Orlando Magic,,True,,base print run /99
+10,Sneaker Spotlight Signatures,Cade Cunningham,Detroit Pistons,,True,,base print run /99
+11,Sneaker Spotlight Signatures,Reed Sheppard,Houston Rockets,True,True,,base print run /99
+12,Sneaker Spotlight Signatures,Matas Buzelis,Chicago Bulls,True,True,,base print run /99
+13,Sneaker Spotlight Signatures,Donovan Clingan,Portland Trail Blazers,True,True,,base print run /99
+14,Sneaker Spotlight Signatures,Bub Carrington,Washington Wizards,True,True,,base print run /99
+15,Sneaker Spotlight Signatures,Jared McCain,Philadelphia 76ers,True,True,,base print run /99
+16,Sneaker Spotlight Signatures,Ja'Kobe Walter,Toronto Raptors,True,True,,base print run /99
+18,Sneaker Spotlight Signatures,Isaiah Thomas,Sacramento Kings,,True,,base print run /99
+19,Sneaker Spotlight Signatures,Amen Thompson,Houston Rockets,,True,,base print run /99
+20,Sneaker Spotlight Signatures,Damian Lillard,Milwaukee Bucks,,True,,base print run /99
+21,Sneaker Spotlight Signatures,Klay Thompson,Dallas Mavericks,,True,,base print run /99
+22,Sneaker Spotlight Signatures,Tim Duncan,San Antonio Spurs,,True,,base print run /25
+23,Sneaker Spotlight Signatures,Tracy McGrady,Orlando Magic,,True,,base print run /49
+24,Sneaker Spotlight Signatures,Jaden Ivey,Detroit Pistons,,True,,base print run /99
+25,Sneaker Spotlight Signatures,Chris Bosh,Toronto Raptors,,True,,base print run /49
+26,Sneaker Spotlight Signatures,Brandon Ingram,New Orleans Pelicans,,True,,base print run /99
+27,Sneaker Spotlight Signatures,Anthony Davis,Los Angeles Lakers,,True,,base print run /99
+28,Sneaker Spotlight Signatures,Bradley Beal,Phoenix Suns,,True,,base print run /99
+29,Sneaker Spotlight Signatures,Keyonte George,Utah Jazz,,True,,base print run /99
+30,Sneaker Spotlight Signatures,Paul Pierce,Boston Celtics,,True,,base print run /99
+31,Sneaker Spotlight Signatures,Jeremy Lin,Houston Rockets,,True,,base print run /99
+32,Sneaker Spotlight Signatures,De'Aaron Fox,Sacramento Kings,,True,,base print run /99
+33,Sneaker Spotlight Signatures,James Harden,Los Angeles Clippers,,True,,base print run /49
+34,Sneaker Spotlight Signatures,Giannis Antetokounmpo,Milwaukee Bucks,,True,,base print run /99
+35,Sneaker Spotlight Signatures,Tyrese Maxey,Philadelphia 76ers,,True,,base print run /99
+36,Sneaker Spotlight Signatures,Rafer Alston,Houston Rockets,,True,,base print run /99
+37,Sneaker Spotlight Signatures,Nikola Jokic,Denver Nuggets,,True,,base print run /49
+38,Sneaker Spotlight Signatures,Ja Morant,Memphis Grizzlies,,True,,base print run /99
+40,Sneaker Spotlight Signatures,Jalen Brunson,New York Knicks,,True,,base print run /99
+41,Sneaker Spotlight Signatures,Pascal Siakam,Indiana Pacers,,True,,base print run /99
+42,Sneaker Spotlight Signatures,Zach LaVine,Chicago Bulls,,True,,base print run /99
+43,Sneaker Spotlight Signatures,Yongxi Cui,Brooklyn Nets,True,True,,base print run /99
+44,Sneaker Spotlight Signatures,Tidjane Salaun,Charlotte Hornets,True,True,,base print run /99
+45,Sneaker Spotlight Signatures,Dalton Knecht,Los Angeles Lakers,True,True,,base print run /99
+46,Sneaker Spotlight Signatures,Jaylen Wells,Memphis Grizzlies,True,True,,base print run /99
+47,Sneaker Spotlight Signatures,Tristan da Silva,Orlando Magic,True,True,,base print run /99
+48,Sneaker Spotlight Signatures,Derrick Rose,Chicago Bulls,,True,,base print run /99
+49,Sneaker Spotlight Signatures,Yuki Kawamura,Memphis Grizzlies,True,True,,base print run /99
+50,Sneaker Spotlight Signatures,Bam Adebayo,Miami Heat,,True,,base print run /99
+1,Sneaker Spotlight Signatures International,Anthony Edwards,Minnesota Timberwolves,,True,,base print run /15
+2,Sneaker Spotlight Signatures International,Stephen Curry,Golden State Warriors,,True,,base print run /15
+3,Sneaker Spotlight Signatures International,Anthony Davis,Los Angeles Lakers,,True,,base print run /15
+4,Sneaker Spotlight Signatures International,Shai Gilgeous-Alexander,Oklahoma City Thunder,,True,,base print run /15
+5,Sneaker Spotlight Signatures International,Zach LaVine,Chicago Bulls,,True,,base print run /15
+6,Sneaker Spotlight Signatures International,Paolo Banchero,Orlando Magic,,True,,base print run /15
+7,Sneaker Spotlight Signatures International,Luka Doncic,Dallas Mavericks,,True,,base print run /15
+8,Sneaker Spotlight Signatures International,Nikola Jokic,Denver Nuggets,,True,,base print run /15
+9,Sneaker Spotlight Signatures International,Giannis Antetokounmpo,Milwaukee Bucks,,True,,base print run /15
+10,Sneaker Spotlight Signatures International,Jalen Brunson,New York Knicks,,True,,base print run /15
+11,Sneaker Spotlight Signatures International,Tyrese Maxey,Philadelphia 76ers,,True,,base print run /25
+12,Sneaker Spotlight Signatures International,Trae Young,Atlanta Hawks,,True,,base print run /25
+13,Sneaker Spotlight Signatures International,Tyrese Haliburton,Indiana Pacers,,True,,base print run /25
+14,Sneaker Spotlight Signatures International,Zion Williamson,New Orleans Pelicans,,True,,base print run /25
+15,Sneaker Spotlight Signatures International,Ja Morant,Memphis Grizzlies,,True,,base print run /25
+1,Spotlight Signatures Horizontal,Jared McCain,Philadelphia 76ers,True,True,,base print run /99
+2,Spotlight Signatures Horizontal,Dalton Knecht,Los Angeles Lakers,True,True,,base print run /99
+3,Spotlight Signatures Horizontal,Reed Sheppard,Houston Rockets,True,True,,base print run /99
+4,Spotlight Signatures Horizontal,Shai Gilgeous-Alexander,Oklahoma City Thunder,,True,,base print run /75
+5,Spotlight Signatures Horizontal,Anthony Davis,Los Angeles Lakers,,True,,base print run /75
+6,Spotlight Signatures Horizontal,Damian Lillard,Milwaukee Bucks,,True,,base print run /99
+7,Spotlight Signatures Horizontal,Ja Morant,Memphis Grizzlies,,True,,base print run /99
+8,Spotlight Signatures Horizontal,Giannis Antetokounmpo,Milwaukee Bucks,,True,,base print run /49
+9,Spotlight Signatures Horizontal,De'Aaron Fox,Sacramento Kings,,True,,base print run /99
+10,Spotlight Signatures Horizontal,Steve Nash,Phoenix Suns,,True,,base print run /99
+11,Spotlight Signatures Horizontal,Klay Thompson,Dallas Mavericks,,True,,base print run /25
+12,Spotlight Signatures Horizontal,Joe Johnson,Brooklyn Nets,,True,,base print run /99
+13,Spotlight Signatures Horizontal,Bub Carrington,Washington Wizards,True,True,,base print run /99
+14,Spotlight Signatures Horizontal,Derrick Rose,Chicago Bulls,,True,,base print run /49
+15,Spotlight Signatures Horizontal,Zion Williamson,New Orleans Pelicans,,True,,base print run /99
+16,Spotlight Signatures Horizontal,Amar'e Stoudemire,Phoenix Suns,,True,,base print run /99
+17,Spotlight Signatures Horizontal,Paolo Banchero,Orlando Magic,,True,,base print run /99
+18,Spotlight Signatures Horizontal,Allen Iverson,Philadelphia 76ers,,True,,base print run /99
+19,Spotlight Signatures Horizontal,Hakeem Olajuwon,Houston Rockets,,True,,base print run /99
+20,Spotlight Signatures Horizontal,Jamal Murray,Denver Nuggets,,True,,base print run /99
+1,Spotlight Signatures Vertical,Matas Buzelis,Chicago Bulls,True,True,,base print run /99
+2,Spotlight Signatures Vertical,Donovan Clingan,Portland Trail Blazers,True,True,,base print run /99
+3,Spotlight Signatures Vertical,Zach Edey,Memphis Grizzlies,True,True,,base print run /99
+4,Spotlight Signatures Vertical,Tidjane Salaun,Charlotte Hornets,True,True,,base print run /99
+5,Spotlight Signatures Vertical,Stephen Curry,Golden State Warriors,,True,,base print run /25
+6,Spotlight Signatures Vertical,Paul Pierce,Boston Celtics,,True,,base print run /99
+7,Spotlight Signatures Vertical,Paul George,Philadelphia 76ers,,True,,base print run /99
+8,Spotlight Signatures Vertical,Donovan Mitchell,Cleveland Cavaliers,,True,,base print run /99
+9,Spotlight Signatures Vertical,Pascal Siakam,Indiana Pacers,,True,,base print run /99
+10,Spotlight Signatures Vertical,Dirk Nowitzki,Dallas Mavericks,,True,,base print run /49
+11,Spotlight Signatures Vertical,Ja'Kobe Walter,Toronto Raptors,True,True,,base print run /99
+12,Spotlight Signatures Vertical,Ray Allen,Milwaukee Bucks,,True,,base print run /99
+13,Spotlight Signatures Vertical,Carmelo Anthony,New York Knicks,,True,,base print run /99
+14,Spotlight Signatures Vertical,Tyrese Haliburton,Indiana Pacers,,True,,base print run /75
+15,Spotlight Signatures Vertical,Pau Gasol,Los Angeles Lakers,,True,,base print run /99
+16,Spotlight Signatures Vertical,David Robinson,San Antonio Spurs,,True,,base print run /99
+17,Spotlight Signatures Vertical,Tyrese Maxey,Philadelphia 76ers,,True,,base print run /99
+18,Spotlight Signatures Vertical,Jeremy Lin,Houston Rockets,,True,,base print run /75
+19,Spotlight Signatures Vertical,Bam Adebayo,Miami Heat,,True,,base print run /75
+20,Spotlight Signatures Vertical,Luka Doncic,Dallas Mavericks,,True,,base print run /49
+1,Starring Role,Paolo Banchero,Orlando Magic,,True,,base print run /49
+2,Starring Role,Tyrese Maxey,Philadelphia 76ers,,True,,base print run /49
+3,Starring Role,Chet Holmgren,Oklahoma City Thunder,,True,,base print run /49
+4,Starring Role,Nikola Jokic,Denver Nuggets,,True,,base print run /25
+5,Starring Role,Larry Bird,Boston Celtics,,True,,base print run /49
+6,Starring Role,Tracy McGrady,Orlando Magic,,True,,base print run /25
+7,Starring Role,Shaquille O'Neal,Los Angeles Lakers,,True,,base print run /49
+8,Starring Role,Allen Iverson,Philadelphia 76ers,,True,,base print run /49
+9,Starring Role,Ja Morant,Memphis Grizzlies,,True,,base print run /25
+10,Starring Role,Jalen Brunson,New York Knicks,,True,,base print run /49
+1,Box Office Memorabilia,Jalen Williams,Oklahoma City Thunder,,,True,
+2,Box Office Memorabilia,Jabari Smith Jr.,Houston Rockets,,,True,
+3,Box Office Memorabilia,Shaedon Sharpe,Portland Trail Blazers,,,True,
+4,Box Office Memorabilia,DeMar DeRozan,Sacramento Kings,,,True,
+5,Box Office Memorabilia,LeBron James,Los Angeles Lakers,,,True,
+6,Box Office Memorabilia,Victor Wembanyama,San Antonio Spurs,,,True,
+7,Box Office Memorabilia,Joel Embiid,Philadelphia 76ers,,,True,
+8,Box Office Memorabilia,Jayson Tatum,Boston Celtics,,,True,
+9,Box Office Memorabilia,Draymond Green,Golden State Warriors,,,True,
+10,Box Office Memorabilia,LaMelo Ball,Charlotte Hornets,,,True,
+11,Box Office Memorabilia,Brandon Miller,Charlotte Hornets,,,True,
+12,Box Office Memorabilia,Bam Adebayo,Miami Heat,,,True,
+13,Box Office Memorabilia,Karl-Anthony Towns,New York Knicks,,,True,
+14,Box Office Memorabilia,Jaren Jackson Jr.,Memphis Grizzlies,,,True,
+15,Box Office Memorabilia,Scottie Barnes,Toronto Raptors,,,True,
+16,Box Office Memorabilia,Nikola Vucevic,Chicago Bulls,,,True,
+17,Box Office Memorabilia,Khris Middleton,Milwaukee Bucks,,,True,
+18,Box Office Memorabilia,Josh Giddey,Chicago Bulls,,,True,
+19,Box Office Memorabilia,Dereck Lively II,Dallas Mavericks,,,True,
+20,Box Office Memorabilia,Michael Porter Jr.,Denver Nuggets,,,True,
+21,Box Office Memorabilia,Ausar Thompson,Detroit Pistons,,,True,
+22,Box Office Memorabilia,Anthony Davis,Los Angeles Lakers,,,True,
+23,Box Office Memorabilia,Ja Morant,Memphis Grizzlies,,,True,
+24,Box Office Memorabilia,CJ McCollum,New Orleans Pelicans,,,True,
+25,Box Office Memorabilia,Paul George,Philadelphia 76ers,,,True,
+26,Box Office Memorabilia,Darius Garland,Cleveland Cavaliers,,,True,
+27,Box Office Memorabilia,Kyrie Irving,Dallas Mavericks,,,True,
+28,Box Office Memorabilia,Paul Pierce,Boston Celtics,,,True,
+30,Box Office Memorabilia,Tayshaun Prince,Detroit Pistons,,,True,
+1,Casting Call Memorabilia,Bronny James Jr.,Los Angeles Lakers,True,,True,
+2,Casting Call Memorabilia,Tidjane Salaun,Charlotte Hornets,True,,True,
+3,Casting Call Memorabilia,Matas Buzelis,Chicago Bulls,True,,True,
+4,Casting Call Memorabilia,Devin Carter,Sacramento Kings,True,,True,
+5,Casting Call Memorabilia,Nikola Topic,Oklahoma City Thunder,True,,True,
+6,Casting Call Memorabilia,Jared McCain,Philadelphia 76ers,True,,True,
+7,Casting Call Memorabilia,Donovan Clingan,Portland Trail Blazers,True,,True,
+8,Casting Call Memorabilia,Tristan da Silva,Orlando Magic,True,,True,
+9,Casting Call Memorabilia,Dalton Knecht,Los Angeles Lakers,True,,True,
+10,Casting Call Memorabilia,Rob Dillingham,Minnesota Timberwolves,True,,True,
+11,Casting Call Memorabilia,Kyshawn George,Washington Wizards,True,,True,
+12,Casting Call Memorabilia,Ja'Kobe Walter,Toronto Raptors,True,,True,
+13,Casting Call Memorabilia,Bub Carrington,Washington Wizards,True,,True,
+14,Casting Call Memorabilia,Pacome Dadiet,New York Knicks,True,,True,
+15,Casting Call Memorabilia,Alexandre Sarr,Washington Wizards,True,,True,
+16,Casting Call Memorabilia,Dillon Jones,Oklahoma City Thunder,True,,True,
+17,Casting Call Memorabilia,Zach Edey,Memphis Grizzlies,True,,True,
+18,Casting Call Memorabilia,Kel'el Ware,Miami Heat,True,,True,
+19,Casting Call Memorabilia,Jaylon Tyson,Cleveland Cavaliers,True,,True,
+20,Casting Call Memorabilia,Reed Sheppard,Houston Rockets,True,,True,
+21,Casting Call Memorabilia,Terrence Shannon Jr.,Minnesota Timberwolves,True,,True,
+22,Casting Call Memorabilia,Yves Missi,New Orleans Pelicans,True,,True,
+23,Casting Call Memorabilia,Cody Williams,Utah Jazz,True,,True,
+24,Casting Call Memorabilia,DaRon Holmes II,Denver Nuggets,True,,True,
+25,Casting Call Memorabilia,Stephon Castle,San Antonio Spurs,True,,True,
+26,Casting Call Memorabilia,AJ Johnson,Milwaukee Bucks,True,,True,
+27,Casting Call Memorabilia,Isaiah Collier,Utah Jazz,True,,True,
+28,Casting Call Memorabilia,Ron Holland II,Detroit Pistons,True,,True,
+29,Casting Call Memorabilia,Baylor Scheierman,Boston Celtics,True,,True,
+30,Casting Call Memorabilia,Zaccharie Risacher,Atlanta Hawks,True,,True,
+1,Elegant Decor Rookie Jerseys,Reed Sheppard,Houston Rockets,True,,True,
+2,Elegant Decor Rookie Jerseys,Stephon Castle,San Antonio Spurs,True,,True,
+3,Elegant Decor Rookie Jerseys,Devin Carter,Sacramento Kings,True,,True,
+4,Elegant Decor Rookie Jerseys,Kel'el Ware,Miami Heat,True,,True,
+5,Elegant Decor Rookie Jerseys,Rob Dillingham,Minnesota Timberwolves,True,,True,
+6,Elegant Decor Rookie Jerseys,Jared McCain,Philadelphia 76ers,True,,True,
+7,Elegant Decor Rookie Jerseys,Nikola Topic,Oklahoma City Thunder,True,,True,
+8,Elegant Decor Rookie Jerseys,Dalton Knecht,Los Angeles Lakers,True,,True,
+9,Elegant Decor Rookie Jerseys,Zaccharie Risacher,Atlanta Hawks,True,,True,
+10,Elegant Decor Rookie Jerseys,Bub Carrington,Washington Wizards,True,,True,
+11,Elegant Decor Rookie Jerseys,Zach Edey,Memphis Grizzlies,True,,True,
+12,Elegant Decor Rookie Jerseys,Tristan da Silva,Orlando Magic,True,,True,
+13,Elegant Decor Rookie Jerseys,Yves Missi,New Orleans Pelicans,True,,True,
+14,Elegant Decor Rookie Jerseys,DaRon Holmes II,Denver Nuggets,True,,True,
+15,Elegant Decor Rookie Jerseys,Alexandre Sarr,Washington Wizards,True,,True,
+16,Elegant Decor Rookie Jerseys,Bronny James Jr.,Los Angeles Lakers,True,,True,
+17,Elegant Decor Rookie Jerseys,Ron Holland II,Detroit Pistons,True,,True,
+18,Elegant Decor Rookie Jerseys,AJ Johnson,Milwaukee Bucks,True,,True,
+19,Elegant Decor Rookie Jerseys,Pacome Dadiet,New York Knicks,True,,True,
+20,Elegant Decor Rookie Jerseys,Terrence Shannon Jr.,Minnesota Timberwolves,True,,True,
+21,Elegant Decor Rookie Jerseys,Cody Williams,Utah Jazz,True,,True,
+22,Elegant Decor Rookie Jerseys,Isaiah Collier,Utah Jazz,True,,True,
+23,Elegant Decor Rookie Jerseys,Kyshawn George,Washington Wizards,True,,True,
+24,Elegant Decor Rookie Jerseys,Tidjane Salaun,Charlotte Hornets,True,,True,
+25,Elegant Decor Rookie Jerseys,Dillon Jones,Oklahoma City Thunder,True,,True,
+26,Elegant Decor Rookie Jerseys,Baylor Scheierman,Boston Celtics,True,,True,
+27,Elegant Decor Rookie Jerseys,Matas Buzelis,Chicago Bulls,True,,True,
+28,Elegant Decor Rookie Jerseys,Ja'Kobe Walter,Toronto Raptors,True,,True,
+29,Elegant Decor Rookie Jerseys,Jaylon Tyson,Cleveland Cavaliers,True,,True,
+30,Elegant Decor Rookie Jerseys,Donovan Clingan,Portland Trail Blazers,True,,True,
+1,Game Night Jerseys,Bam Adebayo,Miami Heat,,,True,base print run /99
+2,Game Night Jerseys,Jayson Tatum,Boston Celtics,,,True,base print run /99
+3,Game Night Jerseys,LeBron James,Los Angeles Lakers,,,True,base print run /99
+4,Game Night Jerseys,Victor Wembanyama,San Antonio Spurs,,,True,base print run /99
+5,Game Night Jerseys,LeBron James,Cleveland Cavaliers,,,True,base print run /68
+6,Game Night Jerseys,Kevin Durant,Phoenix Suns,,,True,base print run /99
+7,Game Night Jerseys,Trae Young,Atlanta Hawks,,,True,base print run /99
+8,Game Night Jerseys,Jaylen Brown,Boston Celtics,,,True,base print run /99
+9,Game Night Jerseys,Darius Garland,Cleveland Cavaliers,,,True,base print run /99
+10,Game Night Jerseys,Cade Cunningham,Detroit Pistons,,,True,base print run /99
+11,Game Night Jerseys,Jimmy Butler III,Miami Heat,,,True,base print run /99
+12,Game Night Jerseys,Giannis Antetokounmpo,Milwaukee Bucks,,,True,base print run /99
+13,Game Night Jerseys,Zion Williamson,New Orleans Pelicans,,,True,base print run /99
+14,Game Night Jerseys,Derrick Rose,Chicago Bulls,,,True,base print run /80
+15,Game Night Jerseys,DeMar DeRozan,Chicago Bulls,,,True,base print run /99
+16,Game Night Jerseys,Paolo Banchero,Orlando Magic,,,True,base print run /99
+17,Game Night Jerseys,Stephen Curry,Golden State Warriors,,,True,base print run /99
+18,Game Night Jerseys,LaMelo Ball,Charlotte Hornets,,,True,base print run /99
+19,Game Night Jerseys,Jalen Williams,Oklahoma City Thunder,,,True,base print run /99
+20,Game Night Jerseys,Tim Duncan,San Antonio Spurs,,,True,base print run /99
+1,Icon Materials International,Tim Duncan,San Antonio Spurs,,,True,
+2,Icon Materials International,Derrick Rose,Chicago Bulls,,,True,
+3,Icon Materials International,Steve Nash,Phoenix Suns,,,True,
+4,Icon Materials International,Carmelo Anthony,New York Knicks,,,True,
+5,Icon Materials International,Dirk Nowitzki,Dallas Mavericks,,,True,
+6,Icon Materials International,Tony Parker,San Antonio Spurs,,,True,
+7,Icon Materials International,Manu Ginobili,San Antonio Spurs,,,True,
+8,Icon Materials International,Patrick Ewing,New York Knicks,,,True,
+9,Icon Materials International,Rajon Rondo,Boston Celtics,,,True,
+10,Icon Materials International,Kevin McHale,Boston Celtics,,,True,
+11,Icon Materials International,David Robinson,San Antonio Spurs,,,True,
+12,Icon Materials International,Vince Carter,Toronto Raptors,,,True,
+13,Icon Materials International,Amar'e Stoudemire,Phoenix Suns,,,True,
+14,Icon Materials International,Karl Malone,Utah Jazz,,,True,
+15,Icon Materials International,LaMarcus Aldridge,San Antonio Spurs,,,True,
+1,Jumbo Material,Joel Embiid,Philadelphia 76ers,,,True,base print run /99
+2,Jumbo Material,Jayson Tatum,Boston Celtics,,,True,base print run /99
+3,Jumbo Material,LeBron James,Los Angeles Lakers,,,True,base print run /99
+4,Jumbo Material,Devin Booker,Phoenix Suns,,,True,base print run /99
+5,Jumbo Material,Kyrie Irving,Dallas Mavericks,,,True,base print run /99
+6,Jumbo Material,Jaylen Brown,Boston Celtics,,,True,base print run /99
+7,Jumbo Material,Mikal Bridges,New York Knicks,,,True,base print run /99
+8,Jumbo Material,Kawhi Leonard,Los Angeles Clippers,,,True,base print run /49
+9,Jumbo Material,Tyler Herro,Miami Heat,,,True,base print run /99
+10,Jumbo Material,Bam Adebayo,Miami Heat,,,True,base print run /99
+11,Jumbo Material,Harrison Barnes,San Antonio Spurs,,,True,base print run /99
+12,Jumbo Material,Victor Wembanyama,San Antonio Spurs,,,True,base print run /99
+13,Jumbo Material,Immanuel Quickley,Toronto Raptors,,,True,base print run /99
+14,Jumbo Material,Jordan Poole,Washington Wizards,,,True,base print run /99
+15,Jumbo Material,Jimmy Butler III,Miami Heat,,,True,base print run /99
+16,Jumbo Material,Scoot Henderson,Portland Trail Blazers,,,True,base print run /99
+17,Jumbo Material,Brandon Miller,Charlotte Hornets,,,True,base print run /99
+18,Jumbo Material,LaMelo Ball,Charlotte Hornets,,,True,base print run /99
+19,Jumbo Material,Darius Garland,Cleveland Cavaliers,,,True,base print run /99
+20,Jumbo Material,Kyle Kuzma,Washington Wizards,,,True,base print run /99
+21,Jumbo Material,Clint Capela,Atlanta Hawks,,,True,base print run /99
+22,Jumbo Material,Derrick White,Boston Celtics,,,True,base print run /99
+23,Jumbo Material,Ben Simmons,Brooklyn Nets,,,True,base print run /99
+24,Jumbo Material,Coby White,Chicago Bulls,,,True,base print run /99
+25,Jumbo Material,Klay Thompson,Dallas Mavericks,,,True,base print run /99
+26,Jumbo Material,Jaden Ivey,Detroit Pistons,,,True,base print run /99
+27,Jumbo Material,Khris Middleton,Milwaukee Bucks,,,True,base print run /99
+28,Jumbo Material,Bennedict Mathurin,Indiana Pacers,,,True,base print run /99
+29,Jumbo Material,Jalen Suggs,Orlando Magic,,,True,base print run /99
+30,Jumbo Material,John Collins,Utah Jazz,,,True,base print run /99
+31,Jumbo Material,DeMar DeRozan,Sacramento Kings,,,True,base print run /99
+32,Jumbo Material,Ayo Dosunmu,Chicago Bulls,,,True,base print run /99
+33,Jumbo Material,Jaden Hardy,Dallas Mavericks,,,True,base print run /99
+34,Jumbo Material,Jalen Duren,Detroit Pistons,,,True,base print run /99
+35,Jumbo Material,Rui Hachimura,Los Angeles Lakers,,,True,base print run /99
+36,Jumbo Material,Jalen Williams,Oklahoma City Thunder,,,True,base print run /99
+37,Jumbo Material,Cole Anthony,Orlando Magic,,,True,base print run /99
+38,Jumbo Material,Desmond Bane,Memphis Grizzlies,,,True,base print run /99
+39,Jumbo Material,Cade Cunningham,Detroit Pistons,,,True,base print run /99
+40,Jumbo Material,Jordan Clarkson,Utah Jazz,,,True,base print run /99
+41,Jumbo Material,Draymond Green,Golden State Warriors,,,True,base print run /75
+42,Jumbo Material,Zach LaVine,Chicago Bulls,,,True,base print run /99
+43,Jumbo Material,Jarrett Allen,Cleveland Cavaliers,,,True,base print run /99
+44,Jumbo Material,Cameron Thomas,Brooklyn Nets,,,True,base print run /99
+45,Jumbo Material,Jalen Johnson,Atlanta Hawks,,,True,base print run /99
+46,Jumbo Material,Cason Wallace,Oklahoma City Thunder,,,True,base print run /99
+47,Jumbo Material,Marcus Smart,Memphis Grizzlies,,,True,base print run /99
+48,Jumbo Material,Chet Holmgren,Oklahoma City Thunder,,,True,base print run /99
+49,Jumbo Material,Nikola Vucevic,Chicago Bulls,,,True,base print run /99
+50,Jumbo Material,Jerami Grant,Portland Trail Blazers,,,True,"base print run /1; no base version, 1/1"
+51,Jumbo Material,Keegan Murray,Sacramento Kings,,,True,base print run /99
+52,Jumbo Material,Lauri Markkanen,Utah Jazz,,,True,base print run /99
+53,Jumbo Material,Anthony Black,Orlando Magic,,,True,base print run /99
+54,Jumbo Material,Christian Braun,Denver Nuggets,,,True,base print run /99
+55,Jumbo Material,Derrick Jones Jr.,Los Angeles Clippers,,,True,base print run /99
+56,Jumbo Material,Dyson Daniels,Atlanta Hawks,,,True,base print run /99
+57,Jumbo Material,Evan Mobley,Cleveland Cavaliers,,,True,base print run /99
+58,Jumbo Material,GG Jackson II,Memphis Grizzlies,,,True,base print run /99
+59,Jumbo Material,Harrison Barnes,San Antonio Spurs,,,True,base print run /99
+60,Jumbo Material,Bogdan Bogdanovic,Los Angeles Clippers,,,True,base print run /99
+1,Lights Camera Action! International,Kawhi Leonard,Los Angeles Clippers,,,True,
+2,Lights Camera Action! International,Victor Wembanyama,San Antonio Spurs,,,True,
+3,Lights Camera Action! International,LeBron James,Los Angeles Lakers,,,True,
+4,Lights Camera Action! International,Jayson Tatum,Boston Celtics,,,True,
+5,Lights Camera Action! International,Kevin Durant,Phoenix Suns,,,True,
+6,Lights Camera Action! International,Devin Booker,Phoenix Suns,,,True,
+7,Lights Camera Action! International,Jimmy Butler III,Miami Heat,,,True,
+8,Lights Camera Action! International,Jaylen Brown,Boston Celtics,,,True,
+9,Lights Camera Action! International,Joel Embiid,Philadelphia 76ers,,,True,
+10,Lights Camera Action! International,Jamal Murray,Denver Nuggets,,,True,
+11,Lights Camera Action! International,De'Aaron Fox,Sacramento Kings,,,True,
+12,Lights Camera Action! International,Tyrese Maxey,Philadelphia 76ers,,,True,
+13,Lights Camera Action! International,Jalen Williams,Oklahoma City Thunder,,,True,
+14,Lights Camera Action! International,Kyrie Irving,Dallas Mavericks,,,True,
+15,Lights Camera Action! International,Kel'el Ware,Miami Heat,True,,True,
+16,Lights Camera Action! International,Ja'Kobe Walter,Toronto Raptors,True,,True,
+17,Lights Camera Action! International,Nikola Topic,Oklahoma City Thunder,True,,True,
+18,Lights Camera Action! International,Jared McCain,Philadelphia 76ers,True,,True,
+19,Lights Camera Action! International,Ron Holland II,Detroit Pistons,True,,True,
+20,Lights Camera Action! International,Stephon Castle,San Antonio Spurs,True,,True,
+21,Lights Camera Action! International,Rob Dillingham,Minnesota Timberwolves,True,,True,
+22,Lights Camera Action! International,Dalton Knecht,Los Angeles Lakers,True,,True,
+23,Lights Camera Action! International,Reed Sheppard,Houston Rockets,True,,True,
+24,Lights Camera Action! International,Cody Williams,Utah Jazz,True,,True,
+25,Lights Camera Action! International,Zach Edey,Memphis Grizzlies,True,,True,
+26,Lights Camera Action! International,Bronny James Jr.,Los Angeles Lakers,True,,True,
+27,Lights Camera Action! International,Alexandre Sarr,Washington Wizards,True,,True,
+28,Lights Camera Action! International,Zaccharie Risacher,Atlanta Hawks,True,,True,
+29,Lights Camera Action! International,Matas Buzelis,Chicago Bulls,True,,True,
+30,Lights Camera Action! International,Donovan Clingan,Portland Trail Blazers,True,,True,
+1,Logoman,Derrick Rose,Chicago Bulls,,,True,all cards 1/1 (card #29 not used in numbering)
+2,Logoman,LeBron James,Los Angeles Lakers,,,True,all cards 1/1 (card #29 not used in numbering)
+3,Logoman,Victor Wembanyama,San Antonio Spurs,,,True,all cards 1/1 (card #29 not used in numbering)
+4,Logoman,Devin Booker,Phoenix Suns,,,True,all cards 1/1 (card #29 not used in numbering)
+5,Logoman,James Harden,Brooklyn Nets,,,True,all cards 1/1 (card #29 not used in numbering)
+6,Logoman,Joel Embiid,Philadelphia 76ers,,,True,all cards 1/1 (card #29 not used in numbering)
+7,Logoman,Kyrie Irving,Dallas Mavericks,,,True,all cards 1/1 (card #29 not used in numbering)
+8,Logoman,Jimmy Butler III,Miami Heat,,,True,all cards 1/1 (card #29 not used in numbering)
+9,Logoman,Jaylen Brown,Boston Celtics,,,True,all cards 1/1 (card #29 not used in numbering)
+10,Logoman,Jeremy Lin,Atlanta Hawks,,,True,all cards 1/1 (card #29 not used in numbering)
+11,Logoman,DeMar DeRozan,Chicago Bulls,,,True,all cards 1/1 (card #29 not used in numbering)
+12,Logoman,Tyler Herro,Miami Heat,,,True,all cards 1/1 (card #29 not used in numbering)
+13,Logoman,Carmelo Anthony,New York Knicks,,,True,all cards 1/1 (card #29 not used in numbering)
+14,Logoman,DeMarcus Cousins,Sacramento Kings,,,True,all cards 1/1 (card #29 not used in numbering)
+15,Logoman,Joe Johnson,Brooklyn Nets,,,True,all cards 1/1 (card #29 not used in numbering)
+16,Logoman,Rajon Rondo,Boston Celtics,,,True,all cards 1/1 (card #29 not used in numbering)
+17,Logoman,Russell Westbrook,Los Angeles Clippers,,,True,all cards 1/1 (card #29 not used in numbering)
+18,Logoman,Bam Adebayo,Miami Heat,,,True,all cards 1/1 (card #29 not used in numbering)
+19,Logoman,LaMarcus Aldridge,San Antonio Spurs,,,True,all cards 1/1 (card #29 not used in numbering)
+20,Logoman,Chris Andersen,Denver Nuggets,,,True,all cards 1/1 (card #29 not used in numbering)
+21,Logoman,Pascal Siakam,Indiana Pacers,,,True,all cards 1/1 (card #29 not used in numbering)
+22,Logoman,Karl-Anthony Towns,New York Knicks,,,True,all cards 1/1 (card #29 not used in numbering)
+23,Logoman,Julius Randle,Minnesota Timberwolves,,,True,all cards 1/1 (card #29 not used in numbering)
+24,Logoman,Bradley Beal,Washington Wizards,,,True,all cards 1/1 (card #29 not used in numbering)
+25,Logoman,OG Anunoby,New York Knicks,,,True,all cards 1/1 (card #29 not used in numbering)
+26,Logoman,Darius Garland,Cleveland Cavaliers,,,True,all cards 1/1 (card #29 not used in numbering)
+27,Logoman,Scoot Henderson,Portland Trail Blazers,,,True,all cards 1/1 (card #29 not used in numbering)
+28,Logoman,Jared McCain,Philadelphia 76ers,True,,True,all cards 1/1 (card #29 not used in numbering)
+30,Logoman,Tristan da Silva,Orlando Magic,True,,True,all cards 1/1 (card #29 not used in numbering)
+31,Logoman,Ja'Kobe Walter,Toronto Raptors,True,,True,all cards 1/1 (card #29 not used in numbering)
+32,Logoman,Bronny James Jr.,Los Angeles Lakers,True,,True,all cards 1/1 (card #29 not used in numbering)
+33,Logoman,Matas Buzelis,Chicago Bulls,True,,True,all cards 1/1 (card #29 not used in numbering)
+34,Logoman,Nikola Topic,Oklahoma City Thunder,True,,True,all cards 1/1 (card #29 not used in numbering)
+35,Logoman,Devin Carter,Sacramento Kings,True,,True,all cards 1/1 (card #29 not used in numbering)
+36,Logoman,Cody Williams,Utah Jazz,True,,True,all cards 1/1 (card #29 not used in numbering)
+37,Logoman,Zach Edey,Memphis Grizzlies,True,,True,all cards 1/1 (card #29 not used in numbering)
+38,Logoman,Alexandre Sarr,Washington Wizards,True,,True,all cards 1/1 (card #29 not used in numbering)
+39,Logoman,Reed Sheppard,Houston Rockets,True,,True,all cards 1/1 (card #29 not used in numbering)
+40,Logoman,Stephon Castle,San Antonio Spurs,True,,True,all cards 1/1 (card #29 not used in numbering)
+41,Logoman,Tidjane Salaun,Charlotte Hornets,True,,True,all cards 1/1 (card #29 not used in numbering)
+42,Logoman,Rob Dillingham,Minnesota Timberwolves,True,,True,all cards 1/1 (card #29 not used in numbering)
+43,Logoman,Ron Holland II,Detroit Pistons,True,,True,all cards 1/1 (card #29 not used in numbering)
+44,Logoman,Donovan Clingan,Portland Trail Blazers,True,,True,all cards 1/1 (card #29 not used in numbering)
+45,Logoman,Zaccharie Risacher,Atlanta Hawks,True,,True,all cards 1/1 (card #29 not used in numbering)
+1,New Wave Jerseys,Ron Holland II,Detroit Pistons,True,,True,
+2,New Wave Jerseys,Jaylon Tyson,Cleveland Cavaliers,True,,True,
+3,New Wave Jerseys,Zach Edey,Memphis Grizzlies,True,,True,
+4,New Wave Jerseys,Nikola Topic,Oklahoma City Thunder,True,,True,
+5,New Wave Jerseys,Yves Missi,New Orleans Pelicans,True,,True,
+6,New Wave Jerseys,Stephon Castle,San Antonio Spurs,True,,True,
+7,New Wave Jerseys,DaRon Holmes II,Denver Nuggets,True,,True,
+8,New Wave Jerseys,Devin Carter,Sacramento Kings,True,,True,
+9,New Wave Jerseys,Tidjane Salaun,Charlotte Hornets,True,,True,
+10,New Wave Jerseys,AJ Johnson,Milwaukee Bucks,True,,True,
+11,New Wave Jerseys,Bub Carrington,Washington Wizards,True,,True,
+12,New Wave Jerseys,Donovan Clingan,Portland Trail Blazers,True,,True,
+13,New Wave Jerseys,Kyshawn George,Washington Wizards,True,,True,
+14,New Wave Jerseys,Baylor Scheierman,Boston Celtics,True,,True,
+15,New Wave Jerseys,Kel'el Ware,Miami Heat,True,,True,
+16,New Wave Jerseys,Alexandre Sarr,Washington Wizards,True,,True,
+17,New Wave Jerseys,Pacome Dadiet,New York Knicks,True,,True,
+18,New Wave Jerseys,Jared McCain,Philadelphia 76ers,True,,True,
+19,New Wave Jerseys,Dillon Jones,Oklahoma City Thunder,True,,True,
+20,New Wave Jerseys,Reed Sheppard,Houston Rockets,True,,True,
+21,New Wave Jerseys,Dalton Knecht,Los Angeles Lakers,True,,True,
+22,New Wave Jerseys,Terrence Shannon Jr.,Minnesota Timberwolves,True,,True,
+23,New Wave Jerseys,Cody Williams,Utah Jazz,True,,True,
+24,New Wave Jerseys,Isaiah Collier,Utah Jazz,True,,True,
+25,New Wave Jerseys,Rob Dillingham,Minnesota Timberwolves,True,,True,
+26,New Wave Jerseys,Tristan da Silva,Orlando Magic,True,,True,
+27,New Wave Jerseys,Bronny James Jr.,Los Angeles Lakers,True,,True,
+28,New Wave Jerseys,Matas Buzelis,Chicago Bulls,True,,True,
+29,New Wave Jerseys,Ja'Kobe Walter,Toronto Raptors,True,,True,
+30,New Wave Jerseys,Zaccharie Risacher,Atlanta Hawks,True,,True,
+1,Opening Night Memorabilia International,Bronny James Jr.,Los Angeles Lakers,True,,True,
+2,Opening Night Memorabilia International,Tidjane Salaun,Charlotte Hornets,True,,True,
+3,Opening Night Memorabilia International,Matas Buzelis,Chicago Bulls,True,,True,
+4,Opening Night Memorabilia International,Yuki Kawamura,Memphis Grizzlies,True,,True,
+5,Opening Night Memorabilia International,Ryan Dunn,Phoenix Suns,True,,True,
+6,Opening Night Memorabilia International,Jared McCain,Philadelphia 76ers,True,,True,
+7,Opening Night Memorabilia International,Donovan Clingan,Portland Trail Blazers,True,,True,
+8,Opening Night Memorabilia International,Tristan da Silva,Orlando Magic,True,,True,
+9,Opening Night Memorabilia International,Dalton Knecht,Los Angeles Lakers,True,,True,
+10,Opening Night Memorabilia International,Rob Dillingham,Minnesota Timberwolves,True,,True,
+11,Opening Night Memorabilia International,Kyshawn George,Washington Wizards,True,,True,
+12,Opening Night Memorabilia International,Ja'Kobe Walter,Toronto Raptors,True,,True,
+13,Opening Night Memorabilia International,Bub Carrington,Washington Wizards,True,,True,
+14,Opening Night Memorabilia International,Pacome Dadiet,New York Knicks,True,,True,
+15,Opening Night Memorabilia International,Alexandre Sarr,Washington Wizards,True,,True,
+16,Opening Night Memorabilia International,Dillon Jones,Oklahoma City Thunder,True,,True,
+17,Opening Night Memorabilia International,Zach Edey,Memphis Grizzlies,True,,True,
+18,Opening Night Memorabilia International,Kel'el Ware,Miami Heat,True,,True,
+19,Opening Night Memorabilia International,Jaylon Tyson,Cleveland Cavaliers,True,,True,
+20,Opening Night Memorabilia International,Reed Sheppard,Houston Rockets,True,,True,
+21,Opening Night Memorabilia International,Terrence Shannon Jr.,Minnesota Timberwolves,True,,True,
+22,Opening Night Memorabilia International,Yves Missi,New Orleans Pelicans,True,,True,
+23,Opening Night Memorabilia International,Cody Williams,Utah Jazz,True,,True,
+24,Opening Night Memorabilia International,Jaylen Wells,Memphis Grizzlies,True,,True,
+25,Opening Night Memorabilia International,Stephon Castle,San Antonio Spurs,True,,True,
+26,Opening Night Memorabilia International,AJ Johnson,Milwaukee Bucks,True,,True,
+27,Opening Night Memorabilia International,Isaiah Collier,Utah Jazz,True,,True,
+28,Opening Night Memorabilia International,Ron Holland II,Detroit Pistons,True,,True,
+29,Opening Night Memorabilia International,Baylor Scheierman,Boston Celtics,True,,True,
+30,Opening Night Memorabilia International,Zaccharie Risacher,Atlanta Hawks,True,,True,
+1,Prequel Memorabilia,Paul George,Philadelphia 76ers,,,True,base print run /49
+2,Prequel Memorabilia,Russell Westbrook,Los Angeles Clippers,,,True,base print run /99
+3,Prequel Memorabilia,Karl-Anthony Towns,New York Knicks,,,True,base print run /99
+4,Prequel Memorabilia,Kevin Durant,Phoenix Suns,,,True,base print run /99
+5,Prequel Memorabilia,LeBron James,Cleveland Cavaliers,,,True,base print run /99
+6,Prequel Memorabilia,LeBron James,Miami Heat,,,True,base print run /99
+7,Prequel Memorabilia,Klay Thompson,Dallas Mavericks,,,True,base print run /99
+8,Prequel Memorabilia,Kawhi Leonard,Los Angeles Clippers,,,True,base print run /99
+9,Prequel Memorabilia,Josh Giddey,Chicago Bulls,,,True,base print run /99
+10,Prequel Memorabilia,Fred VanVleet,Houston Rockets,,,True,base print run /99
+11,Prequel Memorabilia,Ben Simmons,Brooklyn Nets,,,True,base print run /99
+12,Prequel Memorabilia,Anthony Davis,Los Angeles Lakers,,,True,base print run /99
+13,Prequel Memorabilia,Kyrie Irving,Dallas Mavericks,,,True,base print run /99
+14,Prequel Memorabilia,Aaron Gordon,Denver Nuggets,,,True,base print run /99
+15,Prequel Memorabilia,Lauri Markkanen,Utah Jazz,,,True,base print run /99
+16,Prequel Memorabilia,Marcus Smart,Memphis Grizzlies,,,True,base print run /99
+17,Prequel Memorabilia,RJ Barrett,Toronto Raptors,,,True,base print run /99
+18,Prequel Memorabilia,Dejounte Murray,New Orleans Pelicans,,,True,base print run /99
+19,Prequel Memorabilia,Andrew Wiggins,Miami Heat,,,True,base print run /99
+20,Prequel Memorabilia,Derrick Rose,Chicago Bulls,,,True,base print run /99
+1,Rookie Jumbo Material,Ja'Kobe Walter,Toronto Raptors,True,,True,
+2,Rookie Jumbo Material,Matas Buzelis,Chicago Bulls,True,,True,
+3,Rookie Jumbo Material,Yves Missi,New Orleans Pelicans,True,,True,
+4,Rookie Jumbo Material,Kyshawn George,Washington Wizards,True,,True,
+5,Rookie Jumbo Material,Donovan Clingan,Portland Trail Blazers,True,,True,
+6,Rookie Jumbo Material,Ryan Dunn,Phoenix Suns,True,,True,
+7,Rookie Jumbo Material,Jonathan Mogbo,Toronto Raptors,True,,True,
+8,Rookie Jumbo Material,Nikola Topic,Oklahoma City Thunder,True,,True,
+9,Rookie Jumbo Material,Kyle Filipowski,Utah Jazz,True,,True,
+10,Rookie Jumbo Material,Alexandre Sarr,Washington Wizards,True,,True,
+11,Rookie Jumbo Material,Isaiah Collier,Utah Jazz,True,,True,
+12,Rookie Jumbo Material,Jared McCain,Philadelphia 76ers,True,,True,
+13,Rookie Jumbo Material,Tyler Smith,Detroit Pistons,True,,True,
+14,Rookie Jumbo Material,Baylor Scheierman,Boston Celtics,True,,True,
+15,Rookie Jumbo Material,Zaccharie Risacher,Atlanta Hawks,True,,True,
+16,Rookie Jumbo Material,Pacome Dadiet,New York Knicks,True,,True,
+17,Rookie Jumbo Material,DaRon Holmes II,Denver Nuggets,True,,True,
+18,Rookie Jumbo Material,Dalton Knecht,Los Angeles Lakers,True,,True,
+19,Rookie Jumbo Material,Johnny Furphy,Indiana Pacers,True,,True,
+20,Rookie Jumbo Material,Stephon Castle,San Antonio Spurs,True,,True,
+21,Rookie Jumbo Material,Cam Christie,Los Angeles Clippers,True,,True,
+22,Rookie Jumbo Material,AJ Johnson,Milwaukee Bucks,True,,True,
+23,Rookie Jumbo Material,Reed Sheppard,Houston Rockets,True,,True,
+24,Rookie Jumbo Material,Zach Edey,Memphis Grizzlies,True,,True,
+25,Rookie Jumbo Material,Jamal Shead,Toronto Raptors,True,,True,
+26,Rookie Jumbo Material,Ron Holland II,Detroit Pistons,True,,True,
+27,Rookie Jumbo Material,Dillon Jones,Oklahoma City Thunder,True,,True,
+28,Rookie Jumbo Material,Tyler Kolek,New York Knicks,True,,True,
+29,Rookie Jumbo Material,Devin Carter,Sacramento Kings,True,,True,
+30,Rookie Jumbo Material,Bronny James Jr.,Los Angeles Lakers,True,,True,
+31,Rookie Jumbo Material,Tidjane Salaun,Charlotte Hornets,True,,True,
+32,Rookie Jumbo Material,Terrence Shannon Jr.,Minnesota Timberwolves,True,,True,
+33,Rookie Jumbo Material,Tristan da Silva,Orlando Magic,True,,True,
+34,Rookie Jumbo Material,Bub Carrington,Washington Wizards,True,,True,
+35,Rookie Jumbo Material,Cody Williams,Utah Jazz,True,,True,
+36,Rookie Jumbo Material,Adem Bona,Philadelphia 76ers,True,,True,
+37,Rookie Jumbo Material,KJ Simpson,Charlotte Hornets,True,,True,
+38,Rookie Jumbo Material,Kel'el Ware,Miami Heat,True,,True,
+39,Rookie Jumbo Material,Jaylon Tyson,Cleveland Cavaliers,True,,True,
+40,Rookie Jumbo Material,Rob Dillingham,Minnesota Timberwolves,True,,True,
+1,Screenplay Jerseys,Jrue Holiday,Boston Celtics,,,True,base print run /99
+2,Screenplay Jerseys,Joel Embiid,Philadelphia 76ers,,,True,base print run /99
+3,Screenplay Jerseys,Kevin Durant,Phoenix Suns,,,True,base print run /99
+4,Screenplay Jerseys,Trae Young,Atlanta Hawks,,,True,base print run /99
+5,Screenplay Jerseys,Victor Wembanyama,San Antonio Spurs,,,True,base print run /99
+6,Screenplay Jerseys,LeBron James,Los Angeles Lakers,,,True,base print run /99
+7,Screenplay Jerseys,Brandon Miller,Charlotte Hornets,,,True,base print run /99
+8,Screenplay Jerseys,DeMar DeRozan,Sacramento Kings,,,True,base print run /99
+9,Screenplay Jerseys,LaMelo Ball,Charlotte Hornets,,,True,base print run /99
+10,Screenplay Jerseys,Scoot Henderson,Portland Trail Blazers,,,True,base print run /99
+11,Screenplay Jerseys,Ben Simmons,Brooklyn Nets,,,True,base print run /99
+12,Screenplay Jerseys,Darius Garland,Cleveland Cavaliers,,,True,base print run /99
+13,Screenplay Jerseys,Jalen Green,Houston Rockets,,,True,base print run /99
+14,Screenplay Jerseys,Tyler Herro,Miami Heat,,,True,base print run /99
+15,Screenplay Jerseys,Evan Mobley,Cleveland Cavaliers,,,True,base print run /99
+16,Screenplay Jerseys,Jaylen Brown,Boston Celtics,,,True,base print run /99
+17,Screenplay Jerseys,Kyrie Irving,Dallas Mavericks,,,True,base print run /99
+18,Screenplay Jerseys,Rui Hachimura,Los Angeles Lakers,,,True,base print run /99
+19,Screenplay Jerseys,Jayson Tatum,Boston Celtics,,,True,base print run /99
+20,Screenplay Jerseys,Bennedict Mathurin,Indiana Pacers,,,True,base print run /99
+21,Screenplay Jerseys,Collin Sexton,Utah Jazz,,,True,base print run /99
+22,Screenplay Jerseys,Jalen Williams,Oklahoma City Thunder,,,True,base print run /99
+23,Screenplay Jerseys,Cameron Thomas,Brooklyn Nets,,,True,base print run /99
+24,Screenplay Jerseys,Nikola Vucevic,Chicago Bulls,,,True,base print run /99
+25,Screenplay Jerseys,Devin Vassell,San Antonio Spurs,,,True,base print run /99
+26,Screenplay Jerseys,Domantas Sabonis,Sacramento Kings,,,True,base print run /99
+27,Screenplay Jerseys,Amen Thompson,Houston Rockets,,,True,base print run /99
+28,Screenplay Jerseys,Myles Turner,Indiana Pacers,,,True,base print run /99
+29,Screenplay Jerseys,Rudy Gobert,Minnesota Timberwolves,,,True,base print run /99
+30,Screenplay Jerseys,Keldon Johnson,San Antonio Spurs,,,True,base print run /99
+31,Screenplay Jerseys,Deandre Ayton,Portland Trail Blazers,,,True,base print run /99
+32,Screenplay Jerseys,Mikal Bridges,New York Knicks,,,True,base print run /99
+33,Screenplay Jerseys,John Collins,Utah Jazz,,,True,base print run /99
+34,Screenplay Jerseys,Kyle Kuzma,Washington Wizards,,,True,base print run /99
+35,Screenplay Jerseys,Kristaps Porzingis,Boston Celtics,,,True,base print run /99
+36,Screenplay Jerseys,RJ Barrett,Toronto Raptors,,,True,base print run /99
+37,Screenplay Jerseys,DeMarcus Cousins,Sacramento Kings,,,True,base print run /99
+38,Screenplay Jerseys,Grant Hill,Detroit Pistons,,,True,base print run /25
+39,Screenplay Jerseys,Zach Randolph,Memphis Grizzlies,,,True,base print run /99
+40,Screenplay Jerseys,Nate Robinson,New York Knicks,,,True,base print run /49
+1,Split-Screen Memorabilia International,Donovan Clingan; Zach Edey,Portland Trail Blazers / Memphis Grizzlies,True,,True,dual-player memorabilia card; base print run /15
+2,Split-Screen Memorabilia International,Jalen Williams; Cody Williams,Oklahoma City Thunder / Utah Jazz,True,,True,dual-player memorabilia card; base print run /15
+3,Split-Screen Memorabilia International,LeBron James; Bronny James Jr.,Los Angeles Lakers,True,,True,dual-player memorabilia card; base print run /15
+4,Split-Screen Memorabilia International,Zaccharie Risacher; Alexandre Sarr,Atlanta Hawks / Washington Wizards,True,,True,dual-player memorabilia card; base print run /15
+5,Split-Screen Memorabilia International,Reed Sheppard; Matas Buzelis,Houston Rockets / Chicago Bulls,True,,True,dual-player memorabilia card; base print run /15
+6,Split-Screen Memorabilia International,Bronny James Jr.; Dalton Knecht,Los Angeles Lakers,True,,True,dual-player memorabilia card; base print run /15
+7,Split-Screen Memorabilia International,Stephon Castle; Rob Dillingham,San Antonio Spurs / Minnesota Timberwolves,True,,True,dual-player memorabilia card; base print run /15
+8,Split-Screen Memorabilia International,Jared McCain; Devin Carter,Philadelphia 76ers / Sacramento Kings,True,,True,dual-player memorabilia card; base print run /15
+9,Split-Screen Memorabilia International,Nikola Topic; DaRon Holmes II,Oklahoma City Thunder / Denver Nuggets,True,,True,dual-player memorabilia card; base print run /15
+10,Split-Screen Memorabilia International,Kel'el Ware; Ron Holland II,Miami Heat / Detroit Pistons,True,,True,dual-player memorabilia card; base print run /15
+11,Split-Screen Memorabilia International,Tristan da Silva; Ja'Kobe Walter,Orlando Magic / Toronto Raptors,True,,True,dual-player memorabilia card; base print run /15
+12,Split-Screen Memorabilia International,Kevin Durant; Devin Booker,Phoenix Suns,,,True,dual-player memorabilia card; base print run /15
+13,Split-Screen Memorabilia International,Bam Adebayo; Jimmy Butler III,Miami Heat,,,True,dual-player memorabilia card; base print run /15
+14,Split-Screen Memorabilia International,Jaylen Brown; Jayson Tatum,Boston Celtics,,,True,dual-player memorabilia card; base print run /15
+15,Split-Screen Memorabilia International,Zaccharie Risacher; Victor Wembanyama,Atlanta Hawks / San Antonio Spurs,True,,True,dual-player memorabilia card; base print run /15
+16,Split-Screen Memorabilia International,Victor Wembanyama; Tidjane Salaun,San Antonio Spurs / Charlotte Hornets,True,,True,dual-player memorabilia card; base print run /15
+17,Split-Screen Memorabilia International,LeBron James; Victor Wembanyama,Los Angeles Lakers / San Antonio Spurs,,,True,dual-player memorabilia card; base print run /15
+18,Split-Screen Memorabilia International,Victor Wembanyama; Alexandre Sarr,San Antonio Spurs / Washington Wizards,True,,True,dual-player memorabilia card; base print run /15
+19,Split-Screen Memorabilia International,Kyrie Irving; LeBron James,Cleveland Cavaliers,,,True,dual-player memorabilia card; base print run /15
+20,Split-Screen Memorabilia International,Russell Westbrook; Kevin Durant,Oklahoma City Thunder,,,True,dual-player memorabilia card; base print run /15
+21,Split-Screen Memorabilia International,LeBron James,Cleveland Cavaliers / Los Angeles Lakers,,,True,dual-player memorabilia card; base print run /15
+22,Split-Screen Memorabilia International,Victor Wembanyama; Tim Duncan,San Antonio Spurs,,,True,dual-player memorabilia card; base print run /15
+23,Split-Screen Memorabilia International,Klay Thompson; Stephen Curry,Golden State Warriors,,,True,dual-player memorabilia card; base print run /15
+24,Split-Screen Memorabilia International,Jason Terry; Dirk Nowitzki,Dallas Mavericks,,,True,dual-player memorabilia card; base print run /15
+25,Split-Screen Memorabilia International,Tony Parker; Manu Ginobili,San Antonio Spurs,,,True,dual-player memorabilia card; base print run /15
+1,2020-21 Crown Royale Silhouettes Update,Lou Williams,Los Angeles Clippers,,True,,"buyback-style bonus auto from 2020-21 Crown Royale; tiers: Silhouettes FOTL /12, Silhouettes FOTL Premium 1/1"
+1,2021-22 Crown Royale Silhouettes Update,Buddy Hield,Sacramento Kings,,True,,buyback-style bonus auto from 2021-22 Crown Royale
+2,2021-22 Crown Royale Silhouettes Update,Kendrick Perkins,Oklahoma City Thunder,,True,,buyback-style bonus auto from 2021-22 Crown Royale
+3,2021-22 Crown Royale Silhouettes Update,Matt Barnes,Los Angeles Clippers,,True,,buyback-style bonus auto from 2021-22 Crown Royale
+1,2022-23 Crown Royale Silhouettes Update,Onyeka Okongwu,Atlanta Hawks,,True,,buyback-style bonus auto from 2022-23 Crown Royale
+1,2023-24 Crown Royale Rookie Silhouettes Update,Hunter Tyson,Denver Nuggets,,True,,buyback-style bonus auto from 2023-24 Crown Royale; Johnson also has a Super Prime 1/1
+2,2023-24 Crown Royale Rookie Silhouettes Update,Keyontae Johnson,Oklahoma City Thunder,,True,,buyback-style bonus auto from 2023-24 Crown Royale; Johnson also has a Super Prime 1/1
+1,2023-24 Crown Royale Silhouettes Update,Michael Porter Jr.,Denver Nuggets,,True,,buyback-style bonus auto from 2023-24 Crown Royale; base /49 (tier print runs vary by player - see source)
+2,2023-24 Crown Royale Silhouettes Update,Nicolas Batum,Los Angeles Clippers,,True,,buyback-style bonus auto from 2023-24 Crown Royale; base /99 (tier print runs vary by player - see source)
+3,2023-24 Crown Royale Silhouettes Update,Bojan Bogdanovic,Detroit Pistons,,True,,buyback-style bonus auto from 2023-24 Crown Royale; base /99 (tier print runs vary by player - see source)
+4,2023-24 Crown Royale Silhouettes Update,Cole Anthony,Orlando Magic,,True,,buyback-style bonus auto from 2023-24 Crown Royale; base /99 (tier print runs vary by player - see source)
+5,2023-24 Crown Royale Silhouettes Update,Ivica Zubac,Los Angeles Clippers,,True,,buyback-style bonus auto from 2023-24 Crown Royale; base /49 (tier print runs vary by player - see source)
+6,2023-24 Crown Royale Silhouettes Update,RJ Barrett,New York Knicks,,True,,buyback-style bonus auto from 2023-24 Crown Royale; base /75 (tier print runs vary by player - see source)
+1,2023-24 Impeccable Basketball Update,Josh Hart,New York Knicks,,True,,Extravagance Autographs; buyback-style bonus auto from 2023-24 Impeccable
+2,2023-24 Impeccable Basketball Update,Josh Hart,New York Knicks,,True,,"Indelible Ink, base print run /99; buyback-style bonus auto from 2023-24 Impeccable"
+3,2023-24 Impeccable Basketball Update,Kentavious Caldwell-Pope,Denver Nuggets,,True,,"Indelible Ink, base print run /75; buyback-style bonus auto from 2023-24 Impeccable"
+1,2023-24 Noir Basketball Update,Kentavious Caldwell-Pope,Denver Nuggets,,True,,"Auto Noir Black and White, base /99; buyback-style bonus auto"
+2,2023-24 Noir Basketball Update,Kentavious Caldwell-Pope,Denver Nuggets,,True,,"Auto Noir Color, base /99; buyback-style bonus auto"
+3,2023-24 Noir Basketball Update,Austin Reaves,Los Angeles Lakers,,True,,"Snapshot Signatures, base /75; buyback-style bonus auto"
+4,2023-24 Noir Basketball Update,Austin Reaves,Los Angeles Lakers,,True,,"Spotlight Signatures Vertical, base /99; buyback-style bonus auto"
