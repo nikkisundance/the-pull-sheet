@@ -11,13 +11,19 @@
 {% endif %}
 
 {% if query and cards %}
+{% regroup cards by set as set_groups %}
+{% for group in set_groups %}
+<h3 class="subset-heading">
+    <a href="{% url 'cards:set_detail' group.grouper.pk group.grouper.slug %}">{{ group.grouper.display_title }}</a>
+    <span class="subset-count">({{ group.list|length }})</span>
+</h3>
 <div class="table-scroll">
 <table class="checklist">
     <thead>
-        <tr><th>Player(s)</th><th>Set</th><th>Subset</th><th>#</th><th>Team</th></tr>
+        <tr><th>Player(s)</th><th>Subset</th><th>#</th><th>Team</th></tr>
     </thead>
     <tbody>
-        {% for card in cards %}
+        {% for card in group.list %}
         <tr>
             <td>
                 {% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% endfor %}
@@ -25,7 +31,6 @@
                 {% if card.is_autograph %}<span class="chip chip-auto">Auto</span>{% endif %}
                 {% if card.is_relic %}<span class="chip chip-relic">Relic</span>{% endif %}
             </td>
-            <td><a href="{% url 'cards:set_detail' card.set.pk card.set.slug %}">{{ card.set.display_title }}</a></td>
             <td class="text-muted">{{ card.subset }}</td>
             <td><a class="card-number" href="{% url 'cards:card_detail' card.pk card.slug %}">{{ card.card_number }}</a></td>
             <td>{{ card.team|default:"—" }}</td>
@@ -34,6 +39,7 @@
     </tbody>
 </table>
 </div>
+{% endfor %}
 {% elif query %}
 <p class="empty-state">No cards matched "{{ query }}".</p>
 {% endif %}
