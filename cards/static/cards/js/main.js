@@ -3,6 +3,7 @@
     if (!button) return;
 
     var SHOW_AFTER_PX = 400;
+    var DURATION_MS = 450;
 
     function toggleVisibility() {
         button.classList.toggle('visible', window.scrollY > SHOW_AFTER_PX);
@@ -11,8 +12,33 @@
     window.addEventListener('scroll', toggleVisibility, { passive: true });
     toggleVisibility();
 
+    function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+
+    // The browser's native scrollTo({behavior: 'smooth'}) takes a fixed
+    // ~1.7s on this site regardless of distance (measured on pages from
+    // 13K to 113K px tall) — sluggish for what should be a quick jump.
+    // Animating it ourselves keeps the duration short and constant.
+    function scrollToTop() {
+        var start = window.scrollY;
+        if (!start) return;
+        var startTime = null;
+
+        function step(timestamp) {
+            if (startTime === null) startTime = timestamp;
+            var progress = Math.min((timestamp - startTime) / DURATION_MS, 1);
+            window.scrollTo(0, Math.round(start * (1 - easeOutCubic(progress))));
+            if (progress < 1) requestAnimationFrame(step);
+        }
+
+        requestAnimationFrame(step);
+    }
+
     button.addEventListener('click', function () {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            window.scrollTo(0, 0);
+        } else {
+            scrollToTop();
+        }
     });
 })();
 
