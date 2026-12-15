@@ -146,6 +146,11 @@
                 function (group) { return group.style.display !== 'none'; }
             );
             catGroup.style.display = anyVisible ? '' : 'none';
+            // The "Browse by Team" section is a collapsed <details> by
+            // default (it's a full duplicate of the checklist, grouped by
+            // team, and heavy to render) — force it open when a filter
+            // match lives inside it, so results aren't hidden from view.
+            if (query && anyVisible && 'open' in catGroup) catGroup.open = true;
         });
     }
 

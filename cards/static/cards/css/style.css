@@ -579,12 +579,41 @@ table.checklist tr:hover td { background: var(--primary-soft); }
     font-size: 0.9rem;
 }
 
-h2.category-heading {
+h2.category-heading,
+summary.category-heading {
     margin-top: 3rem;
     margin-bottom: 1rem;
     padding: 0.4rem 0 0.4rem 0.9rem;
     font-size: 1.4rem;
     border-left: 4px solid var(--primary);
+}
+
+.browse-by-team-summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+}
+
+.browse-by-team-summary::-webkit-details-marker { display: none; }
+
+.browse-by-team-summary::before {
+    content: '▸';
+    display: inline-block;
+    width: 0.7em;
+    color: var(--text-muted);
+    transition: transform 0.15s ease;
+}
+
+.browse-by-team[open] > .browse-by-team-summary::before {
+    transform: rotate(90deg);
+}
+
+.browse-by-team-summary .subset-count {
+    font-size: 0.78rem;
+    font-weight: 400;
+    color: var(--text-muted);
 }
 
 h3.subset-heading {

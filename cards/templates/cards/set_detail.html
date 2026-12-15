@@ -126,8 +126,8 @@
 {% endfor %}
 
 {% if teams %}
-<section class="category-group">
-<h2 class="category-heading" id="browse-by-team">Browse by Team</h2>
+<details class="category-group browse-by-team" id="browse-by-team">
+<summary class="category-heading browse-by-team-summary">Browse by Team <span class="subset-count">({{ team_count }})</span></summary>
 {% if team_count > 1 %}
 <details class="subset-toc">
     <summary class="subset-toc-label">Jump to team <span class="subset-toc-count">({{ team_count }})</span></summary>
@@ -164,6 +164,6 @@
 </div>
 </section>
 {% endfor %}
-</section>
+</details>
 {% endif %}
 {% endblock %}
