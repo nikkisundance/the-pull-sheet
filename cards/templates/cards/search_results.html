@@ -14,20 +14,20 @@
 <div class="table-scroll">
 <table class="checklist">
     <thead>
-        <tr><th>Set</th><th>Subset</th><th>#</th><th>Player(s)</th><th>Team</th></tr>
+        <tr><th>Player(s)</th><th>Set</th><th>Subset</th><th>#</th><th>Team</th></tr>
     </thead>
     <tbody>
         {% for card in cards %}
         <tr>
-            <td><a href="{% url 'cards:set_detail' card.set.pk card.set.slug %}">{{ card.set.display_title }}</a></td>
-            <td class="text-muted">{{ card.subset }}</td>
-            <td><a class="card-number" href="{% url 'cards:card_detail' card.pk card.slug %}">{{ card.card_number }}</a></td>
             <td>
                 {% for player in card.players.all %}{{ player.name }}{% if not forloop.last %}, {% endif %}{% endfor %}
                 {% if card.is_rookie %}<span class="chip chip-rookie">RC</span>{% endif %}
                 {% if card.is_autograph %}<span class="chip chip-auto">Auto</span>{% endif %}
                 {% if card.is_relic %}<span class="chip chip-relic">Relic</span>{% endif %}
             </td>
+            <td><a href="{% url 'cards:set_detail' card.set.pk card.set.slug %}">{{ card.set.display_title }}</a></td>
+            <td class="text-muted">{{ card.subset }}</td>
+            <td><a class="card-number" href="{% url 'cards:card_detail' card.pk card.slug %}">{{ card.card_number }}</a></td>
             <td>{{ card.team|default:"—" }}</td>
         </tr>
         {% endfor %}
