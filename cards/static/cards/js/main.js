@@ -118,6 +118,10 @@
     var input = document.getElementById('checklist-filter-input');
     if (!input) return;
 
+    var rcCheckbox = document.getElementById('checklist-filter-rc');
+    var autoCheckbox = document.getElementById('checklist-filter-auto');
+    var relicCheckbox = document.getElementById('checklist-filter-relic');
+
     var checklistGroups = document.querySelectorAll('.checklist-group');
     var categoryGroups = document.querySelectorAll('.category-group');
 
@@ -129,11 +133,18 @@
 
     function applyFilter() {
         var query = normalize(input.value.trim());
+        var needRc = !!(rcCheckbox && rcCheckbox.checked);
+        var needAuto = !!(autoCheckbox && autoCheckbox.checked);
+        var needRelic = !!(relicCheckbox && relicCheckbox.checked);
+        var active = !!(query || needRc || needAuto || needRelic);
 
         checklistGroups.forEach(function (group) {
             var anyVisible = false;
             group.querySelectorAll('tbody tr').forEach(function (row) {
                 var match = !query || normalize(row.textContent).indexOf(query) !== -1;
+                if (match && needRc) match = !!row.querySelector('.chip-rookie');
+                if (match && needAuto) match = !!row.querySelector('.chip-auto');
+                if (match && needRelic) match = !!row.querySelector('.chip-relic');
                 row.style.display = match ? '' : 'none';
                 if (match) anyVisible = true;
             });
@@ -150,9 +161,12 @@
             // default (it's a full duplicate of the checklist, grouped by
             // team, and heavy to render) — force it open when a filter
             // match lives inside it, so results aren't hidden from view.
-            if (query && anyVisible && 'open' in catGroup) catGroup.open = true;
+            if (active && anyVisible && 'open' in catGroup) catGroup.open = true;
         });
     }
 
     input.addEventListener('input', applyFilter);
+    [rcCheckbox, autoCheckbox, relicCheckbox].forEach(function (cb) {
+        if (cb) cb.addEventListener('change', applyFilter);
+    });
 })();
