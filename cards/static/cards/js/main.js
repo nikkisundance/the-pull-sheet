@@ -292,6 +292,30 @@
 })();
 
 (function () {
+    // "Browse by team" links to the #browse-by-team <details> itself, not
+    // to something inside it — so the browser's native forced-open (which
+    // only opens closed ANCESTOR <details> of a jump target) never kicks
+    // in, and the section lands still collapsed. Open it and its nested
+    // "Jump to team" list ourselves whenever that link is used.
+    var link = document.querySelector('.jump-to-team');
+    var section = document.getElementById('browse-by-team');
+    if (!link || !section) return;
+
+    var toc = section.querySelector('.subset-toc');
+
+    function openTeamSection() {
+        section.open = true;
+        if (toc) toc.open = true;
+    }
+
+    link.addEventListener('click', openTeamSection);
+    if (window.location.hash === '#browse-by-team') openTeamSection();
+    window.addEventListener('hashchange', function () {
+        if (window.location.hash === '#browse-by-team') openTeamSection();
+    });
+})();
+
+(function () {
     // The homepage set filter searches across all sets, not just the ~50
     // rendered on the current page, so it can't be a pure client-side
     // filter like the checklist page's. A plain form submit worked but
