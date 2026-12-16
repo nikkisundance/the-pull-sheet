@@ -27,6 +27,7 @@
     <a href="{% url 'cards:set_list' %}">Clear</a>
 </form>
 
+<div id="set-results">
 {% if sets %}
 <div class="set-grid">
     {% for set in sets %}
@@ -58,4 +59,5 @@
     {% if page_obj.has_next %}<a href="?{% if querystring %}{{ querystring }}&{% endif %}page={{ page_obj.next_page_number }}">Next</a>{% endif %}
 </p>
 {% endif %}
+</div>
 {% endblock %}

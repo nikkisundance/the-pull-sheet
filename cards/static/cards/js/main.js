@@ -292,44 +292,66 @@
 })();
 
 (function () {
-    // The homepage set filter hits the server (it searches across all sets,
-    // not just the ~50 rendered on the current page), so it can't be made
-    // instant like the checklist filter — but it can at least apply itself
-    // without a manual click: the manufacturer dropdown submits right away,
-    // and the text input submits a moment after you stop typing.
+    // The homepage set filter searches across all sets, not just the ~50
+    // rendered on the current page, so it can't be a pure client-side
+    // filter like the checklist page's. A plain form submit worked but
+    // reloaded the whole page on every search, which killed focus and cut
+    // off typing mid-word. Fetching the same URL in the background and
+    // swapping in just the results keeps the input alive the whole time —
+    // you can keep typing straight through a search.
     var form = document.querySelector('form.filters');
-    if (!form) return;
+    var resultsEl = document.getElementById('set-results');
+    if (!form || !resultsEl) return;
 
     var manufacturerSelect = form.querySelector('select[name="manufacturer"]');
     var queryInput = form.querySelector('input[name="set_q"]');
     var debounceTimer = null;
+    var activeController = null;
 
-    form.addEventListener('submit', function () {
+    function applyFilters() {
         clearTimeout(debounceTimer);
+        if (activeController) activeController.abort();
+        activeController = new AbortController();
+
+        var params = new URLSearchParams();
+        new FormData(form).forEach(function (value, key) {
+            if (value) params.append(key, value);
+        });
+        var qs = params.toString();
+        var url = window.location.pathname + (qs ? '?' + qs : '');
+
+        resultsEl.classList.add('is-loading');
+        fetch(url, { signal: activeController.signal })
+            .then(function (response) { return response.text(); })
+            .then(function (html) {
+                var fresh = new DOMParser().parseFromString(html, 'text/html').getElementById('set-results');
+                if (fresh) {
+                    resultsEl.innerHTML = fresh.innerHTML;
+                    resultsEl.classList.remove('is-loading');
+                }
+                history.replaceState(null, '', url);
+            })
+            .catch(function (err) {
+                if (err.name === 'AbortError') return;
+                // A real network failure — fall back to a normal page load
+                // rather than leaving the results stuck and silently stale.
+                window.location.href = url;
+            });
+    }
+
+    form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        applyFilters();
     });
 
     if (manufacturerSelect) {
-        manufacturerSelect.addEventListener('change', function () {
-            clearTimeout(debounceTimer);
-            form.submit();
-        });
+        manufacturerSelect.addEventListener('change', applyFilters);
     }
 
     if (queryInput) {
         queryInput.addEventListener('input', function () {
             clearTimeout(debounceTimer);
-            debounceTimer = setTimeout(function () {
-                form.submit();
-            }, 400);
+            debounceTimer = setTimeout(applyFilters, 250);
         });
-
-        // A search reload lands with focus nowhere; put the cursor back at
-        // the end of what was typed so continuing to search still feels
-        // like one continuous interaction rather than a page handoff.
-        if (queryInput.value) {
-            queryInput.focus();
-            var end = queryInput.value.length;
-            queryInput.setSelectionRange(end, end);
-        }
     }
 })();
