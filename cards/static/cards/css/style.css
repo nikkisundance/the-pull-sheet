@@ -530,14 +530,21 @@ form.filters button:hover { background: var(--primary-hover); }
 }
 
 .table-scroll::after {
+    /* A table can run thousands of pixels tall, so a single centered icon
+       would only ever appear once, off at the vertical midpoint of the
+       whole table — useless as a hint unless you happen to scroll there.
+       A continuous warm-gold-tinted glow the full height of the scroll
+       area stays visible at any scroll position instead; the old version
+       faded to the same near-black as the background and read as clipped
+       text rather than "there's more — swipe". */
     content: '';
     position: absolute;
     top: 0;
     right: 0;
     bottom: 0;
-    width: 28px;
+    width: 32px;
     pointer-events: none;
-    background: linear-gradient(to right, transparent, rgba(26, 21, 15, 0.9));
+    background: linear-gradient(to right, transparent, rgba(212, 175, 106, 0.35) 45%, var(--surface) 90%);
     opacity: 0;
     transition: opacity 0.2s ease;
 }
