@@ -290,3 +290,46 @@
         });
     });
 })();
+
+(function () {
+    // The homepage set filter hits the server (it searches across all sets,
+    // not just the ~50 rendered on the current page), so it can't be made
+    // instant like the checklist filter — but it can at least apply itself
+    // without a manual click: the manufacturer dropdown submits right away,
+    // and the text input submits a moment after you stop typing.
+    var form = document.querySelector('form.filters');
+    if (!form) return;
+
+    var manufacturerSelect = form.querySelector('select[name="manufacturer"]');
+    var queryInput = form.querySelector('input[name="set_q"]');
+    var debounceTimer = null;
+
+    form.addEventListener('submit', function () {
+        clearTimeout(debounceTimer);
+    });
+
+    if (manufacturerSelect) {
+        manufacturerSelect.addEventListener('change', function () {
+            clearTimeout(debounceTimer);
+            form.submit();
+        });
+    }
+
+    if (queryInput) {
+        queryInput.addEventListener('input', function () {
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(function () {
+                form.submit();
+            }, 400);
+        });
+
+        // A search reload lands with focus nowhere; put the cursor back at
+        // the end of what was typed so continuing to search still feels
+        // like one continuous interaction rather than a page handoff.
+        if (queryInput.value) {
+            queryInput.focus();
+            var end = queryInput.value.length;
+            queryInput.setSelectionRange(end, end);
+        }
+    }
+})();
