@@ -196,3 +196,14 @@ class Variation(models.Model):
     def __str__(self):
         suffix = f'/{self.print_run}' if self.print_run else ''
         return f'{self.card} - {self.name}{suffix}'
+
+    @property
+    def odds(self):
+        odds = {
+            'Hobby': self.odds_hobby,
+            'Value': self.odds_value,
+            'Hanger': self.odds_hanger,
+            'Fanatics': self.odds_fanatics,
+            'Mega': self.odds_mega,
+        }
+        return odds if any(odds.values()) else None

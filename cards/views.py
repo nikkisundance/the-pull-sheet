@@ -163,17 +163,10 @@ def _serialize_card(card):
 
 
 def _serialize_variation(variation):
-    odds = {
-        'Hobby': variation.odds_hobby,
-        'Value': variation.odds_value,
-        'Hanger': variation.odds_hanger,
-        'Fanatics': variation.odds_fanatics,
-        'Mega': variation.odds_mega,
-    }
     return {
         'name': variation.name,
         'print_run': variation.print_run,
-        'odds': odds if any(odds.values()) else None,
+        'odds': variation.odds,
     }
 
 
