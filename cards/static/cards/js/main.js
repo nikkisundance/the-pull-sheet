@@ -260,3 +260,33 @@
         if (cb) cb.addEventListener('change', applyFilter);
     });
 })();
+
+(function () {
+    // The "Jump to subset"/"Jump to team" lists can run 60+ entries on a
+    // big set — a plain scrollable list with no search of its own means
+    // scanning the whole thing by eye to find one name. Each gets its own
+    // small filter input, scoped to just that list.
+    var filters = document.querySelectorAll('.subset-toc-filter');
+    if (!filters.length) return;
+
+    function normalize(text) {
+        return text.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    }
+
+    filters.forEach(function (input) {
+        var details = input.closest('.subset-toc');
+        var links = details.querySelectorAll('.subset-toc-grid a');
+        var emptyState = details.querySelector('.subset-toc-empty');
+
+        input.addEventListener('input', function () {
+            var query = normalize(input.value.trim());
+            var anyVisible = false;
+            links.forEach(function (link) {
+                var match = !query || normalize(link.textContent).indexOf(query) !== -1;
+                link.style.display = match ? '' : 'none';
+                if (match) anyVisible = true;
+            });
+            if (emptyState) emptyState.hidden = anyVisible;
+        });
+    });
+})();

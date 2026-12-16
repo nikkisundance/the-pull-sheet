@@ -755,6 +755,25 @@ h3.subset-heading .subset-count {
     margin-top: 0.6rem;
 }
 
+.subset-toc-filter {
+    display: block;
+    width: 100%;
+    font: inherit;
+    font-size: 0.85rem;
+    padding: 0.45rem 0.7rem;
+    margin-top: 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg);
+    color: var(--text);
+}
+
+.subset-toc-filter:focus {
+    outline: none;
+    border-color: var(--primary-border);
+    box-shadow: 0 0 0 3px var(--primary-soft);
+}
+
 .subset-toc-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));

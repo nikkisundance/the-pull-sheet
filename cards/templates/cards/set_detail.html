@@ -53,6 +53,9 @@
 {% if subset_count > 1 %}
 <details class="subset-toc"{% if subset_count <= 6 %} open{% endif %}>
     <summary class="subset-toc-label">Jump to subset <span class="subset-toc-count">({{ subset_count }})</span></summary>
+    {% if subset_count > 6 %}
+    <input type="text" class="subset-toc-filter" placeholder="Filter subsets…" aria-label="Filter subset list" autocomplete="off">
+    {% endif %}
     <div class="subset-toc-grid">
         {% for category in categories %}
         {% for subset, data in category.subsets %}
@@ -60,6 +63,7 @@
         {% endfor %}
         {% endfor %}
     </div>
+    <p class="empty-state subset-toc-empty" hidden>No subsets match.</p>
 </details>
 {% endif %}
 
@@ -137,11 +141,15 @@
 {% if team_count > 1 %}
 <details class="subset-toc">
     <summary class="subset-toc-label">Jump to team <span class="subset-toc-count">({{ team_count }})</span></summary>
+    {% if team_count > 6 %}
+    <input type="text" class="subset-toc-filter" placeholder="Filter teams…" aria-label="Filter team list" autocomplete="off">
+    {% endif %}
     <div class="subset-toc-grid">
         {% for team, team_cards in teams %}
         <a href="#team-{{ team|slugify }}">{{ team }} <span class="subset-count">({{ team_cards|length }})</span></a>
         {% endfor %}
     </div>
+    <p class="empty-state subset-toc-empty" hidden>No teams match.</p>
 </details>
 {% endif %}
 {% for team, team_cards in teams %}
