@@ -147,9 +147,47 @@
     var rcCheckbox = document.getElementById('checklist-filter-rc');
     var autoCheckbox = document.getElementById('checklist-filter-auto');
     var relicCheckbox = document.getElementById('checklist-filter-relic');
+    var emptyState = document.getElementById('checklist-filter-empty');
 
     var checklistGroups = document.querySelectorAll('.checklist-group');
     var categoryGroups = document.querySelectorAll('.category-group');
+
+    // The "Jump to subset" and "Jump to team" lists are two separate
+    // <details class="subset-toc"> elements — the team one lives inside
+    // Browse by Team — each with its own "(N)" count to keep live too.
+    var mainSubsetTocCountEl = null;
+    var teamSubsetTocCountEl = null;
+    document.querySelectorAll('.subset-toc').forEach(function (toc) {
+        var countEl = toc.querySelector('.subset-toc-count');
+        if (toc.closest('.browse-by-team')) {
+            teamSubsetTocCountEl = countEl;
+        } else {
+            mainSubsetTocCountEl = countEl;
+        }
+    });
+    var browseByTeamCountEl = document.querySelector('.browse-by-team-summary .subset-count');
+
+    // Snapshot each subset/team group's full (unfiltered) row count and the
+    // elements that display it, so a filter can show how many rows actually
+    // match right now instead of leaving every count frozen at its original
+    // total — confusingly implying nothing was filtered at all.
+    var groupMeta = [];
+    var fullSubsetCount = 0;
+    var fullTeamCount = 0;
+    checklistGroups.forEach(function (group) {
+        var heading = group.querySelector('.subset-heading');
+        var isTeamGroup = !!group.closest('.browse-by-team');
+        var tocLink = heading && heading.id
+            ? document.querySelector('a[href="#' + CSS.escape(heading.id) + '"]')
+            : null;
+        groupMeta.push({
+            fullCount: group.querySelectorAll('tbody tr').length,
+            isTeamGroup: isTeamGroup,
+            headingCountEl: heading ? heading.querySelector('.subset-count') : null,
+            tocCountEl: tocLink ? tocLink.querySelector('.subset-count') : null,
+        });
+        if (isTeamGroup) fullTeamCount++; else fullSubsetCount++;
+    });
 
     // Strip accents (e.g. "Dončić" -> "doncic") so a plain-ASCII search
     // still matches, same as the unaccent()-backed global search.
@@ -164,17 +202,32 @@
         var needRelic = !!(relicCheckbox && relicCheckbox.checked);
         var active = !!(query || needRc || needAuto || needRelic);
 
-        checklistGroups.forEach(function (group) {
-            var anyVisible = false;
+        var visibleSubsetCount = 0;
+        var visibleTeamCount = 0;
+        var anyMatchAtAll = false;
+
+        checklistGroups.forEach(function (group, i) {
+            var meta = groupMeta[i];
+            var visibleRows = 0;
             group.querySelectorAll('tbody tr').forEach(function (row) {
                 var match = !query || normalize(row.textContent).indexOf(query) !== -1;
                 if (match && needRc) match = !!row.querySelector('.chip-rookie');
                 if (match && needAuto) match = !!row.querySelector('.chip-auto');
                 if (match && needRelic) match = !!row.querySelector('.chip-relic');
                 row.style.display = match ? '' : 'none';
-                if (match) anyVisible = true;
+                if (match) visibleRows++;
             });
+            var anyVisible = visibleRows > 0;
             group.style.display = anyVisible ? '' : 'none';
+
+            var displayCount = active ? visibleRows : meta.fullCount;
+            if (meta.headingCountEl) meta.headingCountEl.textContent = '(' + displayCount + ')';
+            if (meta.tocCountEl) meta.tocCountEl.textContent = '(' + displayCount + ')';
+
+            if (anyVisible) {
+                anyMatchAtAll = true;
+                if (meta.isTeamGroup) visibleTeamCount++; else visibleSubsetCount++;
+            }
         });
 
         categoryGroups.forEach(function (catGroup) {
@@ -189,6 +242,17 @@
             // match lives inside it, so results aren't hidden from view.
             if (active && anyVisible && 'open' in catGroup) catGroup.open = true;
         });
+
+        if (mainSubsetTocCountEl) {
+            mainSubsetTocCountEl.textContent = '(' + (active ? visibleSubsetCount : fullSubsetCount) + ')';
+        }
+        if (teamSubsetTocCountEl) {
+            teamSubsetTocCountEl.textContent = '(' + (active ? visibleTeamCount : fullTeamCount) + ')';
+        }
+        if (browseByTeamCountEl) {
+            browseByTeamCountEl.textContent = '(' + (active ? visibleTeamCount : fullTeamCount) + ')';
+        }
+        if (emptyState) emptyState.hidden = !(active && !anyMatchAtAll);
     }
 
     input.addEventListener('input', applyFilter);

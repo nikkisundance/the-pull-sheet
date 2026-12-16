@@ -45,6 +45,9 @@
     <a class="jump-to-team" href="#browse-by-team">Browse by team &darr;</a>
     {% endif %}
 </div>
+{% if categories %}
+<p class="empty-state" id="checklist-filter-empty" hidden>No cards match your filters.</p>
+{% endif %}
 {% endif %}
 
 {% if subset_count > 1 %}
