@@ -1,0 +1,88 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Black Rainbow,,False,False
+Base,Red Rainbow,,False,False
+Base,Orange Rainbow,,False,False
+Base,Glitter Bomb,,False,False
+Base,Pink Spectrum,349,False,False
+Base,Blue Spectrum,299,False,False
+Base,Gold Glitter Bomb,199,False,False
+Base,Green Spectrum,99,False,False
+Base,Foliage,75,False,False
+Base,White Spectrum,50,False,False
+Base,Tile,25,False,False
+Base,Purple Spectrum,10,False,False
+Base,Golden Treasures,1,False,False
+Base Rookies,Black Rainbow,,False,False
+Base Rookies,Red Rainbow,,False,False
+Base Rookies,Orange Rainbow,,False,False
+Base Rookies,Glitter Bomb,,False,False
+Base Rookies,Pink Spectrum,349,False,False
+Base Rookies,Blue Spectrum,299,False,False
+Base Rookies,Gold Glitter Bomb,199,False,False
+Base Rookies,Green Spectrum,99,False,False
+Base Rookies,Foliage,75,False,False
+Base Rookies,White Spectrum,50,False,False
+Base Rookies,Tile,25,False,False
+Base Rookies,Purple Spectrum,10,False,False
+Base Rookies,Golden Treasures,1,False,False
+Base Extended Rookies,Black Rainbow,,False,False
+Base Extended Rookies,Red Rainbow,,False,False
+Base Extended Rookies,Orange Rainbow,,False,False
+Base Extended Rookies,Glitter Bomb,,False,False
+Base Extended Rookies,Pink Spectrum,349,False,False
+Base Extended Rookies,Blue Spectrum,299,False,False
+Base Extended Rookies,Gold Glitter Bomb,199,False,False
+Base Extended Rookies,Green Spectrum,99,False,False
+Base Extended Rookies,Foliage,75,False,False
+Base Extended Rookies,White Spectrum,50,False,False
+Base Extended Rookies,Tile,25,False,False
+Base Extended Rookies,Purple Spectrum,10,False,False
+Base Extended Rookies,Golden Treasures,1,False,False
+Base Autographs,White Spectrum Auto,50,True,False
+Base Autographs,Foliage Auto,35,True,False
+Base Autographs,Tile Auto,25,True,False
+Base Autographs,Purple Spectrum Auto,10,True,False
+Base Autographs,Golden Treasures Auto,1,True,False
+Base Rookie Autographs,Green Spectrum Auto,99,True,False
+Base Rookie Autographs,White Spectrum Auto,50,True,False
+Base Rookie Autographs,Foliage Auto,35,True,False
+Base Rookie Autographs,Tile Auto,25,True,False
+Base Rookie Autographs,Purple Spectrum Auto,10,True,False
+Base Rookie Autographs,Golden Treasures Auto,1,True,False
+Base Extended Rookie Autographs,Green Spectrum Auto,99,True,False
+Base Extended Rookie Autographs,White Spectrum Auto,50,True,False
+Base Extended Rookie Autographs,Foliage Auto,35,True,False
+Base Extended Rookie Autographs,Tile Auto,25,True,False
+Base Extended Rookie Autographs,Purple Spectrum Auto,10,True,False
+Base Extended Rookie Autographs,Golden Treasures Auto,1,True,False
+Color Flow,Red-Orange,,False,False
+Color Flow,Orange-Yellow,,False,False
+Color Flow,Yellow-Green,,False,False
+Color Flow,Green-Blue,,False,False
+Color Flow,Blue-Purple,,False,False
+Color Flow,Red-Orange Spectrum,299,False,False
+Color Flow,Orange-Yellow Spectrum,199,False,False
+Color Flow,Yellow-Green Spectrum,99,False,False
+Color Flow,Green-Blue Spectrum,50,False,False
+Color Flow,Blue-Purple Spectrum,25,False,False
+Color Flow,Golden Treasures,1,False,False
+Color Flow Extended Rookies,Red-Orange,,False,False
+Color Flow Extended Rookies,Orange-Yellow,,False,False
+Color Flow Extended Rookies,Yellow-Green,,False,False
+Color Flow Extended Rookies,Green-Blue,,False,False
+Color Flow Extended Rookies,Blue-Purple,,False,False
+Color Flow Extended Rookies,Red-Orange Spectrum,299,False,False
+Color Flow Extended Rookies,Orange-Yellow Spectrum,199,False,False
+Color Flow Extended Rookies,Yellow-Green Spectrum,99,False,False
+Color Flow Extended Rookies,Green-Blue Spectrum,50,False,False
+Color Flow Extended Rookies,Blue-Purple Spectrum,25,False,False
+Color Flow Extended Rookies,Golden Treasures,1,False,False
+Attack Mode,Purple Spectrum,125,False,False
+Attack Mode,Orange Spectrum,50,False,False
+Attack Mode,Golden Treasures,1,False,False
+Hues Next?,Purple Spectrum,125,False,False
+Hues Next?,Orange Spectrum,50,False,False
+Hues Next?,Golden Treasures,1,False,False
+Shut the Door,Purple Spectrum,125,False,False
+Shut the Door,Orange Spectrum,50,False,False
+Shut the Door,Golden Treasures,1,False,False

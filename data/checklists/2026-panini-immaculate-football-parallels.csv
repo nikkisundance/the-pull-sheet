@@ -1,0 +1,72 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Red,35,False,False
+Base,Blue,25,False,False
+Base,Gold,10,False,False
+Base,Emerald FOTL,7,False,False
+Base,Platinum,1,False,False
+Base,Base (numbered),60,False,False
+Base Action,Red,35,False,False
+Base Action,Blue,25,False,False
+Base Action,Gold,10,False,False
+Base Action,Emerald FOTL,7,False,False
+Base Action,Platinum,1,False,False
+Base Action,Base (numbered),60,False,False
+Clutch Time Ink,Platinum,1,True,False
+Immaculate Eye Black Duals,Silver,,True,False
+Immaculate Eye Black Duals,Gold,5,True,False
+Immaculate Eye Black Duals,Platinum,1,True,False
+Immaculate Eye Black Jersey,Prime,,True,True
+Immaculate Eye Black Jersey,Super Prime,5,True,True
+Immaculate Eye Black Jersey,Platinum,1,True,True
+Immaculate Eye Black Triples,Silver,10,True,False
+Immaculate Eye Black Triples,Gold,5,True,False
+Immaculate Eye Black Triples,Platinum,1,True,False
+Immaculate Honors Signatures,Platinum,1,True,False
+Immaculate Ink,Platinum,1,True,False
+Immaculate Numbers Signatures,Platinum,1,True,False
+Immaculate Players Collection Autographs,Gold,10,True,False
+Immaculate Players Collection Autographs,Platinum,1,True,False
+Immaculate Prospect Eye Black Jersey,Prime,,True,True
+Immaculate Prospect Eye Black Jersey,Super Prime,5,True,True
+Immaculate Prospect Eye Black Jersey,Platinum,1,True,True
+Immaculate Signature Patches Prospect,Gold,25,True,True
+Immaculate Signature Patches Prospect,Emerald FOTL,7,True,True
+Immaculate Signature Patches Prospect,Platinum,1,True,True
+Jubilee Signatures,Platinum,1,True,False
+Legend Autos,Gold,,True,False
+Legend Autos,Platinum,1,True,False
+Modern Marks,Platinum,1,True,False
+Premium Patch Autographs,Gold,,True,True
+Premium Patch Autographs,Platinum,1,True,True
+Premium Patch Prospect Autographs,Gold,,True,True
+Premium Patch Prospect Autographs,Emerald FOTL,7,True,True
+Premium Patch Prospect Autographs,Platinum,1,True,True
+Prospect Autos,Gold,,True,False
+Prospect Autos,Platinum,1,True,False
+Prospect Patch Autographs,Gold,,True,True
+Prospect Patch Autographs,Emerald FOTL,7,True,True
+Prospect Patch Autographs,Platinum,1,True,True
+Showcase Booklet,Gold,10,True,False
+Showcase Booklet,Platinum,1,True,False
+Sophisticated Signatures,Platinum,1,True,False
+Statement Signatures,Platinum,1,True,False
+Treasured Signatures Booklet,Gold,10,True,False
+Treasured Signatures Booklet,Platinum,1,True,False
+Championship Memorabilia,Platinum,1,False,True
+Immaculate Dual Jerseys,Gold,25,False,True
+Immaculate Dual Jerseys,Platinum,5,False,True
+Immaculate Dual Jerseys,Super Prime,1,False,True
+Immaculate HOF Jerseys,Prime,25,False,True
+Immaculate HOF Jerseys,Platinum,1,False,True
+Immaculate Monuments,Prime,25,False,True
+Immaculate Monuments,Platinum,1,False,True
+Immaculate Numbers Memorabilia,Platinum,1,False,True
+Immaculate Quad Jerseys,Gold,25,False,True
+Immaculate Quad Jerseys,Platinum,5,False,True
+Immaculate Quad Jerseys,Super Prime,1,False,True
+Immaculate Standard Jerseys,Prime,25,False,True
+Immaculate Standard Jerseys,Platinum,1,False,True
+Immaculate Triple Jerseys,Gold,25,False,True
+Immaculate Triple Jerseys,Platinum,5,False,True
+Immaculate Triple Jerseys,Super Prime,1,False,True
+Past and Present Materials,Platinum,1,False,True
