@@ -1,0 +1,76 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport,print_run
+CCSP-1,Members Only Champions Club,Lionel Messi,FC Barcelona,False,False,False,,,
+CCSP-2,Members Only Champions Club,Franck Ribéry,FC Bayern München,False,False,False,,,
+CCSP-3,Members Only Champions Club,Thomas Müller,FC Bayern München,False,False,False,,,
+CCSP-4,Members Only Champions Club,Ronaldinho,FC Barcelona,False,False,False,,,
+CCSP-5,Members Only Champions Club,Erling Haaland,Manchester City,False,False,False,,,
+CCSP-6,Members Only Champions Club,Andrés Iniesta,FC Barcelona,False,False,False,,,
+CCSP-7,Members Only Champions Club,Mohamed Salah,Liverpool FC,False,False,False,,,
+CCSP-8,Members Only Champions Club,Désiré Doué,Paris Saint-Germain,False,False,False,,,
+CCSP-9,Members Only Champions Club,Marco van Basten,AC Milan,False,False,False,,,
+CCSP-10,Members Only Champions Club,Gareth Bale,Real Madrid C.F.,False,False,False,,,
+CCSP-11,Members Only Champions Club,Kaká,AC Milan,False,False,False,,,
+CCSP-12,Members Only Champions Club,Clarence Seedorf,AC Milan,False,False,False,,,
+CCSP-13,Members Only Champions Club,Thierry Henry,FC Barcelona,False,False,False,,,
+CCSP-14,Members Only Champions Club,Luís Figo,Real Madrid C.F.,False,False,False,,,
+CCSP-15,Members Only Champions Club,Alessandro Del Piero,Juventus,False,False,False,,,
+CCSP-16,Members Only Champions Club,Wayne Rooney,Manchester United,False,False,False,,,
+CCSP-17,Members Only Champions Club,Toni Kroos,Real Madrid C.F.,False,False,False,,,
+CCSP-18,Members Only Champions Club,Luka Modrić,Real Madrid C.F.,False,False,False,,,
+CCSP-19,Members Only Champions Club,Didier Drogba,Chelsea FC,False,False,False,,,
+CCSP-20,Members Only Champions Club,Frank Lampard,Chelsea FC,False,False,False,,,
+CCSP-21,Members Only Champions Club,David Beckham,Manchester United,False,False,False,,,
+CCSP-22,Members Only Champions Club,Samuel Eto'o,FC Internazionale Milano,False,False,False,,,
+CCSP-23,Members Only Champions Club,Robert Lewandowski,FC Bayern München,False,False,False,,,
+CCSP-24,Members Only Champions Club,Wesley Sneijder,FC Internazionale Milano,False,False,False,,,
+CCSP-25,Members Only Champions Club,Steven Gerrard,Liverpool FC,False,False,False,,,
+CCA-ADP,Members Only Champions Club Autographs,Alessandro Del Piero,Juventus,False,True,False,,,75
+CCA-AI,Members Only Champions Club Autographs,Andrés Iniesta,FC Barcelona,False,True,False,,,75
+CCA-CS,Members Only Champions Club Autographs,Clarence Seedorf,AC Milan,False,True,False,,,75
+CCA-EH,Members Only Champions Club Autographs,Erling Haaland,Manchester City,False,True,False,,,75
+CCA-FL,Members Only Champions Club Autographs,Frank Lampard,Chelsea FC,False,True,False,,,75
+CCA-FR,Members Only Champions Club Autographs,Franck Ribéry,FC Bayern München,False,True,False,,,75
+CCA-GB,Members Only Champions Club Autographs,Gareth Bale,Real Madrid C.F.,False,True,False,,,75
+CCA-KA,Members Only Champions Club Autographs,Kaká,AC Milan,False,True,False,,,75
+CCA-LF,Members Only Champions Club Autographs,Luís Figo,Real Madrid C.F.,False,True,False,,,75
+CCA-LM,Members Only Champions Club Autographs,Lionel Messi,FC Barcelona,False,True,False,,,75
+CCA-LMO,Members Only Champions Club Autographs,Luka Modrić,Real Madrid C.F.,False,True,False,,,75
+CCA-ML,Members Only Champions Club Autographs,Michael Laudrup,FC Barcelona,False,True,False,,,75
+CCA-MS,Members Only Champions Club Autographs,Mohamed Salah,Liverpool FC,False,True,False,,,75
+CCA-MVB,Members Only Champions Club Autographs,Marco van Basten,AC Milan,False,True,False,,,75
+CCA-RL,Members Only Champions Club Autographs,Robert Lewandowski,FC Bayern München,False,True,False,,,75
+CCA-RO,Members Only Champions Club Autographs,Ronaldinho,FC Barcelona,False,True,False,,,75
+CCA-SE,Members Only Champions Club Autographs,Samuel Eto'o,FC Internazionale Milano,False,True,False,,,75
+CCA-SG,Members Only Champions Club Autographs,Steven Gerrard,Liverpool FC,False,True,False,,,75
+CCA-TH,Members Only Champions Club Autographs,Thierry Henry,FC Barcelona,False,True,False,,,75
+CCA-TK,Members Only Champions Club Autographs,Toni Kroos,Real Madrid C.F.,False,True,False,,,75
+CCA-TM,Members Only Champions Club Autographs,Thomas Müller,FC Bayern München,False,True,False,,,75
+CCA-WR,Members Only Champions Club Autographs,Wayne Rooney,Manchester United,False,True,False,,,75
+CCA-WS,Members Only Champions Club Autographs,Wesley Sneijder,FC Internazionale Milano,False,True,False,,,75
+CCA-XA,Members Only Champions Club Autographs,Xabi Alonso,Liverpool FC,False,True,False,,,75
+5,Members Only Image Variations,Max Dowman,Arsenal FC,True,False,False,,,
+11,Members Only Image Variations,Christian Kofane,Bayer 04 Leverkusen,True,False,False,,,
+14,Members Only Image Variations,Jobe Bellingham,Borussia Dortmund,True,False,False,,,
+18,Members Only Image Variations,Estêvão Willian,Chelsea FC,True,False,False,,,
+21,Members Only Image Variations,Shumaira Mheuka,Chelsea FC,True,False,False,,,
+22,Members Only Image Variations,Reggie Walsh,Chelsea FC,True,False,False,,,
+31,Members Only Image Variations,Lennart Karl,FC Bayern München,True,False,False,,,
+32,Members Only Image Variations,Wisdom Mike,FC Bayern München,True,False,False,,,
+38,Members Only Image Variations,Pio Esposito,FC Internazionale Milano,True,False,False,,,
+50,Members Only Image Variations,Rio Ngumoha,Liverpool FC,True,False,False,,,
+61,Members Only Image Variations,Mahamadou Sangaré,Manchester City,True,False,False,,,
+76,Members Only Image Variations,Quentin Ndjantou,Paris Saint-Germain,True,False,False,,,
+78,Members Only Image Variations,Dro Fernández,Paris Saint-Germain,True,False,False,,,
+80,Members Only Image Variations,Noah Fernandez,PSV Eindhoven,True,False,False,,,
+84,Members Only Image Variations,Franco Mastantuono,Real Madrid C.F.,True,False,False,,,
+IVA-CK,Members Only Image Variations Autographs,Christian Kofane,Bayer 04 Leverkusen,True,True,False,,,
+IVA-DRO,Members Only Image Variations Autographs,Dro Fernández,Paris Saint-Germain,True,True,False,,,
+IVA-EW,Members Only Image Variations Autographs,Estêvão Willian,Chelsea FC,True,True,False,,,
+IVA-FM,Members Only Image Variations Autographs,Franco Mastantuono,Real Madrid C.F.,True,True,False,,,
+IVA-LK,Members Only Image Variations Autographs,Lennart Karl,FC Bayern München,True,True,False,,,
+IVA-MD,Members Only Image Variations Autographs,Max Dowman,Arsenal FC,True,True,False,,,
+IVA-MS,Members Only Image Variations Autographs,Mahamadou Sangaré,Manchester City,True,True,False,,,
+IVA-NF,Members Only Image Variations Autographs,Noah Fernandez,PSV Eindhoven,True,True,False,,,
+IVA-RN,Members Only Image Variations Autographs,Rio Ngumoha,Liverpool FC,True,True,False,,,
+IVA-RW,Members Only Image Variations Autographs,Reggie Walsh,Chelsea FC,True,True,False,,,
+IVA-SM,Members Only Image Variations Autographs,Shumaira Mheuka,Chelsea FC,True,True,False,,,
