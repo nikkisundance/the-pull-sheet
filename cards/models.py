@@ -152,9 +152,6 @@ class Card(models.Model):
     def __str__(self):
         return f'{self.set} #{self.card_number}'
 
-    def get_absolute_url(self):
-        return reverse('cards:card_detail', args=[self.pk, self.slug])
-
 
 class SetImage(models.Model):
     set = models.ForeignKey(Set, on_delete=models.CASCADE, related_name='images')

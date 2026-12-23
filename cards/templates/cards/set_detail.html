@@ -115,7 +115,7 @@
     <tbody>
         {% for card in data.cards %}
         <tr>
-            <td><a class="card-number" href="{% url 'cards:card_detail' card.pk card.slug %}">{{ card.card_number }}</a></td>
+            <td class="card-number">{{ card.card_number }}</td>
             <td>
                 {% for player in card.players %}{{ player }}{% if not forloop.last %}, {% endif %}{% endfor %}
                 {% if card.is_rookie %}<span class="chip chip-rookie">RC</span>{% endif %}
@@ -163,7 +163,7 @@
     <tbody>
         {% for card in team_cards %}
         <tr>
-            <td><a class="card-number" href="{% url 'cards:card_detail' card.pk card.slug %}">{{ card.card_number }}</a></td>
+            <td class="card-number">{{ card.card_number }}</td>
             <td>
                 {% for player in card.players %}{{ player }}{% if not forloop.last %}, {% endif %}{% endfor %}
                 {% if card.is_rookie %}<span class="chip chip-rookie">RC</span>{% endif %}

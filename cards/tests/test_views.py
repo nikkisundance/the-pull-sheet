@@ -177,18 +177,3 @@ class SetDetailViewTests(TestCase):
         second = self.client.get(self.set_obj.get_absolute_url())
         self.assertEqual(first.content, second.content)
         self.assertNotIn(b'Extra Player', second.content)
-
-
-class CardDetailRedirectTests(TestCase):
-    def test_legacy_numeric_url_redirects_permanently(self):
-        sport = Sport.objects.create(name='Basketball')
-        manufacturer = Manufacturer.objects.create(name='Panini')
-        set_obj = Set.objects.create(
-            name='Noir', sport=sport, manufacturer=manufacturer, year='2024-25',
-        )
-        card = Card.objects.create(set=set_obj, card_number='1', subset='Base')
-        response = self.client.get(reverse('cards:card_detail_legacy', args=[card.pk]))
-        self.assertRedirects(
-            response, card.get_absolute_url(),
-            status_code=301, fetch_redirect_response=False,
-        )

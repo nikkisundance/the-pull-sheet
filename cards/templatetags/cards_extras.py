@@ -64,8 +64,8 @@ _DOT_KEYWORDS = [
 @register.filter
 def has_any_odds(variations):
     # Takes either serialized dicts (set_detail's cached categories) or real
-    # Variation model instances (card_detail), which expose the same shape
-    # as a dict value vs. an `.odds` property, respectively.
+    # Variation model instances, which expose the same shape as a dict value
+    # vs. an `.odds` property, respectively.
     return any((v.get('odds') if isinstance(v, dict) else v.odds) for v in variations)
 
 

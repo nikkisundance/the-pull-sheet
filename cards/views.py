@@ -15,13 +15,6 @@ class SetDetailRedirectView(RedirectView):
         return get_object_or_404(Set, pk=kwargs['pk']).get_absolute_url()
 
 
-class CardDetailRedirectView(RedirectView):
-    permanent = True
-
-    def get_redirect_url(self, *args, **kwargs):
-        return get_object_or_404(Card, pk=kwargs['pk']).get_absolute_url()
-
-
 class SetListView(ListView):
     model = Set
     template_name = 'cards/set_list.html'
@@ -150,8 +143,6 @@ def _serialize_card(card):
     # doesn't change, but pickling/unpickling this for the cache is far
     # cheaper than a real model instance (no _state, no related managers).
     return {
-        'pk': card.pk,
-        'slug': card.slug,
         'card_number': card.card_number,
         'is_rookie': card.is_rookie,
         'is_autograph': card.is_autograph,
@@ -383,16 +374,3 @@ class CardSearchView(ListView):
         type_filters.pop('sport', None)
         context['type_querystring'] = type_filters.urlencode()
         return context
-
-
-class CardDetailView(DetailView):
-    model = Card
-    template_name = 'cards/card_detail.html'
-    context_object_name = 'card'
-
-    def get_queryset(self):
-        return (
-            super().get_queryset()
-            .select_related('set', 'team')
-            .prefetch_related('players', 'variations')
-        )
