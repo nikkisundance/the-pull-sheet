@@ -1,0 +1,42 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Film Strip,,False,False
+Base,Green,99,False,False
+Base,Yellow,75,False,False
+Base,Negative,75,False,False
+Base,Blue,50,False,False
+Base,Purple,25,False,False
+Base,Red,10,False,False
+Base,Orange,5,False,False
+Base,Full Color,1,False,False
+Developmental,Purple,25,False,False
+Developmental,Red,10,False,False
+Developmental,Orange,5,False,False
+Developmental,Full Color,1,False,False
+Frame Rate,Purple,25,False,False
+Frame Rate,Red,10,False,False
+Frame Rate,Orange,5,False,False
+Frame Rate,Full Color,1,False,False
+Depth of Field,Purple,25,False,False
+Depth of Field,Red,10,False,False
+Depth of Field,Orange,5,False,False
+Depth of Field,Full Color,1,False,False
+Shutter Speed,Purple,25,False,False
+Shutter Speed,Red,10,False,False
+Shutter Speed,Orange,5,False,False
+Shutter Speed,Full Color,1,False,False
+Prized Portraits,Silver Framed,,False,False
+Prized Portraits,Gold Framed,25,False,False
+Prized Portraits,Gold Framed Full Color,1,False,False
+Vintage Vantage,Orange,50,False,False
+Vintage Vantage,Black,10,False,False
+Vintage Vantage,Red,5,False,False
+Vintage Vantage,Full Color,1,False,False
+Sticker Autographs,Green,99,True,False
+Sticker Autographs,Yellow,75,True,False
+Sticker Autographs,Negative,75,True,False
+Sticker Autographs,Blue,50,True,False
+Sticker Autographs,Purple,25,True,False
+Sticker Autographs,Red,10,True,False
+Sticker Autographs,Orange,5,True,False
+Sticker Autographs,Full Color,1,True,False
+On-Card Autographs,Gold Ink,1,True,False

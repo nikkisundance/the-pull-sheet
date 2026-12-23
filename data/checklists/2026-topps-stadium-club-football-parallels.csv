@@ -1,0 +1,245 @@
+subset,name,print_run,is_autograph,is_relic
+Base,Gray,250,False,False
+Base,Yellow,199,False,False
+Base,Blue,150,False,False
+Base,Standing Room Only,99,False,False
+Base,Green,99,False,False
+Base,Upper Level,75,False,False
+Base,Purple,75,False,False
+Base,Luxury Suites,50,False,False
+Base,Gold,50,False,False
+Base,Lower Level,25,False,False
+Base,Orange,25,False,False
+Base,Club Reserve,10,False,False
+Base,Black,10,False,False
+Base,Red,5,False,False
+Base,Gold Rainbow Foilboard,1,False,False
+Base,Night Vision,,False,False
+Base,Bronze,,False,False
+Base,Turquoise,,False,False
+Base,Green/Electric Green,,False,False
+Base,Lime Green,,False,False
+Base,Light Blue,,False,False
+Base,Pink,,False,False
+Base Rookies,Gray,250,False,False
+Base Rookies,Yellow,199,False,False
+Base Rookies,Blue,150,False,False
+Base Rookies,Standing Room Only,99,False,False
+Base Rookies,Green,99,False,False
+Base Rookies,Upper Level,75,False,False
+Base Rookies,Purple,75,False,False
+Base Rookies,Luxury Suites,50,False,False
+Base Rookies,Gold,50,False,False
+Base Rookies,Lower Level,25,False,False
+Base Rookies,Orange,25,False,False
+Base Rookies,Club Reserve,10,False,False
+Base Rookies,Black,10,False,False
+Base Rookies,Red,5,False,False
+Base Rookies,Gold Rainbow Foilboard,1,False,False
+Base Rookies,Night Vision,,False,False
+Base Rookies,Bronze,,False,False
+Base Rookies,Turquoise,,False,False
+Base Rookies,Green/Electric Green,,False,False
+Base Rookies,Lime Green,,False,False
+Base Rookies,Light Blue,,False,False
+Base Rookies,Pink,,False,False
+Base Autographs,Gray,250,True,False
+Base Rookie Autographs,Gray,250,True,False
+Base Autographs,Yellow,199,True,False
+Base Rookie Autographs,Yellow,199,True,False
+Base Autographs,Blue,150,True,False
+Base Rookie Autographs,Blue,150,True,False
+Base Autographs,Green,99,True,False
+Base Rookie Autographs,Green,99,True,False
+Base Autographs,Purple,75,True,False
+Base Rookie Autographs,Purple,75,True,False
+Base Autographs,Gold,50,True,False
+Base Rookie Autographs,Gold,50,True,False
+Base Autographs,Orange,25,True,False
+Base Rookie Autographs,Orange,25,True,False
+Base Autographs,Club Reserve,10,True,False
+Base Rookie Autographs,Club Reserve,10,True,False
+Base Autographs,Black,10,True,False
+Base Rookie Autographs,Black,10,True,False
+Base Autographs,Red,5,True,False
+Base Rookie Autographs,Red,5,True,False
+Base Autographs,Gold Rainbow Foilboard,1,True,False
+Base Rookie Autographs,Gold Rainbow Foilboard,1,True,False
+Design Variation Autographs,Orange,25,True,False
+Co-Signers,Orange,25,True,False
+Co-Signers Rookies,Orange,25,True,False
+Design Variation Autographs,Club Reserve,10,True,False
+Co-Signers,Club Reserve,10,True,False
+Co-Signers Rookies,Club Reserve,10,True,False
+Design Variation Autographs,Black,10,True,False
+Co-Signers,Black,10,True,False
+Co-Signers Rookies,Black,10,True,False
+Design Variation Autographs,Red,5,True,False
+Co-Signers,Red,5,True,False
+Co-Signers Rookies,Red,5,True,False
+Design Variation Autographs,Gold Rainbow Foilboard,1,True,False
+Co-Signers,Gold Rainbow Foilboard,1,True,False
+Co-Signers Rookies,Gold Rainbow Foilboard,1,True,False
+Abstract Autographs,Blue,150,True,False
+Angry Runs Autographs,Blue,150,True,False
+Concentration Autographs,Blue,150,True,False
+First Down Autographs,Blue,150,True,False
+Ink Exposure,Blue,150,True,False
+Legends Of The Lens Autographs,Blue,150,True,False
+Lonestar Autographs,Blue,150,True,False
+Stadium Credentials Autographs,Blue,150,True,False
+Abstract Autographs,Green,99,True,False
+Angry Runs Autographs,Green,99,True,False
+Concentration Autographs,Green,99,True,False
+First Down Autographs,Green,99,True,False
+Ink Exposure,Green,99,True,False
+Legends Of The Lens Autographs,Green,99,True,False
+Lonestar Autographs,Green,99,True,False
+Stadium Credentials Autographs,Green,99,True,False
+Abstract Autographs,Purple,75,True,False
+Angry Runs Autographs,Purple,75,True,False
+Concentration Autographs,Purple,75,True,False
+First Down Autographs,Purple,75,True,False
+Ink Exposure,Purple,75,True,False
+Legends Of The Lens Autographs,Purple,75,True,False
+Lonestar Autographs,Purple,75,True,False
+Stadium Credentials Autographs,Purple,75,True,False
+Abstract Autographs,Gold,50,True,False
+Angry Runs Autographs,Gold,50,True,False
+Concentration Autographs,Gold,50,True,False
+First Down Autographs,Gold,50,True,False
+Ink Exposure,Gold,50,True,False
+Legends Of The Lens Autographs,Gold,50,True,False
+Lonestar Autographs,Gold,50,True,False
+Stadium Credentials Autographs,Gold,50,True,False
+Abstract Autographs,Orange,25,True,False
+Angry Runs Autographs,Orange,25,True,False
+Concentration Autographs,Orange,25,True,False
+First Down Autographs,Orange,25,True,False
+Ink Exposure,Orange,25,True,False
+Legends Of The Lens Autographs,Orange,25,True,False
+Lonestar Autographs,Orange,25,True,False
+Stadium Credentials Autographs,Orange,25,True,False
+Abstract Autographs,Club Reserve,10,True,False
+Angry Runs Autographs,Club Reserve,10,True,False
+Concentration Autographs,Club Reserve,10,True,False
+First Down Autographs,Club Reserve,10,True,False
+Ink Exposure,Club Reserve,10,True,False
+Legends Of The Lens Autographs,Club Reserve,10,True,False
+Lonestar Autographs,Club Reserve,10,True,False
+Stadium Credentials Autographs,Club Reserve,10,True,False
+Abstract Autographs,Black,10,True,False
+Angry Runs Autographs,Black,10,True,False
+Concentration Autographs,Black,10,True,False
+First Down Autographs,Black,10,True,False
+Ink Exposure,Black,10,True,False
+Legends Of The Lens Autographs,Black,10,True,False
+Lonestar Autographs,Black,10,True,False
+Stadium Credentials Autographs,Black,10,True,False
+Abstract Autographs,Red,5,True,False
+Angry Runs Autographs,Red,5,True,False
+Concentration Autographs,Red,5,True,False
+First Down Autographs,Red,5,True,False
+Ink Exposure,Red,5,True,False
+Legends Of The Lens Autographs,Red,5,True,False
+Lonestar Autographs,Red,5,True,False
+Stadium Credentials Autographs,Red,5,True,False
+Abstract Autographs,Gold Rainbow Foilboard,1,True,False
+Angry Runs Autographs,Gold Rainbow Foilboard,1,True,False
+Concentration Autographs,Gold Rainbow Foilboard,1,True,False
+First Down Autographs,Gold Rainbow Foilboard,1,True,False
+Ink Exposure,Gold Rainbow Foilboard,1,True,False
+Legends Of The Lens Autographs,Gold Rainbow Foilboard,1,True,False
+Lonestar Autographs,Gold Rainbow Foilboard,1,True,False
+Stadium Credentials Autographs,Gold Rainbow Foilboard,1,True,False
+Framed Greatness Autographs,Green,99,True,False
+Framed Greatness Autographs,Purple,75,True,False
+Framed Greatness Autographs,Gold,50,True,False
+Framed Greatness Autographs,Orange,25,True,False
+Framed Greatness Autographs,Club Reserve,10,True,False
+Framed Greatness Autographs,Black,10,True,False
+Framed Greatness Autographs,Red,5,True,False
+Framed Greatness Autographs,Gold Rainbow Foilboard,1,True,False
+Stadium Intros Autographs,Gold,50,True,False
+Stadium Intros Autographs,Orange,25,True,False
+Stadium Intros Autographs,Club Reserve,10,True,False
+Stadium Intros Autographs,Black,10,True,False
+Stadium Intros Autographs,Red,5,True,False
+Stadium Intros Autographs,Gold Rainbow Foilboard,1,True,False
+Angry Runs,Blue,150,False,False
+Concentration,Blue,150,False,False
+First Down,Blue,150,False,False
+Framed Greatness,Blue,150,False,False
+In Case Of Emergency,Blue,150,False,False
+Stadium Credentials,Blue,150,False,False
+Stadium Intros,Blue,150,False,False
+Angry Runs,Green,99,False,False
+Concentration,Green,99,False,False
+First Down,Green,99,False,False
+Framed Greatness,Green,99,False,False
+In Case Of Emergency,Green,99,False,False
+Stadium Credentials,Green,99,False,False
+Stadium Intros,Green,99,False,False
+Angry Runs,Purple,75,False,False
+Concentration,Purple,75,False,False
+First Down,Purple,75,False,False
+Framed Greatness,Purple,75,False,False
+In Case Of Emergency,Purple,75,False,False
+Stadium Credentials,Purple,75,False,False
+Stadium Intros,Purple,75,False,False
+Angry Runs,Gold,50,False,False
+Concentration,Gold,50,False,False
+First Down,Gold,50,False,False
+Framed Greatness,Gold,50,False,False
+In Case Of Emergency,Gold,50,False,False
+Stadium Credentials,Gold,50,False,False
+Stadium Intros,Gold,50,False,False
+Angry Runs,Orange,25,False,False
+Concentration,Orange,25,False,False
+First Down,Orange,25,False,False
+Framed Greatness,Orange,25,False,False
+In Case Of Emergency,Orange,25,False,False
+Stadium Credentials,Orange,25,False,False
+Stadium Intros,Orange,25,False,False
+Angry Runs,Club Reserve,10,False,False
+Concentration,Club Reserve,10,False,False
+First Down,Club Reserve,10,False,False
+Framed Greatness,Club Reserve,10,False,False
+In Case Of Emergency,Club Reserve,10,False,False
+Stadium Credentials,Club Reserve,10,False,False
+Stadium Intros,Club Reserve,10,False,False
+Angry Runs,Black,10,False,False
+Concentration,Black,10,False,False
+First Down,Black,10,False,False
+Framed Greatness,Black,10,False,False
+In Case Of Emergency,Black,10,False,False
+Stadium Credentials,Black,10,False,False
+Stadium Intros,Black,10,False,False
+Angry Runs,Red,5,False,False
+Concentration,Red,5,False,False
+First Down,Red,5,False,False
+Framed Greatness,Red,5,False,False
+In Case Of Emergency,Red,5,False,False
+Stadium Credentials,Red,5,False,False
+Stadium Intros,Red,5,False,False
+Angry Runs,Gold Rainbow Foilboard,1,False,False
+Concentration,Gold Rainbow Foilboard,1,False,False
+First Down,Gold Rainbow Foilboard,1,False,False
+Framed Greatness,Gold Rainbow Foilboard,1,False,False
+In Case Of Emergency,Gold Rainbow Foilboard,1,False,False
+Stadium Credentials,Gold Rainbow Foilboard,1,False,False
+Stadium Intros,Gold Rainbow Foilboard,1,False,False
+No Ceiling,Members Only Chrome,25,False,False
+No Ceiling,SuperFractor,1,False,False
+Airspace,Luminous,,False,False
+Airspace,Luminescent,,False,False
+Airspace,Illuminator,,False,False
+Stadium Squad,Luminous,,False,False
+Stadium Squad,Luminescent,,False,False
+Stadium Squad,Illuminator,,False,False
+Transparent Talent,Luminous,,False,False
+Transparent Talent,Luminescent,,False,False
+Transparent Talent,Illuminator,,False,False
+Triumvirates,Luminous,,False,False
+Triumvirates,Luminescent,,False,False
+Triumvirates,Illuminator,,False,False
