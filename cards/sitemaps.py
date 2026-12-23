@@ -9,7 +9,13 @@ class StaticViewSitemap(Sitemap):
     priority = 1.0
 
     def items(self):
-        return ['cards:set_list', 'cards:about', 'cards:guide']
+        return [
+            'cards:set_list',
+            'cards:about',
+            'cards:guide',
+            'cards:print_runs_value',
+            'cards:rookie_cards_by_sport',
+        ]
 
     def location(self, item):
         return reverse(item)

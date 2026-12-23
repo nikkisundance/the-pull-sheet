@@ -30,6 +30,16 @@ urlpatterns = [
     path('sets/<int:pk>-<slug:slug>/', views.SetDetailView.as_view(), name='set_detail'),
     path('about/', TemplateView.as_view(template_name='cards/about.html'), name='about'),
     path('guide/', TemplateView.as_view(template_name='cards/guide.html'), name='guide'),
+    path(
+        'print-runs-and-value/',
+        TemplateView.as_view(template_name='cards/print_runs_value.html'),
+        name='print_runs_value',
+    ),
+    path(
+        'rookie-cards-by-sport/',
+        TemplateView.as_view(template_name='cards/rookie_cards_by_sport.html'),
+        name='rookie_cards_by_sport',
+    ),
     path('privacy/', TemplateView.as_view(template_name='cards/privacy.html'), name='privacy'),
     path('ads.txt', ads_txt, name='ads_txt'),
     path('robots.txt', robots_txt, name='robots_txt'),

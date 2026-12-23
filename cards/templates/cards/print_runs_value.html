@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}Print Runs & Value - My Pull Sheet{% endblock %}
+
+{% block meta_description %}How print runs, autographs, relics, and rookie status combine to drive a trading card's value — and what to look for in a checklist before you buy.{% endblock %}
+
+{% block content %}
+<article class="prose">
+    <h2 class="page-title">Print Runs & Value</h2>
+
+    <p>A checklist tells you what exists in a set, but not what any of it is worth chasing. That comes down to a handful of factors that stack on top of each other — print run, autograph, relic, and rookie status — and understanding how they combine is most of what separates a confident box break from a guessing game. See the <a href="{% url 'cards:guide' %}#print-runs">Collecting Guide</a> if you need the basic terms defined first; this page is about how those terms translate into actual demand.</p>
+
+    <ul>
+        <li><a href="#scarcity-ladder">The scarcity ladder: how print run size maps to real demand</a></li>
+        <li><a href="#player-matters">Why the player matters more than the number</a></li>
+        <li><a href="#stacking-factors">Stacking factors: why a numbered rookie autograph outvalues each part alone</a></li>
+        <li><a href="#one-of-ones">1-of-1s and what "true rarity" actually means</a></li>
+        <li><a href="#pull-rates">Box and case odds: why availability isn't the same as print run</a></li>
+        <li><a href="#reading-a-checklist">Reading a new checklist: what to flag before a set even ships</a></li>
+    </ul>
+
+    <h3 id="scarcity-ladder">The scarcity ladder: how print run size maps to real demand</h3>
+    <p>Most modern sets build a single base card up through a whole ladder of parallels — the same photo and design, reprinted in different colors or finishes, each scarcer than the last. A typical ladder runs from wide, unnumbered releases through broad serial-numbered tiers (commonly in the hundreds), narrows through mid-tier parallels numbered in the dozens, and bottoms out at single-digit and 1-of-1 versions. Demand doesn't scale smoothly with that ladder, though — collectors and the secondary market tend to care most about specific, well-known thresholds (a card numbered to 99 or fewer reads very differently than one numbered to 199, even though both are "numbered"), and a jump from, say, /10 to /5 often matters more to a buyer than the jump from /150 to /99 does. The print run is the starting point for scarcity, not the final word on value.</p>
+
+    <h3 id="player-matters">Why the player matters more than the number</h3>
+    <p>A tightly numbered parallel of a bench player will almost always sell for less than a much wider parallel of a star — scarcity sets a ceiling on how common a card can be, but it doesn't create demand on its own. This is the single most common mistake in reading a checklist for value: treating "lowest print run" as a stand-in for "most valuable." In practice, the cards worth watching in any new release are the ones where a low print run and a name collectors are already chasing happen to line up — a star's rookie season, a franchise cornerstone, or a player in the middle of a breakout year. The same parallel tier pulled for a role player and a superstar are not the same card in any way that matters to a buyer.</p>
+
+    <h3 id="stacking-factors">Stacking factors: why a numbered rookie autograph outvalues each part alone</h3>
+    <p>The biggest jumps in value come from stacking scarcity factors rather than maxing out any single one. A plain base rookie card, a wide-run rookie parallel, an unnumbered autograph, and a numbered rookie autograph patch are four completely different cards in demand even when they share a photo and a player — because each added factor (rookie status, signature, game-used memorabilia, serial numbering) multiplies against the others rather than just adding to them. This is why rookie patch autographs (RPAs) sit at the top of most modern checklists: they're rookie status, a signature, a relic, and a tight print run all on one card, which is a different proposition than any one of those traits in isolation.</p>
+
+    <h3 id="one-of-ones">1-of-1s and what "true rarity" actually means</h3>
+    <p>A 1-of-1 is the only copy of that specific card ever produced, which makes it categorically different from even a tightly numbered parallel — a /5 still means five people can each own "the" card, where a 1/1 means there's exactly one. Not every 1/1 is a headline card, though: some sets print a 1/1 of nearly every base parallel ladder as a matter of course (the bottom rung of an otherwise ordinary color-parallel chain), while others reserve true 1-of-1s for a small, separately designed insert or autograph tier. Knowing which kind of 1/1 a set actually produces — a routine bottom-of-the-ladder parallel versus a dedicated top-end chase card — matters more than the "1/1" label by itself.</p>
+
+    <h3 id="pull-rates">Box and case odds: why availability isn't the same as print run</h3>
+    <p>A card's print run describes how many copies exist in total; it says nothing about how many of those copies are actually reaching collectors at any given time. A set that guarantees one autograph per box puts a very different volume of autographs into circulation than one that guarantees one per case (typically somewhere around 12 boxes), even if the print runs on the autograph cards themselves are identical. Hobby-exclusive and retail-exclusive parallels add another layer: a color that's only available in hobby boxes (sold mainly to shops and breakers) behaves differently in the secondary market than one pulled from retail blasters at mass retailers, independent of either one's actual print run. When judging how "available" a card really is, box and case configuration matters as much as the number printed on it.</p>
+
+    <h3 id="reading-a-checklist">Reading a new checklist: what to flag before a set even ships</h3>
+    <p>Given all of the above, the practical approach to scanning a new release's checklist is to look for where the factors overlap rather than scanning for the single lowest print run. Worth flagging: rookie-class autographs and relics, especially for players already drawing attention; any insert or parallel tier explicitly marketed as hobby- or case-exclusive; genuinely 1-of-1 chase cards as opposed to routine bottom-of-the-ladder 1/1s; and any subset built specifically around a current storyline (a milestone season, a draft class, a franchise anniversary) rather than the standard yearly checklist. None of this requires knowing a dollar figure in advance — it's the same reasoning collectors have always used to judge a new product before the first box is even opened.</p>
+</article>
+{% endblock %}
