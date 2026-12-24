@@ -36,16 +36,18 @@
 <body>
     <header class="site-header">
         <div class="page header-row">
-            <a class="brand" href="{% url 'cards:set_list' %}">
-                <svg class="brand-icon" width="30" height="30" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-                    <rect x="15" y="8" width="34" height="48" rx="8" fill="#1B1F26" stroke="#8E99A8" stroke-width="3"></rect>
-                    <path d="M22 33 L30 42 L43 20" fill="none" stroke="#E4572E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
-                <span class="brand-wordmark">My Pull Sheet</span>
-            </a>
-            <nav class="header-nav">
-                <a href="{% url 'cards:news_list' %}">News</a>
-            </nav>
+            <div class="brand-group">
+                <a class="brand" href="{% url 'cards:set_list' %}">
+                    <svg class="brand-icon" width="30" height="30" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                        <rect x="15" y="8" width="34" height="48" rx="8" fill="#1B1F26" stroke="#8E99A8" stroke-width="3"></rect>
+                        <path d="M22 33 L30 42 L43 20" fill="none" stroke="#E4572E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <span class="brand-wordmark">My Pull Sheet</span>
+                </a>
+                <nav class="header-nav">
+                    <a href="{% url 'cards:news_list' %}">News</a>
+                </nav>
+            </div>
             <form class="search-form" method="get" action="{% url 'cards:search' %}">
                 <input type="text" name="q" placeholder="Search players…" value="{{ request.GET.q }}">
                 <button type="submit" aria-label="Search">Search</button>

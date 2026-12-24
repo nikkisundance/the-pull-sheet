@@ -148,10 +148,20 @@ header.site-header .brand-wordmark {
     header.site-header .brand-wordmark { font-size: 1rem; }
 }
 
+.brand-group {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+}
+
 .header-nav a {
     font-weight: 600;
-    color: var(--text);
+    color: var(--text-muted);
+    font-size: 0.95rem;
 }
+
+.header-nav a:hover { color: var(--text); }
 
 .search-form {
     display: flex;
