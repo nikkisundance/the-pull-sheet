@@ -47,6 +47,7 @@
                 <nav class="header-nav">
                     <a href="{% url 'cards:news_list' %}">News</a>
                     <a href="{% url 'cards:guide' %}">Guide</a>
+                    <a href="{% url 'cards:history' %}">History</a>
                 </nav>
             </div>
             <form class="search-form" method="get" action="{% url 'cards:search' %}">
@@ -64,6 +65,7 @@
             <nav class="footer-links">
                 <a href="{% url 'cards:news_list' %}">News</a>
                 <a href="{% url 'cards:guide' %}">Collecting Guide</a>
+                <a href="{% url 'cards:history' %}">History of the Hobby</a>
                 <a href="{% url 'cards:about' %}">About</a>
                 <a href="{% url 'cards:privacy' %}">Privacy Policy</a>
             </nav>

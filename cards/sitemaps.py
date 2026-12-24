@@ -13,6 +13,7 @@ class StaticViewSitemap(Sitemap):
             'cards:set_list',
             'cards:about',
             'cards:guide',
+            'cards:history',
             'cards:news_list',
         ]
 

@@ -32,6 +32,7 @@ urlpatterns = [
     path('news/<slug:slug>/', views.NewsDetailView.as_view(), name='news_detail'),
     path('about/', TemplateView.as_view(template_name='cards/about.html'), name='about'),
     path('guide/', TemplateView.as_view(template_name='cards/guide.html'), name='guide'),
+    path('history/', TemplateView.as_view(template_name='cards/history.html'), name='history'),
     # Folded into the Collecting Guide as sections of one comprehensive page;
     # these redirects preserve the URLs in case they were shared or indexed.
     path(
