@@ -43,6 +43,9 @@
                 </svg>
                 <span class="brand-wordmark">My Pull Sheet</span>
             </a>
+            <nav class="header-nav">
+                <a href="{% url 'cards:news_list' %}">News</a>
+            </nav>
             <form class="search-form" method="get" action="{% url 'cards:search' %}">
                 <input type="text" name="q" placeholder="Search players…" value="{{ request.GET.q }}">
                 <button type="submit" aria-label="Search">Search</button>
