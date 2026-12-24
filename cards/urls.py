@@ -1,6 +1,6 @@
 from django.http import HttpResponse
 from django.urls import path
-from django.views.generic import TemplateView
+from django.views.generic import RedirectView, TemplateView
 
 from . import views
 
@@ -32,15 +32,15 @@ urlpatterns = [
     path('news/<slug:slug>/', views.NewsDetailView.as_view(), name='news_detail'),
     path('about/', TemplateView.as_view(template_name='cards/about.html'), name='about'),
     path('guide/', TemplateView.as_view(template_name='cards/guide.html'), name='guide'),
+    # Folded into the Collecting Guide as sections of one comprehensive page;
+    # these redirects preserve the URLs in case they were shared or indexed.
     path(
         'print-runs-and-value/',
-        TemplateView.as_view(template_name='cards/print_runs_value.html'),
-        name='print_runs_value',
+        RedirectView.as_view(url='/guide/#print-runs-and-value', permanent=True),
     ),
     path(
         'rookie-cards-by-sport/',
-        TemplateView.as_view(template_name='cards/rookie_cards_by_sport.html'),
-        name='rookie_cards_by_sport',
+        RedirectView.as_view(url='/guide/#rookie-cards-by-sport', permanent=True),
     ),
     path('privacy/', TemplateView.as_view(template_name='cards/privacy.html'), name='privacy'),
     path('ads.txt', ads_txt, name='ads_txt'),

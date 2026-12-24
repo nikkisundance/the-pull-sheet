@@ -13,8 +13,6 @@ class StaticViewSitemap(Sitemap):
             'cards:set_list',
             'cards:about',
             'cards:guide',
-            'cards:print_runs_value',
-            'cards:rookie_cards_by_sport',
             'cards:news_list',
         ]
 
