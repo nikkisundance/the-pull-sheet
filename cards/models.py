@@ -3,6 +3,7 @@ import unicodedata
 
 from django.db import models
 from django.urls import reverse
+from django.utils import timezone
 from django.utils.text import slugify
 
 
@@ -204,3 +205,43 @@ class Variation(models.Model):
             'Mega': self.odds_mega,
         }
         return odds if any(odds.values()) else None
+
+
+class NewsPost(models.Model):
+    """A hobby/release-news post (new sets, checklist reveals, release-date
+    changes, brand announcements) — not tied to pricing data. Published via
+    the add_news_post management command (see cards/management/commands) or
+    directly through the admin.
+    """
+    title = models.CharField(max_length=200)
+    # See Set.slug/Card.slug — same auto-generated-on-save approach, except
+    # this one has to be unique since it's the whole URL (no pk fallback).
+    slug = models.SlugField(max_length=220, unique=True, blank=True, editable=False)
+    summary = models.CharField(max_length=300, help_text='Shown in the news list and used as the meta description')
+    body = models.TextField(help_text='Paragraphs separated by a blank line')
+    related_set = models.ForeignKey(
+        Set, on_delete=models.SET_NULL, null=True, blank=True, related_name='news_posts',
+        help_text='Optional — cross-links this post with a specific set',
+    )
+    published_at = models.DateTimeField(default=timezone.now)
+    is_published = models.BooleanField(default=True)
+
+    class Meta:
+        ordering = ['-published_at']
+
+    def save(self, *args, **kwargs):
+        if not self.slug:
+            base_slug = slugify(self.title)[:200]
+            slug = base_slug
+            suffix = 2
+            while NewsPost.objects.exclude(pk=self.pk).filter(slug=slug).exists():
+                slug = f'{base_slug}-{suffix}'
+                suffix += 1
+            self.slug = slug
+        super().save(*args, **kwargs)
+
+    def __str__(self):
+        return self.title
+
+    def get_absolute_url(self):
+        return reverse('cards:news_detail', args=[self.slug])

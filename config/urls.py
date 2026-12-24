@@ -18,11 +18,12 @@ from django.contrib import admin
 from django.contrib.sitemaps import views as sitemap_views
 from django.urls import include, path
 
-from cards.sitemaps import SetSitemap, StaticViewSitemap
+from cards.sitemaps import NewsPostSitemap, SetSitemap, StaticViewSitemap
 
 sitemaps = {
     'static': StaticViewSitemap,
     'sets': SetSitemap,
+    'news': NewsPostSitemap,
 }
 
 urlpatterns = [

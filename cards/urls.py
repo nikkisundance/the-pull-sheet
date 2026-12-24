@@ -28,6 +28,8 @@ urlpatterns = [
     # canonical URL below so existing search-engine indexing isn't lost.
     path('sets/<int:pk>/', views.SetDetailRedirectView.as_view(), name='set_detail_legacy'),
     path('sets/<int:pk>-<slug:slug>/', views.SetDetailView.as_view(), name='set_detail'),
+    path('news/', views.NewsListView.as_view(), name='news_list'),
+    path('news/<slug:slug>/', views.NewsDetailView.as_view(), name='news_detail'),
     path('about/', TemplateView.as_view(template_name='cards/about.html'), name='about'),
     path('guide/', TemplateView.as_view(template_name='cards/guide.html'), name='guide'),
     path(

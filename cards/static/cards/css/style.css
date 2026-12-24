@@ -984,6 +984,12 @@ table.odds-table .print-run { color: var(--text-muted); margin-left: 0.3rem; }
 .prose dt { font-weight: 600; margin-top: 1rem; }
 .prose dd { margin-left: 0; margin-top: 0.15rem; }
 
+/* News */
+.news-list { max-width: 720px; }
+.news-item { margin-bottom: 2rem; }
+.news-item h3 { margin: 0 0 0.3rem; font-size: 1.15rem; }
+.news-date { margin: 0 0 0.5rem; }
+
 /* Back to top */
 .back-to-top {
     position: fixed;

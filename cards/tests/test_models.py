@@ -1,7 +1,7 @@
 from django.db import IntegrityError, transaction
 from django.test import TestCase
 
-from cards.models import Card, Manufacturer, Player, Set, Sport, sequence_number, strip_accents
+from cards.models import Card, Manufacturer, NewsPost, Player, Set, Sport, sequence_number, strip_accents
 
 
 class SequenceNumberTests(TestCase):
@@ -91,3 +91,19 @@ class CardModelTests(TestCase):
         with self.assertRaises(IntegrityError):
             with transaction.atomic():
                 Card.objects.create(set=self.set_obj, card_number='1', subset='Base')
+
+
+class NewsPostModelTests(TestCase):
+    def test_save_populates_slug_from_title(self):
+        post = NewsPost.objects.create(title='Topps Returns to the NFL', summary='s', body='b')
+        self.assertEqual(post.slug, 'topps-returns-to-the-nfl')
+
+    def test_duplicate_title_gets_a_unique_slug(self):
+        first = NewsPost.objects.create(title='New Set Added', summary='s', body='b')
+        second = NewsPost.objects.create(title='New Set Added', summary='s', body='b')
+        self.assertEqual(first.slug, 'new-set-added')
+        self.assertEqual(second.slug, 'new-set-added-2')
+
+    def test_explicit_slug_is_not_overwritten(self):
+        post = NewsPost.objects.create(title='Title', slug='custom-slug', summary='s', body='b')
+        self.assertEqual(post.slug, 'custom-slug')

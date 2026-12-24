@@ -1,7 +1,7 @@
 from django.contrib.sitemaps import Sitemap
 from django.urls import reverse
 
-from .models import Set
+from .models import NewsPost, Set
 
 
 class StaticViewSitemap(Sitemap):
@@ -15,6 +15,7 @@ class StaticViewSitemap(Sitemap):
             'cards:guide',
             'cards:print_runs_value',
             'cards:rookie_cards_by_sport',
+            'cards:news_list',
         ]
 
     def location(self, item):
@@ -27,3 +28,14 @@ class SetSitemap(Sitemap):
 
     def items(self):
         return Set.objects.only('pk', 'slug')
+
+
+class NewsPostSitemap(Sitemap):
+    changefreq = 'monthly'
+    priority = 0.6
+
+    def items(self):
+        return NewsPost.objects.filter(is_published=True).only('slug', 'published_at')
+
+    def lastmod(self, obj):
+        return obj.published_at

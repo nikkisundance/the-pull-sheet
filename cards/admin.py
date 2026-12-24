@@ -1,6 +1,6 @@
 from django.contrib import admin
 
-from .models import Sport, Manufacturer, Team, Player, Set, Card, Variation, SetImage
+from .models import Sport, Manufacturer, Team, Player, Set, Card, Variation, SetImage, NewsPost
 
 
 @admin.register(Sport)
@@ -58,5 +58,14 @@ class CardAdmin(admin.ModelAdmin):
 class VariationAdmin(admin.ModelAdmin):
     list_display = ['card', 'name', 'print_run', 'is_autograph', 'is_relic']
     list_filter = ['is_autograph', 'is_relic']
+
+
+@admin.register(NewsPost)
+class NewsPostAdmin(admin.ModelAdmin):
+    list_display = ['title', 'published_at', 'is_published', 'related_set']
+    list_filter = ['is_published']
+    search_fields = ['title', 'body']
+    autocomplete_fields = ['related_set']
+    date_hierarchy = 'published_at'
 
 

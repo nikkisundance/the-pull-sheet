@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}News - My Pull Sheet{% endblock %}
+
+{% block meta_description %}Hobby news: new releases, checklist reveals, release-date changes, and brand announcements across sports trading cards.{% endblock %}
+
+{% block content %}
+<h1 class="page-title">News</h1>
+<p class="subtitle">New releases, checklist reveals, and release changes across the hobby.</p>
+
+{% if posts %}
+<div class="news-list">
+    {% for post in posts %}
+    <article class="news-item">
+        <h3><a href="{{ post.get_absolute_url }}">{{ post.title }}</a></h3>
+        <p class="text-muted news-date">{{ post.published_at|date:"F j, Y" }}{% if post.related_set %} &middot; <a href="{{ post.related_set.get_absolute_url }}">{{ post.related_set.display_title }}</a>{% endif %}</p>
+        <p>{{ post.summary }}</p>
+    </article>
+    {% endfor %}
+</div>
+{% else %}
+<p class="empty-state">No news posts yet.</p>
+{% endif %}
+
+{% if is_paginated %}
+<p class="pagination">
+    {% if page_obj.has_previous %}<a href="?page={{ page_obj.previous_page_number }}">Previous</a>{% endif %}
+    Page {{ page_obj.number }} of {{ paginator.num_pages }}
+    {% if page_obj.has_next %}<a href="?page={{ page_obj.next_page_number }}">Next</a>{% endif %}
+</p>
+{% endif %}
+{% endblock %}

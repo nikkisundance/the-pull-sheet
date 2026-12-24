@@ -5,7 +5,7 @@ from django.shortcuts import get_object_or_404
 from django.test import RequestFactory
 from django.views.generic import DetailView, ListView, RedirectView
 
-from .models import Card, Manufacturer, Set, SetImage, Sport, strip_accents
+from .models import Card, Manufacturer, NewsPost, Set, SetImage, Sport, strip_accents
 
 
 class SetDetailRedirectView(RedirectView):
@@ -374,3 +374,28 @@ class CardSearchView(ListView):
         type_filters.pop('sport', None)
         context['type_querystring'] = type_filters.urlencode()
         return context
+
+
+class NewsListView(ListView):
+    model = NewsPost
+    template_name = 'cards/news_list.html'
+    context_object_name = 'posts'
+    paginate_by = 20
+
+    def get_queryset(self):
+        return (
+            NewsPost.objects.filter(is_published=True)
+            .select_related('related_set', 'related_set__sport', 'related_set__manufacturer')
+        )
+
+
+class NewsDetailView(DetailView):
+    model = NewsPost
+    template_name = 'cards/news_detail.html'
+    context_object_name = 'post'
+
+    def get_queryset(self):
+        return (
+            NewsPost.objects.filter(is_published=True)
+            .select_related('related_set', 'related_set__sport', 'related_set__manufacturer')
+        )

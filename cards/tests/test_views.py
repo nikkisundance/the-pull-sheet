@@ -1,7 +1,7 @@
 from django.test import TestCase, override_settings
 from django.urls import reverse
 
-from cards.models import Card, Manufacturer, Player, Set, Sport
+from cards.models import Card, Manufacturer, NewsPost, Player, Set, Sport
 
 LOCMEM_CACHE = {
     'default': {'BACKEND': 'django.core.cache.backends.locmem.LocMemCache'},
@@ -177,3 +177,24 @@ class SetDetailViewTests(TestCase):
         second = self.client.get(self.set_obj.get_absolute_url())
         self.assertEqual(first.content, second.content)
         self.assertNotIn(b'Extra Player', second.content)
+
+
+class NewsViewTests(TestCase):
+    def test_list_shows_only_published_posts(self):
+        NewsPost.objects.create(title='Live Post', summary='s', body='b', is_published=True)
+        NewsPost.objects.create(title='Draft Post', summary='s', body='b', is_published=False)
+        response = self.client.get(reverse('cards:news_list'))
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, 'Live Post')
+        self.assertNotContains(response, 'Draft Post')
+
+    def test_detail_renders_for_published_post(self):
+        post = NewsPost.objects.create(title='Live Post', summary='Summary text', body='Body text', is_published=True)
+        response = self.client.get(post.get_absolute_url())
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, 'Body text')
+
+    def test_detail_404s_for_unpublished_post(self):
+        post = NewsPost.objects.create(title='Draft Post', summary='s', body='b', is_published=False)
+        response = self.client.get(post.get_absolute_url())
+        self.assertEqual(response.status_code, 404)
