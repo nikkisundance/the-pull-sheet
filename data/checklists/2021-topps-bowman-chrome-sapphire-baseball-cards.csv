@@ -1,0 +1,216 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+1,Base,Bobby Dalbec,Boston Red Sox,True,,,
+2,Base,Joey Votto,Cincinnati Reds,,,,
+3,Base,Alex Kirilloff,Minnesota Twins,True,,,
+4,Base,Jose Abreu,Chicago White Sox,,,,
+5,Base,Andrew Vaughn,Chicago White Sox,True,,,
+6,Base,Triston McKenzie,Cleveland Guardians,True,,,
+7,Base,Nick Madrigal,Chicago White Sox,True,,,
+8,Base,Shane McClanahan,Tampa Bay Rays,True,,,
+9,Base,Casey Mize,Detroit Tigers,True,,,
+10,Base,Vladimir Guerrero Jr.,Toronto Blue Jays,,,,
+11,Base,Ronald Acuña Jr.,Atlanta Braves,,,,
+12,Base,Andres Gimenez,Cleveland Guardians,True,,,
+13,Base,Tanner Houck,Boston Red Sox,True,,,
+14,Base,Jose Garcia,Cincinnati Reds,True,,,
+15,Base,Charlie Blackmon,Colorado Rockies,,,,
+16,Base,Yu Darvish,San Diego Padres,,,,
+17,Base,Nate Pearson,Toronto Blue Jays,True,,,
+18,Base,J.T. Realmuto,Philadelphia Phillies,,,,
+19,Base,Jose Ramirez,Cleveland Guardians,,,,
+20,Base,Fernando Tatis Jr.,San Diego Padres,,,,
+21,Base,Jesus Luzardo,Oakland Athletics,,,,
+22,Base,Christian Yelich,Milwaukee Brewers,,,,
+23,Base,Joey Bart,San Francisco Giants,True,,,
+24,Base,Jose Altuve,Houston Astros,,,,
+25,Base,Aaron Judge,New York Yankees,,,,
+26,Base,Yordan Alvarez,Houston Astros,,,,
+27,Base,Shohei Ohtani,Los Angeles Angels,,,,
+28,Base,Tarik Skubal,Detroit Tigers,True,,,
+29,Base,Ke'Bryan Hayes,Pittsburgh Pirates,True,,,
+30,Base,Shane Bieber,Cleveland Guardians,,,,
+31,Base,Buster Posey,San Francisco Giants,,,,
+32,Base,Austin Hays,Baltimore Orioles,,,,
+33,Base,Clarke Schmidt,New York Yankees,True,,,
+34,Base,Akil Baddoo,Detroit Tigers,True,,,
+35,Base,Jesus Sanchez,Miami Marlins,True,,,
+36,Base,Eugenio Suarez,Cincinnati Reds,,,,
+37,Base,Luis Campusano,San Diego Padres,True,,,
+38,Base,William Contreras,Atlanta Braves,True,,,
+39,Base,Luis Arraez,Minnesota Twins,,,,
+40,Base,Keston Hiura,Milwaukee Brewers,,,,
+41,Base,Pete Alonso,New York Mets,,,,
+42,Base,Jo Adell,Los Angeles Angels,True,,,
+43,Base,Brady Singer,Kansas City Royals,True,,,
+44,Base,Miguel Cabrera,Detroit Tigers,,,,
+45,Base,Dylan Carlson,St Louis Cardinals,True,,,
+46,Base,Paul Goldschmidt,St Louis Cardinals,,,,
+47,Base,Jorge Soler,Kansas City Royals,,,,
+48,Base,Ketel Marte,Arizona Diamondbacks,,,,
+49,Base,Alejandro Kirk,Toronto Blue Jays,True,,,
+50,Base,Gleyber Torres,New York Yankees,,,,
+51,Base,Josh Donaldson,Minnesota Twins,,,,
+52,Base,Whit Merrifield,Kansas City Royals,,,,
+53,Base,Javier Baez,Chicago Cubs,,,,
+54,Base,Mike Trout,Los Angeles Angels,,,,
+55,Base,Deivi Garcia,New York Yankees,True,,,
+56,Base,Ryan Jeffers,Minnesota Twins,True,,,
+57,Base,Jazz Chisholm,Miami Marlins,True,,,
+58,Base,J.D. Martinez,Boston Red Sox,,,,
+59,Base,Spencer Howard,Philadelphia Phillies,True,,,
+60,Base,George Springer,Toronto Blue Jays,,,,
+61,Base,Taylor Trammell,Seattle Mariners,True,,,
+62,Base,Luis Patiño,Tampa Bay Rays,True,,,
+63,Base,Garrett Crochet,Chicago White Sox,True,,,
+64,Base,Ryan Mountcastle,Baltimore Orioles,True,,,
+65,Base,Kevin Newman,Pittsburgh Pirates,,,,
+66,Base,Randy Arozarena,Tampa Bay Rays,,,,
+67,Base,Nolan Arenado,St Louis Cardinals,,,,
+68,Base,Jake Cronenworth,San Diego Padres,True,,,
+69,Base,Cristian Pache,Atlanta Braves,True,,,
+70,Base,Keibert Ruiz,Los Angeles Dodgers,True,,,
+71,Base,Kyle Lewis,Seattle Mariners,,,,
+72,Base,Austin Meadows,Tampa Bay Rays,,,,
+73,Base,Matt Chapman,Oakland Athletics,,,,
+74,Base,Luis Garcia,Washington Nationals,True,,,
+75,Base,Dane Dunning,Texas Rangers,True,,,
+76,Base,Ian Anderson,Atlanta Braves,True,,,
+77,Base,Max Scherzer,Washington Nationals,,,,
+78,Base,Sixto Sanchez,Miami Marlins,True,,,
+79,Base,Mike Yastrzemski,San Francisco Giants,,,,
+80,Base,Cristian Javier,Houston Astros,True,,,
+81,Base,Francisco Lindor,New York Mets,,,,
+82,Base,Joey Gallo,Texas Rangers,,,,
+83,Base,Freddie Freeman,Atlanta Braves,,,,
+84,Base,Juan Soto,Washington Nationals,,,,
+85,Base,Xander Bogaerts,Boston Red Sox,,,,
+86,Base,Mookie Betts,Los Angeles Dodgers,,,,
+87,Base,Tyler Stephenson,Cincinnati Reds,True,,,
+88,Base,Yermin Mercedes,Chicago White Sox,True,,,
+89,Base,Cody Bellinger,Los Angeles Dodgers,,,,
+90,Base,Luis Robert,Chicago White Sox,,,,
+91,Base,Sam Huff,Texas Rangers,True,,,
+92,Base,Bryan Reynolds,Pittsburgh Pirates,,,,
+93,Base,Kris Bryant,Chicago Cubs,,,,
+94,Base,Alec Bohm,Philadelphia Phillies,True,,,
+95,Base,Daulton Varsho,Arizona Diamondbacks,True,,,
+96,Base,Bryce Harper,Philadelphia Phillies,,,,
+97,Base,Ha-Seong Kim,San Diego Padres,True,,,
+98,Base,Geraldo Perdomo,Arizona Diamondbacks,True,,,
+99,Base,Yadier Molina,St Louis Cardinals,,,,
+100,Base,Brailyn Marquez,Chicago Cubs,True,,,
+BCP-151,Chrome Prospects,Victor Acosta,San Diego Padres,,,,1st Bowman card
+BCP-152,Chrome Prospects,Logan Gilbert,Seattle Mariners,,,,
+BCP-153,Chrome Prospects,Kevin Made,Chicago Cubs,,,,1st Bowman card
+BCP-154,Chrome Prospects,Helcris Olivarez,Colorado Rockies,,,,1st Bowman card
+BCP-155,Chrome Prospects,Reid Detmers,Los Angeles Angels,,,,
+BCP-156,Chrome Prospects,Jordyn Adams,Los Angeles Angels,,,,
+BCP-157,Chrome Prospects,Shea Langeliers,Atlanta Braves,,,,
+BCP-158,Chrome Prospects,Kristian Robinson,Arizona Diamondbacks,,,,
+BCP-159,Chrome Prospects,Alek Thomas,Arizona Diamondbacks,,,,
+BCP-160,Chrome Prospects,Drew Waters,Atlanta Braves,,,,
+BCP-161,Chrome Prospects,Julio Carreras,Colorado Rockies,,,,1st Bowman card
+BCP-162,Chrome Prospects,Braden Shewmake,Atlanta Braves,,,,
+BCP-163,Chrome Prospects,Maximo Acosta,Texas Rangers,,,,
+BCP-164,Chrome Prospects,Drew Romo,Colorado Rockies,,,,
+BCP-165,Chrome Prospects,Grayson Rodriguez,Baltimore Orioles,,,,
+BCP-166,Chrome Prospects,Heston Kjerstad,Baltimore Orioles,,,,
+BCP-167,Chrome Prospects,Miguel Bleis,Boston Red Sox,,,,1st Bowman card
+BCP-168,Chrome Prospects,Triston Casas,Boston Red Sox,,,,
+BCP-169,Chrome Prospects,Jeter Downs,Boston Red Sox,,,,
+BCP-170,Chrome Prospects,Jarren Duran,Boston Red Sox,,,,
+BCP-171,Chrome Prospects,Cristian Hernandez,Chicago Cubs,,,,1st Bowman card
+BCP-172,Chrome Prospects,Gabriel Arias,Cleveland Guardians,,,,
+BCP-173,Chrome Prospects,Brennen Davis,Chicago Cubs,,,,
+BCP-174,Chrome Prospects,Jared Kelley,Chicago White Sox,,,,
+BCP-175,Chrome Prospects,Hunter Greene,Cincinnati Reds,,,,
+BCP-176,Chrome Prospects,Yoelqui Cespedes,Chicago White Sox,,,,
+BCP-177,Chrome Prospects,Austin Hendrick,Cincinnati Reds,,,,
+BCP-178,Chrome Prospects,Nick Lodolo,Cincinnati Reds,,,,
+BCP-179,Chrome Prospects,Alexander Mojica,Pittsburgh Pirates,,,,1st Bowman card
+BCP-180,Chrome Prospects,Gabriel Rodriguez,Cleveland Guardians,,,,1st Bowman card
+BCP-181,Chrome Prospects,Jeferson Quero,Milwaukee Brewers,,,,1st Bowman card
+BCP-182,Chrome Prospects,Tyler Freeman,Cleveland Guardians,,,,
+BCP-183,Chrome Prospects,Zac Veen,Colorado Rockies,,,,
+BCP-184,Chrome Prospects,Malvin Valdez,Cincinnati Reds,,,,1st Bowman card
+BCP-185,Chrome Prospects,Michael Toglia,Colorado Rockies,,,,
+BCP-186,Chrome Prospects,Cristian Santana,Detroit Tigers,,,,1st Bowman card
+BCP-187,Chrome Prospects,Spencer Torkelson,Detroit Tigers,,,,
+BCP-188,Chrome Prospects,Riley Greene,Detroit Tigers,,,,
+BCP-189,Chrome Prospects,Pedro Leon,Houston Astros,,,,1st Bowman card
+BCP-190,Chrome Prospects,Jeremy Pena,Houston Astros,,,,
+BCP-191,Chrome Prospects,Eduardo Garcia,Milwaukee Brewers,,,,1st Bowman card
+BCP-192,Chrome Prospects,Miguel Amaya,Chicago Cubs,,,,
+BCP-193,Chrome Prospects,Bobby Witt Jr.,Kansas City Royals,,,,
+BCP-194,Chrome Prospects,Asa Lacy,Kansas City Royals,,,,
+BCP-195,Chrome Prospects,Blaze Jordan,Boston Red Sox,,,,
+BCP-196,Chrome Prospects,Luis Rodriguez,Los Angeles Dodgers,,,,1st Bowman card
+BCP-197,Chrome Prospects,Wilman Diaz,Los Angeles Dodgers,,,,1st Bowman card
+BCP-198,Chrome Prospects,Josiah Gray,Los Angeles Dodgers,,,,
+BCP-199,Chrome Prospects,Yiddi Cappe,Miami Marlins,,,,1st Bowman card
+BCP-200,Chrome Prospects,JJ Bleday,Miami Marlins,,,,
+BCP-201,Chrome Prospects,Max Meyer,Miami Marlins,,,,
+BCP-202,Chrome Prospects,Luis Medina,Milwaukee Brewers,,,,1st Bowman card
+BCP-203,Chrome Prospects,Hedbert Perez,Milwaukee Brewers,,,,
+BCP-204,Chrome Prospects,Garrett Mitchell,Milwaukee Brewers,,,,
+BCP-205,Chrome Prospects,Matt Manning,Detroit Tigers,,,,
+BCP-206,Chrome Prospects,Misael Urbina,Minnesota Twins,,,,1st Bowman card
+BCP-207,Chrome Prospects,Emmanuel Rodriguez,Minnesota Twins,,,,1st Bowman card
+BCP-208,Chrome Prospects,Alexander Ramirez,New York Mets,,,,1st Bowman card
+BCP-209,Chrome Prospects,Francisco Alvarez,New York Mets,,,,
+BCP-210,Chrome Prospects,Ronny Mauricio,New York Mets,,,,
+BCP-211,Chrome Prospects,Matthew Allan,New York Mets,,,,
+BCP-212,Chrome Prospects,Alexander Vizcaino,New York Yankees,,,,1st Bowman card
+BCP-213,Chrome Prospects,Jasson Dominguez,New York Yankees,,,,
+BCP-214,Chrome Prospects,Austin Wells,New York Yankees,,,,
+BCP-215,Chrome Prospects,Milkar Perez,Seattle Mariners,,,,1st Bowman card
+BCP-216,Chrome Prospects,Pedro Pineda,Oakland Athletics,,,,1st Bowman card
+BCP-217,Chrome Prospects,Tyler Soderstrom,Oakland Athletics,,,,
+BCP-218,Chrome Prospects,Robert Puason,Oakland Athletics,,,,
+BCP-219,Chrome Prospects,Mick Abel,Philadelphia Phillies,,,,
+BCP-220,Chrome Prospects,Oswald Peraza,New York Yankees,,,,
+BCP-221,Chrome Prospects,Ed Howard,Chicago Cubs,,,,
+BCP-222,Chrome Prospects,Shalin Polanco,Pittsburgh Pirates,,,,1st Bowman card
+BCP-223,Chrome Prospects,Po-Yu Chen,Pittsburgh Pirates,,,,1st Bowman card
+BCP-224,Chrome Prospects,Nick Gonzales,Pittsburgh Pirates,,,,
+BCP-225,Chrome Prospects,Robert Hassell,San Diego Padres,,,,
+BCP-226,Chrome Prospects,Malcom Nunez,St Louis Cardinals,,,,1st Bowman card
+BCP-227,Chrome Prospects,CJ Abrams,San Diego Padres,,,,
+BCP-228,Chrome Prospects,Luis Toribio,San Francisco Giants,,,,1st Bowman card
+BCP-229,Chrome Prospects,Marco Luciano,San Francisco Giants,,,,
+BCP-230,Chrome Prospects,Patrick Bailey,San Francisco Giants,,,,
+BCP-231,Chrome Prospects,Julio Rodriguez,Seattle Mariners,,,,
+BCP-232,Chrome Prospects,Gilberto Celestino,Minnesota Twins,,,,1st Bowman card
+BCP-233,Chrome Prospects,Emerson Hancock,Seattle Mariners,,,,
+BCP-234,Chrome Prospects,Matthew Liberatore,St Louis Cardinals,,,,
+BCP-235,Chrome Prospects,Nolan Gorman,St Louis Cardinals,,,,
+BCP-236,Chrome Prospects,Jordan Walker,St Louis Cardinals,,,,
+BCP-237,Chrome Prospects,Brett Baty,New York Mets,,,,
+BCP-238,Chrome Prospects,Carlos Colmenarez,Tampa Bay Rays,,,,1st Bowman card
+BCP-239,Chrome Prospects,Jhonny Piron,Tampa Bay Rays,,,,1st Bowman card
+BCP-240,Chrome Prospects,Wander Franco,Tampa Bay Rays,,,,
+BCP-241,Chrome Prospects,Adley Rutschman,Baltimore Orioles,,,,
+BCP-242,Chrome Prospects,Justin Foscue,Texas Rangers,,,,
+BCP-243,Chrome Prospects,Nick Yorke,Boston Red Sox,,,,
+BCP-244,Chrome Prospects,Manuel Beltre,Toronto Blue Jays,,,,1st Bowman card
+BCP-245,Chrome Prospects,Austin Martin,Toronto Blue Jays,,,,
+BCP-246,Chrome Prospects,Jordan Groshans,Toronto Blue Jays,,,,
+BCP-247,Chrome Prospects,Armando Cruz,Washington Nationals,,,,1st Bowman card
+BCP-248,Chrome Prospects,Jeremy De La Rosa,Washington Nationals,,,,
+BCP-249,Chrome Prospects,Starlin Aguilar,Seattle Mariners,,,,1st Bowman card
+BCP-250,Chrome Prospects,Cade Cavalli,Washington Nationals,,,,
+5,Image Variation,Andrew Vaughn,Chicago White Sox,True,,,Alternate-photo short-print variation of the Base Sapphire card with the same number
+29,Image Variation,Ke'Bryan Hayes,Pittsburgh Pirates,True,,,Alternate-photo short-print variation of the Base Sapphire card with the same number
+42,Image Variation,Jo Adell,Los Angeles Angels,True,,,Alternate-photo short-print variation of the Base Sapphire card with the same number
+45,Image Variation,Dylan Carlson,St Louis Cardinals,True,,,Alternate-photo short-print variation of the Base Sapphire card with the same number
+64,Image Variation,Ryan Mountcastle,Baltimore Orioles,True,,,Alternate-photo short-print variation of the Base Sapphire card with the same number
+94,Image Variation,Alec Bohm,Philadelphia Phillies,True,,,Alternate-photo short-print variation of the Base Sapphire card with the same number
+BCP-151,Image Variation,Victor Acosta,San Diego Padres,,,,Alternate-photo short-print variation of the Chrome Prospects card with the same number
+BCP-171,Image Variation,Cristian Hernandez,Chicago Cubs,,,,Alternate-photo short-print variation of the Chrome Prospects card with the same number
+BCP-187,Image Variation,Spencer Torkelson,Detroit Tigers,,,,Alternate-photo short-print variation of the Chrome Prospects card with the same number
+BCP-189,Image Variation,Pedro Leon,Houston Astros,,,,Alternate-photo short-print variation of the Chrome Prospects card with the same number
+BCP-195,Image Variation,Blaze Jordan,Boston Red Sox,,,,Alternate-photo short-print variation of the Chrome Prospects card with the same number
+BCP-196,Image Variation,Luis Rodriguez,Los Angeles Dodgers,,,,Alternate-photo short-print variation of the Chrome Prospects card with the same number
+BCP-197,Image Variation,Wilman Diaz,Los Angeles Dodgers,,,,Alternate-photo short-print variation of the Chrome Prospects card with the same number
+BCP-199,Image Variation,Yiddi Cappe,Miami Marlins,,,,Alternate-photo short-print variation of the Chrome Prospects card with the same number
+BCP-213,Image Variation,Jasson Dominguez,New York Yankees,,,,Alternate-photo short-print variation of the Chrome Prospects card with the same number
