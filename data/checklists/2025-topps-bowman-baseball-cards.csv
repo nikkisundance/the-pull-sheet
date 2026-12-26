@@ -1,0 +1,974 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes
+1,Base,Mike Trout,Los Angeles Angels,,,,
+2,Base,Gunnar Henderson,Baltimore Orioles,,,,
+3,Base,Bryce Harper,Philadelphia Phillies,,,,
+4,Base,Adrian Del Castillo,Arizona Diamondbacks,True,,,
+5,Base,Freddie Freeman,Los Angeles Dodgers,,,,
+6,Base,Rhett Lowder,Cincinnati Reds,True,,,
+7,Base,Bobby Witt Jr.,Kansas City Royals,,,,
+8,Base,Drew Thorpe,Chicago White Sox,True,,,
+9,Base,Jacob Wilson,Athletics,True,,,
+10,Base,Rafael Devers,Boston Red Sox,,,,
+11,Base,Jackson Chourio,Milwaukee Brewers,,,,
+12,Base,Roki Sasaki,Los Angeles Dodgers,True,,,
+13,Base,Junior Caminero,Tampa Bay Rays,,,,
+14,Base,Lawrence Butler,Athletics,,,,
+15,Base,Emmanuel Clase,Cleveland Guardians,,,,
+16,Base,Mookie Betts,Los Angeles Dodgers,,,,
+17,Base,Shohei Ohtani,Los Angeles Dodgers,,,,
+18,Base,Yoshinobu Yamamoto,Los Angeles Dodgers,,,,
+19,Base,Randy Arozarena,Seattle Mariners,,,,
+20,Base,Tarik Skubal,Detroit Tigers,,,,
+21,Base,Ronald Acuña Jr.,Atlanta Braves,,,,
+22,Base,Juan Soto,New York Mets,,,,
+23,Base,Fernando Tatis Jr.,San Diego Padres,,,,
+24,Base,Marcus Semien,Texas Rangers,,,,
+25,Base,Yordan Alvarez,Houston Astros,,,,
+26,Base,Manny Machado,San Diego Padres,,,,
+27,Base,Vladimir Guerrero Jr.,Toronto Blue Jays,,,,
+28,Base,Jacob deGrom,Texas Rangers,,,,
+29,Base,James Wood,Washington Nationals,True,,,
+30,Base,Paul Skenes,Pittsburgh Pirates,,,,
+31,Base,Adael Amador,Colorado Rockies,True,,,
+32,Base,Austin Riley,Atlanta Braves,,,,
+33,Base,Wyatt Langford,Texas Rangers,,,,
+34,Base,Salvador Perez,Kansas City Royals,,,,
+35,Base,Adley Rutschman,Baltimore Orioles,,,,
+36,Base,Triston Casas,Boston Red Sox,,,,
+37,Base,Coby Mayo,Baltimore Orioles,True,,,
+38,Base,Corey Seager,Texas Rangers,,,,
+39,Base,Eury Pérez,Miami Marlins,,,,
+40,Base,Cole Ragans,Kansas City Royals,,,,
+41,Base,Tomoyuki Sugano,Baltimore Orioles,True,,,
+42,Base,Dylan Crews,Washington Nationals,True,,,
+43,Base,Kyle Tucker,Chicago Cubs,,,,
+44,Base,Elly De La Cruz,Cincinnati Reds,,,,
+45,Base,Zack Wheeler,Philadelphia Phillies,,,,
+46,Base,Connor Norby,Miami Marlins,True,,,
+47,Base,Shay Whitcomb,Houston Astros,True,,,
+48,Base,Shane McClanahan,Tampa Bay Rays,,,,
+49,Base,CJ Abrams,Washington Nationals,,,,
+50,Base,Jackson Jobe,Detroit Tigers,True,,,
+51,Base,Shota Imanaga,Chicago Cubs,,,,
+52,Base,Cody Bellinger,New York Yankees,,,,
+53,Base,Ceddanne Rafaela,Boston Red Sox,,,,
+54,Base,David Festa,Minnesota Twins,True,,,
+55,Base,Zach Neto,Los Angeles Angels,,,,
+56,Base,Pete Alonso,New York Mets,,,,
+57,Base,Thomas Saggese,St. Louis Cardinals,True,,,
+58,Base,Riley Greene,Detroit Tigers,,,,
+59,Base,Jace Jung,Detroit Tigers,True,,,
+60,Base,Willy Adames,San Francisco Giants,,,,
+61,Base,Hurston Waldrep,Atlanta Braves,True,,,
+62,Base,Will Smith,Los Angeles Dodgers,,,,
+63,Base,Jose Altuve,Houston Astros,,,,
+64,Base,Jackson Merrill,San Diego Padres,,,,
+65,Base,Trea Turner,Philadelphia Phillies,,,,
+66,Base,Bryan Reynolds,Pittsburgh Pirates,,,,
+67,Base,Christian Yelich,Milwaukee Brewers,,,,
+68,Base,Nolan Arenado,St. Louis Cardinals,,,,
+69,Base,River Ryan,Los Angeles Dodgers,True,,,
+70,Base,William Contreras,Milwaukee Brewers,,,,
+71,Base,Ozzie Albies,Atlanta Braves,,,,
+72,Base,Brooks Lee,Minnesota Twins,True,,,
+73,Base,Carlos Correa,Minnesota Twins,,,,
+74,Base,Matt Chapman,San Francisco Giants,,,,
+75,Base,Orelvis Martinez,Toronto Blue Jays,True,,,
+76,Base,Ketel Marte,Arizona Diamondbacks,,,,
+77,Base,Jackson Holliday,Baltimore Orioles,,,,
+78,Base,Spencer Schwellenbach,Atlanta Braves,True,,,
+79,Base,Julio Rodríguez,Seattle Mariners,,,,
+80,Base,Kumar Rocker,Texas Rangers,True,,,
+81,Base,Jhonkensy Noel,Cleveland Guardians,True,,,
+82,Base,Chris Sale,Atlanta Braves,,,,
+83,Base,Luisangel Acuña,New York Mets,True,,,
+84,Base,Ezequiel Tovar,Colorado Rockies,,,,
+85,Base,Ben Rice,New York Yankees,True,,,
+86,Base,Francisco Lindor,New York Mets,,,,
+87,Base,Logan Gilbert,Seattle Mariners,,,,
+88,Base,Luis Robert Jr.,Chicago White Sox,,,,
+89,Base,José Ramírez,Cleveland Guardians,,,,
+90,Base,Jung Hoo Lee,San Francisco Giants,,,,
+91,Base,Hyeseong Kim,Los Angeles Dodgers,True,,,
+92,Base,Bo Bichette,Toronto Blue Jays,,,,
+93,Base,Tyler Locklear,Seattle Mariners,True,,,
+94,Base,Caden Dana,Los Angeles Angels,True,,,
+95,Base,Kevin Alcántara,Chicago Cubs,True,,,
+96,Base,Corbin Carroll,Arizona Diamondbacks,,,,
+97,Base,Nick Yorke,Pittsburgh Pirates,True,,,
+98,Base,Matt Olson,Atlanta Braves,,,,
+99,Base,Aaron Judge,New York Yankees,,,,
+100,Base,Masyn Winn,St. Louis Cardinals,,,,
+4,Base Chrome Red RC Rookie Redemption,Adrian Del Castillo,Arizona Diamondbacks,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+6,Base Chrome Red RC Rookie Redemption,Rhett Lowder,Cincinnati Reds,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+8,Base Chrome Red RC Rookie Redemption,Drew Thorpe,Chicago White Sox,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+9,Base Chrome Red RC Rookie Redemption,Jacob Wilson,Athletics,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+12,Base Chrome Red RC Rookie Redemption,Roki Sasaki,Los Angeles Dodgers,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+29,Base Chrome Red RC Rookie Redemption,James Wood,Washington Nationals,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+31,Base Chrome Red RC Rookie Redemption,Adael Amador,Colorado Rockies,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+37,Base Chrome Red RC Rookie Redemption,Coby Mayo,Baltimore Orioles,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+41,Base Chrome Red RC Rookie Redemption,Tomoyuki Sugano,Baltimore Orioles,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+42,Base Chrome Red RC Rookie Redemption,Dylan Crews,Washington Nationals,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+46,Base Chrome Red RC Rookie Redemption,Connor Norby,Miami Marlins,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+47,Base Chrome Red RC Rookie Redemption,Shay Whitcomb,Houston Astros,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+50,Base Chrome Red RC Rookie Redemption,Jackson Jobe,Detroit Tigers,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+54,Base Chrome Red RC Rookie Redemption,David Festa,Minnesota Twins,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+57,Base Chrome Red RC Rookie Redemption,Thomas Saggese,St. Louis Cardinals,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+59,Base Chrome Red RC Rookie Redemption,Jace Jung,Detroit Tigers,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+61,Base Chrome Red RC Rookie Redemption,Hurston Waldrep,Atlanta Braves,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+69,Base Chrome Red RC Rookie Redemption,River Ryan,Los Angeles Dodgers,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+72,Base Chrome Red RC Rookie Redemption,Brooks Lee,Minnesota Twins,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+75,Base Chrome Red RC Rookie Redemption,Orelvis Martinez,Toronto Blue Jays,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+78,Base Chrome Red RC Rookie Redemption,Spencer Schwellenbach,Atlanta Braves,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+80,Base Chrome Red RC Rookie Redemption,Kumar Rocker,Texas Rangers,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+81,Base Chrome Red RC Rookie Redemption,Jhonkensy Noel,Cleveland Guardians,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+83,Base Chrome Red RC Rookie Redemption,Luisangel Acuña,New York Mets,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+85,Base Chrome Red RC Rookie Redemption,Ben Rice,New York Yankees,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+91,Base Chrome Red RC Rookie Redemption,Hyeseong Kim,Los Angeles Dodgers,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+93,Base Chrome Red RC Rookie Redemption,Tyler Locklear,Seattle Mariners,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+94,Base Chrome Red RC Rookie Redemption,Caden Dana,Los Angeles Angels,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+95,Base Chrome Red RC Rookie Redemption,Kevin Alcántara,Chicago Cubs,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+97,Base Chrome Red RC Rookie Redemption,Nick Yorke,Pittsburgh Pirates,True,,,Red Rookie Redemption promo chase card (FanCash redemption program)
+BP-1,Paper Prospects,Walker Jenkins,Minnesota Twins,,,,
+BP-2,Paper Prospects,Zyhir Hope,Los Angeles Dodgers,,,,
+BP-3,Paper Prospects,Romeo Sanabria,San Diego Padres,,,,1st Bowman Card
+BP-4,Paper Prospects,Asbel Gonzalez,Kansas City Royals,,,,1st Bowman Card
+BP-5,Paper Prospects,Franyerber Montilla,Detroit Tigers,,,,1st Bowman Card
+BP-6,Paper Prospects,Wen-Hui Pan,Philadelphia Phillies,,,,1st Bowman Card
+BP-7,Paper Prospects,Gregory Barrios,Tampa Bay Rays,,,,1st Bowman Card
+BP-8,Paper Prospects,Dawel Joseph,Seattle Mariners,,,,
+BP-9,Paper Prospects,Esteban Mejia,Texas Rangers,,,,1st Bowman Card
+BP-10,Paper Prospects,Cade Horton,Chicago Cubs,,,,
+BP-11,Paper Prospects,Jackson Humphries,Cleveland Guardians,,,,1st Bowman Card
+BP-12,Paper Prospects,Hayden Alvarez,Los Angeles Angels,,,,1st Bowman Card
+BP-13,Paper Prospects,Josue Briceno,Detroit Tigers,,,,1st Bowman Card
+BP-14,Paper Prospects,Owen Wild,Tampa Bay Rays,,,,1st Bowman Card
+BP-15,Paper Prospects,Walker Janek,Houston Astros,,,,1st Bowman Card
+BP-16,Paper Prospects,Engelth Urena,New York Yankees,,,,1st Bowman Card
+BP-17,Paper Prospects,Colt Emerson,Seattle Mariners,,,,
+BP-18,Paper Prospects,Ichiro Cano Hernandez,Cincinnati Reds,,,,1st Bowman Card
+BP-19,Paper Prospects,Fabian Lopez,Miami Marlins,,,,1st Bowman Card
+BP-20,Paper Prospects,Ashly Andujar,Colorado Rockies,,,,1st Bowman Card
+BP-21,Paper Prospects,Slade Caldwell,Arizona Diamondbacks,,,,1st Bowman Card
+BP-22,Paper Prospects,JJ Wetherholt,St. Louis Cardinals,,,,1st Bowman Card
+BP-23,Paper Prospects,Lazaro Montes,Seattle Mariners,,,,
+BP-24,Paper Prospects,Max Clark,Detroit Tigers,,,,
+BP-25,Paper Prospects,Quinn Mathews,St. Louis Cardinals,,,,1st Bowman Card
+BP-26,Paper Prospects,Jancel Villarroel,Houston Astros,,,,1st Bowman Card
+BP-27,Paper Prospects,Yu-Min Lin,Arizona Diamondbacks,,,,1st Bowman Card
+BP-28,Paper Prospects,Carlos Tavares,Washington Nationals,,,,1st Bowman Card
+BP-29,Paper Prospects,David Ortiz Jr.,Texas Rangers,,,,1st Bowman Card
+BP-30,Paper Prospects,Bishop Letson,Milwaukee Brewers,,,,1st Bowman Card
+BP-31,Paper Prospects,Ricardo Yan,Arizona Diamondbacks,,,,1st Bowman Card
+BP-32,Paper Prospects,Cole Fontenelle,Los Angeles Angels,,,,1st Bowman Card
+BP-33,Paper Prospects,Aron Estrada,Baltimore Orioles,,,,1st Bowman Card
+BP-34,Paper Prospects,Rafael Flores,New York Yankees,,,,1st Bowman Card
+BP-35,Paper Prospects,Will Simpson,Athletics,,,,1st Bowman Card
+BP-36,Paper Prospects,Yophery Rodriguez,Milwaukee Brewers,,,,1st Bowman Card
+BP-37,Paper Prospects,Esmith Pineda,Cincinnati Reds,,,,1st Bowman Card
+BP-38,Paper Prospects,Luis Pena,Milwaukee Brewers,,,,
+BP-39,Paper Prospects,James Tibbs III,San Francisco Giants,,,,
+BP-40,Paper Prospects,Robert Calaz,Colorado Rockies,,,,
+BP-41,Paper Prospects,Mitch Jebb,Pittsburgh Pirates,,,,1st Bowman Card
+BP-42,Paper Prospects,Kristian Campbell,Boston Red Sox,,,,
+BP-43,Paper Prospects,Jhostynxon Garcia,Boston Red Sox,,,,1st Bowman Card
+BP-44,Paper Prospects,Hagen Smith,Chicago White Sox,,,,
+BP-45,Paper Prospects,Victor Rodrigues,Los Angeles Dodgers,,,,1st Bowman Card
+BP-46,Paper Prospects,Cam Caminiti,Atlanta Braves,,,,
+BP-47,Paper Prospects,Dylan Fien,Athletics,,,,1st Bowman Card
+BP-48,Paper Prospects,Cam Smith,Houston Astros,,,,
+BP-49,Paper Prospects,Bryce Rainer,Detroit Tigers,,,,
+BP-50,Paper Prospects,Sammy Hernandez,St. Louis Cardinals,,,,1st Bowman Card
+BP-51,Paper Prospects,Hyun-Seok Jang,Los Angeles Dodgers,,,,1st Bowman Card
+BP-52,Paper Prospects,Ismael Javier,San Diego Padres,,,,1st Bowman Card
+BP-53,Paper Prospects,Jacob Bresnahan,San Francisco Giants,,,,1st Bowman Card
+BP-54,Paper Prospects,Aidan Miller,Philadelphia Phillies,,,,
+BP-55,Paper Prospects,Gary Gill Hill,Tampa Bay Rays,,,,1st Bowman Card
+BP-56,Paper Prospects,Chase Mobley,Cleveland Guardians,,,,1st Bowman Card
+BP-57,Paper Prospects,Chase Hampton,New York Yankees,,,,1st Bowman Card
+BP-58,Paper Prospects,Jonathon Long,Chicago Cubs,,,,1st Bowman Card
+BP-59,Paper Prospects,Leo De Vries,San Diego Padres,,,,
+BP-60,Paper Prospects,Jack Penney,Detroit Tigers,,,,1st Bowman Card
+BP-61,Paper Prospects,D'Angelo Ortiz,Boston Red Sox,,,,1st Bowman Card
+BP-62,Paper Prospects,Luke Sinnard,Atlanta Braves,,,,1st Bowman Card
+BP-63,Paper Prospects,George Klassen,Los Angeles Angels,,,,1st Bowman Card
+BP-64,Paper Prospects,Jack Lines,Tampa Bay Rays,,,,1st Bowman Card
+BP-65,Paper Prospects,Aroon Escobar,Philadelphia Phillies,,,,1st Bowman Card
+BP-66,Paper Prospects,Jesus Made,Milwaukee Brewers,,,,1st Bowman Card
+BP-67,Paper Prospects,Franklin Arias,Boston Red Sox,,,,1st Bowman Card
+BP-68,Paper Prospects,Javier Mogollon,Chicago White Sox,,,,1st Bowman Card
+BP-69,Paper Prospects,Thomas White,Miami Marlins,,,,1st Bowman Card
+BP-70,Paper Prospects,Esteban Gonzalez,Cleveland Guardians,,,,1st Bowman Card
+BP-71,Paper Prospects,Richard Matic,New York Yankees,,,,1st Bowman Card
+BP-72,Paper Prospects,Paulino Santana,Texas Rangers,,,,
+BP-73,Paper Prospects,Steven Echavarria,Athletics,,,,1st Bowman Card
+BP-74,Paper Prospects,Zack Showalter,St. Louis Cardinals,,,,1st Bowman Card
+BP-75,Paper Prospects,Charlie Condon,Colorado Rockies,,,,1st Bowman Card
+BP-76,Paper Prospects,Blake Wolters,Kansas City Royals,,,,1st Bowman Card
+BP-77,Paper Prospects,Khadim Diaw,Minnesota Twins,,,,1st Bowman Card
+BP-78,Paper Prospects,Payton Eeles,Minnesota Twins,,,,1st Bowman Card
+BP-79,Paper Prospects,Kevin McGonigle,Detroit Tigers,,,,1st Bowman Card
+BP-80,Paper Prospects,Edgleen Perez,New York Yankees,,,,1st Bowman Card
+BP-81,Paper Prospects,Aidan Smith,Tampa Bay Rays,,,,
+BP-82,Paper Prospects,Kevyn Castillo,Los Angeles Angels,,,,1st Bowman Card
+BP-83,Paper Prospects,Émilien Pitre,Tampa Bay Rays,,,,1st Bowman Card
+BP-84,Paper Prospects,Jansel Luis,Arizona Diamondbacks,,,,1st Bowman Card
+BP-85,Paper Prospects,Jared Sundstrom,Seattle Mariners,,,,1st Bowman Card
+BP-86,Paper Prospects,Konnor Griffin,Pittsburgh Pirates,,,,
+BP-87,Paper Prospects,Didier Fuentes,Atlanta Braves,,,,1st Bowman Card
+BP-88,Paper Prospects,Jesus Lopez,Texas Rangers,,,,1st Bowman Card
+BP-89,Paper Prospects,Sean Keys,Toronto Blue Jays,,,,1st Bowman Card
+BP-90,Paper Prospects,Andrew Morris,Minnesota Twins,,,,1st Bowman Card
+BP-91,Paper Prospects,PJ Morlando,Miami Marlins,,,,1st Bowman Card
+BP-92,Paper Prospects,Bo Walker,Arizona Diamondbacks,,,,1st Bowman Card
+BP-93,Paper Prospects,Seaver King,Washington Nationals,,,,
+BP-94,Paper Prospects,Marcos Torres,Texas Rangers,,,,1st Bowman Card
+BP-95,Paper Prospects,Tsung-Che Cheng,Pittsburgh Pirates,,,,1st Bowman Card
+BP-96,Paper Prospects,Humberto Cruz,San Diego Padres,,,,1st Bowman Card
+BP-97,Paper Prospects,Cameron Sullivan,Cleveland Guardians,,,,1st Bowman Card
+BP-98,Paper Prospects,Anderson Brito,Houston Astros,,,,1st Bowman Card
+BP-99,Paper Prospects,Naibel Mariano,Cincinnati Reds,,,,1st Bowman Card
+BP-100,Paper Prospects,Sammy Stafura,Cincinnati Reds,,,,1st Bowman Card
+BP-101,Paper Prospects,Tink Hence,St. Louis Cardinals,,,,
+BP-102,Paper Prospects,Nate Nankil,Athletics,,,,1st Bowman Card
+BP-103,Paper Prospects,Jac Caglianone,Kansas City Royals,,,,
+BP-104,Paper Prospects,Cobb Hightower,San Diego Padres,,,,1st Bowman Card
+BP-105,Paper Prospects,Jonah Tong,New York Mets,,,,1st Bowman Card
+BP-106,Paper Prospects,Jose Perdomo,Atlanta Braves,,,,
+BP-107,Paper Prospects,Christian Moore,Los Angeles Angels,,,,
+BP-108,Paper Prospects,Carson Benge,New York Mets,,,,
+BP-109,Paper Prospects,Samuel Basallo,Baltimore Orioles,,,,
+BP-110,Paper Prospects,Fernando Cruz,Chicago Cubs,,,,
+BP-111,Paper Prospects,Jose Pirela,Cleveland Guardians,,,,1st Bowman Card
+BP-112,Paper Prospects,Cody Freeman,Texas Rangers,,,,1st Bowman Card
+BP-113,Paper Prospects,Caden Kendle,Minnesota Twins,,,,1st Bowman Card
+BP-114,Paper Prospects,Nick Kurtz,Athletics,,,,
+BP-115,Paper Prospects,Eduardo Quintero,Los Angeles Dodgers,,,,1st Bowman Card
+BP-116,Paper Prospects,Andrew Painter,Philadelphia Phillies,,,,
+BP-117,Paper Prospects,Jesus Tillero,Los Angeles Dodgers,,,,1st Bowman Card
+BP-118,Paper Prospects,Kyle Teel,Chicago White Sox,,,,
+BP-119,Paper Prospects,Hyungchan Um,Kansas City Royals,,,,1st Bowman Card
+BP-120,Paper Prospects,Caleb Lomavita,Washington Nationals,,,,1st Bowman Card
+BP-121,Paper Prospects,Winston Santos,Texas Rangers,,,,1st Bowman Card
+BP-122,Paper Prospects,Chase Burns,Cincinnati Reds,,,,
+BP-123,Paper Prospects,Jhonayker Ugarte,Kansas City Royals,,,,1st Bowman Card
+BP-124,Paper Prospects,Elvin Garcia,Baltimore Orioles,,,,1st Bowman Card
+BP-125,Paper Prospects,Alejandro Rosario,Texas Rangers,,,,1st Bowman Card
+BP-126,Paper Prospects,Jhancarlos Lara,Atlanta Braves,,,,1st Bowman Card
+BP-127,Paper Prospects,Emil Morales,Los Angeles Dodgers,,,,
+BP-128,Paper Prospects,Cory Lewis,Minnesota Twins,,,,1st Bowman Card
+BP-129,Paper Prospects,Malcolm Moore,Texas Rangers,,,,1st Bowman Card
+BP-130,Paper Prospects,Conrad Cason,Boston Red Sox,,,,1st Bowman Card
+BP-131,Paper Prospects,Travis Bazzana,Cleveland Guardians,,,,
+BP-132,Paper Prospects,Braden Montgomery,Chicago White Sox,,,,
+BP-133,Paper Prospects,Sebastian Walcott,Texas Rangers,,,,
+BP-134,Paper Prospects,Onil Perez,San Francisco Giants,,,,1st Bowman Card
+BP-135,Paper Prospects,Lucas Ramirez,Los Angeles Angels,,,,1st Bowman Card
+BP-136,Paper Prospects,Josh Knoth,Milwaukee Brewers,,,,1st Bowman Card
+BP-137,Paper Prospects,Kellon Lindsey,Los Angeles Dodgers,,,,
+BP-138,Paper Prospects,Druw Jones,Arizona Diamondbacks,,,,
+BP-139,Paper Prospects,Kyle DeBarge,Minnesota Twins,,,,1st Bowman Card
+BP-140,Paper Prospects,Luis Merejo,Cleveland Guardians,,,,1st Bowman Card
+BP-141,Paper Prospects,Chen-Wei Lin,St. Louis Cardinals,,,,1st Bowman Card
+BP-142,Paper Prospects,Santiago Suarez,Tampa Bay Rays,,,,1st Bowman Card
+BP-143,Paper Prospects,Jakob Wright,Los Angeles Dodgers,,,,1st Bowman Card
+BP-144,Paper Prospects,Pablo Guerrero,Texas Rangers,,,,
+BP-145,Paper Prospects,Matt Wilkinson,Cleveland Guardians,,,,1st Bowman Card
+BP-146,Paper Prospects,Yeremi Cabrera,Texas Rangers,,,,1st Bowman Card
+BP-147,Paper Prospects,Jhonny Level,San Francisco Giants,,,,1st Bowman Card
+BP-148,Paper Prospects,Braylon Payne,Milwaukee Brewers,,,,
+BP-149,Paper Prospects,Alex Mooney,Cleveland Guardians,,,,1st Bowman Card
+BP-150,Paper Prospects,Charles McAdoo,Toronto Blue Jays,,,,1st Bowman Card
+BCP-1,Chrome Prospects,Walker Jenkins,Minnesota Twins,,,,
+BCP-2,Chrome Prospects,Zyhir Hope,Los Angeles Dodgers,,,,
+BCP-3,Chrome Prospects,Romeo Sanabria,San Diego Padres,,,,1st Bowman Card
+BCP-4,Chrome Prospects,Asbel Gonzalez,Kansas City Royals,,,,1st Bowman Card
+BCP-5,Chrome Prospects,Franyerber Montilla,Detroit Tigers,,,,1st Bowman Card
+BCP-6,Chrome Prospects,Wen-Hui Pan,Philadelphia Phillies,,,,1st Bowman Card
+BCP-7,Chrome Prospects,Gregory Barrios,Tampa Bay Rays,,,,1st Bowman Card
+BCP-8,Chrome Prospects,Dawel Joseph,Seattle Mariners,,,,
+BCP-9,Chrome Prospects,Esteban Mejia,Texas Rangers,,,,1st Bowman Card
+BCP-10,Chrome Prospects,Cade Horton,Chicago Cubs,,,,
+BCP-11,Chrome Prospects,Jackson Humphries,Cleveland Guardians,,,,1st Bowman Card
+BCP-12,Chrome Prospects,Hayden Alvarez,Los Angeles Angels,,,,1st Bowman Card
+BCP-13,Chrome Prospects,Josue Briceno,Detroit Tigers,,,,1st Bowman Card
+BCP-14,Chrome Prospects,Owen Wild,Tampa Bay Rays,,,,1st Bowman Card
+BCP-15,Chrome Prospects,Walker Janek,Houston Astros,,,,1st Bowman Card
+BCP-16,Chrome Prospects,Engelth Urena,New York Yankees,,,,1st Bowman Card
+BCP-17,Chrome Prospects,Colt Emerson,Seattle Mariners,,,,
+BCP-18,Chrome Prospects,Ichiro Cano Hernandez,Cincinnati Reds,,,,1st Bowman Card
+BCP-19,Chrome Prospects,Fabian Lopez,Miami Marlins,,,,1st Bowman Card
+BCP-20,Chrome Prospects,Ashly Andujar,Colorado Rockies,,,,1st Bowman Card
+BCP-21,Chrome Prospects,Slade Caldwell,Arizona Diamondbacks,,,,1st Bowman Card
+BCP-22,Chrome Prospects,JJ Wetherholt,St. Louis Cardinals,,,,1st Bowman Card
+BCP-23,Chrome Prospects,Lazaro Montes,Seattle Mariners,,,,
+BCP-24,Chrome Prospects,Max Clark,Detroit Tigers,,,,
+BCP-25,Chrome Prospects,Quinn Mathews,St. Louis Cardinals,,,,1st Bowman Card
+BCP-26,Chrome Prospects,Jancel Villarroel,Houston Astros,,,,1st Bowman Card
+BCP-27,Chrome Prospects,Yu-Min Lin,Arizona Diamondbacks,,,,1st Bowman Card
+BCP-28,Chrome Prospects,Carlos Tavares,Washington Nationals,,,,1st Bowman Card
+BCP-29,Chrome Prospects,David Ortiz Jr.,Texas Rangers,,,,1st Bowman Card
+BCP-30,Chrome Prospects,Bishop Letson,Milwaukee Brewers,,,,1st Bowman Card
+BCP-31,Chrome Prospects,Ricardo Yan,Arizona Diamondbacks,,,,1st Bowman Card
+BCP-32,Chrome Prospects,Cole Fontenelle,Los Angeles Angels,,,,1st Bowman Card
+BCP-33,Chrome Prospects,Aron Estrada,Baltimore Orioles,,,,1st Bowman Card
+BCP-34,Chrome Prospects,Rafael Flores,New York Yankees,,,,1st Bowman Card
+BCP-35,Chrome Prospects,Will Simpson,Athletics,,,,1st Bowman Card
+BCP-36,Chrome Prospects,Yophery Rodriguez,Milwaukee Brewers,,,,1st Bowman Card
+BCP-37,Chrome Prospects,Esmith Pineda,Cincinnati Reds,,,,1st Bowman Card
+BCP-38,Chrome Prospects,Luis Pena,Milwaukee Brewers,,,,
+BCP-39,Chrome Prospects,James Tibbs III,San Francisco Giants,,,,
+BCP-40,Chrome Prospects,Robert Calaz,Colorado Rockies,,,,
+BCP-41,Chrome Prospects,Mitch Jebb,Pittsburgh Pirates,,,,1st Bowman Card
+BCP-42,Chrome Prospects,Kristian Campbell,Boston Red Sox,,,,
+BCP-43,Chrome Prospects,Jhostynxon Garcia,Boston Red Sox,,,,1st Bowman Card
+BCP-44,Chrome Prospects,Hagen Smith,Chicago White Sox,,,,
+BCP-45,Chrome Prospects,Victor Rodrigues,Los Angeles Dodgers,,,,1st Bowman Card
+BCP-46,Chrome Prospects,Cam Caminiti,Atlanta Braves,,,,
+BCP-47,Chrome Prospects,Dylan Fien,Athletics,,,,1st Bowman Card
+BCP-48,Chrome Prospects,Cam Smith,Houston Astros,,,,
+BCP-49,Chrome Prospects,Bryce Rainer,Detroit Tigers,,,,
+BCP-50,Chrome Prospects,Jesus Made,Milwaukee Brewers,,,,1st Bowman Card
+BCP-51,Chrome Prospects,Hyun-Seok Jang,Los Angeles Dodgers,,,,1st Bowman Card
+BCP-52,Chrome Prospects,Ismael Javier,San Diego Padres,,,,1st Bowman Card
+BCP-53,Chrome Prospects,Jacob Bresnahan,San Francisco Giants,,,,1st Bowman Card
+BCP-54,Chrome Prospects,Aidan Miller,Philadelphia Phillies,,,,
+BCP-55,Chrome Prospects,Gary Gill Hill,Tampa Bay Rays,,,,1st Bowman Card
+BCP-56,Chrome Prospects,Chase Mobley,Cleveland Guardians,,,,1st Bowman Card
+BCP-57,Chrome Prospects,Chase Hampton,New York Yankees,,,,1st Bowman Card
+BCP-58,Chrome Prospects,Jonathon Long,Chicago Cubs,,,,1st Bowman Card
+BCP-59,Chrome Prospects,Leo De Vries,San Diego Padres,,,,
+BCP-60,Chrome Prospects,Jack Penney,Detroit Tigers,,,,1st Bowman Card
+BCP-61,Chrome Prospects,D'Angelo Ortiz,Boston Red Sox,,,,1st Bowman Card
+BCP-62,Chrome Prospects,Luke Sinnard,Atlanta Braves,,,,1st Bowman Card
+BCP-63,Chrome Prospects,George Klassen,Los Angeles Angels,,,,1st Bowman Card
+BCP-64,Chrome Prospects,Jack Lines,Tampa Bay Rays,,,,1st Bowman Card
+BCP-65,Chrome Prospects,Aroon Escobar,Philadelphia Phillies,,,,1st Bowman Card
+BCP-66,Chrome Prospects,Sammy Hernandez,St. Louis Cardinals,,,,1st Bowman Card
+BCP-67,Chrome Prospects,Franklin Arias,Boston Red Sox,,,,1st Bowman Card
+BCP-68,Chrome Prospects,Javier Mogollon,Chicago White Sox,,,,1st Bowman Card
+BCP-69,Chrome Prospects,Thomas White,Miami Marlins,,,,1st Bowman Card
+BCP-70,Chrome Prospects,Esteban Gonzalez,Cleveland Guardians,,,,1st Bowman Card
+BCP-71,Chrome Prospects,Richard Matic,New York Yankees,,,,1st Bowman Card
+BCP-72,Chrome Prospects,Paulino Santana,Texas Rangers,,,,
+BCP-73,Chrome Prospects,Steven Echavarria,Athletics,,,,1st Bowman Card
+BCP-74,Chrome Prospects,Zack Showalter,St. Louis Cardinals,,,,1st Bowman Card
+BCP-75,Chrome Prospects,Charlie Condon,Colorado Rockies,,,,1st Bowman Card
+BCP-76,Chrome Prospects,Blake Wolters,Kansas City Royals,,,,1st Bowman Card
+BCP-77,Chrome Prospects,Khadim Diaw,Minnesota Twins,,,,1st Bowman Card
+BCP-78,Chrome Prospects,Payton Eeles,Minnesota Twins,,,,1st Bowman Card
+BCP-79,Chrome Prospects,Kevin McGonigle,Detroit Tigers,,,,1st Bowman Card
+BCP-80,Chrome Prospects,Edgleen Perez,New York Yankees,,,,1st Bowman Card
+BCP-81,Chrome Prospects,Aidan Smith,Tampa Bay Rays,,,,
+BCP-82,Chrome Prospects,Kevyn Castillo,Los Angeles Angels,,,,1st Bowman Card
+BCP-83,Chrome Prospects,Émilien Pitre,Tampa Bay Rays,,,,1st Bowman Card
+BCP-84,Chrome Prospects,Jansel Luis,Arizona Diamondbacks,,,,1st Bowman Card
+BCP-85,Chrome Prospects,Jared Sundstrom,Seattle Mariners,,,,1st Bowman Card
+BCP-86,Chrome Prospects,Konnor Griffin,Pittsburgh Pirates,,,,
+BCP-87,Chrome Prospects,Didier Fuentes,Atlanta Braves,,,,1st Bowman Card
+BCP-88,Chrome Prospects,Jesus Lopez,Texas Rangers,,,,1st Bowman Card
+BCP-89,Chrome Prospects,Sean Keys,Toronto Blue Jays,,,,1st Bowman Card
+BCP-90,Chrome Prospects,Andrew Morris,Minnesota Twins,,,,1st Bowman Card
+BCP-91,Chrome Prospects,PJ Morlando,Miami Marlins,,,,1st Bowman Card
+BCP-92,Chrome Prospects,Bo Walker,Arizona Diamondbacks,,,,1st Bowman Card
+BCP-93,Chrome Prospects,Seaver King,Washington Nationals,,,,
+BCP-94,Chrome Prospects,Marcos Torres,Texas Rangers,,,,1st Bowman Card
+BCP-95,Chrome Prospects,Tsung-Che Cheng,Pittsburgh Pirates,,,,1st Bowman Card
+BCP-96,Chrome Prospects,Humberto Cruz,San Diego Padres,,,,1st Bowman Card
+BCP-97,Chrome Prospects,Cameron Sullivan,Cleveland Guardians,,,,1st Bowman Card
+BCP-98,Chrome Prospects,Anderson Brito,Houston Astros,,,,1st Bowman Card
+BCP-99,Chrome Prospects,Naibel Mariano,Cincinnati Reds,,,,1st Bowman Card
+BCP-100,Chrome Prospects,Sammy Stafura,Cincinnati Reds,,,,1st Bowman Card
+BCP-101,Chrome Prospects,Tink Hence,St. Louis Cardinals,,,,
+BCP-102,Chrome Prospects,Nate Nankil,Athletics,,,,1st Bowman Card
+BCP-103,Chrome Prospects,Jac Caglianone,Kansas City Royals,,,,
+BCP-104,Chrome Prospects,Cobb Hightower,San Diego Padres,,,,1st Bowman Card
+BCP-105,Chrome Prospects,Jonah Tong,New York Mets,,,,1st Bowman Card
+BCP-106,Chrome Prospects,Jose Perdomo,Atlanta Braves,,,,
+BCP-107,Chrome Prospects,Christian Moore,Los Angeles Angels,,,,
+BCP-108,Chrome Prospects,Carson Benge,New York Mets,,,,
+BCP-109,Chrome Prospects,Samuel Basallo,Baltimore Orioles,,,,
+BCP-110,Chrome Prospects,Fernando Cruz,Chicago Cubs,,,,
+BCP-111,Chrome Prospects,Jose Pirela,Cleveland Guardians,,,,1st Bowman Card
+BCP-112,Chrome Prospects,Cody Freeman,Texas Rangers,,,,1st Bowman Card
+BCP-113,Chrome Prospects,Caden Kendle,Minnesota Twins,,,,1st Bowman Card
+BCP-114,Chrome Prospects,Nick Kurtz,Athletics,,,,
+BCP-115,Chrome Prospects,Eduardo Quintero,Los Angeles Dodgers,,,,1st Bowman Card
+BCP-116,Chrome Prospects,Andrew Painter,Philadelphia Phillies,,,,
+BCP-117,Chrome Prospects,Jesus Tillero,Los Angeles Dodgers,,,,1st Bowman Card
+BCP-118,Chrome Prospects,Kyle Teel,Chicago White Sox,,,,
+BCP-119,Chrome Prospects,Hyungchan Um,Kansas City Royals,,,,1st Bowman Card
+BCP-120,Chrome Prospects,Caleb Lomavita,Washington Nationals,,,,1st Bowman Card
+BCP-121,Chrome Prospects,Winston Santos,Texas Rangers,,,,1st Bowman Card
+BCP-122,Chrome Prospects,Chase Burns,Cincinnati Reds,,,,
+BCP-123,Chrome Prospects,Jhonayker Ugarte,Kansas City Royals,,,,1st Bowman Card
+BCP-124,Chrome Prospects,Elvin Garcia,Baltimore Orioles,,,,1st Bowman Card
+BCP-125,Chrome Prospects,Alejandro Rosario,Texas Rangers,,,,1st Bowman Card
+BCP-126,Chrome Prospects,Jhancarlos Lara,Atlanta Braves,,,,1st Bowman Card
+BCP-127,Chrome Prospects,Emil Morales,Los Angeles Dodgers,,,,
+BCP-128,Chrome Prospects,Cory Lewis,Minnesota Twins,,,,1st Bowman Card
+BCP-129,Chrome Prospects,Malcolm Moore,Texas Rangers,,,,1st Bowman Card
+BCP-130,Chrome Prospects,Conrad Cason,Boston Red Sox,,,,1st Bowman Card
+BCP-131,Chrome Prospects,Travis Bazzana,Cleveland Guardians,,,,
+BCP-132,Chrome Prospects,Braden Montgomery,Chicago White Sox,,,,
+BCP-133,Chrome Prospects,Sebastian Walcott,Texas Rangers,,,,
+BCP-134,Chrome Prospects,Onil Perez,San Francisco Giants,,,,1st Bowman Card
+BCP-135,Chrome Prospects,Lucas Ramirez,Los Angeles Angels,,,,1st Bowman Card
+BCP-136,Chrome Prospects,Josh Knoth,Milwaukee Brewers,,,,1st Bowman Card
+BCP-137,Chrome Prospects,Kellon Lindsey,Los Angeles Dodgers,,,,
+BCP-138,Chrome Prospects,Druw Jones,Arizona Diamondbacks,,,,
+BCP-139,Chrome Prospects,Kyle DeBarge,Minnesota Twins,,,,1st Bowman Card
+BCP-140,Chrome Prospects,Luis Merejo,Cleveland Guardians,,,,1st Bowman Card
+BCP-141,Chrome Prospects,Chen-Wei Lin,St. Louis Cardinals,,,,1st Bowman Card
+BCP-142,Chrome Prospects,Santiago Suarez,Tampa Bay Rays,,,,1st Bowman Card
+BCP-143,Chrome Prospects,Jakob Wright,Los Angeles Dodgers,,,,1st Bowman Card
+BCP-144,Chrome Prospects,Pablo Guerrero,Texas Rangers,,,,
+BCP-145,Chrome Prospects,Matt Wilkinson,Cleveland Guardians,,,,1st Bowman Card
+BCP-146,Chrome Prospects,Yeremi Cabrera,Texas Rangers,,,,1st Bowman Card
+BCP-147,Chrome Prospects,Jhonny Level,San Francisco Giants,,,,1st Bowman Card
+BCP-148,Chrome Prospects,Braylon Payne,Milwaukee Brewers,,,,
+BCP-149,Chrome Prospects,Alex Mooney,Cleveland Guardians,,,,1st Bowman Card
+BCP-150,Chrome Prospects,Charles McAdoo,Toronto Blue Jays,,,,1st Bowman Card
+BCP-151,Bowman Chrome RetroFractor,Brooks Robinson,Baltimore Orioles,,,,Legends build on the Chrome Prospect numbering
+BCP-152,Bowman Chrome RetroFractor,Steve Carlton,St. Louis Cardinals,,,,Legends build on the Chrome Prospect numbering
+6,Etched in Glass Variations,Rhett Lowder,Cincinnati Reds,True,,,Chromium variation of the listed Base/Chrome Prospect card
+9,Etched in Glass Variations,Jacob Wilson,Athletics,True,,,Chromium variation of the listed Base/Chrome Prospect card
+12,Etched in Glass Variations,Roki Sasaki,Los Angeles Dodgers,True,,,Chromium variation of the listed Base/Chrome Prospect card
+29,Etched in Glass Variations,James Wood,Washington Nationals,True,,,Chromium variation of the listed Base/Chrome Prospect card
+37,Etched in Glass Variations,Coby Mayo,Baltimore Orioles,True,,,Chromium variation of the listed Base/Chrome Prospect card
+42,Etched in Glass Variations,Dylan Crews,Washington Nationals,True,,,Chromium variation of the listed Base/Chrome Prospect card
+50,Etched in Glass Variations,Jackson Jobe,Detroit Tigers,True,,,Chromium variation of the listed Base/Chrome Prospect card
+59,Etched in Glass Variations,Jace Jung,Detroit Tigers,True,,,Chromium variation of the listed Base/Chrome Prospect card
+72,Etched in Glass Variations,Brooks Lee,Minnesota Twins,True,,,Chromium variation of the listed Base/Chrome Prospect card
+80,Etched in Glass Variations,Kumar Rocker,Texas Rangers,True,,,Chromium variation of the listed Base/Chrome Prospect card
+83,Etched in Glass Variations,Luisangel Acuña,New York Mets,True,,,Chromium variation of the listed Base/Chrome Prospect card
+91,Etched in Glass Variations,Hyeseong Kim,Los Angeles Dodgers,True,,,Chromium variation of the listed Base/Chrome Prospect card
+BCP-21,Etched in Glass Variations,Slade Caldwell,Arizona Diamondbacks,,,,Chromium variation of the listed Base/Chrome Prospect card
+BCP-22,Etched in Glass Variations,JJ Wetherholt,St. Louis Cardinals,,,,Chromium variation of the listed Base/Chrome Prospect card
+BCP-50,Etched in Glass Variations,Jesus Made,Milwaukee Brewers,,,,Chromium variation of the listed Base/Chrome Prospect card
+BCP-67,Etched in Glass Variations,Franklin Arias,Boston Red Sox,,,,Chromium variation of the listed Base/Chrome Prospect card
+BCP-69,Etched in Glass Variations,Thomas White,Miami Marlins,,,,Chromium variation of the listed Base/Chrome Prospect card
+BCP-75,Etched in Glass Variations,Charlie Condon,Colorado Rockies,,,,Chromium variation of the listed Base/Chrome Prospect card
+BCP-79,Etched in Glass Variations,Kevin McGonigle,Detroit Tigers,,,,Chromium variation of the listed Base/Chrome Prospect card
+BCP-91,Etched in Glass Variations,PJ Morlando,Miami Marlins,,,,Chromium variation of the listed Base/Chrome Prospect card
+CPR-SC,Base RetroFractor Autographs,Steve Carlton,St. Louis Cardinals,,True,,"Legend autograph on the Base RetroFractor numbering, /50"
+CPA-AA,Chrome Prospect Autographs,Ashly Andujar,Colorado Rockies,,True,,
+CPA-AE,Chrome Prospect Autographs,Aroon Escobar,Philadelphia Phillies,,True,,
+CPA-AES,Chrome Prospect Autographs,Aron Estrada,Baltimore Orioles,,True,,
+CPA-AM,Chrome Prospect Autographs,Alex Mooney,Cleveland Guardians,,True,,
+CPA-AMO,Chrome Prospect Autographs,Andrew Morris,Minnesota Twins,,True,,
+CPA-BH,Chrome Prospect Autographs,Brody Hopkins,Tampa Bay Rays,,True,,
+CPA-BM,Chrome Prospect Autographs,Braden Montgomery,Chicago White Sox,,True,,
+CPA-BWA,Chrome Prospect Autographs,Bo Walker,Arizona Diamondbacks,,True,,
+CPA-CB,Chrome Prospect Autographs,Chase Burns,Cincinnati Reds,,True,,
+CPA-CC,Chrome Prospect Autographs,Charlie Condon,Colorado Rockies,,True,,
+CPA-CCN,Chrome Prospect Autographs,Conrad Cason,Boston Red Sox,,True,,
+CPA-CF,Chrome Prospect Autographs,Cole Fontenelle,Los Angeles Angels,,True,,
+CPA-CFR,Chrome Prospect Autographs,Cody Freeman,Texas Rangers,,True,,
+CPA-CHI,Chrome Prospect Autographs,Cobb Hightower,San Diego Padres,,True,,
+CPA-CKE,Chrome Prospect Autographs,Caden Kendle,Minnesota Twins,,True,,
+CPA-CL,Chrome Prospect Autographs,Chen-Wei Lin,St. Louis Cardinals,,True,,
+CPA-CLE,Chrome Prospect Autographs,Cory Lewis,Minnesota Twins,,True,,
+CPA-CLO,Chrome Prospect Autographs,Caleb Lomavita,Washington Nationals,,True,,
+CPA-CMA,Chrome Prospect Autographs,Charles McAdoo,Toronto Blue Jays,,True,,
+CPA-CMO,Chrome Prospect Autographs,Christian Moore,Los Angeles Angels,,True,,
+CPA-CMY,Chrome Prospect Autographs,Chase Mobley,Cleveland Guardians,,True,,
+CPA-CS,Chrome Prospect Autographs,Cameron Sullivan,Cleveland Guardians,,True,,
+CPA-CSM,Chrome Prospect Autographs,Cam Smith,Houston Astros,,True,,
+CPA-DF,Chrome Prospect Autographs,Dylan Fien,Athletics,,True,,
+CPA-DFU,Chrome Prospect Autographs,Didier Fuentes,Atlanta Braves,,True,,
+CPA-DO,Chrome Prospect Autographs,D'Angelo Ortiz,Boston Red Sox,,True,,
+CPA-EGO,Chrome Prospect Autographs,Esteban Gonzalez,Cleveland Guardians,,True,,
+CPA-EM,Chrome Prospect Autographs,Esteban Mejia,Texas Rangers,,True,,
+CPA-EP,Chrome Prospect Autographs,Esmith Pineda,Cincinnati Reds,,True,,
+CPA-EPI,Chrome Prospect Autographs,Émilien Pitre,Tampa Bay Rays,,True,,
+CPA-EPZ,Chrome Prospect Autographs,Edgleen Perez,New York Yankees,,True,,
+CPA-EQ,Chrome Prospect Autographs,Eduardo Quintero,Los Angeles Dodgers,,True,,
+CPA-EU,Chrome Prospect Autographs,Engelth Urena,New York Yankees,,True,,
+CPA-FA,Chrome Prospect Autographs,Franklin Arias,Boston Red Sox,,True,,
+CPA-FL,Chrome Prospect Autographs,Fabian Lopez,Miami Marlins,,True,,
+CPA-FM,Chrome Prospect Autographs,Franyerber Montilla,Detroit Tigers,,True,,
+CPA-GB,Chrome Prospect Autographs,Gregory Barrios,Tampa Bay Rays,,True,,
+CPA-GG,Chrome Prospect Autographs,Gary Gill Hill,Tampa Bay Rays,,True,,
+CPA-GK,Chrome Prospect Autographs,George Klassen,Los Angeles Angels,,True,,
+CPA-HA,Chrome Prospect Autographs,Hayden Alvarez,Los Angeles Angels,,True,,
+CPA-HC,Chrome Prospect Autographs,Humberto Cruz,San Diego Padres,,True,,
+CPA-HJ,Chrome Prospect Autographs,Hyun-Seok Jang,Los Angeles Dodgers,,True,,
+CPA-HU,Chrome Prospect Autographs,Hyungchan Um,Kansas City Royals,,True,,
+CPA-IC,Chrome Prospect Autographs,Ichiro Cano Hernandez,Cincinnati Reds,,True,,
+CPA-JB,Chrome Prospect Autographs,Josue Briceno,Detroit Tigers,,True,,
+CPA-JBR,Chrome Prospect Autographs,Jacob Bresnahan,San Francisco Giants,,True,,
+CPA-JCA,Chrome Prospect Autographs,Jac Caglianone,Kansas City Royals,,True,,
+CPA-JF,Chrome Prospect Autographs,Jadyn Fielder,Milwaukee Brewers,,True,,
+CPA-JGA,Chrome Prospect Autographs,Jhostynxon Garcia,Boston Red Sox,,True,,
+CPA-JHU,Chrome Prospect Autographs,Jackson Humphries,Cleveland Guardians,,True,,
+CPA-JL,Chrome Prospect Autographs,Jhonny Level,San Francisco Giants,,True,,
+CPA-JLG,Chrome Prospect Autographs,Jonathon Long,Chicago Cubs,,True,,
+CPA-JLI,Chrome Prospect Autographs,Jack Lines,Tampa Bay Rays,,True,,
+CPA-JLO,Chrome Prospect Autographs,Jesus Lopez,Texas Rangers,,True,,
+CPA-JLU,Chrome Prospect Autographs,Jansel Luis,Arizona Diamondbacks,,True,,
+CPA-JM,Chrome Prospect Autographs,Jesus Made,Milwaukee Brewers,,True,,
+CPA-JMO,Chrome Prospect Autographs,Javier Mogollon,Chicago White Sox,,True,,
+CPA-JP,Chrome Prospect Autographs,Jose Pirela,Cleveland Guardians,,True,,
+CPA-JPY,Chrome Prospect Autographs,Jack Penney,Detroit Tigers,,True,,
+CPA-JSU,Chrome Prospect Autographs,Jared Sundstrom,Seattle Mariners,,True,,
+CPA-JT,Chrome Prospect Autographs,Jesus Tillero,Los Angeles Dodgers,,True,,
+CPA-JTO,Chrome Prospect Autographs,Jonah Tong,New York Mets,,True,,
+CPA-JU,Chrome Prospect Autographs,Jhonayker Ugarte,Kansas City Royals,,True,,
+CPA-JV,Chrome Prospect Autographs,Jancel Villarroel,Houston Astros,,True,,
+CPA-JVA,Chrome Prospect Autographs,Javier Vaz,Kansas City Royals,,True,,
+CPA-JW,Chrome Prospect Autographs,JJ Wetherholt,St. Louis Cardinals,,True,,
+CPA-KC,Chrome Prospect Autographs,Kevyn Castillo,Los Angeles Angels,,True,,
+CPA-KD,Chrome Prospect Autographs,Kyle DeBarge,Minnesota Twins,,True,,
+CPA-KDW,Chrome Prospect Autographs,Khadim Diaw,Minnesota Twins,,True,,
+CPA-KG,Chrome Prospect Autographs,Konnor Griffin,Pittsburgh Pirates,,True,,
+CPA-KM,Chrome Prospect Autographs,Kevin McGonigle,Detroit Tigers,,True,,
+CPA-LD,Chrome Prospect Autographs,Leo De Vries,San Diego Padres,,True,,
+CPA-LM,Chrome Prospect Autographs,Luis Merejo,Cleveland Guardians,,True,,
+CPA-LP,Chrome Prospect Autographs,Luis Pena,Milwaukee Brewers,,True,,
+CPA-LR,Chrome Prospect Autographs,Lucas Ramirez,Los Angeles Angels,,True,,
+CPA-MJ,Chrome Prospect Autographs,Mitch Jebb,Pittsburgh Pirates,,True,,
+CPA-MMO,Chrome Prospect Autographs,Malcolm Moore,Texas Rangers,,True,,
+CPA-MV,Chrome Prospect Autographs,Mike Vasil,Tampa Bay Rays,,True,,
+CPA-MW,Chrome Prospect Autographs,Matt Wilkinson,Cleveland Guardians,,True,,
+CPA-NK,Chrome Prospect Autographs,Nick Kurtz,Athletics,,True,,
+CPA-NM,Chrome Prospect Autographs,Naibel Mariano,Cincinnati Reds,,True,,
+CPA-NN,Chrome Prospect Autographs,Nate Nankil,Athletics,,True,,
+CPA-PE,Chrome Prospect Autographs,Payton Eeles,Minnesota Twins,,True,,
+CPA-PM,Chrome Prospect Autographs,PJ Morlando,Miami Marlins,,True,,
+CPA-QM,Chrome Prospect Autographs,Quinn Mathews,St. Louis Cardinals,,True,,
+CPA-RF,Chrome Prospect Autographs,Rafael Flores,New York Yankees,,True,,
+CPA-RM,Chrome Prospect Autographs,Richard Matic,New York Yankees,,True,,
+CPA-RY,Chrome Prospect Autographs,Ricardo Yan,Arizona Diamondbacks,,True,,
+CPA-SC,Chrome Prospect Autographs,Slade Caldwell,Arizona Diamondbacks,,True,,
+CPA-SE,Chrome Prospect Autographs,Steven Echavarria,Athletics,,True,,
+CPA-SK,Chrome Prospect Autographs,Sean Keys,Toronto Blue Jays,,True,,
+CPA-SS,Chrome Prospect Autographs,Sammy Stafura,Cincinnati Reds,,True,,
+CPA-SW,Chrome Prospect Autographs,Sebastian Walcott,Texas Rangers,,True,,
+CPA-TB,Chrome Prospect Autographs,Travis Bazzana,Cleveland Guardians,,True,,
+CPA-TC,Chrome Prospect Autographs,Tsung-Che Cheng,Pittsburgh Pirates,,True,,
+CPA-TW,Chrome Prospect Autographs,Thomas White,Miami Marlins,,True,,
+CPA-VR,Chrome Prospect Autographs,Victor Rodrigues,Los Angeles Dodgers,,True,,
+CPA-WJ,Chrome Prospect Autographs,Walker Jenkins,Minnesota Twins,,True,,
+CPA-WJA,Chrome Prospect Autographs,Walker Janek,Houston Astros,,True,,
+CPA-WP,Chrome Prospect Autographs,Wen-Hui Pan,Philadelphia Phillies,,True,,
+CPA-WS,Chrome Prospect Autographs,Winston Santos,Texas Rangers,,True,,
+CPA-WSI,Chrome Prospect Autographs,Will Simpson,Athletics,,True,,
+CPA-YC,Chrome Prospect Autographs,Yeremi Cabrera,Texas Rangers,,True,,
+CPA-YR,Chrome Prospect Autographs,Yophery Rodriguez,Milwaukee Brewers,,True,,
+CPA-ZH,Chrome Prospect Autographs,Zyhir Hope,Los Angeles Dodgers,,True,,
+CRA-CM,Chrome Rookie Autographs,Coby Mayo,Baltimore Orioles,True,True,,
+CRA-DC,Chrome Rookie Autographs,Dylan Crews,Washington Nationals,True,True,,
+CRA-JO,Chrome Rookie Autographs,Jackson Jobe,Detroit Tigers,True,True,,
+CRA-JW,Chrome Rookie Autographs,James Wood,Washington Nationals,True,True,,
+CRA-KA,Chrome Rookie Autographs,Kevin Alcántara,Chicago Cubs,True,True,,
+CRA-KR,Chrome Rookie Autographs,Kumar Rocker,Texas Rangers,True,True,,
+CRA-LA,Chrome Rookie Autographs,Luisangel Acuña,New York Mets,True,True,,
+CRA-RL,Chrome Rookie Autographs,Rhett Lowder,Cincinnati Reds,True,True,,
+CRA-RS,Chrome Rookie Autographs,Roki Sasaki,Los Angeles Dodgers,True,True,,
+CRA-SS,Chrome Rookie Autographs,Spencer Schwellenbach,Atlanta Braves,True,True,,
+CRA-SW,Chrome Rookie Autographs,Shay Whitcomb,Houston Astros,True,True,,
+BDA-JB,Bowman Dual Autographs,Bobby Witt Jr.;Jac Caglianone,Kansas City Royals,,True,,"Dual-signed card, both signers play for the same team"
+BPA-AP,Paper Prospect Autographs,Andrew Painter,Philadelphia Phillies,,True,,
+BPA-BA,Paper Prospect Autographs,Blake Aita,Boston Red Sox,,True,,
+BPA-CB,Paper Prospect Autographs,Chase Burns,Cincinnati Reds,,True,,
+BPA-CC,Paper Prospect Autographs,Charlie Condon,Colorado Rockies,,True,,
+BPA-CHC,Paper Prospect Autographs,Chris Campos,Los Angeles Dodgers,,True,,
+BPA-CHO,Paper Prospect Autographs,Cade Horton,Chicago Cubs,,True,,
+BPA-CM,Paper Prospect Autographs,Charles McAdoo,Toronto Blue Jays,,True,,
+BPA-CW,Paper Prospect Autographs,Chandler Welch,Milwaukee Brewers,,True,,
+BPA-DH,Paper Prospect Autographs,David Hagaman,Texas Rangers,,True,,
+BPA-DJ,Paper Prospect Autographs,Druw Jones,Arizona Diamondbacks,,True,,
+BPA-EQ,Paper Prospect Autographs,Eduardo Quintero,Los Angeles Dodgers,,True,,
+BPA-GH,Paper Prospect Autographs,Garrett Horn,Texas Rangers,,True,,
+BPA-GK,Paper Prospect Autographs,Grant Knipp,Seattle Mariners,,True,,
+BPA-HS,Paper Prospect Autographs,Hagen Smith,Chicago White Sox,,True,,
+BPA-JC,Paper Prospect Autographs,Jac Caglianone,Kansas City Royals,,True,,
+BPA-JH,Paper Prospect Autographs,Josh Hartle,Cleveland Guardians,,True,,
+BPA-JM,Paper Prospect Autographs,Jesus Made,Milwaukee Brewers,,True,,
+BPA-JR,Paper Prospect Autographs,Jeremy Rodriguez,New York Mets,,True,,
+BPA-JW,Paper Prospect Autographs,JJ Wetherholt,St. Louis Cardinals,,True,,
+BPA-KD,Paper Prospect Autographs,Kyle DeBarge,Minnesota Twins,,True,,
+BPA-KE,Paper Prospect Autographs,Konner Eaton,Colorado Rockies,,True,,
+BPA-KT,Paper Prospect Autographs,Kyle Teel,Chicago White Sox,,True,,
+BPA-LA,Paper Prospect Autographs,Luis Almeyda,Baltimore Orioles,,True,,
+BPA-LD,Paper Prospect Autographs,Leo De Vries,San Diego Padres,,True,,
+BPA-MA,Paper Prospect Autographs,Mick Abel,Philadelphia Phillies,,True,,
+BPA-NK,Paper Prospect Autographs,Nick Kurtz,Athletics,,True,,
+BPA-PM,Paper Prospect Autographs,PJ Morlando,Miami Marlins,,True,,
+BPA-PO,Paper Prospect Autographs,Peyton Olejnik,Los Angeles Angels,,True,,
+BPA-SC,Paper Prospect Autographs,Slade Caldwell,Arizona Diamondbacks,,True,,
+BPA-SS,Paper Prospect Autographs,Sam Stuhr,Athletics,,True,,
+BPA-TB,Paper Prospect Autographs,Travis Bazzana,Cleveland Guardians,,True,,
+BPA-TH,Paper Prospect Autographs,Tink Hence,St. Louis Cardinals,,True,,
+BPA-TT,Paper Prospect Autographs,Tommy Troy,Arizona Diamondbacks,,True,,
+BPA-WJ,Paper Prospect Autographs,Walker Jenkins,Minnesota Twins,,True,,
+PRV-AP,Paper Rookies and Veterans Retail Autographs,Andy Pages,Los Angeles Dodgers,,True,,
+PRV-BB,Paper Rookies and Veterans Retail Autographs,Brett Baty,New York Mets,,True,,
+PRV-BD,Paper Rookies and Veterans Retail Autographs,Brenton Doyle,Colorado Rockies,,True,,
+PRV-BR,Paper Rookies and Veterans Retail Autographs,Brayan Rocchio,Cleveland Guardians,,True,,
+PRV-CC,Paper Rookies and Veterans Retail Autographs,Corbin Carroll,Arizona Diamondbacks,,True,,
+PRV-CCO,Paper Rookies and Veterans Retail Autographs,Colton Cowser,Baltimore Orioles,,True,,
+PRV-CM,Paper Rookies and Veterans Retail Autographs,Coby Mayo,Baltimore Orioles,,True,,
+PRV-CR,Paper Rookies and Veterans Retail Autographs,Ceddanne Rafaela,Boston Red Sox,,True,,
+PRV-DT,Paper Rookies and Veterans Retail Autographs,Drew Thorpe,Chicago White Sox,,True,,
+PRV-EC,Paper Rookies and Veterans Retail Autographs,Evan Carter,Texas Rangers,,True,,
+PRV-HW,Paper Rookies and Veterans Retail Autographs,Hurston Waldrep,Atlanta Braves,,True,,
+PRV-JB,Paper Rookies and Veterans Retail Autographs,Jake Bloss,Toronto Blue Jays,,True,,
+PRV-JD,Paper Rookies and Veterans Retail Autographs,Jasson Domínguez,New York Yankees,,True,,
+PRV-JH,Paper Rookies and Veterans Retail Autographs,Jackson Holliday,Baltimore Orioles,,True,,
+PRV-JJ,Paper Rookies and Veterans Retail Autographs,Josh Jung,Texas Rangers,,True,,
+PRV-JJO,Paper Rookies and Veterans Retail Autographs,Jackson Jobe,Detroit Tigers,,True,,
+PRV-JL,Paper Rookies and Veterans Retail Autographs,Jordan Lawlar,Arizona Diamondbacks,,True,,
+PRV-JM,Paper Rookies and Veterans Retail Autographs,J.D. Martinez,New York Mets,,True,,
+PRV-JW,Paper Rookies and Veterans Retail Autographs,Jordan Westburg,Baltimore Orioles,,True,,
+PRV-KB,Paper Rookies and Veterans Retail Autographs,Kris Bryant,Colorado Rockies,,True,,
+PRV-KR,Paper Rookies and Veterans Retail Autographs,Kumar Rocker,Texas Rangers,,True,,
+PRV-LA,Paper Rookies and Veterans Retail Autographs,Luisangel Acuña,New York Mets,,True,,
+PRV-MO,Paper Rookies and Veterans Retail Autographs,Matt Olson,Atlanta Braves,,True,,
+PRV-MV,Paper Rookies and Veterans Retail Autographs,Mark Vientos,New York Mets,,True,,
+PRV-OP,Paper Rookies and Veterans Retail Autographs,Oswald Peraza,New York Yankees,,True,,
+PRV-RA,Paper Rookies and Veterans Retail Autographs,Ronald Acuña Jr.,Atlanta Braves,,True,,
+PRV-SL,Paper Rookies and Veterans Retail Autographs,Seth Lugo,Kansas City Royals,,True,,
+PRV-SS,Paper Rookies and Veterans Retail Autographs,Spencer Strider,Atlanta Braves,,True,,
+PRV-TB,Paper Rookies and Veterans Retail Autographs,Tyler Black,Milwaukee Brewers,,True,,
+PRV-TE,Paper Rookies and Veterans Retail Autographs,Tommy Edman,Los Angeles Dodgers,,True,,
+PRV-TS,Paper Rookies and Veterans Retail Autographs,Thomas Saggese,St. Louis Cardinals,,True,,
+PRV-TSA,Paper Rookies and Veterans Retail Autographs,Trey Sweeney,Detroit Tigers,,True,,
+PRV-VG,Paper Rookies and Veterans Retail Autographs,Vladimir Guerrero Jr.,Toronto Blue Jays,,True,,
+PRV-VS,Paper Rookies and Veterans Retail Autographs,Victor Scott II,St. Louis Cardinals,,True,,
+PRV-XE,Paper Rookies and Veterans Retail Autographs,Xavier Edwards,Miami Marlins,,True,,
+HSA-BW,Hobby Stars Autographs,Bobby Witt Jr.,Kansas City Royals,,True,,
+HSA-CC,Hobby Stars Autographs,Charlie Condon,Colorado Rockies,,True,,
+HSA-DC,Hobby Stars Autographs,Dylan Crews,Washington Nationals,,True,,
+HSA-ED,Hobby Stars Autographs,Elly De La Cruz,Cincinnati Reds,,True,,
+HSA-JC,Hobby Stars Autographs,Jackson Chourio,Milwaukee Brewers,,True,,
+HSA-JH,Hobby Stars Autographs,Jackson Holliday,Baltimore Orioles,,True,,
+HSA-JJW,Hobby Stars Autographs,JJ Wetherholt,St. Louis Cardinals,,True,,
+HSA-JW,Hobby Stars Autographs,James Wood,Washington Nationals,,True,,
+HSA-MT,Hobby Stars Autographs,Mike Trout,Los Angeles Angels,,True,,
+HSA-PS,Hobby Stars Autographs,Paul Skenes,Pittsburgh Pirates,,True,,
+HSA-RA,Hobby Stars Autographs,Ronald Acuña Jr.,Atlanta Braves,,True,,
+HSA-TB,Hobby Stars Autographs,Travis Bazzana,Cleveland Guardians,,True,,
+RRA-AA,Rockstar Rookies Autographs,Adael Amador,Colorado Rockies,,True,,
+RRA-BL,Rockstar Rookies Autographs,Brooks Lee,Minnesota Twins,,True,,
+RRA-CM,Rockstar Rookies Autographs,Coby Mayo,Baltimore Orioles,,True,,
+RRA-CN,Rockstar Rookies Autographs,Connor Norby,Miami Marlins,,True,,
+RRA-DC,Rockstar Rookies Autographs,Dylan Crews,Washington Nationals,,True,,
+RRA-JJ,Rockstar Rookies Autographs,Jackson Jobe,Detroit Tigers,,True,,
+RRA-JW,Rockstar Rookies Autographs,James Wood,Washington Nationals,,True,,
+RRA-JWI,Rockstar Rookies Autographs,Jacob Wilson,Athletics,,True,,
+RRA-KR,Rockstar Rookies Autographs,Kumar Rocker,Texas Rangers,,True,,
+RRA-LA,Rockstar Rookies Autographs,Luisangel Acuña,New York Mets,,True,,
+RRA-RL,Rockstar Rookies Autographs,Rhett Lowder,Cincinnati Reds,,True,,
+RRA-SS,Rockstar Rookies Autographs,Spencer Schwellenbach,Atlanta Braves,,True,,
+RRA-TS,Rockstar Rookies Autographs,Thomas Saggese,St. Louis Cardinals,,True,,
+ROY-AA,Rookie of the Year Favorites Autographs,Adael Amador,Colorado Rockies,,True,,
+ROY-CD,Rookie of the Year Favorites Autographs,Caden Dana,Los Angeles Angels,,True,,
+ROY-CM,Rookie of the Year Favorites Autographs,Coby Mayo,Baltimore Orioles,,True,,
+ROY-DC,Rookie of the Year Favorites Autographs,Dylan Crews,Washington Nationals,,True,,
+ROY-DR,Rookie of the Year Favorites Autographs,Drew Romo,Colorado Rockies,,True,,
+ROY-JJ,Rookie of the Year Favorites Autographs,Jackson Jobe,Detroit Tigers,,True,,
+ROY-JJU,Rookie of the Year Favorites Autographs,Jace Jung,Detroit Tigers,,True,,
+ROY-KA,Rookie of the Year Favorites Autographs,Kevin Alcántara,Chicago Cubs,,True,,
+ROY-KR,Rookie of the Year Favorites Autographs,Kumar Rocker,Texas Rangers,,True,,
+ROY-LA,Rookie of the Year Favorites Autographs,Luisangel Acuña,New York Mets,,True,,
+ROY-RL,Rookie of the Year Favorites Autographs,Rhett Lowder,Cincinnati Reds,,True,,
+ROY-RS,Rookie of the Year Favorites Autographs,Roki Sasaki,Los Angeles Dodgers,,True,,
+ROY-TS,Rookie of the Year Favorites Autographs,Thomas Saggese,St. Louis Cardinals,,True,,
+VIP-CB,Very Important Prospects Autographs,Chase Burns,Cincinnati Reds,,True,,
+VIP-CC,Very Important Prospects Autographs,Cam Caminiti,Atlanta Braves,,True,,
+VIP-CCO,Very Important Prospects Autographs,Charlie Condon,Colorado Rockies,,True,,
+VIP-CE,Very Important Prospects Autographs,Colt Emerson,Seattle Mariners,,True,,
+VIP-CM,Very Important Prospects Autographs,Christian Moore,Los Angeles Angels,,True,,
+VIP-CP,Very Important Prospects Autographs,Cooper Pratt,Milwaukee Brewers,,True,,
+VIP-JC,Very Important Prospects Autographs,Jac Caglianone,Kansas City Royals,,True,,
+VIP-JW,Very Important Prospects Autographs,JJ Wetherholt,St. Louis Cardinals,,True,,
+VIP-KG,Very Important Prospects Autographs,Konnor Griffin,Pittsburgh Pirates,,True,,
+VIP-LD,Very Important Prospects Autographs,Leo De Vries,San Diego Padres,,True,,
+VIP-MS,Very Important Prospects Autographs,Matt Shaw,Chicago Cubs,,True,,
+VIP-NK,Very Important Prospects Autographs,Nick Kurtz,Athletics,,True,,
+VIP-SB,Very Important Prospects Autographs,Samuel Basallo,Baltimore Orioles,,True,,
+VIP-TB,Very Important Prospects Autographs,Travis Bazzana,Cleveland Guardians,,True,,
+VIP-TW,Very Important Prospects Autographs,Thomas White,Miami Marlins,,True,,
+UAC-1,Ultimate Autograph Book,Konnor Griffin;Bryce Rainer;Sebastian Walcott;Jesus Made;Ethan Salas;Aidan Miller;Kevin McGonigle;Matt Shaw;Kristian Campbell;Kyle Teel;Samuel Basallo;Leo De Vries;Cam Smith;Travis Bazzana;Charlie Condon;Max Clark;Roman Anthony;Nick Kurtz;Jac Caglianone;Christian Moore;Hagen Smith;Chase Burns;JJ Wetherholt;Walker Jenkins,,,True,,"Multi-panel card with 24 signers across multiple MLB organizations, /10"
+AAG-1,All-America Game Autographs,Carter Johnson,,,True,,Card number and team not listed by source (amateur showcase autograph)
+AAG-2,All-America Game Autographs,Jack Leiter,,,True,,Card number and team not listed by source (amateur showcase autograph)
+AAG-3,All-America Game Autographs,Jared Jones,,,True,,Card number and team not listed by source (amateur showcase autograph)
+AAG-4,All-America Game Autographs,Kevin McGonigle,,,True,,Card number and team not listed by source (amateur showcase autograph)
+AAG-5,All-America Game Autographs,Travis Sykora,,,True,,Card number and team not listed by source (amateur showcase autograph)
+BBA-1,Bowman Buyback Autographs,Andre Dawson,,,True,,"Card number, original card year, and team not listed by source (vintage card buyback autograph)"
+BBA-2,Bowman Buyback Autographs,Chan Ho Park,,,True,,"Card number, original card year, and team not listed by source (vintage card buyback autograph)"
+BBA-3,Bowman Buyback Autographs,Chase Utley,,,True,,"Card number, original card year, and team not listed by source (vintage card buyback autograph)"
+BBA-4,Bowman Buyback Autographs,Dale Murphy,,,True,,"Card number, original card year, and team not listed by source (vintage card buyback autograph)"
+BBA-5,Bowman Buyback Autographs,David Ortiz,,,True,,"Card number, original card year, and team not listed by source (vintage card buyback autograph)"
+BBA-6,Bowman Buyback Autographs,Ichiro,,,True,,"Card number, original card year, and team not listed by source (vintage card buyback autograph)"
+BBA-7,Bowman Buyback Autographs,Mike Schmidt,,,True,,"Card number, original card year, and team not listed by source (vintage card buyback autograph)"
+BBA-8,Bowman Buyback Autographs,Orel Hershiser,,,True,,"Card number, original card year, and team not listed by source (vintage card buyback autograph)"
+BBA-9,Bowman Buyback Autographs,Ryne Sandberg,,,True,,"Card number, original card year, and team not listed by source (vintage card buyback autograph)"
+BBA-10,Bowman Buyback Autographs,Wade Boggs,,,True,,"Card number, original card year, and team not listed by source (vintage card buyback autograph)"
+BBA-11,Bowman Buyback Autographs,Will Clark,,,True,,"Card number, original card year, and team not listed by source (vintage card buyback autograph)"
+BA-1,Bowman Anime,Mike Trout,Los Angeles Angels,,,,
+BA-2,Bowman Anime,Coby Mayo,Baltimore Orioles,,,,
+BA-3,Bowman Anime,Charlie Condon,Colorado Rockies,,,,
+BA-4,Bowman Anime,Bobby Witt Jr.,Kansas City Royals,,,,
+BA-5,Bowman Anime,Mookie Betts,Los Angeles Dodgers,,,,
+BA-6,Bowman Anime,Aaron Judge,New York Yankees,,,,
+BA-7,Bowman Anime,Bryce Harper,Philadelphia Phillies,,,,
+BA-8,Bowman Anime,Leo De Vries,San Diego Padres,,,,
+BA-9,Bowman Anime,JJ Wetherholt,St. Louis Cardinals,,,,
+BA-10,Bowman Anime,James Wood,Washington Nationals,,,,
+BA-11,Bowman Anime,Walker Jenkins,Minnesota Twins,,,,
+BA-12,Bowman Anime,Max Clark,Detroit Tigers,,,,
+BA-13,Bowman Anime,George Brett,Kansas City Royals,,,,
+BA-14,Bowman Anime,Ichiro,Seattle Mariners,,,,
+BA-15,Bowman Anime,Derek Jeter,New York Yankees,,,,
+BA-16,Bowman Anime,Jac Caglianone,Kansas City Royals,,,,
+BA-17,Bowman Anime,Travis Bazzana,Cleveland Guardians,,,,
+BA-18,Bowman Anime,Konnor Griffin,Pittsburgh Pirates,,,,
+BA-19,Bowman Anime,Christian Moore,Los Angeles Angels,,,,
+BA-20,Bowman Anime,Roki Sasaki,Los Angeles Dodgers,,,,
+BA-21,Bowman Anime,Hyeseong Kim,Los Angeles Dodgers,,,,
+BA-22,Bowman Anime,Albert Pujols,St. Louis Cardinals,,,,
+BA-23,Bowman Anime,Juan Soto,New York Mets,,,,
+BA-24,Bowman Anime,Hideki Matsui,New York Yankees,,,,
+BA-25,Bowman Anime,Dylan Crews,Washington Nationals,,,,
+BA-26,Bowman Anime,Luisangel Acuña,New York Mets,,,,
+BA-27,Bowman Anime,Shohei Ohtani,Los Angeles Dodgers,,,,
+BA-28,Bowman Anime,Fernando Tatis Jr.,San Diego Padres,,,,
+BA-29,Bowman Anime,Rafael Devers,Boston Red Sox,,,,
+BA-30,Bowman Anime,Vladimir Guerrero Jr.,Toronto Blue Jays,,,,
+BA-14,Bowman Anime Kanji Variations,Ichiro,Seattle Mariners,,,,Limited Kanji-lettering variation of the listed Bowman Anime insert card
+BA-20,Bowman Anime Kanji Variations,Roki Sasaki,Los Angeles Dodgers,,,,Limited Kanji-lettering variation of the listed Bowman Anime insert card
+BA-24,Bowman Anime Kanji Variations,Hideki Matsui,New York Yankees,,,,Limited Kanji-lettering variation of the listed Bowman Anime insert card
+BA-27,Bowman Anime Kanji Variations,Shohei Ohtani,Los Angeles Dodgers,,,,Limited Kanji-lettering variation of the listed Bowman Anime insert card
+BTP-1,Bowman Scouts' Top 100,Roman Anthony,Boston Red Sox,,,,
+BTP-2,Bowman Scouts' Top 100,Walker Jenkins,Minnesota Twins,,,,
+BTP-3,Bowman Scouts' Top 100,Carson Williams,Tampa Bay Rays,,,,
+BTP-4,Bowman Scouts' Top 100,Marcelo Mayer,Boston Red Sox,,,,
+BTP-5,Bowman Scouts' Top 100,Samuel Basallo,Baltimore Orioles,,,,
+BTP-6,Bowman Scouts' Top 100,Max Clark,Detroit Tigers,,,,
+BTP-7,Bowman Scouts' Top 100,Charlie Condon,Colorado Rockies,,,,
+BTP-8,Bowman Scouts' Top 100,Travis Bazzana,Cleveland Guardians,,,,
+BTP-9,Bowman Scouts' Top 100,Ethan Salas,San Diego Padres,,,,
+BTP-10,Bowman Scouts' Top 100,Jesus Made,Milwaukee Brewers,,,,
+BTP-11,Bowman Scouts' Top 100,Bubba Chandler,Pittsburgh Pirates,,,,
+BTP-12,Bowman Scouts' Top 100,Colt Emerson,Seattle Mariners,,,,
+BTP-13,Bowman Scouts' Top 100,Kristian Campbell,Boston Red Sox,,,,
+BTP-14,Bowman Scouts' Top 100,Jac Caglianone,Kansas City Royals,,,,
+BTP-15,Bowman Scouts' Top 100,JJ Wetherholt,St. Louis Cardinals,,,,
+BTP-16,Bowman Scouts' Top 100,Noah Schultz,Chicago White Sox,,,,
+BTP-17,Bowman Scouts' Top 100,Chase Burns,Cincinnati Reds,,,,
+BTP-18,Bowman Scouts' Top 100,Sebastian Walcott,Texas Rangers,,,,
+BTP-19,Bowman Scouts' Top 100,Andrew Painter,Philadelphia Phillies,,,,
+BTP-20,Bowman Scouts' Top 100,Leo De Vries,San Diego Padres,,,,
+BTP-21,Bowman Scouts' Top 100,Josue De Paula,Los Angeles Dodgers,,,,
+BTP-22,Bowman Scouts' Top 100,Kyle Teel,Chicago White Sox,,,,
+BTP-23,Bowman Scouts' Top 100,Aidan Miller,Philadelphia Phillies,,,,
+BTP-24,Bowman Scouts' Top 100,Matt Shaw,Chicago Cubs,,,,
+BTP-25,Bowman Scouts' Top 100,Kevin McGonigle,Detroit Tigers,,,,
+BTP-26,Bowman Scouts' Top 100,Emmanuel Rodriguez,Minnesota Twins,,,,
+BTP-27,Bowman Scouts' Top 100,Bryce Eldridge,San Francisco Giants,,,,
+BTP-28,Bowman Scouts' Top 100,Robert Calaz,Colorado Rockies,,,,
+BTP-29,Bowman Scouts' Top 100,Colson Montgomery,Chicago White Sox,,,,
+BTP-30,Bowman Scouts' Top 100,Xavier Isaac,Tampa Bay Rays,,,,
+BTP-31,Bowman Scouts' Top 100,Chase DeLauter,Cleveland Guardians,,,,
+BTP-32,Bowman Scouts' Top 100,Nick Kurtz,Athletics,,,,
+BTP-33,Bowman Scouts' Top 100,Hagen Smith,Chicago White Sox,,,,
+BTP-34,Bowman Scouts' Top 100,Thomas White,Miami Marlins,,,,
+BTP-35,Bowman Scouts' Top 100,Brandon Sproat,New York Mets,,,,
+BTP-36,Bowman Scouts' Top 100,Emil Morales,Los Angeles Dodgers,,,,
+BTP-37,Bowman Scouts' Top 100,Jacob Misiorowski,Milwaukee Brewers,,,,
+BTP-38,Bowman Scouts' Top 100,Tink Hence,St. Louis Cardinals,,,,
+BTP-39,Bowman Scouts' Top 100,Owen Caissie,Chicago Cubs,,,,
+BTP-40,Bowman Scouts' Top 100,Cole Young,Seattle Mariners,,,,
+BTP-41,Bowman Scouts' Top 100,Dalton Rushing,Los Angeles Dodgers,,,,
+BTP-42,Bowman Scouts' Top 100,Alejandro Rosario,Texas Rangers,,,,
+BTP-43,Bowman Scouts' Top 100,Jeferson Quero,Milwaukee Brewers,,,,
+BTP-44,Bowman Scouts' Top 100,Lazaro Montes,Seattle Mariners,,,,
+BTP-45,Bowman Scouts' Top 100,Konnor Griffin,Pittsburgh Pirates,,,,
+BTP-46,Bowman Scouts' Top 100,Christian Moore,Los Angeles Angels,,,,
+BTP-47,Bowman Scouts' Top 100,Justin Crawford,Philadelphia Phillies,,,,
+BTP-48,Bowman Scouts' Top 100,Harry Ford,Seattle Mariners,,,,
+BTP-49,Bowman Scouts' Top 100,Cade Horton,Chicago Cubs,,,,
+BTP-50,Bowman Scouts' Top 100,Braden Montgomery,Chicago White Sox,,,,
+BTP-51,Bowman Scouts' Top 100,Zyhir Hope,Los Angeles Dodgers,,,,
+BTP-52,Bowman Scouts' Top 100,Edgar Quero,Chicago White Sox,,,,
+BTP-53,Bowman Scouts' Top 100,Bryce Rainer,Detroit Tigers,,,,
+BTP-54,Bowman Scouts' Top 100,Blake Mitchell,Kansas City Royals,,,,
+BTP-55,Bowman Scouts' Top 100,Moises Ballesteros,Chicago Cubs,,,,
+BTP-56,Bowman Scouts' Top 100,Cam Smith,Houston Astros,,,,
+BTP-57,Bowman Scouts' Top 100,Franklin Arias,Boston Red Sox,,,,
+BTP-58,Bowman Scouts' Top 100,Jett Williams,New York Mets,,,,
+BTP-59,Bowman Scouts' Top 100,Spencer Jones,New York Yankees,,,,
+BTP-60,Bowman Scouts' Top 100,Drew Gilbert,New York Mets,,,,
+BTP-61,Bowman Scouts' Top 100,Noble Meyer,Miami Marlins,,,,
+BTP-62,Bowman Scouts' Top 100,Eduardo Quintero,Los Angeles Dodgers,,,,
+BTP-63,Bowman Scouts' Top 100,Thayron Liranzo,Detroit Tigers,,,,
+BTP-64,Bowman Scouts' Top 100,Cooper Pratt,Milwaukee Brewers,,,,
+BTP-65,Bowman Scouts' Top 100,Drake Baldwin,Atlanta Braves,,,,
+BTP-66,Bowman Scouts' Top 100,Luke Keaschall,Minnesota Twins,,,,
+BTP-67,Bowman Scouts' Top 100,Termarr Johnson,Pittsburgh Pirates,,,,
+BTP-68,Bowman Scouts' Top 100,Jacob Melton,Houston Astros,,,,
+BTP-69,Bowman Scouts' Top 100,Jaison Chourio,Cleveland Guardians,,,,
+BTP-70,Bowman Scouts' Top 100,Agustin Ramirez,Miami Marlins,,,,
+BTP-71,Bowman Scouts' Top 100,Jonny Farmelo,Seattle Mariners,,,,
+BTP-72,Bowman Scouts' Top 100,Slade Caldwell,Arizona Diamondbacks,,,,
+BTP-73,Bowman Scouts' Top 100,Seaver King,Washington Nationals,,,,
+BTP-74,Bowman Scouts' Top 100,PJ Morlando,Miami Marlins,,,,
+BTP-75,Bowman Scouts' Top 100,Tommy Troy,Arizona Diamondbacks,,,,
+BTP-76,Bowman Scouts' Top 100,Theo Gillen,Tampa Bay Rays,,,,
+BTP-77,Bowman Scouts' Top 100,Angel Genao,Cleveland Guardians,,,,
+BTP-78,Bowman Scouts' Top 100,James Tibbs III,San Francisco Giants,,,,
+BTP-79,Bowman Scouts' Top 100,Brayden Taylor,Tampa Bay Rays,,,,
+BTP-80,Bowman Scouts' Top 100,Felnin Celesten,Seattle Mariners,,,,
+BTP-81,Bowman Scouts' Top 100,Kyle DeBarge,Minnesota Twins,,,,
+BTP-82,Bowman Scouts' Top 100,Josue Briceno,Detroit Tigers,,,,
+BTP-83,Bowman Scouts' Top 100,Joendry Vargas,Los Angeles Dodgers,,,,
+BTP-84,Bowman Scouts' Top 100,Welbyn Francisca,Cleveland Guardians,,,,
+BTP-85,Bowman Scouts' Top 100,Cam Caminiti,Atlanta Braves,,,,
+BTP-86,Bowman Scouts' Top 100,Ryan Clifford,New York Mets,,,,
+BTP-87,Bowman Scouts' Top 100,Trey Yesavage,Toronto Blue Jays,,,,
+BTP-88,Bowman Scouts' Top 100,George Klassen,Los Angeles Angels,,,,
+BTP-89,Bowman Scouts' Top 100,Jose Perdomo,Atlanta Braves,,,,
+BTP-90,Bowman Scouts' Top 100,Jefferson Rojas,Chicago Cubs,,,,
+BTP-91,Bowman Scouts' Top 100,Alex Freeland,Los Angeles Dodgers,,,,
+BTP-92,Bowman Scouts' Top 100,Ralphy Velazquez,Cleveland Guardians,,,,
+BTP-93,Bowman Scouts' Top 100,Paulino Santana,Texas Rangers,,,,
+BTP-94,Bowman Scouts' Top 100,James Triantos,Chicago Cubs,,,,
+BTP-95,Bowman Scouts' Top 100,Cam Collier,Cincinnati Reds,,,,
+BTP-96,Bowman Scouts' Top 100,Druw Jones,Arizona Diamondbacks,,,,
+BTP-97,Bowman Scouts' Top 100,Travis Sykora,Washington Nationals,,,,
+BTP-98,Bowman Scouts' Top 100,Yophery Rodriguez,Milwaukee Brewers,,,,
+BTP-99,Bowman Scouts' Top 100,Gary Gill Hill,Tampa Bay Rays,,,,
+BTP-100,Bowman Scouts' Top 100,Carson Benge,New York Mets,,,,
+BS-1,Bowman Spotlights,Dylan Crews,Washington Nationals,,,,
+BS-2,Bowman Spotlights,Jacob Wilson,Athletics,,,,
+BS-3,Bowman Spotlights,Bobby Witt Jr.,Kansas City Royals,,,,
+BS-4,Bowman Spotlights,Jesus Made,Milwaukee Brewers,,,,
+BS-5,Bowman Spotlights,Roki Sasaki,Los Angeles Dodgers,,,,
+BS-6,Bowman Spotlights,Hyeseong Kim,Los Angeles Dodgers,,,,
+BS-7,Bowman Spotlights,PJ Morlando,Miami Marlins,,,,
+BS-8,Bowman Spotlights,Luisangel Acuña,New York Mets,,,,
+BS-9,Bowman Spotlights,Shohei Ohtani,Los Angeles Dodgers,,,,
+BS-10,Bowman Spotlights,JJ Wetherholt,St. Louis Cardinals,,,,
+BS-11,Bowman Spotlights,James Wood,Washington Nationals,,,,
+BS-12,Bowman Spotlights,Charlie Condon,Colorado Rockies,,,,
+BS-13,Bowman Spotlights,Coby Mayo,Baltimore Orioles,,,,
+BS-14,Bowman Spotlights,Ronald Acuña Jr.,Atlanta Braves,,,,
+BS-15,Bowman Spotlights,Kumar Rocker,Texas Rangers,,,,
+BWC-1,Crystallized,Jesus Made,Milwaukee Brewers,,,,
+BWC-2,Crystallized,Jac Caglianone,Kansas City Royals,,,,
+BWC-3,Crystallized,Jacob Wilson,Athletics,,,,
+BWC-4,Crystallized,Travis Bazzana,Cleveland Guardians,,,,
+BWC-5,Crystallized,Hagen Smith,Chicago White Sox,,,,
+BWC-6,Crystallized,Coby Mayo,Baltimore Orioles,,,,
+BWC-7,Crystallized,Charlie Condon,Colorado Rockies,,,,
+BWC-8,Crystallized,Walker Jenkins,Minnesota Twins,,,,
+BWC-9,Crystallized,Roki Sasaki,Los Angeles Dodgers,,,,
+BWC-10,Crystallized,Marcelo Mayer,Boston Red Sox,,,,
+BWC-11,Crystallized,Luisangel Acuña,New York Mets,,,,
+BWC-12,Crystallized,Dylan Crews,Washington Nationals,,,,
+BWC-13,Crystallized,JJ Wetherholt,St. Louis Cardinals,,,,
+BWC-14,Crystallized,Carson Williams,Tampa Bay Rays,,,,
+BWC-15,Crystallized,James Wood,Washington Nationals,,,,
+GL-1,Greatness Loading,Lazaro Montes,Seattle Mariners,,,,
+GL-2,Greatness Loading,Coby Mayo,Baltimore Orioles,,,,
+GL-3,Greatness Loading,Kevin Alcántara,Chicago Cubs,,,,
+GL-4,Greatness Loading,Cam Smith,Houston Astros,,,,
+GL-5,Greatness Loading,Bryce Rainer,Detroit Tigers,,,,
+GL-6,Greatness Loading,Hagen Smith,Chicago White Sox,,,,
+GL-7,Greatness Loading,Charlie Condon,Colorado Rockies,,,,
+GL-8,Greatness Loading,Travis Bazzana,Cleveland Guardians,,,,
+GL-9,Greatness Loading,Kevin McGonigle,Detroit Tigers,,,,
+GL-10,Greatness Loading,Spencer Schwellenbach,Atlanta Braves,,,,
+GL-11,Greatness Loading,Luisangel Acuña,New York Mets,,,,
+GL-12,Greatness Loading,Leo De Vries,San Diego Padres,,,,
+GL-13,Greatness Loading,Konnor Griffin,Pittsburgh Pirates,,,,
+GL-14,Greatness Loading,Brooks Lee,Minnesota Twins,,,,
+GL-15,Greatness Loading,Kyle Teel,Chicago White Sox,,,,
+GL-16,Greatness Loading,Jacob Wilson,Athletics,,,,
+GL-17,Greatness Loading,JJ Wetherholt,St. Louis Cardinals,,,,
+GL-18,Greatness Loading,Dylan Crews,Washington Nationals,,,,
+GL-19,Greatness Loading,Christian Moore,Los Angeles Angels,,,,
+GL-20,Greatness Loading,James Wood,Washington Nationals,,,,
+GL-21,Greatness Loading,Jac Caglianone,Kansas City Royals,,,,
+GL-22,Greatness Loading,Thomas Saggese,St. Louis Cardinals,,,,
+GL-23,Greatness Loading,Roki Sasaki,Los Angeles Dodgers,,,,
+GL-24,Greatness Loading,Walker Jenkins,Minnesota Twins,,,,
+GL-25,Greatness Loading,Bryce Eldridge,San Francisco Giants,,,,
+HG-11,Hidden Gems,Dylan Crews,Washington Nationals,,,,"Checklist incomplete/unannounced per source; only cards HG-11 through HG-15 published, numbering apparently continues from another product"
+HG-12,Hidden Gems,Fernando Tatis Jr.,San Diego Padres,,,,"Checklist incomplete/unannounced per source; only cards HG-11 through HG-15 published, numbering apparently continues from another product"
+HG-13,Hidden Gems,Freddie Freeman,Los Angeles Dodgers,,,,"Checklist incomplete/unannounced per source; only cards HG-11 through HG-15 published, numbering apparently continues from another product"
+HG-14,Hidden Gems,Gunnar Henderson,Baltimore Orioles,,,,"Checklist incomplete/unannounced per source; only cards HG-11 through HG-15 published, numbering apparently continues from another product"
+HG-15,Hidden Gems,Luisangel Acuña,New York Mets,,,,"Checklist incomplete/unannounced per source; only cards HG-11 through HG-15 published, numbering apparently continues from another product"
+HS-1,Hobby Stars,JJ Wetherholt,St. Louis Cardinals,,,,
+HS-2,Hobby Stars,Jackson Holliday,Baltimore Orioles,,,,
+HS-3,Hobby Stars,Jackson Chourio,Milwaukee Brewers,,,,
+HS-4,Hobby Stars,Shohei Ohtani,Los Angeles Dodgers,,,,
+HS-5,Hobby Stars,James Wood,Washington Nationals,,,,
+HS-6,Hobby Stars,Mike Trout,Los Angeles Angels,,,,
+HS-7,Hobby Stars,Travis Bazzana,Cleveland Guardians,,,,
+HS-8,Hobby Stars,Bobby Witt Jr.,Kansas City Royals,,,,
+HS-9,Hobby Stars,Roki Sasaki,Los Angeles Dodgers,,,,
+HS-10,Hobby Stars,Ronald Acuña Jr.,Atlanta Braves,,,,
+HS-11,Hobby Stars,Aaron Judge,New York Yankees,,,,
+HS-12,Hobby Stars,Dylan Crews,Washington Nationals,,,,
+HS-13,Hobby Stars,Paul Skenes,Pittsburgh Pirates,,,,
+HS-14,Hobby Stars,Charlie Condon,Colorado Rockies,,,,
+HS-15,Hobby Stars,Elly De La Cruz,Cincinnati Reds,,,,
+RR-1,Rockstar Rookies,Adael Amador,Colorado Rockies,,,,
+RR-2,Rockstar Rookies,Trey Sweeney,Detroit Tigers,,,,
+RR-3,Rockstar Rookies,Hyeseong Kim,Los Angeles Dodgers,,,,
+RR-4,Rockstar Rookies,Rhett Lowder,Cincinnati Reds,,,,
+RR-5,Rockstar Rookies,Jace Jung,Detroit Tigers,,,,
+RR-6,Rockstar Rookies,Kumar Rocker,Texas Rangers,,,,
+RR-7,Rockstar Rookies,Coby Mayo,Baltimore Orioles,,,,
+RR-8,Rockstar Rookies,Rece Hinds,Cincinnati Reds,,,,
+RR-9,Rockstar Rookies,Brooks Lee,Minnesota Twins,,,,
+RR-10,Rockstar Rookies,Jackson Jobe,Detroit Tigers,,,,
+RR-11,Rockstar Rookies,James Wood,Washington Nationals,,,,
+RR-12,Rockstar Rookies,Jhonkensy Noel,Cleveland Guardians,,,,
+RR-13,Rockstar Rookies,Connor Norby,Miami Marlins,,,,
+RR-14,Rockstar Rookies,Drew Thorpe,Chicago White Sox,,,,
+RR-15,Rockstar Rookies,Dylan Crews,Washington Nationals,,,,
+RR-16,Rockstar Rookies,Jacob Wilson,Athletics,,,,
+RR-17,Rockstar Rookies,Thomas Saggese,St. Louis Cardinals,,,,
+RR-18,Rockstar Rookies,Luisangel Acuña,New York Mets,,,,
+RR-19,Rockstar Rookies,Spencer Schwellenbach,Atlanta Braves,,,,
+RR-20,Rockstar Rookies,Roki Sasaki,Los Angeles Dodgers,,,,
+ROY-1,Rookie of the Year Favorites Die-Cut,Dylan Crews,Washington Nationals,,,,
+ROY-2,Rookie of the Year Favorites Die-Cut,Coby Mayo,Baltimore Orioles,,,,
+ROY-3,Rookie of the Year Favorites Die-Cut,Jackson Jobe,Detroit Tigers,,,,
+ROY-4,Rookie of the Year Favorites Die-Cut,Luisangel Acuña,New York Mets,,,,
+ROY-5,Rookie of the Year Favorites Die-Cut,Kumar Rocker,Texas Rangers,,,,
+ROY-6,Rookie of the Year Favorites Die-Cut,Thomas Saggese,St. Louis Cardinals,,,,
+ROY-7,Rookie of the Year Favorites Die-Cut,Caden Dana,Los Angeles Angels,,,,
+ROY-8,Rookie of the Year Favorites Die-Cut,Jace Jung,Detroit Tigers,,,,
+ROY-9,Rookie of the Year Favorites Die-Cut,Drew Romo,Colorado Rockies,,,,
+ROY-10,Rookie of the Year Favorites Die-Cut,Roki Sasaki,Los Angeles Dodgers,,,,
+ROY-11,Rookie of the Year Favorites Die-Cut,Rhett Lowder,Cincinnati Reds,,,,
+ROY-12,Rookie of the Year Favorites Die-Cut,Trey Sweeney,Detroit Tigers,,,,
+ROY-13,Rookie of the Year Favorites Die-Cut,Adael Amador,Colorado Rockies,,,,
+ROY-14,Rookie of the Year Favorites Die-Cut,Nick Yorke,Pittsburgh Pirates,,,,
+ROY-15,Rookie of the Year Favorites Die-Cut,Kevin Alcántara,Chicago Cubs,,,,
+VIP-1,Very Important Prospects,Carson Williams,Tampa Bay Rays,,,,
+VIP-2,Very Important Prospects,Nick Kurtz,Athletics,,,,
+VIP-3,Very Important Prospects,Sebastian Walcott,Texas Rangers,,,,
+VIP-4,Very Important Prospects,Samuel Basallo,Baltimore Orioles,,,,
+VIP-5,Very Important Prospects,Bryce Eldridge,San Francisco Giants,,,,
+VIP-6,Very Important Prospects,Matt Shaw,Chicago Cubs,,,,
+VIP-7,Very Important Prospects,Chase Burns,Cincinnati Reds,,,,
+VIP-8,Very Important Prospects,Travis Bazzana,Cleveland Guardians,,,,
+VIP-9,Very Important Prospects,Charlie Condon,Colorado Rockies,,,,
+VIP-10,Very Important Prospects,Max Clark,Detroit Tigers,,,,
+VIP-11,Very Important Prospects,Jac Caglianone,Kansas City Royals,,,,
+VIP-12,Very Important Prospects,Christian Moore,Los Angeles Angels,,,,
+VIP-13,Very Important Prospects,Colt Emerson,Seattle Mariners,,,,
+VIP-14,Very Important Prospects,Leo De Vries,San Diego Padres,,,,
+VIP-15,Very Important Prospects,Cooper Pratt,Milwaukee Brewers,,,,
+VIP-16,Very Important Prospects,Walker Jenkins,Minnesota Twins,,,,
+VIP-17,Very Important Prospects,Carson Benge,New York Mets,,,,
+VIP-18,Very Important Prospects,JJ Wetherholt,St. Louis Cardinals,,,,
+VIP-19,Very Important Prospects,Aidan Miller,Philadelphia Phillies,,,,
+VIP-20,Very Important Prospects,Konnor Griffin,Pittsburgh Pirates,,,,
