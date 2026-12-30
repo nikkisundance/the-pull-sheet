@@ -1,0 +1,1412 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,print_run
+1,Base,Alphonso Davies,Canada,,,,,20
+2,Base,Bukayo Saka,England,,,,,20
+3,Base,Harry Kane,England,,,,,20
+4,Base,Jude Bellingham,England,,,,,20
+5,Base,Declan Rice,England,,,,,20
+6,Base,Reece James,England,,,,,20
+7,Base,Cole Palmer,England,,,,,20
+8,Base,Elliot Anderson,England,,,,,20
+9,Base,Noni Madueke,England,,,,,20
+10,Base,Marc Guehi,England,,,,,20
+11,Base,Nico O'Reilly,England,,,,,20
+12,Base,Trent Alexander-Arnold,England,,,,,20
+13,Base,Eberechi Eze,England,,,,,20
+14,Base,Marcus Rashford,England,,,,,20
+15,Base,John Stones,England,,,,,20
+16,Base,Morgan Rogers,England,,,,,20
+17,Base,Jordan Pickford,England,,,,,20
+18,Base,Enzo Fernandez,Argentina,,,,,20
+19,Base,Giuliano Simeone,Argentina,,,,,20
+20,Base,Thiago Almada,Argentina,,,,,20
+21,Base,Nicolas Otamendi,Argentina,,,,,20
+22,Base,Alexis Mac Allister,Argentina,,,,,20
+23,Base,Emiliano Martinez,Argentina,,,,,20
+24,Base,Cristian Romero,Argentina,,,,,20
+25,Base,Julian Alvarez,Argentina,,,,,20
+26,Base,Franco Mastantuono,Argentina,,,,,20
+27,Base,Nahuel Molina,Argentina,,,,,20
+28,Base,Nico Paz,Argentina,,,,,20
+29,Base,Rodrigo de Paul,Argentina,,,,,20
+30,Base,Lionel Messi,Argentina,,,,,20
+31,Base,Lautaro Martinez,Argentina,,,,,20
+32,Base,Gianluca Prestianni,Argentina,,,,,20
+33,Base,Joaquin Panichelli,Argentina,,,,,20
+34,Base,Bruno Fernandes,Portugal,,,,,20
+35,Base,Rafael Leao,Portugal,,,,,20
+36,Base,Joao Neves,Portugal,,,,,20
+37,Base,Cristiano Ronaldo,Portugal,,,,,20
+38,Base,Ruben Dias,Portugal,,,,,20
+39,Base,Bernardo Silva,Portugal,,,,,20
+40,Base,Pedro Neto,Portugal,,,,,20
+41,Base,Joao Cancelo,Portugal,,,,,20
+42,Base,Diogo Dalot,Portugal,,,,,20
+43,Base,Francisco Conceicao,Portugal,,,,,20
+44,Base,Diogo Costa,Portugal,,,,,20
+45,Base,Vitinha,Portugal,,,,,20
+46,Base,Ruben Neves,Portugal,,,,,20
+47,Base,Joao Felix,Portugal,,,,,20
+48,Base,Goncalo Ramos,Portugal,,,,,20
+49,Base,Nuno Mendes,Portugal,,,,,20
+50,Base,Heung-Min Son,Korea Republic,,,,,20
+51,Base,Kang-in Lee,Korea Republic,,,,,20
+52,Base,Moises Caicedo,Ecuador,,,,,20
+53,Base,Willian Pacho,Ecuador,,,,,20
+54,Base,Ritsu Doan,Japan,,,,,20
+55,Base,Takefusa Kubo,Japan,,,,,20
+56,Base,Ryunosuke Sato,Japan,,,,,20
+57,Base,Luka Modric,Croatia,,,,,20
+58,Base,Ivan Perisic,Croatia,,,,,20
+59,Base,Josko Gvardiol,Croatia,,,,,20
+60,Base,Luka Vuskovic,Croatia,,,,,20
+61,Base,Federico Valverde,Uruguay,,,,,20
+62,Base,Martin Odegaard,Norway,,,,,20
+63,Base,Erling Haaland,Norway,,,,,20
+64,Base,Sverre Nypan,Norway,,,,,20
+65,Base,Konrad Laimer,Austria,,,,,20
+66,Base,Nikolaus Wurmbrand,Austria,,,,,20
+67,Base,Antoine Semenyo,Ghana,,,,,20
+68,Base,Mohammed Kudus,Ghana,,,,,20
+69,Base,Christopher Bonsu Baah,Ghana,,,,,20
+70,Base,Caleb Yirenkyi,Ghana,,,,,20
+71,Base,Christian Pulisic,United States,,,,,20
+72,Base,Weston McKennie,United States,,,,,20
+73,Base,Antonee Robinson,United States,,,,,20
+74,Base,Scott McTominay,Scotland,,,,,20
+75,Base,Lewis Ferguson,Scotland,,,,,20
+76,Base,Andy Robertson,Scotland,,,,,20
+77,Base,Lennon Miller,Scotland,,,,,20
+78,Base,Franck Kessie,Ivory Coast,,,,,20
+79,Base,Amad Diallo,Ivory Coast,,,,,20
+80,Base,Yan Diomande,Ivory Coast,,,,,20
+81,Base,Christ Inao Oulai,Ivory Coast,,,,,20
+82,Base,Bazoumana Toure,Ivory Coast,,,,,20
+83,Base,Martin Zubimendi,Spain,,,,,20
+84,Base,Lamine Yamal,Spain,,,,,20
+85,Base,Mikel Oyarzabal,Spain,,,,,20
+86,Base,Fermin Lopez,Spain,,,,,20
+87,Base,Nico Williams,Spain,,,,,20
+88,Base,Dean Huijsen,Spain,,,,,20
+89,Base,Dani Olmo,Spain,,,,,20
+90,Base,David Raya,Spain,,,,,20
+91,Base,Pau Cubarsi,Spain,,,,,20
+92,Base,Pedri,Spain,,,,,20
+93,Base,Fabian Ruiz,Spain,,,,,20
+94,Base,Unai Simon,Spain,,,,,20
+95,Base,Mikel Merino,Spain,,,,,20
+96,Base,Ferran Torres,Spain,,,,,20
+97,Base,Marc Cucurella,Spain,,,,,20
+98,Base,Jesus Rodriguez,Spain,,,,,20
+99,Base,Luis Diaz,Colombia,,,,,20
+100,Base,James Rodriguez,Colombia,,,,,20
+101,Base,Raphinha,Brazil,,,,,20
+102,Base,Vitor Roque,Brazil,,,,,20
+103,Base,Estevao,Brazil,,,,,20
+104,Base,Wesley,Brazil,,,,,20
+105,Base,Alisson Becker,Brazil,,,,,20
+106,Base,Eder Militao,Brazil,,,,,20
+107,Base,Gabriel Martinelli,Brazil,,,,,20
+108,Base,Endrick,Brazil,,,,,20
+109,Base,Marquinhos,Brazil,,,,,20
+110,Base,Rodrygo,Brazil,,,,,20
+111,Base,Gabriel Jesus,Brazil,,,,,20
+112,Base,Vini Jr.,Brazil,,,,,20
+113,Base,Bruno Guimaraes,Brazil,,,,,20
+114,Base,Joao Pedro,Brazil,,,,,20
+115,Base,Gabriel,Brazil,,,,,20
+116,Base,Casemiro,Brazil,,,,,20
+117,Base,Joshua Kimmich,Germany,,,,,20
+118,Base,Karim Adeyemi,Germany,,,,,20
+119,Base,Florian Wirtz,Germany,,,,,20
+120,Base,Serge Gnabry,Germany,,,,,20
+121,Base,David Raum,Germany,,,,,20
+122,Base,Jamie Leweling,Germany,,,,,20
+123,Base,Oliver Baumann,Germany,,,,,20
+124,Base,Leroy Sane,Germany,,,,,20
+125,Base,Antonio Rudiger,Germany,,,,,20
+126,Base,Nico Schlotterbeck,Germany,,,,,20
+127,Base,Kevin Schade,Germany,,,,,20
+128,Base,Jamal Musiala,Germany,,,,,20
+129,Base,Kai Havertz,Germany,,,,,20
+130,Base,Nick Woltemade,Germany,,,,,20
+131,Base,Lennart Karl,Germany,,,,,20
+132,Base,Said El Mala,Germany,,,,,20
+133,Base,Achraf Hakimi,Morocco,,,,,20
+134,Base,Bilal El Khannouss,Morocco,,,,,20
+135,Base,Ayoub El Kaabi,Morocco,,,,,20
+136,Base,Neil El Aynaoui,Morocco,,,,,20
+137,Base,Chemsdine Talbi,Morocco,,,,,20
+138,Base,Brahim Diaz,Morocco,,,,,20
+139,Base,Kevin De Bruyne,Belgium,,,,,20
+140,Base,Thibaut Courtois,Belgium,,,,,20
+141,Base,Charles De Ketelaere,Belgium,,,,,20
+142,Base,Leandro Trossard,Belgium,,,,,20
+143,Base,Youri Tielemans,Belgium,,,,,20
+144,Base,Lois Openda,Belgium,,,,,20
+145,Base,Amadou Onana,Belgium,,,,,20
+146,Base,Jeremy Doku,Belgium,,,,,20
+147,Base,Arthur Theate,Belgium,,,,,20
+148,Base,Alexis Saelemaekers,Belgium,,,,,20
+149,Base,Zeno Debast,Belgium,,,,,20
+150,Base,Maxim De Cuyper,Belgium,,,,,20
+151,Base,Senne Lammens,Belgium,,,,,20
+152,Base,Malick Fofana,Belgium,,,,,20
+153,Base,Joaquin Seys,Belgium,,,,,20
+154,Base,Jorthy Mokio,Belgium,,,,,20
+155,Base,Kylian Mbappe,France,,,,,20
+156,Base,Aurelien Tchouameni,France,,,,,20
+157,Base,Dayot Upamecano,France,,,,,20
+158,Base,Hugo Ekitike,France,,,,,20
+159,Base,Maghnes Akliouche,France,,,,,20
+160,Base,Michael Olise,France,,,,,20
+161,Base,N'Golo Kante,France,,,,,20
+162,Base,William Saliba,France,,,,,20
+163,Base,Ousmane Dembele,France,,,,,20
+164,Base,Rayan Cherki,France,,,,,20
+165,Base,Desire Doue,France,,,,,20
+166,Base,Bradley Barcola,France,,,,,20
+167,Base,Jules Kounde,France,,,,,20
+168,Base,Mike Maignan,France,,,,,20
+169,Base,Marcus Thuram,France,,,,,20
+170,Base,Warren Zaire-Emery,France,,,,,20
+171,Base,Granit Xhaka,Switzerland,,,,,20
+172,Base,Johan Manzambi,Switzerland,,,,,20
+173,Base,Memphis Depay,Netherlands,,,,,20
+174,Base,Jurrien Timber,Netherlands,,,,,20
+175,Base,Cody Gakpo,Netherlands,,,,,20
+176,Base,Bart Verbruggen,Netherlands,,,,,20
+177,Base,Emmanuel Emegha,Netherlands,,,,,20
+178,Base,Frenkie de Jong,Netherlands,,,,,20
+179,Base,Virgil van Dijk,Netherlands,,,,,20
+180,Base,Xavi Simons,Netherlands,,,,,20
+181,Base,Micky van de Ven,Netherlands,,,,,20
+182,Base,Ryan Gravenberch,Netherlands,,,,,20
+183,Base,Tijjani Reijnders,Netherlands,,,,,20
+184,Base,Luciano Valente,Netherlands,,,,,20
+185,Base,Sadio Mane,Senegal,,,,,20
+186,Base,El Hadji Malick Diouf,Senegal,,,,,20
+187,Base,Mamadou Sarr,Senegal,,,,,20
+188,Base,Ibrahim Mbaye,Senegal,,,,,20
+189,Base,Raul Jimenez,Mexico,,,,,20
+190,Base,Gilberto Mora,Mexico,,,,,20
+191,Base,Zinedine Zidane,France,,,,,20
+192,Base,Landon Donovan,United States,,,,,20
+193,Base,Thomas Muller,Germany,,,,,20
+194,Base,Andres Iniesta,Spain,,,,,20
+195,Base,Clint Dempsey,United States,,,,,20
+196,Base,Thierry Henry,France,,,,,20
+197,Base,Ronaldo,Brazil,,,,,20
+198,Base,Franz Beckenbauer,Germany,,,,,20
+199,Base,Diego Maradona,Argentina,,,,,20
+200,Base,Pele,Brazil,,,,,20
+1,100 Cap Signatures,Lionel Messi,Argentina,,True,,,25
+2,100 Cap Signatures,Luka Modric,Croatia,,True,,,25
+3,100 Cap Signatures,Andres Guardado,Mexico,,True,,,25
+4,100 Cap Signatures,Claudio Suarez,Mexico,,True,,,25
+5,100 Cap Signatures,Diego Godin,Uruguay,,True,,,25
+6,100 Cap Signatures,Landon Donovan,United States,,True,,,25
+7,100 Cap Signatures,Lothar Matthaus,Germany,,True,,,25
+8,100 Cap Signatures,Rafael Marquez,Mexico,,True,,,25
+9,100 Cap Signatures,Javier Mascherano,Argentina,,True,,,25
+10,100 Cap Signatures,Pavel Pardo,Mexico,,True,,,25
+11,100 Cap Signatures,Angel Di Maria,Argentina,,True,,,25
+12,100 Cap Signatures,Javier Zanetti,Argentina,,True,,,25
+13,100 Cap Signatures,Ivan Perisic,Croatia,,True,,,25
+15,100 Cap Signatures,Luis Suarez,Uruguay,,True,,,25
+17,100 Cap Signatures,Lilian Thuram,France,,True,,,25
+18,100 Cap Signatures,Clint Dempsey,United States,,True,,,25
+20,100 Cap Signatures,Olivier Giroud,France,,True,,,25
+21,100 Cap Signatures,Miroslav Klose,Germany,,True,,,25
+22,100 Cap Signatures,Wesley Sneijder,Netherlands,,True,,,25
+23,100 Cap Signatures,Heung-Min Son,Korea Republic,,True,,,25
+24,100 Cap Signatures,Andres Iniesta,Spain,,True,,,25
+25,100 Cap Signatures,Thomas Muller,Germany,,True,,,25
+26,100 Cap Signatures,Jorge Campos,Mexico,,True,,,25
+28,100 Cap Signatures,Edwin van der Sar,Netherlands,,True,,,25
+29,100 Cap Signatures,David Ospina,Colombia,,True,,,25
+30,100 Cap Signatures,Luis Figo,Portugal,,True,,,25
+32,100 Cap Signatures,Roberto Carlos,Brazil,,True,,,25
+33,100 Cap Signatures,Peter Shilton,England,,True,,,25
+34,100 Cap Signatures,David Silva,Spain,,True,,,25
+35,100 Cap Signatures,Manuel Neuer,Germany,,True,,,25
+36,100 Cap Signatures,Tim Howard,United States,,True,,,25
+37,100 Cap Signatures,Wayne Rooney,England,,True,,,25
+38,100 Cap Signatures,Xabi Alonso,Spain,,True,,,25
+39,100 Cap Signatures,Philipp Lahm,Germany,,True,,,25
+40,100 Cap Signatures,Thiago Silva,Brazil,,True,,,25
+41,100 Cap Signatures,Diego Forlan,Uruguay,,True,,,25
+42,100 Cap Signatures,Nani,Portugal,,True,,,25
+45,100 Cap Signatures,Ashley Cole,England,,True,,,25
+46,100 Cap Signatures,Harry Kane,England,,True,,,25
+47,100 Cap Signatures,Patrick Vieira,France,,True,,,25
+48,100 Cap Signatures,Radamel Falcao,Colombia,,True,,,25
+49,100 Cap Signatures,Robin van Persie,Netherlands,,True,,,25
+50,100 Cap Signatures,Ulf Kirsten,Germany,,True,,,25
+1,All-World Ink,Lionel Messi,Argentina,,True,,,25
+3,All-World Ink,Cole Palmer,England,,True,,,25
+4,All-World Ink,Dida,Brazil,,True,,,25
+5,All-World Ink,Oliver Bierhoff,Germany,,True,,,25
+6,All-World Ink,Fernando Hierro,Spain,,True,,,25
+7,All-World Ink,Andreas Moller,Germany,,True,,,25
+9,All-World Ink,Emilio Butragueno,Spain,,True,,,25
+10,All-World Ink,Antonee Robinson,United States,,True,,,25
+11,All-World Ink,Marco Van Basten,Netherlands,,True,,,25
+13,All-World Ink,Paulo Dybala,Argentina,,True,,,25
+14,All-World Ink,Guillermo Ochoa,Mexico,,True,,,25
+15,All-World Ink,Jhon Arias,Colombia,,True,,,25
+16,All-World Ink,Wayne Rooney,England,,True,,,25
+19,All-World Ink,Martin Zubimendi,Spain,,True,,,25
+20,All-World Ink,Michael Ballack,Germany,,True,,,25
+21,All-World Ink,Tim Howard,United States,,True,,,25
+22,All-World Ink,Karl-Heinz Rummenigge,Germany,,True,,,25
+23,All-World Ink,Ruud Gullit,Netherlands,,True,,,25
+24,All-World Ink,Michel Platini,France,,True,,,25
+25,All-World Ink,Ilkay Gundogan,Germany,,True,,,25
+26,All-World Ink,Sepp Maier,Germany,,True,,,25
+27,All-World Ink,Eder Militao,Brazil,,True,,,25
+28,All-World Ink,Phil Foden,England,,True,,,25
+29,All-World Ink,Carlos Salcido,Mexico,,True,,,25
+30,All-World Ink,Ivan Cordoba,Colombia,,True,,,25
+31,All-World Ink,Jean-Pierre Papin,France,,True,,,25
+32,All-World Ink,Ubaldo Fillol,Argentina,,True,,,25
+33,All-World Ink,Oliver Kahn,Germany,,True,,,25
+34,All-World Ink,Ivan Perisic,Croatia,,True,,,25
+35,All-World Ink,Kang-in Lee,Korea Republic,,True,,,25
+38,All-World Ink,Claudio Lopez,Argentina,,True,,,25
+39,All-World Ink,Oscar Ruggeri,Argentina,,True,,,25
+40,All-World Ink,Thiago Silva,Brazil,,True,,,25
+41,All-World Ink,Ze Roberto,Brazil,,True,,,25
+43,All-World Ink,Claudio Suarez,Mexico,,True,,,25
+46,All-World Ink,Ronaldo,Brazil,,True,,,25
+48,All-World Ink,Rafael Marquez,Mexico,,True,,,25
+50,All-World Ink,Jorge Campos,Mexico,,True,,,25
+1,Brand Logo Autographs,Angel Di Maria,Argentina,,True,,,1
+3,Brand Logo Autographs,Radamel Falcao,Colombia,,True,,,1
+4,Brand Logo Autographs,Raul Jimenez,Mexico,,True,,,1
+5,Brand Logo Autographs,Andres Guardado,Mexico,,True,,,1
+6,Brand Logo Autographs,Lothar Matthaus,Germany,,True,,,1
+7,Brand Logo Autographs,Wesley Sneijder,Netherlands,,True,,,1
+8,Brand Logo Autographs,Santi Cazorla,Spain,,True,,,1
+9,Brand Logo Autographs,Philipp Lahm,Germany,,True,,,1
+10,Brand Logo Autographs,Emiliano Martinez,Argentina,,True,,,1
+13,Brand Logo Autographs,Martin Zubimendi,Spain,,True,,,1
+14,Brand Logo Autographs,Eden Hazard,Belgium,,True,,,1
+16,Brand Logo Autographs,Martin Baturina,Croatia,,True,,,1
+18,Brand Logo Autographs,Mesut Ozil,Germany,,True,,,1
+20,Brand Logo Autographs,Joshua Kimmich,Germany,,True,,,1
+21,Brand Logo Autographs,Tecatito Corona,Mexico,,True,,,1
+22,Brand Logo Autographs,Robin van Persie,Netherlands,,True,,,1
+23,Brand Logo Autographs,Clint Dempsey,United States,,True,,,1
+24,Brand Logo Autographs,Josh Sargent,United States,,True,,,1
+25,Brand Logo Autographs,Tim Howard,United States,,True,,,1
+26,Brand Logo Autographs,Luis Suarez,Uruguay,,True,,,1
+27,Brand Logo Autographs,Andres Iniesta,Spain,,True,,,1
+28,Brand Logo Autographs,Mikel Oyarzabal,Spain,,True,,,1
+29,Brand Logo Autographs,Federico Valverde,Uruguay,,True,,,1
+30,Brand Logo Autographs,Bernardo Silva,Portugal,,True,,,1
+32,Brand Logo Autographs,Harry Kane,England,,True,,,1
+33,Brand Logo Autographs,Christian Pulisic,United States,,True,,,1
+35,Brand Logo Autographs,Lionel Messi,Argentina,,True,,,1
+1,Championship Autographs,Pele,Brazil,,True,,,3
+2,Championship Autographs,Franz Beckenbauer,Germany,,True,,,25
+3,Championship Autographs,Paul Breitner,Germany,,True,,,25
+4,Championship Autographs,Sepp Maier,Germany,,True,,,25
+6,Championship Autographs,Ubaldo Fillol,Argentina,,True,,,25
+7,Championship Autographs,Diego Maradona,Argentina,,True,,,1
+8,Championship Autographs,Bodo Illgner,Germany,,True,,,25
+9,Championship Autographs,Karl-Heinz Riedle,Germany,,True,,,25
+10,Championship Autographs,Lothar Matthaus,Germany,,True,,,25
+11,Championship Autographs,Rudi Voller,Germany,,True,,,25
+12,Championship Autographs,Bebeto,Brazil,,True,,,25
+13,Championship Autographs,Romario,Brazil,,True,,,25
+16,Championship Autographs,Fabien Barthez,France,,True,,,25
+17,Championship Autographs,Laurent Blanc,France,,True,,,25
+18,Championship Autographs,Lilian Thuram,France,,True,,,25
+19,Championship Autographs,Marcel Desailly,France,,True,,,25
+20,Championship Autographs,Patrick Vieira,France,,True,,,25
+22,Championship Autographs,Stephane Guivarc’h,France,,True,,,25
+23,Championship Autographs,Thierry Henry,France,,True,,,23
+26,Championship Autographs,Kaka,Brazil,,True,,,25
+27,Championship Autographs,Rivaldo,Brazil,,True,,,25
+28,Championship Autographs,Ronaldo,Brazil,,True,,,25
+29,Championship Autographs,Andres Iniesta,Spain,,True,,,25
+30,Championship Autographs,David Silva,Spain,,True,,,25
+32,Championship Autographs,Joan Capdevila,Spain,,True,,,25
+34,Championship Autographs,Xabi Alonso,Spain,,True,,,25
+35,Championship Autographs,Jerome Boateng,Germany,,True,,,25
+37,Championship Autographs,Manuel Neuer,Germany,,True,,,25
+38,Championship Autographs,Mesut Ozil,Germany,,True,,,25
+39,Championship Autographs,Miroslav Klose,Germany,,True,,,25
+40,Championship Autographs,Philipp Lahm,Germany,,True,,,25
+41,Championship Autographs,Sami Khedira,Germany,,True,,,25
+42,Championship Autographs,Thomas Muller,Germany,,True,,,25
+43,Championship Autographs,Kylian Mbappe,France,,True,,,25
+44,Championship Autographs,Olivier Giroud,France,,True,,,25
+45,Championship Autographs,Angel Di Maria,Argentina,,True,,,25
+46,Championship Autographs,Emiliano Martinez,Argentina,,True,,,25
+47,Championship Autographs,Julian Alvarez,Argentina,,True,,,25
+49,Championship Autographs,Lionel Messi,Argentina,,True,,,25
+50,Championship Autographs,Paulo Dybala,Argentina,,True,,,25
+1,Distinguished Autographs,Phil Foden,England,,True,,,25
+2,Distinguished Autographs,Brad Friedel,United States,,True,,,25
+5,Distinguished Autographs,Timothy Weah,United States,,True,,,25
+7,Distinguished Autographs,Enzo Francescoli,Uruguay,,True,,,25
+8,Distinguished Autographs,Nani,Portugal,,True,,,25
+9,Distinguished Autographs,Denis Zakaria,Switzerland,,True,,,25
+10,Distinguished Autographs,Fabien Barthez,France,,True,,,25
+11,Distinguished Autographs,Juan Sebastian Veron,Argentina,,True,,,25
+12,Distinguished Autographs,Eder Militao,Brazil,,True,,,25
+13,Distinguished Autographs,Jamal Musiala,Germany,,True,,,25
+14,Distinguished Autographs,Carlos Tevez,Argentina,,True,,,25
+15,Distinguished Autographs,Jhon Arias,Colombia,,True,,,25
+16,Distinguished Autographs,Peter Shilton,England,,True,,,25
+17,Distinguished Autographs,Ze Roberto,Brazil,,True,,,25
+18,Distinguished Autographs,Djibril Cisse,France,,True,,,25
+19,Distinguished Autographs,Claudio Lopez,Argentina,,True,,,25
+20,Distinguished Autographs,Terry Butcher,England,,True,,,25
+21,Distinguished Autographs,Roberto Alvarado,Mexico,,True,,,25
+23,Distinguished Autographs,Tecatito Corona,Mexico,,True,,,25
+24,Distinguished Autographs,Andre Ayew,Ghana,,True,,,25
+25,Distinguished Autographs,Jerome Boateng,Germany,,True,,,25
+26,Distinguished Autographs,Jens Lehmann,Germany,,True,,,25
+27,Distinguished Autographs,Kyle Walker,England,,True,,,25
+28,Distinguished Autographs,Santi Cazorla,Spain,,True,,,25
+29,Distinguished Autographs,Diego Godin,Uruguay,,True,,,25
+30,Distinguished Autographs,John Harkes,United States,,True,,,25
+31,Distinguished Autographs,Claudio Caniggia,Argentina,,True,,,25
+32,Distinguished Autographs,Emilio Butragueno,Spain,,True,,,25
+33,Distinguished Autographs,Claudio Suarez,Mexico,,True,,,25
+34,Distinguished Autographs,Pavel Pardo,Mexico,,True,,,25
+35,Distinguished Autographs,Julio Cruz,Argentina,,True,,,25
+36,Distinguished Autographs,Martin Baturina,Croatia,,True,,,25
+37,Distinguished Autographs,Fernando Morientes,Spain,,True,,,25
+38,Distinguished Autographs,Ubaldo Fillol,Argentina,,True,,,25
+39,Distinguished Autographs,Dominik Livakovic,Croatia,,True,,,25
+40,Distinguished Autographs,Johnny Cardoso,United States,,True,,,15
+41,Distinguished Autographs,Stephane Guivarc’h,France,,True,,,25
+43,Distinguished Autographs,Ivan Cordoba,Colombia,,True,,,25
+44,Distinguished Autographs,Weston McKennie,United States,,True,,,25
+45,Distinguished Autographs,Kily Gonzalez,Argentina,,True,,,25
+46,Distinguished Autographs,Tab Ramos,United States,,True,,,25
+47,Distinguished Autographs,Jurgen Klinsmann,Germany,,True,,,25
+48,Distinguished Autographs,Sergino Dest,United States,,True,,,25
+50,Distinguished Autographs,Ilkay Gundogan,Germany,,True,,,25
+1,Flawless Autographs,Lamine Yamal,Spain,,True,,,1
+2,Flawless Autographs,William Saliba,France,,True,,,17
+3,Flawless Autographs,Sami Khedira,Germany,,True,,,25
+4,Flawless Autographs,Raphinha,Brazil,,True,,,25
+8,Flawless Autographs,Cole Palmer,England,,True,,,25
+9,Flawless Autographs,Pape Matar Sarr,Senegal,,True,,,25
+10,Flawless Autographs,Martin Zubimendi,Spain,,True,,,25
+11,Flawless Autographs,Frank Lampard,England,,True,,,25
+12,Flawless Autographs,Federico Valverde,Uruguay,,True,,,25
+14,Flawless Autographs,Bodo Illgner,Germany,,True,,,25
+15,Flawless Autographs,Eder Militao,Brazil,,True,,,25
+16,Flawless Autographs,Sergino Dest,United States,,True,,,25
+17,Flawless Autographs,Diego Godin,Uruguay,,True,,,25
+18,Flawless Autographs,Tommy Conway,Scotland,,True,,,25
+20,Flawless Autographs,Fabien Barthez,France,,True,,,25
+21,Flawless Autographs,Leo Ostigard,Norway,,True,,,25
+22,Flawless Autographs,Fabian Ruiz,Spain,,True,,,25
+23,Flawless Autographs,Mario Pasalic,Croatia,,True,,,25
+24,Flawless Autographs,Martin Baturina,Croatia,,True,,,25
+25,Flawless Autographs,Ze Roberto,Brazil,,True,,,25
+27,Flawless Autographs,Formose Mendy,Senegal,,True,,,25
+29,Flawless Autographs,Ricardo Carvalho,Portugal,,True,,,25
+30,Flawless Autographs,Johnny Cardoso,United States,,True,,,25
+31,Flawless Autographs,Shinji Ono,Japan,,True,,,25
+33,Flawless Autographs,Kily Gonzalez,Argentina,,True,,,25
+34,Flawless Autographs,Roberto Alvarado,Mexico,,True,,,25
+35,Flawless Autographs,Enner Valencia,Ecuador,,True,,,25
+37,Flawless Autographs,Joao Pedro,Brazil,,True,,,25
+38,Flawless Autographs,Ivan Cordoba,Colombia,,True,,,25
+39,Flawless Autographs,Andre,Brazil,,True,,,25
+40,Flawless Autographs,Niclas Fullkrug,Germany,,True,,,25
+41,Flawless Autographs,Joao Gomes,Brazil,,True,,,25
+42,Flawless Autographs,Djibril Cisse,France,,True,,,25
+43,Flawless Autographs,Vanderson,Brazil,,True,,,25
+44,Flawless Autographs,Luka Sucic,Croatia,,True,,,25
+46,Flawless Autographs,Jens Lehmann,Germany,,True,,,25
+47,Flawless Autographs,Toni Schumacher,Germany,,True,,,25
+48,Flawless Autographs,Julio Cruz,Argentina,,True,,,25
+50,Flawless Autographs,Phil Foden,England,,True,,,25
+1,Flawless Cuts,Gerd Muller,Germany,,True,,,1
+2,Flawless Cuts,Ferenc Puskas,Hungary,,True,,,1
+3,Flawless Cuts,Alfredo Di Stefano,Spain,,True,,,1
+4,Flawless Cuts,Javier Hernandez,Mexico,,True,,,1
+5,Flawless Cuts,Eric Abidal,France,,True,,,1
+6,Flawless Cuts,Franz Beckenbauer,Germany,,True,,,1
+7,Flawless Cuts,George Best,Northern Ireland,,True,,,1
+8,Flawless Cuts,Just Fontaine,France,,True,,,1
+9,Flawless Cuts,Paolo Rossi,Italy,,True,,,1
+10,Flawless Cuts,Bobby Moore,England,,True,,,1
+11,Flawless Cuts,Garrincha,Brazil,,True,,,1
+12,Flawless Cuts,Sir Geoff Hurst,England,,True,,,1
+13,Flawless Cuts,Gregg Berhalter,United States,,True,,,1
+14,Flawless Cuts,Billy Meredith,Cymru,,True,,,1
+15,Flawless Cuts,Karim Benzema,France,,True,,,1
+16,Flawless Cuts,Carlos Valderrama,Colombia,,True,,,1
+17,Flawless Cuts,Bukayo Saka,England,,True,,,1
+18,Flawless Cuts,Bobby Charlton,England,,True,,,1
+19,Flawless Cuts,Carlo Ancelotti,Italy,,True,,,1
+20,Flawless Cuts,Diego Maradona,Argentina,,True,,,1
+21,Flawless Cuts,Kai Havertz,Germany,,True,,,1
+22,Flawless Cuts,Pele,Brazil,,True,,,1
+23,Flawless Cuts,Roberto Baggio,Italy,,True,,,1
+24,Flawless Cuts,Sadio Mane,Senegal,,True,,,1
+25,Flawless Cuts,Gordon Banks,England,,True,,,1
+26,Flawless Cuts,Uwe Seeler,Germany,,True,,,1
+27,Flawless Cuts,Bum-Kun Cha,Korea Republic,,True,,,1
+28,Flawless Cuts,Raymond Kopa,France,,True,,,1
+30,Flawless Cuts,Kenny Dalglish,Scotland,,True,,,1
+1,Flawless Finals Auto Booklets,Pele,Brazil,,True,,,3
+2,Flawless Finals Auto Booklets,Franz Beckenbauer,Germany,,True,,,10
+3,Flawless Finals Auto Booklets,Zico,Brazil,,True,,,10
+4,Flawless Finals Auto Booklets,Diego Maradona,Argentina,,True,,,3
+5,Flawless Finals Auto Booklets,Lothar Matthaus,Germany,,True,,,10
+6,Flawless Finals Auto Booklets,Romario,Brazil,,True,,,10
+8,Flawless Finals Auto Booklets,Ronaldo,Brazil,,True,,,10
+9,Flawless Finals Auto Booklets,Andres Iniesta,Spain,,True,,,10
+10,Flawless Finals Auto Booklets,Thomas Muller,Germany,,True,,,10
+11,Flawless Finals Auto Booklets,Luka Modric,Croatia,,True,,,10
+12,Flawless Finals Auto Booklets,Lionel Messi,Argentina,,True,,,10
+2,Flawless Finishers,Wayne Rooney,England,,True,,,25
+3,Flawless Finishers,Stephane Guivarc’h,France,,True,,,25
+4,Flawless Finishers,Oliver Bierhoff,Germany,,True,,,25
+5,Flawless Finishers,Landon Donovan,United States,,True,,,25
+6,Flawless Finishers,Romario,Brazil,,True,,,25
+7,Flawless Finishers,Fernando Morientes,Spain,,True,,,25
+8,Flawless Finishers,Eric Wynalda,United States,,True,,,25
+9,Flawless Finishers,Rivaldo,Brazil,,True,,,25
+10,Flawless Finishers,Radamel Falcao,Colombia,,True,,,25
+11,Flawless Finishers,Harry Kane,England,,True,,,25
+12,Flawless Finishers,Ronaldo,Brazil,,True,,,25
+13,Flawless Finishers,Bebeto,Brazil,,True,,,25
+14,Flawless Finishers,Eric Cantona,France,,True,,,25
+16,Flawless Finishers,Carlos Tevez,Argentina,,True,,,25
+17,Flawless Finishers,Lionel Messi,Argentina,,True,,,25
+18,Flawless Finishers,Gabriel Batistuta,Argentina,,True,,,21
+20,Flawless Finishers,Raul Jimenez,Mexico,,True,,,25
+21,Flawless Finishers,Marco Van Basten,Netherlands,,True,,,25
+23,Flawless Finishers,Paulo Dybala,Argentina,,True,,,25
+24,Flawless Finishers,Miroslav Klose,Germany,,True,,,25
+26,Flawless Finishers,Ayase Ueda,Japan,,True,,,25
+27,Flawless Finishers,Rudi Voller,Germany,,True,,,25
+28,Flawless Finishers,Gary Lineker,England,,True,,,25
+29,Flawless Finishers,Faustino Asprilla,Colombia,,True,,,25
+30,Flawless Finishers,Karl-Heinz Rummenigge,Germany,,True,,,25
+31,Flawless Finishers,Joao Pedro,Brazil,,True,,,25
+33,Flawless Finishers,Emilio Butragueno,Spain,,True,,,25
+34,Flawless Finishers,Luis Suarez,Uruguay,,True,,,25
+35,Flawless Finishers,Jean-Pierre Papin,France,,True,,,25
+36,Flawless Finishers,Hugo Sanchez,Mexico,,True,,,25
+37,Flawless Finishers,Zico,Brazil,,True,,,25
+38,Flawless Finishers,Thomas Muller,Germany,,True,,,25
+39,Flawless Finishers,Clint Dempsey,United States,,True,,,25
+41,Flawless Finishers,Enner Valencia,Ecuador,,True,,,25
+42,Flawless Finishers,Michel Platini,France,,True,,,25
+43,Flawless Finishers,Heung-Min Son,Korea Republic,,True,,,25
+44,Flawless Finishers,Kang-in Lee,Korea Republic,,True,,,25
+46,Flawless Finishers,Raphinha,Brazil,,True,,,25
+47,Flawless Finishers,Diego Forlan,Uruguay,,True,,,25
+48,Flawless Finishers,Erling Haaland,Norway,,True,,,25
+49,Flawless Finishers,Alan Shearer,England,,True,,,25
+50,Flawless Finishers,Robin van Persie,Netherlands,,True,,,25
+1,Flawless Frame Signatures,Florian Wirtz,Germany,,True,,,25
+2,Flawless Frame Signatures,Eric Wynalda,United States,,True,,,25
+3,Flawless Frame Signatures,Joao Gomes,Brazil,,True,,,25
+4,Flawless Frame Signatures,Mikel Oyarzabal,Spain,,True,,,25
+5,Flawless Frame Signatures,Julio Cruz,Argentina,,True,,,25
+8,Flawless Frame Signatures,Dominik Livakovic,Croatia,,True,,,25
+9,Flawless Frame Signatures,Paulo Dybala,Argentina,,True,,,23
+10,Flawless Frame Signatures,Toni Schumacher,Germany,,True,,,25
+11,Flawless Frame Signatures,Josko Gvardiol,Croatia,,True,,,23
+12,Flawless Frame Signatures,Stephane Guivarc’h,France,,True,,,25
+13,Flawless Frame Signatures,Javier Zanetti,Argentina,,True,,,25
+16,Flawless Frame Signatures,Djibril Cisse,France,,True,,,25
+18,Flawless Frame Signatures,Tommy Conway,Scotland,,True,,,25
+19,Flawless Frame Signatures,Ulf Kirsten,Germany,,True,,,25
+20,Flawless Frame Signatures,Antonee Robinson,United States,,True,,,25
+21,Flawless Frame Signatures,Willy Sagnol,France,,True,,,25
+23,Flawless Frame Signatures,Mario Pasalic,Croatia,,True,,,25
+24,Flawless Frame Signatures,Ashley Cole,England,,True,,,25
+25,Flawless Frame Signatures,Claudio Lopez,Argentina,,True,,,25
+26,Flawless Frame Signatures,Faustino Asprilla,Colombia,,True,,,25
+27,Flawless Frame Signatures,Carlos Tevez,Argentina,,True,,,25
+28,Flawless Frame Signatures,Kyle Walker,England,,True,,,25
+29,Flawless Frame Signatures,Terry Butcher,England,,True,,,25
+31,Flawless Frame Signatures,Takumi Minamino,Japan,,True,,,25
+32,Flawless Frame Signatures,Fernando Morientes,Spain,,True,,,25
+35,Flawless Frame Signatures,Enzo Francescoli,Uruguay,,True,,,25
+36,Flawless Frame Signatures,Leo Ostigard,Norway,,True,,,25
+37,Flawless Frame Signatures,Bacary Sagna,France,,True,,,25
+38,Flawless Frame Signatures,Benjamin Henrichs,Germany,,True,,,25
+39,Flawless Frame Signatures,Johnny Cardoso,United States,,True,,,25
+40,Flawless Frame Signatures,Karl-Heinz Riedle,Germany,,True,,,25
+41,Flawless Frame Signatures,Tab Ramos,United States,,True,,,25
+43,Flawless Frame Signatures,Nani,Portugal,,True,,,25
+44,Flawless Frame Signatures,Ivan Cordoba,Colombia,,True,,,25
+45,Flawless Frame Signatures,Andre Ayew,Ghana,,True,,,25
+46,Flawless Frame Signatures,Timothy Weah,United States,,True,,,25
+49,Flawless Frame Signatures,Formose Mendy,Senegal,,True,,,25
+50,Flawless Frame Signatures,Jerome Boateng,Germany,,True,,,25
+1,Flawless Patch Autographs,Pele,Brazil,,True,,,10
+2,Flawless Patch Autographs,Lothar Matthaus,Germany,,True,,,5
+5,Flawless Patch Autographs,Emiliano Martinez,Argentina,,True,,,3
+6,Flawless Patch Autographs,Olivier Giroud,France,,True,,,5
+7,Flawless Patch Autographs,David Ospina,Colombia,,True,,,5
+8,Flawless Patch Autographs,John McGinn,Scotland,,True,,,5
+9,Flawless Patch Autographs,Xabi Alonso,Spain,,True,,,25
+10,Flawless Patch Autographs,Raphinha,Brazil,,True,,,25
+11,Flawless Patch Autographs,David Luiz,Brazil,,True,,,2
+12,Flawless Patch Autographs,Wesley Sneijder,Netherlands,,True,,,1
+13,Flawless Patch Autographs,Angel Di Maria,Argentina,,True,,,10
+14,Flawless Patch Autographs,Raul Jimenez,Mexico,,True,,,25
+16,Flawless Patch Autographs,Ronaldinho,Brazil,,True,,,10
+17,Flawless Patch Autographs,Thomas Muller,Germany,,True,,,20
+18,Flawless Patch Autographs,Luis Suarez,Uruguay,,True,,,1
+19,Flawless Patch Autographs,Martin Zubimendi,Spain,,True,,,5
+20,Flawless Patch Autographs,Yerry Mina,Colombia,,True,,,25
+21,Flawless Patch Autographs,Federico Valverde,Uruguay,,True,,,25
+22,Flawless Patch Autographs,Davinson Sanchez,Colombia,,True,,,5
+24,Flawless Patch Autographs,Marc-Andre ter Stegen,Germany,,True,,,5
+25,Flawless Patch Autographs,Sergino Dest,United States,,True,,,5
+26,Flawless Patch Autographs,Mesut Ozil,Germany,,True,,,5
+28,Flawless Patch Autographs,Radamel Falcao,Colombia,,True,,,2
+30,Flawless Patch Autographs,Thiago Silva,Brazil,,True,,,25
+32,Flawless Patch Autographs,Tom Bischof,Germany,,True,,,5
+33,Flawless Patch Autographs,Robin van Persie,Netherlands,,True,,,2
+34,Flawless Patch Autographs,Santi Cazorla,Spain,,True,,,5
+35,Flawless Patch Autographs,Josko Gvardiol,Croatia,,True,,,5
+36,Flawless Patch Autographs,Martin Baturina,Croatia,,True,,,10
+38,Flawless Patch Autographs,Mikel Oyarzabal,Spain,,True,,,5
+39,Flawless Patch Autographs,Kylian Mbappe,France,,True,,,2
+40,Flawless Patch Autographs,Mark McKenzie,United States,,True,,,5
+41,Flawless Patch Autographs,Kristoffer Ajer,Norway,,True,,,5
+42,Flawless Patch Autographs,Scott McKenna,Scotland,,True,,,5
+44,Flawless Patch Autographs,Virgil van Dijk,Netherlands,,True,,,5
+45,Flawless Patch Autographs,Andrej Kramaric,Croatia,,True,,,5
+46,Flawless Patch Autographs,Bernardo Silva,Portugal,,True,,,6
+49,Flawless Patch Autographs,Harry Kane,England,,True,,,25
+50,Flawless Patch Autographs,Lionel Messi,Argentina,,True,,,25
+1,Flawless Penmanship,Johnny Cardoso,United States,,True,,,25
+2,Flawless Penmanship,Ashley Cole,England,,True,,,25
+3,Flawless Penmanship,Enner Valencia,Ecuador,,True,,,23
+4,Flawless Penmanship,Karl-Heinz Riedle,Germany,,True,,,25
+5,Flawless Penmanship,Djibril Cisse,France,,True,,,25
+6,Flawless Penmanship,Gary Lineker,England,,True,,,25
+7,Flawless Penmanship,Willy Sagnol,France,,True,,,25
+9,Flawless Penmanship,Alphonso Davies,Canada,,True,,,25
+10,Flawless Penmanship,Joan Capdevila,Spain,,True,,,25
+11,Flawless Penmanship,Stephane Guivarc’h,France,,True,,,25
+12,Flawless Penmanship,Toni Schumacher,Germany,,True,,,25
+13,Flawless Penmanship,Benjamin Henrichs,Germany,,True,,,25
+14,Flawless Penmanship,Ulf Kirsten,Germany,,True,,,25
+15,Flawless Penmanship,Santi Cazorla,Spain,,True,,,25
+16,Flawless Penmanship,Faustino Asprilla,Colombia,,True,,,25
+17,Flawless Penmanship,Frank Lampard,England,,True,,,25
+19,Flawless Penmanship,Julio Cruz,Argentina,,True,,,25
+20,Flawless Penmanship,Ricardo Carvalho,Portugal,,True,,,25
+21,Flawless Penmanship,Joao Gomes,Brazil,,True,,,25
+22,Flawless Penmanship,Kily Gonzalez,Argentina,,True,,,25
+23,Flawless Penmanship,Tom Bischof,Germany,,True,,,25
+24,Flawless Penmanship,Tab Ramos,United States,,True,,,25
+25,Flawless Penmanship,Shinji Ono,Japan,,True,,,25
+27,Flawless Penmanship,Formose Mendy,Senegal,,True,,,25
+30,Flawless Penmanship,Adam Wharton,England,,True,,,25
+31,Flawless Penmanship,Sami Khedira,Germany,,True,,,25
+32,Flawless Penmanship,Joao Pedro,Brazil,,True,,,25
+33,Flawless Penmanship,Kristoffer Ajer,Norway,,True,,,25
+34,Flawless Penmanship,Sergino Dest,United States,,True,,,25
+35,Flawless Penmanship,Mikel Oyarzabal,Spain,,True,,,25
+36,Flawless Penmanship,Roberto Alvarado,Mexico,,True,,,25
+37,Flawless Penmanship,Julian Alvarez,Argentina,,True,,,25
+38,Flawless Penmanship,Juan Sebastian Veron,Argentina,,True,,,25
+39,Flawless Penmanship,Brad Friedel,United States,,True,,,25
+41,Flawless Penmanship,Bruno Guimaraes,Brazil,,True,,,25
+43,Flawless Penmanship,John Harkes,United States,,True,,,25
+44,Flawless Penmanship,Terry Butcher,England,,True,,,25
+45,Flawless Penmanship,Bacary Sagna,France,,True,,,25
+46,Flawless Penmanship,Claudio Caniggia,Argentina,,True,,,25
+47,Flawless Penmanship,Andre Ayew,Ghana,,True,,,25
+48,Flawless Penmanship,Peter Shilton,England,,True,,,25
+49,Flawless Penmanship,Jurgen Klinsmann,Germany,,True,,,25
+50,Flawless Penmanship,Tommy Conway,Scotland,,True,,,25
+2,Flawless Tags Autographs,Kyle Walker,England,,True,,,1
+3,Flawless Tags Autographs,Goncalo Ramos,Portugal,,True,,,1
+4,Flawless Tags Autographs,Scott McKenna,Scotland,,True,,,1
+5,Flawless Tags Autographs,Heung-Min Son,Korea Republic,,True,,,1
+6,Flawless Tags Autographs,Ayase Ueda,Japan,,True,,,1
+7,Flawless Tags Autographs,Ivan Perisic,Croatia,,True,,,1
+9,Flawless Tags Autographs,Christian Pulisic,United States,,True,,,1
+10,Flawless Tags Autographs,Takumi Minamino,Japan,,True,,,1
+12,Flawless Tags Autographs,Ronaldinho,Brazil,,True,,,1
+15,Flawless Tags Autographs,Cole Palmer,England,,True,,,1
+16,Flawless Tags Autographs,Robin van Persie,Netherlands,,True,,,1
+17,Flawless Tags Autographs,Dani Olmo,Spain,,True,,,1
+18,Flawless Tags Autographs,Yerry Mina,Colombia,,True,,,1
+19,Flawless Tags Autographs,Lamine Yamal,Spain,,True,,,1
+20,Flawless Tags Autographs,Mark McKenzie,United States,,True,,,1
+21,Flawless Tags Autographs,Thiago Silva,Brazil,,True,,,1
+24,Flawless Tags Autographs,Raphinha,Brazil,,True,,,1
+25,Flawless Tags Autographs,Jhon Arias,Colombia,,True,,,1
+27,Flawless Tags Autographs,Juan Cuadrado,Colombia,,True,,,1
+28,Flawless Tags Autographs,Pape Matar Sarr,Senegal,,True,,,1
+29,Flawless Tags Autographs,Antonee Robinson,United States,,True,,,1
+30,Flawless Tags Autographs,Angel Di Maria,Argentina,,True,,,1
+35,Flawless Tags Autographs,John McGinn,Scotland,,True,,,1
+1,Fully Loaded Autographs,Florian Wirtz,Germany,,True,,,25
+3,Fully Loaded Autographs,Joao Pedro,Brazil,,True,,,25
+4,Fully Loaded Autographs,Phil Foden,England,,True,,,25
+6,Fully Loaded Autographs,Deniz Undav,Germany,,True,,,5
+8,Fully Loaded Autographs,Luka Sucic,Croatia,,True,,,25
+9,Fully Loaded Autographs,Eden Hazard,Belgium,,True,,,5
+10,Fully Loaded Autographs,Dani Olmo,Spain,,True,,,25
+12,Fully Loaded Autographs,Antonee Robinson,United States,,True,,,5
+13,Fully Loaded Autographs,Bruno Guimaraes,Brazil,,True,,,25
+14,Fully Loaded Autographs,William Saliba,France,,True,,,25
+15,Fully Loaded Autographs,Luka Modric,Croatia,,True,,,25
+16,Fully Loaded Autographs,Jhon Arias,Colombia,,True,,,5
+17,Fully Loaded Autographs,Tecatito Corona,Mexico,,True,,,4
+18,Fully Loaded Autographs,Ilkay Gundogan,Germany,,True,,,5
+19,Fully Loaded Autographs,Takumi Minamino,Japan,,True,,,25
+22,Fully Loaded Autographs,Paulo Dybala,Argentina,,True,,,25
+23,Fully Loaded Autographs,Josh Sargent,United States,,True,,,25
+24,Fully Loaded Autographs,Philipp Lahm,Germany,,True,,,25
+25,Fully Loaded Autographs,Alphonso Davies,Canada,,True,,,25
+26,Fully Loaded Autographs,Johnny Cardoso,United States,,True,,,25
+27,Fully Loaded Autographs,Roberto Alvarado,Mexico,,True,,,25
+29,Fully Loaded Autographs,Weston McKennie,United States,,True,,,25
+30,Fully Loaded Autographs,Christian Pulisic,United States,,True,,,4
+31,Fully Loaded Autographs,Clint Dempsey,United States,,True,,,5
+32,Fully Loaded Autographs,Andres Guardado,Mexico,,True,,,4
+34,Fully Loaded Autographs,Ayase Ueda,Japan,,True,,,25
+35,Fully Loaded Autographs,Teun Koopmeiners,Netherlands,,True,,,25
+36,Fully Loaded Autographs,Ivan Perisic,Croatia,,True,,,25
+37,Fully Loaded Autographs,Juan Cuadrado,Colombia,,True,,,4
+38,Fully Loaded Autographs,Denis Zakaria,Switzerland,,True,,,25
+39,Fully Loaded Autographs,Eder Militao,Brazil,,True,,,25
+40,Fully Loaded Autographs,Ronaldo,Brazil,,True,,,4
+42,Fully Loaded Autographs,Joshua Kimmich,Germany,,True,,,25
+44,Fully Loaded Autographs,Miroslav Klose,Germany,,True,,,1
+48,Fully Loaded Autographs,Niclas Fullkrug,Germany,,True,,,5
+49,Fully Loaded Autographs,Andre,Brazil,,True,,,25
+1,Greats,Eden Hazard,Belgium,,True,,,25
+2,Greats,Thierry Henry,France,,True,,,21
+3,Greats,Xabi Alonso,Spain,,True,,,25
+4,Greats,Kaka,Brazil,,True,,,25
+5,Greats,Luis Figo,Portugal,,True,,,25
+6,Greats,Carlos Salcido,Mexico,,True,,,25
+7,Greats,Karl-Heinz Rummenigge,Germany,,True,,,25
+8,Greats,Lilian Thuram,France,,True,,,25
+9,Greats,Paul Breitner,Germany,,True,,,25
+10,Greats,Claudio Suarez,Mexico,,True,,,25
+11,Greats,Ivan Perisic,Croatia,,True,,,25
+13,Greats,Rudi Voller,Germany,,True,,,25
+16,Greats,Gabriel Batistuta,Argentina,,True,,,19
+17,Greats,Brad Friedel,United States,,True,,,25
+18,Greats,Wayne Rooney,England,,True,,,25
+19,Greats,Zico,Brazil,,True,,,25
+20,Greats,Emilio Butragueno,Spain,,True,,,25
+21,Greats,Claudio Caniggia,Argentina,,True,,,25
+22,Greats,Rivaldo,Brazil,,True,,,25
+23,Greats,Ruud Gullit,Netherlands,,True,,,25
+24,Greats,Marco Van Basten,Netherlands,,True,,,25
+25,Greats,Guillermo Ochoa,Mexico,,True,,,25
+26,Greats,Gary Lineker,England,,True,,,25
+27,Greats,Jean-Pierre Papin,France,,True,,,25
+30,Greats,Ze Roberto,Brazil,,True,,,25
+32,Greats,Ricardo Carvalho,Portugal,,True,,,25
+33,Greats,Dida,Brazil,,True,,,25
+34,Greats,Oscar Ruggeri,Argentina,,True,,,25
+35,Greats,Kily Gonzalez,Argentina,,True,,,25
+37,Greats,Ubaldo Fillol,Argentina,,True,,,25
+38,Greats,Oliver Kahn,Germany,,True,,,25
+39,Greats,John Harkes,United States,,True,,,25
+41,Greats,Fernando Hierro,Spain,,True,,,25
+42,Greats,Michel Platini,France,,True,,,25
+43,Greats,Pierre Littbarski,Germany,,True,,,25
+44,Greats,Ronaldo,Brazil,,True,,,25
+45,Greats,Michael Ballack,Germany,,True,,,25
+47,Greats,Oliver Bierhoff,Germany,,True,,,25
+48,Greats,Alan Shearer,England,,True,,,25
+49,Greats,Peter Shilton,England,,True,,,25
+50,Greats,Lionel Messi,Argentina,,True,,,25
+1,Horizontal Patch Autographs,Wesley Sneijder,Netherlands,,True,,,1
+2,Horizontal Patch Autographs,Federico Valverde,Uruguay,,True,,,25
+3,Horizontal Patch Autographs,Raphinha,Brazil,,True,,,25
+4,Horizontal Patch Autographs,Jamal Musiala,Germany,,True,,,6
+5,Horizontal Patch Autographs,Martin Baturina,Croatia,,True,,,10
+6,Horizontal Patch Autographs,Bernardo Silva,Portugal,,True,,,7
+7,Horizontal Patch Autographs,Kylian Mbappe,France,,True,,,3
+8,Horizontal Patch Autographs,Goncalo Ramos,Portugal,,True,,,6
+9,Horizontal Patch Autographs,Mesut Ozil,Germany,,True,,,6
+11,Horizontal Patch Autographs,Luis Suarez,Uruguay,,True,,,1
+12,Horizontal Patch Autographs,Johnny Cardoso,United States,,True,,,25
+15,Horizontal Patch Autographs,Harry Kane,England,,True,,,25
+17,Horizontal Patch Autographs,Mikel Oyarzabal,Spain,,True,,,6
+18,Horizontal Patch Autographs,Kang-in Lee,Korea Republic,,True,,,1
+19,Horizontal Patch Autographs,Bruno Guimaraes,Brazil,,True,,,25
+20,Horizontal Patch Autographs,Marc-Andre ter Stegen,Germany,,True,,,6
+21,Horizontal Patch Autographs,Christian Pulisic,United States,,True,,,4
+24,Horizontal Patch Autographs,Robin van Persie,Netherlands,,True,,,3
+25,Horizontal Patch Autographs,Timothy Weah,United States,,True,,,6
+29,Horizontal Patch Autographs,Joao Pedro,Brazil,,True,,,25
+30,Horizontal Patch Autographs,Thiago Silva,Brazil,,True,,,25
+32,Horizontal Patch Autographs,Phil Foden,England,,True,,,25
+33,Horizontal Patch Autographs,Josko Gvardiol,Croatia,,True,,,6
+34,Horizontal Patch Autographs,Teun Koopmeiners,Netherlands,,True,,,25
+38,Horizontal Patch Autographs,Takumi Minamino,Japan,,True,,,25
+40,Horizontal Patch Autographs,Mark McKenzie,United States,,True,,,6
+41,Horizontal Patch Autographs,Denis Zakaria,Switzerland,,True,,,25
+42,Horizontal Patch Autographs,Yerry Mina,Colombia,,True,,,25
+43,Horizontal Patch Autographs,Josh Sargent,United States,,True,,,25
+46,Horizontal Patch Autographs,Jhon Arias,Colombia,,True,,,6
+48,Horizontal Patch Autographs,Dominik Livakovic,Croatia,,True,,,6
+49,Horizontal Patch Autographs,Ayase Ueda,Japan,,True,,,25
+50,Horizontal Patch Autographs,Lionel Messi,Argentina,,True,,,25
+1,International Icons Signatures,Michel Platini,France,,True,,,25
+2,International Icons Signatures,Ruud Gullit,Netherlands,,True,,,25
+3,International Icons Signatures,Bacary Sagna,France,,True,,,25
+5,International Icons Signatures,Alan Shearer,England,,True,,,25
+6,International Icons Signatures,Michael Ballack,Germany,,True,,,25
+7,International Icons Signatures,Shinji Ono,Japan,,True,,,25
+8,International Icons Signatures,Dida,Brazil,,True,,,25
+10,International Icons Signatures,Paul Breitner,Germany,,True,,,25
+11,International Icons Signatures,Ashley Cole,England,,True,,,25
+12,International Icons Signatures,Javier Zanetti,Argentina,,True,,,25
+13,International Icons Signatures,Sepp Maier,Germany,,True,,,25
+14,International Icons Signatures,Gabriel Batistuta,Argentina,,True,,,25
+15,International Icons Signatures,Jorge Campos,Mexico,,True,,,25
+16,International Icons Signatures,Laurent Blanc,France,,True,,,25
+17,International Icons Signatures,Juan Cuadrado,Colombia,,True,,,25
+18,International Icons Signatures,Lionel Messi,Argentina,,True,,,25
+19,International Icons Signatures,Toni Schumacher,Germany,,True,,,25
+20,International Icons Signatures,Ricardo Carvalho,Portugal,,True,,,25
+21,International Icons Signatures,Wayne Rooney,England,,True,,,25
+23,International Icons Signatures,Pierre Littbarski,Germany,,True,,,25
+24,International Icons Signatures,Joshua Kimmich,Germany,,True,,,25
+25,International Icons Signatures,Tim Howard,United States,,True,,,25
+26,International Icons Signatures,Willy Sagnol,France,,True,,,25
+27,International Icons Signatures,David Silva,Spain,,True,,,25
+29,International Icons Signatures,Oliver Bierhoff,Germany,,True,,,25
+30,International Icons Signatures,Hugo Sanchez,Mexico,,True,,,25
+31,International Icons Signatures,Guillermo Ochoa,Mexico,,True,,,25
+33,International Icons Signatures,Rudi Voller,Germany,,True,,,25
+34,International Icons Signatures,Andreas Moller,Germany,,True,,,25
+35,International Icons Signatures,Ronaldo,Brazil,,True,,,25
+36,International Icons Signatures,Oliver Kahn,Germany,,True,,,25
+38,International Icons Signatures,Virgil van Dijk,Netherlands,,True,,,25
+40,International Icons Signatures,Oscar Ruggeri,Argentina,,True,,,25
+41,International Icons Signatures,Roberto Carlos,Brazil,,True,,,25
+42,International Icons Signatures,Marcel Desailly,France,,True,,,25
+43,International Icons Signatures,Edwin van der Sar,Netherlands,,True,,,25
+44,International Icons Signatures,Fernando Hierro,Spain,,True,,,25
+46,International Icons Signatures,Eric Cantona,France,,True,,,25
+47,International Icons Signatures,Rafael Marquez,Mexico,,True,,,25
+48,International Icons Signatures,Gary Lineker,England,,True,,,25
+49,International Icons Signatures,Patrick Vieira,France,,True,,,25
+1,Legendary Scripts,Ronaldo,Brazil,,True,,,25
+2,Legendary Scripts,Emilio Butragueno,Spain,,True,,,25
+3,Legendary Scripts,Tab Ramos,United States,,True,,,25
+5,Legendary Scripts,Landon Donovan,United States,,True,,,25
+6,Legendary Scripts,Ubaldo Fillol,Argentina,,True,,,25
+7,Legendary Scripts,Ruud Gullit,Netherlands,,True,,,25
+8,Legendary Scripts,Kaka,Brazil,,True,,,25
+9,Legendary Scripts,Karl-Heinz Rummenigge,Germany,,True,,,25
+10,Legendary Scripts,Oscar Ruggeri,Argentina,,True,,,25
+11,Legendary Scripts,Eric Cantona,France,,True,,,25
+12,Legendary Scripts,Claudio Lopez,Argentina,,True,,,25
+13,Legendary Scripts,Hugo Sanchez,Mexico,,True,,,25
+15,Legendary Scripts,Juan Cuadrado,Colombia,,True,,,25
+16,Legendary Scripts,Roberto Carlos,Brazil,,True,,,25
+17,Legendary Scripts,Tim Howard,United States,,True,,,25
+19,Legendary Scripts,Gary Lineker,England,,True,,,25
+20,Legendary Scripts,Peter Shilton,England,,True,,,25
+21,Legendary Scripts,Guillermo Ochoa,Mexico,,True,,,25
+22,Legendary Scripts,David Luiz,Brazil,,True,,,25
+25,Legendary Scripts,Wayne Rooney,England,,True,,,25
+26,Legendary Scripts,Xabi Alonso,Spain,,True,,,25
+27,Legendary Scripts,Alan Shearer,England,,True,,,25
+29,Legendary Scripts,Edwin van der Sar,Netherlands,,True,,,25
+31,Legendary Scripts,Enzo Francescoli,Uruguay,,True,,,25
+34,Legendary Scripts,Paul Breitner,Germany,,True,,,25
+35,Legendary Scripts,Manuel Neuer,Germany,,True,,,25
+36,Legendary Scripts,Claudio Caniggia,Argentina,,True,,,25
+37,Legendary Scripts,Zico,Brazil,,True,,,25
+38,Legendary Scripts,Marcel Desailly,France,,True,,,25
+39,Legendary Scripts,Pierre Littbarski,Germany,,True,,,25
+40,Legendary Scripts,Luis Figo,Portugal,,True,,,25
+41,Legendary Scripts,Juan Sebastian Veron,Argentina,,True,,,25
+42,Legendary Scripts,Fernando Hierro,Spain,,True,,,25
+43,Legendary Scripts,Carlos Salcido,Mexico,,True,,,25
+44,Legendary Scripts,Michael Ballack,Germany,,True,,,25
+45,Legendary Scripts,Michel Platini,France,,True,,,25
+46,Legendary Scripts,Bacary Sagna,France,,True,,,25
+47,Legendary Scripts,Brad Friedel,United States,,True,,,25
+48,Legendary Scripts,Oliver Kahn,Germany,,True,,,25
+49,Legendary Scripts,Oliver Bierhoff,Germany,,True,,,25
+50,Legendary Scripts,Bebeto,Brazil,,True,,,25
+2,Pitch Perfect Signatures,Julian Alvarez,Argentina,,True,,,25
+3,Pitch Perfect Signatures,Pavel Pardo,Mexico,,True,,,25
+4,Pitch Perfect Signatures,Tab Ramos,United States,,True,,,25
+5,Pitch Perfect Signatures,Leo Ostigard,Norway,,True,,,25
+9,Pitch Perfect Signatures,Eric Wynalda,United States,,True,,,25
+11,Pitch Perfect Signatures,Jurgen Klinsmann,Germany,,True,,,25
+12,Pitch Perfect Signatures,Luka Sucic,Croatia,,True,,,25
+13,Pitch Perfect Signatures,Josko Gvardiol,Croatia,,True,,,25
+14,Pitch Perfect Signatures,Tommy Conway,Scotland,,True,,,25
+15,Pitch Perfect Signatures,Andre,Brazil,,True,,,25
+16,Pitch Perfect Signatures,Formose Mendy,Senegal,,True,,,25
+17,Pitch Perfect Signatures,Ricardo Carvalho,Portugal,,True,,,25
+18,Pitch Perfect Signatures,Andrej Kramaric,Croatia,,True,,,25
+19,Pitch Perfect Signatures,Kily Gonzalez,Argentina,,True,,,25
+20,Pitch Perfect Signatures,Vanderson,Brazil,,True,,,25
+21,Pitch Perfect Signatures,Ze Roberto,Brazil,,True,,,25
+23,Pitch Perfect Signatures,Mario Pasalic,Croatia,,True,,,25
+24,Pitch Perfect Signatures,Julio Cruz,Argentina,,True,,,25
+25,Pitch Perfect Signatures,Jens Lehmann,Germany,,True,,,25
+26,Pitch Perfect Signatures,Pape Matar Sarr,Senegal,,True,,,25
+27,Pitch Perfect Signatures,Fabian Ruiz,Spain,,True,,,25
+28,Pitch Perfect Signatures,Willy Sagnol,France,,True,,,25
+29,Pitch Perfect Signatures,Mikel Oyarzabal,Spain,,True,,,25
+30,Pitch Perfect Signatures,Michael Ballack,Germany,,True,,,25
+31,Pitch Perfect Signatures,Teun Koopmeiners,Netherlands,,True,,,25
+32,Pitch Perfect Signatures,Frank Lampard,England,,True,,,25
+33,Pitch Perfect Signatures,Johnny Cardoso,United States,,True,,,25
+34,Pitch Perfect Signatures,Tecatito Corona,Mexico,,True,,,25
+36,Pitch Perfect Signatures,Tom Bischof,Germany,,True,,,25
+37,Pitch Perfect Signatures,Brad Friedel,United States,,True,,,25
+38,Pitch Perfect Signatures,Toni Schumacher,Germany,,True,,,25
+39,Pitch Perfect Signatures,Davinson Sanchez,Colombia,,True,,,25
+40,Pitch Perfect Signatures,Joao Gomes,Brazil,,True,,,25
+41,Pitch Perfect Signatures,Laurent Blanc,France,,True,,,25
+42,Pitch Perfect Signatures,Benjamin Henrichs,Germany,,True,,,25
+44,Pitch Perfect Signatures,Ilkay Gundogan,Germany,,True,,,25
+45,Pitch Perfect Signatures,Santi Cazorla,Spain,,True,,,25
+47,Pitch Perfect Signatures,Adam Wharton,England,,True,,,25
+48,Pitch Perfect Signatures,Andre Ayew,Ghana,,True,,,25
+49,Pitch Perfect Signatures,John Harkes,United States,,True,,,25
+50,Pitch Perfect Signatures,Joan Capdevila,Spain,,True,,,25
+1,Quad Auto Booklets,Kaka;Neymar Jr;Rivaldo;Zico,Brazil,,True,,,10
+2,Quad Auto Booklets,Erling Haaland;Kristian Thorstvedt;Kristoffer Ajer;Martin Odegaard,Norway,,True,,,3
+3,Quad Auto Booklets,Pele;Bebeto;Romario;Ronaldo,Brazil,,True,,,6
+6,Quad Auto Booklets,David Luiz;Lucas Beraldo;Marquinhos;Thiago Silva,Brazil,,True,,,10
+7,Quad Auto Booklets,Pavel Pardo;Claudio Suarez;Jorge Campos;Luis Hernandez,Mexico,,True,,,10
+8,Quad Auto Booklets,Sepp Maier;Manuel Neuer;Oliver Kahn;Toni Schumacher,Germany,,True,,,10
+10,Quad Auto Booklets,Lionel Messi;Julian Alvarez;Lautaro Martinez;Sergio Aguero,Argentina,,True,,,10
+11,Quad Auto Booklets,Robin van Persie;Dennis Bergkamp;Marco Van Basten;Patrick Kluivert,Netherlands,,True,,,10
+14,Quad Auto Booklets,Peter Shilton;Chris Waddle;Des Walker;Gary Lineker,England,,True,,,10
+15,Quad Auto Booklets,David Villa;Emilio Butragueno;Fernando Morientes;Fernando Torres,Spain,,True,,,10
+1,Team Logo Auto Booklets,Marco Van Basten,Netherlands,,True,,,10
+3,Team Logo Auto Booklets,Thierry Henry,France,,True,,,10
+5,Team Logo Auto Booklets,Kaka,Brazil,,True,,,10
+6,Team Logo Auto Booklets,Christian Pulisic,United States,,True,,,10
+7,Team Logo Auto Booklets,Phil Foden,England,,True,,,10
+8,Team Logo Auto Booklets,Rivaldo,Brazil,,True,,,10
+10,Team Logo Auto Booklets,Heung-Min Son,Korea Republic,,True,,,10
+11,Team Logo Auto Booklets,Xabi Alonso,Spain,,True,,,10
+12,Team Logo Auto Booklets,Michel Platini,France,,True,,,10
+13,Team Logo Auto Booklets,Olivier Giroud,France,,True,,,10
+15,Team Logo Auto Booklets,Ronaldinho,Brazil,,True,,,10
+16,Team Logo Auto Booklets,Patrick Vieira,France,,True,,,10
+17,Team Logo Auto Booklets,Clint Dempsey,United States,,True,,,10
+19,Team Logo Auto Booklets,Manuel Neuer,Germany,,True,,,10
+22,Team Logo Auto Booklets,Lamine Yamal,Spain,,True,,,1
+23,Team Logo Auto Booklets,Philipp Lahm,Germany,,True,,,10
+24,Team Logo Auto Booklets,Wayne Rooney,England,,True,,,10
+1,Timeless Teammates Auto Booklets,Franz Beckenbauer;Karl-Heinz Rummenigge,Germany,,True,,,10
+2,Timeless Teammates Auto Booklets,Carlos Tevez;Javier Saviola,Argentina,,True,,,10
+4,Timeless Teammates Auto Booklets,Josh Sargent;Eric Wynalda,United States,,True,,,10
+5,Timeless Teammates Auto Booklets,Bruno Guimaraes;Falcao,Brazil,,True,,,10
+6,Timeless Teammates Auto Booklets,Fermin Lopez;Samu Aghehowa,Spain,,True,,,10
+7,Timeless Teammates Auto Booklets,Landon Donovan;Claudio Reyna,United States,,True,,,10
+8,Timeless Teammates Auto Booklets,Lamine Camara;Pape Matar Sarr,Senegal,,True,,,10
+10,Timeless Teammates Auto Booklets,Cavan Sullivan;Quinn Sullivan,United States,,True,,,10
+11,Timeless Teammates Auto Booklets,Wayne Rooney;Michael Owen,England,,True,,,10
+14,Timeless Teammates Auto Booklets,Florian Wirtz;Jamal Musiala,Germany,,True,,,10
+15,Timeless Teammates Auto Booklets,Ayase Ueda;Takumi Minamino,Japan,,True,,,10
+16,Timeless Teammates Auto Booklets,Heung-Min Son;Kang-in Lee,Korea Republic,,True,,,10
+18,Timeless Teammates Auto Booklets,Pele;Endrick,Brazil,,True,,,6
+19,Timeless Teammates Auto Booklets,Harry Kane;Declan Rice,England,,True,,,10
+20,Timeless Teammates Auto Booklets,Eric Cantona;Jean-Pierre Papin,France,,True,,,10
+21,Timeless Teammates Auto Booklets,Alvaro Recoba;Enzo Francescoli,Uruguay,,True,,,10
+1,Vertical Patch Autographs,Lamine Yamal,Spain,,True,,,25
+6,Vertical Patch Autographs,Luka Sucic,Croatia,,True,,,25
+7,Vertical Patch Autographs,Pele,Brazil,,True,,,10
+10,Vertical Patch Autographs,Tecatito Corona,Mexico,,True,,,25
+11,Vertical Patch Autographs,Deniz Undav,Germany,,True,,,6
+12,Vertical Patch Autographs,David Luiz,Brazil,,True,,,3
+13,Vertical Patch Autographs,David Ospina,Colombia,,True,,,6
+15,Vertical Patch Autographs,Angel Di Maria,Argentina,,True,,,10
+16,Vertical Patch Autographs,Olivier Giroud,France,,True,,,6
+17,Vertical Patch Autographs,Adam Wharton,England,,True,,,25
+18,Vertical Patch Autographs,Radamel Falcao,Colombia,,True,,,3
+20,Vertical Patch Autographs,Lothar Matthaus,Germany,,True,,,6
+21,Vertical Patch Autographs,Davinson Sanchez,Colombia,,True,,,6
+22,Vertical Patch Autographs,Mario Pasalic,Croatia,,True,,,6
+23,Vertical Patch Autographs,Santi Cazorla,Spain,,True,,,6
+24,Vertical Patch Autographs,Eder Militao,Brazil,,True,,,25
+25,Vertical Patch Autographs,Ivan Perisic,Croatia,,True,,,25
+26,Vertical Patch Autographs,Philipp Lahm,Germany,,True,,,25
+28,Vertical Patch Autographs,Emiliano Martinez,Argentina,,True,,,3
+29,Vertical Patch Autographs,Weston McKennie,United States,,True,,,25
+30,Vertical Patch Autographs,Heung-Min Son,Korea Republic,,True,,,25
+31,Vertical Patch Autographs,Raul Jimenez,Mexico,,True,,,25
+32,Vertical Patch Autographs,Luka Modric,Croatia,,True,,,25
+33,Vertical Patch Autographs,Martin Zubimendi,Spain,,True,,,6
+35,Vertical Patch Autographs,Dani Olmo,Spain,,True,,,25
+36,Vertical Patch Autographs,John McGinn,Scotland,,True,,,6
+37,Vertical Patch Autographs,Sergino Dest,United States,,True,,,6
+39,Vertical Patch Autographs,Pape Matar Sarr,Senegal,,True,,,25
+40,Vertical Patch Autographs,Fabian Ruiz,Spain,,True,,,25
+41,Vertical Patch Autographs,William Saliba,France,,True,,,25
+42,Vertical Patch Autographs,Xabi Alonso,Spain,,True,,,25
+43,Vertical Patch Autographs,Ronaldinho,Brazil,,True,,,10
+44,Vertical Patch Autographs,Alphonso Davies,Canada,,True,,,25
+45,Vertical Patch Autographs,Andrej Kramaric,Croatia,,True,,,10
+46,Vertical Patch Autographs,Thomas Muller,Germany,,True,,,20
+47,Vertical Patch Autographs,Virgil van Dijk,Netherlands,,True,,,6
+48,Vertical Patch Autographs,Kristoffer Ajer,Norway,,True,,,5
+49,Vertical Patch Autographs,Leo Ostigard,Norway,,True,,,25
+50,Vertical Patch Autographs,Scott McKenna,Scotland,,True,,,6
+1,Brand Logos,Jude Bellingham,England,,,True,,1
+2,Brand Logos,Jurrien Timber,Netherlands,,,True,,1
+3,Brand Logos,Serge Gnabry,Germany,,,True,,1
+4,Brand Logos,Josko Gvardiol,Croatia,,,True,,1
+5,Brand Logos,Antonio Nusa,Norway,,,True,,1
+6,Brand Logos,Frenkie de Jong,Netherlands,,,True,,1
+7,Brand Logos,Desire Doue,France,,,True,,1
+8,Brand Logos,Lamine Yamal,Spain,,,True,,1
+9,Brand Logos,Folarin Balogun,United States,,,True,,1
+10,Brand Logos,Lionel Messi,Argentina,,,True,,1
+11,Brand Logos,Estevao,Brazil,,,True,,1
+12,Brand Logos,Ezri Konsa,England,,,True,,1
+13,Brand Logos,Julian Alvarez,Argentina,,,True,,1
+14,Brand Logos,Lennon Miller,Scotland,,,True,,1
+15,Brand Logos,Matt Freese,United States,,,True,,1
+16,Brand Logos,Nick Woltemade,Germany,,,True,,1
+17,Brand Logos,Nico Williams,Spain,,,True,,1
+18,Brand Logos,William Saliba,France,,,True,,1
+19,Brand Logos,Raphinha,Brazil,,,True,,1
+20,Brand Logos,Alexander Sorloth,Norway,,,True,,1
+1,Buttons,Clint Dempsey,United States,,,True,,1
+2,Buttons,Mesut Ozil,Germany,,,True,,1
+3,Buttons,Cristiano Ronaldo,Portugal,,,True,,1
+4,Buttons,Philipp Lahm,Germany,,,True,,1
+5,Buttons,Bruno Fernandes,Portugal,,,True,,1
+6,Buttons,Toni Kroos,Germany,,,True,,1
+7,Buttons,Rafael Leao,Portugal,,,True,,1
+8,Buttons,Tim Howard,United States,,,True,,1
+9,Buttons,Lukas Podolski,Germany,,,True,,1
+10,Buttons,Miroslav Klose,Germany,,,True,,1
+1,Dual Brand Logos,Ousmane Dembele;Michael Olise,France,,,True,,1
+2,Dual Brand Logos,Tanner Tessmann;Mark McKenzie,United States,,,True,,1
+3,Dual Brand Logos,Raphinha;Vini Jr.,Brazil,,,True,,1
+4,Dual Brand Logos,Vitinha;Joao Neves,Portugal,,,True,,1
+5,Dual Brand Logos,Virgil van Dijk;Micky van de Ven,Netherlands,,,True,,1
+6,Dual Brand Logos,Rayan Cherki;Malo Gusto,France,,,True,,1
+7,Dual Brand Logos,Miles Robinson;Max Arfsten,United States,,,True,,1
+8,Dual Brand Logos,Jamal Musiala;Florian Wirtz,Germany,,,True,,1
+9,Dual Brand Logos,Jude Bellingham;Trent Alexander-Arnold,England,,,True,,1
+10,Dual Brand Logos,Mike Maignan;Theo Hernandez,France,,,True,,1
+11,Dual Brand Logos,Lionel Messi;Rodrigo de Paul,Argentina,,,True,,1
+12,Dual Brand Logos,Dean Huijsen;Pau Cubarsi,Spain,,,True,,1
+13,Dual Brand Logos,Marcus Thuram;Hugo Ekitike,France,,,True,,1
+14,Dual Brand Logos,Declan Rice;Elliot Anderson,England,,,True,,1
+15,Dual Brand Logos,Alexis Mac Allister;Enzo Fernandez,Argentina,,,True,,1
+16,Dual Brand Logos,Jonathan David;Promise David,Canada,,,True,,1
+1,Dual Flawless Tags,Tim Ream;Sergino Dest,United States,,,True,,1
+2,Dual Flawless Tags,Cody Gakpo;Ryan Gravenberch,Netherlands,,,True,,1
+3,Dual Flawless Tags,Bukayo Saka;Jude Bellingham,England,,,True,,1
+4,Dual Flawless Tags,Bernardo Silva;Ruben Dias,Portugal,,,True,,1
+5,Dual Flawless Tags,N'Golo Kante;Manu Kone,France,,,True,,1
+6,Dual Flawless Tags,Andrej Kramaric;Franjo Ivanovic,Croatia,,,True,,1
+7,Dual Flawless Tags,Erling Haaland;Alexander Sorloth,Norway,,,True,,1
+8,Dual Flawless Tags,Serge Gnabry;Leroy Sane,Germany,,,True,,1
+9,Dual Flawless Tags,Thibaut Courtois;Senne Lammens,Belgium,,,True,,1
+10,Dual Flawless Tags,Ben Gannon-Doak;Lennon Miller,Scotland,,,True,,1
+1,Flawless Dual Patches,John McGinn,Scotland,,,True,,5
+2,Flawless Dual Patches,Franjo Ivanovic,Croatia,,,True,,25
+3,Flawless Dual Patches,Leroy Sane,Germany,,,True,,25
+4,Flawless Dual Patches,Folarin Balogun,United States,,,True,,19
+5,Flawless Dual Patches,Desire Doue,France,,,True,,5
+6,Flawless Dual Patches,Julian Alvarez,Argentina,,,True,,25
+8,Flawless Dual Patches,Kevin De Bruyne,Belgium,,,True,,25
+9,Flawless Dual Patches,Assan Ouedraogo,Germany,,,True,,25
+10,Flawless Dual Patches,Justin Kluivert,Netherlands,,,True,,25
+11,Flawless Dual Patches,Maghnes Akliouche,France,,,True,,5
+12,Flawless Dual Patches,Ruben Dias,Portugal,,,True,,15
+13,Flawless Dual Patches,Tim Ream,United States,,,True,,15
+14,Flawless Dual Patches,Achraf Hakimi,Morocco,,,True,,5
+15,Flawless Dual Patches,Malo Gusto,France,,,True,,25
+16,Flawless Dual Patches,Tajon Buchanan,Canada,,,True,,25
+17,Flawless Dual Patches,Gregor Kobel,Switzerland,,,True,,25
+18,Flawless Dual Patches,Aleksandar Pavlovic,Germany,,,True,,25
+19,Flawless Dual Patches,Jude Bellingham,England,,,True,,15
+20,Flawless Dual Patches,Jules Kounde,France,,,True,,5
+21,Flawless Dual Patches,Iliman Ndiaye,Senegal,,,True,,5
+22,Flawless Dual Patches,Kaoru Mitoma,Japan,,,True,,25
+23,Flawless Dual Patches,David Moller Wolfe,Norway,,,True,,5
+24,Flawless Dual Patches,Philipp Lienhart,Austria,,,True,,5
+26,Flawless Dual Patches,Max Arfsten,United States,,,True,,10
+27,Flawless Dual Patches,Michael Olise,France,,,True,,5
+28,Flawless Dual Patches,Ryan Christie,Scotland,,,True,,15
+29,Flawless Dual Patches,Wesley,Brazil,,,True,,15
+31,Flawless Dual Patches,Bart Verbruggen,Netherlands,,,True,,10
+32,Flawless Dual Patches,Cole Palmer,England,,,True,,25
+33,Flawless Dual Patches,Joao Neves,Portugal,,,True,,25
+34,Flawless Dual Patches,Nick Woltemade,Germany,,,True,,10
+35,Flawless Dual Patches,Franco Mastantuono,Argentina,,,True,,25
+36,Flawless Dual Patches,Santiago Gimenez,Mexico,,,True,,25
+37,Flawless Dual Patches,Raphinha,Brazil,,,True,,15
+38,Flawless Dual Patches,Domagoj Bradaric,Croatia,,,True,,15
+39,Flawless Dual Patches,Maximilian Mittelstadt,Germany,,,True,,25
+40,Flawless Dual Patches,Rodrygo,Brazil,,,True,,15
+41,Flawless Dual Patches,Lamine Yamal,Spain,,,True,,25
+42,Flawless Dual Patches,Tijjani Reijnders,Netherlands,,,True,,5
+43,Flawless Dual Patches,Yeremy Pino,Spain,,,True,,25
+44,Flawless Dual Patches,Stephen Eustaquio,Canada,,,True,,25
+45,Flawless Dual Patches,Karim Adeyemi,Germany,,,True,,25
+46,Flawless Dual Patches,Alex Baena,Spain,,,True,,25
+47,Flawless Dual Patches,Bruno Fernandes,Portugal,,,True,,25
+48,Flawless Dual Patches,N'Golo Kante,France,,,True,,5
+49,Flawless Dual Patches,Emiliano Martinez,Argentina,,,True,,25
+50,Flawless Dual Patches,Reece James,England,,,True,,25
+1,Flawless Materials,Virgil van Dijk,Netherlands,,,True,,5
+2,Flawless Materials,Angus Gunn,Scotland,,,True,,25
+3,Flawless Materials,Jamal Musiala,Germany,,,True,,25
+4,Flawless Materials,Min-Hyuk Yang,Korea Republic,,,True,,1
+5,Flawless Materials,Bernardo Silva,Portugal,,,True,,5
+6,Flawless Materials,Marin Pongracic,Croatia,,,True,,15
+7,Flawless Materials,Julian Ryerson,Norway,,,True,,25
+8,Flawless Materials,David Raum,Germany,,,True,,25
+9,Flawless Materials,Raphinha,Brazil,,,True,,15
+10,Flawless Materials,Jules Kounde,France,,,True,,5
+11,Flawless Materials,Sergino Dest,United States,,,True,,5
+12,Flawless Materials,Jude Bellingham,England,,,True,,25
+13,Flawless Materials,Rayan Cherki,France,,,True,,5
+14,Flawless Materials,Christoph Baumgartner,Austria,,,True,,5
+15,Flawless Materials,Julian Alvarez,Argentina,,,True,,25
+16,Flawless Materials,Alexander Sorloth,Norway,,,True,,5
+17,Flawless Materials,Malick Thiaw,Germany,,,True,,25
+18,Flawless Materials,Nico Paz,Argentina,,,True,,25
+19,Flawless Materials,Pedri,Spain,,,True,,25
+20,Flawless Materials,Manu Kone,France,,,True,,5
+21,Flawless Materials,Ryan Gravenberch,Netherlands,,,True,,25
+22,Flawless Materials,Leandro Trossard,Belgium,,,True,,25
+23,Flawless Materials,Ismael Kone,Canada,,,True,,25
+24,Flawless Materials,Estevao,Brazil,,,True,,15
+25,Flawless Materials,N'Golo Kante,France,,,True,,5
+26,Flawless Materials,Leroy Sane,Germany,,,True,,25
+27,Flawless Materials,Mikel Oyarzabal,Spain,,,True,,25
+28,Flawless Materials,Breel Embolo,Switzerland,,,True,,25
+30,Flawless Materials,Malo Gusto,France,,,True,,25
+31,Flawless Materials,Lyndon Dykes,Scotland,,,True,,25
+32,Flawless Materials,Brahim Diaz,Morocco,,,True,,5
+33,Flawless Materials,Leopold Querfeld,Austria,,,True,,5
+34,Flawless Materials,Kristian Thorstvedt,Norway,,,True,,25
+35,Flawless Materials,Darwin Nunez,Uruguay,,,True,,1
+36,Flawless Materials,Karim Adeyemi,Germany,,,True,,25
+37,Flawless Materials,Myles Lewis-Skelly,England,,,True,,25
+38,Flawless Materials,Michael Olise,France,,,True,,5
+39,Flawless Materials,Donyell Malen,Netherlands,,,True,,25
+40,Flawless Materials,Gio Reyna,United States,,,True,,15
+1,Flawless Patches,Malik Tillman,United States,,,True,,5
+2,Flawless Patches,Ezri Konsa,England,,,True,,25
+3,Flawless Patches,Eivind Helland,Norway,,,True,,19
+4,Flawless Patches,Hugo Ekitike,France,,,True,,5
+5,Flawless Patches,Estevao,Brazil,,,True,,15
+6,Flawless Patches,Dominik Kotarski,Croatia,,,True,,25
+7,Flawless Patches,Serge Gnabry,Germany,,,True,,25
+8,Flawless Patches,Giorgian de Arrascaeta,Uruguay,,,True,,1
+9,Flawless Patches,Jurrien Timber,Netherlands,,,True,,15
+10,Flawless Patches,Nicolas Jackson,Senegal,,,True,,5
+11,Flawless Patches,Dayot Upamecano,France,,,True,,5
+12,Flawless Patches,Cyle Larin,Canada,,,True,,25
+13,Flawless Patches,Ben Gannon-Doak,Scotland,,,True,,25
+14,Flawless Patches,Florian Wirtz,Germany,,,True,,25
+15,Flawless Patches,Enzo Fernandez,Argentina,,,True,,25
+16,Flawless Patches,Diogo Costa,Portugal,,,True,,15
+17,Flawless Patches,Marcel Sabitzer,Austria,,,True,,5
+18,Flawless Patches,Mark McKenzie,United States,,,True,,25
+19,Flawless Patches,Gabriel Martinelli,Brazil,,,True,,15
+20,Flawless Patches,Elliot Anderson,England,,,True,,25
+21,Flawless Patches,Cody Gakpo,Netherlands,,,True,,15
+22,Flawless Patches,Antonio Nusa,Norway,,,True,,25
+23,Flawless Patches,Nico Williams,Spain,,,True,,25
+24,Flawless Patches,Nick Woltemade,Germany,,,True,,25
+25,Flawless Patches,Declan Rice,England,,,True,,25
+26,Flawless Patches,Manu Kone,France,,,True,,5
+27,Flawless Patches,Lionel Messi,Argentina,,,True,,25
+28,Flawless Patches,Thibaut Courtois,Belgium,,,True,,25
+29,Flawless Patches,Theo Hernandez,France,,,True,,5
+30,Flawless Patches,Manuel Akanji,Switzerland,,,True,,25
+31,Flawless Patches,Gonzalo Plata,Ecuador,,,True,,9
+32,Flawless Patches,Ousmane Dembele,France,,,True,,5
+33,Flawless Patches,Martin Erlic,Croatia,,,True,,15
+34,Flawless Patches,Jamie Leweling,Germany,,,True,,25
+35,Flawless Patches,Vini Jr.,Brazil,,,True,,15
+36,Flawless Patches,Bilal El Khannouss,Morocco,,,True,,5
+37,Flawless Patches,Cristiano Ronaldo,Portugal,,,True,,25
+38,Flawless Patches,Maghnes Akliouche,France,,,True,,5
+39,Flawless Patches,Jan Paul van Hecke,Netherlands,,,True,,25
+40,Flawless Patches,Habib Diarra,Senegal,,,True,,5
+41,Flawless Patches,Felix Nmecha,Germany,,,True,,25
+42,Flawless Patches,Scott McKenna,Scotland,,,True,,25
+43,Flawless Patches,Rayan Cherki,France,,,True,,5
+44,Flawless Patches,Pedri,Spain,,,True,,25
+45,Flawless Patches,Patrick Berg,Norway,,,True,,5
+46,Flawless Patches,Vitinha,Portugal,,,True,,25
+47,Flawless Patches,Ferran Torres,Spain,,,True,,25
+48,Flawless Patches,Lautaro Martinez,Argentina,,,True,,25
+49,Flawless Patches,Marcus Thuram,France,,,True,,5
+50,Flawless Patches,Nathaniel Brown,Germany,,,True,,25
+1,Flawless Quad Patches,Andrej Kramaric,Croatia,,,True,,1
+2,Flawless Quad Patches,Frenkie de Jong,Netherlands,,,True,,25
+3,Flawless Quad Patches,Manu Kone,France,,,True,,5
+4,Flawless Quad Patches,Matt Freese,United States,,,True,,5
+5,Flawless Quad Patches,Leroy Sane,Germany,,,True,,25
+6,Flawless Quad Patches,Che Adams,Scotland,,,True,,5
+7,Flawless Quad Patches,Erling Haaland,Norway,,,True,,2
+8,Flawless Quad Patches,Jules Kounde,France,,,True,,5
+9,Flawless Quad Patches,Jeremy Doku,Belgium,,,True,,25
+10,Flawless Quad Patches,Tanner Tessmann,United States,,,True,,5
+11,Flawless Quad Patches,Josko Gvardiol,Croatia,,,True,,2
+12,Flawless Quad Patches,Serge Gnabry,Germany,,,True,,25
+13,Flawless Quad Patches,Ousmane Dembele,France,,,True,,5
+14,Flawless Quad Patches,Bukayo Saka,England,,,True,,5
+15,Flawless Quad Patches,Micky van de Ven,Netherlands,,,True,,5
+16,Flawless Quad Patches,Yassine Bounou,Morocco,,,True,,5
+17,Flawless Quad Patches,Jonathan David,Canada,,,True,,25
+18,Flawless Quad Patches,Daichi Kamada,Japan,,,True,,25
+19,Flawless Quad Patches,Lennon Miller,Scotland,,,True,,25
+20,Flawless Quad Patches,Francisco Trincao,Portugal,,,True,,25
+21,Flawless Quad Patches,Emmanuel Emegha,Netherlands,,,True,,5
+22,Flawless Quad Patches,Nico Schlotterbeck,Germany,,,True,,25
+23,Flawless Quad Patches,Miles Robinson,United States,,,True,,10
+24,Flawless Quad Patches,Lionel Messi,Argentina,,,True,,25
+25,Flawless Quad Patches,Hugo Ekitike,France,,,True,,5
+26,Flawless Quad Patches,Facundo Pellistri,Uruguay,,,True,,1
+27,Flawless Quad Patches,Thelo Aasgaard,Norway,,,True,,10
+28,Flawless Quad Patches,Lamine Yamal,Spain,,,True,,25
+29,Flawless Quad Patches,Martin Baturina,Croatia,,,True,,2
+30,Flawless Quad Patches,Maghnes Akliouche,France,,,True,,5
+1,Laces,Maxi Rodriguez,Argentina,,,True,,8
+2,Laces,Manuel Neuer,Germany,,,True,,2
+3,Laces,Memphis Depay,Netherlands,,,True,,2
+4,Laces,Clint Dempsey,United States,,,True,,3
+5,Laces,David Alaba,Austria,,,True,,6
+6,Laces,Bernardo Silva,Portugal,,,True,,1
+7,Laces,Robin van Persie,Netherlands,,,True,,3
+8,Laces,Dayot Upamecano,France,,,True,,2
+9,Laces,Giovani Lo Celso,Argentina,,,True,,2
+11,Laces,Carlos Vela,Mexico,,,True,,1
+12,Laces,Kieran Tierney,Scotland,,,True,,2
+13,Laces,Ivan Perisic,Croatia,,,True,,2
+14,Laces,Cristiano Ronaldo,Portugal,,,True,,1
+15,Laces,Didier Drogba,Ivory Coast,,,True,,3
+16,Laces,Nani,Portugal,,,True,,4
+17,Laces,David Ospina,Colombia,,,True,,2
+18,Laces,Joao Palhinha,Portugal,,,True,,2
+19,Laces,Steven Gerrard,England,,,True,,2
+20,Laces,Juan Cuadrado,Colombia,,,True,,4
+21,Laces,Lionel Messi,Argentina,,,True,,1
+22,Laces,Thiago Silva,Brazil,,,True,,2
+23,Laces,Kyle Walker,England,,,True,,4
+24,Laces,Wesley Sneijder,Netherlands,,,True,,4
+25,Laces,Christian Pulisic,United States,,,True,,2
+26,Laces,Lukas Podolski,Germany,,,True,,2
+27,Laces,Edinson Cavani,Uruguay,,,True,,2
+28,Laces,Radamel Falcao,Colombia,,,True,,1
+29,Laces,Mikel Oyarzabal,Spain,,,True,,1
+30,Laces,Dirk Kuyt,Netherlands,,,True,,3
+31,Laces,Billy Gilmour,Scotland,,,True,,2
+32,Laces,Thibaut Courtois,Belgium,,,True,,2
+33,Laces,Joao Neves,Portugal,,,True,,1
+34,Laces,David Villa,Spain,,,True,,1
+35,Laces,Djibril Cisse,France,,,True,,2
+36,Laces,Olivier Giroud,France,,,True,,2
+37,Laces,Yeremy Pino,Spain,,,True,,1
+38,Laces,Weston McKennie,United States,,,True,,2
+40,Laces,Marcus Rashford,England,,,True,,2
+41,Laces,Teun Koopmeiners,Netherlands,,,True,,1
+43,Laces,Joshua Kimmich,Germany,,,True,,1
+44,Laces,Kevin De Bruyne,Belgium,,,True,,2
+45,Laces,Luka Modric,Croatia,,,True,,1
+46,Laces,Eduardo Camavinga,France,,,True,,1
+48,Laces,Javier Mascherano,Argentina,,,True,,2
+49,Laces,Thomas Muller,Germany,,,True,,4
+50,Laces,Santi Cazorla,Spain,,,True,,2
+1,Sole of the Game,Marko Arnautovic,Austria,,,True,,10
+2,Sole of the Game,Marcus Rashford,England,,,True,,10
+3,Sole of the Game,Neymar Jr,Brazil,,,True,,10
+4,Sole of the Game,Radamel Falcao,Colombia,,,True,,10
+5,Sole of the Game,Clint Dempsey,United States,,,True,,10
+6,Sole of the Game,Manuel Neuer,Germany,,,True,,10
+8,Sole of the Game,Juan Cuadrado,Colombia,,,True,,10
+9,Sole of the Game,Wesley Sneijder,Netherlands,,,True,,10
+10,Sole of the Game,Kevin De Bruyne,Belgium,,,True,,10
+11,Sole of the Game,David Villa,Spain,,,True,,10
+12,Sole of the Game,Steven Gerrard,England,,,True,,10
+13,Sole of the Game,Eduardo Camavinga,France,,,True,,6
+14,Sole of the Game,Thomas Muller,Germany,,,True,,10
+15,Sole of the Game,Joao Neves,Portugal,,,True,,10
+16,Sole of the Game,Yerry Mina,Colombia,,,True,,10
+17,Sole of the Game,Federico Valverde,Uruguay,,,True,,10
+18,Sole of the Game,David Alaba,Austria,,,True,,10
+19,Sole of the Game,Wayne Rooney,England,,,True,,10
+20,Sole of the Game,Robin van Persie,Netherlands,,,True,,10
+21,Sole of the Game,Mario Gotze,Germany,,,True,,10
+22,Sole of the Game,Yunus Musah,United States,,,True,,3
+23,Sole of the Game,Joao Palhinha,Portugal,,,True,,10
+24,Sole of the Game,Teun Koopmeiners,Netherlands,,,True,,8
+25,Sole of the Game,Heung-Min Son,Korea Republic,,,True,,10
+26,Sole of the Game,David Ospina,Colombia,,,True,,10
+27,Sole of the Game,Santi Cazorla,Spain,,,True,,10
+28,Sole of the Game,Weston McKennie,United States,,,True,,10
+29,Sole of the Game,Lionel Messi,Argentina,,,True,,1
+30,Sole of the Game,Memphis Depay,Netherlands,,,True,,10
+31,Sole of the Game,Benjamin Henrichs,Germany,,,True,,10
+32,Sole of the Game,Mikel Merino,Spain,,,True,,8
+33,Sole of the Game,Oscar Bobb,Norway,,,True,,10
+34,Sole of the Game,Victor Guzman,Mexico,,,True,,10
+35,Sole of the Game,Luka Modric,Croatia,,,True,,10
+36,Sole of the Game,Stefan de Vrij,Netherlands,,,True,,10
+37,Sole of the Game,Ivan Perisic,Croatia,,,True,,10
+38,Sole of the Game,Christian Pulisic,United States,,,True,,10
+39,Sole of the Game,Joshua Kimmich,Germany,,,True,,10
+40,Sole of the Game,Olivier Giroud,France,,,True,,8
+41,Sole of the Game,Henry Martin,Mexico,,,True,,8
+42,Sole of the Game,Dirk Kuyt,Netherlands,,,True,,10
+43,Sole of the Game,Kieran Tierney,Scotland,,,True,,10
+44,Sole of the Game,Cristiano Ronaldo,Portugal,,,True,,7
+45,Sole of the Game,Philipp Lahm,Germany,,,True,,10
+46,Sole of the Game,Sergino Dest,United States,,,True,,10
+47,Sole of the Game,Djibril Cisse,France,,,True,,10
+48,Sole of the Game,Joao Felix,Portugal,,,True,,2
+49,Sole of the Game,Che Adams,Scotland,,,True,,10
+50,Sole of the Game,Conor Gallagher,England,,,True,,10
+1,Team Logos,Frenkie de Jong,Netherlands,,,True,,1
+2,Team Logos,Michael Olise,France,,,True,,1
+3,Team Logos,Lautaro Martinez,Argentina,,,True,,1
+4,Team Logos,Gio Reyna,United States,,,True,,1
+5,Team Logos,Malik Tillman,United States,,,True,,1
+6,Team Logos,Morgan Rogers,England,,,True,,1
+7,Team Logos,Vini Jr.,Brazil,,,True,,1
+8,Team Logos,Ryan Christie,Scotland,,,True,,1
+9,Team Logos,Antonio Nusa,Norway,,,True,,1
+10,Team Logos,Cristiano Ronaldo,Portugal,,,True,,1
+11,Team Logos,Bukayo Saka,England,,,True,,1
+12,Team Logos,Mike Maignan,France,,,True,,1
+13,Team Logos,Pedri,Spain,,,True,,1
+14,Team Logos,Kai Havertz,Germany,,,True,,1
+15,Team Logos,Rodrygo,Brazil,,,True,,1
+1,Team Trio Materials,Folarin Balogun;Malik Tillman;Sergino Dest,United States,,,True,,5
+2,Team Trio Materials,Micky van de Ven;Jan Paul van Hecke;Jurrien Timber,Netherlands,,,True,,5
+3,Team Trio Materials,Ayoub El Kaabi;Neil El Aynaoui;Yassine Bounou,Morocco,,,True,,25
+4,Team Trio Materials,Maximilian Mittelstadt;Jonathan Tah;Ridle Baku,Germany,,,True,,25
+5,Team Trio Materials,Bukayo Saka;Eberechi Eze;Noni Madueke,England,,,True,,25
+6,Team Trio Materials,Lionel Messi;Julian Alvarez;Lautaro Martinez,Argentina,,,True,,25
+7,Team Trio Materials,Theo Hernandez;Dayot Upamecano;Malo Gusto,France,,,True,,25
+8,Team Trio Materials,Mikel Oyarzabal;Ferran Torres;Samu Aghehowa,Spain,,,True,,25
+9,Team Trio Materials,Casemiro;Alisson Becker;Marquinhos,Brazil,,,True,,10
+10,Team Trio Materials,Marc-Andre ter Stegen;Alexander Nubel;Oliver Baumann,Germany,,,True,,25
+11,Team Trio Materials,Tim Ream;Mark McKenzie;Miles Robinson,United States,,,True,,10
+12,Team Trio Materials,Cristiano Ronaldo;Bernardo Silva;Bruno Fernandes,Portugal,,,True,,25
+13,Team Trio Materials,John Stones;Marc Guehi;Nico O'Reilly,England,,,True,,25
+14,Team Trio Materials,Frenkie de Jong;Ryan Gravenberch;Tijjani Reijnders,Netherlands,,,True,,25
+15,Team Trio Materials,Senne Lammens;Joaquin Seys;Malick Fofana,Belgium,,,True,,25
+16,Team Trio Materials,Marko Arnautovic;David Alaba;Marcel Sabitzer,Austria,,,True,,5
+17,Team Trio Materials,Rodrigo de Paul;Alexis Mac Allister;Enzo Fernandez,Argentina,,,True,,25
+18,Team Trio Materials,Bradley Barcola;Desire Doue;Warren Zaire-Emery,France,,,True,,25
+19,Team Trio Materials,Pedri;Lamine Yamal;Pau Cubarsi,Spain,,,True,,25
+20,Team Trio Materials,Antonio Rudiger;Malick Thiaw;Waldemar Anton,Germany,,,True,,25
+21,Team Trio Materials,Max Arfsten;Gio Reyna;Tanner Tessmann,United States,,,True,,10
+22,Team Trio Materials,Ismaila Sarr;Mamadou Sarr;Pape Matar Sarr,Senegal,,,True,,25
+24,Team Trio Materials,Jordan Pickford;Dean Henderson;James Trafford,England,,,True,,25
+25,Team Trio Materials,Marcus Thuram;Mike Maignan;Theo Hernandez,France,,,True,,25
+26,Team Trio Materials,Nico Williams;Lamine Yamal;Pedri,Spain,,,True,,25
+27,Team Trio Materials,Gabriel Jesus;Gabriel;Gabriel Martinelli,Brazil,,,True,,25
+28,Team Trio Materials,Cristiano Ronaldo;Joao Cancelo;Ruben Dias,Portugal,,,True,,25
+29,Team Trio Materials,Leandro Trossard;Jeremy Doku;Lois Openda,Belgium,,,True,,25
+30,Team Trio Materials,Assan Ouedraogo;Lennart Karl;Said El Mala,Germany,,,True,,25
+1,2014 Flawless Flashback,Leon Goretzka,Germany,,,,,20
+2,2014 Flawless Flashback,Wilfried Singo,Ivory Coast,,,,,20
+3,2014 Flawless Flashback,Ousmane Dembele,France,,,,,20
+4,2014 Flawless Flashback,Julian Alvarez,Argentina,,,,,20
+5,2014 Flawless Flashback,Erling Haaland,Norway,,,,,20
+6,2014 Flawless Flashback,Kendry Paez,Ecuador,,,,,20
+7,2014 Flawless Flashback,Deniz Undav,Germany,,,,,20
+8,2014 Flawless Flashback,Bukayo Saka,England,,,,,20
+9,2014 Flawless Flashback,Ronald Araujo,Uruguay,,,,,20
+10,2014 Flawless Flashback,Vini Jr.,Brazil,,,,,20
+11,2014 Flawless Flashback,Bruno Fernandes,Portugal,,,,,20
+12,2014 Flawless Flashback,Kamaldeen Sulemana,Ghana,,,,,20
+13,2014 Flawless Flashback,Desire Doue,France,,,,,20
+14,2014 Flawless Flashback,Lamine Yamal,Spain,,,,,20
+15,2014 Flawless Flashback,Billy Gilmour,Scotland,,,,,20
+16,2014 Flawless Flashback,Nico Schlotterbeck,Germany,,,,,20
+17,2014 Flawless Flashback,Raphinha,Brazil,,,,,20
+18,2014 Flawless Flashback,Piero Hincapie,Ecuador,,,,,20
+19,2014 Flawless Flashback,Pedri,Spain,,,,,20
+20,2014 Flawless Flashback,Lionel Messi,Argentina,,,,,20
+21,2014 Flawless Flashback,Martin Odegaard,Norway,,,,,20
+22,2014 Flawless Flashback,Cristiano Ronaldo,Portugal,,,,,20
+23,2014 Flawless Flashback,Kylian Mbappe,France,,,,,20
+24,2014 Flawless Flashback,Jude Bellingham,England,,,,,20
+25,2014 Flawless Flashback,Christian Pulisic,United States,,,,,20
+1,FIFA Logo Gems,FIFA,,,,,,1
+1,Flawless Legends,Diego Maradona,Argentina,,,,,20
+2,Flawless Legends,Jorge Campos,Mexico,,,,,20
+3,Flawless Legends,Dennis Bergkamp,Netherlands,,,,,20
+4,Flawless Legends,Alan Shearer,England,,,,,20
+5,Flawless Legends,Franz Beckenbauer,Germany,,,,,20
+6,Flawless Legends,Michel Platini,France,,,,,20
+7,Flawless Legends,Luis Figo,Portugal,,,,,20
+8,Flawless Legends,Xabi Alonso,Spain,,,,,20
+9,Flawless Legends,Ronaldo,Brazil,,,,,20
+10,Flawless Legends,Pele,Brazil,,,,,20
+11,Flawless Legends,Miroslav Klose,Germany,,,,,20
+12,Flawless Legends,Gabriel Batistuta,Argentina,,,,,20
+13,Flawless Legends,David Silva,Spain,,,,,20
+14,Flawless Legends,Romario,Brazil,,,,,20
+15,Flawless Legends,Robin van Persie,Netherlands,,,,,20
+16,Flawless Legends,Thierry Henry,France,,,,,20
+17,Flawless Legends,Andres Iniesta,Spain,,,,,20
+18,Flawless Legends,Edinson Cavani,Uruguay,,,,,20
+19,Flawless Legends,Wayne Rooney,England,,,,,20
+20,Flawless Legends,Manuel Neuer,Germany,,,,,20
+21,Flawless Legends,Wesley Sneijder,Netherlands,,,,,20
+22,Flawless Legends,Zinedine Zidane,France,,,,,20
+23,Flawless Legends,Luis Suarez,Uruguay,,,,,20
+24,Flawless Legends,Cristiano Ronaldo,Portugal,,,,,20
+25,Flawless Legends,Lionel Messi,Argentina,,,,,20
+1,Team Badges,Canada,,,,,,1
+2,Team Badges,Mexico,,,,,,1
+3,Team Badges,United States,,,,,,1
+4,Team Badges,Japan,,,,,,1
+5,Team Badges,Argentina,,,,,,1
+6,Team Badges,Korea Republic,,,,,,1
+7,Team Badges,Brazil,,,,,,1
+8,Team Badges,England,,,,,,1
+9,Team Badges,France,,,,,,1
+10,Team Badges,Portugal,,,,,,1
+11,Team Badges,Germany,,,,,,1
+12,Team Badges,Spain,,,,,,1
+1,Tournament Logos,FIFA World Cup 1970,,,,,,1
+2,Tournament Logos,FIFA World Cup 1974,,,,,,1
+3,Tournament Logos,FIFA World Cup 1978,,,,,,1
+4,Tournament Logos,FIFA World Cup 1982,,,,,,1
+5,Tournament Logos,FIFA World Cup 1986,,,,,,1
+6,Tournament Logos,FIFA World Cup 1990,,,,,,1
+7,Tournament Logos,FIFA World Cup 1994,,,,,,1
+8,Tournament Logos,FIFA World Cup 1998,,,,,,1
+9,Tournament Logos,FIFA World Cup 2002,,,,,,1
+10,Tournament Logos,FIFA World Cup 2006,,,,,,1
+11,Tournament Logos,FIFA World Cup 2010,,,,,,1
+12,Tournament Logos,FIFA World Cup 2014,,,,,,1
+13,Tournament Logos,FIFA World Cup 2018,,,,,,1
+14,Tournament Logos,FIFA World Cup 2022,,,,,,1
+15,Tournament Logos,FIFA World Cup 2026,,,,,,1
+1,Trophy Gems,World Cup Trophy,,,,,,1
