@@ -1,0 +1,629 @@
+card_number,subset,players,team,is_rookie,is_autograph,is_relic,notes,sport
+AOF-AG,Atlas of Relics,Alejandro Grimaldo,Bayer 04 Leverkusen,False,False,True,,Soccer
+AOF-AN,Atlas of Relics,Antonio Nusa,RB Leipzig,False,False,True,,Soccer
+AOF-AR,Atlas of Relics,Arjen Robben,FC Bayern München,False,False,True,,Soccer
+AOF-CH,Atlas of Relics,Chema,VfB Stuttgart,True,False,True,,Soccer
+AOF-CK,Atlas of Relics,Christian Kofane,Bayer 04 Leverkusen,True,False,True,,Soccer
+AOF-CU,Atlas of Relics,Can Uzun,Eintracht Frankfurt,False,False,True,,Soccer
+AOF-EB,Atlas of Relics,Ezechiel Banzuzi,RB Leipzig,True,False,True,,Soccer
+AOF-EH,Atlas of Relics,Erling Haaland,Borussia Dortmund,False,False,True,,Soccer
+AOF-EP,Atlas of Relics,Ernest Poku,Bayer 04 Leverkusen,True,False,True,,Soccer
+AOF-FA,Atlas of Relics,Fisnik Asllani,TSG Hoffenheim,True,False,True,,Soccer
+AOF-FJ,Atlas of Relics,Finn Jeltsch,VfB Stuttgart,True,False,True,,Soccer
+AOF-FW,Atlas of Relics,Florian Wirtz,Bayer 04 Leverkusen,False,False,True,,Soccer
+AOF-HK,Atlas of Relics,Harry Kane,FC Bayern München,False,False,True,,Soccer
+AOF-IM,Atlas of Relics,Ibrahim Maza,Bayer 04 Leverkusen,False,False,True,,Soccer
+AOF-JB,Atlas of Relics,Jobe Bellingham,Borussia Dortmund,True,False,True,,Soccer
+AOF-JM,Atlas of Relics,Jamal Musiala,FC Bayern München,False,False,True,,Soccer
+AOF-KC,Atlas of Relics,Karim Coulibaly,SV Werder Bremen,True,False,True,,Soccer
+AOF-KP,Atlas of Relics,Kacper Potulski,1. FSV Mainz 05,True,False,True,,Soccer
+AOF-LD,Atlas of Relics,Luis Díaz,FC Bayern München,False,False,True,,Soccer
+AOF-LK,Atlas of Relics,Lennart Karl,FC Bayern München,True,False,True,,Soccer
+AOF-LV,Atlas of Relics,Luka Vušković,Hamburger SV,True,False,True,,Soccer
+AOF-MO,Atlas of Relics,Michael Olise,FC Bayern München,False,False,True,,Soccer
+AOF-MT,Atlas of Relics,Malik Tillman,Bayer 04 Leverkusen,False,False,True,,Soccer
+AOF-NA,Atlas of Relics,Nadiem Amiri,1. FSV Mainz 05,False,False,True,,Soccer
+AOF-NS,Atlas of Relics,Nico Schlotterbeck,Borussia Dortmund,False,False,True,,Soccer
+AOF-NW,Atlas of Relics,Nick Woltemade,VfB Stuttgart,False,False,True,,Soccer
+AOF-RC,Atlas of Relics,Rômulo Cardoso,RB Leipzig,True,False,True,,Soccer
+AOF-SEM,Atlas of Relics,Saïd El Mala,1. FC Köln,True,False,True,,Soccer
+AOF-YD,Atlas of Relics,Yan Diomande,RB Leipzig,True,False,True,,Soccer
+ARG-LK,Autographed Relics of the Game,Lennart Karl,FC Bayern München,True,True,True,,Soccer
+ARG-LV,Autographed Relics of the Game,Luka Vušković,Hamburger SV,True,True,True,,Soccer
+ARG-BT,Autographed Relics of the Game,Bazoumana Touré,TSG Hoffenheim,True,True,True,,Soccer
+ARG-YD,Autographed Relics of the Game,Yan Diomande,RB Leipzig,True,True,True,,Soccer
+ARG-JB,Autographed Relics of the Game,Jobe Bellingham,Borussia Dortmund,True,True,True,,Soccer
+ARG-FA,Autographed Relics of the Game,Fisnik Asllani,TSG Hoffenheim,True,True,True,,Soccer
+ARG-CK,Autographed Relics of the Game,Christian Kofane,Bayer 04 Leverkusen,True,True,True,,Soccer
+ARG-SEM,Autographed Relics of the Game,Saïd El Mala,1. FC Köln,True,True,True,,Soccer
+ARG-CH,Autographed Relics of the Game,Chema,VfB Stuttgart,True,True,True,,Soccer
+ARG-AD,Autographed Relics of the Game,Adam Daghim,VfL Wolfsburg,False,True,True,,Soccer
+ARG-AO,Autographed Relics of the Game,Assan Ouédraogo,RB Leipzig,False,True,True,,Soccer
+ARG-OD,Autographed Relics of the Game,Ousmane Diallo,Borussia Dortmund,True,True,True,,Soccer
+ARG-IA,Autographed Relics of the Game,Ilyas Ansah,1. FC Union Berlin,False,True,True,,Soccer
+ARG-FB,Autographed Relics of the Game,Fabio Baldé,Hamburger SV,True,True,True,,Soccer
+ARG-EB,Autographed Relics of the Game,Ezechiel Banzuzi,RB Leipzig,True,True,True,,Soccer
+ARG-CU,Autographed Relics of the Game,Can Uzun,Eintracht Frankfurt,False,True,True,,Soccer
+ARG-MT,Autographed Relics of the Game,Malik Tillman,Bayer 04 Leverkusen,False,True,True,,Soccer
+ARG-JM,Autographed Relics of the Game,Jamal Musiala,FC Bayern München,False,True,True,,Soccer
+ARG-KK,Autographed Relics of the Game,Kenan Karaman,FC Schalke 04,False,True,True,,Soccer
+ARG-AK,Autographed Relics of the Game,Ansgar Knauff,Eintracht Frankfurt,False,True,True,,Soccer
+ARG-PL,Autographed Relics of the Game,Philipp Lahm,FC Bayern München,False,True,True,,Soccer
+ARG-RL,Autographed Relics of the Game,Robert Lewandowski,FC Bayern München,False,True,True,,Soccer
+ARG-DP,Autographed Relics of the Game,Dzenan Pejcinovic,VfL Wolfsburg,False,True,True,,Soccer
+ARG-GP,Autographed Relics of the Game,Grischa Prömel,TSG Hoffenheim,False,True,True,,Soccer
+ARG-DS,Autographed Relics of the Game,Derry Scherhant,Sport-Club Freiburg,False,True,True,,Soccer
+ARG-JS,Autographed Relics of the Game,Josip Stanišić,FC Bayern München,False,True,True,,Soccer
+ARG-AS,Autographed Relics of the Game,Angelo Stiller,VfB Stuttgart,False,True,True,,Soccer
+ARG-NW,Autographed Relics of the Game,Nelson Weiper,1. FSV Mainz 05,False,True,True,,Soccer
+ARG-PW,Autographed Relics of the Game,Patrick Wimmer,VfL Wolfsburg,False,True,True,,Soccer
+ARG-GX,Autographed Relics of the Game,Granit Xhaka,Bayer 04 Leverkusen,False,True,True,,Soccer
+ARG-CB,Autographed Relics of the Game,Christoph Baumgartner,RB Leipzig,False,True,True,,Soccer
+ROG-AA,Relics of the Game,Ayoube Amaimouni-Echghouyab,Eintracht Frankfurt,True,False,True,,Soccer
+ROG-AG,Relics of the Game,Aleix García,Bayer 04 Leverkusen,False,False,True,,Soccer
+ROG-AK,Relics of the Game,Andrej Kramarić,TSG Hoffenheim,False,False,True,,Soccer
+ROG-AR,Relics of the Game,Alexander Røssing-Lelesiit,Hamburger SV,True,False,True,,Soccer
+ROG-CB,Relics of the Game,Christoph Baumgartner,RB Leipzig,False,False,True,,Soccer
+ROG-CZ,Relics of the Game,Christian Ziege,FC Bayern München,False,False,True,,Soccer
+ROG-DU,Relics of the Game,Deniz Undav,VfB Stuttgart,False,False,True,,Soccer
+ROG-HC,Relics of the Game,Hakan Çalhanoğlu,Bayer 04 Leverkusen,False,False,True,,Soccer
+ROG-IA,Relics of the Game,Ilyas Ansah,1. FC Union Berlin,False,False,True,,Soccer
+ROG-JB,Relics of the Game,Jörg Butt,Hamburger SV,False,False,True,,Soccer
+ROG-JK,Relics of the Game,Joshua Kimmich,FC Bayern München,False,False,True,,Soccer
+ROG-JKA,Relics of the Game,Jakub Kamiński,1. FC Köln,False,False,True,,Soccer
+ROG-JL,Relics of the Game,Jamie Leweling,VfB Stuttgart,False,False,True,,Soccer
+ROG-KK,Relics of the Game,Kenan Karaman,FC Schalke 04,False,False,True,,Soccer
+ROG-LQ,Relics of the Game,Leopold Querfeld,1. FC Union Berlin,False,False,True,,Soccer
+ROG-MA,Relics of the Game,Mohammed Amoura,VfL Wolfsburg,False,False,True,,Soccer
+ROG-MB,Relics of the Game,Maximilian Beier,Borussia Dortmund,False,False,True,,Soccer
+ROG-MG,Relics of the Game,Mario Gómez,VfB Stuttgart,False,False,True,,Soccer
+ROG-MH,Relics of the Game,Mats Hummels,Borussia Dortmund,False,False,True,,Soccer
+ROG-OD,Relics of the Game,Ousmane Dembélé,Borussia Dortmund,False,False,True,,Soccer
+ROG-OH,Relics of the Game,Oscar Højlund,Eintracht Frankfurt,False,False,True,,Soccer
+ROG-PW,Relics of the Game,Patrick Wimmer,VfL Wolfsburg,False,False,True,,Soccer
+ROG-RA,Relics of the Game,Robert Andrich,Bayer 04 Leverkusen,False,False,True,,Soccer
+ROG-SE,Relics of the Game,Stefan Effenberg,FC Bayern München,False,False,True,,Soccer
+ROG-TG,Relics of the Game,Theofanis Gekas,VfL Bochum 1848,False,False,True,,Soccer
+TEA-AM,Tessera Autographs,Alexander Meier,Eintracht Frankfurt,False,True,False,,Soccer
+TEA-DM,Tessera Autographs,Dieter Müller,1. FC Köln,False,True,False,,Soccer
+TEA-EB,Tessera Autographs,Erich Beer,Hertha BSC,False,True,False,,Soccer
+TEA-ES,Tessera Autographs,Ebbe Sand,FC Schalke 04,False,True,False,,Soccer
+TEA-FM,Tessera Autographs,Felix Magath,Hamburger SV,False,True,False,,Soccer
+TEA-HGS,Tessera Autographs,Hans-Georg Schwarzenbeck,FC Bayern München,False,True,False,,Soccer
+TEA-JB,Tessera Autographs,Jörg Butt,Bayer 04 Leverkusen,False,True,False,,Soccer
+TEA-JM,Tessera Autographs,Johan Micoud,SV Werder Bremen,False,True,False,,Soccer
+TEA-KF,Tessera Autographs,Klaus Fischer,FC Schalke 04,False,True,False,,Soccer
+TEA-KJH,Tessera Autographs,Klaas-Jan Huntelaar,FC Schalke 04,False,True,False,,Soccer
+TEA-MB,Tessera Autographs,Michael Ballack,FC Bayern München,False,True,False,,Soccer
+TEA-MBA,Tessera Autographs,Mario Basler,FC Bayern München,False,True,False,,Soccer
+TEA-MBO,Tessera Autographs,Marcelo Bordon,FC Schalke 04,False,True,False,,Soccer
+TEA-MG,Tessera Autographs,Mario Gómez,VfB Stuttgart,False,True,False,,Soccer
+TEA-MM,Tessera Autographs,Marek Mintál,1. FC Nürnberg,False,True,False,,Soccer
+TEA-OH,Tessera Autographs,Owen Hargreaves,FC Bayern München,False,True,False,,Soccer
+TEA-SB,Tessera Autographs,Sergej Barbarez,Hamburger SV,False,True,False,,Soccer
+TEA-SKI,Tessera Autographs,Stefan Kießling,Bayer 04 Leverkusen,False,True,False,,Soccer
+TEA-TF,Tessera Autographs,Torsten Frings,SV Werder Bremen,False,True,False,,Soccer
+TEA-TG,Tessera Autographs,Theofanis Gekas,VfL Bochum 1848,False,True,False,,Soccer
+TA-AI,True Autographs,Arijon Ibrahimović,1. FC Heidenheim 1846,False,True,False,,Soccer
+TA-AIL,True Autographs,Andrej Ilić,1. FC Union Berlin,True,True,False,,Soccer
+TA-AK,True Autographs,Arnaud Kalimuendo,Eintracht Frankfurt,False,True,False,,Soccer
+TA-AKA,True Autographs,Atakan Karazor,VfB Stuttgart,False,True,False,,Soccer
+TA-ARL,True Autographs,Alexander Røssing-Lelesiit,Hamburger SV,True,True,False,,Soccer
+TA-CE,True Autographs,Christian Eriksen,VfL Wolfsburg,False,True,False,,Soccer
+TA-CI,True Autographs,Cyriaque Irié,Sport-Club Freiburg,True,True,False,,Soccer
+TA-DU,True Autographs,Deniz Undav,VfB Stuttgart,False,True,False,,Soccer
+TA-ED,True Autographs,Eren Dinkçi,1. FC Heidenheim 1846,False,True,False,,Soccer
+TA-FH,True Autographs,Franck Honorat,Borussia Mönchengladbach,False,True,False,,Soccer
+TA-FR,True Autographs,Fabian Rieder,FC Augsburg,False,True,False,,Soccer
+TA-FS,True Autographs,Fábio Silva,Borussia Dortmund,False,True,False,,Soccer
+TA-FV,True Autographs,Fábio Vieira,Hamburger SV,False,True,False,,Soccer
+TA-GP,True Autographs,Grischa Prömel,TSG Hoffenheim,False,True,False,,Soccer
+TA-GR,True Autographs,Giovanni Reyna,Borussia Mönchengladbach,False,True,False,,Soccer
+TA-HK,True Autographs,Harry Kane,FC Bayern München,False,True,False,,Soccer
+TA-HT,True Autographs,Haris Tabaković,Borussia Mönchengladbach,False,True,False,,Soccer
+TA-IJ,True Autographs,Ísak Jóhannesson,1. FC Köln,False,True,False,,Soccer
+TA-JB,True Autographs,Julian Brandt,Borussia Dortmund,False,True,False,,Soccer
+TA-JCF,True Autographs,Joel Chima Fujita,FC St. Pauli,False,True,False,,Soccer
+TA-JI,True Autographs,Jackson Irvine,FC St. Pauli,False,True,False,,Soccer
+TA-JM,True Autographs,Jamal Musiala,FC Bayern München,False,True,False,,Soccer
+TA-KP,True Autographs,Kacper Potulski,1. FSV Mainz 05,True,True,False,,Soccer
+TA-LD,True Autographs,Luis Díaz,FC Bayern München,False,True,False,,Soccer
+TA-LQ,True Autographs,Leopold Querfeld,1. FC Union Berlin,False,True,False,,Soccer
+TA-LU,True Autographs,Lukas Ullrich,Borussia Mönchengladbach,False,True,False,,Soccer
+TA-MB,True Autographs,Mio Backhaus,SV Werder Bremen,True,True,False,,Soccer
+TA-MG,True Autographs,Marco Grüll,SV Werder Bremen,False,True,False,,Soccer
+TA-MGO,True Autographs,Mario Götze,Eintracht Frankfurt,False,True,False,,Soccer
+TA-MO,True Autographs,Michael Olise,FC Bayern München,False,True,False,,Soccer
+TA-NA,True Autographs,Noah Atubolu,Sport-Club Freiburg,False,True,False,,Soccer
+TA-PT,True Autographs,Phillip Tietz,1. FSV Mainz 05,False,True,False,,Soccer
+TA-RD,True Autographs,Ritsu Doan,Eintracht Frankfurt,False,True,False,,Soccer
+TA-RS,True Autographs,Romano Schmid,SV Werder Bremen,False,True,False,,Soccer
+TA-TB,True Autographs,Tom Bischof,FC Bayern München,False,True,False,,Soccer
+TA-VC,True Autographs,Vladimír Coufal,TSG Hoffenheim,False,True,False,,Soccer
+TA-WB,True Autographs,Wouter Burger,TSG Hoffenheim,True,True,False,,Soccer
+TA-WM,True Autographs,Wael Mohya,Borussia Mönchengladbach,True,True,False,,Soccer
+TA-YP,True Autographs,Yussuf Poulsen,Hamburger SV,False,True,False,,Soccer
+TA-YS,True Autographs,Yuito Suzuki,Sport-Club Freiburg,False,True,False,,Soccer
+TJRA-JM,True Jumbo Relic Autographs,Jamal Musiala,FC Bayern München,False,True,True,,Soccer
+TJRA-AS,True Jumbo Relic Autographs,Angelo Stiller,VfB Stuttgart,False,True,True,,Soccer
+TJRA-LK,True Jumbo Relic Autographs,Lennart Karl,FC Bayern München,True,True,True,,Soccer
+TJRA-MG,True Jumbo Relic Autographs,Mario Götze,Eintracht Frankfurt,False,True,True,,Soccer
+TJRA-DU,True Jumbo Relic Autographs,Deniz Undav,VfB Stuttgart,False,True,True,,Soccer
+TJRA-MT,True Jumbo Relic Autographs,Malik Tillman,Bayer 04 Leverkusen,False,True,True,,Soccer
+TJRA-EH,True Jumbo Relic Autographs,Erling Haaland,Borussia Dortmund,False,True,True,,Soccer
+TJRA-TM,True Jumbo Relic Autographs,Thomas Müller,FC Bayern München,False,True,True,,Soccer
+TJRA-SEM,True Jumbo Relic Autographs,Saïd El Mala,1. FC Köln,True,True,True,,Soccer
+TJRA-FA,True Jumbo Relic Autographs,Fisnik Asllani,TSG Hoffenheim,True,True,True,,Soccer
+TJRA-MO,True Jumbo Relic Autographs,Michael Olise,FC Bayern München,False,True,True,,Soccer
+TJRA-LV,True Jumbo Relic Autographs,Luka Vušković,Hamburger SV,True,True,True,,Soccer
+TJRA-HK,True Jumbo Relic Autographs,Harry Kane,FC Bayern München,False,True,True,,Soccer
+TJRA-IM,True Jumbo Relic Autographs,Ibrahim Maza,Bayer 04 Leverkusen,False,True,True,,Soccer
+TJRA-YD,True Jumbo Relic Autographs,Yan Diomande,RB Leipzig,True,True,True,,Soccer
+TJRA-AO,True Jumbo Relic Autographs,Assan Ouédraogo,RB Leipzig,False,True,True,,Soccer
+TJRA-NB,True Jumbo Relic Autographs,Nathaniel Brown,Eintracht Frankfurt,False,True,True,,Soccer
+TJRA-CH,True Jumbo Relic Autographs,Chema,VfB Stuttgart,True,True,True,,Soccer
+TJRA-OD,True Jumbo Relic Autographs,Ousmane Dembélé,Borussia Dortmund,False,True,True,,Soccer
+TJRA-JBU,True Jumbo Relic Autographs,Jörg Butt,Bayer 04 Leverkusen,False,True,True,,Soccer
+TJRA-BT,True Jumbo Relic Autographs,Bazoumana Touré,TSG Hoffenheim,True,True,True,,Soccer
+TJRA-KJH,True Jumbo Relic Autographs,Klaas-Jan Huntelaar,FC Schalke 04,False,True,True,,Soccer
+TJRA-CK,True Jumbo Relic Autographs,Christian Kofane,Bayer 04 Leverkusen,True,True,True,,Soccer
+TJRA-CU,True Jumbo Relic Autographs,Can Uzun,Eintracht Frankfurt,False,True,True,,Soccer
+TJRA-SK,True Jumbo Relic Autographs,Stefan Kießling,Bayer 04 Leverkusen,False,True,True,,Soccer
+TJRA-JBE,True Jumbo Relic Autographs,Jobe Bellingham,Borussia Dortmund,True,True,True,,Soccer
+TJRA-MB,True Jumbo Relic Autographs,Michael Ballack,FC Bayern München,False,True,True,,Soccer
+TJRA-CC,True Jumbo Relic Autographs,Carney Chukwuemeka,Borussia Dortmund,False,True,True,,Soccer
+TJRA-BD,True Jumbo Relic Autographs,Bence Dardai,VfL Wolfsburg,False,True,True,,Soccer
+TJRA-SG,True Jumbo Relic Autographs,Serge Gnabry,FC Bayern München,False,True,True,,Soccer
+TJRA-JI,True Jumbo Relic Autographs,Jackson Irvine,FC St. Pauli,False,True,True,,Soccer
+TJRA-KK,True Jumbo Relic Autographs,Konstantinos Koulierakis,VfL Wolfsburg,False,True,True,,Soccer
+TJRA-PS,True Jumbo Relic Autographs,Patrik Schick,Bayer 04 Leverkusen,False,True,True,,Soccer
+TJRA-FW,True Jumbo Relic Autographs,Florian Wirtz,Bayer 04 Leverkusen,False,True,True,,Soccer
+TJR-AS,True Jumbo Relics,Angelo Stiller,VfB Stuttgart,False,False,True,,Soccer
+TJR-GX,True Jumbo Relics,Granit Xhaka,Bayer 04 Leverkusen,False,False,True,,Soccer
+TJR-DU,True Jumbo Relics,Dayot Upamecano,FC Bayern München,False,False,True,,Soccer
+TJR-PL,True Jumbo Relics,Philipp Lahm,FC Bayern München,False,False,True,,Soccer
+TJR-VG,True Jumbo Relics,Vincenzo Grifo,Sport-Club Freiburg,False,False,True,,Soccer
+TJR-TM,True Jumbo Relics,Thomas Müller,FC Bayern München,False,False,True,,Soccer
+TJR-JBR,True Jumbo Relics,Julian Brandt,Borussia Dortmund,False,False,True,,Soccer
+TJR-RL,True Jumbo Relics,Robert Lewandowski,FC Bayern München,False,False,True,,Soccer
+TJR-BTO,True Jumbo Relics,Bazoumana Touré,TSG Hoffenheim,True,False,True,,Soccer
+TJR-JK,True Jumbo Relics,Joshua Kimmich,FC Bayern München,False,False,True,,Soccer
+TJR-MT,True Jumbo Relics,Malik Tillman,Bayer 04 Leverkusen,False,False,True,,Soccer
+TJR-TA,True Jumbo Relics,Thiago Alcântara,FC Bayern München,False,False,True,,Soccer
+TJR-MS,True Jumbo Relics,Matthias Sammer,Borussia Dortmund,False,False,True,,Soccer
+TJR-AD,True Jumbo Relics,Adam Daghim,VfL Wolfsburg,False,False,True,,Soccer
+TJR-AP,True Jumbo Relics,Aleksandar Pavlović,FC Bayern München,False,False,True,,Soccer
+TJR-LK,True Jumbo Relics,Lennart Karl,FC Bayern München,True,False,True,,Soccer
+TJR-JM,True Jumbo Relics,Jamal Musiala,FC Bayern München,False,False,True,,Soccer
+TJR-LD,True Jumbo Relics,Luis Díaz,FC Bayern München,False,False,True,,Soccer
+TJR-OD,True Jumbo Relics,Ousmane Diallo,Borussia Dortmund,True,False,True,,Soccer
+RA-LK,True Rookies Autographs,Lennart Karl,FC Bayern München,True,True,False,,Soccer
+RA-WM,True Rookies Autographs,Wisdom Mike,FC Bayern München,True,True,False,,Soccer
+RA-YD,True Rookies Autographs,Yan Diomande,RB Leipzig,True,True,False,,Soccer
+RA-RC,True Rookies Autographs,Rômulo Cardoso,RB Leipzig,True,True,False,,Soccer
+RA-SEM,True Rookies Autographs,Saïd El Mala,1. FC Köln,True,True,False,,Soccer
+RA-FA,True Rookies Autographs,Fisnik Asllani,TSG Hoffenheim,True,True,False,,Soccer
+RA-CK,True Rookies Autographs,Christian Kofane,Bayer 04 Leverkusen,True,True,False,,Soccer
+RA-CH,True Rookies Autographs,Chema,VfB Stuttgart,True,True,False,,Soccer
+RA-JB,True Rookies Autographs,Jobe Bellingham,Borussia Dortmund,True,True,False,,Soccer
+RA-LV,True Rookies Autographs,Luka Vušković,Hamburger SV,True,True,False,,Soccer
+WR-FW,Winners Reserve Autograph Relics,Florian Wirtz,Bayer 04 Leverkusen,False,True,True,,Soccer
+WR-HK,Winners Reserve Autograph Relics,Harry Kane,FC Bayern München,False,True,True,,Soccer
+WR-FB,Winners Reserve Autograph Relics,Franz Beckenbauer,FC Bayern München,False,True,True,,Soccer
+WR-MO,Winners Reserve Autograph Relics,Michael Olise,FC Bayern München,False,True,True,,Soccer
+TR-AA,True Relics,Aurèle Amenda,Eintracht Frankfurt,False,False,True,,Soccer
+TR-AK,True Relics,Andrej Kramarić,TSG Hoffenheim,False,False,True,,Soccer
+TR-AKA,True Relics,Atakan Karazor,VfB Stuttgart,False,False,True,,Soccer
+TR-AKE,True Relics,Aljoscha Kemlein,1. FC Union Berlin,False,False,True,,Soccer
+TR-AME,True Relics,Alexander Meier,Eintracht Frankfurt,False,False,True,,Soccer
+TR-AN,True Relics,Antonio Nusa,RB Leipzig,False,False,True,,Soccer
+TR-AO,True Relics,Assan Ouédraogo,RB Leipzig,False,False,True,,Soccer
+TR-AP,True Relics,Alexander Prass,TSG Hoffenheim,False,False,True,,Soccer
+TR-AR,True Relics,Arjen Robben,FC Bayern München,False,False,True,,Soccer
+TR-BD,True Relics,Bence Dardai,VfL Wolfsburg,False,False,True,,Soccer
+TR-BH,True Relics,Benjamin Henrichs,RB Leipzig,False,False,True,,Soccer
+TR-BO,True Relics,Bruno Ogbus,Sport-Club Freiburg,False,False,True,,Soccer
+TR-BT,True Relics,Bazoumana Touré,TSG Hoffenheim,True,False,True,,Soccer
+TR-CG,True Relics,Christian Günter,Sport-Club Freiburg,False,False,True,,Soccer
+TR-CU,True Relics,Can Uzun,Eintracht Frankfurt,False,False,True,,Soccer
+TR-CZ,True Relics,Christian Ziege,FC Bayern München,False,False,True,,Soccer
+TR-DD,True Relics,Danilho Doekhi,1. FC Union Berlin,False,False,True,,Soccer
+TR-DK,True Relics,Derrick Köhn,1. FC Union Berlin,False,False,True,,Soccer
+TR-EB,True Relics,El Chadaille Bitshiabu,RB Leipzig,False,False,True,,Soccer
+TR-EC,True Relics,Emre Can,Borussia Dortmund,False,False,True,,Soccer
+TR-ED,True Relics,Ermedin Demirović,VfB Stuttgart,False,False,True,,Soccer
+TR-EF,True Relics,Ezequiel Fernández,Bayer 04 Leverkusen,True,False,True,,Soccer
+TR-EP,True Relics,Exequiel Palacios,Bayer 04 Leverkusen,False,False,True,,Soccer
+TR-ET,True Relics,Edmond Tapsoba,Bayer 04 Leverkusen,False,False,True,,Soccer
+TR-FC,True Relics,Farès Chaïbi,Eintracht Frankfurt,False,False,True,,Soccer
+TR-FS,True Relics,Fábio Silva,Borussia Dortmund,False,False,True,,Soccer
+TR-GA,True Relics,Gerald Asamoah,FC Schalke 04,False,False,True,,Soccer
+TR-GK,True Relics,Gregor Kobel,Borussia Dortmund,False,False,True,,Soccer
+TR-GP,True Relics,Grischa Prömel,TSG Hoffenheim,False,False,True,,Soccer
+TR-HM,True Relics,Han-Noah Massengo,FC Augsburg,True,False,True,,Soccer
+TR-IA,True Relics,Ilyas Ansah,1. FC Union Berlin,False,False,True,,Soccer
+TR-JB,True Relics,Jonathan Burkardt,Eintracht Frankfurt,False,False,True,,Soccer
+TR-JD,True Relics,Jean-Luc Dompé,Hamburger SV,False,False,True,,Soccer
+TR-JI,True Relics,Jackson Irvine,FC St. Pauli,False,False,True,,Soccer
+TR-JK,True Relics,Joshua Kimmich,FC Bayern München,False,False,True,,Soccer
+TR-JKO,True Relics,Jürgen Kohler,Borussia Dortmund,False,False,True,,Soccer
+TR-JL,True Relics,Jae-Sung Lee,1. FSV Mainz 05,False,False,True,,Soccer
+TR-JN,True Relics,Justin Njinmah,SV Werder Bremen,False,False,True,,Soccer
+TR-JNO,True Relics,Jens Nowotny,Bayer 04 Leverkusen,False,False,True,,Soccer
+TR-JR,True Relics,Julian Ryerson,Borussia Dortmund,False,False,True,,Soccer
+TR-JS,True Relics,Joe Scally,Borussia Mönchengladbach,False,False,True,,Soccer
+TR-JT,True Relics,Jan Thielmann,1. FC Köln,False,False,True,,Soccer
+TR-JTA,True Relics,Jonathan Tah,FC Bayern München,False,False,True,,Soccer
+TR-JV,True Relics,Josha Vagnoman,VfB Stuttgart,False,False,True,,Soccer
+TR-KA,True Relics,Karim Adeyemi,Borussia Dortmund,False,False,True,,Soccer
+TR-KG,True Relics,Kamil Grabara,VfL Wolfsburg,False,False,True,,Soccer
+TR-KH,True Relics,Klaas-Jan Huntelaar,FC Schalke 04,False,False,True,,Soccer
+TR-KK,True Relics,Kenan Karaman,FC Schalke 04,False,False,True,,Soccer
+TR-KKO,True Relics,Konstantinos Koulierakis,VfL Wolfsburg,False,False,True,,Soccer
+TR-KP,True Relics,Kevin Paredes,VfL Wolfsburg,False,False,True,,Soccer
+TR-KPO,True Relics,Kacper Potulski,1. FSV Mainz 05,True,False,True,,Soccer
+TR-KS,True Relics,Kaishu Sano,1. FSV Mainz 05,False,False,True,,Soccer
+TR-KST,True Relics,Kevin Stöger,Borussia Mönchengladbach,False,False,True,,Soccer
+TR-KT,True Relics,Keke Topp,SV Werder Bremen,False,False,True,,Soccer
+TR-LG,True Relics,Leon Goretzka,FC Bayern München,False,False,True,,Soccer
+TR-LK,True Relics,Lukas Kübler,Sport-Club Freiburg,False,False,True,,Soccer
+TR-LM,True Relics,Lothar Matthäus,FC Bayern München,False,False,True,,Soccer
+TR-LMA,True Relics,Lovro Majer,VfL Wolfsburg,False,False,True,,Soccer
+TR-LQ,True Relics,Leopold Querfeld,1. FC Union Berlin,False,False,True,,Soccer
+TR-LU,True Relics,Lukas Ullrich,Borussia Mönchengladbach,False,False,True,,Soccer
+TR-MA,True Relics,Maximilian Arnold,VfL Wolfsburg,False,False,True,,Soccer
+TR-MAS,True Relics,Manolis Saliakas,FC St. Pauli,False,False,True,,Soccer
+TR-MB,True Relics,Marnon Busch,1. FC Heidenheim 1846,False,False,True,,Soccer
+TR-MBA,True Relics,Mario Basler,FC Bayern München,False,False,True,,Soccer
+TR-MF,True Relics,Marco Friedl,SV Werder Bremen,False,False,True,,Soccer
+TR-MG,True Relics,Mario Götze,Eintracht Frankfurt,False,False,True,,Soccer
+TR-MGR,True Relics,Marco Grüll,SV Werder Bremen,False,False,True,,Soccer
+TR-MJK,True Relics,Min-jae Kim,FC Bayern München,False,False,True,,Soccer
+TR-MK,True Relics,Mert Kömür,FC Augsburg,False,False,True,,Soccer
+TR-MM,True Relics,Maximilian Mittelstädt,VfB Stuttgart,False,False,True,,Soccer
+TR-MMO,True Relics,Max Moerstedt,TSG Hoffenheim,False,False,True,,Soccer
+TR-MP,True Relics,Marvin Pieringer,1. FC Heidenheim 1846,False,False,True,,Soccer
+TR-MR,True Relics,Max Rosenfelder,Sport-Club Freiburg,False,False,True,,Soccer
+TR-MRE,True Relics,Marco Reus,Borussia Dortmund,False,False,True,,Soccer
+TR-MS,True Relics,Matthias Sammer,Borussia Dortmund,False,False,True,,Soccer
+TR-MSA,True Relics,Marcel Sabitzer,Borussia Dortmund,False,False,True,,Soccer
+TR-MT,True Relics,Martin Terrier,Bayer 04 Leverkusen,False,False,True,,Soccer
+TR-NA,True Relics,Noah Atubolu,Sport-Club Freiburg,False,False,True,,Soccer
+TR-NB,True Relics,Noahkai Banks,FC Augsburg,False,False,True,,Soccer
+TR-NC,True Relics,Nnamdi Collins,Eintracht Frankfurt,False,False,True,,Soccer
+TR-ND,True Relics,Niklas Dorsch,1. FC Heidenheim 1846,False,False,True,,Soccer
+TR-NDA,True Relics,Noah Darvich,VfB Stuttgart,False,False,True,,Soccer
+TR-NS,True Relics,Nicolas Seiwald,RB Leipzig,False,False,True,,Soccer
+TR-NSU,True Relics,Niklas Süle,Borussia Dortmund,False,False,True,,Soccer
+TR-NT,True Relics,Nathan Tella,Bayer 04 Leverkusen,False,False,True,,Soccer
+TR-NW,True Relics,Nelson Weiper,1. FSV Mainz 05,False,False,True,,Soccer
+TR-OH,True Relics,Oscar Højlund,Eintracht Frankfurt,False,False,True,,Soccer
+TR-OK,True Relics,Ozan Kabak,TSG Hoffenheim,False,False,True,,Soccer
+TR-PC,True Relics,Patrice Čović,SV Werder Bremen,True,False,True,,Soccer
+TR-PL,True Relics,Philipp Lienhart,Sport-Club Freiburg,False,False,True,,Soccer
+TR-PM,True Relics,Patrick Mainka,1. FC Heidenheim 1846,False,False,True,,Soccer
+TR-PN,True Relics,Paul Nebel,1. FSV Mainz 05,False,False,True,,Soccer
+TR-PS,True Relics,Patrik Schick,Bayer 04 Leverkusen,False,False,True,,Soccer
+TR-PSA,True Relics,Philipp Sander,Borussia Mönchengladbach,False,False,True,,Soccer
+TR-PT,True Relics,Phillip Tietz,1. FSV Mainz 05,False,False,True,,Soccer
+TR-RD,True Relics,Ritsu Doan,Eintracht Frankfurt,False,False,True,,Soccer
+TR-RF,True Relics,Robin Fellhauer,FC Augsburg,False,False,True,,Soccer
+TR-RK,True Relics,Robin Koch,Eintracht Frankfurt,False,False,True,,Soccer
+TR-RR,True Relics,Rocco Reitz,Borussia Mönchengladbach,False,False,True,,Soccer
+TR-SE,True Relics,Samuel Essende,FC Augsburg,False,False,True,,Soccer
+TR-SEM,True Relics,Saïd El Mala,1. FC Köln,True,False,True,,Soccer
+TR-SK,True Relics,Stefan Kießling,Bayer 04 Leverkusen,False,False,True,,Soccer
+TR-WB,True Relics,William Bøving,1. FSV Mainz 05,False,False,True,,Soccer
+TR-WMO,True Relics,Wael Mohya,Borussia Mönchengladbach,True,False,True,,Soccer
+TR-XS,True Relics,Xaver Schlager,RB Leipzig,False,False,True,,Soccer
+TR-YE,True Relics,Younes Ebnoutalib,Eintracht Frankfurt,True,False,True,,Soccer
+TRA-FH,True Relic Autographs,Franck Honorat,Borussia Mönchengladbach,False,True,True,,Soccer
+TRA-PM,True Relic Autographs,Patrick Mainka,1. FC Heidenheim 1846,False,True,True,,Soccer
+TRA-SMA,True Relic Autographs,Shuto Machino,Borussia Mönchengladbach,False,True,True,,Soccer
+TRA-KC,True Relic Autographs,Karim Coulibaly,SV Werder Bremen,True,True,True,,Soccer
+TRA-AN,True Relic Autographs,Antonio Nusa,RB Leipzig,False,True,True,,Soccer
+TRA-WBU,True Relic Autographs,Wouter Burger,TSG Hoffenheim,True,True,True,,Soccer
+TRA-TB,True Relic Autographs,Tom Bischof,FC Bayern München,False,True,True,,Soccer
+TRA-CH,True Relic Autographs,Conrad Harder,RB Leipzig,False,True,True,,Soccer
+TRA-SG,True Relic Autographs,Serhou Guirassy,Borussia Dortmund,False,True,True,,Soccer
+TRA-JBR,True Relic Autographs,Julian Brandt,Borussia Dortmund,False,True,True,,Soccer
+TRA-LD,True Relic Autographs,Luis Díaz,FC Bayern München,False,True,True,,Soccer
+TRA-LA,True Relic Autographs,Leon Avdullahu,TSG Hoffenheim,True,True,True,,Soccer
+TRA-JT,True Relic Autographs,Jonathan Tah,FC Bayern München,False,True,True,,Soccer
+TRA-JBA,True Relic Autographs,Johan Bakayoko,RB Leipzig,False,True,True,,Soccer
+TRA-MA,True Relic Autographs,Mohammed Amoura,VfL Wolfsburg,False,True,True,,Soccer
+TRA-JC,True Relic Autographs,Jens Castrop,Borussia Mönchengladbach,True,True,True,,Soccer
+TRA-JCH,True Relic Autographs,Jeff Chabot,VfB Stuttgart,False,True,True,,Soccer
+TRA-IA,True Relic Autographs,Ilyas Ansah,1. FC Union Berlin,False,True,True,,Soccer
+TRA-MN,True Relic Autographs,Manuel Neuer,FC Bayern München,False,True,True,,Soccer
+TRA-KR,True Relic Autographs,Karl-Heinz Rummenigge,FC Bayern München,False,True,True,,Soccer
+TRA-GA,True Relic Autographs,Gerald Asamoah,FC Schalke 04,False,True,True,,Soccer
+TRA-JKO,True Relic Autographs,Jürgen Kohler,Borussia Dortmund,False,True,True,,Soccer
+TRA-JBU,True Relic Autographs,Jörg Butt,Bayer 04 Leverkusen,False,True,True,,Soccer
+TRA-MBA,True Relic Autographs,Mario Basler,FC Bayern München,False,True,True,,Soccer
+TRA-CZ,True Relic Autographs,Christian Ziege,FC Bayern München,False,True,True,,Soccer
+TRA-AME,True Relic Autographs,Alexander Meier,Eintracht Frankfurt,False,True,True,,Soccer
+TRA-LM,True Relic Autographs,Lothar Matthäus,FC Bayern München,False,True,True,,Soccer
+TRA-AD,True Relic Autographs,Adam Daghim,VfL Wolfsburg,False,True,True,,Soccer
+TRA-MBO,True Relic Autographs,Marcelo Bordon,VfB Stuttgart,False,True,True,,Soccer
+TRA-MHU,True Relic Autographs,Mats Hummels,Borussia Dortmund,False,True,True,,Soccer
+TRA-AGA,True Relic Autographs,Aleix García,Bayer 04 Leverkusen,False,True,True,,Soccer
+TRA-DG,True Relic Autographs,Dimitrios Giannoulis,FC Augsburg,False,True,True,,Soccer
+TRA-EB,True Relic Autographs,Ezechiel Banzuzi,RB Leipzig,True,True,True,,Soccer
+TRA-AZ,True Relic Autographs,Aaron Zehnter,VfL Wolfsburg,False,True,True,,Soccer
+TRA-MGI,True Relic Autographs,Matthias Ginter,Sport-Club Freiburg,False,True,True,,Soccer
+TRA-EM,True Relic Autographs,Eric Martel,1. FC Köln,False,True,True,,Soccer
+TRA-AP,True Relic Autographs,Aleksandar Pavlović,FC Bayern München,False,True,True,,Soccer
+TRA-MG,True Relic Autographs,Marco Grüll,SV Werder Bremen,False,True,True,,Soccer
+TRA-SM,True Relic Autographs,Samuel Mbangula,SV Werder Bremen,False,True,True,,Soccer
+TRA-PC,True Relic Autographs,Patrice Čović,SV Werder Bremen,True,True,True,,Soccer
+TRA-CM,True Relic Autographs,Chrislain Matsima,FC Augsburg,False,True,True,,Soccer
+TRA-AC,True Relic Autographs,Alexis Claude-Maurice,FC Augsburg,False,True,True,,Soccer
+TRA-NB,True Relic Autographs,Noahkai Banks,FC Augsburg,False,True,True,,Soccer
+TRA-NJ,True Relic Autographs,Nicolas Jackson,FC Bayern München,False,True,True,,Soccer
+TRA-AI,True Relic Autographs,Andrej Ilić,1. FC Union Berlin,True,True,True,,Soccer
+TRA-LQ,True Relic Autographs,Leopold Querfeld,1. FC Union Berlin,False,True,True,,Soccer
+TRA-OB,True Relic Autographs,Oliver Burke,1. FC Union Berlin,False,True,True,,Soccer
+TRA-RS,True Relic Autographs,Romano Schmid,SV Werder Bremen,False,True,True,,Soccer
+TRA-MB,True Relic Autographs,Maximilian Beier,Borussia Dortmund,False,True,True,,Soccer
+TRA-YC,True Relic Autographs,Yan Couto,Borussia Dortmund,False,True,True,,Soccer
+TRA-KA,True Relic Autographs,Karim Adeyemi,Borussia Dortmund,False,True,True,,Soccer
+TRA-NS,True Relic Autographs,Nico Schlotterbeck,Borussia Dortmund,False,True,True,,Soccer
+TRA-WA,True Relic Autographs,Waldemar Anton,Borussia Dortmund,False,True,True,,Soccer
+TRA-FN,True Relic Autographs,Felix Nmecha,Borussia Dortmund,False,True,True,,Soccer
+TRA-OH,True Relic Autographs,Oscar Højlund,Eintracht Frankfurt,False,True,True,,Soccer
+TRA-JBK,True Relic Autographs,Jonathan Burkardt,Eintracht Frankfurt,False,True,True,,Soccer
+TRA-NC,True Relic Autographs,Nnamdi Collins,Eintracht Frankfurt,False,True,True,,Soccer
+TRA-AA,True Relic Autographs,Aurèle Amenda,Eintracht Frankfurt,False,True,True,,Soccer
+TRA-JB,True Relic Autographs,Jean-Mattéo Bahoya,Eintracht Frankfurt,False,True,True,,Soccer
+TRA-JK,True Relic Autographs,Joshua Kimmich,FC Bayern München,False,True,True,,Soccer
+TRA-CG,True Relic Autographs,Christian Günter,Sport-Club Freiburg,False,True,True,,Soccer
+TRA-CI,True Relic Autographs,Cyriaque Irié,Sport-Club Freiburg,True,True,True,,Soccer
+TRA-NAT,True Relic Autographs,Noah Atubolu,Sport-Club Freiburg,False,True,True,,Soccer
+TRA-VG,True Relic Autographs,Vincenzo Grifo,Sport-Club Freiburg,False,True,True,,Soccer
+TRA-FV,True Relic Autographs,Fábio Vieira,Hamburger SV,False,True,True,,Soccer
+TRA-RK,True Relic Autographs,Ransford-Yeboah Königsdörffer,Hamburger SV,False,True,True,,Soccer
+TRA-MMU,True Relic Autographs,Miro Muheim,Hamburger SV,False,True,True,,Soccer
+TRA-JS,True Relic Autographs,Jan Schöppner,1. FC Heidenheim 1846,False,True,True,,Soccer
+TRA-MH,True Relic Autographs,Mathias Honsak,1. FC Heidenheim 1846,False,True,True,,Soccer
+TRA-AK,True Relic Autographs,Andrej Kramarić,TSG Hoffenheim,False,True,True,,Soccer
+TRA-VC,True Relic Autographs,Vladimír Coufal,TSG Hoffenheim,False,True,True,,Soccer
+TRA-MM,True Relic Autographs,Max Moerstedt,TSG Hoffenheim,False,True,True,,Soccer
+TRA-IJ,True Relic Autographs,Ísak Jóhannesson,1. FC Köln,False,True,True,,Soccer
+TRA-RV,True Relic Autographs,Rav van den Berg,1. FC Köln,True,True,True,,Soccer
+TRA-RA,True Relic Autographs,Ragnar Ache,1. FC Köln,False,True,True,,Soccer
+TRA-RC,True Relic Autographs,Rômulo Cardoso,RB Leipzig,True,True,True,,Soccer
+TRA-JQ,True Relic Autographs,Jarell Quansah,Bayer 04 Leverkusen,False,True,True,,Soccer
+TRA-IM,True Relic Autographs,Ibrahim Maza,Bayer 04 Leverkusen,False,True,True,,Soccer
+TRA-MT,True Relic Autographs,Martin Terrier,Bayer 04 Leverkusen,False,True,True,,Soccer
+TRA-AG,True Relic Autographs,Alejandro Grimaldo,Bayer 04 Leverkusen,False,True,True,,Soccer
+TRA-KG,True Relic Autographs,Kamil Grabara,VfL Wolfsburg,False,True,True,,Soccer
+TRA-BH,True Relic Autographs,Benedict Hollerbach,1. FSV Mainz 05,False,True,True,,Soccer
+TRA-PN,True Relic Autographs,Paul Nebel,1. FSV Mainz 05,False,True,True,,Soccer
+TRA-WB,True Relic Autographs,William Bøving,1. FSV Mainz 05,False,True,True,,Soccer
+TRA-NA,True Relic Autographs,Nadiem Amiri,1. FSV Mainz 05,False,True,True,,Soccer
+TRA-KD,True Relic Autographs,Kevin Diks,Borussia Mönchengladbach,False,True,True,,Soccer
+TRA-RR,True Relic Autographs,Rocco Reitz,Borussia Mönchengladbach,False,True,True,,Soccer
+TRA-DU,True Relic Autographs,Dayot Upamecano,FC Bayern München,False,True,True,,Soccer
+TRA-AIB,True Relic Autographs,Arijon Ibrahimović,1. FC Heidenheim 1846,False,True,True,,Soccer
+TRA-FJ,True Relic Autographs,Finn Jeltsch,VfB Stuttgart,True,True,True,,Soccer
+TRA-LJ,True Relic Autographs,Lazar Jovanović,VfB Stuttgart,True,True,True,,Soccer
+TRA-AKA,True Relic Autographs,Atakan Karazor,VfB Stuttgart,False,True,True,,Soccer
+TRA-TK,True Relic Autographs,Tim Kleindienst,Borussia Mönchengladbach,False,True,True,,Soccer
+TRA-KL,True Relic Autographs,Konrad Laimer,FC Bayern München,False,True,True,,Soccer
+TRA-XS,True Relic Autographs,Xaver Schlager,RB Leipzig,False,True,True,,Soccer
+TRA-VS,True Relic Autographs,Vinicius Souza,VfL Wolfsburg,False,True,True,,Soccer
+TRA-DUN,True Relic Autographs,Deniz Undav,VfB Stuttgart,False,True,True,,Soccer
+TRA-HT,True Relic Autographs,Haris Tabaković,Borussia Mönchengladbach,False,True,True,,Soccer
+TS-AA,True Signatures,Aarón Anselmino,Borussia Dortmund,True,True,False,,Soccer
+TS-AD,True Signatures,Alphonso Davies,FC Bayern München,False,True,False,,Soccer
+TS-ADA,True Signatures,Adam Daghim,VfL Wolfsburg,False,True,False,,Soccer
+TS-ADH,True Signatures,Adam Hložek,TSG Hoffenheim,False,True,False,,Soccer
+TS-AG,True Signatures,Alejandro Grimaldo,Bayer 04 Leverkusen,False,True,False,,Soccer
+TS-AH,True Signatures,Albian Hajdari,TSG Hoffenheim,True,True,False,,Soccer
+TS-AHL,True Signatures,Aleksandr Hleb,VfB Stuttgart,False,True,False,,Soccer
+TS-AHO,True Signatures,Andréas Hountondji,FC St. Pauli,True,True,False,,Soccer
+TS-AI,True Signatures,Arijon Ibrahimović,1. FC Heidenheim 1846,False,True,False,,Soccer
+TS-AKR,True Signatures,Andrej Kramarić,TSG Hoffenheim,False,True,False,,Soccer
+TS-AM,True Signatures,Alexander Meier,Eintracht Frankfurt,False,True,False,,Soccer
+TS-AMO,True Signatures,Andreas Möller,Borussia Dortmund,False,True,False,,Soccer
+TS-AN,True Signatures,Antonio Nusa,RB Leipzig,False,True,False,,Soccer
+TS-AO,True Signatures,Assan Ouédraogo,RB Leipzig,False,True,False,,Soccer
+TS-AOU,True Signatures,Assan Ouédraogo,RB Leipzig,False,True,False,,Soccer
+TS-AS,True Signatures,Angelo Stiller,VfB Stuttgart,False,True,False,,Soccer
+TS-ASC,True Signatures,Alejo Sarco,Borussia Mönchengladbach,True,True,False,,Soccer
+TS-AT,True Signatures,Axel Tape,Bayer 04 Leverkusen,True,True,False,,Soccer
+TS-ATA,True Signatures,Axel Tape,Bayer 04 Leverkusen,True,True,False,,Soccer
+TS-AV,True Signatures,Arturo Vidal,FC Bayern München,False,True,False,,Soccer
+TS-AZ,True Signatures,Alexander Zickler,FC Bayern München,False,True,False,,Soccer
+TS-BD,True Signatures,Bence Dardai,VfL Wolfsburg,False,True,False,,Soccer
+TS-BEK,True Signatures,Bilal El Khannouss,VfB Stuttgart,False,True,False,,Soccer
+TS-BG,True Signatures,Brajan Gruda,RB Leipzig,False,True,False,,Soccer
+TS-BT,True Signatures,Bazoumana Touré,TSG Hoffenheim,True,True,False,,Soccer
+TS-CB,True Signatures,Christoph Baumgartner,RB Leipzig,False,True,False,,Soccer
+TS-CH,True Signatures,Conrad Harder,RB Leipzig,False,True,False,,Soccer
+TS-CHE,True Signatures,Chema,VfB Stuttgart,True,True,False,,Soccer
+TS-CHM,True Signatures,Chema,VfB Stuttgart,True,True,False,,Soccer
+TS-CK,True Signatures,Christian Kofane,Bayer 04 Leverkusen,True,True,False,,Soccer
+TS-CKO,True Signatures,Christian Kofane,Bayer 04 Leverkusen,True,True,False,,Soccer
+TS-CKR,True Signatures,Christoph Kramer,Borussia Mönchengladbach,False,True,False,,Soccer
+TS-CL,True Signatures,Castello Lukeba,RB Leipzig,False,True,False,,Soccer
+TS-CU,True Signatures,Can Uzun,Eintracht Frankfurt,False,True,False,,Soccer
+TS-CZ,True Signatures,Christian Ziege,FC Bayern München,False,True,False,,Soccer
+TS-DE,True Signatures,Dedê,Borussia Dortmund,False,True,False,,Soccer
+TS-DH,True Signatures,Dieter Hoeneß,FC Bayern München,False,True,False,,Soccer
+TS-DM,True Signatures,Dieter Müller,1. FC Köln,False,True,False,,Soccer
+TS-DP,True Signatures,Dzenan Pejcinovic,VfL Wolfsburg,False,True,False,,Soccer
+TS-DR,True Signatures,David Raum,RB Leipzig,False,True,False,,Soccer
+TS-EB,True Signatures,Ezechiel Banzuzi,RB Leipzig,True,True,False,,Soccer
+TS-EBA,True Signatures,Ezechiel Banzuzi,RB Leipzig,True,True,False,,Soccer
+TS-EBS,True Signatures,Eliesse Ben Seghir,Bayer 04 Leverkusen,False,True,False,,Soccer
+TS-EDZ,True Signatures,Edin Džeko,FC Schalke 04,False,True,False,,Soccer
+TS-EF,True Signatures,Ezequiel Fernández,Bayer 04 Leverkusen,True,True,False,,Soccer
+TS-EH,True Signatures,Erling Haaland,Borussia Dortmund,False,True,False,,Soccer
+TS-EM,True Signatures,Eric Martel,1. FC Köln,False,True,False,,Soccer
+TS-ES,True Signatures,Ebbe Sand,FC Schalke 04,False,True,False,,Soccer
+TS-ET,True Signatures,Edmond Tapsoba,Bayer 04 Leverkusen,False,True,False,,Soccer
+TS-FA,True Signatures,Fisnik Asllani,TSG Hoffenheim,True,True,False,,Soccer
+TS-FAS,True Signatures,Fisnik Asllani,TSG Hoffenheim,True,True,False,,Soccer
+TS-FB,True Signatures,Fredi Bobic,VfB Stuttgart,False,True,False,,Soccer
+TS-FBA,True Signatures,Fabio Baldé,Hamburger SV,True,True,False,,Soccer
+TS-FBE,True Signatures,Franz Beckenbauer,FC Bayern München,False,True,False,,Soccer
+TS-FC,True Signatures,Farès Chaïbi,Eintracht Frankfurt,False,True,False,,Soccer
+TS-FJ,True Signatures,Finn Jeltsch,VfB Stuttgart,True,True,False,,Soccer
+TS-FJE,True Signatures,Finn Jeltsch,VfB Stuttgart,True,True,False,,Soccer
+TS-FM,True Signatures,Felix Magath,Hamburger SV,False,True,False,,Soccer
+TS-FN,True Signatures,Felix Nmecha,Borussia Dortmund,False,True,False,,Soccer
+TS-FR,True Signatures,Franck Ribéry,FC Bayern München,False,True,False,,Soccer
+TS-FV,True Signatures,Fábio Vieira,Hamburger SV,False,True,False,,Soccer
+TS-GK,True Signatures,Gregor Kobel,Borussia Dortmund,False,True,False,,Soccer
+TS-GX,True Signatures,Granit Xhaka,Bayer 04 Leverkusen,False,True,False,,Soccer
+TS-HC,True Signatures,Hakan Çalhanoğlu,Bayer 04 Leverkusen,False,True,False,,Soccer
+TS-HGS,True Signatures,Hans-Georg Schwarzenbeck,FC Bayern München,False,True,False,,Soccer
+TS-HK,True Signatures,Harry Kane,FC Bayern München,False,True,False,,Soccer
+TS-HKA,True Signatures,Harry Kane,FC Bayern München,False,True,False,,Soccer
+TS-HL,True Signatures,Hugo Larsson,Eintracht Frankfurt,False,True,False,,Soccer
+TS-HMS,True Signatures,Heung-Min Son,Hamburger SV,False,True,False,,Soccer
+TS-IA,True Signatures,Ilyas Ansah,1. FC Union Berlin,False,True,False,,Soccer
+TS-IJ,True Signatures,Ísak Jóhannesson,1. FC Köln,False,True,False,,Soccer
+TS-IM,True Signatures,Ibrahim Maza,Bayer 04 Leverkusen,False,True,False,,Soccer
+TS-IR,True Signatures,Ivan Rakitić,FC Schalke 04,False,True,False,,Soccer
+TS-JB,True Signatures,Johan Bakayoko,RB Leipzig,False,True,False,,Soccer
+TS-JBE,True Signatures,Jobe Bellingham,Borussia Dortmund,True,True,False,,Soccer
+TS-JBR,True Signatures,Jonathan Burkardt,Eintracht Frankfurt,False,True,False,,Soccer
+TS-JBU,True Signatures,Jörg Butt,Bayer 04 Leverkusen,False,True,False,,Soccer
+TS-JH,True Signatures,Jonas Hector,1. FC Köln,False,True,False,,Soccer
+TS-JK,True Signatures,Jakub Kamiński,1. FC Köln,False,True,False,,Soccer
+TS-JKI,True Signatures,Joshua Kimmich,FC Bayern München,False,True,False,,Soccer
+TS-JL,True Signatures,Jamie Leweling,VfB Stuttgart,False,True,False,,Soccer
+TS-JM,True Signatures,Javi Martínez,FC Bayern München,False,True,False,,Soccer
+TS-JMN,True Signatures,Johan Manzambi,Sport-Club Freiburg,False,True,False,,Soccer
+TS-JMS,True Signatures,Jamal Musiala,FC Bayern München,False,True,False,,Soccer
+TS-JMU,True Signatures,Jamal Musiala,FC Bayern München,False,True,False,,Soccer
+TS-JOB,True Signatures,Jobe Bellingham,Borussia Dortmund,True,True,False,,Soccer
+TS-JS,True Signatures,Josip Stanišić,FC Bayern München,False,True,False,,Soccer
+TS-JST,True Signatures,Jens Stage,SV Werder Bremen,False,True,False,,Soccer
+TS-JT,True Signatures,Jonathan Tah,FC Bayern München,False,True,False,,Soccer
+TS-JUB,True Signatures,Jude Bellingham,Borussia Dortmund,False,True,False,,Soccer
+TS-KA,True Signatures,Karim Adeyemi,Borussia Dortmund,False,True,False,,Soccer
+TS-KB,True Signatures,Krassimir Balakov,VfB Stuttgart,False,True,False,,Soccer
+TS-KDB,True Signatures,Kevin De Bruyne,VfL Wolfsburg,False,True,False,,Soccer
+TS-KF,True Signatures,Klaus Fischer,FC Schalke 04,False,True,False,,Soccer
+TS-KG,True Signatures,Kevin Großkreutz,Borussia Dortmund,False,True,False,,Soccer
+TS-KHR,True Signatures,Karl-Heinz Rummenigge,FC Bayern München,False,True,False,,Soccer
+TS-KJH,True Signatures,Klaas-Jan Huntelaar,FC Schalke 04,False,True,False,,Soccer
+TS-KK,True Signatures,Kenan Karaman,FC Schalke 04,False,True,False,,Soccer
+TS-KKO,True Signatures,Konstantinos Koulierakis,VfL Wolfsburg,False,True,False,,Soccer
+TS-KL,True Signatures,Konrad Laimer,FC Bayern München,False,True,False,,Soccer
+TS-KN,True Signatures,Kosta Nedeljković,RB Leipzig,False,True,False,,Soccer
+TS-LA,True Signatures,Leon Avdullahu,TSG Hoffenheim,True,True,False,,Soccer
+TS-LD,True Signatures,Luis Díaz,FC Bayern München,False,True,False,,Soccer
+TS-LJ,True Signatures,Lazar Jovanović,VfB Stuttgart,True,True,False,,Soccer
+TS-LK,True Signatures,Lennart Karl,FC Bayern München,True,True,False,,Soccer
+TS-LKA,True Signatures,Lennart Karl,FC Bayern München,True,True,False,,Soccer
+TS-LM,True Signatures,Lothar Matthäus,FC Bayern München,False,True,False,,Soccer
+TS-LT,True Signatures,Luca Toni,FC Bayern München,False,True,False,,Soccer
+TS-LV,True Signatures,Luka Vušković,Hamburger SV,True,True,False,,Soccer
+TS-LVU,True Signatures,Luka Vušković,Hamburger SV,True,True,False,,Soccer
+TS-MA,True Signatures,Mohammed Amoura,VfL Wolfsburg,False,True,False,,Soccer
+TS-MB,True Signatures,Mario Basler,FC Bayern München,False,True,False,,Soccer
+TS-MBA,True Signatures,Michael Ballack,FC Bayern München,False,True,False,,Soccer
+TS-MBE,True Signatures,Maximilian Beier,Borussia Dortmund,False,True,False,,Soccer
+TS-MBL,True Signatures,Michael Ballack,Bayer 04 Leverkusen,False,True,False,,Soccer
+TS-MBO,True Signatures,Marcelo Bordon,FC Schalke 04,False,True,False,,Soccer
+TS-MBU,True Signatures,Marius Bülter,1. FC Köln,False,True,False,,Soccer
+TS-MG,True Signatures,Mario Gómez,VfB Stuttgart,False,True,False,,Soccer
+TS-MH,True Signatures,Mats Hummels,Borussia Dortmund,False,True,False,,Soccer
+TS-MK,True Signatures,Miroslav Klose,SV Werder Bremen,False,True,False,,Soccer
+TS-MKO,True Signatures,Mert Kömür,FC Augsburg,False,True,False,,Soccer
+TS-MM,True Signatures,Marek Mintál,1. FC Nürnberg,False,True,False,,Soccer
+TS-MMO,True Signatures,Max Moerstedt,TSG Hoffenheim,False,True,False,,Soccer
+TS-MN,True Signatures,Manuel Neuer,FC Bayern München,False,True,False,,Soccer
+TS-MO,True Signatures,Michael Olise,FC Bayern München,False,True,False,,Soccer
+TS-MP,True Signatures,Mladen Petrić,Hamburger SV,False,True,False,,Soccer
+TS-MR,True Signatures,Marco Reus,Borussia Dortmund,False,True,False,,Soccer
+TS-MS,True Signatures,Mehmet Scholl,FC Bayern München,False,True,False,,Soccer
+TS-MTS,True Signatures,Marc-André ter Stegen,Borussia Mönchengladbach,False,True,False,,Soccer
+TS-MVB,True Signatures,Mark van Bommel,FC Bayern München,False,True,False,,Soccer
+TS-NA,True Signatures,Naldo,SV Werder Bremen,False,True,False,,Soccer
+TS-NB,True Signatures,Noahkai Banks,FC Augsburg,False,True,False,,Soccer
+TS-NC,True Signatures,Nnamdi Collins,Eintracht Frankfurt,False,True,False,,Soccer
+TS-NS,True Signatures,Nico Schlotterbeck,Borussia Dortmund,False,True,False,,Soccer
+TS-OB,True Signatures,Oliver Bierhoff,Hamburger SV,False,True,False,,Soccer
+TS-OD,True Signatures,Ousmane Diallo,Borussia Dortmund,True,True,False,,Soccer
+TS-ODE,True Signatures,Ousmane Dembélé,Borussia Dortmund,False,True,False,,Soccer
+TS-OH,True Signatures,Owen Hargreaves,FC Bayern München,False,True,False,,Soccer
+TS-OHO,True Signatures,Oscar Højlund,Eintracht Frankfurt,False,True,False,,Soccer
+TS-OK,True Signatures,Oliver Kahn,FC Bayern München,False,True,False,,Soccer
+TS-ON,True Signatures,Oliver Neuville,Borussia Mönchengladbach,False,True,False,,Soccer
+TS-PA,True Signatures,Pierre-Emerick Aubameyang,Borussia Dortmund,False,True,False,,Soccer
+TS-PB,True Signatures,Paul Breitner,FC Bayern München,False,True,False,,Soccer
+TS-PDC,True Signatures,Papiss Demba Cissé,Sport-Club Freiburg,False,True,False,,Soccer
+TS-PS,True Signatures,Patrik Schick,Bayer 04 Leverkusen,False,True,False,,Soccer
+TS-RC,True Signatures,Rômulo Cardoso,RB Leipzig,True,True,False,,Soccer
+TS-RCA,True Signatures,Rômulo Cardoso,RB Leipzig,True,True,False,,Soccer
+TS-RG,True Signatures,Robert Glatzel,Hamburger SV,False,True,False,,Soccer
+TS-RK,True Signatures,Robin Koch,Eintracht Frankfurt,False,True,False,,Soccer
+TS-RKR,True Signatures,Rasmus Kristensen,Eintracht Frankfurt,False,True,False,,Soccer
+TS-RL,True Signatures,Robert Lewandowski,FC Bayern München,False,True,False,,Soccer
+TS-RR,True Signatures,Rocco Reitz,Borussia Mönchengladbach,False,True,False,,Soccer
+TS-RS,True Signatures,Romano Schmid,SV Werder Bremen,False,True,False,,Soccer
+TS-RV,True Signatures,Rudi Völler,SV Werder Bremen,False,True,False,,Soccer
+TS-SB,True Signatures,Sergej Barbarez,Hamburger SV,False,True,False,,Soccer
+TS-SE,True Signatures,Stefan Effenberg,FC Bayern München,False,True,False,,Soccer
+TS-SEM,True Signatures,Saïd El Mala,1. FC Köln,True,True,False,,Soccer
+TS-SF,True Signatures,Steffen Freund,Borussia Dortmund,False,True,False,,Soccer
+TS-SG,True Signatures,Serhou Guirassy,Borussia Dortmund,False,True,False,,Soccer
+TS-SK,True Signatures,Shinji Kagawa,Borussia Dortmund,False,True,False,,Soccer
+TS-SKE,True Signatures,Sebastian Kehl,Borussia Dortmund,False,True,False,,Soccer
+TS-SKI,True Signatures,Stefan Kießling,Bayer 04 Leverkusen,False,True,False,,Soccer
+TS-SKU,True Signatures,Sammy Kuffour,FC Bayern München,False,True,False,,Soccer
+TS-SL,True Signatures,Sambi Lokonga,Hamburger SV,False,True,False,,Soccer
+TS-SM,True Signatures,Sepp Maier,FC Bayern München,False,True,False,,Soccer
+TS-SMA,True Signatures,Saïd El Mala,1. FC Köln,True,True,False,,Soccer
+TS-SMB,True Signatures,Samuel Mbangula,SV Werder Bremen,False,True,False,,Soccer
+TS-TF,True Signatures,Torsten Frings,SV Werder Bremen,False,True,False,,Soccer
+TS-TG,True Signatures,Theofanis Gekas,VfL Bochum 1848,False,True,False,,Soccer
+TS-TGO,True Signatures,Tidiam Gomis,RB Leipzig,True,True,False,,Soccer
+TS-TK,True Signatures,Toni Kroos,FC Bayern München,False,True,False,,Soccer
+TS-TKR,True Signatures,Toni Kroos,FC Bayern München,False,True,False,,Soccer
+TS-TM,True Signatures,Thomas Müller,FC Bayern München,False,True,False,,Soccer
+TS-UH,True Signatures,Uli Hoeneß,FC Bayern München,False,True,False,,Soccer
+TS-WAN,True Signatures,Waldemar Anton,Borussia Dortmund,False,True,False,,Soccer
+TS-WM,True Signatures,Wisdom Mike,FC Bayern München,True,True,False,,Soccer
+TS-WMI,True Signatures,Wisdom Mike,FC Bayern München,True,True,False,,Soccer
+TS-WS,True Signatures,Willy Sagnol,FC Bayern München,False,True,False,,Soccer
+TS-XA,True Signatures,Xabi Alonso,FC Bayern München,False,True,False,,Soccer
+TS-XS,True Signatures,Xaver Schlager,RB Leipzig,False,True,False,,Soccer
+TS-YD,True Signatures,Yan Diomande,RB Leipzig,True,True,False,,Soccer
+TS-YDI,True Signatures,Yan Diomande,RB Leipzig,True,True,False,,Soccer
+TS-ZR,True Signatures,Zé Roberto,FC Bayern München,False,True,False,,Soccer
+TDA-BB,True Dual Autographs,Jude Bellingham;Jobe Bellingham,,True,True,False,True Dual Autographs: Jude Bellingham (Borussia Dortmund) / Jobe Bellingham (Borussia Dortmund),Soccer
+TDA-DEM,True Dual Autographs,Yan Diomande;Saïd El Mala,,True,True,False,True Dual Autographs: Yan Diomande (RB Leipzig) / Saïd El Mala (1. FC Köln),Soccer
+TDA-MB,True Dual Autographs,Alexander Meier;Jonathan Burkardt,,False,True,False,True Dual Autographs: Alexander Meier (Eintracht Frankfurt) / Jonathan Burkardt (Eintracht Frankfurt),Soccer
+TDA-AA,True Dual Autographs,Thiago Alcântara;Xabi Alonso,,False,True,False,True Dual Autographs: Thiago Alcântara (FC Bayern München) / Xabi Alonso (FC Bayern München),Soccer
+TDA-KH,True Dual Autographs,Harry Kane;Erling Haaland,,False,True,False,True Dual Autographs: Harry Kane (FC Bayern München) / Erling Haaland (Borussia Dortmund),Soccer
+TDA-PH,True Dual Autographs,Mladen Petrić;Horst Hrubesch,,False,True,False,True Dual Autographs: Mladen Petrić (Hamburger SV) / Horst Hrubesch (Hamburger SV),Soccer
+TDA-AAS,True Dual Autographs,Ailton;Gerald Asamoah,,False,True,False,True Dual Autographs: Ailton (SV Werder Bremen) / Gerald Asamoah (FC Schalke 04),Soccer
+TDA-WM,True Dual Autographs,Nick Woltemade;Jamal Musiala,,False,True,False,True Dual Autographs: Nick Woltemade (VfB Stuttgart) / Jamal Musiala (FC Bayern München),Soccer
+TDA-VG,True Dual Autographs,Luka Vušković;Joško Gvardiol,,True,True,False,True Dual Autographs: Luka Vušković (Hamburger SV) / Joško Gvardiol (RB Leipzig),Soccer
+TDA-KN,True Dual Autographs,Oliver Kahn;Manuel Neuer,,False,True,False,True Dual Autographs: Oliver Kahn (FC Bayern München) / Manuel Neuer (FC Bayern München),Soccer
+TDA-KB,True Dual Autographs,Lennart Karl;Tom Bischof,,True,True,False,True Dual Autographs: Lennart Karl (FC Bayern München) / Tom Bischof (FC Bayern München),Soccer
+TDA-LV,True Dual Autographs,Sambi Lokonga;Fábio Vieira,,False,True,False,True Dual Autographs: Sambi Lokonga (Hamburger SV) / Fábio Vieira (Hamburger SV),Soccer
+TDA-SM,True Dual Autographs,Ebbe Sand;Emile Mpenza,,False,True,False,True Dual Autographs: Ebbe Sand (FC Schalke 04) / Emile Mpenza (FC Schalke 04),Soccer
+TDA-OD,True Dual Autographs,Michael Olise;Luis Díaz,,False,True,False,True Dual Autographs: Michael Olise (FC Bayern München) / Luis Díaz (FC Bayern München),Soccer
+TDA-SMA,True Dual Autographs,Uli Stielike;Lothar Matthäus,,False,True,False,True Dual Autographs: Uli Stielike (Borussia Mönchengladbach) / Lothar Matthäus (Borussia Mönchengladbach),Soccer
+TDA-AU,True Dual Autographs,Fisnik Asllani;Can Uzun,,True,True,False,True Dual Autographs: Fisnik Asllani (TSG Hoffenheim) / Can Uzun (Eintracht Frankfurt),Soccer
+TDA-GN,True Dual Autographs,Brajan Gruda;Antonio Nusa,,False,True,False,True Dual Autographs: Brajan Gruda (RB Leipzig) / Antonio Nusa (RB Leipzig),Soccer
+TDA-KP,True Dual Autographs,Joshua Kimmich;Aleksandar Pavlović,,False,True,False,True Dual Autographs: Joshua Kimmich (FC Bayern München) / Aleksandar Pavlović (FC Bayern München),Soccer
+TDA-TS,True Dual Autographs,Jonathan Tah;Nico Schlotterbeck,,False,True,False,True Dual Autographs: Jonathan Tah (FC Bayern München) / Nico Schlotterbeck (Borussia Dortmund),Soccer
+TTA-MOD,True Triple Autographs,Jamal Musiala;Michael Olise;Luis Díaz,,False,True,False,True Triple Autographs: Jamal Musiala (FC Bayern München) / Michael Olise (FC Bayern München) / Luis Díaz (FC Bayern München),Soccer
+TTA-DMR,True Triple Autographs,Zé Roberto;Diego;Marcelinho,,False,True,False,True Triple Autographs: Zé Roberto (FC Bayern München) / Diego (SV Werder Bremen) / Marcelinho (Hertha BSC),Soccer
+TTA-KED,True Triple Autographs,Lennart Karl;Saïd El Mala;Yan Diomande,,True,True,False,True Triple Autographs: Lennart Karl (FC Bayern München) / Saïd El Mala (1. FC Köln) / Yan Diomande (RB Leipzig),Soccer
+TTA-ORD,True Triple Autographs,Jay-Jay Okocha;Franck Ribéry;Ousmane Dembélé,,False,True,False,True Triple Autographs: Jay-Jay Okocha (Eintracht Frankfurt) / Franck Ribéry (FC Bayern München) / Ousmane Dembélé (Borussia Dortmund),Soccer
+TTA-RHB,True Triple Autographs,Raúl;Klaas-Jan Huntelaar;Dimitar Berbatov,,False,True,False,True Triple Autographs: Raúl (FC Schalke 04) / Klaas-Jan Huntelaar (FC Schalke 04) / Dimitar Berbatov (Bayer 04 Leverkusen),Soccer
+TTA-SPV,True Triple Autographs,Heung-Min Son;Mladen Petrić;Rafael van der Vaart,,False,True,False,True Triple Autographs: Heung-Min Son (Hamburger SV) / Mladen Petrić (Hamburger SV) / Rafael van der Vaart (Hamburger SV),Soccer
+TTA-FVK,True Triple Autographs,Klaus Fischer;Rudi Völler;Miroslav Klose,,False,True,False,True Triple Autographs: Klaus Fischer (FC Schalke 04) / Rudi Völler (SV Werder Bremen) / Miroslav Klose (SV Werder Bremen),Soccer
+TTA-VSM,True Triple Autographs,Berti Vogts;Uli Stielike;Lothar Matthäus,,False,True,False,True Triple Autographs: Berti Vogts (Borussia Mönchengladbach) / Uli Stielike (Borussia Mönchengladbach) / Lothar Matthäus (Borussia Mönchengladbach),Soccer
+TTA-OMP,True Triple Autographs,Wolfgang Overath;Dieter Müller;Lukas Podolski,,False,True,False,True Triple Autographs: Wolfgang Overath (1. FC Köln) / Dieter Müller (1. FC Köln) / Lukas Podolski (1. FC Köln),Soccer
+TTA-GMS,True Triple Autographs,Theofanis Gekas;Marek Mintál;Ebbe Sand,,False,True,False,True Triple Autographs: Theofanis Gekas (VfL Bochum 1848) / Marek Mintál (1. FC Nürnberg) / Ebbe Sand (FC Schalke 04),Soccer
