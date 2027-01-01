@@ -1,8 +1,11 @@
+import json
+
 from django.core.cache import cache
 from django.db.models import Count, Prefetch, Q
 from django.http import HttpResponse
 from django.shortcuts import get_object_or_404
 from django.test import RequestFactory
+from django.utils.text import slugify
 from django.views.generic import DetailView, ListView, RedirectView
 
 from .models import Card, Manufacturer, NewsPost, Set, SetImage, Sport, strip_accents
@@ -236,6 +239,65 @@ def build_set_categories(set_obj):
     }
 
 
+# Escapes "</script>"-breaking characters out of JSON embedded in an HTML
+# <script> tag — the same translation Django's own json_script() uses, just
+# applied by hand since json_script hardcodes type="application/json" and
+# Google's structured-data parser specifically wants "application/ld+json".
+_JSON_LD_ESCAPES = {ord('>'): '\\u003e', ord('<'): '\\u003c', ord('&'): '\\u0026'}
+
+
+def build_set_json_ld(set_obj, set_images, categories):
+    """Schema.org structured data for a set's checklist page: a breadcrumb
+    trail plus a CollectionPage/ItemList of its subsets, so Google can tell
+    this is a checklist rather than guessing from plain text. Deliberately
+    no Product markup — there's no price/rating data, and Google treats
+    incomplete Product markup as a Search Console error rather than just
+    ignoring it. The ItemList covers subsets, not individual cards, so the
+    payload stays small even for a 1000+ card set.
+    """
+    base_url = 'https://mypullsheet.com'
+    breadcrumb = {
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'My Pull Sheet', 'item': f'{base_url}/'},
+            {
+                '@type': 'ListItem', 'position': 2, 'name': set_obj.sport.name,
+                'item': f'{base_url}/?sport={set_obj.sport_id}',
+            },
+            {'@type': 'ListItem', 'position': 3, 'name': set_obj.display_title},
+        ],
+    }
+
+    set_url = base_url + set_obj.get_absolute_url()
+    subset_items = []
+    for name, data in (subset for category in categories for subset in category['subsets']):
+        count = len(data['cards'])
+        subset_items.append({
+            '@type': 'ListItem',
+            'position': len(subset_items) + 1,
+            'name': f'{name} ({count} card{"" if count == 1 else "s"})',
+            'url': f'{set_url}#{slugify(name)}',
+        })
+
+    collection_page = {
+        '@type': 'CollectionPage',
+        'name': f'{set_obj.display_title} Checklist',
+        'url': set_url,
+        'mainEntity': {
+            '@type': 'ItemList',
+            'numberOfItems': len(subset_items),
+            'itemListElement': subset_items,
+        },
+    }
+    if set_obj.description:
+        collection_page['description'] = set_obj.description
+    if set_images:
+        collection_page['image'] = set_images[0].image_url
+
+    data = {'@context': 'https://schema.org', '@graph': [breadcrumb, collection_page]}
+    return json.dumps(data, ensure_ascii=False).translate(_JSON_LD_ESCAPES)
+
+
 def warm_set_categories_cache(set_obj):
     """Recompute a set's categories now and cache them, rather than leaving
     it for whoever visits the page next to pay the cost."""
@@ -297,11 +359,12 @@ class SetDetailView(DetailView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        context['set_images'] = self.object.images.all()
+        context['set_images'] = list(self.object.images.all())
         cached = cache.get(set_categories_cache_key(self.object.pk))
         if cached is None:
             cached = warm_set_categories_cache(self.object)
         context.update(cached)
+        context['json_ld'] = build_set_json_ld(self.object, context['set_images'], cached['categories'])
         return context
 
 
