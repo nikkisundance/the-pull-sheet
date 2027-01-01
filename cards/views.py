@@ -64,6 +64,12 @@ class SetListView(ListView):
         filters = self.request.GET.copy()
         filters.pop('page', None)
         context['querystring'] = filters.urlencode()
+        # Every sport/manufacturer/set_q/page combination is otherwise its
+        # own crawlable URL — near-duplicates of each other and of the bare
+        # "/" — which was burying the real content (set checklist pages) in
+        # Search Console's "crawled - currently not indexed" bucket. Keep
+        # them functional for visitors, just not indexed.
+        context['is_filtered'] = bool(self.request.GET)
         return context
 
 

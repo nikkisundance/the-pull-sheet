@@ -3,6 +3,8 @@
 
 {% block title %}Sports Card Checklists & Parallels - My Pull Sheet{% endblock %}
 
+{% block robots %}{% if is_filtered %}noindex, follow{% else %}index, follow{% endif %}{% endblock %}
+
 {% block content %}
 <h1 class="sr-only">My Pull Sheet</h1>
 <p class="subtitle hero-subtitle">Full checklists, parallels, and print runs for every set &mdash; browse by sport, manufacturer, or year.</p>

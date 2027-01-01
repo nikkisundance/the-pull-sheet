@@ -2,6 +2,8 @@
 
 {% block title %}Search{% if query %} - "{{ query }}"{% endif %} - My Pull Sheet{% endblock %}
 
+{% block robots %}noindex, follow{% endblock %}
+
 {% block content %}
 <h2 class="page-title">Search</h2>
 {% if query %}
